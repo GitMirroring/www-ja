@@ -1,0 +1,66 @@
+<div id="outdated">
+<p>
+
+<!--#set var="ORIGINAL_LINK" value="<a href=\"${ORIGINAL_FILE}.en\">" -->
+<!--#if expr='${OUTDATED_SINCE}' -->
+<!-- TRANSLATORS: The date will follow this string. -->
+ఈ అనువాదం ఆంగ్ల మూలంలో
+
+
+<!--#echo encoding="none" var="OUTDATED_SINCE" -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+నుండి చేసిన
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+మార్పులను ప్రతిబింబించకపోవచ్చు</a>.
+
+<!--#else -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+ఈ అనువాదం ఇటీవలి మార్పులను ప్రభావితం చేయకపోవచ్చు
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+ఆంగ్ల మూలంలోని వాటికి</a><span>.</span>
+
+
+<!--#endif -->
+<!--#if expr='${DIFF_FILE}' -->
+<!--#set var="DIFF_LINK" value="<a href=\"${DIFF_FILE}\">" -->
+<!--
+TRANSLATORS: The link to the page with differences
+             will follow this string. -->
+మీరు పరిశీలించి ఉండాలి మరి 
+
+<!--#echo encoding="none" var="DIFF_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+ఆ మార్పులని</a><span class="outdated-html-dummy-span">.</span>
+
+
+<!--#endif -->
+<!--#if expr='${LANGUAGE_SUFFIX} = /^[.](de|es|fr)$/' -->
+<!--
+TRANSLATORS: Please replace web-translators@gnu.org with the email address
+             of your translation team. -->
+ఈ పేజీని నిర్వహించడంలో మాకు సహాయం చేయాలనుకుంటే, దయచేసి <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>ని
+సంప్రదించండి.
+</p>
+
+<!--#else -->
+దయచేసి ఈ వ్యాసం యొక్క అనువాదాలను సమాచారం లేదా నిర్వహణ కోసం <a
+href="/server/standards/README.translations.html">READMEఅనువాదాలు</a>
+చూడండి.</p>
+
+<!--#endif -->
+</div>

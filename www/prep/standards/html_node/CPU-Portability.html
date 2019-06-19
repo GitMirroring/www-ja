@@ -1,10 +1,10 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated July 25, 2016.
+<!-- The GNU coding standards, last updated February 19, 2019.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
-2011, 2012, 2013, 2014, 2015, 2016 Free Software Foundation, Inc.
+2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018 Free Software Foundation, Inc.
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -79,19 +79,23 @@ However, don&rsquo;t make any effort to cater to the possibility that an
 <code>int</code> will be less than 32 bits.  We don&rsquo;t support 16-bit machines
 in GNU.
 </p>
-<p>Similarly, don&rsquo;t make any effort to cater to the possibility that
-<code>long</code> will be smaller than predefined types like <code>size_t</code>.
-For example, the following code is ok:
+<p>You need not cater to the possibility that <code>long</code> will be smaller
+than pointers and <code>size_t</code>.  We know of one such platform: 64-bit
+programs on Microsoft Windows.  If you care about making your package
+run on Windows using Mingw64, you would need to deal with 8-byte
+pointers and 4-byte <code>long</code>, which would break this code:
 </p>
 <div class="example">
 <pre class="example">printf (&quot;size = %lu\n&quot;, (unsigned long) sizeof array);
 printf (&quot;diff = %ld\n&quot;, (long) (pointer2 - pointer1));
 </pre></div>
 
-<p>1989 Standard C requires this to work, and we know of only one
-counterexample: 64-bit programs on Microsoft Windows.  We will leave
-it to those who want to port GNU programs to that environment to
-figure out how to do it.
+<p>Whether to support Mingw64, and Windows in general, in your package is
+your choice.  The GNU Project doesn&rsquo;t say you have any responsibility to
+do so.  Our goal is to replace proprietary systems, including Windows,
+not to enhance them.  If people pressure you to make your program run
+on Windows, and you are not interested, you can respond with, &ldquo;Switch
+to GNU/Linux &mdash; your freedom depends on it.&rdquo;
 </p>
 <p>Predefined file-size types like <code>off_t</code> are an exception: they are
 longer than <code>long</code> on many platforms, so code like the above won&rsquo;t

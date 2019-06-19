@@ -10,91 +10,253 @@ span.removed { background-color: #f22; color: #000; }
 span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
-&lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.79</em></ins></span> --&gt;
+&lt;!--#include <span class="removed"><del><strong>virtual="/server/header.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/html5-header.html"</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!-- 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                  Please do not edit &lt;ul class="blurbs"&gt;!
+    Instead, edit /proprietary/workshop/mal.rec, then regenerate pages.
+           See explanations in /proprietary/workshop/README.md.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
+--&gt;
 &lt;title&gt;Proprietary Software
 - GNU Project - Free Software Foundation&lt;/title&gt;
  &lt;!--#include virtual="/proprietary/po/proprietary.translist" --&gt;
 &lt;style type="text/css" media="print,screen"&gt;
-div.companies { float: right; margin-bottom: .5em; }
-div.malfunctions { max-width: 27em; }
-&lt;!--
-#content div.toc li { list-style: none; margin-bottom: 1em; }
-#content div.toc { margin-top: 1em; }
---&gt;
+<span class="removed"><del><strong>div.companies</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--
+#skiplinks .button</em></ins></span> { float: <span class="removed"><del><strong>right; margin-bottom:</strong></del></span> <span class="inserted"><ins><em>left; margin:</em></ins></span> .5em; }
+<span class="removed"><del><strong>div.malfunctions</strong></del></span>
+<span class="inserted"><ins><em>#skiplinks .button a</em></ins></span> { <span class="inserted"><ins><em>display: inline-block; }
+table#TOC {
+   display: block;</em></ins></span>
+   max-width: <span class="removed"><del><strong>27em;</strong></del></span> <span class="inserted"><ins><em>100%;
+   overflow: auto;
+   margin: 2.5em auto;
+   background: #f5f5f5;</em></ins></span>
+}
+<span class="removed"><del><strong>&lt;!--
+div.toc h3</strong></del></span>
+<span class="inserted"><ins><em>#TOC th</em></ins></span> {
+   <span class="removed"><del><strong>text-align: left;</strong></del></span> font-size: <span class="removed"><del><strong>1.2em;</strong></del></span> <span class="inserted"><ins><em>1.1em; }
+#TOC th, #TOC td {</em></ins></span> padding: <span class="removed"><del><strong>0 .83em;
+   margin: .5em 1.5% 1em;</strong></del></span> <span class="inserted"><ins><em>.7em; text-align: center; }
+#TOC ul { padding-bottom: .5em;</em></ins></span> }
+<span class="removed"><del><strong>div.toc</strong></del></span>
+<span class="inserted"><ins><em>#TOC ul</em></ins></span> li { <span class="inserted"><ins><em>margin: .5em 0;</em></ins></span> list-style: none; <span class="removed"><del><strong>margin-bottom: 1em;</strong></del></span> }
+<span class="removed"><del><strong>div.toc</strong></del></span>
+<span class="inserted"><ins><em>#TOC ol { text-align: left; margin: 0; }
+#TOC ol li</em></ins></span> { <span class="removed"><del><strong>margin-top: 1em;</strong></del></span> <span class="inserted"><ins><em>margin: .5em 5%;</em></ins></span> }
+<span class="removed"><del><strong>--&gt;&lt;/style&gt;</strong></del></span>
+<span class="inserted"><ins><em>--&gt;
 &lt;/style&gt;
+&lt;style type="text/css" media="print,screen"&gt;
+#TOC { width: 55em; }
+&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;Proprietary Software Is Often Malware&lt;/h2&gt;
+
+<span class="inserted"><ins><em>&lt;div id="skiplinks"&gt;
+&lt;p class="button"&gt;&lt;a href="#TOC"&gt;Table of contents&lt;/a&gt;&lt;/p&gt;
+&lt;p class="button"&gt;&lt;a href="#latest"&gt;Latest additions&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;</em></ins></span>
 
 &lt;p&gt;Proprietary software, also called nonfree software,
 means software that doesn't
 &lt;a href="/philosophy/free-sw.html"&gt;respect users' freedom and
-community&lt;/a&gt;.  This means that
+community&lt;/a&gt;.  A proprietary program puts its developer or owner
 &lt;a href="/philosophy/free-software-even-more-important.html"&gt;
-its developer or owner has power over its users.&lt;/a&gt;
-This power is itself an injustice.&lt;/p&gt;
+in a position of power over its users.&lt;/a&gt;
+This power is in itself an injustice.&lt;/p&gt;
 
 &lt;p&gt;The point of this page is that the initial injustice of proprietary
 software often leads to further injustices: malicious
 functionalities.&lt;/p&gt;
 
-&lt;p&gt;Power corrupts, so the proprietary program's developer is tempted
-to design the program to mistreat its users&mdash;that is, to make
-it &lt;em&gt;malware&lt;/em&gt;.  (Malware means software whose functioning
-mistreats the user.)  Of course, the developer usually does not do
-this out of malice, but rather to put the users at a disadvantage.
-That does not make it any less nasty or more legitimate.&lt;/p&gt;
+&lt;p&gt;Power corrupts; the proprietary program's developer is tempted to
+design the program to mistreat its users.  (Software whose functioning
+mistreats the user is called &lt;em&gt;malware&lt;/em&gt;.)  Of course, the
+developer usually does not do this out of malice, but rather to profit
+more at the users' expense.  That does not make it any less nasty or
+more legitimate.&lt;/p&gt;
 
 &lt;p&gt;Yielding to that temptation has become ever more frequent; nowadays
-it is standard practice.  Modern proprietary software is software for
-suckers!&lt;/p&gt;
+it is standard practice.  Modern proprietary software is typically
+a way to be had.&lt;/p&gt;
 
-&lt;div class="toc"&gt;
+&lt;p&gt;As of April, <span class="removed"><del><strong>2017,</strong></del></span> <span class="inserted"><ins><em>2019,</em></ins></span> the <span class="removed"><del><strong>files</strong></del></span> <span class="inserted"><ins><em>pages</em></ins></span> in this directory list around <span class="removed"><del><strong>300</strong></del></span> <span class="inserted"><ins><em>400</em></ins></span>
+instances of malicious <span class="removed"><del><strong>functionalities,</strong></del></span> <span class="inserted"><ins><em>functionalities (with more than 450 references to
+back them up),</em></ins></span> but there are surely thousands more we don't know about.&lt;/p&gt;
+
+<span class="removed"><del><strong>&lt;div class="toc"&gt;
 &lt;div class="companies"&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Company or type of product&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/proprietary/malware-apple.html"&gt;Apple Malware&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/proprietary/malware-microsoft.html"&gt;Microsoft Malware&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a <span class="inserted"><ins><em>href="/proprietary/malware-adobe.html"&gt;Adobe Malware&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a</em></ins></span> href="/proprietary/malware-mobiles.html"&gt;Malware in mobile devices&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/proprietary/malware-kindle-swindle.html"&gt;Malware in the Amazon
-      Swindle&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-deception.html"&gt;Deceptive companies&lt;/a&gt; masking their intentions.&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-games.html"&gt;Malware in games&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/proprietary/malware-appliances.html"&gt;Malware in appliances&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-&lt;/ul&gt;
-&lt;/div&gt;
+&lt;h3&gt;Company</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;table id="TOC"&gt;
+ &lt;tr&gt;
+  &lt;th&gt;Injustices</em></ins></span> or <span class="removed"><del><strong>type of product&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>techniques&lt;/th&gt;
+  &lt;th&gt;Products or companies&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+  &lt;td&gt;</em></ins></span>
+   &lt;ul&gt;
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-apple.html"&gt;Apple Malware&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-addictions.html"&gt;Addictions&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-microsoft.html"&gt;Microsoft Malware&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-back-doors.html"&gt;Back doors&lt;/a&gt;&nbsp;(&lt;a href="#f1"&gt;1&lt;/a&gt;)&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-google.html"&gt;Google Malware&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-censorship.html"&gt;Censorship&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-adobe.html"&gt;Adobe Malware&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-coverups.html"&gt;Coverups&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-amazon.html"&gt;Amazon Malware&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-deception.html"&gt;Deception&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-webpages.html"&gt;Malware in webpages&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-drm.html"&gt;DRM&lt;/a&gt;&nbsp;(&lt;a href="#f2"&gt;2&lt;/a&gt;)&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-mobiles.html"&gt;Malware in mobile devices&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-incompatibility.html"&gt;Incompatibility&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-games.html"&gt;Malware in games&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-insecurity.html"&gt;Insecurity&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-appliances.html"&gt;Malware in appliances&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-interference.html"&gt;Interference&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/malware-cars.html"&gt;Malware in cars&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary-jails.html"&gt;Jails&lt;/a&gt;&nbsp;(&lt;a href="#f3"&gt;3&lt;/a&gt;)&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/proprietary-manipulation.html"&gt;Manipulation&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/proprietary-sabotage.html"&gt;Sabotage&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/proprietary-subscriptions.html"&gt;Subscriptions&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/proprietary-surveillance.html"&gt;Surveillance&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/proprietary-tethers.html"&gt;Tethers&lt;/a&gt;&nbsp;(&lt;a href="#f4"&gt;4&lt;/a&gt;)&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/proprietary-tyrants.html"&gt;Tyrants&lt;/a&gt;&nbsp;(&lt;a href="#f5"&gt;5&lt;/a&gt;)&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/proprietary/potential-malware.html"&gt;In the pipe&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+   &lt;/ul&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 
 &lt;div class="malfunctions"&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Type&nbsp;of malware&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-back-doors.html"&gt;Back doors&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-censorship.html"&gt;Censorship&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a <span class="inserted"><ins><em>href="/proprietary/proprietary-deception.html"&gt;Deception&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a</em></ins></span> href="/proprietary/proprietary-insecurity.html"&gt;Insecurity&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-sabotage.html"&gt;Sabotage&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-interference.html"&gt;Interference&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-surveillance.html"&gt;Surveillance&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a <span class="inserted"><ins><em>href="/proprietary/proprietary-subscriptions.html"&gt;Subscriptions&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-tethers.html"&gt;Tethers&lt;/a&gt; to
-servers&lt;/li&gt;
-&lt;li&gt;&lt;a</em></ins></span> href="/proprietary/proprietary-drm.html"&gt;Digital restrictions
-    management&lt;/a&gt; or &ldquo;DRM&rdquo; means functionalities designed
-    to restrict what users can do with the data in their computers.&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-jails.html"&gt;Jails&lt;/a&gt;&mdash;systems
-    that impose censorship on application programs.&lt;/li&gt;
-&lt;li&gt;&lt;a href="/proprietary/proprietary-tyrants.html"&gt;Tyrants&lt;/a&gt;&mdash;systems
-    that reject any operating system not &ldquo;authorized&rdquo; by the
-    manufacturer.&lt;/li&gt;
+&lt;h3&gt;Type&nbsp;of&nbsp;malware&lt;/h3&gt;</strong></del></span>
+  <span class="inserted"><ins><em>&lt;/td&gt;
+  &lt;td&gt;</em></ins></span>
+   &lt;ul&gt;
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-back-doors.html"&gt;Back doors&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-appliances.html"&gt;Appliances&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-censorship.html"&gt;Censorship&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-cars.html"&gt;Cars&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-coverups.html"&gt;Coverups&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-games.html"&gt;Games&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-deception.html"&gt;Deception&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-mobiles.html"&gt;Mobiles&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-incompatibility.html"&gt;Incompatibility&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-webpages.html"&gt;Webpages&lt;/a&gt;&lt;/li&gt;
+   &lt;/ul&gt;
+   &lt;ul&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-insecurity.html"&gt;Insecurity&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-adobe.html"&gt;Adobe&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-interference.html"&gt;Interference&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-amazon.html"&gt;Amazon&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-sabotage.html"&gt;Sabotage&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-apple.html"&gt;Apple&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-surveillance.html"&gt;Surveillance&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/proprietary/proprietary-subscriptions.html"&gt;Subscriptions&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-google.html"&gt;Google&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary-tethers.html"&gt;Tethers&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-microsoft.html"&gt;Microsoft&lt;/a&gt;&lt;/li&gt;
+   &lt;/ul&gt;
+  &lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+  &lt;td colspan="2"&gt;
+   &lt;ol&gt;
+    &lt;li id="f1"&gt;&lt;em&gt;Back door:&lt;/em&gt;&nbsp; any feature of a program
+     that enables someone who is not supposed</em></ins></span> to
+<span class="removed"><del><strong>servers&lt;/li&gt;
+&lt;li&gt;&lt;a href="/proprietary/proprietary-drm.html"&gt;Digital</strong></del></span> <span class="inserted"><ins><em>be in control of the
+     computer where it is installed to send it commands.&lt;/li&gt;
+
+    &lt;li id="f2"&gt;&lt;em&gt;Digital</em></ins></span> restrictions
+    <span class="removed"><del><strong>management&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>management,</em></ins></span> or <span class="removed"><del><strong>&ldquo;DRM&rdquo; means</strong></del></span>
+     <span class="inserted"><ins><em>&ldquo;DRM&rdquo;:&lt;/em&gt;&nbsp;</em></ins></span> functionalities designed to restrict
+     what users can do with the data in their computers.&lt;/li&gt;
+<span class="removed"><del><strong>&lt;li&gt;&lt;a href="/proprietary/proprietary-jails.html"&gt;Jails&lt;/a&gt;&mdash;systems</strong></del></span>
+
+    <span class="inserted"><ins><em>&lt;li id="f3"&gt;&lt;em&gt;Jail:&lt;/em&gt;&nbsp; system</em></ins></span> that <span class="removed"><del><strong>impose</strong></del></span> <span class="inserted"><ins><em>imposes</em></ins></span> censorship on
+     application programs.&lt;/li&gt;
+<span class="removed"><del><strong>&lt;li&gt;&lt;a href="/proprietary/proprietary-tyrants.html"&gt;Tyrants&lt;/a&gt;&mdash;systems</strong></del></span>
+
+    <span class="inserted"><ins><em>&lt;li id="f4"&gt;&lt;em&gt;Tether:&lt;/em&gt;&nbsp; functionality that requires
+     permanent (or very frequent) connection to a server.&lt;/li&gt;
+
+    &lt;li id="f5"&gt;&lt;em&gt;Tyrant:&lt;/em&gt;&nbsp; system</em></ins></span> that <span class="removed"><del><strong>reject</strong></del></span> <span class="inserted"><ins><em>rejects</em></ins></span> any operating
+     system not &ldquo;authorized&rdquo; by the manufacturer.&lt;/li&gt;
+<span class="removed"><del><strong>&lt;li&gt;&lt;a href="/proprietary/potential-malware.html"&gt;Potential Malware&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;</strong></del></span>
+   <span class="inserted"><ins><em>&lt;/ol&gt;
+  &lt;/td&gt;
+ &lt;/tr&gt;
+&lt;/table&gt;</em></ins></span>
 
 &lt;p&gt;Users of proprietary software are defenseless against these forms
 of mistreatment.  The way to avoid them is by insisting on
 &lt;a href="/philosophy/free-software-even-more-important.html"&gt;free
-(freedom-respecting) software.&lt;/a&gt;  Since free software is controlled
+(freedom-respecting) <span class="removed"><del><strong>software.&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>software&lt;/a&gt;.</em></ins></span>  Since free software is controlled
 by its users, they have a pretty good defense against malicious
 software functionality.&lt;/p&gt;
+
+
+<span class="inserted"><ins><em>&lt;h3 id="latest"&gt;Latest additions&lt;/h3&gt;
+
+&lt;ul class="blurbs"&gt;
+  &lt;li id="M201905280"&gt;
+    &lt;p&gt;In spite of Apple's supposed commitment to
+    privacy, iPhone apps contain trackers that are busy at night &lt;a
+    href="https://freediggz.com/2019/05/28/perspective-its-the-middle-of-the-night-do-you-know-who-your-iphone-is-talking-to/"&gt;
+    sending users' personal information to third parties&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;The article mentions specific examples: Microsoft OneDrive,
+    Intuit’s Mint, Nike, Spotify, The Washington Post, The Weather
+    Channel (owned by IBM), the crime-alert service Citizen, Yelp
+    and DoorDash. But it is likely that most nonfree apps contain
+    trackers. Some of these send personally identifying data such as phone
+    fingerprint, exact location, email address, phone number or even
+    delivery address (in the case of DoorDash). Once this information
+    is collected by the company, there is no telling what it will be
+    used for.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201906030"&gt;
+    &lt;p&gt;Apple can &lt;a
+    href="https://www.macrumors.com/2019/06/03/apples-new-find-my-app/"&gt;
+    track iMonsters even when they are suspended&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;This distributed bluetooth network is said to be
+    &ldquo;secure,&rdquo; but it is obviously &lt;em&gt;not&lt;/em&gt; secure from
+    Apple or from governments that can command Apple's obedience (such
+    as the US and China).&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201905300"&gt;
+    &lt;p&gt;The Femm &ldquo;fertility&rdquo; app is secretly a &lt;a
+    href="https://www.theguardian.com/world/2019/may/30/revealed-womens-fertility-app-is-funded-by-anti-abortion-campaigners"&gt;
+    tool for propaganda&lt;/a&gt; by natalist Christians.  It spreads distrust
+    for contraception.&lt;/p&gt;
+
+    &lt;p&gt;It snoops on users, too, as you must expect from nonfree
+    programs.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201905061"&gt;
+    &lt;p&gt;Amazon Alexa collects a lot more information from users
+    than is necessary for correct functioning (time, location,
+    recordings made without a legitimate prompt), and sends
+    it to Amazon's servers, which store it indefinitely. Even
+    worse, Amazon forwards it to third-party companies. Thus,
+    even if users request deletion of their data from Amazon's servers, &lt;a
+    href="https://www.ctpost.com/business/article/Alexa-has-been-eavesdropping-on-you-this-whole-13822095.php"&gt;
+    the data remain on other servers&lt;/a&gt;, where they can be accessed by
+    advertising companies and government agencies. In other words,
+    deleting the collected information doesn't cancel the wrong of
+    collecting it.&lt;/p&gt;
+
+    &lt;p&gt;Data collected by devices such as the Nest thermostat, the Philips
+    Hue-connected lights, the Chamberlain MyQ garage opener and the Sonos
+    speakers are likewise stored longer than necessary on the servers
+    the devices are tethered to. Moreover, they are made available to
+    Alexa. As a result, Amazon has a very precise picture of users' life
+    at home, not only in the present, but in the past (and, who knows,
+    in the future too?)&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201905150"&gt;
+    &lt;p&gt;Users caught in the jail of an iMonster are &lt;a
+    href="https://boingboing.net/2019/05/15/brittle-security.html"&gt; sitting
+    ducks for other attackers&lt;/a&gt;, and the app censorship prevents security
+    companies from figuring out how those attacks work.&lt;/p&gt;
+
+    &lt;p&gt;Apple's censorship of apps is fundamentally unjust, and would be
+    inexcusable even if it didn't lead to security threats as well.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</em></ins></span>
+
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -143,7 +305,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2013, 2014, <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2016</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2013, 2014, 2015, 2016, 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -153,11 +315,12 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2016/09/14 06:29:34 $
+$Date: 2019/06/10 09:02:21 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

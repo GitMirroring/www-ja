@@ -18,22 +18,27 @@ included in all copies or substantial portions of the Software.  */
 html, body, .nocenter, .edu-breadcrumb {
    text-align: right;
 }
+/* lists: indentation on both sides for occasional ltr. */
+ol li { margin: 1em 1em 0 1em; } 
+ul li, ul ol li { margin: .5em 1em 0 1em; }
 
-ol li { margin: 1em 1em 0 0; }
-ul li, ul ol li { margin: .5em 1em 0 0; }
-
-.imgright { float: left;  margin: .3em 1.5em 1em 0; }
-.imgleft  { float: right; margin: .3em 0 1em 1.5em; }
+.imgright { float: left;  margin: .3em 2em 1em 0; }
+.imgleft  { float: right; margin: .3em 0 1em 2em; }
 .photo { float: right; }
 
-#fsf-frame { float: left; }
+#fsf-frame, #back-to-top { float: left; }
 
-#searcher, .back, #backtotop { text-align: left; }
+li#more-links {
+   float: left;
+   margin: .1em 1.5em .1em .4em; 
+}
+
+#searcher, .back { text-align: left; }
 
 #toplinks, #mission-statement img { float: right; }
 
 .big-section { clear: right; float: right; }
-.big-section h3 { margin: 1em 0 .5em .3em; }
+.big-section h3 { margin: 1em 0 .5em .3em; }
 
 #toplinks a, #toplinks a:visited {
   margin-right: 0; margin-left: 1em
@@ -41,19 +46,27 @@ ul li, ul ol li { margin: .5em 1em 0 0; }
 #gnu-banner img {
    margin-left: .15em; margin-right: 0; top: .3em;
 }
+.important {
+   border-left: 0;
+   border-right: .3em solid #3aa;
+}
 .announcement {
    border-left: 0;
    border-right: .3em solid #fc7;
    background: linear-gradient(to left, #f3f3f3, white);
 }
+
+@media (min-width: 0) {
+   #back-to-top { margin: .3em 1em 0 3%; }
+}
 @media (min-width: 43em) {
    .pict.narrow {
-       float:right; margin: .3em 1.5em 1em 0;
+       float:left; margin: .3em 2em 1em 0;
    }
 }
 @media (min-width: 48em) {
    .pict.medium {
-       float:right; margin: .3em 1.5em 1em 0;
+       float:left; margin: .3em 2em 1em 0;
    }
    .note, .summary {
       clear: left;
@@ -63,9 +76,10 @@ ul li, ul ol li { margin: .5em 1em 0 0; }
 }
 @media (min-width: 55em) {
    .pict.wide {
-       float:right; margin: .3em 1.5em 1em 0;
+       float:left; margin: .3em 2em 1em 0;
    }
 }
 @media (min-width: 60em) {
    #gnu-banner { float: right; }
+   li#more-links { float: none; }
 }

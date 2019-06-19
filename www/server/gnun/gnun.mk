@@ -1,5 +1,5 @@
-# Copyright (C) 2007, 2008, 2009, 2010, 2011,
-#   2012, 2013, 2014, 2015, 2016 Free Software Foundation, Inc.
+# Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014,
+#   2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
 
 # This file is part of GNUnited Nations.
 
@@ -19,11 +19,12 @@
 # TRANSLATORS: Add here your language code.  Please keep the
 # alphabetical order.
 TEMPLATE_LINGUAS := af ar bg ca cs da de el es fa fr he hr id it ja ko lt ml \
-                    nb nl pl pt-br ro ru sk sq sr sv ta tr uk zh-cn zh-tw
+                    nb nl pl pt-br ro ru sk sq sr sv ta te tr uk zh-cn zh-tw
 
 # TRANSLATORS: Add here your language code if you want PO files with wdiffs
 # to previous msgids.
-FUZZY_DIFF_LINGUAS := de es fr hr it ml nl pl ru
+FUZZY_DIFF_LINGUAS := af ar bg ca cs da de el es fr he hr id it ko lt ml nb nl \
+                      pl ro ru sk sv ta te
 
 # List of articles for which GRACE do not apply; i.e. they are
 # regenerated even if there are fuzzy strings.
@@ -59,12 +60,6 @@ optional-templates :=	education/education-menu \
 			server/fs-gang \
 			server/home-pkgblurbs \
 			software/recent-releases-include
-
-# List of articles for which VALIDATE has no full effect; i.e. the
-# HTML files are never validated.
-#no-validate-articles :=   fry/happy-birthday-to-gnu \
-#                          education/education \
-#                          education/edu-software-gimp
 
 ALL_DIRS :=	accessibility \
 		award \
@@ -164,6 +159,7 @@ education :=	edu-cases-argentina-ecen \
 		edu-cases \
 		edu-contents \
 		edu-faq \
+		edu-free-learning-resources \
 		edu-projects \
 		edu-resources \
 		edu-schools \
@@ -208,10 +204,8 @@ fun/jokes :=	10-kinds-of-people \
 		brainfuck \
 		bug.war \
 		c+- \
-		clinton.tree \
 		courtroom.quips \
 		deadbeef \
-		declarations \
 		dna \
 		doctor.manifesto \
 		echo-msg \
@@ -226,7 +220,6 @@ fun/jokes :=	10-kinds-of-people \
 		fsf-in-german \
 		gcc_audio \
 		gcc \
-		gingrinch \
 		gnuemacs.acro.exp \
 		gnuemacs \
 		gnu-overflow \
@@ -242,7 +235,6 @@ fun/jokes :=	10-kinds-of-people \
 		hello_world_patent \
 		know.your.sysadmin \
 		last.bug \
-		linus-islam \
 		long-options \
 		merry-xmas \
 		nobody-owns \
@@ -255,6 +247,7 @@ gnu :=		about-gnu \
 		gnu-history \
 		gnu-linux-faq \
 		gnu-users-never-heard-of-gnu \
+		incorrect-quotation \
 		initial-announcement \
 		linux-and-gnu \
 		manifesto \
@@ -275,9 +268,11 @@ graphics :=	3dbabygnutux \
 		anfsflogo \
 		anlpflogo \
 		anothertypinggnu \
+		arantxa \
 		atypinggnu \
 		avatars \
 		babygnu \
+		barr-gnu \
 		bokma-gnu \
 		bold-initiative-GNU-head \
 		BVBN \
@@ -287,6 +282,7 @@ graphics :=	3dbabygnutux \
 		dog \
 		emacs-ref \
 		freedom \
+		freedom-reflection \
 		free-software-dealers \
 		french-motto \
 		fromagnulinux \
@@ -304,6 +300,7 @@ graphics :=	3dbabygnutux \
 		gnu-head-shadow \
 		gnu-inside \
 		gnu-jacket \
+		gnu-linux-logos \
 		gnu-slash-linux \
 		gnubanner \
 		gnuhornedlogo \
@@ -328,11 +325,14 @@ graphics :=	3dbabygnutux \
 		package-logos \
 		philosophicalgnu \
 		philosoputer \
+		plant-onion \
+		r4sh-gnu-vaporwave \
 		reiss-gnuhead \
 		runfreegnu \
 		santa-gnu \
 		scowcroft \
 		skwetu-gnu-logo \
+		skwid-wallpapers \
 		slickgnu \
 		spiritoffreedom \
 		stallman-as-saint-ignucius \
@@ -384,6 +384,7 @@ licenses :=	200104_seminar \
 		gpl-violation \
 		gplv3-the-program \
 		hessla \
+		identify-licenses-clearly \
 		javascript-labels \
 		javascript-labels-rationale \
 		lgpl-3.0 \
@@ -412,12 +413,14 @@ licenses/old-licenses :=	fdl-1.1 \
 				gpl-2.0-faq \
 				gpl-2.0-translations \
 				lgpl-2.0 \
+				lgpl-2.0-translations \
 				lgpl-2.1 \
 				lgpl-2.1-translations \
 				old-licenses
 
 links :=	companies \
-		links
+		links \
+		non-ryf
 
 manual :=	blurbs \
 		manual
@@ -463,6 +466,7 @@ philosophy := 	15-years-of-free-software \
 		correcting-france-mistake \
 		danger-of-software-patents \
 		dat \
+		devils-advocate \
 		digital-inclusion-in-freedom \
 		dmarti-patent \
 		drdobbs-letter \
@@ -488,6 +492,7 @@ philosophy := 	15-years-of-free-software \
 		free-sw \
 		free-world \
 		free-world-notes \
+		fs-and-sustainable-development \
 		fs-motives \
 		fs-translations \
 		funding-art-vs-funding-software \
@@ -500,10 +505,12 @@ philosophy := 	15-years-of-free-software \
 		gpl-american-way \
 		greve-clown \
 		guardian-article \
+		hackathons \
 		hague \
 		historical-apsl \
 		ICT-for-prosperity \
 		imperfection-isnt-oppression \
+		install-fest-devil \
 		ipjustice \
 		is-ever-good-use-nonfree-program \
 		java-trap \
@@ -511,6 +518,7 @@ philosophy := 	15-years-of-free-software \
 		judge-internet-usage \
 		keep-control-of-your-computing \
 		kevin-cole-response \
+		kind-communication \
 		komongistan \
 		kragen-software \
 		latest-articles \
@@ -548,6 +556,7 @@ philosophy := 	15-years-of-free-software \
 		patent-practice-panel \
 		patent-reform-is-not-enough \
 		philosophy \
+		phone-anonymous-payment \
 		pirate-party \
 		plan-nine \
 		practical \
@@ -564,6 +573,7 @@ philosophy := 	15-years-of-free-software \
 		rms-comment-longs-article \
 		rms-hack \
 		rms-interview-edinburgh \
+		rms-kernel-trap-interview \
 		rms-kol \
 		rms-nyu-2001-transcript \
 		rms-on-radio-nz \
@@ -585,6 +595,7 @@ philosophy := 	15-years-of-free-software \
 		stallmans-law \
 		stophr3028 \
 		sun-in-night-time \
+		surveillance-testimony \
 		surveillance-vs-democracy \
 		technological-neutrality \
 		the-danger-of-ebooks \
@@ -596,6 +607,7 @@ philosophy := 	15-years-of-free-software \
 		ucita \
 		udi \
 		university \
+		upgrade-windows \
 		uruguay \
 		use-free-software \
 		using-gfdl \
@@ -645,21 +657,28 @@ press :=		2001-07-09-DotGNU-Mono \
 			press
 
 proprietary :=	malware-adobe \
+		malware-amazon \
 		malware-apple \
 		malware-appliances \
+		malware-cars \
 		malware-games \
-		malware-kindle-swindle \
+		malware-google \
 		malware-microsoft \
 		malware-mobiles \
+		malware-webpages \
+		potential-malware \
 		proprietary \
+		proprietary-addictions \
 		proprietary-back-doors \
 		proprietary-censorship \
 		proprietary-coverups \
 		proprietary-deception \
 		proprietary-drm \
+		proprietary-incompatibility \
 		proprietary-insecurity \
 		proprietary-interference \
 		proprietary-jails \
+		proprietary-manipulation \
 		proprietary-sabotage \
 		proprietary-subscriptions \
 		proprietary-surveillance \
@@ -667,7 +686,6 @@ proprietary :=	malware-adobe \
 		proprietary-tyrants
 
 server :=	08whatsnew \
-		fsf-html-style-sheet \
 		irc-rules \
 		mirror \
 		select-language \
@@ -678,13 +696,12 @@ server :=	08whatsnew \
 
 server/source :=	source
 
-server/standards :=	README.editors \
+server/standards :=	gnu-website-guidelines \
+			README.editors \
 			README.translations \
-			webmaster-quiz
+			webmaster-quiz \
 
 software :=	devel \
-		for-ios \
-		for-windows \
 		free-software-for-education \
 		gethelp \
 		maintainer-tips \
@@ -728,4 +745,6 @@ thankgnus :=	1997supporters \
 		2015supporters \
 		2016supporters \
 		2017supporters \
+		2018supporters \
+		2019supporters \
 		thankgnus

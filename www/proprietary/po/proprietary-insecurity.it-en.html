@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.79 -->
+<!-- Parent-Version: 1.84 -->
 <title>Proprietary Insecurity
 - GNU Project - Free Software Foundation</title>
  <!--#include virtual="/proprietary/po/proprietary-insecurity.translist" -->
@@ -19,14 +19,147 @@ detriment of the users they ought to serve.</p>
 proprietary software that has grave consequences or is otherwise
 noteworthy.</p>
 
-<p>It would be incorrect to compare proprietary software with a
-fictitious idea of free software as perfect.  Every nontrivial program
-has bugs, and any system, free or proprietary, may have security
-holes.  That in itself is not culpable.  But proprietary software
-developers frequently disregard gaping holes, or even introduce them
-deliberately, and <em>the users are helpless to fix them</em>.</p>
+<p>It is incorrect to compare free software with a fictitious idea of
+proprietary software as perfect, but the press often implicitly does
+that whenever a security hole in a free program is discovered.  The
+examples below show that proprietary software isn't perfect, and
+is often quite sloppy.</p>
+
+<p>It would be equally incorrect to compare proprietary software with
+a fictitious idea of free software as perfect.  Every nontrivial
+program has bugs, and any system, free or proprietary, may have
+security errors.  To err is human, and not culpable.  But proprietary
+software developers frequently disregard gaping holes, or even
+introduce them deliberately.  In any case, they keep users
+<em>helpless to fix any security problems that arise</em>.  Keeping the
+users helpless is what's culpable about proprietary software.</p>
 
 <ul>
+<li id="break-security-smarttv">
+  <p><a
+	href="http://www.dailymail.co.uk/sciencetech/article-2249303/Hackers-penetrate-home-Crack-Samsungs-Smart-TV-allows-attacker-seize-control-microphone-cameras.html">
+      Crackers found a way to break security on a &ldquo;smart&rdquo; TV</a> and use its camera
+      to watch the people who are watching TV.</p>
+</li>
+<li>
+  <p>Many models of Internet-connected cameras <a
+  href="/proprietary/proprietary-back-doors.html#InternetCameraBackDoor">
+  have backdoors</a>.</p>
+
+  <p>That is a malicious functionality, but in addition it is a gross
+  insecurity since anyone, including malicious crackers, <a href="https://arstechnica.com/security/2017/06/internet-cameras-expose-private-video-feeds-and-remote-controls/">can find those accounts and use them to get into
+  users' cameras</a>.</p>
+
+</li>
+
+<li>
+  <p>
+    Conexant HD Audio Driver Package (version 1.0.0.46 and earlier)
+    pre-installed on 28 models of HP laptops logged the user's
+    keystroke to a file in the filesystem. Any process with access to
+    the filesystem or the MapViewOfFile API could gain access to the
+    log. Furthermore, <a href="https://www.modzero.ch/advisories/MZ-17-01-Conexant-Keylogger.txt">according
+    to modzero</a> the &ldquo;information-leak via Covert Storage
+    Channel enables malware authors to capture keystrokes without
+    taking the risk of being classified as malicious task by AV
+    heuristics&rdquo;.
+  </p>
+</li>
+<li>
+<p>The proprietary code that runs pacemakers, insulin pumps, and other
+medical devices is <a href="http://www.bbc.co.uk/news/technology-40042584">
+full of gross security faults</a>.</p>
+</li>
+
+
+<li>
+  <p>Exploits of bugs in Windows, which were developed by the NSA
+	and then leaked by the Shadowbrokers group, are now being used to
+	<a href="https://theintercept.com/2017/05/12/the-nsas-lost-digital-weapon-is-helping-hijack-computers-around-the-world/">attack a great number
+	of Windows computers with ransomware</a>.
+	</p>
+</li>
+
+<li  id="intel-me-10-year-vulnerability">
+  <p>Intel's CPU backdoor&mdash;the Intel Management Engine&mdash;had a
+	<a href="https://arstechnica.com/security/2017/05/intel-patches-remote-code-execution-bug-that-lurked-in-cpus-for-10-years/">major security
+	vulnerability for 10 years</a>.</p>
+
+  <p>The vulnerability allowed a cracker to access the computer's Intel Active
+      Management Technology
+      (AMT) <a href="https://arstechnica.com/security/2017/05/the-hijacking-flaw-that-lurked-in-intel-chips-is-worse-than-anyone-thought/">
+      web interface with an empty password and gave administrative
+      access</a> to access the computer's keyboard, mouse, monitor
+      among other privileges.</p>
+
+	<p>It does not help that in newer Intel processors, it is impossible
+	to turn off the Intel Management Engine. Thus, even users who are 
+	proactive about their security can do nothing to protect themselves 
+	besides using machines that don't come with the backdoor.</p>
+
+</li>
+
+<li>
+  <p>Many Android devices <a href="https://arstechnica.com/security/2017/04/wide-range-of-android-phones-vulnerable-to-device-hijacks-over-wi-fi/">
+	can be hijacked through their Wi-Fi chips</a> because of a bug in
+	Broadcom's non-free firmware.</p>
+</li>
+
+<li>
+<p>When Miele's Internet of Stings hospital disinfectant dishwasher is
+<a href="https://motherboard.vice.com/en_us/article/a-hackable-dishwasher-is-connecting-hospitals-to-the-internet-of-shit">connected to the Internet,
+its security is crap</a>.</p>
+
+<p>For example, a cracker can gain access to the dishwasher's filesystem, 
+infect it with malware, and force the dishwasher to launch attacks on other
+devices in the network. Since these dishwashers are used in hospitals, such
+attacks could potentially put hundreds of lives at risk.</p>
+
+</li>
+<li><p>WhatsApp has a feature that 
+    <a href="https://techcrunch.com/2017/01/13/encrypted-messaging-platform-whatsapp-denies-backdoor-claim/">
+      has been described as a &ldquo;back door&rdquo;</a>
+    because it would enable governments to nullify its encryption.</p>
+  <p>The developers say that it wasn't intended as a back door, and that
+    may well be true. But that leaves the crucial question of whether it
+    functions as one. Because the program is nonfree, we cannot check by
+    studying it.</p></li>
+
+<li>
+<p>The &ldquo;smart&rdquo; toys My Friend Cayla and i-Que can be
+<a href="https://www.forbrukerradet.no/siste-nytt/connected-toys-violate-consumer-laws">remotely controlled with a mobile phone</a>; physical access
+is not necessary. This would enable crackers to listen in on a child's
+conversations, and even speak into the toys themselves.</p>
+
+<p>This means a burglar could speak into the toys and ask the child to
+unlock the front door while Mommy's not looking.</p>
+</li>
+
+<li>
+<p>The mobile apps for
+communicating <a href="https://www.bleepingcomputer.com/news/security/millions-of-smart-cars-vulnerable-due-to-insecure-android-apps/">with
+a smart but foolish car have very bad security</a>.</p>
+
+<p>This is in addition to the fact that the car contains a cellular
+modem that tells big brother all the time where it is.  If you own
+such a car, it would be wise to disconnect the modem so as to turn off
+the tracking.</p>
+</li>
+
+<li>
+<p>If you buy a used &ldquo;smart&rdquo; car, house, TV, refrigerator,
+etc.,
+usually <a href="http://boingboing.net/2017/02/20/the-previous-owners-of-used.html">the
+previous owners can still remotely control it</a>.</p>
+</li>
+
+<li>
+<p>Samsung
+phones <a href="https://www.bleepingcomputer.com/news/security/sms-exploitable-bug-in-samsung-galaxy-phones-can-be-used-for-ransomware-attacks/">have
+a security hole that allows an SMS message to install
+ransomeware</a>.</p>
+</li>
+
 <li>
 <p>4G LTE phone networks are drastically insecure. They can be
 <a href="https://web.archive.org/web/20161027223907/http://www.theregister.co.uk/2016/10/23/every_lte_call_text_can_be_intercepted_blacked_out_hacker_finds/">
@@ -377,7 +510,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2013, 2015, 2016 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2013, 2015, 2016, 2017 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -387,7 +520,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2016/11/03 19:57:35 $
+$Date: 2017/09/11 08:07:53 $
 <!-- timestamp end -->
 </p>
 </div>

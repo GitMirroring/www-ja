@@ -11,10 +11,11 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.86</em></ins></span> --&gt;
 &lt;title&gt;GNU Software Evaluation
-- GNU Project - Free Software Foundation (FSF)&lt;/title&gt;
-&lt;!--#include virtual="/server/banner.html" --&gt;
+- GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/help/po/evaluation.translist" --&gt;
+&lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;GNU Software Evaluation&lt;/h2&gt;
 
 &lt;h3 id="submit"&gt;Offering software to GNU&lt;/h3&gt;
@@ -25,47 +26,51 @@ submitting your package, so that we can get the information needed and
 evaluate it as quickly as possible.&lt;/p&gt;
 
 &lt;p&gt;Please take your time filling out the questionnaire.  We've written
-it as preformatted text so you can copy to your system and fill it out
-at your convenience.  When you're done, please email it to &lt;a
-href="mailto:gnueval-input@gnu.org"&gt;&lt;gnueval-input@gnu.org&gt;&lt;/a&gt;
+it as preformatted text so you can copy it to your system and fill it out
+with some care.  When you're done, please email it to &lt;a
+href="mailto:gnueval@gnu.org"&gt;&lt;gnueval@gnu.org&gt;&lt;/a&gt;
 (as plain text).&lt;/p&gt;
 
-&lt;p&gt;If you can't answer all the questions, or if the program does not
-perfectly fulfill every item mentioned, don't worry, that does
-&lt;em&gt;not&lt;/em&gt; mean we will blindly reject it.  It's common for a program
-to be evaluated when it's not quite ready.  If the program is basically
-good, but certain things are missing, we'll just point out what needs to
-be added.  We can also evaluate a program at an early stage of
-development; in that case, we may want to judge your ability to complete
-the program based on other projects you have already done.&lt;/p&gt;
+&lt;p&gt;GNU is not simply a collection of useful programs, but a &lt;a
+href="/gnu/about-gnu.html"&gt;unified operating system that is 100% free
+software&lt;/a&gt;.  Thus, to keep the GNU system technically coherent, we
+make sure that the parts fit well together.  So the evaluators judge
+programs based on how well they fit into the GNU system, both
+technically and philosophically, as well as on their quality, usability,
+and the other characteristics you would expect.  Based on the
+evaluators' report, Richard Stallman (the Chief GNUisance) makes the
+final decision on whether to accept the contribution.&lt;/p&gt;
 
-&lt;p&gt;GNU is not simply a collection of useful programs.  We started the
-GNU Project with a specific overall goal: to create a free software
-operating system, the GNU System.  To keep the GNU system technically
-coherent, we make sure that the parts fit well together.  So the
-evaluators judge programs based on how well they fit into the GNU
-system, both technically and philosophically, as well as on their
-quality, usability, and the other characteristics you would expect.
-Based on the evaluators' report, Richard Stallman (the Chief GNUisance)
-makes the final decision on whether to accept the contribution.&lt;/p&gt;
+&lt;p&gt;One consequence of this is that we generally do not accept new
+packages that substantially overlap with an &lt;a
+href="/manual/manual.html"&gt;existing GNU package&lt;/a&gt;.  As a coherent
+system, it is better for GNU to have a given package to do a given job,
+and people in that area to contribute to and improve that package,
+working together, instead of having many packages that each do different
+parts of a job, each developed on its own.  Similarly, a small program
+often fits better as part of an existing package than being a new
+package of its own.  (GNU does have a number of such overlapping
+packages today, generally for historical reasons.  This does not obviate
+the general principle.)&lt;/p&gt;
 
-&lt;p&gt;Thus, becoming a GNU maintainer is a somewhat formal process, since
-affiliating with the GNU project as a maintainer means you must agree to
-work (within the confines of the maintenance) with the GNU project's
-mission for software freedom.&lt;/p&gt;
+&lt;p&gt;Another consequence is that becoming a GNU maintainer is a somewhat
+formal process, since affiliating with the GNU project as a maintainer
+means you must agree to work&mdash;within the confines of the
+maintenance&mdash;with the GNU project's mission for software
+freedom.&lt;/p&gt;
 
 &lt;p&gt;So, in addition to the questionnaire, please read the GNU policies in
-the &lt;a href="/prep/maintain_toc.html"&gt;Information for Maintainers of GNU
-Software&lt;/a&gt; as well as the &lt;a href="/prep/standards_toc.html"&gt;GNU
+the &lt;a href="/prep/maintain/"&gt;Information for Maintainers of GNU
+Software&lt;/a&gt; as well as the &lt;a href="/prep/standards/"&gt;GNU
 Coding Standards&lt;/a&gt;.  A &lt;a href="#whatmeans"&gt;summary of the major
 policies&lt;/a&gt; given below, but please also look through the full
 documents.&lt;/p&gt;
 
-&lt;p&gt;If you don't wish to fill out the questionnaire and/or meet the
-requirements for official GNU packages, we still encourage you to submit
-it to the &lt;a href="http://directory.fsf.org"&gt;Free Software
-Directory&lt;/a&gt;.  We want the Directory to cover all released free
-software packages.&lt;/p&gt;
+&lt;p&gt;If you have released a free software package but don't wish to fill
+out the questionnaire and/or meet the requirements for official GNU
+packages, we still encourage you to submit it to the &lt;a
+href="http://directory.fsf.org"&gt;Free Software Directory&lt;/a&gt;.  We want
+the Directory to cover all released free software packages.&lt;/p&gt;
 
 &lt;p&gt;Thanks again for your interest in GNU.&lt;/p&gt;
 
@@ -73,8 +78,8 @@ software packages.&lt;/p&gt;
 &lt;h3 id="whatmeans"&gt;What it means for a program to be a GNU package&lt;/h3&gt;
 
 &lt;p&gt;Here's the explanation, from rms, of what it means for a program to
-be a GNU package, which also explains at a general level the
-responsibilities of a GNU maintainer.&lt;/p&gt;
+be a GNU package, which also explains the responsibilities of a GNU
+package maintainer.&lt;/p&gt;
 
 &lt;p&gt;Making a program GNU software means that its developers and the GNU
 project agree that &ldquo;This program is part of the GNU project,
@@ -82,10 +87,19 @@ released under the aegis of GNU&rdquo;&mdash;and say so in the
 program.
 &lt;/p&gt;
 
-&lt;p&gt;This means that you normally put the program on
-&lt;code&gt;ftp.gnu.org&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The GNU Project appoints package maintainers&mdash;initially the
+main developers, or those of them who wish to be appointed&mdash;to
+take responsibility for the package on the behalf of the GNU project.
+We hope it won't happen, but if they step down, we look for other
+maintainers.  The program remains a GNU package unless/until the GNU
+project decides to decommission it.&lt;/p&gt;
 
-&lt;p&gt;This means that the official site for the program should be on
+&lt;p&gt;Being a GNU package means that we normally put the program on
+&lt;code&gt;ftp.gnu.org&lt;/code&gt; (although we can instead refer to your choice
+of ftp site, as long as it allows connections from anyone
+anywhere).&lt;/p&gt;
+
+&lt;p&gt;This means that the official web site for the program should be on
 &lt;code&gt;www.gnu.org&lt;/code&gt;, specifically in
 &lt;code&gt;/software/PROGRAMNAME&lt;/code&gt;.  Whenever you give out the URL for
 the package home page, you would give this address.  It is ok to use
@@ -115,14 +129,15 @@ documentation sources, as long as converting it automatically into
 Texinfo gives good results.&lt;/p&gt;
 
 &lt;p&gt;If a GNU program wants to be extensible, it should use
-&lt;a href="/software/guile/guile.html"&gt;GUILE&lt;/a&gt; as the programming
-language for extensibility&mdash;that is the GNU standard
-extensibility package.  For some programs there's a reason to do
-things differently, but please use GUILE if that is feasible.&lt;/p&gt;
+&lt;a href="/software/guile/guile.html"&gt;Guile&lt;/a&gt; as the programming
+language for extensibility, if possible.  For some programs there's a
+reason to do things differently, but please use Guile if that is
+feasible.&lt;/p&gt;
 
 &lt;p&gt;A GNU program should use the latest version of the license that the
 GNU Project recommends&mdash;not just any free software license.  For
-most packages, this means using the GNU GPL.&lt;/p&gt;
+most packages, this means using the GNU GPL, &ldquo;version 3 or
+later.&rdquo;&lt;/p&gt;
 
 &lt;p&gt;A GNU program should not recommend use of any non-free program, and
 it should not refer the user to any non-free documentation for free
@@ -155,10 +170,34 @@ maintainers to solve a problem that involves using multiple packages
 together.  This probably will happen less than once a year, but please
 make sure we can contact you in case it does happen.&lt;/p&gt;
 
-&lt;p&gt;Finally, if you decide to step down as maintainer at any time, please
-&lt;a href="/prep/maintain/html_node/Stepping-Down.html"&gt;inform
-us&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This short list of &lt;a href="/software/maintainer-tips.html"&gt;tips for
+GNU maintainers&lt;/a&gt; may be a useful overview of some things to do after
+your package becomes part of GNU.&lt;/p&gt;
 
+&lt;p&gt;More details are available in these documents:&lt;/p&gt;
+  &lt;ul&gt;
+  &lt;li&gt;&lt;a href="/prep/maintain/"&gt;Information For Maintainers of GNU
+  Software&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/prep/standards/"&gt;GNU Coding Standards&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+
+&lt;p&gt;For the basic ideas of GNU and free software, please read these
+  essays:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="/gnu/the-gnu-project.html"&gt;The GNU Project&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/philosophy/free-sw.html"&gt;What is Free Software?&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/philosophy/categories.html"&gt;Categories of Free and
+  Nonfree Software&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/philosophy/compromise.html"&gt;Avoiding Ruinous
+  Compromises&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/philosophy/words-to-avoid.html"&gt;Words to Avoid (or
+  Use with Care) Because They Are Loaded or Confusing&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/gnu/linux-and-gnu.html"&gt;Linux and the GNU System&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/gnu/gnu-linux-faq.html"&gt;GNU/Linux FAQ by Richard
+  Stallman&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/philosophy/open-source-misses-the-point.html"&gt;Why
+    Open Source Misses the Point of Free Software&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
 
 &lt;h3 id="questionnaire"&gt;Questionnaire for offering software to GNU&lt;/h3&gt;
 
@@ -198,7 +237,7 @@ us&lt;/a&gt;.&lt;/p&gt;
 
 ** Documentation:
     We require using Texinfo (http://www.gnu.org/software/texinfo/)
-    for documentation, and writing both reference and tutorial
+    for documentation, and recommend writing both reference and tutorial
     information in the same manual.  Please see
     http://www.gnu.org/prep/standards/html_node/GNU-Manuals.html
 
@@ -207,6 +246,15 @@ us&lt;/a&gt;.&lt;/p&gt;
     translatable to other languages using GNU Gettext:
     http://www.gnu.org/software/gettext/
 
+** Accessibility:
+    Please discuss any &lt;a
+    href="/accessibility/accessibility.html"&gt;accessibility issues&lt;/a&gt;
+    with your package, such as use of relevant APIs.
+
+** Security:
+    Please discuss any possible security issues with your package:
+    cryptographic algorithms being used, sensitive data being stored,
+    possible elevation of privileges, etc.
 
 * Licensing:
    Both the software itself *and all dependencies* (third-party
@@ -232,7 +280,7 @@ us&lt;/a&gt;.&lt;/p&gt;
 &lt;/pre&gt;
 
 &lt;p&gt;Again, please email the questionnaire to &lt;a
-href="mailto:gnueval-input@gnu.org"&gt;&lt;gnueval-input@gnu.org&gt;&lt;/a&gt;
+href="mailto:gnueval@gnu.org"&gt;&lt;gnueval@gnu.org&gt;&lt;/a&gt;
 when it is done.&lt;/p&gt;
 
 
@@ -263,7 +311,7 @@ guidelines and Free Software in general.  It helps the GNU
 Project and the Free Software Foundation as well.&lt;/p&gt;
 
 &lt;p&gt;If you are interested in helping with this task for GNU, please email
-&lt;a href="mailto:gnueval-input@gnu.org"&gt;&lt;gnueval-input@gnu.org&gt;&lt;/a&gt;,
+&lt;a href="mailto:gnueval@gnu.org"&gt;&lt;gnueval@gnu.org&gt;&lt;/a&gt;,
 which will reach the coordinators of the group of volunteers that does
 evaluations.&lt;/p&gt;
 --&gt;
@@ -273,72 +321,69 @@ evaluations.&lt;/p&gt;
 &lt;p&gt;There are &lt;a href="/help/help.html"&gt;many other ways&lt;/a&gt; of helping
 GNU, both technical and non-technical.&lt;/p&gt;
 
-&lt;!-- If needed, change the copyright block at the bottom. In general,
-     all pages on the GNU web server should have the section about
-     verbatim copying.  Please do NOT remove this without talking
-     with the webmasters first.
-     Please make sure the copyright date is consistent with the document
-     and that it is like this: "2001, 2002", not this: "2001-2002". --&gt;
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
+&lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
 &lt;a href="mailto:gnu@gnu.org"&gt;&lt;gnu@gnu.org&gt;&lt;/a&gt;.
 There are also &lt;a href="/contact/"&gt;other ways to contact&lt;/a&gt;
-the FSF.&lt;br /&gt;
-Please send broken links and other corrections or suggestions to
-&lt;a href="mailto:gnueval-input@gnu.org"&gt;&lt;gnueval-input@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
+the FSF.  Broken links and other corrections or suggestions can be sent
+to &lt;a href="mailto:gnueval@gnu.org"&gt;&lt;gnueval@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;Please see the &lt;a
+&lt;p&gt;&lt;!-- TRANSLATORS: Ignore the original text in this paragraph,
+        replace it with the translation of these two:
+
+        We work hard and do our best to provide accurate, good quality
+        translations.  However, we are not exempt from imperfection.
+        Please send your comments and general suggestions in this regard
+        to &lt;a href="mailto:web-translators@gnu.org"&gt;
+        &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
+
+        &lt;p&gt;For information on coordinating and submitting translations of
+        our web pages, see &lt;a
+        href="/server/standards/README.translations.html"&gt;Translations
+        README&lt;/a&gt;. --&gt;
+Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
 README&lt;/a&gt; for information on coordinating and submitting translations
 of this article.&lt;/p&gt;
+&lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2011 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. --&gt;
+
+&lt;p&gt;Copyright &copy; 2014, 2015, 2016, <span class="removed"><del><strong>2017</strong></del></span> <span class="inserted"><ins><em>2017, 2018</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative
-Commons Attribution-NoDerivs 3.0 United States License&lt;/a&gt;.
-&lt;/p&gt;
+href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;Updated:
+&lt;!--#include virtual="/server/bottom-notes.html" --&gt;
+
+&lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2012/04/27 05:02:49 $
+$Date: 2018/12/15 14:46:14 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-
-&lt;!-- &lt;div id="translations"&gt; --&gt;
-&lt;!-- &lt;h4&gt;Translations of this page&lt;/h4&gt; --&gt;
-&lt;!--  --&gt;
-&lt;!-- Please keep this list alphabetical by language code. --&gt;
-&lt;!--      Comment what the language is for each type, i.e. de is German. --&gt;
-&lt;!--      Write the language name in its own language (Deutsch) in the text. --&gt;
-&lt;!--      If you add a new language here, please --&gt;
-&lt;!--      advise web-translators@gnu.org and add it to --&gt;
-&lt;!--       - /home/www/html/server/standards/README.translations.html --&gt;
-&lt;!--       - one of the lists under the section "Translations Underway" --&gt;
-&lt;!--       - if there is a translation team, you also have to add an alias --&gt;
-&lt;!--       to mail.gnu.org:/com/mailer/aliases --&gt;
-&lt;!--      Please also check you have the language code right; see: --&gt;
-&lt;!--      http://www.loc.gov/standards/iso639-2/php/code_list.php --&gt;
-&lt;!--      If the 2-letter ISO 639-1 code is not available, --&gt;
-&lt;!--      use the 3-letter ISO 639-2. --&gt;
-&lt;!--      Please use W3C normative character entities. --&gt;
-&lt;!--  --&gt;
-&lt;!--      See also '(web-trans)Capitalization': --&gt;
-&lt;!--      http://gnu.org/software/trans-coord/manual/web-trans/html_node/Capitalization.html --&gt;
-&lt;!--      --&gt;
-&lt;!--  --&gt;
-&lt;!-- &lt;ul class="translations-list"&gt; --&gt;
-&lt;!-- German --&gt;
-&lt;!-- &lt;li&gt;&lt;a href="/help/evaluation.de.html"&gt;Deutsch&lt;/a&gt;&nbsp;[de]&lt;/li&gt; --&gt;
-&lt;!-- English --&gt;
-&lt;!-- &lt;li&gt;&lt;a href="/help/evaluation.html"&gt;English&lt;/a&gt;&nbsp;[en]&lt;/li&gt; --&gt;
-&lt;!-- &lt;/ul&gt; --&gt;
-&lt;!-- &lt;/div&gt; --&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

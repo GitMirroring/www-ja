@@ -1,0 +1,99 @@
+#!/usr/bin/env perl
+# We originally used email addresses in activity-report.txt; turns out
+# it's much better to include real names, since email addresses change and
+# vary.  This one-time script does a simplistic conversion, with hand
+# clean-up needed afterwards.
+
+exit (&main ());
+
+sub main
+{
+  my %names = &read_maintainers ("by-email");
+  my @activity = &read_activity ("activity-report.txt");
+  
+  for my $a (@activity) {
+    my ($email,$pkg,$date) = split (/\|/, $a);
+    print $names{lc ($email)};
+    print "|$email|$pkg|$date";
+  }
+  
+  return 0;
+}
+
+
+
+# just do very basic parsing for this one-time job.
+# return hash where keys are email addresses and values are names.
+# we record all emails we can find.
+# 
+sub read_maintainers
+{
+  my %ret;
+  
+  $MAINTAINERS_FILE = "m.link";
+  open (MAINTAINERS_FILE) || die "open($MAINTAINERS_FILE) failed: $!";
+
+  # ignore first part of maintainers, through the first form feed.
+  while (<MAINTAINERS_FILE>) {
+    chomp;
+    last if /^\f$/;
+  }
+  
+  # read the real information.
+  my (@email_list, $name);
+  while (<MAINTAINERS_FILE>) {
+    chomp;
+    next if /^#/;  # ignore comments
+    
+    # at a blank line, save the maintainer info we've accumulated, if any.
+    if (/^\s*$/) {
+      for my $e (@email_list) {
+        if (exists $ret{$e}) {
+          warn "already saw email $e for $ret{$e}, now have $name";
+        } else {
+          $ret{$e} = $name;
+        }
+      }
+      
+      @email_list = ();
+      $name = undef;
+
+      last if /^\f$/;  # form feed marks end of info.
+      next;
+    }
+
+    # key is everything before the first colon.
+    # value is everything after the first colon and whitespace.
+    my ($key,$val) = split (/:\s*/, $_, 2);
+    
+    # just want name and email addresses.
+    if ($key eq "name") {
+      $name = $val;
+    } elsif ($key =~ /email/) {
+      push (@email_list, lc ($val));
+    }
+  }
+  
+  # skip the rest.
+  close (MAINTAINERS_FILE) || warn "close($MAINTAINERS_FILE) failed: $!";
+  
+  return %ret;
+}
+
+
+
+sub read_activity
+{
+  my ($file) = @_;
+  my (@ret);
+  
+  local *FILE;
+  $FILE = $file;
+  open (FILE) || die "open($FILE) failed: $!";
+  while (<FILE>) {
+    push (@ret, $_);
+  }
+  close (FILE) || warn "close($FILE) failed: $!";
+
+  return @ret;
+}

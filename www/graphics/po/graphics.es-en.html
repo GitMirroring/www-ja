@@ -1,192 +1,1016 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.79 -->
+<!-- Parent-Version: 1.86 -->
+   <!--#if expr="$QUERY_STRING = /theme=([^&#]+)/"
+--><!--#set var="THEME" value="$1"
+--><!--#endif
+--><!--#if expr="$QUERY_STRING = /type=([^&#]+)/"
+--><!--#set var="TYPE" value="$1"
+--><!--#endif -->
 <title>The GNU Art Gallery
 - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+form#select div {
+    display: inline-block;
+    margin: .5em;
+}
+a:hover img {
+    opacity: 0.7;
+    filter: alpha(opacity=70); /* For IE8 and earlier */
+}
+.button a {
+    display: inline-block;
+}
+table {
+    display: block;
+    max-width: 100%;
+    margin: auto;
+    overflow: auto;
+}
+tr {
+    display: inline-block;
+    width: 18.5em;
+}
+table td {
+    padding: 0 .5em;
+    border: none;
+}
+@media (min-width: 22em) {
+    table {
+        width: 20.5em;
+    }
+    tr {
+        width: 19em;
+        margin: .5em;
+    }
+}
+@media (min-width: 44em) {
+    table {
+        width: 41em;
+    }
+}
+@media (min-width: 65.5em) {
+    table {
+        width: 61.5em;
+    }
+}
+--></style>
 <!--#include virtual="/graphics/po/graphics.translist" -->
 <!--#include virtual="/server/banner.html" -->
 <h2>The GNU Art Gallery</h2>
 
-<p>Beside the art on these GNU Web pages, we at the GNU Project
-have the art:</p>
+<p>Besides the GNU website, you will find some of these designs on the
+covers of <a href="/doc/doc.html">GNU Manuals</a>, on <a
+href="https://shop.fsf.org/collection/gnu-gear#Tshirts">GNU T-shirts</a>,
+and on the covers of the <a href="/bulletins/bulletins.html">GNU's
+Bulletins</a>.</p>
 
-<ul>
-<li>on the covers of <a href="/doc/doc.html">GNU Manuals</a></li>
-<li>on <a href="https://shop.fsf.org/collection/gnu-gear#Tshirts">GNU T-shirts</a></li>
-<li>on the covers of the <a href="/bulletins/bulletins.html">GNU's
-    Bulletins</a></li>
-</ul>
-
-<p>We are looking for new graphic designs for t-shirts and other GNU and
+<p>We are looking for new graphic designs for T-shirts and other GNU and
 FSF items to offer in our shop. If you are interested in contributing
 some good-quality art to help raise free software awareness, please
 contact <a href="mailto:graphics@gnu.org">&lt;graphics@gnu.org&gt;</a>.
-Please dont send us files over 2 Megabytes, instead upload the file and
+Please don't send us files over 2 Megabytes, instead upload the file and
 send us a link. Here are some <a
-href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_suggestions">
+href="https://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_suggestions">
 ideas on how we can use artwork</a>.</p>
 
-<h3>What's new?</h3>
+<p>Please note the <a href="/server/fsf-html-style-sheet.html#UseofGraphics">
+graphic style guidelines</a> used in designing and illustrating this site.</p>
 
-<ul>
-  <li>January 2017: <a href="/graphics/free-software-dealers.html">
-                    Free-Software Dealers</a> by Péhä.</li>
-    <li>September 2016: <a href="/graphics/free-your-soul.html">
-        Free Your Soul Wallpaper</a> by Sayem Chaklader.</li>
-  <li>August 2016: <a href="/graphics/dog.html">
-                    Dog Cartoon</a> by Richard Stallman and Antonomakia.</li>
-  <li>March 2016: <a href="/graphics/this-is-freedom-wallpaper.html">
-                    This is Freedom Wallpaper</a> by Vadim Gush.</li>
-  <li>January 2016: <a href="/graphics/gnu-and-tux-icon.html">
-                    Gnu and Tux Icon</a> by Sventsitskaya Nadezda.</li>
-  <li>January 2016: <a href="/graphics/gnu-born-free-run-free.html">
-                    GNU Born Free Run Free</a> by Alicia Lapekas.</li>
-  <li>January 2016: <a href="/graphics/stallman-as-saint-ignucius.html">
-                    Stallman as Saint Ignucius</a> by Alicia Lapekas.</li>
-</ul>
+<div class="c">
+<p>*** Many thanks to all the artists! ***</p>
 
-<h3>GNU Art on this Site</h3>
+<form id="select" action="#whats-new">
+<div><strong>Select by theme:</strong><br />
+<select name="theme" id="theme" title="Theme">
+<option value="">all</option>
+<!--#if expr="$THEME = gnuhead"
+--><option value="gnuhead" selected="selected">Gnu head</option><!--#else
+--><option value="gnuhead">Gnu head</option><!--#endif -->
+<!--#if expr="$THEME = gnu"
+--><option value="gnu" selected="selected">Gnu character</option><!--#else
+--><option value="gnu">Gnu character</option><!--#endif -->
+<!--#if expr="$THEME = tux"
+--><option value="tux" selected="selected">Tux / Freedo</option><!--#else
+--><option value="tux">Tux / Freedo</option><!--#endif -->
+<!--#if expr="$THEME = rms"
+--><option value="rms" selected="selected">RMS</option><!--#else
+--><option value="rms">RMS</option><!--#endif -->
+<!--#if expr="$THEME = emacs"
+--><option value="emacs" selected="selected">Emacs</option><!--#else
+--><option value="emacs">Emacs</option><!--#endif -->
+<!--#if expr="$THEME = fs"
+--><option value="fs" selected="selected">Other free software / FSF</option><!--#else
+--><option value="fs">Other free software / FSF</option><!--#endif -->
+<!--#if expr="$THEME = license"
+--><option value="license" selected="selected">license</option><!--#else
+--><option value="license">license</option><!--#endif -->
+<!--#if expr="$THEME = drm"
+--><option value="drm" selected="selected">DRM</option><!--#else
+--><option value="drm">DRM</option><!--#endif -->
+<!--#if expr="$THEME = surveillance"
+--><option value="surveillance" selected="selected">surveillance</option><!--#else
+--><option value="surveillance">surveillance</option><!--#endif --></select>
+</div>
 
-<p>Please note the <a href=
-"/server/fsf-html-style-sheet.html#UseofGraphics">graphic style
-guidelines</a> used in designing and illustrating this site.</p>
+<div><strong>Select by type:</strong><br />
+<select name="type" id="type" title="Type">
+<option value="">all</option>
+<!--#if expr="$TYPE = ascii"
+--><option value="ascii" selected="selected">ASCII / TTY art</option><!--#else
+--><option value="ascii">ASCII / TTY art</option><!--#endif -->
+<!--#if expr="$TYPE = banner"
+--><option value="banner" selected="selected">banner / badge / t-shirt</option><!--#else
+--><option value="banner">banner / badge / t-shirt</option><!--#endif -->
+<!--#if expr="$TYPE = button"
+--><option value="button" selected="selected">button / stamp / sticker</option><!--#else
+--><option value="button">button / stamp / sticker</option><!--#endif -->
+<!--#if expr="$TYPE = icon"
+--><option value="icon" selected="selected">icon / avatar</option><!--#else
+--><option value="icon">icon / avatar</option><!--#endif -->
+<!--#if expr="$TYPE = cartoon"
+--><option value="cartoon" selected="selected">cartoon</option><!--#else
+--><option value="cartoon">cartoon</option><!--#endif -->
+<!--#if expr="$TYPE = plastic"
+--><option value="plastic" selected="selected">plastic art</option><!--#else
+--><option value="plastic">plastic art</option><!--#endif -->
+<!--#if expr="$TYPE = logo"
+--><option value="logo" selected="selected">logo</option><!--#else
+--><option value="logo">logo</option><!--#endif -->
+<!--#if expr="$TYPE = poster"
+--><option value="poster" selected="selected">poster</option><!--#else
+--><option value="poster">poster</option><!--#endif -->
+<!--#if expr="$TYPE = svg"
+--><option value="svg" selected="selected">SVG format</option><!--#else
+--><option value="svg">SVG format</option><!--#endif -->
+<!--#if expr="$TYPE = wallpaper"
+--><option value="wallpaper" selected="selected">wallpaper</option><!--#else
+--><option value="wallpaper">wallpaper</option><!--#endif --></select>
+</div>
 
-<ul>
-<li><a href="/graphics/3dbabygnutux.html">A 3D baby GNU and baby Tux</a></li>
-<li><a href="/graphics/3dgnuhead.html">Dale Mellor's 3D GNU head</a></li>
-<li><a href="/graphics/agnubody.html">A GNU Body</a></li>
-<li><a href="/graphics/agnuhead.html">A GNU head</a></li>
-<li><a href="/graphics/agnuheadterm.html">A GNU head for terminals</a></li>
-<li><a href="/graphics/ahurdlogo.html">Hurd Logos</a></li>
-<li><a href="/graphics/alternative-ascii.html">Another ASCII Gnu</a></li>
-<li><a href="/graphics/anfsflogo.html">An FSF Logo</a></li>
-<li><a href="/graphics/anlpflogo.html">An LPF Logo</a></li>
-<li><a href="/graphics/anothertypinggnu.html">Another typing
-    GNU hacker</a></li>
-<li><a href="/graphics/atypinggnu.html">A typing GNU hacker</a></li>
-<li><a href="/graphics/avatars.html">Avatars</a></li>
-<li><a href="/graphics/babygnu.html">Baby GNU</a></li>
-<li><a href="/graphics/bokma-gnu.html">John Bokma's GNU and Emacs logos</a></li>
-<li><a href="/graphics/bold-initiative-GNU-head.html">Winking GNU</a> by Bravo Edison.</li>
-<li><a href="/graphics/bvbn.html">Useful GNU art by Vladimir Tsarkov</a></li>
-<li><a href="/graphics/bwcartoon.html">The Dynamic Duo: The GNU and
-    the Penguin in flight</a></li>
-<li><a href="/graphics/copyleft-sticker.html">Don Hopkins's
-&quot;Copyleft (L)&quot; sticker</a></li>
-<li><a href="/graphics/digital-restrictions-management.html">Digital Restrictions Management</a></li>
-<li><a href="/graphics/distros-dragora.html">Dragora</a></li>
-<li><a href="/graphics/dog.html">Dog Cartoon</a> by Richard Stallman and Antonomakia</li>
-<li><a href="/graphics/emacs-ref.html">GNU Emacs Reference
-Wallpaper from Loic Duros</a></li>
-<li><a href="/graphics/freedom.html">What Freedom Means</a></li>
-<li><a href="/graphics/free-software-dealers.html">Free-Software Dealers</a> by Péhä</li>
-<li><a href="/graphics/french-motto.html">French motto button by Lutz Bürger</a></li>
-<li><a href="/graphics/fromagnulinux.html">Fromagnulinux</a></li>
-<li><a href="/graphics/fsf-logo.html">Free Software Foundation Logo</a></li>
-<li><a href="/graphics/FSFS-logo.html">The book cover logo for Free Software, Free Society</a></li>
-<li><a href="/graphics/gleesons.html">Gleeson's GNU art</a></li>
-<li><a href="/graphics/gnewsense.html">gNewSense</a></li>
-<li><a href="/graphics/gnu-30.html">GNU 30th birthday</a></li>
-<li><a href="/graphics/gnu-alternative.html">Alternative GNU Head</a></li>
-<li><a href="/graphics/gnu-ascii-liberty.html">An ASCII GNU is
-Liberty</a></li>
-<li><a href="/graphics/gnu-ascii.html">An ASCII Gnu</a></li>
-<li><a href="/graphics/gnu-ascii2.html">Another ASCII Gnu
-    (for email signatures)</a></li>
-<li><a href="/graphics/gnu-born-free-run-free.html">GNU Born Free Run Free</a>
-    by Alicia Lapekas.</li>
-<li><a href="/graphics/gnu-head-luk.html">Luk's GNU head</a></li>
-<li><a href="/graphics/gnu-head-shadow.html">A GNU head shadowed</a></li>
-<li><a href="/graphics/gnu-inside.html">GNU Inside</a></li>
-<li><a href="/graphics/gnu-jacket.html">A Gnu wearing a jacket</a></li>
-<li><a href="/graphics/gnu-slash-linux.html">GNU/Linux</a></li>
-<li><a href="/graphics/gnubanner.html">GNU Banner</a></li>
-<li><a href="/graphics/gnuhornedlogo.html">A GNU logo with horns</a></li>
-<li><a href="/graphics/gnulove.html">A Penguin Hugging A GNU</a></li>
-<li><a href="/graphics/gnuolantern.html">GNU o Lantern</a></li>
-<li><a href="/graphics/gnupascal.html">GNU and Blaise Pascal</a></li>
-<li><a href="/graphics/gnupumpkin.html">GNU Pumpkin</a></li>
-<li><a href="/graphics/gnusvgart.html">GNU Art in svg format</a></li>
-<li><a href="/graphics/groff-head.html">Groff Head</a></li>
-<li><a href="/graphics/heckert_gnu.html">Bold alternative GNU Head</a></li>
-<li><a href="/graphics/historic-gnu-press.html">Historic GNU press items</a></li>
-<li><a href="/graphics/hitflip-gnu.html">Hitflip's GNU coin and herd</a></li>
-<li><a href="/graphics/httptunnel-logo.html">httptunnel Logo</a></li>
-<li><a href="/graphics/hurd_mf.html">Hurd Logos in Metafont</a></li>
-<li><a href="/graphics/jesus-cartoon.html">A cartoon featuring Jesus and...</a></li>
-<li><a href="/graphics/kafa.html">Abstract GNU Art</a></li>
-<li><a href="/graphics/license-logos.html">GNU License Logos</a></li>
-<li><a href="/graphics/listen.html">Listening Gnu by the Nevrax
-    Design Team</a></li>
-<li><a href="/graphics/lovchik-gnu.html">Lisa J. Lovchik GNU art</a></li>
-<li><a href="/graphics/meditate.html">Levitating, Meditating,
-    Flute-playing Gnu by the Nevrax Design Team</a></li>
-<li><a href="/graphics/gnu-and-tux-icon.html">Gnu and Tux Icon</a>
-by Sventsitskaya Nadezda.</li>
-<li><a href="/graphics/nandakumar-gnu.html">GNU Gives Freedom</a></li>
-<li><a href="/graphics/navaneeth-gnu.html">Give Me Freedom</a></li>
-<li><a href="/graphics/package-logos.html">Logos of GNU packages</a></li>
-<li><a href="/graphics/philosophicalgnu.html">A Philosophical GNU</a></li>
-<li><a href="/graphics/philosoputer.html">Philosoputer</a></li>
-<li><a href="/graphics/reiss-gnuhead.html">Color Gnu Head</a></li>
-<li><a href="/graphics/runfreegnu.html">Run free run GNU banner</a></li>
-<li><a href="/graphics/santa-gnu.html">Santa Claus GNU</a> by Luciano Lourenço</li>
-<li><a href="/graphics/scowcroft.html">GNU Characters</a>
-    by Carol Anne Scowcroft</li>
-<li><a href="/graphics/skwetu-gnu-logo.html">a Shishalh Gnu Logo</a> design by Skwetu</li>
-<li><a href="/graphics/slickgnu.html">A Slick GNU logo</a></li>
-<li><a href="/graphics/social.html">The GNU social logo</a></li>
-<li><a href="/graphics/spiritoffreedom.html">The Spirit of Freedom</a></li>
-<li><a href="/graphics/stallman-as-saint-ignucius.html">Stallman as Saint Ignucius</a>
-    by Alicia Lapekas.</li>
-<li><a href="/graphics/stark-gnuherd.html">Jochen St&auml;rk's Herd Banners</a></li>
-<li><a href="/graphics/supergnu-ascii.html">An ASCII Super Gnu</a></li>
-<li><a href="/graphics/this-is-freedom-wallpaper.html">This is Freedom Wallpaper</a></li>
-<li><a href="/graphics/trisquel.html">Trisquel</a></li>
-<li><a href="/graphics/usegnu.html">Use 'GNU</a></li>
-<li><a href="/graphics/wallpapers.html">Wallpapers</a></li>
-<li><a href="/graphics/whatsgnu.html">What's GNU</a></li>
-<li><a href="/graphics/winkler-gnu.html">Kyle Winkler's alternative GNU logos</a></li>
-<li><a href="/graphics/adrienne/">Adrienne Thompson's GNU art</a></li>
-<li><a href="/graphics/bahlon/">Georg Bahlon's 3D GNU head</a></li>
-<li><a href="/graphics/behroze/">Behroze Nejaati's GNU art</a></li>
-<li><a href="/graphics/fsfsociety/fsfsociety.html">Graphics from <i>Free
-    Software, Free Society</i></a></li>
-<li><a href="/graphics/gnu-post/">Tomasz W. Koz&#322;owski's GNU Post images</a></li>
-<li><a href="/graphics/gnu-and-freedo/gnu-and-freedo.html">
-    GNU+Freedo</a> SVG characters by Jos&eacute; Miguel Silva
-    Lara and M&aacute;rcio Alexandre Silva Delgado.</li>
-<li><a href="/graphics/umsa/umsa.html">designs for the
-      UMSA course &ldquo;Núcleo GNU/Linux&rdquo;</a> by Ruth García.</li>
-<li><a href="/graphics/free-your-soul.html">
-    Free Your Soul Wallpaper</a> by Sayem Chaklader.</li>
-</ul>
+<div><br /><input type="submit" value="Submit" /></div>
+</form>
+</div>
 
-<h3>GNU Art on other sites</h3>
+<h3 id="whats-new">What's new?</h3>
 
-<p>Thanks to Edward Alfert for drawing the favicon and buttons at: <a
-href="http://web.archive.org/web/20110513011151/http://graphics.rootmode.com/">
-http://graphics.rootmode.com/ (archived)</a></p>
+<table>
+<tr style="display:none"><td></td></tr><!-- Dummy entry for xhtml validation.
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/barr-gnu.html">
+    <img src="/graphics/icons/barr-gnu.80.png"
+         alt="&nbsp;[GNU logo]&nbsp;" /></a></td>
+    <td>September 2018: GNU logo<br />
+    <small>by Paul Barr</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/gg3po.html">
+    <img src="/graphics/icons/gg3po-newGnu.80.png"
+         alt="&nbsp;[New GNU]&nbsp;" /></a></td>
+    <td>August 2018: New GNU<br />
+    <small>by gg3po</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|logo|)$/" -->
+<tr><td><a href="/graphics/arantxa.html">
+    <img src="/graphics/icons/arantxa-glitch.80.png"
+         alt="&nbsp;[Glitch]&nbsp;" /></a></td>
+    <td>July 2018: Sunny GNU designs<br />
+    <small>by Arantxa Serantes</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|rms|)$/
+               && $TYPE  = /^(cartoon|)$/" -->
+<tr><td><a href="https://librefan.eu.org/node/787">
+    <img src="/graphics/icons/pepper-and-carrot-24.80.png"
+         alt="&nbsp;[Pepper &amp; Carrot]&nbsp;" /></a></td>
+    <td>May 2018: <em>Pepper &amp; Carrot</em> episode 24 &ndash; a free
+    software cartoon<br />
+    <small>by Librefan</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/freedom-reflection.html">
+    <img src="/graphics/icons/freedom-reflection.80.png"
+         alt="&nbsp;[Reflecting on GNU and freedom]&nbsp;" /></a></td>
+    <td>May 2018: Freedom Reflection<br />
+    <small>by Crista Moreno</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|emacs|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="https://goblinrefuge.com/mediagoblin/u/emacsomancer/m/my-god-it-s-full-of-car-s-png">
+    <img src="/graphics/icons/lisp-meditate.80.png"
+         alt="&nbsp;[Meditating GNU with Lisp on background]&nbsp;" /></a></td>
+    <td>January 2018: My God, it's full of &lsquo;car&rsquo;s!<br />
+    <small>by Benjamin Slade</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(poster|svg|wallpaper|)$/" -->
+<tr><td><a href="/graphics/flying-gnu.html">
+    <img src="/graphics/icons/flying-gnu.80.png"
+         alt="&nbsp;[Flying GNU Design]&nbsp;" /></a></td>
+    <td>October 2017: Flying Gnu<br />
+    <small>by Ernesto Bazzano</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(banner|)$/" -->
+<tr><td><a href="/graphics/r4sh-gnu-vaporwave.html">
+    <img src="/graphics/icons/r4sh-gnu-vaporwave.80.png"
+         alt="&nbsp;[GNU Vaporwave Design]&nbsp;" /></a></td>
+    <td>September 2017: GNU Vaporwave Design<br />
+    <small>by R4sH</small></td></tr><!--#endif
+-->
+</table>
 
-<p>Thanks to Anja Gerwinski for her images at: <a href=
-"http://www.gerwinski.de/~anja/gnuart/">http://www.gerwinski.de/~anja/gnuart/</a>.</p>
+<h3 id="this-site">GNU Art on this site</h3>
 
-<p>Thanks to Arnuld Uttre for his images at: <a href=
-"http://lispmachine.wordpress.com/category/art/">http://lispmachine.wordpress.com/category/art/</a>.</p>
+<p class="button"><a href="#collections">Next section</a></p>
 
-<p>Thanks to Raul Silva for his images at: <a href=
-"http://gnuart.onshore.com">http://gnuart.onshore.com</a></p>
+<table>
+<tr style="display:none"><td></td></tr><!-- Dummy entry for xhtml validation.
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/3dbabygnutux.html">
+    <img src="/graphics/icons/BabyGnuTux.80.png"
+         alt="&nbsp;[3D baby GNU and baby Tux]&nbsp;" /></a></td>
+    <td>3D Baby Gnu &amp; Baby Tux<br />
+    <small>by Nicolas Rougier</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/3dgnuhead.html">
+    <img src="/graphics/icons/3dgnuhead.80.png"
+         alt="&nbsp;[Portrait of GNU]&nbsp;" /></a></td>
+    <td>Portrait of GNU<br />
+    <small>by Dale Mellor</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/agnubody.html">
+    <img src="/graphics/icons/agnubody.80.png"
+         alt="&nbsp;[A Gnu Body]&nbsp;" /></a></td>
+    <td>A Gnu Body<br />
+    <small>by Graham Wilson</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(svg|ascii|logo|)$/" -->
+<tr><td><a href="/graphics/agnuhead.html">
+    <img src="/graphics/icons/gnu-head.80.png"
+         alt="&nbsp;[Image of the head of a GNU]&nbsp;" /></a></td>
+    <td>A GNU Head<br />
+    <small>by Etienne Suvasa,<br />
+    and derived images</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(ascii|logo|)$/" -->
+<tr><td><a href="/graphics/agnuheadterm.html">
+    <img src="/graphics/icons/agnuheadterm.80.png"
+         alt="&nbsp;[GNU Head for terminal]&nbsp;" /></a></td>
+    <td>A GNU Head in terminals<br />
+    <small>by Mattias Andrée</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/ahurdlogo.html">
+    <img src="/graphics/icons/hurd-logo.80.png"
+         alt="&nbsp;[Spherical Hurd Logo]&nbsp;" /></a></td>
+    <td>Spherical Hurd Logo<br />
+    <small>by Teddy Hogeborn</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/anfsflogo.html">
+    <img src="/graphics/icons/fsf-bk.80.png"
+         alt="&nbsp;[FSF Logo on black]&nbsp;" /></a></td>
+    <td>FSF logos<br />
+    <small>by Shawn Ewald</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/anlpflogo.html">
+    <img src="/graphics/icons/liberty.80.png"
+         alt="&nbsp;[Statue of Liberty protecting software freedoms]&nbsp;" /></a></td>
+    <td>An LPF logo<br />
+    <small>by Etienne Suvasa</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(svg|banner|logo|)$/" -->
+<tr><td><a href="/graphics/atypinggnu.html">
+    <img src="/graphics/icons/gnu-type.80.png"
+         alt="&nbsp;[Typing GNU hacker]&nbsp;" /></a></td>
+    <td>A typing GNU hacker<br />
+    <small>by Jamal Hannah</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/anothertypinggnu.html">
+    <img src="/graphics/icons/another-gnu-type.80.png"
+         alt="&nbsp;[Another typing GNU hacker]&nbsp;" /></a></td>
+    <td>Another typing GNU hacker<br />
+    <small>by Peter McLachlan</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|logo|)$/" -->
+<tr><td><a href="/graphics/arantxa.html">
+    <img src="/graphics/icons/arantxa-glitch.80.png"
+         alt="&nbsp;[Glitch]&nbsp;" /></a></td>
+    <td>Sunny GNU designs<br />
+    <small>by Arantxa Serantes</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/babygnu.html">
+    <img src="/graphics/icons/baby-gnu.80.png"
+         alt="&nbsp;[Baby GNU sucking its thumb]&nbsp;" /></a></td>
+    <td>Baby GNU<br />
+    <small>by Etienne Suvasa</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/barr-gnu.html">
+    <img src="/graphics/icons/barr-gnu.80.png"
+         alt="&nbsp;[GNU logo]&nbsp;" /></a></td>
+    <td>GNU Logo<br />
+    <small>by Paul Barr</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|emacs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/bokma-gnu.html">
+    <img src="/graphics/icons/bokma-gnu.80.png"
+         alt="&nbsp;[GNU logo]&nbsp;" /></a></td>
+    <td>GNU and Emacs Logos<br />
+    <small>by John Bokma</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(svg|)$/" -->
+<tr><td><a href="/graphics/bold-initiative-GNU-head.html">
+    <img src="/graphics/icons/bold-initiative-GNU-head.80.png"
+         alt="&nbsp;[Winking GNU Head]&nbsp;" /></a></td>
+    <td>Winking GNU<br />
+    <small>by Bravo Edison</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|gnu|tux|)$/
+               && $TYPE  = /^(banner|button|icon|logo|)$/" -->
+<tr><td><a href="/graphics/BVBN.html">
+    <img src="/graphics/icons/bvbn-logo-small.80.png"
+         alt="&nbsp;[GNU Head logo]&nbsp;" /></a></td>
+    <td>GNU/Linux buttons<br />
+    <small>by Vladimir Tsarkov</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/bwcartoon.html">
+    <img src="/graphics/icons/gnu-and-penguin-color.80.png"
+         alt="&nbsp;[The Gnu and the Penguin in flight]&nbsp;" /></a></td>
+    <td>The Dynamic Duo: The Gnu and the Penguin in flight<br />
+    <small>by an anonymous artist</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(license|)$/
+               && $TYPE  = /^(button|)$/" -->
+<tr><td><a href="/graphics/copyleft-sticker.html">
+    <img src="/graphics/icons/copyleft-sticker.80.png"
+         alt="&nbsp;[&quot;Copyleft (L)&quot; sticker]&nbsp;" /></a></td>
+    <td>&ldquo;Copyleft (L)&rdquo; sticker<br />
+    <small>by Don Hopkins</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(drm|)$/
+               && $TYPE  = /^(banner|svg|)$/" -->
+<tr><td><a href="/graphics/digital-restrictions-management.html">
+    <img src="/graphics/icons/ichain.80.png"
+         alt="&nbsp;[The chains of Digital Restrictions
+           Management]&nbsp;" /></a></td>
+    <td>GNU Art &mdash; Digital Restrictions Management<br />
+    <small>by Chris Hayes</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/distros-dragora.html">
+    <img src="/graphics/icons/distros-dragora.80.png"
+         alt="&nbsp;[Dragora Logo]&nbsp;" /></a></td>
+    <td>Dragora Logo<br /></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/dittberner-gnu.html">
+    <img src="/graphics/icons/dittberner_gnu.80.png"
+         alt="&nbsp;[Running gnu]&nbsp;" /></a></td>
+    <td>Running Gnu<br />
+    <small>by Dorothea and Jan Dittberner</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(surveillance|)$/
+               && $TYPE  = /^(cartoon|)$/" -->
+<tr><td><a href="/graphics/dog.html">
+    <img src="/graphics/icons/dog.80.png"
+         alt="&nbsp;[Dog, wondering at pop-up ads]&nbsp;" /></a></td>
+    <td>Dog Cartoon<br />
+    <small>by Richard Stallman and Antonomakia</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(emacs|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/emacs-ref.html">
+    <img src="/graphics/icons/emacs-ref.80.png"
+         alt="&nbsp;[Reference card with GNU face]&nbsp;" /></a></td>
+    <td>GNU Emacs Reference Card<br />
+    <small>by Loic Duros</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(poster|svg|wallpaper|)$/" -->
+<tr><td><a href="/graphics/flying-gnu.html">
+    <img src="/graphics/icons/flying-gnu.80.png"
+         alt="&nbsp;[Flying GNU design]&nbsp;" /></a></td>
+    <td>Flying Gnu<br />
+    <small>by Ernesto Bazzano</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(rms|fs|)$/
+               && $TYPE  = /^(cartoon|)$/" -->
+<tr><td><a href="/graphics/freedom.html">
+    <img src="/graphics/icons/stallman.80.png"
+         alt="&nbsp;[Levitating RMS speaking about freedom]&nbsp;" /></a></td>
+    <td>What Freedom Means<br />
+    <small>by Michael Pagnotti</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/freedom-reflection.html">
+    <img src="/graphics/icons/freedom-reflection.80.png"
+         alt="&nbsp;[Reflecting on GNU and freedom]&nbsp;" /></a></td>
+    <td>Freedom Reflection<br />
+    <small>by Crista Moreno</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/free-software-dealers.html">
+    <img src="/graphics/icons/free-software-dealers.80.png"
+         alt="&nbsp;[Gnu and Tux as messengers of free software in the
+           desolate land of proprietary software]&nbsp;" /></a></td>
+    <td>Free-Software Dealers<br />
+    <small>by P&eacute;h&auml;</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/free-your-soul.html">
+    <img src="/graphics/icons/free-your-soul-wallpaper.80.png"
+         alt="&nbsp;[Free Your Soul wallpaper]&nbsp;" /></a></td>
+    <td>Free Your Soul wallpaper<br />
+    <small>by Sayem Chaklader</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|tux|)$/
+               && $TYPE  = /^(button|svg|)$/" -->
+<tr><td><a href="/graphics/french-motto.html">
+    <img src="/graphics/icons/LEF.fr.80.png"
+         alt="&nbsp;[liberty, equality, brotherhood button]&nbsp;" /></a></td>
+    <td>French Motto button<br />
+    <small>by Lutz B&uuml;rger</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(button|)$/" -->
+<tr><td><a href="/graphics/fromagnulinux.html">
+    <img src="/graphics/icons/fromagnulinux.80.png"
+         alt="&nbsp;[Fromagnulinux]&nbsp;" /></a></td>
+    <td>Fromagnulinux<br />
+    <small>by Denis Trimaille</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/fsf-logo.html">
+    <img src="/graphics/icons/fsf-logo-notext.80.png"
+         alt="&nbsp;[The official FSF logo]&nbsp;" /></a></td>
+    <td>Free Software Foundation Logo<br />
+    <small>by Li Jiang</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/FSFS-logo.html">
+    <img src="/graphics/icons/FSFS-title2.80.png"
+         alt="&nbsp;[The book cover logo for 'Free Software, Free Society']&nbsp;" /></a></td>
+    <td>Book cover logo for Free Software, Free Society<br />
+    <small>by Jonathan Richard</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/gg3po.html">
+    <img src="/graphics/icons/gg3po-newGnu.80.png"
+         alt="&nbsp;[New GNU]&nbsp;" /></a></td>
+    <td>New GNU<br />
+    <small>by gg3po</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|)$/" -->
+<tr><td><a href="/graphics/gleesons.html">
+    <img src="/graphics/icons/gleeson_head.80.png"
+         alt="&nbsp;[Colorful rounded image of the head of a GNU]&nbsp;" /></a></td>
+    <td>GNU Art<br />
+    <small>by Brendon Gleeson</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/gNewSense.html">
+    <img src="/graphics/icons/gnewsense.80.png"
+         alt="&nbsp;[gNewSense Logo]&nbsp;" /></a></td>
+    <td>gNewSense Logo<br />
+    <small>by Li Jiang</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-30.html">
+    <img src="/graphics/icons/gnu-30-badge.80.png"
+         alt="&nbsp;[GNU 30th - Celebrating 30 years]&nbsp;" /></a></td>
+    <td>GNU 30th birthday</td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/gnu-alternative.html">
+    <img src="/graphics/icons/gnu-alternative.80.png"
+         alt="&nbsp;[Stylized gnu mask]&nbsp;" /></a></td>
+    <td>GNU Alternative<br />
+    <small>by an anonymous artist</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(ascii|)$/" -->
+<tr><td><a href="/graphics/gnu-ascii.html">
+    <img src="/graphics/icons/gnu-ascii.80.png"
+         alt="&nbsp;[ASCII Gnu head]&nbsp;" /></a></td>
+    <td>ASCII GNU<br />
+    <small>by Przemys&#322;aw Borys</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(ascii|button|icon|)$/" -->
+<tr><td><a href="/graphics/gnu-ascii2.html">
+    <img src="/graphics/icons/gnu-ascii2.80.png"
+         alt="&nbsp;[Small ASCII Gnu head]&nbsp;" /></a></td>
+    <td>Another ASCII GNU (for email signatures)<br />
+    <small>by Martin Dickopp</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(ascii|)$/" -->
+<tr><td><a href="/graphics/gnu-ascii-liberty.html">
+    <img src="/graphics/icons/gnu-ascii-liberty.80.png"
+         alt="&nbsp;[ASCII Gnu is liberty]&nbsp;" /></a></td>
+    <td>ASCII &ldquo;GNU is Liberty&rdquo;<br />
+    <small>by Carlos Contreras A.</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(badge|wallpaper|)$/" -->
+<tr><td><a href="/graphics/gnu-born-free-run-free.html">
+    <img src="/graphics/icons/gnu-born-free-run-free.80.png"
+         alt="&nbsp;[GNU Born Free Runs Free]&nbsp;" /></a></td>
+    <td>GNU Born Free Runs Free<br />
+    <small>by Alicia Lapekas</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(svg|)$/" -->
+<tr><td><a href="/graphics/gnu-head-luk.html">
+    <img src="/graphics/icons/gnu-head-luk.80.png"
+         alt="&nbsp;[Luk's GNU head]&nbsp;" /></a></td>
+    <td>Stylized GNU Head<br />
+    <small>by Luk</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(svg|)$/" -->
+<tr><td><a href="/graphics/gnu-head-shadow.html">
+    <img src="/graphics/icons/gnu_headshadow.80.png"
+         alt="&nbsp;[GNU banner saying: run free run gnu]&nbsp;" /></a></td>
+    <td>GNU Head shadowed<br />
+    <small>by Vladimir Z&uacute;&ntilde;iga</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|)$/" -->
+<tr><td><a href="/graphics/gnu-inside.html">
+    <img src="/graphics/icons/gnu-inside.80.png"
+         alt="&nbsp;[Fragment of the head of a GNU]&nbsp;" /></a></td>
+    <td>GNU Inside<br />
+    <small>by Mike Gerwitz</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/gnu-jacket.html">
+    <img src="/graphics/icons/gnu-jacket.80.png"
+         alt="&nbsp;[Gnu wearing a jacket]&nbsp;" /></a></td>
+    <td>A Gnu Wearing a Jacket<br />
+    <small>by Sarah Katzenell Rabkin</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-linux-logos.html">
+    <img src="/graphics/icons/powered-by-gnu-linux.80.png"
+         alt="&nbsp;[Powered by GNU/Linux]&nbsp;" /></a></td>
+    <td>GNU/Linux logos<br />
+    <small>by Burkhard Jäckel</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/gnu-slash-linux.html">
+    <img src="/graphics/icons/gnu-linux-on-black.80.png"
+         alt="&nbsp;[Gnu and Tux on black]&nbsp;" /></a></td>
+    <td>GNU/Linux Art<br />
+    <small>by Rui Damas</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|)$/" -->
+<tr><td><a href="/graphics/gnubanner.html">
+    <img src="/graphics/icons/gnubanner-2.80.png"
+         alt="&nbsp;[Come and see what GNU creates for YOU]&nbsp;" /></a></td>
+    <td>GNU banners and link<br />
+    <small>resp. by Stefan Rieken, John M. Wooten
+    and SpAwN</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/gnuhornedlogo.html">
+    <img src="/graphics/icons/gnu_hornedword.80.png"
+         alt="&nbsp;[GNU Horned Word Logo]&nbsp;" /></a></td>
+    <td>GNU Horned Logo<br />
+    <small>by Vladimir Z&uacute;&ntilde;iga</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/gnulove.html">
+    <img src="/graphics/icons/Gnulove.80.png"
+         alt="&nbsp;[GNU Love]&nbsp;" /></a></td>
+    <td>GNU Love<br />
+    <small>by Alison Upton</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(plastic|)$/" -->
+<tr><td><a href="/graphics/gnuolantern.html">
+    <img src="/graphics/icons/GNUoLantern.80.png"
+         alt="&nbsp;[GNUoLantern]&nbsp;" /></a></td>
+    <td>GNU o Lantern<br />
+    <small>carved by Lorena Cid-Montiel</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|fs|)$/
+               && $TYPE  = /^(badge|logo|)$/" -->
+<tr><td><a href="/graphics/gnupascal.html">
+    <img src="/graphics/icons/Gnu+Pascal.80.png"
+         alt="&nbsp;[A Gnu and Blaise Pascal]&nbsp;" /></a></td>
+    <td>GNU and Blaise Pascal<br />
+    <small>by Markus Gerwinski</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(plastic|)$/" -->
+<tr><td><a href="/graphics/gnupumpkin.html">
+    <img src="/graphics/icons/gnupumpkin.80.png"
+         alt="&nbsp;[GNU Pumpkin]&nbsp;" /></a></td>
+    <td>GNU Pumpkin<br />
+    <small>carved by Jimmy Rustles</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/groff-head.html">
+    <img src="/graphics/icons/groff-head.80.png"
+         alt="&nbsp;[Head of a GNU with a printing press]&nbsp;" /></a></td>
+    <td>GNU Head with Printing Press<br />
+    <small>by Imogen Mulley</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/heckert_gnu.html">
+    <img src="/graphics/icons/heckert_gnu.80.png"
+         alt="&nbsp;[Bold image of the head of a GNU]&nbsp;" /></a></td>
+    <td>A Bold GNU Head<br />
+    <small>by Aur&eacute;lio A. Heckert</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/hitflip-gnu.html">
+    <img src="/graphics/icons/hitflip-gnu.80.png"
+         alt="&nbsp;[GNU coin]&nbsp;" /></a></td>
+    <td>GNU Coin and Herd<br />
+    <small>by the Hitflip Team</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/httptunnel-logo.html">
+    <img src="/graphics/icons/httptunnel-w.80.png"
+         alt="&nbsp;[HTTPTunnel logo]&nbsp;" /></a></td>
+    <td>HTTPTunnel Logo<br />
+    <small>by Harri Manni</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/hurd_mf.html">
+    <img src="/graphics/icons/hurd_mf.80.png"
+         alt="&nbsp;[Hurd Metafont logo]&nbsp;" /></a></td>
+    <td>Hurd Logo in Metafont<br />
+    <small>by Stephen McCamant</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^$/
+               && $TYPE  = /^(cartoon|)$/" -->
+<tr><td><a href="/graphics/jesus-cartoon.html">
+    <img src="/graphics/icons/jesus-cartoon.80.png"
+         alt="&nbsp;[Bill Gates and Jesus]&nbsp;" /></a></td>
+    <td>A cartoon featuring Jesus and...<br />
+    <small>by Phil Garcia and Don Berry</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/kafa.html">
+    <img src="/graphics/icons/kafa_gnu.80.png"
+         alt="&nbsp;[Abstract art of the  GNU]&nbsp;" /></a></td>
+    <td>Abstract GNU Art<br />
+    <small>by Kursad Karatas</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(badge|poster|)$/" -->
+<tr><td><a href="/graphics/listen.html">
+    <img src="/graphics/icons/listen.80.png"
+         alt="&nbsp;[Listening Gnu]&nbsp;" /></a></td>
+    <td>Listening Gnu<br />
+    <small>by the Nevrax Design Team</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/lovchik-gnu.html">
+    <img src="/graphics/icons/gnu_head_colour.80.png"
+         alt="&nbsp;[Colored GNU head]&nbsp;" /></a></td>
+    <td>Colored GNU Head<br />
+    <small>by Lisa J. Lovchik</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(badge|button|icon|svg|)$/" -->
+<tr><td><a href="/graphics/meditate.html">
+    <img src="/graphics/icons/meditate.80.png"
+         alt="&nbsp;[Levitating, Meditating, Flue-playing Gnu]&nbsp;" /></a></td>
+    <td>Levitating, Meditating, Flute-playing Gnu<br />
+    <small>by the Nevrax Design Team</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|tux|)$/
+               && $TYPE  = /^(icon|)$/" -->
+<tr><td><a href="/graphics/gnu-and-tux-icon.html">
+    <img src="/graphics/icons/gnu-and-tux-icon.80.png"
+         alt="&nbsp;[Gnu and Tux icon]&nbsp;" /></a></td>
+    <td>Gnu and Tux Icon<br />
+    <small>by Sventsitskaya Nadezda</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(cartoon|svg|)$/" -->
+<tr><td><a href="/graphics/nandakumar-gnu.html">
+    <img src="/graphics/icons/gnu-gives-freedom.80.png"
+         alt="&nbsp;[GNU liberating a computer]&nbsp;" /></a></td>
+    <td>GNU Gives Freedom poster<br />
+    <small>by Nandakumar</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(cartoon|svg|)$/" -->
+<tr><td><a href="/graphics/navaneeth-gnu.html">
+    <img src="/graphics/icons/give-me-freedom.80.png"
+         alt="&nbsp;[A computer dreaming about GNU for freedom]&nbsp;" /></a></td>
+    <td>Give Me Freedom poster<br />
+    <small>by Navaneeth</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(svg|)$/" -->
+<tr><td><a href="/graphics/philosophicalgnu.html">
+    <img src="/graphics/icons/philosophical-gnu.80.png"
+         alt="&nbsp;[Philosophical Gnu]&nbsp;" /></a></td>
+    <td>A Philosophical Gnu<br />
+    <small>by Markus Gerwinski</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/philosoputer.html">
+    <img src="/graphics/icons/philosoputer.80.png"
+         alt="&nbsp;[Digital philosopher]&nbsp;" /></a></td>
+    <td>Philosoputer<br />
+    <small>by Braydon Fuller</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/plant-onion.html">
+    <img src="/graphics/icons/plant-onion.80.png"
+         alt="&nbsp;[Gnu and Tux plant onions]&nbsp;" /></a></td>
+    <td>Plant Onions!<br />
+    <small>by P&eacute;h&auml;</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(banner|)$/" -->
+<tr><td><a href="/graphics/r4sh-gnu-vaporwave.html">
+    <img src="/graphics/icons/r4sh-gnu-vaporwave.80.png"
+         alt="&nbsp;[GNU Vaporwave Design]&nbsp;" /></a></td>
+    <td>GNU Vaporwave Design<br />
+    <small>by R4sH</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/reiss-gnuhead.html">
+    <img src="/graphics/icons/reiss-head.80.png"
+         alt="&nbsp;[Colored GNU head]&nbsp;" /></a></td>
+    <td>Color GNU Head<br />
+    <small>by Joseph W. Reiss</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(banner|svg|)$/" -->
+<tr><td><a href="/graphics/runfreegnu.html">
+    <img src="/graphics/icons/runfreegnu.80.png"
+         alt="&nbsp;['Run free run GNU' banner]&nbsp;" /></a></td>
+    <td>Run free run GNU banner<br />
+    <small>by Vladimir Z&uacute;&ntilde;iga</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(svg|)$/" -->
+<tr><td><a href="/graphics/santa-gnu.html">
+    <img src="/graphics/icons/Santa_GNU.80.png"
+         alt="&nbsp;[Santa Claus GNU]&nbsp;" /></a></td>
+    <td>Santa Claus GNU<br />
+    <small>by Luciano Louren&ccedil;o</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/scowcroft.html">
+    <img src="/graphics/icons/gnu-beast.80.png"
+         alt="&nbsp;[GNU beast poster]&nbsp;" /></a></td>
+    <td>Gnu Characters<br />
+    <small>by Carol Anne Scowcroft</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/skwetu-gnu-logo.html">
+    <img src="/graphics/icons/skwetu-gnu-logo.80.png"
+         alt="&nbsp;[Skwetu's GNU Logo]&nbsp;" /></a></td>
+    <td>Salish GNU logo<br />
+    <small>by Skwetu</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|fs|)$/
+               && $TYPE  = /^(banner|wallpaper|)$/" -->
+<tr><td><a href="/graphics/skwid-wallpapers.html">
+    <img src="/graphics/icons/skwid-free-side-wallpaper.80.png"
+         alt="&nbsp;[Free Side of the Force wallpaper]&nbsp;" /></a></td>
+    <td>GNU Designs<br />
+    <small>by Ben &ldquo;Skwid&rdquo; Gailly</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/slickgnu.html">
+    <img src="/graphics/icons/slickgnu.80.png"
+         alt="&nbsp;[A slick GNU logo]&nbsp;" /></a></td>
+    <td>A Slick GNU Logo<br />
+    <small>by Brian Bush</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/social.html">
+    <img src="/graphics/icons/gnu-social-logo.80.png"
+         alt="&nbsp;[GNU social Logo]&nbsp;" /></a></td>
+    <td>GNU Social logo<br />
+    <small>by Jonas Laugs and Steven DuBois</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" -->
+<tr><td><a href="/graphics/spiritoffreedom.html">
+    <img src="/graphics/icons/o_espirito_da_liberdade.fondo.80.png"
+         alt="&nbsp;[The Spirit of Freedom]&nbsp;" /></a></td>
+    <td>The Spirit of Freedom<br />
+    <small>by Denís Fernández Cabrera</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(rms|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/stallman-as-saint-ignucius.html">
+    <img src="/graphics/icons/stallman-as-saint-ignucius.80.png"
+         alt="&nbsp;[Stallman as Saint Ignucius]&nbsp;" /></a></td>
+    <td>Stallman as Saint Ignucius<br />
+    <small>by Alicia Lapekas</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(banner|svg|)$/" -->
+<tr><td><a href="/graphics/stark-gnuherd.html">
+    <img src="/graphics/icons/gnu_herd_banner.80.png"
+         alt="&nbsp;[GNU banner]&nbsp;" /></a></td>
+    <td>GNU Herd Banner<br />
+    <small>by Stephan Baumann, usegroup</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/sven-gnuhead.html">
+    <img src="/graphics/icons/nu-gnu.80.png"
+         alt="&nbsp;[Simplified GNU Head]&nbsp;" /></a></td>
+    <td>Simplified GNU Head<br />
+    <small>by Sven H.</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(ascii|)$/" -->
+<tr><td><a href="/graphics/supergnu-ascii.html">
+    <img src="/graphics/icons/supergnu-ascii.80.png"
+         alt="&nbsp;[ASCII Super Gnu]&nbsp;" /></a></td>
+    <td>ASCII Super Gnu<br />
+    <small>by Vijay Kumar</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(ascii|)$/" -->
+<tr><td><a href="/graphics/alternative-ascii.html">
+    <img src="/graphics/icons/alternative-ascii.80.png"
+         alt="&nbsp;[ASCII GNU head]&nbsp;" /></a></td>
+    <td>An Alternative ASCII GNU<br />
+    <small>by Vijay Kumar</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/this-is-freedom-wallpaper.html">
+    <img src="/graphics/icons/this-is-freedom-wallpaper.80.png"
+         alt="&nbsp;['This is freedom' wallpaper]&nbsp;" /></a></td>
+    <td>This is Freedom wallpaper<br />
+    <small>by Vadim Gush</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/Trisquel.html">
+    <img src="/graphics/icons/trisquel.80.png"
+         alt="&nbsp;[Trisquel Logo]&nbsp;" /></a></td>
+    <td>Trisquel Logo</td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(badge|banner|)$/" -->
+<tr><td><a href="/graphics/usegnu.html">
+    <img src="/graphics/icons/use-gnu.80.png"
+         alt="&nbsp;[Pseudo-Lisp (Use 'GNU)]&nbsp;" /></a></td>
+    <td>Use 'GNU<br />
+    <small>by Etienne Suvasa and the FSF staff</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(badge|banner|svg|)$/" -->
+<tr><td><a href="/graphics/whatsgnu.html">
+    <img src="/graphics/icons/whats-gnu.80.png"
+         alt="&nbsp;[GNU head with motto on banderoles]&nbsp;" /></a></td>
+    <td>What's GNU<br />
+    <small>by Etienne Suvasa</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|svg|wallpaper|)$/" -->
+<tr><td><a href="/graphics/winkler-gnu.html">
+    <img src="/graphics/icons/winkler-gnu.80.png"
+         alt="&nbsp;[Kyle's Alternative GNU logo]&nbsp;" /></a></td>
+    <td>Alternative GNU Logo<br />
+    <small>by Kyle Winkler</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|gnu|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/adrienne/index.html">
+    <img src="/graphics/icons/dancing-gnu.80.png"
+         alt="&nbsp;[A dancing GNU]&nbsp;" /></a></td>
+    <td>GNU art<br />
+    <small>by Adrienne Thompson</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^$/" -->
+<tr><td><a href="/graphics/bahlon/index.html">
+    <img src="/graphics/icons/3d-gnu-head.80.png"
+         alt="&nbsp;[3D Gnu head]&nbsp;" /></a></td>
+    <td>GNU Head in 3D<br />
+    <small>by Georg Bahlon</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(button|svg|)$/" -->
+<tr><td><a href="/graphics/behroze/index.html">
+    <img src="/graphics/icons/behroze-gnu-button1.80.png"
+         alt="&nbsp;[We run GNU]&nbsp;" /></a></td>
+    <td>GNU buttons<br />
+    <small>by Behroze Nejaati</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/fsfsociety/fsfsociety.html">
+    <img src="/graphics/icons/party.80.png"
+         alt="&nbsp;[GNU party]&nbsp;" /></a></td>
+    <td>GNU Party<br />
+    <small>by Etienne Suvasa</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|emacs|fs|)$/
+               && $TYPE  = /^(banner|button|cartoon|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-post/index.html">
+    <img src="/graphics/icons/GNU-Post-2007.80.png"
+         alt="&nbsp;[GNU Post seal]&nbsp;" /></a></td>
+    <td>GNU Post images<br />
+    <small>by Tomasz W. Koz&#322;owski</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(button|cartoon|icon|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-and-freedo/gnu-and-freedo.html">
+    <img src="/graphics/icons/freedo-logo.80.png"
+         alt="&nbsp;[Freedo]&nbsp;" /></a></td>
+    <td>GNU and Freedo<br />
+    <small>by Jos&eacute; Miguel Silva Lara and M&aacute;rcio Alexandre
+    Silva Delgado</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|svg|)$/" -->
+<tr><td><a href="/graphics/umsa/umsa.html">
+    <img src="/graphics/icons/gnu-tux.80.png"
+         alt="&nbsp;[Tux riding a strong GNU]&nbsp;" /></a></td>
+    <td>Designs for the UMSA course
+    &ldquo;Núcleo GNU/Linux&rdquo;<br />
+    <small>by Ruth Garc&iacute;a</small></td></tr><!--#endif
+-->
+</table>
 
-<p>Thanks to ~Apolonis for their image at: <a href=
-"http://apolonis.deviantart.com/art/Le-Sage-285523519">
-http://apolonis.deviantart.com/art/Le-Sage-285523519</a></p>
+<h4 id="collections">Collections</h4>
+<table>
+<tr style="display:none"><td></td></tr><!-- Dummy entry for xhtml validation.
+--><!--#if expr="$THEME = /^$/
+               && $TYPE  = /^(icon|)$/" -->
+<tr><td><a href="/graphics/avatars.html">
+    <img src="/graphics/icons/avatar-3d-baby-gnu.80.png"
+         alt="&nbsp;[An avatar based on Georg Bahlon's 3D GNU head]&nbsp;" /></a></td>
+    <td>Avatars</td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|gnu|emacs|fs|)$/
+               && $TYPE  = /^(banner|button|plastic|poster|)$/" -->
+<tr><td><a href="/graphics/historic-gnu-press.html">
+    <img src="/graphics/icons/Happy-back.80.png"
+         alt="&nbsp;[Emacs logo]&nbsp;" /></a></td>
+    <td>Historic GNU press items</td></tr><!--#endif
+--><!--#if expr="$THEME = /^(license|)$/
+               && $TYPE  = /^(logo|svg|)$/" -->
+<tr><td><a href="/graphics/license-logos.html">
+    <img src="/graphics/icons/gfdl-logo.80.png"
+         alt="&nbsp;[GFDL logo]&nbsp;" /></a></td>
+    <td>GNU license logos</td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="/graphics/package-logos.html">
+    <img src="/graphics/icons/gnowsys-logo.80.png"
+         alt="&nbsp;[gnowsys logo]&nbsp;" /></a></td>
+    <td>Logos of GNU packages</td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|gnu|tux|emacs|fs|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<tr><td><a href="/graphics/wallpapers.html">
+    <img src="/graphics/icons/gnu-alt-wp1.80.png"
+         alt="&nbsp;[Alternative GNU wallpaper]&nbsp;" /></a></td>
+    <td>Wallpapers</td></tr><!--#endif
+-->
+</table>
 
-<p>Thanks to David Arroyo Menéndez for their images at:
-  <a href="http://www.davidam.com/art/free-software">
-    http://www.davidam.com/art/free-software</a></p>
+<h3 id="other-sites">GNU Art on other sites</h3>
 
-<p id="openclipart">You can also find GNU related public domain graphics at:
-  <a href="https://openclipart.org/search/?query=gnu">
-    openclipart.org</a>.</p>
+<table>
+<!-- RT #1297904 -->
+<tr style="display:none"><td></td></tr><!-- Dummy entry for xhtml validation.
+--><!--#if expr="$THEME = /^(gnu|tux|rms|)$/
+               && $TYPE  = /^(cartoon|)$/" -->
+<tr><td><a href="https://librefan.eu.org/node/787">
+    <img src="/graphics/icons/pepper-and-carrot-24.80.png"
+         alt="&nbsp;[Pepper &amp; Carrot]&nbsp;" /></a></td>
+    <td><em>Pepper &amp; Carrot</em> episode 24 &ndash; a free software cartoon<br />
+    <small>by Librefan</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|emacs|)$/
+               && $TYPE  = /^(wallpaper|)$/" -->
+<!-- RT #1242119 -->
+<tr><td><a href="https://goblinrefuge.com/mediagoblin/u/emacsomancer/m/my-god-it-s-full-of-car-s-png">
+    <img src="/graphics/icons/lisp-meditate.80.png"
+         alt="&nbsp;[Meditating GNU with Lisp on background]&nbsp;" /></a></td>
+    <td>My God, it's full of &lsquo;car&rsquo;s!<br />
+    <small>by Benjamin Slade</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|gnu|)$/
+               && $TYPE  = /^(badge|wallpaper|)$/" -->
+<tr><td><a href="http://www.techtux.be/fsf/index.html">
+    <img src="/graphics/icons/want-to-be-gnu.80.png"
+         alt="&nbsp;[GNU wallpaper]&nbsp;" /></a></td>
+    <td>More GNU designs<br />
+    <small>by Ben &ldquo;Skwid&rdquo; Gailly</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(fs|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="http://www.davidam.com/art/free-software/free-software-art.tar.gz">
+    <img src="/graphics/icons/fsf-cuaderno.80.png"
+         alt="&nbsp;[FSF art]&nbsp;" /></a></td>
+    <td>Free software art<br />
+    <small>by David Arroyo Men&eacute;ndez</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="https://apolonis.deviantart.com/art/Le-Sage-285523519">
+    <img src="/graphics/icons/le-sage.80.png"
+         alt="&nbsp;['United Geekdom of GNU Linux' poster]&nbsp;" /></a></td>
+    <td>Le Sage<br />
+    <small>by Apolonis</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnu|fs|)$/
+               && $TYPE  = /^(banner|logo|poster|)$/" -->
+<tr><td><a href="http://gnuart.onshore.com">
+    <img src="/graphics/icons/gsam-want-gnu.80.png"
+         alt="&nbsp;['I want GNU' poster]&nbsp;" /></a></td>
+    <td>GNU art<br />
+    <small>by Raul Silva</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(license$|)$/
+               && $TYPE  = /^(logo|)$/" -->
+<tr><td><a href="https://lispmachine.wordpress.com/category/art/">
+    <img src="/graphics/icons/copyleft-hebrew.80.png"
+         alt="&nbsp;[Hebrew copyleft sign]&nbsp;" /></a></td>
+    <td>Various logos<br />
+    <small>by Arnuld Uttre</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|tux|fs|)$/
+               && $TYPE  = /^(button|wallpaper|)$/" -->
+<tr><td><a href="http://www.gerwinski.de/~anja/gnuart/">
+    <img src="/graphics/icons/europa-and-gnu.80.png"
+         alt="&nbsp;[GNU and Europa]&nbsp;" /></a></td>
+    <td>GNU themed artwork<br />
+    <small>by Anja and Markus Gerwinski</small></td></tr><!--#endif
+--><!--#if expr="$THEME = /^(gnuhead|gnu|)$/
+               && $TYPE  = /^(button|icon|)$/" -->
+<tr><td><a href="https://web.archive.org/web/20110513011151/http://graphics.rootmode.com/">
+    <img src="/graphics/icons/button-powered-by-gnu.80.png"
+         alt="&nbsp;['Powered by GNU' button]&nbsp;" /></a></td>
+    <td>Favicon and buttons <small>(archived)<br />
+    by Edward Alfert</small></td></tr><!--#endif
+-->
+</table>
+
+<p class="button"><a href="#select">Back to selection form</a></p>
+<!-- RT #902381 -->
+<p id="openclipart">You can also find GNU-related public domain graphics at
+<a href="https://openclipart.org/search/?query=GNU">openclipart.org</a>.</p>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -235,8 +1059,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004,
-2005, 2006, 2007, 2010, 2012, 2013, 2014, 2015, 2016, 2017 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-2007, 2010, 2012-2019 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -246,10 +1069,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2017/01/16 09:58:41 $
+$Date: 2019/03/13 11:00:58 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

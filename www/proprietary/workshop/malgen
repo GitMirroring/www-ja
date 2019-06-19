@@ -1,0 +1,167 @@
+#!/bin/bash
+
+# malgen regenerates lists in malware pages from mal.rec.
+
+# Usage:  malgen [page1 page2 ...]
+#  e.g.,  malgen malware-microsoft.html proprietary-inferference.html
+
+# The script processes all pages when no argument is given.
+
+# Copyright (C) 2018, 2019 Free Software Foundation, Inc.
+
+# Copying and distribution of this file, with or without modification,
+# are permitted in any medium without royalty provided the copyright
+# notice and this notice are preserved.  This file is offered as-is,
+# without any warranty.
+
+# Written by Therese <thg@gnu.org> and Ineiev.
+
+export LC_ALL=C
+set -e
+
+# Output mal.rec items sorted by descending Id.
+function sort_recfile () {
+  {
+    # Output sorted Id lines separated by empty lines.
+    grep '^Id: ' mal.rec | sort -r | sed "s/$/\\n/";
+    # Mark end of ids, append mal.rec.
+    echo end of ids; echo; cat mal.rec;
+  } | awk 'BEGIN {
+         RS=""; ORS="\n\n"; FS="\n"
+         reading_ids = 1; id_no = 1
+       }
+       reading_ids && /end of ids/ { reading_ids = 0; next }
+       reading_ids { ids[id_no++] = $1; next }
+       /(.*\n|^)Id: / {
+         id=$0; sub(/(.*\n|^)Id:/, "Id:", id); sub(/\n.*/, "", id)
+         a[id]=$0
+       }
+       END {
+         for (i = 1; i < id_no; i++) { print a[ids[i]] }
+       }' > $sorted
+}
+
+# Regenerate targets.rec.
+function update_targets () {
+  # List English pages in proprietary/.
+  pages=$(ls ../*.html |
+        grep -Ev '\.([[:alpha:]]{2}-)?[[:alpha:]]{2}\.html$' |
+        sed 's,^\.\./,,')
+  # Create the new Targets record.
+  for p in $pages; do
+    targets=$(awk -f list-targets.awk ../$p)
+    if test -n "$targets"; then
+      cat >> $temp1 <<EOF
+
+Page: $p
+Targets: $targets
+EOF
+    fi
+  done
+  # Replace the old one.
+  sed -i '/^Page:/,$d
+          /%type: Targets/r'"$temp1" targets.rec
+}
+
+function rec2html () {
+# Convert the blurbs to HTML.
+  sed    '$ { /^$/d }' $temp1 > $temp2
+  sed    '/^[-0-9][-0-9]*$/d' $temp2 |
+  sed    '/^Id:/p;/^Blurb:/p;/^+/p;/^$/p;d' |
+  sed    's,^Id:[ \t]*\([0-9]\{9\}\(\..\)\?\).*$,  <li id="M\1">,
+          s,^$,  </li>\n,
+          s,^Blurb:[ \t]*,    ,
+          s,^+, ,
+          s,^[ \t]*$,,
+          $s,$,\n  </li>\n</ul>,' > $temp1
+}
+
+function insert_list () {
+  sed "/id=[\"']$t[\"']/,/^<\/ul>/ {
+         /id=[\"']$t[\"']/,/^<ul class=\"blurbs\">/p
+         /class=\"blurbs\"/r $temp1
+         d
+      }" $out > $f.temp && mv $f.temp $out
+}
+
+# Check mal.rec for consistency.
+if [ `grep '^Id: ' mal.rec | sort | uniq -d | wc -l` -gt 0 ]; then
+  echo 1>&2 "Id lines in mal.rec aren't unique:"
+  grep '^Id: ' mal.rec |  sort | uniq -dc 
+  exit 1
+fi
+
+# List English pages in proprietary/.
+pages=$(ls ../*.html |
+        grep -Ev '\.([[:alpha:]]{2}-)?[[:alpha:]]{2}\.html$' |
+        sed 's,^\.\./,,')
+
+if [ $# = 0 ]; then
+  input="$pages"
+else
+  input="$(while [ $# -gt 0 ]; do echo "x$1" | sed 's,.,,;q'; shift; done)"
+  wrong_args=$(echo "x$input" | sed '1s,.,,' | while read arg; do
+    if ! echo "x$pages" | sed '1s,.,,' | grep -q "^${arg//./[.]}$"; then
+      echo "'$arg'"
+    fi
+  done)
+  if [ -n "$wrong_args" ]; then
+    echo 1>&2 "These pages don't exist: $wrong_args"
+    exit 1
+  fi
+fi
+
+# Create temporary files.
+temp1=$(mktemp -t mal.XXXXXX) || (echo 1>&2 "Can't make temp1";  exit 1)
+temp2=$(mktemp -t mal.XXXXXX) || (echo 1>&2 "Can't make temp2";  exit 1)
+sorted=$(mktemp -t mal.XXXXXX) || (echo 1>&2 "Can't make sorted";  exit 1)
+trap 'rm -f "$temp1" "$temp2" "$sorted"' EXIT
+
+sort_recfile
+update_targets
+
+echo "x$input" | sed '1s,.,,' | while read f; do
+  out="../$f"
+  echo "Regenerating '$f'"
+  # List all possible targets.
+  targets=$(awk 'BEGIN { RS = ""; FS="\nTargets: " }'"
+                 /^Page: ${f//./[.]}\n/"'{$1=""; print $0}' targets.rec)
+
+  for t in $targets; do
+    if [ "$f" != 'proprietary.html' ]; then
+
+      awk 'BEGIN { RS=""; ORS="\n\n"; FS="\n" }
+           /\nTarget: '"${f//./[.]}[ \t]+${t//./[.]}"'\n/ { print }' \
+          $sorted  > $temp1
+
+      if [ -s $temp1 ]; then
+        rec2html
+        insert_list
+      else
+        echo 1>&2 "!!! No item was found for $f#$t."
+      fi
+
+    else
+      # List 5 recently added items. Sort by descending date.
+      # 20 items are sorted, to allow for variants that will not be displayed
+      # (e.g. Id: 201902041.1).
+      recent=`grep "^Added: " $sorted | sort -r | head -n 20 \
+              | sed "s/Added: //" | uniq`
+      echo "x$recent" | sed '1s,.,,' | grep -v "^[-0-9]*$" \
+        | while read i; do
+            echo 1>&2 "Malformed \"Added\" field found: '$i'"
+          done
+      for i in $recent; do
+        awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n" }
+             /(\n|^)Added: '$i'(\n|$)/ && !/(\n|^)Id: [^\n]*[.]/ { print }
+            ' $sorted;
+      done | awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n"; i = 1 }
+                  { if (i++ > 5) { exit 0; } print }
+                 ' > $temp1
+      rec2html
+      insert_list
+    fi
+  done # for t in $targets
+done # for f in $input
+
+./update-item-count

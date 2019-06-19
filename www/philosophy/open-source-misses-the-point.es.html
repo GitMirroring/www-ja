@@ -11,7 +11,20 @@ Proyecto GNU - Free Software Foundation </title>
 <!--#include virtual="/server/banner.es.html" -->
 <h2>Por qué el «código abierto» pierde de vista lo esencial del software libre</h2>
 
-<p>por <strong>Richard Stallman</strong></p>
+<p class="byline">por Richard Stallman</p>
+
+<div class="article">
+
+<blockquote class="comment"><p>
+Las expresiones «software libre» y «código abierto» se refieren casi al
+mismo conjunto de programas. No obstante,dicen cosas muy diferentes acerca
+de dichos programas, basándose en valores diferentes. El movimiento del
+software libre defiende la libertad de los usuarios de ordenadores, en un
+movimiento en pro de la libertad y la justicia. Por contra, la idea del
+código abierto valora principalmente las ventajas prácticas y no defiende
+principios. Esta es la razón por la que estamos en desacuerdo con el
+movimiento del código abierto y no empleamos esa expresión.
+</p></blockquote>
 
 <p>Cuando decimos que el software es «libre», nos referimos a que respeta <a
 href="/philosophy/free-sw.html">las libertades esenciales del usuario</a>:
@@ -61,31 +74,23 @@ libre.</p>
 <p>Algunos de los defensores del «código abierto» lo consideraron una «campaña
 de marketing para el software libre», con el objetivo de atraer a los
 ejecutivos de las empresas enfatizando los beneficios prácticos sin
-mencionar conceptos de lo que es correcto e incorrecto &mdash;y que quizá
-los empresarios no deseaban oír&mdash;. Otros defensores rechazaban
-rotundamente los valores éticos y sociales del software libre. Cualesquiera
-que hayan sido sus puntos de vista, cuando hacían campaña por el «código
-abierto» no mencionaban ni abogaban por esos valores. La expresión «código
-abierto» fue rápidamente asociada con ideas y argumentaciones basadas
-únicamente en valores de orden práctico, tales como desarrollar o usar
-software potente y confiable. La mayoría de los partidarios del «código
-abierto» llegaron al movimiento después de entonces y hacen la misma
-asociación de conceptos.</p>
+mencionar conceptos de lo que es correcto e incorrecto, que quizá los
+empresarios no deseaban oír. Otros defensores rechazaban rotundamente los
+valores éticos y sociales del software libre. Cualesquiera que hayan sido
+sus puntos de vista, cuando hacían campaña por el «código abierto» no
+mencionaban ni abogaban por esos valores. La expresión «código abierto» fue
+rápidamente asociada con ideas y argumentaciones basadas únicamente en
+valores de orden práctico, tales como desarrollar o usar software potente y
+confiable. La mayoría de los partidarios del «código abierto» llegaron al
+movimiento después de entonces y hacen la misma asociación de conceptos.</p>
 
-<p>Ambas expresiones describen casi la misma categoría de software, pero
-representan puntos de vista basados en valores fundamentalmente
-diferentes. El código abierto es una metodología de programación, el
-software libre es un movimiento social. Para el movimiento del software
-libre, el software libre es un imperativo ético, respeto esencial por la
-libertad de los usuarios. En cambio la filosofía del código abierto plantea
-las cuestiones en términos de cómo «mejorar» el software, en sentido
-meramente práctico. Sostiene que el software privativo no es una solución
-óptima para los problemas prácticos que hay que resolver. En la mayoría de
-los casos, cuando se discute sobre «código abierto» no se toma en
-consideración el bien y el mal sino únicamente la popularidad y el éxito; he
-aquí un <a
-href="http://www.linuxinsider.com/story/Open-Source-Is-Woven-Into-the-Latest-Hottest-Trends-78937.html">ejemplo
-típico</a>.</p>
+<p>Ambos describen casi la misma categoría de software, pero representan puntos
+de vista basados en valores fundamentalmente diferentes. Para el movimiento
+del software libre, el software libre es un imperativo ético, respeto
+esencial por la libertad de los usuarios. En cambio, la filosofía del código
+abierto plantea las cuestiones en términos de cómo «mejorar» el software, en
+sentido meramente práctico. Sostiene que el software privativo no es una
+solución óptima para los problemas prácticos que hay que resolver.</p>
 
 <p>Para el movimiento del software libre, sin embargo, el software que no es
 libre es un problema social y la solución consiste en dejar de usarlo,
@@ -116,23 +121,37 @@ libres. Por ejemplo, «Open Watcom» no es libre porque su licencia no permite
 hacer versiones modificadas y utilizarlas de forma privada. Afortunadamente,
 son muy pocos los programas que llevan tales licencias.</p>
 
-<p>En segundo lugar, y lo que en la práctica es más importante, muchos
-productos que funcionan como ordenadores verifican las firmas de sus
-programas ejecutables para impedir que los usuarios instalen ejecutables
-diferentes; solo una compañía tiene el privilegio de elaborar ejecutables
-que funcionen en el dispositivo y de acceder a todas las prestaciones del
-mismo. A estos dispositivos los llamamos «tiranos» y la práctica se denomina
-«tivoización», por referencia al producto (Tivo) donde por primera vez
-descubrimos su implementación. Aun cuando el ejecutable esté hecho a partir
-de código fuente libre, los usuarios no pueden ejecutar versiones
-modificadas, de modo que el ejecutable no es libre.</p>
+<p>En segundo lugar, cuando el código fuente de un programa tiene una licencia
+débil, una licencia sin copyleft, sus ejecutables pueden tener condiciones
+adicionales que nos libres. <a
+href="https://code.visualstudio.com/License/">Microsoft hace esto con Visual
+Studio,</a> por ejemplo.</p>
 
-<p>Los criterios del código abierto no contemplan esta cuestión, solo les
-interesa la licencia del código fuente. De modo que estos ejecutables no
-modificables, si están hechos a partir de un código fuente como Linux, que
-es de código abierto y libre, son de código abierto pero no son
-libres. Muchos productos Android contienen ejecutables tivoizados de Linux,
-que no son libres.</p>
+<p>Si estos ejecutables se corresponden totalmente con los archivos fuente
+publicados, serán de código abierto pero no software libre. No obstante, en
+ese caso los usuarios pueden compilar el código fuente para crear y
+distribuir ejecutables libres.</p>
+
+<p>Finalmente, y lo que en la práctica es más importante, muchos productos que
+funcionan como ordenadores verifican las firmas de sus programas ejecutables
+para impedir que los usuarios instalen ejecutables diferentes; solo una
+compañía tiene el privilegio de elaborar ejecutables que funcionen en el
+dispositivo y de acceder a todas las prestaciones del mismo. A estos
+dispositivos los llamamos «tiranos» y la práctica se denomina «tivoización»,
+por referencia al producto (Tivo) donde por primera vez descubrimos su
+implementación. Aun cuando el ejecutable esté hecho a partir de código
+fuente libre, y nominalmente tenga una licencia libre, los usuarios no
+pueden ejecutar versiones modificadas, de modo que el ejecutable de hecho no
+es libre.</p>
+
+<p>Muchos productos de Android contienen ejecutables <em>tivoizados</em>, aun
+cuando su código fuente está bajo la GPL de GNU, versión 2. Diseñamos la
+versión 3 de la GPL de GNU para prohibir esta práctica.</p>
+
+<p>Los criterios del código abierto solo atienden a la licencia del código
+fuente. De modo que estos ejecutables no libres, cuando están hechos a
+partir de un código fuente como Linux, que es de código abierto y libre, son
+de código abierto pero no son libres.</p>
 
 <h3>Errores frecuentes sobre el significado de «software libre» y «código
 abierto»</h3>
@@ -421,7 +440,9 @@ usuarios. Tenemos que decir «¡Es software libre y te brinda libertad!» más
 fuerte que nunca. Cada vez que usted dice «software libre» en lugar de
 «código abierto», apoya nuestros esfuerzos.</p>
 
-<h4>Notas</h4>
+</div>
+
+<h4>Nota</h4>
 
 <!-- The article is incomplete (#793776) as of 21st January 2013.
 <p>
@@ -432,12 +453,12 @@ let license,&rdquo;</a> gives his perspective on this issue.</p>
 -->
 <p>
 Lakhani y Wolf escribieron una <a
-href="http://freesoftware.mit.edu/papers/lakhaniwolf.pdf"> ponencia acerca
-la motivación de los programadores de software libre</a>  donde sostienen
-que una parte considerable está motivada por la opinión de que el software
-debe ser libre (a pesar de que encuestaron a los desarrolladores de
-<cite>SourceForge</cite>, un sitio que no opina que este sea un asunto
-ético).</p>
+href="http://ocw.mit.edu/courses/sloan-school-of-management/15-352-managing-innovation-emerging-trends-spring-2005/readings/lakhaniwolf.pdf">
+ponencia acerca la motivación de los programadores de software libre</a>
+donde sostienen que una parte considerable está motivada por la opinión de
+que el software debe ser libre (a pesar de que encuestaron a los
+desarrolladores de <cite>SourceForge</cite>, un sitio que no opina que este
+sea un asunto ético).</p>
 
 <div class="translators-notes">
 
@@ -488,7 +509,7 @@ para las traducciones</a> para obtener información sobre la coordinación y
 el envío de traducciones de las páginas de este sitio web.</p>
 </div>
 
-<p>Copyright &copy; 2007, 2010, 2012, 2015, 2016 Richard Stallman</p>
+<p>Copyright &copy; 2007, 2010, 2012, 2015, 2016, 2019 Richard Stallman</p>
 
 <p>Esta página está bajo licencia <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.es_ES">Creative
@@ -503,7 +524,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2016/11/18 07:32:46 $
+$Date: 2019/05/02 10:00:09 $
 
 <!-- timestamp end -->
 </p>

@@ -1,0 +1,142 @@
+#!/usr/bin/env perl
+# $Id: gm,v 1.60 2018/11/12 22:31:31 brandon Exp $
+# GNU maintainer-related operations.
+# 
+# Copyright 2007, 2008, 2009, 2010, 2011, 2012, 2013 Free Software
+# Foundation Inc.
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or (at
+# your option) any later version.
+#
+# This program is distributed in the hope that it will be useful, but
+# WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+# General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+# Originally written by Karl Berry.
+
+$DEBUG = 0;
+my $ver = '$Id: gm,v 1.60 2018/11/12 22:31:31 brandon Exp $';
+
+# In this particular case, using require seemed better than setting up
+# modules.  It's certainly simpler.
+require "gm-check.pl";
+require "gm-email.pl";
+require "gm-generate.pl";
+require "gm-list.pl";
+require "gm-read.pl";
+require "gm-util.pl";
+
+# Recommended way to deal with the foreign data files: have a cron job
+# that copies them locally and nightly; put symlinks in this directory
+# to the cron-updated files.
+
+  # fp:~karl/src/gnumaint/activity-report.txt
+$ACTIVITY_FILE = "activity-report.txt";
+  # fp:/gd/gnuorg/copyright.list
+$COPYRIGHT_LIST_FILE = "copyright.list";
+  # maintained here:
+$DOC_CATEGORIES_FILE = "doc-categories.txt";
+  # maintained here:
+$GNUPACKAGES_FILE = "rec/gnupackages.rec";
+  # http://ftp.gnu.org/gnu/texinfo/htmlxref.cnf
+$HTMLXREF_FILE = "htmlxref.cnf";
+  # fp:/gd/gnuorg/maintainers
+$MAINTAINERS_FILE = "maintainers";
+  # maintained here:
+$OLDPACKAGES_FILE = "oldpackages.txt";
+  # maintained here:
+$PKGBLURBS_FILE = "pkgblurbs.txt";  
+
+# The routines using these additional files are not yet fully implemented.
+  # rsync://ftp.gnu.org/gnu/
+$FTPLISTING_FILE = "ftplisting.txt";
+  # fp:/srv/data/ftp-upload/maintainers_emails.txt
+$FTPUPLOAD_EMAIL_FILE = "ftp-upload-email.txt";
+  # (undone) list received from assign@gnu.org:
+$COPYRIGHT_PAPERS_FILE = "copyright-papers.txt";
+  # (undone) http://savannah.gnu.org/cooperation/groups.tsv
+$SAVANNAH_FILE = "groups.tsv";
+  # maintained here (stale):
+$RECENTREL_FILE = "recentrel.txt";
+
+# (Not all of the above are fully implemented yet.)
+
+exit (&main ());
+
+sub main {
+  my $cmd = $ARGV[0];
+  my $arg1 = $ARGV[1];
+  my $arg2 = $ARGV[2];
+  
+  if ($cmd =~ /^-?-?help *$/) {
+    print <<END_USAGE;
+Usage: $0 CMD ARG...
+
+Perform various GNU maintainer/package operations.
+Here are the possibilities:
+
+check fsfcopyright              verify consistency: gnupackages/copyright.list
+check ftpupload                 verify consistency: maintainers/ftp-upload
+check maintainers               verify consistency: gnupackages/maintainers
+
+generate email bypackage        make messages to send out; add -h for details.
+generate maintainers bypackage  make /gd/gnuorg/maintainers.bypkg file
+                                                (run from karl\@fencepost cron)
+generate blurbs html            make www.gnu.org/server/home-pkgblurbs.html 
+generate logos html             make www.gnu.org/graphics/allgnupkgs.html 
+generate manual html            make www.gnu.org/manual/allgnupkgs.html 
+generate packages html          make www.gnu.org/software/allgnupkgs.html
+
+list copyrightfsf               FSF-copyrighted packages
+list copyrightfsfnot            non-FSF-copyrighted packages
+
+list maintainers nophysical     maintainers without phone/address info
+
+list packages activity          packages sorted by activity-status
+list packages gplv3             packages with GPLv3 update pending
+list packages unanswered        packages we've had no contact about
+
+The idea is that "check" actions do consistency checking,
+"generate" actions write output that's intended to be used directly, and
+"list" actions are for information and further consumption.
+
+$ver
+Correspondence to maintainers\@gnu.org.
+END_USAGE
+    return 0;
+  }
+
+  elsif ($cmd =~ /^-?-?version *$/) {
+    print "$ver\n";
+    return 0;
+  }
+
+# Features started but not finished:
+#check activityfile              verify activity-report.txt
+#list copyrightpapers            copyright.list vs. paperwork
+#check ftplisting                verify consistency: ftplisting.txt
+#check savannah                  verify consistency: gnupackages/savannah
+
+  # construct the function name from the arguments, and eval it.
+  my $fn = "${cmd}_${arg1}_${arg2}";
+  my @lines = eval "&$fn ()";
+
+  # This gives an ugly message if the eval failed, but this program is
+  # not for public consumption, so that's ok.
+  die "$0 failed: $@\n" if $@;
+
+  # Print the resulting lines.  The idea is that none of the subroutines
+  # print normal output, but only return a list of the lines to print.
+  # (The subroutines do print warnings/errors, though.)
+  print map { "$_\n" } @lines if @lines;
+
+  return 0;
+}
+
+# All the code is in the gm-*.pl files.

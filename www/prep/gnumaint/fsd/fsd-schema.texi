@@ -1,0 +1,1281 @@
+\input texinfo
+@c %**start of header
+@setfilename fsd-schema.info
+@settitle Free Software Directory DB Schema Reference
+@set lastupdate 06.06.2009
+
+@copying
+
+This reference manual is for the database schema of the Free Software
+Directory, catalog of useful free software that runs under free
+operating systems — particularly the GNU operating system and its
+GNU/Linux variants.@* Last updated on @value{lastupdate}.
+@sp 1
+Copyright @copyright{} 2008, 2009 Free Software Foundation, Inc.
+
+@quotation
+Permission is granted to copy, distribute and/or modify this document
+under the terms of the @acronym{GNU} Free Documentation License,
+Version 1.2 or any later version published by the Free Software
+Foundation; with no Invariant Sections, no Front-Cover Texts, and no
+Back-Cover Texts.  A copy of the license is included in the section
+entitled ``@acronym{GNU} Free Documentation License.''
+@end quotation
+@end copying
+
+@titlepage
+@title Free Software Directory DB Schema Reference
+@subtitle (last updated @value{lastupdate})
+@author by Kaloian Doganov <@email{kaloian@@gnu.org}>
+@page
+@vskip 0pt plus 1filll
+@insertcopying
+@end titlepage
+
+@contents
+
+@ifnottex
+@node Top, Essential Concepts, (dir), (dir)
+@top Free Software Directory DB Schema Reference
+@insertcopying
+@end ifnottex
+
+@menu
+* Essential Concepts::
+* Not Interesting::             Tables that are not directly related to the
+                                Free Software Directory's essential data.
+* Index::                       
+* Copying This Manual::         The GNU Free Documentation License.
+@end menu
+
+@node Essential Concepts, Project, Top, Top
+@chapter Essential Concepts
+
+@menu
+* Project::
+* Category::
+* Computer Language::
+* Entity::
+* Interface::
+* IRC Network::
+* IRC Resource::
+* Keyword::
+* Legacy Category::
+* License::
+* Software Requirement::
+* Subprogram::
+* Version::
+* Network Resource::
+@end menu
+
+@node Project, Category, Essential Concepts, Essential Concepts
+@chapter Project
+
+The primary purpose of the Free Software Directory is to catalog free
+software projects, so the project is the central and most complex
+entity represented in the database.  The most important attributes of
+a project are stored in the @code{directory_project} table
+(@pxref{directory_project}).
+
+Projects are organized in categories (@pxref{Category}).  The
+information about which projects is filed in which category is stored
+in the @code{directory_project_categories} table
+(@pxref{directory_project_categories}).
+
+A project can be implemented using one or more computer languages
+(@pxref{Computer Language}).  Which project is implemented in which
+language is stored in the @code{directory_project_computer_languages}
+(@pxref{directory_project_computer_languages}).
+
+To facilitate the search function, one or more keywords
+(@pxref{Keyword}) could be associated with a project.  Those
+associations are stored in the @code{directory_project_keywords} table
+(@pxref{directory_project_keywords}).
+
+A project can relate to one or more other projects in the Free
+Software Directory.  Those relations are stored in the
+@code{directory_project_related} table
+(@pxref{directory_project_related}).
+
+Various public network resources (@pxref{Network Resource}) could be
+published for a project.
+
+@menu
+* directory_project::
+* directory_project_categories:: 
+* directory_project_computer_languages::
+* directory_project_keywords::
+* directory_project_related::
+@end menu
+
+@node directory_project, directory_project_categories, Project, Project
+@section @code{directory_project}
+
+@defcv Column directory_project id
+Primary key.
+@end defcv
+
+@defcv Column directory_project name
+Human readable name of the project.
+@end defcv
+
+@defcv Column directory_project slug
+Short system name of the project, free of funny characters.
+@end defcv
+
+@defcv Column directory_project user_level
+Single character that denotes the experience level of the audience for
+which the project is suitable.  Possible values are:
+
+@table @samp
+@item 0
+Unknown (user level is not set yet);
+
+@item 1
+Beginner;
+
+@item 2
+Intermediate;
+
+@item 3
+Advanced.
+
+@end table
+@end defcv
+
+@defcv Column directory_project short_description
+One-line short description of the project.
+@end defcv
+
+@defcv Column directory_project full_description
+Longer text description of the project.  Paragraphs are marked up in
+HTML-like manner with surrounding @code{<p>} and @code{</p>}, except
+for the first paragraph, which need not to be marked this way.
+@end defcv
+
+@defcv Column directory_project entry_compiled_by
+Name and e-mail address of the person who filled this project record
+in the database.
+@end defcv
+
+@defcv Column directory_project updated
+Stamp of the last time when this project record was updated.
+@end defcv
+
+@defcv Column directory_project gnu
+Boolean value pointing whether this project is official part of the
+GNU project or not.
+
+@table @code
+@item true
+Part of the GNU project;
+
+@item false
+Not part of the GNU project.
+
+@end table
+@end defcv
+
+@defcv Column directory_project documentation
+Plain text containing pointers to various project documentation,
+available online (if any).
+@end defcv
+
+@defcv Column directory_project screen_shot
+Currently unused.
+@end defcv
+
+@defcv Column directory_project source_template
+Unknown purpose. (FIXME)
+@end defcv
+
+@defcv Column directory_project comments
+Free text with HTML markup.  Usually contains a copyright notice.
+Currently this value is not displayed to users on the web.
+@end defcv
+
+@defcv Column directory_project status
+FIXME
+Possible values are:
+
+@table @samp
+@item 1
+Published.  The project is visible to users.
+
+@item 2
+FIXME. The project is not visible to users.
+
+@item 3
+FIXME. The project is not visible to users.
+
+@item 4
+FIXME. The project is not visible to users.
+@end table
+@end defcv
+
+@defcv Column directory_project checkout_command
+Shell command used to checkout the current sources from the public
+source code repository (if any).
+@end defcv
+
+@defcv Column directory_project rating_count
+The number of users that took the action to rate the project.
+@end defcv
+
+@defcv Column directory_project avg_rating
+The average project rating in the scale 0-5.
+@end defcv
+
+@defcv Column directory_project internal_notes
+Free text reserved for notes by the directory maintainers.  This text
+is not published on the web.
+@end defcv
+
+
+@subheading @command{psql} description
+
+@verbatim
+                                       Table "public.directory_project"
+      Column       |          Type           |                           Modifiers                            
+-------------------+-------------------------+----------------------------------------------------------------
+ id                | integer                 | not null default nextval('directory_project_id_seq'::regclass)
+ name              | character varying(80)   | not null
+ slug              | character varying(80)   | not null
+ user_level        | character varying(1)    | not null
+ short_description | character varying(350)  | not null
+ full_description  | text                    | not null
+ entry_compiled_by | character varying(60)   | not null
+ updated           | date                    | not null
+ gnu               | boolean                 | not null
+ documentation     | text                    | 
+ screen_shot       | character varying(100)  | 
+ source_template   | character varying(200)  | 
+ comments          | text                    | 
+ status            | character varying(1)    | not null
+ checkout_command  | character varying(1000) | 
+ rating_count      | integer                 | not null
+ avg_rating        | numeric(4,2)            | not null
+ internal_notes    | text                    | 
+Indexes:
+    "directory_project_pkey" PRIMARY KEY, btree (id)
+    "directory_project_slug_uniq" UNIQUE, btree (slug)
+@end verbatim
+
+@node directory_project_categories, directory_project_computer_languages, directory_project, Project
+@section @code{directory_project_categories}
+
+Represents a relationship between a project (@pxref{Project}) and a
+category (@pxref{Category}).
+
+@defcv Column directory_project_caterogies id
+Primary key.
+@end defcv
+
+@defcv Column directory_project_caterogies project_id
+The id of the project record (@pxref{directory_project}) associated
+with the category.
+@end defcv
+
+@defcv Column directory_project_categories category_id
+The id of the category record (@pxref{directory_category}) associated
+with the project.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                            Table "public.directory_project_categories"
+   Column    |  Type   |                                 Modifiers                                 
+-------------+---------+---------------------------------------------------------------------------
+ id          | integer | not null default nextval('directory_project_categories_id_seq'::regclass)
+ project_id  | integer | not null
+ category_id | integer | not null
+Indexes:
+    "directory_project_categories_pkey" PRIMARY KEY, btree (id)
+    "directory_project_categories_project_id_key" UNIQUE, btree (project_id, category_id)
+Foreign-key constraints:
+    "directory_project_categories_category_id_fkey" FOREIGN KEY (category_id) REFERENCES directory_category(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_project_categories_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node directory_project_computer_languages, directory_project_keywords, directory_project_categories, Project
+@section @code{directory_project_computer_languages}
+
+Represents a relationship between project (@pxref{Project}) and
+computer language (@pxref{Computer Language}).
+
+@defcv Column directory_project_computer_languages id
+Primary key.
+@end defcv
+
+@defcv Column directory_project_computer_languages project_id
+The id of the project record (@pxref{directory_project}) associated
+with the computer language.
+@end defcv
+
+@defcv Column directory_project_computer_languages computerlanguage_id
+The id of the computer language record
+(@pxref{directory_computerlanguage}) associated with the project.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                               Table "public.directory_project_computer_languages"
+       Column        |  Type   |                                     Modifiers                                     
+---------------------+---------+-----------------------------------------------------------------------------------
+ id                  | integer | not null default nextval('directory_project_computer_languages_id_seq'::regclass)
+ project_id          | integer | not null
+ computerlanguage_id | integer | not null
+Indexes:
+    "directory_project_computer_languages_pkey" PRIMARY KEY, btree (id)
+    "directory_project_computer_languages_project_id_key" UNIQUE, btree (project_id, computerlanguage_id)
+Foreign-key constraints:
+    "directory_project_computer_languages_computerlanguage_id_fkey" FOREIGN KEY (computerlanguage_id) REFERENCES directory_computerlanguage(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_project_computer_languages_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node directory_project_keywords, directory_project_related, directory_project_computer_languages, Project
+@section @code{directory_project_keywords}
+
+Represents an association between project (@pxref{Project}) and
+keyword (@pxref{Keyword}).
+
+@defcv Column directory_project_keywords id
+Primary key.
+@end defcv
+
+@defcv Column directory_project_keywords project_id
+The id of the project record (@pxref{directory_project}) associated
+with the keyword.
+@end defcv
+
+@defcv Column directory_project_keywords keyword_id
+The id of the keyword record (@pxref{directory_keyword}) associated
+with the project.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                           Table "public.directory_project_keywords"
+   Column   |  Type   |                                Modifiers                                
+------------+---------+-------------------------------------------------------------------------
+ id         | integer | not null default nextval('directory_project_keywords_id_seq'::regclass)
+ project_id | integer | not null
+ keyword_id | integer | not null
+Indexes:
+    "directory_project_keywords_pkey" PRIMARY KEY, btree (id)
+    "directory_project_keywords_project_id_key" UNIQUE, btree (project_id, keyword_id)
+Foreign-key constraints:
+    "directory_project_keywords_keyword_id_fkey" FOREIGN KEY (keyword_id) REFERENCES directory_keyword(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_project_keywords_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node directory_project_related,  , directory_project_keywords, Project
+@section @code{directory_project_related}
+
+Represents a directed edge (arrow) from a (tail) project to another
+(head) project.  The set of all records in this table form the edges
+of a directed graph, where project records (@pxref{directory_project})
+are graph's nodes.
+
+@defcv Column directory_project_related id
+Primary key.
+@end defcv
+
+@defcv Column directory_project_related from_project_id
+The id of the tail project record (@pxref{directory_project}).
+@end defcv
+
+@defcv Column directory_project_related to_project_id
+The id of the head project record (@pxref{directory_project}).
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                              Table "public.directory_project_related"
+     Column      |  Type   |                               Modifiers                                
+-----------------+---------+------------------------------------------------------------------------
+ id              | integer | not null default nextval('directory_project_related_id_seq'::regclass)
+ from_project_id | integer | not null
+ to_project_id   | integer | not null
+Indexes:
+    "directory_project_related_pkey" PRIMARY KEY, btree (id)
+    "directory_project_related_from_project_id_key" UNIQUE, btree (from_project_id, to_project_id)
+Foreign-key constraints:
+    "directory_project_related_from_project_id_fkey" FOREIGN KEY (from_project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_project_related_to_project_id_fkey" FOREIGN KEY (to_project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Category, Computer Language, Project, Essential Concepts
+@chapter Category
+
+Project entries in the Free Software Directory are organized in
+categories.  Category is a general topic of some sort (for example,
+Science, Education, Audio, etc.) that classifies a project.  A single
+project can be filed in more than one category.
+
+Categories are organized to form a tree hierarchy, where every
+category (except one) must have exactly one parent category.  There is
+a single category with slug @code{index} and name @code{Top} that has
+no parent and serves as a tree root.  All other categories have the
+@code{Top} category as it's parent, either directly or indirectly.
+
+Categories are represented in the table @code{directory_category}
+(@pxref{directory_category}).  Assosiations between projects and
+categories (information about which project is filled in which
+category) are stored in the table @code{directory_project_categories}
+(@pxref{directory_project_categories}).
+
+@menu
+* directory_category::
+@end menu
+
+@node directory_category,,, Category
+@section @code{directory_category}
+
+@defcv Column directory_category id
+Primary key.
+@end defcv
+
+@defcv Column directory_category name
+Human readable name of the category.
+@end defcv
+
+@defcv Column directory_category slug
+Short system name of the category, free of funny characters.
+@end defcv
+
+@defcv Column directory_category description
+Long, human readable description.  Usually empty.
+@end defcv
+
+@defcv Column directory_category parent_category_id
+If not null, points to the @code{id} of the parent category.  Thus,
+all categories in the database form a tree structure where root is
+this category for which @code{parent_category_id} is @code{NULL}.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                       Table "public.directory_category"
+       Column       |          Type          |                            Modifiers                            
+--------------------+------------------------+-----------------------------------------------------------------
+ id                 | integer                | not null default nextval('directory_category_id_seq'::regclass)
+ name               | character varying(60)  | not null
+ slug               | character varying(50)  | not null
+ description        | character varying(120) | not null
+ parent_category_id | integer                | 
+Indexes:
+    "directory_category_pkey" PRIMARY KEY, btree (id)
+    "directory_category_slug_uniq" UNIQUE, btree (slug)
+    "directory_category_parent_category_id" btree (parent_category_id)
+Foreign-key constraints:
+    "parent_category_id_refs_id_349faff9" FOREIGN KEY (parent_category_id) REFERENCES directory_category(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Computer Language, Entity, Category, Essential Concepts
+@chapter Computer Language
+
+The Free Software Directory keeps a list of all computer languages
+used to implement free software projects.  The list is represented in
+the table @code{directory_computerlanguage}
+(@pxref{directory_computerlanguage}).
+
+A project is usually implemented in one or more computer languages.
+For example, Emacs is written in C and Lisp, and GnuCash is written in
+C and Scheme.  This relationship between projects and computer
+languages is represented in the table
+@code{directory_project_computer_languages}
+(@pxref{directory_project_computer_languages}).
+
+@menu
+* directory_computerlanguage::
+@end menu
+
+@node directory_computerlanguage,,, Computer Language
+@section @code{directory_computerlanguage}
+
+@defcv Column directory_computerlanguage id
+Primary key.
+@end defcv
+
+@defcv Column directory_computerlanguage name
+Common name of the language in human-readable form.  For example
+@code{C}, @code{Lisp}, etc.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                Table "public.directory_computerlanguage"
+ Column |         Type          |                                Modifiers                                
+--------+-----------------------+-------------------------------------------------------------------------
+ id     | integer               | not null default nextval('directory_computerlanguage_id_seq'::regclass)
+ name   | character varying(80) | not null
+Indexes:
+    "directory_computerlanguage_pkey" PRIMARY KEY, btree (id)
+    "directory_computerlanguage_name_uniq" UNIQUE, btree (name)
+@end verbatim
+
+@node Entity, Interface, Computer Language, Essential Concepts
+@chapter Entity
+
+FIXME
+
+@menu
+* directory_entity::
+* directory_entityrole::
+@end menu
+
+@node directory_entity, directory_entityrole,, Entity
+@section @code{directory_entity}
+
+@defcv Column directory_entity id
+Primary key.
+@end defcv
+
+@defcv Column directory_entity name
+Common name of the person, organisation or team.
+@end defcv
+
+@defcv Column directory_entity url
+Homepage of the entity.  Currently is usually empty.
+@end defcv
+
+@defcv Column directory_entity email
+Email address for contact.  Currently almost all entity records have
+an email filled in.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                 Table "public.directory_entity"
+ Column |          Type          |                           Modifiers                           
+--------+------------------------+---------------------------------------------------------------
+ id     | integer                | not null default nextval('directory_entity_id_seq'::regclass)
+ name   | character varying(100) | not null
+ url    | character varying(500) | 
+ email  | character varying(75)  | 
+Indexes:
+    "directory_entity_pkey" PRIMARY KEY, btree (id)
+@end verbatim
+
+@node directory_entityrole,, directory_entity, Entity
+@section @code{directory_entityrole}
+
+Represents a relationship between an entity (@pxref{Entity}) and a
+project (@pxref{Project}).
+
+@defcv Column directory_entityrole id
+Primary key.
+@end defcv
+
+@defcv Column directory_entityrole project_id
+The id of the project record (@pxref{directory_project}) associated
+with the entity.
+@end defcv
+
+@defcv Column directory_entityrole entity_id
+The id of the entity record (@pxref{directory_entity}) associated with
+the project.
+@end defcv
+
+@defcv Column directory_entityrole role
+@table @samp
+@item 1
+Maintainer
+
+@item 2
+Contributor
+
+@item 3
+Developer
+
+@item 4
+Sponsor
+@end table
+@end defcv
+
+@defcv Column directory_entityrole private
+Boolean value pointing whether this role shouldn't be displayed on the
+web.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                  Table "public.directory_entityrole"
+   Column   |         Type         |                             Modifiers                             
+------------+----------------------+-------------------------------------------------------------------
+ id         | integer              | not null default nextval('directory_entityrole_id_seq'::regclass)
+ project_id | integer              | not null
+ entity_id  | integer              | not null
+ role       | character varying(1) | not null
+ private    | boolean              | default false
+Indexes:
+    "directory_entityrole_pkey" PRIMARY KEY, btree (id)
+    "directory_entityrole_entity_id" btree (entity_id)
+    "directory_entityrole_project_id" btree (project_id)
+Foreign-key constraints:
+    "directory_entityrole_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+    "entity_id_refs_id_463c73" FOREIGN KEY (entity_id) REFERENCES directory_entity(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Interface, IRC Network, Entity, Essential Concepts
+@chapter Interface
+
+Computer programs are used directly by users or by other programs
+using interfaces.  The Free Software Directory keeps a list of all
+interfaces provided by free software projects.  The list is
+represented in the table @code{directory_interface}
+(@pxref{directory_interface}).
+
+FIXME: explain relationship between versions and interfaces.
+@c A project could provide one or more interfaces, for example
+@c graphical interface (using the X Window System) and a console
+@c interface.
+
+@menu
+* directory_interface::
+@end menu
+
+@node directory_interface,,, Interface
+@section @code{directory_interface}
+
+@defcv Column directory_interface id
+Primary key.
+@end defcv
+
+@defcv Column directory_interface id
+Common name of the interface in human-readable form.  For example
+@code{Command Line}, @code{X Window System}, @code{Web}, etc.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                Table "public.directory_interface"
+ Column |         Type          |                            Modifiers                             
+--------+-----------------------+------------------------------------------------------------------
+ id     | integer               | not null default nextval('directory_interface_id_seq'::regclass)
+ name   | character varying(25) | not null
+Indexes:
+    "directory_interface_pkey" PRIMARY KEY, btree (id)
+    "directory_interface_name_uniq" UNIQUE, btree (name)
+@end verbatim
+
+@node IRC Network, IRC Resource, Interface, Essential Concepts
+@chapter IRC Network
+
+FIXME
+
+@menu
+* directory_ircnetwork::
+@end menu
+
+@node directory_ircnetwork,,, IRC Network
+@section @code{directory_ircnetwork}
+
+FIXME
+
+@subheading @command{psql} description
+
+@verbatim
+                                 Table "public.directory_ircnetwork"
+ Column  |          Type          |                             Modifiers                             
+---------+------------------------+-------------------------------------------------------------------
+ id      | integer                | not null default nextval('directory_ircnetwork_id_seq'::regclass)
+ network | character varying(100) | not null
+Indexes:
+    "directory_ircnetwork_pkey" PRIMARY KEY, btree (id)
+    "directory_ircnetwork_network_uniq" UNIQUE, btree (network)
+@end verbatim
+
+@node IRC Resource, Keyword, IRC Network, Essential Concepts
+@chapter IRC Resource
+
+FIXME
+
+@menu
+* directory_ircresource::
+@end menu
+
+@node directory_ircresource,,, IRC Resource
+@section @code{directory_ircresource}
+
+FIXME
+
+@subheading @command{psql} description
+
+@verbatim
+                                   Table "public.directory_ircresource"
+   Column   |          Type          |                             Modifiers                              
+------------+------------------------+--------------------------------------------------------------------
+ id         | integer                | not null default nextval('directory_ircresource_id_seq'::regclass)
+ channel    | character varying(100) | not null
+ purpose    | character varying(1)   | not null
+ network_id | integer                | not null
+ project_id | integer                | not null
+Indexes:
+    "directory_ircresource_pkey" PRIMARY KEY, btree (id)
+    "directory_ircresource_network_id" btree (network_id)
+    "directory_ircresource_project_id" btree (project_id)
+Foreign-key constraints:
+    "directory_ircresource_network_id_fkey" FOREIGN KEY (network_id) REFERENCES directory_ircnetwork(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_ircresource_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Keyword, Legacy Category, IRC Resource, Essential Concepts
+@chapter Keyword
+
+Projects (@pxref{Project}) in the directory can be tagged with one or
+more keywords.  This way, projects could be discovered not only by
+their name or category (@pxref{Category}), but also by association
+with a keyword.
+
+The list of all keywords is stored in the table
+@code{directory_keyword} (@pxref{directory_keyword}).  Assosiations
+between projects and keywords are stored in the table
+@code{directory_project_keywords}
+(@pxref{directory_project_keywords}).
+
+@menu
+* directory_keyword::
+@end menu
+
+@node directory_keyword,,, Keyword
+@section @code{directory_keyword}
+
+@defcv Column directory_keyword id
+Primary key.
+@end defcv
+
+@defcv Column directory_keyword keyword
+The keyword (or phrase) itself in plantext.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                 Table "public.directory_keyword"
+ Column  |         Type          |                           Modifiers                            
+---------+-----------------------+----------------------------------------------------------------
+ id      | integer               | not null default nextval('directory_keyword_id_seq'::regclass)
+ keyword | character varying(80) | not null
+Indexes:
+    "directory_keyword_pkey" PRIMARY KEY, btree (id)
+    "directory_keyword_keyword_uniq" UNIQUE, btree (keyword)
+@end verbatim
+
+@node Legacy Category, License, Keyword, Essential Concepts
+@chapter Legacy Category
+
+FIXME
+
+@menu
+* directory_legacycategory::
+@end menu
+
+@node directory_legacycategory,,, Legacy Category
+@section @code{directory_legacycategory}
+
+FIXME
+
+@subheading @command{psql} description
+
+@verbatim
+                                   Table "public.directory_legacycategory"
+   Column    |          Type          |                               Modifiers                               
+-------------+------------------------+-----------------------------------------------------------------------
+ id          | integer                | not null default nextval('directory_legacycategory_id_seq'::regclass)
+ category_id | integer                | not null
+ hierarchy   | character varying(100) | not null
+Indexes:
+    "directory_legacycategory_pkey" PRIMARY KEY, btree (id)
+    "directory_legacycategory_category_id" btree (category_id)
+Foreign-key constraints:
+    "directory_legacycategory_category_id_fkey" FOREIGN KEY (category_id) REFERENCES directory_category(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node License, Software Requirement, Legacy Category, Essential Concepts
+@chapter License
+
+FIXME
+
+@menu
+* directory_license::
+@end menu
+
+@node directory_license,,, License
+@section @code{directory_license}
+
+FIXME
+
+@subheading @command{psql} description
+
+@verbatim
+                                   Table "public.directory_license"
+    Column    |         Type          |                           Modifiers                            
+--------------+-----------------------+----------------------------------------------------------------
+ id           | integer               | not null default nextval('directory_license_id_seq'::regclass)
+ slug         | character varying(50) | not null
+ display_name | character varying(80) | not null
+ full_text    | text                  | not null
+Indexes:
+    "directory_license_pkey" PRIMARY KEY, btree (id)
+    "directory_license_slug_uniq" UNIQUE, btree (slug)
+@end verbatim
+
+@node Software Requirement, Subprogram, License, Essential Concepts
+@chapter Software Requirement
+
+FIXME
+
+@menu
+* directory_softwarerequirement::
+@end menu
+
+@node directory_softwarerequirement,,, Software Requirement
+@section @code{directory_softwarerequirement}
+
+FIXME
+
+@subheading @command{psql} description
+
+@verbatim
+                                   Table "public.directory_softwarerequirement"
+   Column   |          Type          |                                 Modifiers                                  
+------------+------------------------+----------------------------------------------------------------------------
+ id         | integer                | not null default nextval('directory_softwarerequirement_id_seq'::regclass)
+ name       | character varying(200) | not null
+ project_id | integer                | not null
+ purpose    | character varying(1)   | not null
+Indexes:
+    "directory_softwarerequirement_pkey" PRIMARY KEY, btree (id)
+    "directory_softwarerequirement_project_id" btree (project_id)
+Foreign-key constraints:
+    "directory_softwarerequirement_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Subprogram, Version, Software Requirement, Essential Concepts
+@chapter Subprogram
+
+FIXME
+
+@menu
+* directory_subprogram::
+@end menu
+
+@node directory_subprogram,,, Subprogram
+@section @code{directory_subprogram}
+
+FIXME
+
+@subheading @command{psql} description
+
+@verbatim
+                                  Table "public.directory_subprogram"
+   Column   |         Type          |                             Modifiers                             
+------------+-----------------------+-------------------------------------------------------------------
+ id         | integer               | not null default nextval('directory_subprogram_id_seq'::regclass)
+ name       | character varying(80) | 
+ project_id | integer               | not null
+Indexes:
+    "directory_subprogram_pkey" PRIMARY KEY, btree (id)
+    "directory_subprogram_project_id" btree (project_id)
+Foreign-key constraints:
+    "directory_subprogram_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Version, Network Resource, Subprogram, Essential Concepts
+@chapter Version
+
+Over time, a typical software project (@pxref{Project}) makes one or
+more releases, or is available in more than one variant -- stable,
+testing or development, each suitable for specific audience.  Those
+different releases of a project are called @emph{versions} in the
+terms of the Free Software Database.  A project could have many
+versions, but one version belongs exactly to one project.  The most
+important attributes of a version are stored in the
+@code{directory_version} table (@pxref{directory_version}).
+
+Each version could provide it's own set of interfaces
+(@pxref{Interface}).  The information about what interfaces are
+provided by a version is stored in the
+@code{directory_version_interfaces} table
+(@pxref{directory_version_interfaces}).
+
+Also, a version could come with it's own license (or set of licenses).
+(@pxref{License}).  The information about which licences are
+applicable for a version is stored in the
+@code{directory_version_licenses} table
+(@pxref{directory_version_licenses}).
+
+@menu
+* directory_version::
+* directory_version_interfaces::
+* directory_version_licenses::
+@end menu
+
+@node directory_version, directory_version_interfaces,, Version
+@section @code{directory_version}
+
+@defcv Column directory_version id
+Primary key.
+@end defcv
+
+@defcv Column directory_version name
+Unique string that identifies the version among all other versions of
+the same project.  Usually contains the so called version number, for
+example @samp{21.1} or @samp{1.0beta}.  When such number is not
+available, this column contains the string literal
+@samp{NO_VERSION_DATA}.
+@end defcv
+
+@defcv Column directory_version date
+The date when this version is released.
+@end defcv
+
+@defcv Column directory_version status
+Code maturity.  Possible values are:
+
+@table @samp
+@item 2
+Alpha
+
+@item 3
+Beta
+
+@item 4
+Developmental
+
+@item 5
+Testing
+
+@item 6
+Unstable
+
+@item 7
+Stable
+
+@item 8
+Mature
+
+@end table
+@end defcv
+
+@defcv Column directory_version project_id
+The id of the project record (@pxref{directory_project}) which has
+released this version.
+@end defcv
+
+@defcv Column directory_version notes
+Arbitrary string, visualised on the web next to the version's
+@code{name}.
+@end defcv
+
+@defcv Column directory_version license_verified_by_id
+The id of the directory operator (FIXME: reference to auth_user) that
+is responsible for license verification.
+@end defcv
+
+@defcv Column directory_version license_verified_on
+The date on which the license verification is completed.
+@end defcv
+
+@defcv Column directory_version source_archive
+Currently unused.
+@end defcv
+
+@defcv Column directory_version source_code
+Provides means of retrieving the source code.  Usually contains a
+public URL of the release tarball.  If such an URL is not available
+for some reason, then the column contains notes explaining other means
+of retrieving the source code, like using source control system or
+person that should be contacted.
+@end defcv
+
+@defcv Column directory_version deb_system
+Currently unused.
+@end defcv
+
+@defcv Column directory_version rpm_system
+Currently unused.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                         Table "public.directory_version"
+         Column         |          Type          |                           Modifiers                            
+------------------------+------------------------+----------------------------------------------------------------
+ id                     | integer                | not null default nextval('directory_version_id_seq'::regclass)
+ name                   | character varying(20)  | not null
+ date                   | date                   | not null
+ status                 | character varying(1)   | not null
+ project_id             | integer                | not null
+ notes                  | text                   | 
+ license_verified_by_id | integer                | not null
+ license_verified_on    | date                   | not null
+ source_archive         | character varying(100) | 
+ source_code            | character varying(500) | not null
+ deb_system             | character varying(500) | 
+ rpm_system             | character varying(500) | 
+Indexes:
+    "directory_version_pkey" PRIMARY KEY, btree (id)
+    "directory_version_license_verified_by_id" btree (license_verified_by_id)
+    "directory_version_project_id" btree (project_id)
+Foreign-key constraints:
+    "directory_version_license_verified_by_id_fkey" FOREIGN KEY (license_verified_by_id) REFERENCES auth_user(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_version_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node directory_version_interfaces, directory_version_licenses, directory_version, Version
+@section @code{directory_version_interfaces}
+
+Represents a relationship between a version (@pxref{Version}) and an
+interface (@pxref{Interface}).
+
+@defcv Column directory_version_interfaces id
+Primary key.
+@end defcv
+
+@defcv Column directory_version_interfaces version_id
+The id of the version record (@pxref{directory_version}) associated
+with the interface.
+@end defcv
+
+@defcv Column directory_version_interfaces interface_id
+The id of the interface record (@pxref{directory_interface})
+associated with the version.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                            Table "public.directory_version_interfaces"
+    Column    |  Type   |                                 Modifiers                                 
+--------------+---------+---------------------------------------------------------------------------
+ id           | integer | not null default nextval('directory_version_interfaces_id_seq'::regclass)
+ version_id   | integer | not null
+ interface_id | integer | not null
+Indexes:
+    "directory_version_interfaces_pkey" PRIMARY KEY, btree (id)
+    "directory_version_interfaces_version_id_key" UNIQUE, btree (version_id, interface_id)
+Foreign-key constraints:
+    "directory_version_interfaces_interface_id_fkey" FOREIGN KEY (interface_id) REFERENCES directory_interface(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_version_interfaces_version_id_fkey" FOREIGN KEY (version_id) REFERENCES directory_version(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node directory_version_licenses,, directory_version_interfaces, Version
+@section @code{directory_version_licenses}
+
+Represents a relationship between a version (@pxref{Version}) and a
+license (@pxref{License}).
+
+@defcv Column directory_version_licenses id
+Primary key.
+@end defcv
+
+@defcv Column directory_version_licenses version_id
+The id of the version record (@pxref{directory_version}) associated
+with the license.
+@end defcv
+
+@defcv Column directory_version_licenses license_id
+The id of the license record (@pxref{directory_license}) associated
+with the version.
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                           Table "public.directory_version_licenses"
+   Column   |  Type   |                                Modifiers                                
+------------+---------+-------------------------------------------------------------------------
+ id         | integer | not null default nextval('directory_version_licenses_id_seq'::regclass)
+ version_id | integer | not null
+ license_id | integer | not null
+Indexes:
+    "directory_version_licenses_pkey" PRIMARY KEY, btree (id)
+    "directory_version_licenses_version_id_key" UNIQUE, btree (version_id, license_id)
+Foreign-key constraints:
+    "directory_version_licenses_license_id_fkey" FOREIGN KEY (license_id) REFERENCES directory_license(id) DEFERRABLE INITIALLY DEFERRED
+    "directory_version_licenses_version_id_fkey" FOREIGN KEY (version_id) REFERENCES directory_version(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Network Resource, Not Interesting, Version, Essential Concepts
+@chapter Network Resource
+
+A typical free software project publishes various kinds of network
+resources -- like homepage, mailing list archives or newsgroups.  Most
+of those various kinds of resources can be addressed to a specific
+audience.  For example, a project could use two different mailing
+lists -- one intended for general users and another for developers.
+Such network resources are represented in the table
+@code{directory_projectwebresource}
+(@pxref{directory_projectwebresource}).
+
+@menu
+* directory_projectwebresource::
+@end menu
+
+@node directory_projectwebresource,  , Network Resource, Network Resource
+@section @code{directory_projectwebresource}
+
+The name of this table is somewhat misleading since it keeps records
+for various kind of network resources, not just web addresses.
+
+@defcv Column directory_projectwebresource id
+Primary key.
+@end defcv
+
+@defcv Column directory_projectwebresource link
+Network address.  This may be an URL, email address, etc. according to
+the value of the @code{kind} column.
+@end defcv
+
+@defcv Column directory_projectwebresource project_id
+The id of the project record (@pxref{directory_project}) for which
+this resource is about.
+@end defcv
+
+@defcv Column directory_projectwebresource audience
+Intended audience that might find this resource useful.  Possible
+values are:
+
+@table @samp
+@item 1
+Developers
+
+@item 2
+User Support
+
+@item 3
+Bug Tracking
+
+@item 4
+Announcement
+
+@item 5
+General
+@end table
+@end defcv
+
+@defcv Column directory_projectwebresource kind
+FIXME.  Possible values are:
+
+@table @samp
+@item 1
+Mailing List Subscribe
+
+@item 2
+Mailing List Info/Archive
+
+@item 3
+Forum
+
+@item 4
+VCS Repository Webview
+
+@item 5
+Homepage
+
+@item 6
+Bug Tracker
+
+@item 7
+ChangeLog
+
+@item 8
+E-mail
+
+@item 9
+Newsgroup (NNTP)
+
+@item 10
+Paid support information.  The link usually contains free text with
+inline URLs, for example: @samp{Paid technical support available from
+http://foo.com/support.html}.
+
+@item 11
+Download
+@end table
+
+@end defcv
+
+@subheading @command{psql} description
+
+@verbatim
+                                   Table "public.directory_projectwebresource"
+   Column   |          Type           |                                 Modifiers                                 
+------------+-------------------------+---------------------------------------------------------------------------
+ id         | integer                 | not null default nextval('directory_projectwebresource_id_seq'::regclass)
+ link       | character varying(1000) | not null
+ project_id | integer                 | not null
+ audience   | character varying(2)    | not null
+ kind       | character varying(2)    | not null
+Indexes:
+    "directory_projectwebresource_pkey" PRIMARY KEY, btree (id)
+    "directory_projectwebresource_project_id" btree (project_id)
+Foreign-key constraints:
+    "directory_projectwebresource_project_id_fkey" FOREIGN KEY (project_id) REFERENCES directory_project(id) DEFERRABLE INITIALLY DEFERRED
+@end verbatim
+
+@node Not Interesting, Index, Network Resource, Top
+@chapter Tables that are not directly related to the FSD data
+
+@itemize
+@item
+auth_group
+
+@item
+auth_group_permissions
+
+@item
+auth_message
+
+@item
+auth_permission
+
+@item
+auth_user
+
+@item
+auth_user_groups
+
+@item
+auth_user_user_permissions
+
+@item
+django_admin_log
+
+@item
+django_content_type
+
+@item
+django_redirect
+
+@item
+django_session
+
+@item
+django_site
+@end itemize
+
+@node Index, Copying This Manual, Not Interesting, Top
+@unnumbered Index
+
+@printindex cp
+
+@node Copying This Manual,  , Index, Top
+@appendix GNU Free Documentation License
+
+FIXME: Insert GFDL here.
+
+@bye

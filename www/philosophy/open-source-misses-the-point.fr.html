@@ -11,7 +11,21 @@ Free Software Foundation</title>
 <!--#include virtual="/server/banner.fr.html" -->
 <h2>En quoi l'open source perd de vue l'éthique du logiciel libre</h2>
 
-<p>par <strong>Richard Stallman</strong></p>
+<p class="byline">par Richard Stallman</p>
+
+<div class="article">
+
+<blockquote class="comment"><p>
+Les termes « logiciel libre » et « open source » recouvrent à peu près la
+même gamme de logiciels. Cependant, ils disent des choses profondément
+différentes sur ces logiciels, car ils se basent sur des valeurs
+différentes. Le mouvement du logiciel libre fait campagne pour la liberté
+des utilisateurs de l'informatique ; c'est un mouvement qui lutte pour la
+liberté et la justice. L'idéologie open source, par contre, met surtout
+l'accent sur les avantages pratiques et ne fait pas campagne pour des
+principes. C'est pourquoi nous ne sommes pas d'accord avec l'open source et
+n'utilisons pas ce terme.
+</p></blockquote>
 
 <p>Quand on dit qu'un logiciel est « libre » <cite>[free]</cite>, on entend par
 là qu'il respecte <a href="/philosophy/free-sw.html">les libertés
@@ -46,8 +60,8 @@ développement du système d'exploitation libre GNU, afin de pouvoir éviter
 les systèmes d'exploitation non libres qui refusent la liberté à leurs
 utilisateurs. Durant les années 80, nous avons développé la majeure partie
 des composants essentiels de ce système et conçu la <a
-href="/licenses/gpl.html">licence publique générale GNU </a> (GNU <acronym
-title="General Public License">GPL</acronym>), une licence destinée
+href="/licenses/gpl.html">licence publique générale GNU </a> (GNU <abbr
+title="General Public License">GPL</abbr>), une licence destinée
 spécifiquement à protéger la liberté de tous les utilisateurs d'un
 programme.</p>
 
@@ -71,7 +85,13 @@ pour l'open source. On associa rapidement « open source » à des idées et d
 arguments basés sur des valeurs utilitaires comme la fabrication ou la
 possession de logiciels puissants et fiables. La plupart des défenseurs de
 l'open source se sont depuis ralliés à ces idées et ils continuent à faire
-cette association.</p>
+cette association. La plupart des discussions sur l'open source ne
+s'intéressent pas au bien et au mal, seulement à la popularité et au
+succès. En voici <a
+href="http://www.linuxinsider.com/story/Open-Source-Is-Woven-Into-the-Latest-Hottest-Trends-78937.html">
+un exemple typique</a>. Il est vrai qu'une minorité de partisans de l'open
+source disent maintenant que la liberté est en jeu, mais ils ne sont pas
+très visibles parmi ceux qui disent le contraire.</p>
 
 <p>Les deux expressions décrivent à peu près la même catégorie de logiciel,
 mais elles représentent des points de vue basés sur des valeurs
@@ -81,11 +101,7 @@ mouvement du logiciel libre, ce dernier représente un impératif éthique,
 l'indispensable respect de la liberté de l'utilisateur. La philosophie de
 l'open source, pour sa part, envisage uniquement les enjeux pratiques, en
 termes de performance. Elle dit que le logiciel non libre est une solution
-sous-optimale au problème pratique à résoudre. La plupart des discussions
-sur l'open source ne s'intéressent pas au bien et au mal, seulement à la
-popularité et au succès. En voici <a
-href="http://www.linuxinsider.com/story/Open-Source-Is-Woven-Into-the-Latest-Hottest-Trends-78937.html">
-un exemple typique</a>.</p>
+sous-optimale au problème pratique à résoudre.</p>
 
 <p>Pour le mouvement du logiciel libre, au contraire, le logiciel non libre est
 un problème sociétal, et la solution consiste à cesser de l'utiliser et à
@@ -119,23 +135,38 @@ exemple, « Open Watcom » est non libre parce que sa licence ne permet pas
 d'en faire une version modifiée et de l'utiliser en privé. Heureusement, les
 programmes utilisant ces licences sont rares.</p>
 
-<p>Plus important encore en pratique, beaucoup de produits embarquant des
-ordinateurs vérifient les signatures de leurs programmes exécutables de
-manière à empêcher les utilisateurs d'installer des exécutables différents ;
-seule une entreprise agréée peut faire des exécutables pouvant fonctionner
-dans l'appareil ou accéder à l'ensemble de ses capacités. Nous donnons à ces
-appareils le nom de « tyrans », et la pratique en question s'appelle
-« tivoïsation » d'après le produit (Tivo) dans lequel nous l'avons observée
-pour la première fois. Même si l'exécutable provient d'un code source libre,
-les utilisateurs ne peuvent pas en faire fonctionner de version modifiée ;
-l'exécutable n'est donc pas libre.</p>
+<p>De plus, lorsque le code source d'un programme a une licence faible, sans
+copyleft, des conditions supplémentaires non libres peuvent être ajoutées à
+la licence de ses exécutables. C'est ce que fait Microsoft avec <a
+href="https://code.visualstudio.com/License/">Visual Studio</a>, par
+exemple.</p>
 
-<p>Les critères de l'open source ne tiennent pas compte de ce problème ; ils
-s'intéressent uniquement à la licence du code source. Par conséquent ces
-exécutables non modifiables, quand ils sont obtenus à partir d'un code
-source comme Linux, qui est open source et libre, sont open source mais non
-libres. De nombreux produits Android contiennent des exécutables tivoïsés de
-Linux, non libres.</p>
+<p>Si ces exécutables correspondent exactement aux sources publiées, ils
+répondent aux critères de l'open source, mais pas à ceux du logiciel
+libre. Cependant, les utilisateurs peuvent dans ce cas recompiler les
+sources en exécutables libres et distribuer ces derniers.</p>
+
+<p>Enfin, le plus important en pratique est que beaucoup de produits
+manufacturés embarquant des ordinateurs vérifient les signatures de leurs
+programmes exécutables de manière à empêcher les utilisateurs d'installer
+des exécutables différents ; seule une entreprise agréée peut faire des
+exécutables pouvant fonctionner dans l'appareil ou accéder à l'ensemble de
+ses capacités. Nous donnons à ces appareils le nom de « tyrans », et la
+pratique en question s'appelle « tivoïsation » d'après le produit (Tivo)
+dans lequel nous l'avons observée pour la première fois. Même si
+l'exécutable provient d'un code source libre, les utilisateurs ne peuvent
+pas en faire fonctionner de version modifiée ; l'exécutable n'est donc pas
+libre, de fait.</p>
+
+<p>De nombreux produits sous Android contiennent des exécutables de Linux
+tivoïsés, bien que la licence de leur code source soit la GNU GPL
+(version 2). Nous avons fait en sorte d'interdire cette pratique dans la
+version 3.</p>
+
+<p>Les critères de l'open source s'intéressent uniquement à la licence du code
+source. Par conséquent ces exécutables non libres, quand ils sont obtenus à
+partir d'un code source comme Linux, qui est open source et libre, sont open
+source mais non libres.</p>
 
 <h3>Malentendus courants sur le « logiciel libre » et l'« open source »</h3>
 
@@ -195,11 +226,11 @@ pré-version et donner un retour confidentiel), ce que les développeurs de
 logiciels privateurs pratiquent depuis des décennies.</p>
 
 <p>La signification d'« open source » a été élargie au point d'englober les
-plans d'équipement qui sont <a
-href="http://www.theguardian.com/sustainable-business/2015/aug/27/texas-teenager-water-purifier-toxic-e-waste-pollution">
-publiés sans brevet</a>. Les plans d'équipements libres de brevets peuvent
-être des contributions louables à la société, mais l'expression « code
-source » ne peut pas leur être appliquée.</p>
+plans d'équipements qui sont <a
+href="http://www.theguardian.com/sustainable-business/2015/aug/27/texas-teenager-water-purifier-toxic-e-waste-pollution">publiés
+sans brevet</a>. Les plans d'équipements libres de brevets peuvent être des
+contributions louables à la société, mais l'expression « code source » ne
+peut pas leur être appliquée.</p>
 
 <p>Les partisans de l'open source essaient de traiter le problème en rappelant
 leur définition officielle, mais cette approche corrective est moins
@@ -231,8 +262,8 @@ limite, c'est devenu <a
 href="http://www.nytimes.com/2013/03/17/opinion/sunday/morozov-open-and-closed.html">
 une expression à la mode vide de sens</a>.</p>
 
-<h3>Des valeurs différentes peuvent amener à des conclusions similaires&hellip;
-mais pas toujours</h3>
+<h3>Des valeurs différentes peuvent amener à des conclusions similaires – mais
+pas toujours</h3>
 
 <p>Les groupes radicaux des années 60 avaient une réputation de sectarisme :
 certaines organisations se sont scindées en deux en raison de désaccords sur
@@ -250,7 +281,7 @@ comportement, comme de développer du logiciel libre.</p>
 
 <p>Par conséquent, les gens du mouvement du logiciel libre et du camp de l'open
 source travaillent souvent ensemble sur des projets concrets comme le
-développement logiciel. Il est remarquable que des point de vue
+développement logiciel. Il est remarquable que des points de vue
 philosophiques tellement divergents puissent si souvent motiver des
 personnes différentes à participer aux mêmes projets. Néanmoins, il y a des
 situations où ces vues fondamentalement différentes mènent à des actions
@@ -259,7 +290,7 @@ très différentes.</p>
 <p>L'open source repose sur l'idée qu'en permettant aux utilisateurs de
 modifier et redistribuer le logiciel, celui-ci en sortira plus puissant et
 plus fiable. Mais cela n'est pas garanti. Les développeurs de logiciels
-privateurs ne sont pas forcément incompétents. Parfois il produisent un
+privateurs ne sont pas forcément incompétents. Parfois ils produisent un
 programme qui est puissant et fiable, bien qu'il ne respecte pas les
 libertés des utilisateurs. Les activistes du logiciel libre et les
 enthousiastes de l'open source vont réagir très différemment à cette
@@ -278,26 +309,25 @@ faire mon travail autrement et soutenir un projet ayant pour but de
 développer une alternative libre. » Si nous accordons de la valeur à notre
 liberté, nous pouvons agir pour la conserver et la défendre.</p>
 
-<h3>Le logiciel puissant et fiable peut être mauvais</h3>
+<h3>Un logiciel puissant et fiable peut être mauvais</h3>
 
 <p>Le souhait que le logiciel soit puissant et fiable provient de l'idée que le
 logiciel est fait pour servir ses utilisateurs. S'il est puissant et fiable,
 il les sert mieux.</p>
 
 <p>Mais pour qu'on puisse dire d'un logiciel qu'il sert ses utilisateurs, il
-doit respecter leur liberté. Que dire si le logiciel est conçu pour les
-enchaîner ? Sa puissance signifie alors uniquement que les chaînes sont plus
-serrées. Les fonctionnalités malveillantes telles que l'espionnage des
-utilisateurs, les restrictions, les portes dérobées et les mises à jour
-forcées sont pratique courante dans les logiciels privateurs et certains
-partisans de l'open source veulent les introduire dans les programmes open
-source.</p>
+doit respecter leur liberté. Que dire s'il est conçu pour les enchaîner ? Sa
+puissance signifie alors uniquement que les chaînes sont plus serrées. Les
+fonctionnalités malveillantes telles que l'espionnage des utilisateurs, les
+restrictions, les portes dérobées et les mises à jour forcées sont pratique
+courante dans les logiciels privateurs et certains partisans de l'open
+source veulent les introduire dans les programmes open source.</p>
 
 <p>Sous la pression des maisons de disques et des producteurs de films, les
 logiciels destinés au grand public sont de plus en plus conçus
 spécifiquement pour lui imposer des restrictions. Cette fonctionnalité
 malveillante est connue sous le nom de gestion numérique des restrictions,
-ou <acronym title="Digital Restrictions Management">DRM</acronym> (voir <a
+ou <abbr title="Digital Restrictions Management">DRM</abbr> (voir <a
 href="http://defectivebydesign.org/">DefectiveByDesign.org</a>). Dans son
 esprit, c'est l'antithèse de la liberté que le logiciel libre vise à
 procurer. Et pas simplement dans l'esprit : étant donné que le but des
@@ -307,7 +337,7 @@ qui met en application ces dispositifs.</p>
 
 <p>Pourtant quelques défenseurs de l'open source ont proposé des « DRM open
 source ». Ils partent de l'idée qu'en publiant le code source de leur
-programme conçu pour restreindre votre accès aux médias chiffrés, et en
+programme conçu pour restreindre votre accès aux médias chiffrés et en
 autorisant d'autres personnes à le modifier, ils produiront un logiciel plus
 puissant et plus fiable pour imposer des restrictions aux utilisateurs comme
 vous. Il vous sera alors livré dans des appareils qui ne vous permettront
@@ -342,7 +372,7 @@ utilisateurs, particulièrement aux entreprises.</p>
 fondamental, ils évoquent habituellement l'idée de « faire cadeau » du code
 source à l'humanité. Présenter cela comme une bonne action exceptionnelle,
 allant au-delà de ce qu'exige la morale, laisse supposer que la distribution
-de logiciel privateur sans le code source est moralement légitime. </p>
+de logiciel privateur sans le code source est moralement légitime.</p>
 
 <p>Cette approche a prouvé son efficacité, à sa manière. La rhétorique de
 l'open source a convaincu beaucoup d'entreprises et de particuliers
@@ -428,7 +458,9 @@ libre et il te donne la liberté ! » plus souvent et plus fort que
 jamais. Chaque fois que vous dites « logiciel libre » plutôt qu'« open
 source » vous soutenez notre cause.</p>
 
-<h4>Notes</h4>
+</div>
+
+<h4>Note</h4>
 
 <!-- The article is incomplete (#793776) as of 21st January 2013.
 <p>
@@ -442,7 +474,7 @@ L'article de Lakhani et Wolf sur <a
 href="http://ocw.mit.edu/courses/sloan-school-of-management/15-352-managing-innovation-emerging-trends-spring-2005/readings/lakhaniwolf.pdf">la
 motivation des développeurs de logiciel libre</a> dit qu'une fraction
 considérable d'entre eux est motivée par la notion que le logiciel doit être
-libre. Ceci malgré que l'enquête ait été faite parmi les développeurs de
+libre. Ceci bien que l'enquête ait été faite parmi les développeurs de
 SourceForge, un site qui ne soutient pas le point de vue selon lequel il
 s'agit d'une question d'éthique.</p>
 
@@ -450,19 +482,24 @@ s'agit d'une question d'éthique.</p>
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.-->
 <hr /><b>Notes de traduction</b> <ol>
-<li id="TransNote1">Le mot anglais <cite>free</cite> a deux significations,
-« libre » (exemple : <cite>free speech</cite>, libre expression) et
-« gratuit » (exemple : <cite>free beer</cite>, bière gratuite). Il y a peu
-de chance qu'on fasse la confusion en français, car « entrée libre » est à
-peu près le seul cas où l'on peut donner à « libre » le sens de
-« gratuit » ; on constate malgré tout que le logiciel libre est souvent
-assimilé (par erreur) à du logiciel gratuit. <a href="#TransNote1-rev"
-class="nounderline">&#8593;</a></li>
-<li id="TransNote2"><cite>Open source</cite> : à code source ouvert. <a
-href="#TransNote2-rev" class="nounderline">&#8593;</a></li>
-<li id="TransNote3">Autre traduction de <cite>proprietary</cite> :
-propriétaire. <a href="#TransNote3-rev"
-class="nounderline">&#8593;</a></li></ol></div>
+<li><a id="TransNote1" href="#TransNote1-rev"
+class="nounderline">&#8593;</a> 
+Le mot anglais <cite>free</cite> a deux significations, « libre » (exemple :
+<cite>free speech</cite>, libre expression) et « gratuit » (exemple :
+<cite>free beer</cite>, bière gratuite). Il y a peu de chance qu'on fasse la
+confusion en français, car « entrée libre » est à peu près le seul cas où
+l'on peut donner à « libre » le sens de « gratuit » ; on constate malgré
+tout que le logiciel libre est souvent assimilé (par erreur) à du logiciel
+gratuit.</li>
+
+<li><a id="TransNote2" href="#TransNote2-rev"
+class="nounderline">&#8593;</a> 
+<cite>Open source</cite> : à code source ouvert.</li>
+
+<li><a id="TransNote3" href="#TransNote3-rev"
+class="nounderline">&#8593;</a> 
+Autre traduction de <cite>proprietary</cite> : propriétaire.</li>
+</ol></div>
 </div>
 
 <!-- for id="content", starts in the include above -->
@@ -502,7 +539,7 @@ traductions de nos pages web, reportez-vous au <a
 href="/server/standards/README.translations.html">guide de traduction</a>.</p>
 </div>
 
-<p>Copyright &copy; 2007, 2010, 2012, 2015, 2016 Richard Stallman</p>
+<p>Copyright &copy; 2007, 2010, 2012, 2015, 2016, 2019 Richard Stallman</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -520,7 +557,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2016/11/18 07:32:46 $
+$Date: 2019/04/28 13:59:32 $
 
 <!-- timestamp end -->
 </p>

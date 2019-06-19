@@ -1,0 +1,547 @@
+# Simplified Chinese translation of https://www.gnu.org/philosophy/javascript-trap.html
+# Copyright (C) 2017-2019 Free Software Foundation, Inc.
+# This file is distributed under the same license as the original article.
+# Wensheng Xie <wxie@member.fsf.org>, 2017-2019.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: javascript-trap.html\n"
+"POT-Creation-Date: 2019-03-14 01:26+0000\n"
+"PO-Revision-Date: 2019-03-14 21:53+0800\n"
+"Last-Translator: Wensheng Xie <wxie@member.fsf.org>\n"
+"Language-Team: Chinese <www-zh-cn-translators@gnu.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Content of: <h2>
+msgid "The JavaScript Trap"
+msgstr "JavaScript的陷阱"
+
+#. type: Content of: <p>
+msgid "by <a href=\"http://www.stallman.org/\">Richard Stallman</a>"
+msgstr "<a href=\"http://www.stallman.org/\">Richard Stallman</a> 著"
+
+#. type: Content of: <p>
+msgid ""
+"<strong>You may be running nonfree programs on your computer every day "
+"without realizing it&mdash;through your web browser.</strong>"
+msgstr ""
+"<strong>你可能每天都在自己的电脑上运行非自由软件却毫不知情&mdash;&mdash;通过"
+"使用你的浏览器。</strong>"
+
+#. type: Content of: <blockquote><p>
+msgid ""
+"Webmasters: there are <a href=\"/software/librejs/free-your-javascript.html"
+"\">several ways</a> to indicate the license of JavaScript programs in a web "
+"site."
+msgstr ""
+"网络管理员：有<a href=\"/software/librejs/free-your-javascript.html\">好几种"
+"方法</a>可以指示网站的JavaScript程序的许可证。"
+
+#. type: Content of: <p>
+msgid ""
+"In the free software community, the idea that <a href=\"/philosophy/free-"
+"software-even-more-important.html\"> any nonfree program mistreats its "
+"users</a> is familiar.  Some of us defend our freedom by rejecting all "
+"proprietary software on our computers.  Many others recognize nonfreeness as "
+"a strike against the program."
+msgstr ""
+"在自由软件社区，<a href=\"/philosophy/free-software-even-more-important.html"
+"\">非自由软件会侵害其用户</a>的概念大家都很熟悉。有些人会拒绝在电脑上使用任何"
+"专有软件，以此来捍卫自己的自由。还有许多人意识到非自由并拒绝那些程序。"
+
+#. type: Content of: <p>
+msgid ""
+"Many users are aware that this issue applies to the plug-ins that browsers "
+"offer to install, since they can be free or nonfree.  But browsers run other "
+"nonfree programs which they don't ask you about, or even tell you "
+"about&mdash;programs that web pages contain or link to.  These programs are "
+"most often written in JavaScript, though other languages are also used."
+msgstr ""
+"许多用户知道浏览器要求安装的插件有此问题，因为它们可能是自由软件，也可能是非"
+"自由软件。但是浏览器也会运行不要求你许可的其他非自由软件，甚至也不告诉你"
+"&mdash;&mdash;网页带有或链接了哪些程序。这些程序多数是用JavaScript编写的，虽"
+"然其他语言也是可以的。"
+
+#. type: Content of: <p>
+msgid ""
+"JavaScript (officially called ECMAScript, but few use that name)  was once "
+"used for minor frills in web pages, such as cute but inessential navigation "
+"and display features.  It was acceptable to consider these as mere "
+"extensions of HTML markup, rather than as true software, and disregard the "
+"issue."
+msgstr ""
+"JavaScript（正式名称是ECMAScript，但是很少有人用了）曾经用于不重要的网页装"
+"饰，比如可爱但是并不重要的导航和显示功能。可以认为这些只是HTML标记语言的扩"
+"展，而不是真正的软件，这样就可以忽略它的问题。"
+
+#. type: Content of: <p>
+msgid ""
+"Some sites still use JavaScript that way, but many use it for major programs "
+"that do large jobs.  For instance, Google Docs tries to install into your "
+"browser a JavaScript program which measures half a megabyte, in a compacted "
+"form that we could call Obfuscript.  This compacted form is made from the "
+"source code, by deleting the extra spaces that make the code readable and "
+"the explanatory remarks that make it comprehensible, and replacing each "
+"meaningful name in the code with an arbitrary short name so we can't tell "
+"what it is supposed to mean."
+msgstr ""
+"一些网站仍然这样使用JavaScript，但是有一些网站用它作为完成任务的主要程序。例"
+"如，Google Docs会尝试在你的电脑里下载大约500k字节的JavaScript程序，该程序使用"
+"一种我们称之为模糊脚本（Obfuscript）的紧密格式。这种格式删除了源代码里有助阅"
+"读的空格和注释，并将原来有意义的方法名称替换为任意的短名称，这样人们就无法直"
+"接看出这些方法原来的意义。"
+
+#. type: Content of: <p>
+msgid ""
+"Part of the <a href=\"/philosophy/free-sw.html\">meaning of free software</"
+"a> is that users have access to the program's source code (its plan).  The "
+"source code of a program means the preferred form for programmers to "
+"modify&mdash;including helpful spacing, explanatory remarks, and meaningful "
+"names.  Compacted code is a bogus, useless substitute for source code; the "
+"real source code of these programs is not available to the users, so users "
+"cannot understand it; therefore the programs are nonfree."
+msgstr ""
+"<a href=\"/philosophy/free-sw.html\">自由软件定义</a>的内容包含着用户可以访问"
+"程序的源代码。一个程序的源代码应该是有利于修改程序的形式&mdash;包括有利阅读的"
+"空格和分行、解释性注释和有意义的名称。这种紧密格式不是源代码，而只是毫无用处"
+"的源代码替代品；其源代码并没有提供给用户，因而用户无法了解该程序；该程序是非"
+"自由的。"
+
+#. type: Content of: <p>
+msgid ""
+"In addition to being nonfree, many of these programs are <em>malware</em> "
+"because they <a href=\"http://github.com/w3c/fingerprinting-guidance/"
+"issues/8\">snoop on the user</a>.  Even nastier, some sites use services "
+"which record <a href=\"https://freedom-to-tinker.com/2017/11/15/no-"
+"boundaries-exfiltration-of-personal-data-by-session-replay-scripts/\">all "
+"the user's actions while looking at the page</a>.  The services supposedly "
+"&ldquo;redact&rdquo; the recordings to exclude some sensitive data that the "
+"web site shouldn't get.  But even if that works reliably, the whole purpose "
+"of these services is to give the web site other personal data that it "
+"shouldn't get."
+msgstr ""
+"除了是非自由软件，许多这种程序是<em>恶意软件</em>，因为它们<a href=\"http://"
+"github.com/w3c/fingerprinting-guidance/issues/8\">嗅探用户</a>。更恶劣的是，"
+"有些站点使用服务来记录<a href=\"https://freedom-to-tinker.com/2017/11/15/no-"
+"boundaries-exfiltration-of-personal-data-by-session-replay-scripts/\">用户浏"
+"览该页面时的所有行为</a>。该服务本来应该&ldquo;修改&rdquo;记录以抹去网站不该"
+"获得的一些敏感数据。但是，即使该功能能够可靠的实施，该服务的整体目的也是给予"
+"该网站它不应该获得的个人数据。"
+
+#. type: Content of: <p>
+msgid ""
+"Browsers don't normally tell you when they load JavaScript programs.  Some "
+"browsers have a way to turn off JavaScript entirely, but even if you're "
+"aware of this issue, it would take you considerable trouble to identify the "
+"nontrivial nonfree programs and block them.  However, even in the free "
+"software community most users are not aware of this issue; the browsers' "
+"silence tends to conceal it."
+msgstr ""
+"浏览器一般不会告诉你它们什么时候会加载JavaScript程序。有些浏览器提供了完全禁"
+"用JavaScript的方法，可是即使你知道有问题，你还是需要花很多精力去确认这些非自"
+"由软件并拦截它们。然而，就连自由软件社区的大多数用户都不知道这个有问题；而浏"
+"览器的沉默也好似在掩盖这个问题。"
+
+#. type: Content of: <p>
+msgid ""
+"It is possible to release a JavaScript program as free software, by "
+"distributing the source code under a free software license.  If the program "
+"is self-contained&mdash;if its functioning and purpose are independent of "
+"the page it came in&mdash;that is fine; you can copy it to a file on your "
+"machine, modify it, and visit that file with a browser to run it.  But that "
+"is an unusual case."
+msgstr ""
+"可以把JavaScript程序发布为自由软件，使用自由软件许可证发布其源代码就行。如果"
+"该程序是自给自足的&mdash;&mdash;如果它的功能和目的独立于它所应用的网站&mdash;"
+"&mdash;这就没问题；你可以将其拷贝到你的电脑，修改它，使用浏览器加载它并运行"
+"它。但是这并不是其通常的情形。"
+
+#. type: Content of: <p>
+msgid ""
+"In the usual case, JavaScript programs are meant to work with a particular "
+"page or site, and the page or site depends on them to function.  Then "
+"another problem arises: even if the program's source is available, browsers "
+"do not offer a way to run your modified version instead of the original when "
+"visiting that page or site.  The effect is comparable to tivoization, "
+"although in principle not quite so hard to overcome."
+msgstr ""
+"通常情况下，JavaScript程序会和特定的网页或网站一起工作，而那个网页或网站有了"
+"这个程序才能正常工作。这就出现了另一个问题：即使有源程序，浏览器也无法运行你"
+"修改的版本，除非你使用原来的版本访问特定的网站或网页。这个效果和"
+"tivoization<sup><a href=\"#TransNote1\">1</a></sup>类似，虽然从根本上不是那么"
+"难以解决。"
+
+#. type: Content of: <p>
+msgid ""
+"JavaScript is not the only language web sites use for programs sent to the "
+"user.  Flash supports programming through an extended variant of JavaScript; "
+"if we ever have a sufficiently complete free Flash player, we will need to "
+"deal with the issue of nonfree Flash programs.  Silverlight seems likely to "
+"create a problem similar to Flash, except worse, since Microsoft uses it as "
+"a platform for nonfree codecs.  A free replacement for Silverlight does not "
+"do the job for the free world unless it normally comes with free replacement "
+"codecs."
+msgstr ""
+"JavaScript不是网站发送到用户的程序使用的唯一语言。Flash支持用一种扩展的"
+"JavaScript语言编程；如果我们有足够完整的自由Flash播放器，我们就可以对付非自由"
+"Flash程序带来的问题。Silverlight似乎也和Flash一样创建一些程序，可能更糟，因为"
+"微软使用它作为非自由编解码器的平台。自由的Silverlight替代不能为自由世界正常工"
+"作，除非它还带有自由的编解码替代。"
+
+#. type: Content of: <p>
+msgid ""
+"Java applets also run in the browser, and raise similar issues.  In general, "
+"any sort of applet system poses this sort of problem.  Having a free "
+"execution environment for an applet only brings us far enough to encounter "
+"the problem."
+msgstr ""
+"Java小程序<sup><a href=\"#TransNote2\">2</a></sup>也会在浏览器里运行，也就有"
+"同样的问题。一般来说，各种小程序系统都有这样的问题。创建一个运行小程序的自由"
+"环境仅仅是让我们能够看到这个问题。"
+
+#. type: Content of: <p>
+msgid ""
+"It is theoretically possible to program in HTML and CSS, but in practice "
+"this capability is limited and inconvenient; merely to make it do something "
+"is an impressive hack.  Such programs ought to be free, but CSS is not a "
+"serious problem for users' freedom as of 2019."
+msgstr ""
+"理论上能够使用HTML和CSS编程，但是实际上它不方便而且受限制；最多只是展示一些令"
+"人惊奇的黑客编程技巧。这些程序理应是自由的，不过CSS在2019年还不是影响用户自由"
+"的严重问题。"
+
+#. type: Content of: <p>
+msgid ""
+"A strong movement has developed that calls for web sites to communicate only "
+"through formats and protocols that are free (some say &quot;open&quot;); "
+"that is to say, whose documentation is published and which anyone is free to "
+"implement.  However, the presence of JavaScript programs in web pages makes "
+"that criterion insufficient.  The JavaScript language itself, as a format, "
+"is free, and use of JavaScript in a web site is not necessarily bad.  "
+"However, as we've seen above, it can be bad&mdash;if the JavaScript program "
+"is nonfree.  When the site transmits a program to the user, it is not enough "
+"for the program to be written in a documented and unencumbered language; "
+"that program must be free, too.  &ldquo;Transmits only free programs to the "
+"user&rdquo; must become part of the criterion for an ethical web site."
+msgstr ""
+"已经有一个强大的运动，它号召网站只使用自由（有的人叫&quot;开放&quot;）的格式"
+"和协议来通信；就是说，它们的文档应该公开，而且任何人都有自由来实现。然而，当"
+"网页带有JavaScript程序时，这个标准就不够了。JavaScript本身，作为一种格式，是"
+"自由的，而且在网站上使用JavaScript并不必然是坏事。然而，正如以上所看到的，它"
+"也不必然就是好事&mdash;&mdash;如果JavaScript程序是非自由软件。当网站将程序转"
+"移到用户，程序只是由有文档、不受限制的语言编写并不足够；该程序必须也是自由"
+"的。&ldquo;只许把自由软件转移到用户&rdquo;必须成为网站行为规范的准则。"
+
+#. type: Content of: <p>
+msgid ""
+"Silently loading and running nonfree programs is one among several issues "
+"raised by &quot;web applications&quot;.  The term &quot;web "
+"application&quot; was designed to disregard the fundamental distinction "
+"between software delivered to users and software running on a server.  It "
+"can refer to a specialized client program running in a browser; it can refer "
+"to specialized server software; it can refer to a specialized client program "
+"that works hand in hand with specialized server software.  The client and "
+"server sides raise different ethical issues, even if they are so closely "
+"integrated that they arguably form parts of a single program.  This article "
+"addresses only the issue of the client-side software.  We are addressing the "
+"server issue separately."
+msgstr ""
+"不动声色地加载和运行非自由软件只是&quot;网络应用&quot;带来的诸多问题之一。"
+"&quot;网络应用&quot;这一术语就是用来抹杀用户软件和服务器软件的根本区别。它可"
+"以指运行在浏览器里的特定客户端软件；它也可以指特定的服务器软件；它还可以指和"
+"特定服务器软件紧密协作的客户端软件。客户端和服务器端有不同的道德问题，即使它"
+"们如此紧密地协作，以至于可以说它们是一个软件的不同部分。本文只讨论客户端软件"
+"的问题。我们会分开讨论服务器端的软件。"
+
+#. type: Content of: <p>
+msgid ""
+"In practical terms, how can we deal with the problem of nontrivial nonfree "
+"JavaScript programs in web sites? The first step is to avoid running it."
+msgstr ""
+"实际操作中，我们应该如何对付网站上非自由、非平凡的JavaScript程序带来的问题"
+"呢？第一步就是避免运行它。"
+
+#. type: Content of: <p>
+msgid ""
+"What do we mean by &quot;nontrivial&quot;? It is a matter of degree, so this "
+"is a matter of designing a simple criterion that gives good results, rather "
+"than finding the one correct answer."
+msgstr ""
+"什么是我们说的&quot;非平凡&quot;呢？它表示的是程度，所以它是指设计一种简明的"
+"标准来获得好的结果，而不是去寻求唯一正确的答案。"
+
+#. type: Content of: <p>
+msgid ""
+"Our current criterion is to consider a JavaScript program nontrivial if any "
+"of these conditions is met:"
+msgstr ""
+"我们目前的标准认为一个JavaScript程序是非平凡的，如果它满足以下任一条件："
+
+#. type: Content of: <ul><li>
+msgid "it is referred to as an external script (from another page)."
+msgstr "该程序引用一个外部的脚本（来自另一个页面）。"
+
+#. type: Content of: <ul><li>
+msgid "it declares an array more than 50 elements long."
+msgstr "该程序声明的数组超过了50个元素。"
+
+#. type: Content of: <ul><li>
+msgid ""
+"it defines a named entity (function or method) that calls anything other "
+"than a primitive."
+msgstr "该程序定义的主体（函数或方法）会做调用基本函数以外的调用。"
+
+#. type: Content of: <ul><li>
+msgid ""
+"it defines a named entity with more than three conditional constructs and "
+"loop construction."
+msgstr "该程序定义的主体带有3个以上的条件判断或循环结构。"
+
+#. type: Content of: <ul><li>
+msgid ""
+"code outside of named definitions calls anything but primitives and "
+"functions defined further up in the page."
+msgstr "除了定义之外，页面的代码调用了该页面上间隔很远的非基本函数。"
+
+#. type: Content of: <ul><li>
+msgid ""
+"code outside of named definitions contains more than three conditional "
+"constructs and loop construction, total."
+msgstr ""
+"除了定义之外，页面代码带有3个以上的条件判断或循环结构（两个结构的总和超过3)。"
+
+#. type: Content of: <ul><li>
+msgid "it calls <b>eval</b>."
+msgstr "该程序调用了 <b>eval</b>。"
+
+#. type: Content of: <ul><li>
+msgid "it does Ajax calls."
+msgstr "该程序有 Ajax 调用。"
+
+#. type: Content of: <ul><li>
+msgid ""
+"it uses bracket notation for dynamic object property access, which looks "
+"like <b><em>object</em>[<em>property</em>]</b>."
+msgstr ""
+"该程序使用带有方括号形式的动态对象属性访问，就像<b><em>object</em>"
+"[<em>property</em>]</b>这样。"
+
+#. type: Content of: <ul><li>
+msgid "it alters the DOM."
+msgstr "该程序修改了 DOM。"
+
+#. type: Content of: <ul><li>
+msgid ""
+"it uses dynamic JavaScript constructs that are difficult to analyze without "
+"interpreting the program, or is loaded along with scripts that use such "
+"constructs.  Specifically, using any other construct than a string literal "
+"with certain methods (<b>Obj.write</b>, <b>Obj.createElement</b>, and "
+"others)."
+msgstr ""
+"该程序要么使用动态JavaScript结构，这些结构在不了解该程序的情况下很难分析，要"
+"么该程序和使用这些结构的脚本一起加载。具体情况是程序使用除了诸如带有方法"
+"（<b>Obj.write</b>, <b>Obj.createElement</b>等）之外的字符串字面量。"
+
+#. type: Content of: <p>
+msgid ""
+"How do we tell whether the JavaScript code is free? In a <a href=\"/licenses/"
+"javascript-labels.html\">separate article</a>, we propose a method by which "
+"a nontrivial JavaScript program in a web page can state the URL where its "
+"source code is located, and can state its license too, using stylized "
+"comments."
+msgstr ""
+"我们如何判别JavaScript代码是否是自由的？在<a href=\"/licenses/javascript-"
+"labels.html\">另一篇文章</a>中，我们提议了一种方法，它指出网页带有的非平凡"
+"JavaScript程序可以使用风格化的注释来表达获得其源代码的URL，也可以表达其许可"
+"证。"
+
+#. type: Content of: <p>
+msgid ""
+"Finally, we need to change free browsers to detect and block nontrivial "
+"nonfree JavaScript in web pages.  The program <a href=\"/software/librejs/"
+"\">LibreJS</a> detects nonfree, nontrivial JavaScript in pages you visit, "
+"and blocks it.  LibreJS is included in IceCat, and available as an add-on "
+"for Firefox."
+msgstr ""
+"最后，我们需要修改自由的浏览器，使它们可以探测并拦截网页上非平凡、非自由的"
+"JavaScript。<a href=\"/software/librejs/\">LibreJS</a>程序就可以探测到你访问"
+"的网页上的非自由、非平凡的JavaScript，并拦截之。LibreJS包含在IceCat浏览器中，"
+"也可以作为Firefox的附加组件。"
+
+#. type: Content of: <p>
+msgid ""
+"Browser users also need a convenient facility to specify JavaScript code to "
+"use <em>instead</em> of the JavaScript in a certain page.  (The specified "
+"code might be total replacement, or a modified version of the free "
+"JavaScript program in that page.)  Greasemonkey comes close to being able to "
+"do this, but not quite, since it doesn't guarantee to modify the JavaScript "
+"code in a page before that program starts to execute.  Using a local proxy "
+"works, but is too inconvenient now to be a real solution.  We need to "
+"construct a solution that is reliable and convenient, as well as sites for "
+"sharing changes.  The GNU Project would like to recommend sites which are "
+"dedicated to free changes only."
+msgstr ""
+"浏览器用户还需要方便的工具来指定需要使用的JavaScript代码，<em>而不是</em>使用"
+"网页上的JavaScript代码。（指定的代码可以是完全的替代，也可以是页面上的自由"
+"JavaScript程序的修改版。）Greasemonkey已经快能够做到这一点，但是还没有，因为"
+"它不能保证在页面上的JavaScript程序运行之前就做出修改。使用本地的代理可以工"
+"作，但是作为真正的解决方案还是太不方便。我们需要构建一个可靠和方便的解决方"
+"案，也要构建一个分享修改方法的网站。GNU工程愿意推荐那些只致力于分享自由修改方"
+"法的网站。"
+
+#. type: Content of: <p>
+msgid ""
+"These features will make it possible for a JavaScript program included in a "
+"web page to be free in a real and practical sense.  JavaScript will no "
+"longer be a particular obstacle to our freedom&mdash;no more than C and Java "
+"are now.  We will be able to reject and even replace the nonfree nontrivial "
+"JavaScript programs, just as we reject and replace nonfree packages that are "
+"offered for installation in the usual way.  Our campaign for web sites to "
+"free their JavaScript can then begin."
+msgstr ""
+"这些措施使网页带有的JavaScript程序变成实际和真正意义上的自由软件成为可能。"
+"JavaScript就不再是阻碍我们自由的特别障碍&mdash;就象现在的C和Java那样。我们将"
+"来能够拒绝、甚至替换掉非自由和非平凡的JavaScript程序，就像我们拒绝和替换那些"
+"以通常形式安装的非自由软件包一样。那时，我们就能够开始让网站提供自由"
+"JavaScript程序的活动了。"
+
+#. type: Content of: <p>
+msgid ""
+"In the mean time, there's one case where it is acceptable to run a nonfree "
+"JavaScript program: to send a complaint to the website operators saying they "
+"should free or remove the JavaScript code in the site.  Please don't "
+"hesitate to enable JavaScript temporarily to do that&mdash;but remember to "
+"disable it again afterwards."
+msgstr ""
+"与此同时，在一种情形下运行非自由JavaScript程序是可以接受的：使用它来向网站操"
+"作员抱怨该网站应该移除JavaScript代码或者使它自由。请不要犹豫，你可以暂时启用"
+"JavaScript做这件事&mdash;之后别忘了再禁用它就好。"
+
+#. type: Content of: <p>
+msgid ""
+"<strong>Acknowledgements:</strong> I thank <a href=\"/people/people."
+"html#mattlee\">Matt Lee</a> and <a href=\"http://ejohn.org\">John Resig</a> "
+"for their help in defining our proposed criterion, and David Parunakian for "
+"bringing the problem to my attention."
+msgstr ""
+"<strong>致谢：</strong>我感谢<a href=\"/people/people.html#mattlee\">Matt "
+"Lee</a>和<a href=\"http://ejohn.org\">John Resig</a>，他们帮助我们定义了我们"
+"提议的标准，还感谢David Parunakian提醒我关注此问题。"
+
+#. TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.
+#. type: Content of: <div>
+msgid "*GNUN-SLOT: TRANSLATOR'S NOTES*"
+msgstr ""
+"<h3>译注</h3>\n"
+"<ol>\n"
+"<li id=\"TransNote1\">tivoization，是一种电脑工具，它包含在GPL软件内但你却不"
+"能修改它，因为一旦发现软件遭到修改它就会自动关闭。</li>\n"
+"<li id=\"TransNote2\">applet，是一种小程序，可以在特定的环境下独立运行。</"
+"li>\n"
+"</ol>"
+
+#. type: Content of: <div><div><p>
+msgid ""
+"Please send general FSF &amp; GNU inquiries to <a href=\"mailto:gnu@gnu.org"
+"\">&lt;gnu@gnu.org&gt;</a>.  There are also <a href=\"/contact/\">other ways "
+"to contact</a> the FSF.  Broken links and other corrections or suggestions "
+"can be sent to <a href=\"mailto:webmasters@gnu.org\">&lt;webmasters@gnu."
+"org&gt;</a>."
+msgstr ""
+"请将有关自由软件基金会（FSF）&amp;GNU的一般性问题发送到<a href=\"mailto:"
+"gnu@gnu.org\">&lt;gnu@gnu.org&gt;</a>。也可以通过<a href=\"/contact/\">其他联"
+"系方法</a>联系自由软件基金会(FSF)。有关失效链接或其他错误和建议，请发送邮件到"
+"<a href=\"mailto:webmasters@gnu.org\">&lt;webmasters@gnu.org&gt;</a>。"
+
+#
+#
+#
+#.  TRANSLATORS: Ignore the original text in this paragraph,
+#.         replace it with the translation of these two:
+#.         We work hard and do our best to provide accurate, good quality
+#.         translations.  However, we are not exempt from imperfection.
+#.         Please send your comments and general suggestions in this regard
+#.         to <a href="mailto:web-translators@gnu.org">
+#.         &lt;web-translators@gnu.org&gt;</a>.</p>
+#.         <p>For information on coordinating and submitting translations of
+#.         our web pages, see <a
+#.         href="/server/standards/README.translations.html">Translations
+#.         README</a>. 
+#. type: Content of: <div><div><p>
+msgid ""
+"Please see the <a href=\"/server/standards/README.translations.html"
+"\">Translations README</a> for information on coordinating and submitting "
+"translations of this article."
+msgstr ""
+"若您想翻译本文，请参看<a href=\"/server/standards/README.translations.html\">"
+"翻译须知</a>获取有关协调和提交翻译的相关事项。"
+
+#. type: Content of: <div><p>
+msgid "Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019 Richard Stallman"
+msgstr "Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019 Richard Stallman"
+
+#. type: Content of: <div><p>
+msgid ""
+"This page is licensed under a <a rel=\"license\" href=\"http://"
+"creativecommons.org/licenses/by-nd/4.0/\">Creative Commons Attribution-"
+"NoDerivatives 4.0 International License</a>."
+msgstr ""
+"本页面使用<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-"
+"nd/4.0/\">Creative Commons Attribution-NoDerivatives 4.0 International "
+"License</a>授权。"
+
+#. TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.
+#. type: Content of: <div><div>
+msgid "*GNUN-SLOT: TRANSLATOR'S CREDITS*"
+msgstr ""
+"<b>翻译团队</b>：<a rel=\"team\" href=\"https://savannah.gnu.org/projects/"
+"www-zh-cn/\">&lt;CTT&gt;</a>，2017-2019。"
+
+#.  timestamp start 
+#. type: Content of: <div><p>
+msgid "Updated:"
+msgstr "最后更新："
+
+#~ msgid "calling methods with the square bracket notation,"
+#~ msgstr "调用带有方括号表达式的方法，"
+
+#~ msgid ""
+#~ "using any other construct than a string literal with certain methods (Obj."
+#~ "write, Obj.createElement, ...)."
+#~ msgstr ""
+#~ "使用超出某些（诸如Obj.write、Obj.createElement、...）方法名称之外的其他结"
+#~ "构。"
+
+#~ msgid "it does <b>[&hellip;]</b> calls."
+#~ msgstr "该程序有 <b>[&hellip;]</b> 调用。"
+
+#~ msgid "using the eval function,"
+#~ msgstr "使用eval函数，"
+
+#~ msgid ""
+#~ "it makes an AJAX request or is loaded along with scripts that make an "
+#~ "AJAX request,"
+#~ msgstr "该程序创建AJAX请求或同创建AJAX请求的脚本一起加载，"
+
+#~ msgid ""
+#~ "it loads external scripts dynamically or is loaded along with scripts "
+#~ "that do,"
+#~ msgstr "该程序动态加载外部脚本或者同加载外部脚本的脚本一起加载，"
+
+#~ msgid ""
+#~ "it defines functions or methods and either loads an external script (from "
+#~ "html) or is loaded as one,"
+#~ msgstr ""
+#~ "该程序定义函数或方法来加载外部脚本（从html），或者这些函数和方法本身就作为"
+#~ "外部脚本被加载，"
+
+#~ msgid ""
+#~ "In addition to being nonfree, many of these programs are malware because "
+#~ "they <a href=\"http://github.com/w3c/fingerprinting-guidance/"
+#~ "issues/8\">snoop on the user</a>."
+#~ msgstr ""
+#~ "除了不是自由软件，许多这类程序都是恶意软件，因为它们<a href=\"http://"
+#~ "github.com/w3c/fingerprinting-guidance/issues/8\">嗅探用户</a>。"

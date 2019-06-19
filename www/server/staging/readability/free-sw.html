@@ -1,21 +1,13 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-
-<head>
-<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-<link rev="made" href="mailto:webmasters@gnu.org" />
-<link rel="icon" type="image/png" href="/graphics/gnu-head-mini.png" />
-<meta name="ICBM" content="42.355469,-71.058627" />
-<meta name="DC.title" content="gnu.org" />
-<link rel="stylesheet" href="/combo.css" media="screen" />
-<link rel="stylesheet" href="/mini.css" media="handheld" />
-<link rel="stylesheet" href="layout.css" media="screen" />
-<link rel="stylesheet" href="/print.min.css" media="print" />
-<!-- Parent-Version: 1.77 -->
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.85 -->
 <title>What is free software?
 - GNU Project - Free Software Foundation</title>
-
+<style type="text/css" media="print,screen"><!--
+.note { margin-left: 6%; margin-right: 6%; }
+@media (min-width: 48em) {
+   .note { margin-top: .8em; }
+}
+--></style>
 <meta http-equiv="Keywords" content="GNU, FSF, Free Software Foundation, Linux, Emacs, GCC, Unix, Free Software, Operating System, GNU Kernel, HURD, GNU HURD, Hurd" />
 <meta http-equiv="Description" content="Since 1983, developing the free Unix style operating system GNU, so that computer users can have the freedom to share and improve the software they use." />
 
@@ -26,8 +18,15 @@
 
 <h3>The Free Software Definition</h3>
 
-<!--#include virtual="/licenses/fsf-licensing.html" -->
-<blockquote>
+<blockquote class="note" id="fsf-licensing"><p style="font-size: 80%">
+Have a question about free software licensing not answered here?
+See our other <a href="http://www.fsf.org/licensing">licensing resources</a>,
+and if necessary contact the FSF Compliance Lab
+at <a href="mailto:licensing@fsf.org">licensing@fsf.org</a>.</p>
+</blockquote>
+
+<div class="big">
+<div class="comment">
 <p>
 The free software definition presents the criteria for whether a
 particular software program qualifies as free software.  From time to
@@ -36,7 +35,16 @@ about subtle issues.  See the <a href="#History">History section</a>
 below for a list of changes that affect the definition of free
 software.
 </p>
-</blockquote>
+
+<p>
+&ldquo;Open source&rdquo; is something different: it has a very
+different philosophy based on different values.  Its practical
+definition is different too, but nearly all open source programs are
+in fact free.  We explain the
+difference in <a href="/philosophy/open-source-misses-the-point.html">
+Why &ldquo;Open Source&rdquo; misses the point of Free Software</a>.
+</p>
+</div>
 
 <p>
 &ldquo;Free software&rdquo; means software that respects users'
@@ -61,22 +69,23 @@ users, and the developer controls the program; this makes the
 program <a href="/philosophy/free-software-even-more-important.html">
 an instrument of unjust power</a>.
 </p>
+</div>
 
 <h4> The four essential freedoms</h4>
 
 <p>
 A program is free software if the program's users have the
-four essential freedoms:
+four essential freedoms: <a href="#f1">[1]</a>
 </p>
 
-<ul>
+<ul class="important">
   <li>The freedom to run the program as you wish,
       for any purpose (freedom 0).</li>
   <li>The freedom to study how the program works, and change it so it
       does your computing as you wish (freedom 1). Access to the source
       code is a precondition for this.
   </li>
-  <li>The freedom to redistribute copies so you can help your neighbor
+  <li>The freedom to redistribute copies so you can help others
       (freedom 2).
   </li>
   <li>The freedom to distribute copies of your modified versions
@@ -129,9 +138,10 @@ for her purposes, but you are not entitled to impose your purposes on her.
 
 <p>
 The freedom to run the program as you wish means that you are not
-forbidden or stopped from doing so.  It has nothing to do with what
-functionality the program has, or whether it is useful for what you
-want to do.</p>
+forbidden or stopped from making it run.  This has nothing to do with what
+functionality the program has, whether it is technically capable of
+functioning in any given environment, or whether it is useful for any
+particular computing activity.</p>
 
 <h4>The freedom to study the source code and make changes</h4>
 
@@ -169,7 +179,7 @@ If your right to modify a program is limited, in substance, to changes that
 someone else considers an improvement, that program is not free.
 </p>
 
-<h4>The freedom to distribute if you wish: basic requirements</h4>
+<h4>The freedom to redistribute if you wish: basic requirements</h4>
 
 <p>Freedom to distribute (freedoms 2 and 3) means you are free to
 redistribute copies, either with or without modifications, either
@@ -429,6 +439,10 @@ was changed.</p>
 
 <ul>
 
+<li><a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.152&amp;r2=1.153">Version
+1.153</a>: Clarify that freedom to run the program means nothing stops
+you from making it run.</li>
+
 <li><a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.140&amp;r2=1.141">Version
 1.141</a>: Clarify which code needs to be free.</li>
 
@@ -547,6 +561,14 @@ You can review the complete list of changes to the page through
 the <a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;view=log">cvsweb
 interface</a>.</p>
 
+<h3 style="font-size:1em">Footnote</h3>
+<ol>
+<li id="f1">The reason they are numbered 0, 1, 2 and 3 is historical. Around
+1990 there were three freedoms, numbered 1, 2 and 3. Then we realized that
+the freedom to run the program needed to be mentioned explicitly.
+It was clearly more basic than the other three, so it properly should
+precede them. Rather than renumber the others, we made it freedom&nbsp;0.</li>
+</ol>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -595,7 +617,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 1996, 2002, 2004-2007, 2009-2016
+<p>Copyright &copy; 1996, 2002, 2004-2007, 2009-2018
 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -606,7 +628,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2016/11/15 21:59:12 $
+$Date: 2018/06/03 10:02:51 $
 <!-- timestamp end -->
 </p>
 </div>

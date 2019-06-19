@@ -1,41 +1,41 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: $Revision: 1.83 $ -->
+<!-- Parent-Version: $Revision: 1.87 $ -->
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
-<!-- This is the template document for GNU web pages.  We use
-     server side includes (#include) for common elements, for
-     instance, the very first line of the file.  If you're reading
-     this in its expanded form, you can retrieve the original source,
-     with the SSI statements intact, from
-     http://web.cvs.savannah.gnu.org/viewvc/*checkout*/www/server/standards/boilerplate.html?root=www&content-type=text%2Fplain
--->
-
-<!-- Instructions for adapting this boilerplate to a new project: -->
+<!--             INSTRUCTIONS FOR ADAPTING THIS BOILERPLATE
+                to a new software project or gnu.org article            -->
 
 <!-- 1. In the line above starting "Parent-Version:", remove the
-        "$Revision...$" from around the revision number,
-        leaving just Parent-Version: and the number. -->
+        "$Revision...$" from around the boilerplate revision number,
+        leaving just Parent-Version: and the revision number. -->
 
-<!-- 2. Replace "baz" with the name of your project.
-        You should be able to do this with search and replace;
-        making sure that the search is case insensitive and
-        that the case of the replacement matches the case
-        of the string found. In Emacs, query-replace will do this
-        when case-fold-search and case-replace are both non-nil
-        and both search and replacement string are given in lower case. -->
+<!-- 2. [Software] Replace "Baz" with the name of your program.
+        [Article]  Replace "Baz" in <title> and <h2> with the name of the
+           article. -->
 
-<!-- 3. Of course update the actual information according to your project,
-        such as mailing lists, project locations, and maintainer name.  -->
+<!-- 3. [Software] Replace "baz" with the name of your package.
+        [Article]  Replace "bug-baz@gnu.org" in the footer with
+           "webmasters@gnu.org". -->
 
-<!-- 4. You can use the patch-from-parent script to semi-automate
-        merging future changes to the boilerplate with your file:
-        http://web.cvs.savannah.gnu.org/viewvc/*checkout*/www/server/standards/patch-from-parent?root=www&content-type=text%2Fplain
-        -->
+<!-- 4. [Software] Update the actual information according to your project,
+           such as mailing lists, project locations, and maintainer's name.
+        [Article]  Replace everything between </h2> and
+           </div><!-- for id="content" with the text of the article, making
+           sure it follows the stylesheet guidelines:
+           https://www.gnu.org/server/standards/gnu-website-guidelines.html -->
 
-<!-- If you would like to make sure your page validates with HTML5, that
-     would be a good thing.  To do that, change the first line from
-     to /server/html5-header.html before trying the validation.  Maybe
-     someday we will be able to make /server/header be HTML5.  -->
+<!-- 5. Check that the text you added is XHTML-1.0 compliant (<br /> rather
+        than <br>, <p> rather than <P>, "&amp;" rather than "&", etc.)
+        In doubt, please refer to the W3C recommendations:
+        https://www.w3.org/TR/xhtml1 -->
 
+<!-- 6. If you'd like to use HTML5-specific features such as <video>,
+        replace the top line with
+        <!--#include virtual="/server/html5-header.html" -->
+
+<!-- 7. Delete the present instructions. -->
+
+<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 <title>Baz
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/server/gnun/initial-translations-list.html" -->
@@ -223,7 +223,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2017 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2019 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -233,10 +233,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2017/01/01 06:36:23 $
+$Date: 2019/01/01 10:29:27 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

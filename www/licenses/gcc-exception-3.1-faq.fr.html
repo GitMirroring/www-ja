@@ -9,25 +9,25 @@ Projet GNU - Free Software Foundation</title>
 
 <!--#include virtual="/licenses/po/gcc-exception-3.1-faq.translist" -->
 <!--#include virtual="/server/banner.fr.html" -->
-<h2>Explications et FAQ sur l'exception de la bibliothèque d'exécution de GCC </h2>
+<h2>Explications et FAQ sur l'exception de la bibliothèque d'exécution de GCC</h2>
 
 <h3>Introduction</h3>
 
 <p>Le 29 juin 2007, la <cite>Free Software Foundation</cite> a publié la
 GPLv3. Cette dernière a immédiatement été adoptée par quinze projets GNU, et
 d'autres ont fait la migration dans les mois qui ont suivi. La plus grande
-partie du code de GCC est passé à la nouvelle licence avec la version 4.2.2,
+partie du code de GCC est passé à la nouvelle licence avec la version 4.2.2
 et nous sommes sur le point de terminer le processus.</p>
 
 <p>Les licences de certaines bibliothèques accompagnant GCC n'ont pas encore
 changé. Or ces bibliothèques sont utilisées automatiquement par le code
 objet produit par GCC. C'est pourquoi, si elles étaient simplement
 distribuées sous les termes de la GPL, tout le code objet produit par GCC
-devrait être distribué sous les mêmes termes. Cependant la FSF a décidé il y
-a longtemps de permettre aux développeurs d'utiliser GCC pour compiler
+devrait être distribué sous les mêmes termes. Cependant, la FSF a décidé il
+y a longtemps de permettre aux développeurs d'utiliser GCC pour compiler
 n'importe quel programme, quelle que soit sa licence. Développer du logiciel
-non libre n'est pas bon pour la société, et nous n'avons aucune obligation
-de rendre cela plus facile. Nous avons décidé de le permettre parce que
+non libre n'est pas bon pour la société et nous n'avons aucune obligation de
+rendre cela plus facile. Nous avons décidé de le permettre parce que
 l'interdire semblait susceptible de se retourner contre nous, et parce que
 se servir de ces petites bibliothèques pour limiter l'usage de GCC aurait
 été aussi efficace que de demander à la queue de remuer le chien.<a
@@ -38,9 +38,9 @@ qui permettent aux gens de distribuer sous n'importe quelle licence le code
 objet produit par GCC. Nous faisons actuellement passer ces bibliothèques
 sous GPLv3 et nous mettons à jour leurs exceptions. Notre politique n'a pas
 changé fondamentalement ; la nouvelle licence est conçue pour permettre tous
-les usages de GCC qui étaient permis auparavant. Cependant nous avons décidé
-de profiter de l'occasion pour mettre à jour l'exception afin de remplir
-trois objectifs :</p>
+les usages de GCC qui étaient permis auparavant. Cependant, nous avons
+décidé de profiter de l'occasion pour mettre à jour l'exception afin de
+remplir trois objectifs :</p>
 
 <ul>
 <li><p>Tirer parti des nouvelles clauses de la GPLv3. La GPLv3 présente beaucoup de
@@ -50,7 +50,7 @@ licence. Pour que GCC puisse profiter au mieux de la GPLv3, nous avons
 besoin de mettre à jour l'exception pour prendre en compte ces nouvelles
 clauses et travailler dans le cadre des paramètres de l'article 7.</p></li>
 <li><p>Jeter les bases d'une infrastructure de greffons <cite>[plugins]</cite> pour
-GCC. Depuis quelques temps déjà, les développeurs de GCC ont envisagé d'y
+GCC. Depuis quelque temps déjà, les développeurs de GCC ont envisagé d'y
 ajouter un mécanisme de greffon. Cela faciliterait la collaboration avec
 d'autres sur ce projet, et accélérerait le développement de nouvelles
 techniques de compilation pour GCC. Cependant, certains ont aussi exprimé
@@ -79,7 +79,7 @@ Committee</cite> (Comité de pilotage de GCC) voudraient remercier Richard
 Fontana, Bradley Kuhn, et Karen Sandler du <cite>Software Freedom Law
 Center</cite> (Centre juridique du logiciel libre) pour leur travail acharné
 et leur assistance dans la mise au point de cette exception. Les
-modifications détaillées ici vont renforcer la communauté de GCC, et nous
+modifications détaillées ici vont renforcer la communauté de GCC ; nous
 attendons avec impatience les développements du compilateur qu'elles
 rendront possibles.</p>
 
@@ -114,7 +114,7 @@ alors la permission de transférer une telle combinaison sous des termes de
 votre choix, compatibles avec les licences des modules indépendants.</p>
 </blockquote>
 
-<p>Cet article utilise beaucoup de termes précis, et leurs significations
+<p>Cet article utilise beaucoup de termes précis dont les significations
 spécifiques font partie intégrante du fonctionnement de l'exception. Nous
 allons maintenant examiner comment ces termes s'appliquent aux scénarios
 courants.</p>
@@ -151,7 +151,7 @@ générateurs de source de haut niveau incompatibles avec la GPL : ces
 programmes ne sont pas impliqués dans le processus de compilation tel qu'il
 est défini ici. La seule phase où vous ne pouvez pas utiliser de logiciel
 incompatible avec la GPL en complément de GCC est celle qui correspond au
-travail de base du compilateur. </p>
+travail de base du compilateur.</p>
 
 <p>Donc si vous utilisez GCC seul ou avec des fonctionnalités supplémentaires
 compatibles avec la GPL, il s'agit d'un processus de compilation
@@ -277,7 +277,7 @@ compiler ; le code objet créé finalement par GCC devra être distribué sous
 les termes de la GPL.</p></dd>
 
 <dt>Si j'écris du code en langage assembleur, puis-je le combiner avec un autre
-code objet compilé normalement, et profiter tout de même de l'exception ?</dt>
+code objet compilé normalement et profiter tout de même de l'exception ?</dt>
 
 <dd><p>Oui, pourvu que tout le code objet ait été compilé par un processus de
 compilation éligible. Le processus qui consiste à faire traiter par un
@@ -290,7 +290,7 @@ l'homme&hellip; en code cible ».</p></dd>
 
 <dd><p>La GCC RLE couvre tout fichier qui a dans ses en-têtes de licence un avis
 déclarant que l'exception s'applique. Cela comprend libstdc++, libfortran,
-libgomp, libdecnumber, libgcov, et les autres bibliothèques distribuées avec
+libgomp, libdecnumber, libgcov et les autres bibliothèques distribuées avec
 GCC.</p></dd>
 
 <dt>Est-ce que Classpath va utiliser cette nouvelle exception ?</dt>
@@ -366,7 +366,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2015/05/22 06:06:55 $
+$Date: 2018/09/03 09:27:49 $
 
 <!-- timestamp end -->
 </p>

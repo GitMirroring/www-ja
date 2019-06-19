@@ -1,0 +1,131 @@
+[This is generic text to send to prospective (co-)maintainers, that is,
+ before they are appointed.  Of course the intro text should be adjusted
+ to suit the case at hand.  The crucial thing is that all maintainers
+ must explicitly agree to follow GNU policies.]
+
+Below is our general info on policies and conventions for maintaining
+GNU programs.  Please take a look; assuming you're ok with them, we'll
+be glad to officially appoint you the new maintainer.
+
+========================================================================
+Here's the explanation of what it means for a program to be a GNU
+package, which also explains at a general level the responsibilities
+of a GNU package maintainer.
+
+GNU is not simply a collection of useful programs.  We started the GNU
+Project with a specific overall goal: to create a free software
+operating system, the GNU System.  To keep the GNU system technically
+coherent, we make sure that the parts fit well together.
+
+Thus, becoming a GNU maintainer is a somewhat formal process, since
+affiliating with the GNU project as a maintainer means you must agree to
+work (within the confines of the maintenance) with the GNU project's
+mission for software freedom.
+
+Here is the basic explanation.
+
+======================================================================
+Making a program GNU software means that its developers and the GNU
+project agree that "This program is part of the GNU project, released
+under the aegis of GNU"--and say so in the program.
+
+The GNU Project appoints package maintainers--initially the main
+developers, or those of them who wish to be appointed--to take
+responsibility for the package on the behalf of the GNU project.  We
+hope it won't happen, but if they step down, we look for other
+maintainers.  The program remains a GNU package unless/until the GNU
+project decides to drop ties with it.
+
+Being a GNU package means we normally put the program on ftp.gnu.org
+(although we can instead refer to your choice of ftp site, as long as
+it allows connections from anyone anywhere).
+
+The official site for the GNU package should be on www.gnu.org,
+specifically in /software/PROGRAMNAME.  Whenever you give out the URL
+for the package home page, you would give this address.  It is ok to
+use another site for secondary topics, such as pages meant for people
+helping develop the package, and for running data bases.  (We can make
+an exception, and put the web pages somewhere else, if there is a
+pressing reason.)
+
+It means that the developers agree to pay attention to making the
+program work well with the rest of the GNU system--and conversely that
+the GNU project will encourage other GNU maintainers to pay attention
+to making their programs fit in well with it.
+
+Just what it means to make programs work well together is mainly a
+practical matter that depends on what the program does.  But there are
+a few general principles.  Certain parts of the GNU coding standards
+directly affect the consistency of the whole system.  These include
+the standards for configuring and building a program, and the
+standards for command-line options.  It is important to make all GNU
+programs follow these standards, where they are applicable.
+
+Another important GNU standard is that GNU programs should come with
+documentation in Texinfo format.  That is the GNU standard
+documentation format, and it can be converted automatically into
+various other formats.  You can use DocBook format or another suitable
+format for the documentation sources, as long as converting it
+automatically into Texinfo gives good results.
+
+If a GNU program wants to be extensible, it should use Guile
+(https://www.gnu.org/software/guile/guile.html) as the programming
+language for extensibility, if possible.  For some programs there's a
+reason to do things differently, but please use Guile if that is
+feasible.
+
+A GNU program should use the latest version of the license that the
+GNU Project recommends--not just any free software license.  For most
+packages, this means releasing under the GNU GPL, "version 3 or later."
+
+A GNU program should not recommend use of any non-free program, and it
+should not refer the user to any non-free documentation for free
+software.  The campaign for free documentation to go with free
+software is a major focus of the GNU project (see
+https://www.gnu.org/philosophy/free-doc.html); to show that we are
+serious about it, we must not undermine our position by recommending
+documentation that isn't free.
+
+Occasionally there are issues of terminology which are important for
+the success of the GNU project as a whole.  So we expect maintainers
+of GNU programs to follow them.  For example, the documentation files
+and comments in the program should speak of GNU/Linux systems, rather
+than calling the whole system "Linux", and should use the term "free
+software" rather than "open source".  Since a GNU program is released
+under the auspices of GNU, it should not say anything that contradicts
+the GNU Project's views.
+
+For a program to be GNU software does not require transferring
+copyright to the FSF; that is a separate question.  If you transfer
+the copyright to the FSF, the FSF will enforce the GPL for the program
+if someone violates it; if you keep the copyright, enforcement will be
+up to you.
+
+As the GNU maintainer of the package, please make sure to stay in
+touch with the GNU Project.  If we come across a problem relating to
+the package, we need to tell you about it, and to discuss with you how
+to solve it.  Sometimes we will need to ask you to work with other
+maintainers to solve a problem that involves using multiple packages
+together.  This probably will happen less than once a year, but please
+make sure we can contact you in case it does happen.
+
+Finally, if you decide to step down as maintainer at any time, please
+inform us (see https://www.gnu.org/prep/maintain/html_node/Stepping-Down.html).
+
+More details are available in these documents:
+  Information For Maintainers of GNU Software:
+  https://www.gnu.org/prep/maintain/
+
+  GNU Coding Standards:
+  https://www.gnu.org/prep/standards/
+
+For the basic ideas of GNU and free software, please read these essays:
+  https://www.gnu.org/gnu/the-gnu-project.html
+  https://www.gnu.org/philosophy/free-sw.html
+  https://www.gnu.org/philosophy/categories.html
+  https://www.gnu.org/philosophy/compromise.html
+  https://www.gnu.org/philosophy/words-to-avoid.html
+  https://www.gnu.org/gnu/linux-and-gnu.html
+  https://www.gnu.org/gnu/gnu-linux-faq.html
+  https://www.gnu.org/philosophy/open-source-misses-the-point.html
+========================================================================

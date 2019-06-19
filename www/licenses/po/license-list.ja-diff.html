@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.77 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.87</em></ins></span> --&gt;
 &lt;title&gt;Various Licenses and Comments about Them
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/licenses/po/license-list.translist" --&gt;
@@ -20,43 +20,60 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--
 /* These statements are commented out in HTML to
    make them untranslatable.  */
+div.toc { margin-bottom: 1em; }
+.toc ul { font-weight: normal; }
+.toc &gt; ul { font-weight: bold; list-style: none; }
+#fsf-licensing { margin: 1em auto; }
+p.back { margin-top: 2em; }
 /* Definitions for color-coded border */
-#content dl.green, #content dl.orange,
- #content dl.red, #content dl.blue {
+dl.green, dl.orange, dl.red, dl.blue, dl.purple {
    padding-left: 1em;
    margin-left: 0;
-   margin-top: 2em;
 }
 
-#content dl.green { border-left: .4em solid green; }
-#content dl.orange { border-left: .4em dashed orange; }
-#content dl.red { border-left: .4em dotted red; }
-#content dl.blue { border-left: .4em double  blue; }
+dl.green { border-left: .4em solid green; }
+dl.orange { border-left: .4em dashed orange; }
+dl.red { border-left: .4em dotted red; }
+dl.blue { border-left: .4em double  blue; }
+dl.purple { border-left: .4em groove purple; }
 
 /* Disable legend for CSS1-only browsers:
    they don't support :before and :after */
-#content div#legend { display: none; }
+#legend { display: none; }
 /* Enable legend for CSS2+ browsers. */
 @media print,screen {
-#content div#legend { display: block; }
+div#legend { display: block; }
 }
-#content div#legend {
-   float: right;
-   width: auto; max-width: 100%;
+#legend {
+   float: left;
+   max-width: 92%;
+   padding: 1.2em 4%;
+   margin: 1.5em 0;
+   background: #f5f5f5;
+   border: 1px solid #bbb; 
+}
+#legend blockquote {
    font-style: normal;
-   padding: 0 1em 1em 1em;
-   margin: 2.5em 1.5em 1.5em 1.5em;
-   background: #f0f2f4;
-   border: 1px solid #c9cccf;
 }
+@media (min-width: 48em) {
+   #fsf-licensing {
+      margin: 1.7em  0 2em 2em;
+   }
+   #legend {
+      float: right;
+      width: 20em;
+      max-width: 40%;
+      padding: 1.2em;
+      margin: 1.6em 0 2em 1.5em;
+   }
+}
+#legend dl { margin: 1em 0 0 0; }
+#legend dt { padding: .8em 0; margin: 0; }
+#legend dd { margin: 0; }
 
-#content div#legend dl { margin: 1em 0 0 0; }
-#content div#legend dt { padding: 1em 0; margin: 0; }
-#content div#legend dd { margin: 0; }
-
-#legend blockquote { font-size: 1.3em; font-style: normal; text-align: center; font-weight: bold; }
+#legend blockquote { font-size: 1.2em; font-style: normal; text-align: center; font-weight: bold; margin: 0; }
 #legend dl.green dt:after, #legend dl.orange dt:after,
-#legend dl.red dt:after, #legend dl.blue dt:after { font-weight: normal; }
+#legend dl.red dt:after, #legend dl.blue dt:after, #legend dl.purple dt:after { font-weight: normal; }
 --&gt;
 &lt;/style&gt;
 &lt;!-- These statements are split between different &lt;style&gt; elements,
@@ -67,7 +84,12 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;/style&gt;
 &lt;style type="text/css" media="print,screen"&gt;
 #legend dl.green dt:after {
-   content: "Free licenses, compatible with the GNU GPL or FDL";
+   content: "Free licenses, compatible with the GNU GPL";
+}
+&lt;/style&gt;
+&lt;style type="text/css" media="print,screen"&gt;
+#legend dl.purple dt:after {
+   content: "Free licenses, compatible with the FDL";
 }
 &lt;/style&gt;
 &lt;style type="text/css" media="print,screen"&gt;
@@ -117,18 +139,19 @@ span.inserted { background-color: #2f2; color: #000; }
   &lt;li&gt;&lt;a href="#Fonts"&gt;Licenses for Fonts&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="#OpinionLicenses"&gt;Licenses for Works stating a Viewpoint
       (e.g., Opinion or Testimony)&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="#Designs"&gt;Licenses for Designs for Physical Objects&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;/div&gt; &lt;!-- /class="toc" --&gt;
+&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
 
 &lt;div class="big-section"&gt;
 &lt;h3  id="Introduction"&gt;
     Introduction&lt;/h3&gt;
 &lt;/div&gt;
 &lt;div style="clear: left;"&gt;&lt;/div&gt;
-&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
 
 &lt;p&gt;We classify a license according to certain key criteria:&lt;/p&gt;
 
@@ -182,15 +205,17 @@ problem in the free software community today, both for users and
 developers.  We will do our best to help you find an existing free
 software license that meets your needs.&lt;/p&gt;
 
-&lt;p&gt;If you are wondering what license a particular software package is using, 
-please visit the &lt;a href="http://directory.fsf.org"&gt;Free Software Directory&lt;/a&gt;. 
-The Free Software Directory catalogues over 6000 free software packages and 
-their licensing information.&lt;/p&gt;
+&lt;p&gt;If you are wondering what license a particular software package is
+  using, please visit the &lt;a <span class="removed"><del><strong>href="http://directory.fsf.org"&gt;Free</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org"&gt;Free</em></ins></span>
+  Software <span class="removed"><del><strong>Directory&lt;/a&gt;. 
+The Free Software Directory catalogues over 6000</strong></del></span> <span class="inserted"><ins><em>Directory&lt;/a&gt;, which catalogs thousands of</em></ins></span> free software
+  packages and their licensing information.&lt;/p&gt;
 
 
 &lt;div id="legend"&gt;
 &lt;blockquote&gt;&lt;/blockquote&gt;
 &lt;dl class="green"&gt;&lt;dt&gt;&lt;/dt&gt;&lt;dd&gt;&lt;/dd&gt;&lt;/dl&gt;
+&lt;dl class="purple"&gt;&lt;dt&gt;&lt;/dt&gt;&lt;dd&gt;&lt;/dd&gt;&lt;/dl&gt;
 &lt;dl class="orange"&gt;&lt;dt&gt;&lt;/dt&gt;&lt;dd&gt;&lt;/dd&gt;&lt;/dl&gt;
 &lt;dl class="red"&gt;&lt;dt&gt;&lt;/dt&gt;&lt;dd&gt;&lt;/dd&gt;&lt;/dl&gt;
 &lt;dl class="blue"&gt;&lt;dt&gt;&lt;/dt&gt;&lt;dd&gt;&lt;/dd&gt;&lt;/dl&gt;
@@ -211,10 +236,9 @@ their licensing information.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;p&gt;&lt;strong&gt;The following licenses qualify as &lt;a
-href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;
-licenses, and are compatible with the &lt;a href="#GNUGPL"&gt;GNU
-GPL&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
-
+href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt; licenses, and
+are <span class="removed"><del><strong>compatible</strong></del></span> <span class="inserted"><ins><em>&lt;a href="/licenses/gpl-faq.html#WhatDoesCompatMean"&gt;compatible&lt;/a&gt;</em></ins></span>
+with the &lt;a href="#GNUGPL"&gt;GNU GPL&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;dl class="green"&gt;
 
@@ -223,7 +247,7 @@ GPL&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
     GNU General Public License (GPL) version 3&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
       (&lt;a href="#GNUGPL"&gt;#GNUGPL&lt;/a&gt;)
-      (&lt;a href="#GNUGPL"&gt;#GNUGPLv3&lt;/a&gt;)
+      (&lt;a <span class="removed"><del><strong>href="#GNUGPL"&gt;#GNUGPLv3&lt;/a&gt;)</strong></del></span> <span class="inserted"><ins><em>href="#GNUGPLv3"&gt;#GNUGPLv3&lt;/a&gt;)</em></ins></span>
     &lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is the latest version of the GNU GPL: a free software license, and
@@ -260,7 +284,7 @@ FAQ&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
     GNU Lesser General Public License (LGPL) version 3&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
       (&lt;a href="#LGPL"&gt;#LGPL&lt;/a&gt;)
-      (&lt;a href="#LGPL"&gt;#LGPLv3&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+      (&lt;a <span class="removed"><del><strong>href="#LGPL"&gt;#LGPLv3&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>href="#LGPLv3"&gt;#LGPLv3&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
 &lt;dd&gt;
 &lt;p&gt;This is the latest version of the LGPL: a free software license, but not
 a strong copyleft license, because it permits linking with nonfree
@@ -358,9 +382,12 @@ over other lax permissive licenses.&lt;/p&gt;&lt;/dd&gt;
 &lt;p&gt;This license is a free software license, compatible with the GPL
 thanks to the relicensing option in section 4(c)(ii).&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a href=
-  "http://gianluca.dellavedova.org/2011/01/03/clarified-artistic-license/"&gt;
-    Clarified Artistic License&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a <span class="inserted"><ins><em>id="ClarifiedArtistic"</em></ins></span> href=
+  <span class="removed"><del><strong>"http://gianluca.dellavedova.org/2011/01/03/clarified-artistic-license/"&gt;</strong></del></span>
+  <span class="inserted"><ins><em>"https://directory.fsf.org/wiki/License:Clarified_Artistic_License_1.0"&gt;</em></ins></span>
+    Clarified Artistic <span class="removed"><del><strong>License&lt;/a&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>License&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#ClarifiedArtistic"&gt;#ClarifiedArtistic&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
 &lt;dd&gt;
 &lt;p&gt;This license is a free software license, compatible with the GPL.  It
 is the minimal set of changes needed to correct the vagueness of the &lt;a
@@ -403,7 +430,7 @@ recommend use of &ldquo;the BSD license&rdquo;, even for special cases
 such as small programs, because confusion could easily occur and lead
 to use of the flawed &lt;a href="#OriginalBSD"&gt;&lt;em&gt;original&lt;/em&gt; BSD
 license&lt;/a&gt;.  To avoid this risk, you can suggest the X11 license
-instead.  The X11 license and the modified revised BSD license are
+instead.  The X11 license and the modified BSD license are
 more or less equivalent.&lt;/p&gt;
 
 &lt;p&gt;However, the Apache 2.0 license is better for substantial programs,
@@ -422,11 +449,18 @@ reason, CC0 also provides a lax, permissive license as a fallback.
 Both public domain works and the lax license provided by CC0 are
 compatible with the GNU GPL.&lt;/p&gt;
 
-&lt;p&gt;If you want to release your work to the public domain, we recommend
-you use CC0.&lt;/p&gt;&lt;/dd&gt;
+&lt;p&gt;If you want to release your <span class="inserted"><ins><em>non-software</em></ins></span> work to the public domain, we
+recommend you use <span class="removed"><del><strong>CC0.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>CC0.  For works of software it is not recommended, as
+CC0 has a term expressly stating it does not grant you any patent licenses.&lt;/p&gt;
+
+&lt;p&gt;Because of this lack of patent grant, we encourage you to be careful
+about using software under this license; you should first consider
+whether the licensor might want to sue you for patent infringement.  If
+the developer is refusing users patent licenses, the program is in
+effect a trap for users and users should avoid the program.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
 
 
-&lt;dt&gt;&lt;a id="CeCILL" href="http://www.cecill.info/licences.en.html"&gt;
+&lt;dt&gt;&lt;a id="CeCILL" href="https://directory.fsf.org/wiki/License:CeCILLv2"&gt;
     CeCILL version 2&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#CeCILL"&gt;#CeCILL&lt;/a&gt;)&lt;/span&gt;
     &lt;/dt&gt;
@@ -475,26 +509,6 @@ for you, it would be wise to avoid the program.&lt;/p&gt;&lt;/dd&gt;
 compatible with the GNU GPL.  It is very similar to the X11 license.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="ecfonts"
-       href="http://directory.fsf.org/wiki/License:LaTeX_ecfonts"&gt;License
-       of the ec fonts for LaTeX&lt;/a&gt;
-    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#ecfonts"&gt;#ecfonts&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
-&lt;dd&gt;
-&lt;p&gt;This license covers the European Computer Modern Fonts and Text
-Companion Fonts, commonly used with LaTeX.  Depending on how it is
-used, it may be free or not.  If the package says that some fonts in
-the package may not be modified, then the package is nonfree.
-Otherwise the package is free.  The original fonts have no
-restrictions on modification, so they are free.&lt;/p&gt;
-
-&lt;p&gt;Much like &lt;a href="#LPPL-1.2"&gt;the LaTeX Project Public
-License 1.2&lt;/a&gt;, this license requires modified versions of the work
-to use a name that's different from the name of any prior version.
-This is acceptable for work meant to be used with LaTeX, since TeX
-allows you to create filename mappings for your programs, but it's
-very annoying and could be overly burdensome in other contexts.&lt;/p&gt;
-&lt;/dd&gt;
-
 
 &lt;dt&gt;&lt;a id="eCos20"&gt;&lt;/a&gt;  &lt;!-- without decimal, leave for compatibility --&gt;
     &lt;a id="eCos2.0" href="http://directory.fsf.org/wiki/License:ECos2.0"&gt;
@@ -530,7 +544,8 @@ this license incompatible with GPLv2.&lt;/p&gt;&lt;/dd&gt;
        (&lt;a href="#Eiffel"&gt;#Eiffel&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is a free software license, compatible with the GNU GPL.  &lt;a
-href="http://www.eiffel-nice.org/license/forum.txt"&gt;Previous
+<span class="removed"><del><strong>href="http://www.eiffel-nice.org/license/forum.txt"&gt;Previous</strong></del></span>
+<span class="inserted"><ins><em>href="https://opensource.org/licenses/ver1_eiffel"&gt;Previous</em></ins></span>
 releases&lt;/a&gt; of the Eiffel license are not compatible with the
 GPL.&lt;/p&gt;&lt;/dd&gt;
 
@@ -580,7 +595,16 @@ apply to this license too.&lt;/p&gt;&lt;/dd&gt;
 some attribution requirements which make it incompatible with
 GPLv2.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;dt&gt;&lt;a id="HPND" href="http://directory.fsf.org/wiki/License:Historical_Permission_Notice_and_Disclaimer"&gt;
+       Historical Permission Notice and Disclaimer &lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#HPND"&gt;#HPND&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This is a lax, permissive, and weak free software license that is
+compatible with the GPL. It is similar to the license of &lt;a
+href="#Python1.6a2"&gt;Python 1.6a2 and earlier versions&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 
+    
 &lt;dt&gt;&lt;a id="iMatix" href="http://directory.fsf.org/wiki?title=License:SFL"&gt;
        License of the iMatix Standard Function Library&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
@@ -648,24 +672,22 @@ recommendations&lt;/a&gt; that we suggest you follow.&lt;/p&gt;&lt;/dd&gt;
     ISC License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#ISC"&gt;#ISC&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;This license is sometimes also known as the OpenBSD License.  It is a
-lax, permissive free software license, and compatible with the GNU GPL.&lt;/p&gt;
+&lt;p&gt;This <span class="inserted"><ins><em>license is sometimes also known as the OpenBSD License. It</em></ins></span> is a <span class="removed"><del><strong>lax, permissive</strong></del></span> free software license, and compatible with the GNU GPL.&lt;/p&gt;
 
-&lt;p&gt;This license does have an unfortunate wording choice: it provides
-recipients with &quot;Permission to use, copy, modify, and/or distribute
-this software&hellip;&quot; This is roughly the same language from the
-license of Pine that the University of Washington later claimed
-prohibited people from distributing modified versions of the
-software.&lt;/p&gt;
+&lt;p&gt;This license <span class="removed"><del><strong>is sometimes also known as the OpenBSD License,
+although there is one minor difference between the two licenses. The
+OpenBSD license was updated to remove the ambiguous term:
+&quot;and/or&quot;. The ISC license provides</strong></del></span> <span class="inserted"><ins><em>had an unfortunate wording choice: it provided</em></ins></span> recipients with
+<span class="removed"><del><strong>&quot;Permission</strong></del></span> <span class="inserted"><ins><em>&ldquo;Permission</em></ins></span> to use, copy, modify, <span class="removed"><del><strong>and/or</strong></del></span> <span class="inserted"><ins><em>and</em></ins></span> distribute this
+<span class="removed"><del><strong>software&hellip;&quot;, whereas the OpenBSD license provides
+recipients with &quot;Permission to use, copy, modify, and
+distribute&hellip;&quot;. &lt;/p&gt;
 
-&lt;p&gt;ISC has told us they do not share the University of Washington's
-interpretation, and we have every reason to believe them.  Thus, there's
-no reason to avoid software released under this license.  However, to
-help make sure this language cannot cause any trouble in the future, we
-encourage developers to choose a different license for their own works.
-The &lt;a href="#Expat"&gt;Expat License&lt;/a&gt; and &lt;a href="#FreeBSD"&gt;FreeBSD
-License&lt;/a&gt; are similarly permissive and brief.&lt;/p&gt;&lt;/dd&gt;
+&lt;p&gt;At the time the ISC license</strong></del></span> <span class="inserted"><ins><em>software&hellip;&rdquo; This</em></ins></span> was <span class="removed"><del><strong>released,</strong></del></span> the <span class="removed"><del><strong>use of
+&quot;and/or&quot; construct was a concern because it is similar</strong></del></span> <span class="inserted"><ins><em>same</em></ins></span> language <span class="removed"><del><strong>used in</strong></del></span> <span class="inserted"><ins><em>from</em></ins></span> the license of Pine that the University of Washington later claimed prohibited people from distributing modified versions of the <span class="removed"><del><strong>software. However, ISC</strong></del></span> <span class="inserted"><ins><em>software.&lt;/p&gt;
 
+&lt;p&gt;ISC</em></ins></span> has told us they do not share the University of Washington's interpretation, and we have every reason to believe them.  <span class="removed"><del><strong>Thus,</strong></del></span> <span class="inserted"><ins><em>ISC also updated the license to read &ldquo;Permission to use, copy, modify, &lt;strong&gt;and/or&lt;/strong&gt; distribute this software&hellip;&rdquo; While the inclusion of &ldquo;and/or&rdquo; doesn't completely solve the issue,</em></ins></span> there's no reason to avoid software released under this license. However, to help make sure this language cannot cause any trouble in the future, we encourage developers to choose a different license for their own works. The &lt;a <span class="removed"><del><strong>href="#Expat"&gt;Expat
+License&lt;/a&gt; and &lt;a</strong></del></span> href="#FreeBSD"&gt;FreeBSD License&lt;/a&gt; <span class="removed"><del><strong>are</strong></del></span> <span class="inserted"><ins><em>is</em></ins></span> similarly permissive and <span class="removed"><del><strong>brief.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>brief. However, if you want a lax, weak license, we recommend using the Apache 2.0 license.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
 
 &lt;dt&gt;&lt;a id="MPL-2.0"
        href="http://directory.fsf.org/wiki/License:MPLv2.0"&gt;Mozilla Public
@@ -674,7 +696,7 @@ License&lt;/a&gt; are similarly permissive and brief.&lt;/p&gt;&lt;/dd&gt;
 &lt;dd&gt;
 &lt;p&gt;This is a free software license.  Section 3.3 provides indirect
 compatibility between this license and the GNU GPL version 2.0, the
-GNU LGPL version 2.1, the GNU AGPL version 3.0, and all later versions
+GNU LGPL version 2.1, the GNU AGPL version 3, and all later versions
 of those licenses.  When you receive work under MPL 2.0,
 you may make a &ldquo;Larger Work&rdquo; that combines that work with
 work under those GNU licenses.  When you do, section 3.3 gives
@@ -878,6 +900,18 @@ Apache 2.0 license for a substantial program.  These are far more
 common, and widely recognized in the free software community.&lt;/p&gt;&lt;/dd&gt;
 
 
+&lt;dt&gt;&lt;a id="UPL" href="http://directory.fsf.org/wiki/License:Universal_Permissive_License"&gt;
+    Universal Permissive License (UPL)&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#UPL"&gt;#UPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This is a lax, permissive non-copyleft free software license, compatible
+with the GNU GPL. The license does provide the ability to license
+patents along with the software work, however, we still recommend the
+Apache 2.0 license for avoiding patent treachery when choosing to put
+your work under a lax license.
+&lt;/p&gt;&lt;/dd&gt;    
+
 &lt;dt&gt;&lt;a id="Unlicense" href="http://directory.fsf.org/wiki/License:TheUnlicense"&gt;
     The Unlicense&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
@@ -927,11 +961,11 @@ while fulfilling all its conditions.  Thus, all of WebM's license is
 free and GPL-compatible.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="WTFPL" href="http://sam.zoy.org/wtfpl/COPYING"&gt;
+&lt;dt&gt;&lt;a id="WTFPL" <span class="removed"><del><strong>href="http://sam.zoy.org/wtfpl/COPYING"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:WTFPL-2"&gt;</em></ins></span>
     WTFPL, Version 2&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#WTFPL"&gt;#WTFPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;This is lax permissive non-copyleft free software license,
+&lt;p&gt;This is a lax permissive non-copyleft free software license,
 compatible with the GNU GPL.&lt;/p&gt;
 
 &lt;p&gt;We do not recommend this license.  If you want a lax permissive
@@ -941,17 +975,28 @@ ought to be copyleft; but if you are set on using a lax permissive
 license for one, we recommend the Apache 2.0 license since it protects
 users from patent treachery.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a id="Wx"&gt;&lt;/a&gt;WxWidgets License &lt;span class="anchor-reference-id"&gt;(&lt;a href="#Wx"&gt;#Wx&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+<span class="removed"><del><strong>&lt;dt&gt;&lt;a id="Wx"&gt;&lt;/a&gt;WxWidgets License</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;dt id="Wx"&gt;&lt;a
+ href="https://directory.fsf.org/wiki/License:WxWindows_Library_Licence-3.1"&gt;
+ WxWidgets Library License&lt;/a&gt;</em></ins></span>
+&lt;span class="anchor-reference-id"&gt;(&lt;a href="#Wx"&gt;#Wx&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;The WxWidgets license is a GPL-compatible free software license. It
-consists of the  &lt;a href="/licenses/old-licenses/lgpl-2.0.html"&gt;LGPL 2.0&lt;/a&gt; 
-or any later version, plus an additional permission allowing binary
-distributions that use the library to be licensed under terms of the
-distributor's choice (including proprietary). Like the LGPL it is a
-weak copyleft license, so we recommend it &lt;a
-href="/licenses/why-not-lgpl.html"&gt; only in special
+consists of the &lt;a <span class="removed"><del><strong>href="/licenses/old-licenses/lgpl-2.0.html"&gt;LGPL</strong></del></span> <span class="inserted"><ins><em>href="/licenses/old-licenses/lgpl-2.0.html"&gt;GNU
+Lesser GPL</em></ins></span> 2.0&lt;/a&gt; or any later version, plus an additional permission
+allowing binary distributions that use the library to be licensed
+under terms of the distributor's choice (including proprietary). <span class="removed"><del><strong>Like the LGPL it</strong></del></span>  <span class="inserted"><ins><em>It</em></ins></span>
+is a weak <span class="removed"><del><strong>copyleft license,</strong></del></span> <span class="inserted"><ins><em>copyleft, even weaker than the LGPL,</em></ins></span> so we recommend
+it &lt;a href="/licenses/why-not-lgpl.html"&gt; only in special
 circumstances&lt;/a&gt;.&lt;/p&gt;
 &lt;/dd&gt;
+
+<span class="inserted"><ins><em>&lt;dt id="Wxwind"&gt;WxWindows Library License
+&lt;span class="anchor-reference-id"&gt;(&lt;a href="#Wxwind"&gt;#Wxwind&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;An older name for the &lt;a href="#Wx"&gt;WxWidgets Library license&lt;/a&gt;.&lt;/p&gt;
+&lt;/dd&gt;</em></ins></span>
 
 &lt;dt&gt;&lt;a id="X11License" href="http://directory.fsf.org/wiki/License:X11"&gt;
     X11 License&lt;/a&gt;
@@ -1070,7 +1115,7 @@ prohibitions on the use of Apache-related names.&lt;/p&gt;&lt;/dd&gt;
 &lt;dd&gt;
 &lt;p&gt;This is a lax, permissive non-copyleft free software license with an
 advertising clause.  This creates &lt;a
-href="/philosophy/bsd.html"&gt;practical problems&lt;/a&gt; like
+href="/licenses/bsd.html"&gt;practical problems&lt;/a&gt; like
 those of the original BSD license, including incompatibility with the GNU
 GPL.&lt;/p&gt;&lt;/dd&gt;
 
@@ -1109,7 +1154,7 @@ License&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 a serious flaw: the &ldquo;obnoxious BSD advertising clause&rdquo;.  The
 flaw is not fatal; that is, it does not render the software nonfree.
 But it does cause &lt;a
-href="/philosophy/bsd.html"&gt;practical problems&lt;/a&gt;,
+href="/licenses/bsd.html"&gt;practical problems&lt;/a&gt;,
 including incompatibility with the GNU GPL.&lt;/p&gt;
 
 &lt;p&gt;We urge you not to use the original BSD license for software you
@@ -1122,24 +1167,59 @@ use the Apache 2.0 license since it takes action against patent treachery.&lt;/p
 &lt;p&gt;However, there is no reason not to use programs that have been released
 under the original BSD license.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="CDDL"
+       href="http://directory.fsf.org/wiki/License:CDDLv1.0"&gt;
+    Common Development and Distribution License (CDDL),</strong></del></span> <span class="inserted"><ins><em>id="CeCILL-B" href="https://directory.fsf.org/wiki/License:CeCILL-B"&gt;
+    CeCILL-B</em></ins></span> version <span class="removed"><del><strong>1.0&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>1&lt;/a&gt;</em></ins></span>
+    &lt;span <span class="removed"><del><strong>class="anchor-reference-id"&gt; (&lt;a href="#CDDL"&gt;#CDDL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>class="anchor-reference-id"&gt;(&lt;a href="#CeCILL-B"&gt;#CeCILL-B&lt;/a&gt;)&lt;/span&gt;
+    &lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;The CeCILL-B is a free software license. It is incompatible with the
+GPL because it has requirements that are not present in the GPL. The
+credit requirements in section 5.3.4 exceed those of the GPL. It also
+has a strange requirement that you use your &ldquo;best efforts&rdquo;
+to get third parties to agree &ldquo;to comply with the obligations set
+forth in this Article.&rdquo;&lt;/p&gt;
+
+&lt;p&gt;Please do not release software under this license.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="CeCILL-C" href="https://directory.fsf.org/wiki/License:CeCILL-C"&gt;
+    CeCILL-C version 1&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#CeCILL-C"&gt;#CeCILL-C&lt;/a&gt;)&lt;/span&gt;
+    &lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;The CeCILL-C is a free software license with a weak copyleft
+somewhat like the &lt;a href="#LGPL"&gt;GNU Lesser General Public
+License&lt;/a&gt;.  It is incompatible with the GNU GPL because it does not
+contain the explicit GPL-compatibility clause of
+the &lt;a href="#CeCILL"&gt;basic CeCILL&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Please do not release software under this license.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt&gt;&lt;a id="CDDL"
        href="http://directory.fsf.org/wiki/License:CDDLv1.0"&gt;
     Common Development and Distribution License (CDDL), version 1.0&lt;/a&gt;
-    &lt;span class="anchor-reference-id"&gt; (&lt;a href="#CDDL"&gt;#CDDL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+    &lt;span class="anchor-reference-id"&gt; (&lt;a href="#CDDL"&gt;#CDDL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
 &lt;dd&gt;
-&lt;p&gt;This is a free software license.  It has a copyleft with a scope that's
-similar to the one in the Mozilla Public License, which makes it
-incompatible with the &lt;a href="/licenses/gpl.html"&gt;GNU GPL&lt;/a&gt;.  This means
-a module covered by the GPL and a module covered by the CDDL cannot legally
-be linked together.  We urge you not to use the CDDL for this reason.&lt;/p&gt;
+&lt;p&gt;This is a free software license.  It has a weak per-file copyleft
+(like version 1 of the Mozilla Public License) which makes it
+incompatible with the &lt;a href="/licenses/gpl.html"&gt;GNU GPL&lt;/a&gt;.  This
+means a module covered by the GPL and a module covered by the CDDL
+cannot legally be linked together.  We urge you not to use the CDDL
+for this reason.&lt;/p&gt;
+
+&lt;p&gt;For an illustrative example of why you should not combine
+CDDL-licensed works with the GPL-licensed works, see the FSF's
+statement, &lt;a href="https://www.fsf.org/licensing/zfs-and-linux"&gt;
+&lt;em&gt;Interpreting, enforcing and changing the GNU GPL, as applied to
+combining Linux and ZFS&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Also unfortunate in the CDDL is its use of the term &ldquo;&lt;a
-href="/philosophy/not-ipr.html"&gt;intellectual
-property&lt;/a&gt;&rdquo;.&lt;/p&gt;&lt;/dd&gt;
+href="/philosophy/not-ipr.html"&gt;intellectual property&lt;/a&gt;&rdquo;.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="CPAL" href="https://www.socialtext.net/open/cpal_license_in_wikitext"&gt;
+&lt;dt&gt;&lt;a id="CPAL" <span class="removed"><del><strong>href="https://www.socialtext.net/open/cpal_license_in_wikitext"&gt;</strong></del></span>
+<span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:Common_Public_Attribution_License_Version_1.0"&gt;</em></ins></span>
     Common Public Attribution License 1.0 (CPAL)&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt; (&lt;a href="#CPAL"&gt;#CPAL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
@@ -1189,10 +1269,27 @@ the EPL removes the broader patent retaliation language regarding patent
 infringement suits specifically against Contributors to the EPL'd
 program.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="EUPL"</strong></del></span> <span class="inserted"><ins><em>id="EPL2" href="http://directory.fsf.org/wiki/License:EPLv2.0"&gt;
+    Eclipse Public License Version 2.0&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#EPL2"&gt;#EPL2&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;In terms of GPL compatibility, the Eclipse Public License version
+2.0 is essentially equivalent to version 1.0. The only change is that
+it explicitly offers the option of designating the GNU GPL version 2
+or later as a &ldquo;secondary license&rdquo; for a certain piece of
+code.&lt;/p&gt;
 
-&lt;dt&gt;&lt;a id="EUPL" href="http://directory.fsf.org/wiki/License:EUPLv1.1"&gt;
+&lt;p&gt;If an initial contributor releases a specific piece of code and
+designates GNU GPL version 2 or later as a secondary license, that
+provides explicit compatibility with those GPL versions for that
+code. (Doing so is roughly equivalent, for users, to releasing that
+piece of code under a dual license, EPL | GPL.) However, the EPL2
+without this designation remains incompatible with the GPL.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="EUPL"&gt;&lt;/a&gt; &lt;!-- old id, leave for compatibility --&gt;
+    &lt;a id="EUPL-1.1"</em></ins></span> href="http://directory.fsf.org/wiki/License:EUPLv1.1"&gt;
     European Union Public License (EUPL) version 1.1&lt;/a&gt;
-    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#EUPL"&gt;#EUPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+    &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#EUPL"&gt;#EUPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>href="#EUPL-1.1"&gt;#EUPL-1.1&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
 &lt;dd&gt;
 &lt;p&gt;This is a free software license.  By itself, it has a copyleft
 comparable to the GPL's, and incompatible with it.  However, it gives
@@ -1215,9 +1312,62 @@ suitable module already available that way, and add it to the
 program.  Adding that code to the EUPL-covered program provides
 grounds to relicense it to the CeCILL v2.  Then you need to write a
 piece of code which you can license under the GPLv3+, or find a
-suitable module already available that way, and add it to the program.
+suitable module already available that way, and <span class="removed"><del><strong>add it to</strong></del></span> <span class="inserted"><ins><em>add it to the program.
 Adding that code to the CeCILL-covered program provides grounds to
 relicense it to GPLv3+.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="EUPL-1.2" href="http://directory.fsf.org/wiki/License:EUPLv1.2"&gt;
+    European Union Public License (EUPL) version 1.2&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#EUPL-1.2"&gt;#EUPL-1.2&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This is a free software license. By itself, it has a copyleft
+comparable to the GPL's, and incompatible with it. However, it gives
+recipients ways to relicense the work under the terms of other selected
+licenses, and some of those&mdash;the Eclipse Public License in
+particular&mdash;only provide a weaker copyleft. Thus, developers can't
+rely on this license to provide a strong copyleft.&lt;/p&gt;
+
+&lt;p&gt;The EUPL allows relicensing to GPLv2 only and GPLv3 only, because
+those licenses are listed as two of the alternative licenses that users
+may convert to. It also, indirectly, allows relicensing to GPL
+version&nbsp;3 or any later version, because there is a way to relicense
+to the CeCILL v2, and the CeCILL v2 gives a way to relicense to any
+version of the GNU GPL.&lt;/p&gt;
+
+&lt;p&gt;To do this two-step relicensing, you need to first write a piece of code
+which you can license under the CeCILL v2, or find a suitable module
+already available that way, and add it to the program. Adding that code
+to the EUPL-covered program provides grounds to relicense it to the
+CeCILL v2. Then you need to write a piece of code which you can license
+under the GPLv3+, or find a suitable module already available that way,
+and add it to the program. Adding that code to the CeCILL-covered
+program provides grounds to relicense it to GPLv3+.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="fdk"
+       href="http://directory.fsf.org/wiki/License:fdk"&gt;
+    Fraunhofer FDK AAC license&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#fdk"&gt;#fdk&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;&lt;p&gt;This is a free software license as far as it goes. It is
+incompatible with any version of the GNU GPL.&lt;/p&gt;
+
+&lt;p&gt;It has a special danger in the form of a term expressly stating it
+does not grant you any patent licenses, with an invitation to buy
+some.  Because of this, and because the license author is a known
+patent aggressor, we encourage you to be careful about using or
+redistributing software under this license: you should first consider
+whether the licensor might aim to lure you into patent infringement.
+If you conclude that the program is bait for a patent trap, it would
+be wise to avoid the program.&lt;/p&gt;
+
+&lt;p&gt;It is possible that the pertinent patents have expired.  Depending on
+whether Fraunhofer still has active patents covering the work, the
+software might be a trap now, or not.  (Of course, any program is
+potentially threatened by patents, and</em></ins></span> the <span class="removed"><del><strong>program.
+Adding that code</strong></del></span> <span class="inserted"><ins><em>only way</em></ins></span> to <span class="removed"><del><strong>the CeCILL-covered program provides grounds</strong></del></span> <span class="inserted"><ins><em>end that is</em></ins></span> to
+<span class="removed"><del><strong>relicense it</strong></del></span>
+<span class="inserted"><ins><em>change patent law</em></ins></span> to <span class="removed"><del><strong>GPLv3+.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;a href="/philosophy/limit-patent-effect.html"&gt;
+make software safe from patents&lt;/a&gt;.)&lt;/p&gt;
+&lt;/dd&gt;</em></ins></span>
 
 &lt;dt&gt;&lt;a id="gnuplot"
        href="http://directory.fsf.org/wiki/License:Gnuplot"&gt;
@@ -1383,8 +1533,9 @@ incompatible with the GNU GPL.  It consists of the Mozilla Public
 License version 1.1 with an added clause that permits Netscape to use
 your added code &lt;em&gt;even in their proprietary versions of the
 program&lt;/em&gt;.  Of course, they do not give &lt;em&gt;you&lt;/em&gt; permission to
-use &lt;em&gt;their&lt;/em&gt; code in the analogous way.  We urge you not to use
-the NPL.&lt;/p&gt;&lt;/dd&gt;
+use &lt;em&gt;their&lt;/em&gt; code in the analogous
+way.  &lt;a href="/philosophy/netscape-npl"&gt;We urge you not to use
+the NPL.&lt;/a&gt; &lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="Nokia" href="http://directory.fsf.org/wiki/License:NokOSv1.0a"&gt;
@@ -1439,17 +1590,16 @@ have been released under this license.&lt;/p&gt;&lt;/dd&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#OpenSSL"&gt;#OpenSSL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;The license of OpenSSL is a conjunction of two licenses, one of them
-being the license of SSLeay.  You must follow both.  The combination
-results in a copyleft free software license that is incompatible with
-the GNU GPL.  It also has an advertising clause like the &lt;a
-href="#OriginalBSD"&gt;original BSD license&lt;/a&gt; and the &lt;a
-href="#apache1"&gt;Apache&nbsp;1 license&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The license of OpenSSL is a conjunction of two licenses, one called
+&ldquo;OpenSSL License&rdquo; and the other being the license of SSLeay. You must
+follow both.  The combination results in a copyleft free software
+license that is incompatible with the GNU GPL.  It also has an
+advertising clause like the &lt;a href="#OriginalBSD"&gt;original BSD
+license&lt;/a&gt; and the &lt;a href="#apache1"&gt;Apache&nbsp;1 license&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;We recommend using GNUTLS instead of OpenSSL in software you write.
 However, there is no reason not to use OpenSSL and applications that
 work with OpenSSL.&lt;/p&gt;&lt;/dd&gt;
-
 
 &lt;dt&gt;&lt;a id="Phorum" href="http://directory.fsf.org/wiki/License:Phorum2.0"&gt;
     Phorum License, Version 2.0&lt;/a&gt;
@@ -1532,8 +1682,9 @@ Washington.&lt;/p&gt; &lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="SISSL"
-       href="http://www.openoffice.org/licenses/sissl_license.html"&gt;
-       Sun Industry Standards Source License 1.0&lt;/a&gt;
+       <span class="removed"><del><strong>href="http://www.openoffice.org/licenses/sissl_license.html"&gt;</strong></del></span>
+       <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:SISSL-1.1"&gt;</em></ins></span>
+       Sun Industry Standards Source License <span class="removed"><del><strong>1.0&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>1.1&lt;/a&gt;</em></ins></span>
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SISSL"&gt;#SISSL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is a free software license, not a strong copyleft, which is
@@ -1564,7 +1715,7 @@ requirements in the GPL.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="Yahoo"
-       href="http://www.zimbra.com/license/yahoo_public_license_1.1.html"&gt;
+       href="http://directory.fsf.org/wiki/License:YPLv1.1"&gt;
     Yahoo! Public License 1.1&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#Yahoo"&gt;#Yahoo&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
@@ -1582,14 +1733,15 @@ property&lt;/a&gt;&rdquo;.&lt;/p&gt;&lt;/dd&gt;
 &lt;dd&gt;
 &lt;p&gt;This license is used by one part of PHP4.  It is a non-copyleft free
 software license which is incompatible with the GNU GPL, and has &lt;a
-href="/philosophy/bsd.html"&gt;practical problems&lt;/a&gt;
+href="/licenses/bsd.html"&gt;practical problems&lt;/a&gt;
 like those of the original BSD license.&lt;/p&gt;
 
 &lt;p&gt;We recommend that you not use this license for anything you write.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="Zimbra"
-       href="http://www.zimbra.com/license/zimbra-public-license-1-3.html"&gt;
+       <span class="removed"><del><strong>href="http://www.zimbra.com/license/zimbra-public-license-1-3.html"&gt;</strong></del></span>
+       <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:ZPL-1.3"&gt;</em></ins></span>
     Zimbra Public License 1.3&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#Zimbra"&gt;#Zimbra&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -1601,13 +1753,14 @@ GPL-incompatible, partial copyleft free software license.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="Zope"
-href="http://web.archive.org/web/20000816090640/http://www.zope.org/Resources/ZPL"&gt;
+<span class="removed"><del><strong>href="http://web.archive.org/web/20000816090640/http://www.zope.org/Resources/ZPL"&gt;</strong></del></span>
+<span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:ZPL-1.0"&gt;</em></ins></span>
     Zope Public License version 1&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#Zope"&gt;#Zope&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is a lax, fairly permissive non-copyleft free software
-license with &lt;a href="/philosophy/bsd.html"&gt;practical
+license with &lt;a href="/licenses/bsd.html"&gt;practical
 problems&lt;/a&gt; like those of the original BSD license, including
 incompatibility with the &lt;a
 href="/licenses/gpl.html"&gt;GNU GPL&lt;/a&gt;.&lt;/p&gt;
@@ -1693,7 +1846,8 @@ write.  It also does not apply to other countries, many of which do
 allow the state to have a copyright on government writings.&lt;/p&gt;
 &lt;/dd&gt;
 
-&lt;dt&gt;&lt;a id="Aladdin"&gt;Aladdin Free Public License&lt;/a&gt;
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="Aladdin"&gt;Aladdin</strong></del></span> <span class="inserted"><ins><em>id="Aladdin" href="https://directory.fsf.org/wiki/License:Aladdin"&gt;
+    Aladdin</em></ins></span> Free Public License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#Aladdin"&gt;#Aladdin&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
@@ -1702,8 +1856,20 @@ does not allow charging for distribution, and largely prohibits simply
 packaging software licensed under it with anything for which a charge
 is made.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;dt&gt;&lt;a <span class="inserted"><ins><em>id="Anti-996" href="https://directory.fsf.org/wiki/License:996"&gt;
+    Anti-996 License&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#Anti-996"&gt;#Anti-996&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This is not a free software license. It places &lt;a
+href="/philosophy/programs-must-not-limit-freedom-to-run.html"&gt;restrictions
+on the freedom to use the program for any purpose&lt;/a&gt;.&lt;/p&gt;
 
-&lt;dt&gt;&lt;a id="apsl1" href=
+&lt;p&gt;Please do not use this license for your own software. We will avoid
+using software under this license, as we do all other nonfree software.&lt;/p&gt;
+&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a</em></ins></span> id="apsl1" href=
     "http://directory.fsf.org/wiki/License:APSLv1.x"&gt;
     Apple Public Source License (APSL), version 1.x&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#apsl1"&gt;#apsl1&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -1770,7 +1936,30 @@ commercial distribution of the software by itself&mdash;and depending
 on how you read section 3.4, you may not have permission to distribute
 the software by itself at all.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a id="eCos11" href="http://directory.fsf.org/wiki/License:ECosPLv1.1"&gt;eCos Public License, version 1.1&lt;/a&gt;
+&lt;dt&gt;&lt;a <span class="inserted"><ins><em>id="comclause" href="https://directory.fsf.org/wiki/License:Commons-Clause"&gt;Commons Clause&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#comclause"&gt;#comclause&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;The &ldquo;Commons Clause&rdquo; is a nonfree license because it
+forbids selling copies of the program, and even running the program as
+part of implementing any commercial service.  Adding insult to injury,
+it also twists the words &ldquo;commons&rdquo; and &ldquo;sell.&rdquo;&lt;/p&gt;
+
+&lt;p&gt;We urge people to reject programs under this license and to develop
+free replacements.  Where a previous version was available as free
+software, continuing development of that version is an option.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="DOR"
+ href="https://directory.fsf.org/wiki/License:CNRI"&gt;
+   CNRI Digital Object Repository License Agreement&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#DOR"&gt;#DOR&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This license is non-free because of Article 3, which arguably
+includes a requirement not to violate the license of &lt;em&gt;any&lt;/em&gt;
+program that the user runs&mdash;even proprietary programs.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a</em></ins></span> id="eCos11" href="http://directory.fsf.org/wiki/License:ECosPLv1.1"&gt;eCos Public License, version 1.1&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#eCos11"&gt;#eCos11&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
@@ -1783,8 +1972,7 @@ problematic.&lt;/p&gt;
 &lt;p&gt;Today &lt;a href="#eCos20"&gt;eCos is available&lt;/a&gt; under the GNU GPL with
 additional permission for linking with nonfree programs.&lt;/p&gt;&lt;/dd&gt;
 
-
-&lt;dt&gt;&lt;a id="DOR"
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="DOR"
  href="http://dorepository.org/download.html"&gt;
    CNRI Digital Object Repository License Agreement&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
@@ -1794,7 +1982,7 @@ additional permission for linking with nonfree programs.&lt;/p&gt;&lt;/dd&gt;
 includes a requirement not to violate the license of &lt;em&gt;any&lt;/em&gt;
 program that the user runs&mdash;even proprietary programs.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a id="GPL-PA"
+&lt;dt&gt;&lt;a</strong></del></span> id="GPL-PA"
  href="http://directory.fsf.org/wiki/License:GPL-PA"&gt;
    GPL for Computer Programs of the Public Administration&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
@@ -1812,7 +2000,7 @@ several reasons:&lt;/p&gt;
 &lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="HESSLA" href="http://www.hacktivismo.com/about/hessla.php"&gt;
+&lt;dt&gt;&lt;a id="HESSLA" <span class="removed"><del><strong>href="http://www.hacktivismo.com/about/hessla.php"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:HESSLA"&gt;</em></ins></span>
     Hacktivismo Enhanced-Source Software License Agreement&lt;/a&gt; (HESSLA)
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#HESSLA"&gt;#HESSLA&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -1823,7 +2011,7 @@ people can use the software for, and restricts in substantive ways what
 jobs modified versions of the program can do&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="Jahia" href="http://web.archive.org/web/20050317081359/http://www.jahia.org/jahia/page145.html"&gt;
+&lt;dt&gt;&lt;a id="Jahia" <span class="removed"><del><strong>href="http://web.archive.org/web/20050317081359/http://www.jahia.org/jahia/page145.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:JahiaCSL"&gt;</em></ins></span>
     Jahia Community Source License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#Jahia"&gt;#Jahia&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
@@ -1843,15 +2031,13 @@ Evil.&rdquo;  This is a restriction on usage and thus conflicts with freedom
 Thus, the license is nonfree.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="ksh93"&gt;Old license of ksh93&lt;/a&gt;
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="ksh93"&gt;Old</strong></del></span> <span class="inserted"><ins><em>id="ksh93" href="https://directory.fsf.org/wiki/License:Old_ksh93"&gt;
+    Old</em></ins></span> license of ksh93&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#ksh93"&gt;#ksh93&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;ksh93 used to be shipped with an original license that was not a free
 software license.  One reason for this is that it required that all changes
-be sent to the developer.&lt;/p&gt;
-
-&lt;p&gt;ksh93 is now released under the &lt;a href="#CommonPublicLicense10"&gt;Common
-Public License&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
+be sent to the developer.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="Lha" href=
@@ -1890,7 +2076,7 @@ United States citizen, please write to NASA and call for the use of a
 truly free software license.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a <span class="inserted"><ins><em>id="OculusRift" href="http://directory.fsf.org/wiki/License:Oculus_VR_Rift_SDK_License"&gt;
+&lt;dt&gt;&lt;a id="OculusRift" href="http://directory.fsf.org/wiki/License:Oculus_VR_Rift_SDK_License"&gt;
     Oculus Rift SDK License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#OculusRiftSDK"&gt;#OculusRiftSDK&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -1913,7 +2099,7 @@ we stopped looking for more.
 &lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a</em></ins></span> id="OPL"&gt;&lt;/a&gt; &lt;!-- old id, leave for compatibility --&gt;
+&lt;dt&gt;&lt;a id="OPL"&gt;&lt;/a&gt; &lt;!-- old id, leave for compatibility --&gt;
     &lt;a id="OpenPublicL" href="http://directory.fsf.org/wiki/License:OpenPLv1.0"&gt;
     Open Public License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
@@ -1938,7 +2124,16 @@ however, people reportedly advocate its use for software too.  The PPL
 should not be used for software, manuals, or other works that ought to
 be free.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a id="PINE" href="http://directory.fsf.org/wiki/License:PINE"&gt;License of PINE&lt;/a&gt;
+&lt;dt&gt;&lt;a <span class="inserted"><ins><em>id="PPL3a" href="//directory.fsf.org/wiki/License:PPL3a"&gt;
+    Personal Public License Version 3a&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+       (&lt;a href="#PPL3a"&gt;#PPL3a&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;The Personal Public License Version 3a is a nonfree license because it
+denies some users (organizations, governments, businesses) the four
+freedoms.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a</em></ins></span> id="PINE" href="http://directory.fsf.org/wiki/License:PINE"&gt;License of PINE&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#PINE"&gt;#PINE&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;The license of PINE is not a free software license because it mostly
@@ -1951,7 +2146,8 @@ copies&lt;/a&gt;.&lt;/p&gt;
 href="#apache2"&gt;Apache License, version 2.0&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="Plan9"&gt;Old Plan 9 license&lt;/a&gt;
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="Plan9"&gt;Old</strong></del></span> <span class="inserted"><ins><em>id="Plan9" href="https://directory.fsf.org/wiki/License:Old-plan9"&gt;
+    Old</em></ins></span> Plan 9 license&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#Plan9"&gt;#Plan9&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is not a free software license; it lacks essential freedoms such
@@ -1984,18 +2180,22 @@ any modified version that an organization uses, even privately.&lt;/p&gt;&lt;/dd
        (&lt;a href="#Scilab"&gt;#Scilab&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is not a free software license because it does not allow
-commercial distribution of a modified version.  Thankfully, starting from version 5.0.0, the Scilab software is free software, released under CeCILL version&nbsp;2.&lt;/p&gt;&lt;/dd&gt;
+commercial distribution of a modified version.  Thankfully, starting
+from version 5.0.0, the Scilab software is free software, released
+under CeCILL version&nbsp;2.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="Scratch" <span class="removed"><del><strong>href="http://directory.fsf.org/wiki/License:Scratch"&gt;Scratch&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="http://directory.fsf.org/wiki/License:Scratch"&gt;Scratch 1.4 license&lt;/a&gt;</em></ins></span>
+&lt;dt&gt;&lt;a id="Scratch" href="http://directory.fsf.org/wiki/License:Scratch"&gt;Scratch 1.4 license&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#Scratch"&gt;#Scratch&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is not a free software license because it does not allow
 commercial redistribution.  In addition, condition 4 substantively
-restricts the functionality of modified <span class="removed"><del><strong>versions.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>versions.&lt;/p&gt;
+restricts the functionality of modified versions.&lt;/p&gt;
 
-&lt;p&gt;Fortunately Scratch 2.0 is now distributed under the GNU GPL.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
+&lt;p&gt;Newer versions Scratch software are distributed under the GNU GPL,
+but some of those newer version we do not recommend, because they
+depend on the proprietary software, Adobe Air. &lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="SML" href="http://directory.fsf.org/wiki/License:SimpleM"&gt;
@@ -2040,7 +2240,8 @@ as publication of modified versions.  Please don't use this license, and
 we urge you to avoid any software that has been released under
 it.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a id="SunSolarisSourceCode"&gt;
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="SunSolarisSourceCode"&gt;</strong></del></span> <span class="inserted"><ins><em>id="SunSolarisSourceCode"
+    href="https://directory.fsf.org/wiki/License:SSSCFR-1.1"&gt;</em></ins></span>
     Sun Solaris Source Code (Foundation Release) License, Version 1.1&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#SunSolarisSourceCode"&gt;#SunSolarisSourceCode&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -2051,7 +2252,7 @@ revoked.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="Sybase"&gt;&lt;/a&gt;
-    &lt;a id="Watcom" href="http://www.openwatcom.org/index.php/Open_Watcom_Public_License"&gt;
+    &lt;a id="Watcom" <span class="removed"><del><strong>href="http://www.openwatcom.org/index.php/Open_Watcom_Public_License"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:Watcom-1.0"&gt;</em></ins></span>
     Sybase Open Watcom Public License version 1.0&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#Watcom"&gt;#Watcom&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -2063,7 +2264,8 @@ private use.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="SystemC-3.0"
-    href="http://www.accellera.org/about/policies/SystemC_Open_Source_License.pdf"&gt;
+    <span class="removed"><del><strong>href="http://www.accellera.org/about/policies/SystemC_Open_Source_License.pdf"&gt;</strong></del></span>
+    <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:SCOSL-3.0"&gt;</em></ins></span>
     SystemC &ldquo;Open Source&rdquo; License, Version 3.0&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#SystemC-3.0"&gt;#SystemC-3.0&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -2102,12 +2304,14 @@ programs that do the same job&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="UtahPublicLicense"
-       href="http://www.cs.utah.edu/~gk/teem/txt/LICENSE.txt"&gt;
-    University of Utah Public License&lt;/a&gt;
+       <span class="removed"><del><strong>href="http://www.cs.utah.edu/~gk/teem/txt/LICENSE.txt"&gt;</strong></del></span>
+       <span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/License:UnivUtahRFPL"&gt;</em></ins></span>
+    University of Utah <span class="inserted"><ins><em>Research Foundation</em></ins></span> Public License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#UtahPublicLicense"&gt;#UtahPublicLicense&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;The University of Utah Public License is a nonfree license because
+&lt;p&gt;The University of Utah <span class="inserted"><ins><em>Research Foundation</em></ins></span> Public License
+is a nonfree license because
 it does not allow commercial redistribution.  It also purports to
 restrict commercially running the software and even commercially giving
 consultation about it.  Those restrictions are probably not legally
@@ -2115,8 +2319,7 @@ enforceable under US copyright law, but they might be in some countries;
 even asserting them is outrageous.&lt;/p&gt;
 
 &lt;p&gt;The use of this license by the University of Utah exemplifies a &lt;a
-<span class="removed"><del><strong>href="http://www.colorado.edu/Sociology/gimenez/papers/keptu.html"&gt;dangerous</strong></del></span>
-<span class="inserted"><ins><em>href="http://www.theatlantic.com/magazine/archive/2000/03/the-kept-university/306629/?single_page=true"&gt;dangerous</em></ins></span>
+href="http://www.theatlantic.com/magazine/archive/2000/03/the-kept-university/306629/?single_page=true"&gt;dangerous
 trend for universities to restrict knowledge&lt;/a&gt; rather than
 contributing it to the public.&lt;/p&gt;
 
@@ -2129,7 +2332,7 @@ money-grabbing university administrators.&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;The earlier you raise the issue, the better.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="YaST"&gt;
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="YaST"&gt;</strong></del></span> <span class="inserted"><ins><em>id="YaST" href="https://directory.fsf.org/wiki/License:YaST-license"&gt;</em></ins></span>
     YaST License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#YaST"&gt;#YaST&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
@@ -2166,17 +2369,17 @@ href="/philosophy/free-doc.html"&gt;free
 documentation&lt;/a&gt; licenses.&lt;/strong&gt;&lt;/p&gt;
 
 
-&lt;dl class="green"&gt;
+&lt;dl class="purple"&gt;
 
 &lt;dt&gt;&lt;a id="FDL" href="/licenses/fdl.html"&gt;
     GNU Free Documentation License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#FDL"&gt;#FDL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
-&lt;dd&gt;
-&lt;p&gt;This is a license intended for use on copylefted free documentation.
-We plan to adopt it for all GNU manuals.  It is also suitable for other
-kinds of useful works (such as textbooks and dictionaries, for
-instance).  Its applicability is not limited to textual works
-(&ldquo;books&rdquo;).&lt;/p&gt;&lt;/dd&gt;
+&lt;dd&gt;&lt;p&gt;This is a license intended for use on
+copylefted &lt;a href="/philosophy/free-doc.html"&gt;free documentation&lt;/a&gt;.  We
+plan to &lt;a href="/licenses/using-gfdl.html"&gt;adopt it&lt;/a&gt; for all GNU
+manuals.  It is also suitable for other kinds of useful works (such as
+textbooks and dictionaries, for instance).  Its applicability is not
+limited to textual works (&ldquo;books&rdquo;).&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="FreeBSDDL"
@@ -2260,7 +2463,7 @@ as free documentation licenses:&lt;/strong&gt;&lt;/p&gt;
 &lt;dl class="red"&gt;
 
 &lt;dt&gt;&lt;a id="OCL"&gt;&lt;/a&gt; &lt;!-- brief id, leave for compatibility --&gt;
-    &lt;a id="OpenContentL" href="http://opencontent.org/opl.shtml"&gt;
+    &lt;a id="OpenContentL" href="https://web.archive.org/web/19981206111937/http://www.opencontent.org/opl.shtml"&gt;
     Open Content License, Version 1.0&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
       (&lt;a href="#OpenContentL"&gt;#OpenContentL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -2274,6 +2477,28 @@ leads to confusion between them.  For clarity, it is better not to use
 the abbreviation &ldquo;OPL&rdquo; for either license.  It is worth
 spelling their names in full to make sure people understand what you
 say.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="CC-BY-NC" <span class="removed"><del><strong>href="?"&gt;Creative</strong></del></span> <span class="inserted"><ins><em>href="//creativecommons.org/licenses/by-nc-nd/4.0/"&gt;
+    Creative</em></ins></span> Commons <span class="removed"><del><strong>Nocommercial,</strong></del></span> <span class="inserted"><ins><em>NonCommercial,</em></ins></span> any version&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+      (&lt;a href="#CC-BY-NC"&gt;#CC-BY-NC&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This license does not qualify as free, because there are
+restrictions on charging money for copies.  Thus, we recommend you do
+not use this license for documentation.&lt;/p&gt;
+
+&lt;p&gt;In addition, it has a drawback for any sort of work: when a
+modified version has many authors, in practice getting permission for
+commercial use from all of them would become infeasible.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;dt&gt;&lt;a id="CC-BY-ND" <span class="removed"><del><strong>href="?"&gt;Creative</strong></del></span> <span class="inserted"><ins><em>href="//creativecommons.org/licenses/by-nc-nd/4.0/"&gt;
+    Creative</em></ins></span> Commons Noderivatives, any version&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;
+      (&lt;a href="#CC-BY-ND"&gt;#CC-BY-ND&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This license does not qualify as free, because there are
+restrictions on distributing modified versions.  We recommend you do
+not use this license for documentation.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;/dl&gt; &lt;!-- end class="red" --&gt;
 
@@ -2303,6 +2528,8 @@ out, the DSL (see below) also requires that you determine what the
 &ldquo;source code&rdquo; is, using approximately the same definition
 that the GPL uses.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;/dl&gt; &lt;!-- end class="green" --&gt;
+&lt;dl class="purple"&gt;
 
 &lt;dt&gt;&lt;a id="FDLOther" href="/licenses/fdl.html"&gt;
     GNU Free Documentation License&lt;/a&gt;
@@ -2315,19 +2542,19 @@ other teaching materials for using equipment or software.)  We also
 recommend the GNU FDL for dictionaries, encyclopedias, and any other
 works that provide information for practical use.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;/dl&gt; &lt;!-- end class="green" --&gt;
-&lt;dl  class="orange"&gt;
+&lt;/dl&gt; &lt;!-- end class="purple" --&gt;
+&lt;dl  class="green"&gt;
 
-
-&lt;dt&gt;&lt;a id="ccby" href="http://creativecommons.org/licenses/by/2.0/legalcode"&gt;
-    Creative Commons Attribution 2.0 license&lt;/a&gt;
+&lt;dt&gt;&lt;a id="ccby" href="http://creativecommons.org/licenses/by/4.0/legalcode"&gt;
+    Creative Commons Attribution 4.0 license&lt;/a&gt;
     (a.k.a. CC&nbsp;BY)
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#ccby"&gt;#ccby&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;This is a non-copyleft free license that is good for art and
-entertainment works, and educational works.  Please don't use it for
-software or documentation, since it is incompatible with the GNU GPL
-and with the GNU FDL.&lt;/p&gt;
+entertainment works, and educational works.  It is compatible with all
+versions of the GNU GPL; however, like all CC
+licenses, &lt;a href="https://creativecommons.org/faq/#can-i-apply-a-creative-commons-license-to-software"&gt;it &lt;em&gt;should
+not be used on software&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p id="which-cc"&gt;
 &lt;span class="anchor-reference-id"&gt;(&lt;a href="#which-cc"&gt;#which-cc&lt;/a&gt;)&lt;/span&gt;
@@ -2336,23 +2563,47 @@ very different.  Therefore, to say that a work &ldquo;uses a Creative
 Commons license&rdquo; is to leave the principal questions about the
 work's licensing unanswered.  When you see such a statement in a work,
 please ask the author to change the work to state clearly and
-visibly &lt;em&gt;which&lt;/em&gt;of the Creative Commons license it uses.  And if
+visibly &lt;em&gt;which&lt;/em&gt; of the Creative Commons license it uses.  And if
 someone proposes to &ldquo;use a Creative Commons license&rdquo; for a
 certain work, it is vital to ask &ldquo;Which Creative Commons
 license?&rdquo; before proceeding any further.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;/dl&gt; &lt;!-- end class="green" --&gt;
+&lt;dl  class="orange"&gt;
 
 &lt;dt&gt;&lt;a id="ccbysa"
-       href="http://creativecommons.org/licenses/by-sa/2.0/legalcode"&gt;
-    Creative Commons Attribution-Sharealike 2.0 license&lt;/a&gt;
+       href="http://creativecommons.org/licenses/by-sa/4.0/legalcode"&gt;
+    Creative Commons Attribution-Sharealike 4.0 license&lt;/a&gt;
    (a.k.a. CC&nbsp;BY-SA)
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#ccbysa"&gt;#ccbysa&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
+
 &lt;p&gt;This is a copyleft free license that is good for artistic and
-entertainment works, and educational works.  Please don't use it for
-software or documentation, since it is incompatible with the GNU GPL
-and with the GNU FDL.&lt;/p&gt;
+entertainment works, and educational works.  Like all CC
+licenses, &lt;a href="https://creativecommons.org/faq/#can-i-apply-a-creative-commons-license-to-software"&gt;it &lt;em&gt;should
+not be used on software&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;CC BY-SA 4.0 is one-way compatible with the GNU GPL version 3: this
+means you may license your modified versions of CC BY-SA 4.0 materials
+under GNU GPL version 3, but you may not relicense GPL 3 licensed
+works under CC BY-SA 4.0.&lt;/p&gt;
+
+&lt;p&gt;Because Creative Commons lists only version 3 of the GNU GPL on
+its &lt;a href="http://creativecommons.org/compatiblelicenses"&gt;compatible
+licenses&lt;/a&gt; list, it means that you can not license your adapted CC
+BY-SA works under the terms of &ldquo;GNU GPL version 3, or (at your option)
+any later version.&rdquo; However, Section 14 of the GNU GPL version 3
+allows licensors to specify a proxy to determine whether future
+versions of the GNU GPL can be used. Therefore, if someone adapts a CC
+BY-SA 4.0 work and incorporates it into a GNU GPL version 3 licensed
+project, &lt;a
+href="https://wiki.creativecommons.org/wiki/ShareAlike_compatibility:_GPLv3#Option_to_comply_with_later_versions"&gt;they
+can specify Creative Commons as their proxy&lt;/a&gt; (via &lt;a
+href="http://creativecommons.org/compatiblelicenses"&gt;http://creativecommons.org/compatiblelicenses&lt;/a&gt;)
+so that if and when Creative Commons determines that a future version
+of the GNU GPL is a compatible license, the adapted and combined work
+could be used under that later version of the GNU GPL.&lt;/p&gt;
 
 &lt;p&gt;Please &lt;a href="#which-cc"&gt;be specific about which Creative
 Commons license is being used&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
@@ -2373,7 +2624,13 @@ fine to use for other kinds of data.&lt;/p&gt;&lt;/dd&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#FreeArt"&gt;#FreeArt&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;This is a free and copyleft license meant for artistic works. It permits commercial distribution, as any free license must.  It is  a copyleft license because any larger work that includes part of the work you received must be released, as a whole, either under the same license or under a similar license that meets stated criteria.  Please don't use it for software or documentation, since it is incompatible with the GNU GPL and with the GNU FDL.&lt;/p&gt;&lt;/dd&gt;
+&lt;p&gt;This is a free and copyleft license meant for artistic works. It
+permits commercial distribution, as any free license must.  It is  a
+copyleft license because any larger work that includes part of the
+work you received must be released, as a whole, either under the same
+license or under a similar license that meets stated criteria.  Please
+don't use it for software or documentation, since it is incompatible
+with the GNU GPL and with the GNU FDL.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt&gt;&lt;a id="ODbl" href="http://directory.fsf.org/wiki/License:ODbl"&gt;
     Open Database license&lt;/a&gt;
@@ -2431,7 +2688,28 @@ essay about the GPL Font Exception&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 GPL. Its normal use is for fonts, and in that use, the
 incompatibility does not cause a problem.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a <span class="inserted"><ins><em>id="IPAFONT"
+&lt;dt&gt;&lt;a id="ecfonts"
+       href="http://directory.fsf.org/wiki/License:LaTeX_ecfonts"&gt;License
+       of the ec fonts for LaTeX&lt;/a&gt;
+    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#ecfonts"&gt;#ecfonts&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;This license covers the European Computer Modern Fonts and Text
+Companion Fonts, commonly used with LaTeX.  Depending on how it is
+used, it may be free or not.  If the package says that some fonts in
+the package may not be modified, then the package is nonfree.
+Otherwise the package is free.  The original fonts have no
+restrictions on modification, so they are free.&lt;/p&gt;
+
+&lt;p&gt;Much like &lt;a href="#LPPL-1.2"&gt;the LaTeX Project Public
+License 1.2&lt;/a&gt;, this license requires modified versions of the work
+to use a name that's different from the name of any prior version.
+This is acceptable for work meant to be used with LaTeX, since TeX
+allows you to create filename mappings for your programs, but it's
+very annoying and could be overly burdensome in other contexts.&lt;/p&gt;
+&lt;/dd&gt;
+
+
+&lt;dt&gt;&lt;a id="IPAFONT"
     href="http://directory.fsf.org/wiki/License:IPA_Font_License"&gt; IPA
     Font License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
@@ -2445,17 +2723,18 @@ aliased or renamed using free software tools, but it's very annoying
 and could be overly burdensome in other contexts.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a</em></ins></span> id="SILOFL" href="http://scripts.sil.org/OFL_web"&gt;
+&lt;dt&gt;&lt;a id="SILOFL" href="http://directory.fsf.org/wiki/SIL_Open_Font_License_1.1"&gt;
     SIL Open Font License 1.1&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#SILOFL"&gt;#SILOFL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;
 &lt;p&gt;The Open Font License (including its original release, version 1.0)
 is a free copyleft license for fonts.  Its only unusual requirement is
-that fonts be distributed with some computer program, rather than alone.
-Since a simple Hello World program will satisfy the requirement, it is
-harmless.  Neither we nor SIL recommend the use of this license for
-anything other than fonts.&lt;/p&gt;&lt;/dd&gt;
+that when selling the font, you must redistribute it bundled with
+some software, rather than alone.  Since a simple Hello World program
+will satisfy the requirement, it is harmless.  Neither we nor SIL
+recommend the use of this license for anything other than
+fonts.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;/dl&gt; &lt;!-- end class="orange" --&gt;
 
@@ -2494,20 +2773,40 @@ works.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt&gt;&lt;a id="ccbynd"
-       href="http://creativecommons.org/licenses/by-nd/3.0/legalcode"&gt;
-    Creative Commons Attribution-NoDerivs 3.0 license
+       href="https://creativecommons.org/licenses/by-nd/4.0/legalcode"&gt;
+    Creative Commons Attribution-NoDerivs 4.0 license
     (a.k.a. CC&nbsp;BY-ND)&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#ccbynd"&gt;#ccbynd&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
 &lt;dd&gt;&lt;p&gt;This is the license used throughout the GNU and FSF web sites.
 This license provides much the same permissions as our verbatim
-copying license, but it's much more detailed.  We particularly
-recommend it for audio and/or video works of opinion.
-Please &lt;a href="#which-cc"&gt;be specific about which Creative Commons
-license is being used&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
+copying license, but it's much more detailed. We particularly
+recommend it for audio and/or video works of opinion.  Previous
+versions of this license are also OK to use, but we do recommend
+upgrading to this version if you can.  Please &lt;a href="#which-cc"&gt;be
+specific about which Creative Commons license is being
+used&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;/dl&gt; &lt;!-- end class="blue" --&gt;
+
+&lt;div class="big-subsection"&gt;
+&lt;h4 id="Designs"&gt;Licenses for Designs for Physical Objects&lt;/h4&gt;
+&lt;span class="anchor-reference-id"&gt;
+    (&lt;a href="#Designs"&gt;#Designs&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;p&gt;Circuits are meant for practical use, so circuit designs should carry
+a free license.  We recommend releasing them under the GNU General
+Public License, version 3 or later.  Version 3 was designed for such
+use.&lt;/p&gt;
+
+&lt;p&gt;3D-printer plans for objects meant for practical use should also be
+free.  We recommend the GNU GPL or one of the Creative Commons
+licenses that are free: CC-BY, CC-BY-SA, or CC0.&lt;/p&gt;
+
+&lt;p&gt;3D-printer plans for decorative objects are artistic works; any of the
+Creative Commons licenses is ok for them.&lt;/p&gt;
 
 &lt;hr class="separator" /&gt;
 
@@ -2542,21 +2841,22 @@ href="/server/standards/README.translations.html"&gt;Translations README&lt;/a&g
 information on coordinating and submitting translations of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2014 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2014, 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2016, 2017, 2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative
-Commons Attribution-NoDerivs 3.0 United States License&lt;/a&gt;.&lt;/p&gt;
+href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2014/11/08 19:28:43 $
+$Date: 2019/06/10 07:00:30 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

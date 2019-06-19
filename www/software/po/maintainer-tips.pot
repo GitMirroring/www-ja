@@ -1,4 +1,4 @@
-# LANGUAGE translation of http://www.gnu.org/software/maintainer-tips.html
+# LANGUAGE translation of https://www.gnu.org/software/maintainer-tips.html
 # Copyright (C) YEAR Free Software Foundation, Inc.
 # This file is distributed under the same license as the original article.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -7,13 +7,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: maintainer-tips.html\n"
-"POT-Creation-Date: 2014-11-08 00:59+0000\n"
+"POT-Creation-Date: 2018-01-01 06:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=CHARSET\n"
-"Content-Transfer-Encoding: ENCODING"
+"Content-Transfer-Encoding: 8bit\n"
 
 #. type: Content of: <title>
 msgid "Tips for new GNU maintainers - GNU Project - Free Software Foundation"
@@ -41,71 +42,117 @@ msgid ""
 "Indeed, you should have read them already, but they are densely enough "
 "written that careful re-readings are useful.  In addition, a few experienced "
 "GNU contributors have volunteered to answer questions about GNU maintenance "
-"via mentors@gnu.org as well as maintainers@gnu.org."
+"via &lt;mentors@gnu.org&gt; as well as &lt;maintainers@gnu.org&gt;."
 msgstr ""
 
 #. type: Content of: <h3>
 msgid "First steps for new maintainers"
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <p>
 msgid ""
-"<b>Update project information on Savannah.</b> Check under \"Update Public "
-"Info\" in the \"Main\" menu.  Here, you should set the project's full name "
-"and, if needed, write both a short and a long description for it (please "
-"also send those descriptions to maintainers@gnu.org for use in the lists of "
-"<a href=\"/software/software.html#allgnupkgs\">all GNU packages</a>).  You "
+"These tasks are listed in order of priority. The labels (<span "
+"class=\"all\">[All]</span>, <span class=\"new\">[New]</span>, and <span "
+"class=\"adopted\">[Adopted]</span>) indicate the category of packages each "
+"task mostly applies to."
+msgstr ""
+
+#. type: Content of: <ol><li>
+msgid ""
+"<span class=\"all\">[All]</span> <b>Update project information on "
+"Savannah.</b> Go to your project page "
+"(<code>https://sv.gnu.org/projects/PKG</code>, where PKG is the name of your "
+"package), log in with your Savannah ID, and check under &ldquo;Update public "
+"info&rdquo; in the &ldquo;Main&rdquo; menu.  Here, you should set the "
+"project's full name and, if needed, write both a short and a long "
+"description for it (please also send those descriptions to "
+"&lt;maintainers@gnu.org&gt; for use in the lists of <a "
+"href=\"/software/software.html#allgnupkgs\">all GNU packages</a>).  You "
 "should also set its development status to reflect the maturity of the code.  "
 "It is essential to do this if you have adopted a package, since it will be "
-"marked as \"Orphan\".  (<a "
-"href=\"/prep/maintain/html_node/Old-Versions.html\">About Savannah.</a>)"
+"marked as &ldquo;Orphan&rdquo;."
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <ol><li>
 msgid ""
-"<b>Turn to the mailing lists.</b> If you have a new GNU package, you should "
-"set up at least one mailing list for the package via Savannah.  It is "
-"strongly recommended to have one called <i>bug-PROJECT@gnu.org</i>; others "
-"can wait until traffic warrants.  If you have adopted an existing package, "
-"send an email introducing yourself.  Finally, whether lists are newly "
-"created or already existing, don't forget to subscribe yourself, as this is "
-"not automatically done.  (<a "
-"href=\"/prep/maintain/html_node/Mail.html\">About dealing with mail.</a>)"
+"<span class=\"all\">[All]</span> <b>Turn to the mailing lists.</b> If you "
+"have a new GNU package, you should set up at least one mailing list for the "
+"package (&ldquo;Select features&rdquo; in the Main menu).  It is strongly "
+"recommended to have one called &lt;bug-PKG@gnu.org&gt;; others can wait "
+"until traffic warrants.  If you have adopted an existing package, send an "
+"email introducing yourself.  Finally, whether lists are newly created or "
+"already existing, don't forget to subscribe yourself, as this is not "
+"automatically done.  (<a href=\"/prep/maintain/html_node/Mail.html\">About "
+"dealing with mail</a>.)"
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <ol><li>
 msgid ""
-"<b>Check for existing bug reports.</b> If you have adopted an existing "
-"package, be sure to look for existing bug reports.  These may be on any or "
+"<span class=\"new\">[New]</span> <b>Set up a repository for your source "
+"code</b> (&ldquo;Select features&rdquo; in the Main menu), and import "
+"whatever is available (look up the procedures under &ldquo;Source Code "
+"Manager&rdquo; in the Development Tools section). Experience has shown that "
+"self-hosting is unreliable. (<a "
+"href=\"/prep/maintain/html_node/Old-Versions.html#Old-Versions\">About "
+"back-up files</a>.)"
+msgstr ""
+
+#. type: Content of: <ol><li>
+msgid ""
+"<span class=\"new\">[New]</span> <b>Upload your package to the GNU FTP "
+"site</b> if it is ready for public release. (<a "
+"href=\"/prep/maintain/html_node/Automated-FTP-Uploads.html\">About the "
+"upload procedure</a>.)"
+msgstr ""
+
+#. type: Content of: <ol><li>
+msgid ""
+"<span class=\"new\">[New]</span> <b>Create a GNU home page</b>, to replace "
+"the <code>PKG.html</code> file that webmasters have placed in your web repo "
+"(keep the same name). If you want to make this quick and easy, use our "
+"standard <a "
+"href=\"/server/standards/boilerplate.html\">template</a>. Comment out the "
+"irrelevant parts, such as Downloading and Documentation if the project has "
+"barely started; you'll complete them later on. Also put any documentation "
+"you already have in a subdirectory called &ldquo;manual&rdquo;. (<a "
+"href=\"/prep/maintain/html_node/Web-Pages.html\">About web pages</a>.)"
+msgstr ""
+
+#. type: Content of: <ol><li>
+msgid ""
+"<span class=\"adopted\">[Adopted]</span> <b>Check for existing bug "
+"reports</b> if you have adopted an existing package.  These may be on any or "
 "all of a Savannah bug tracker, a mailing list (mbox archives are available "
 "via <a href=\"ftp://lists.gnu.org/\">ftp</a> and <a "
 "href=\"rsync://lists.gnu.org/mbox/\">rsync</a>), or at the <a "
 "href=\"https://debbugs.gnu.org/\">GNU debbugs server</a>.  (<a "
 "href=\"/prep/maintain/html_node/Replying-to-Mail.html\">About replying to "
-"bug reports.</a>)"
+"bug reports</a>.)"
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <ol><li>
 msgid ""
-"<b>Contact distro packagers.</b> If you have adopted an existing package and "
-"it is available in downstream distros, get in contact with the packagers.  "
-"It is likely that they have unresolved bug reports to be addressed, and "
-"perhaps even patches that should be applied.  You may also like to get "
-"involved with the <a href=\"/software/guix/guix.html\">GNU Guix</a> package "
-"manager.  (<a href=\"/distros/distros.html\">About distros.</a>)"
+"<span class=\"adopted\">[Adopted]</span> <b>Contact distro packagers.</b> If "
+"you have adopted an existing package and it is available in downstream "
+"distros, get in contact with the packagers.  It is likely that they have "
+"unresolved bug reports to be addressed, and perhaps even patches that should "
+"be applied.  You may also like to get involved with the <a "
+"href=\"/software/guix/guix.html\">GNU Guix</a> package manager.  (<a "
+"href=\"/distros/distros.html\">About distros</a>.)"
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <ol><li>
 msgid ""
-"<b>Use the software.</b> It should go without saying that if you have "
-"adopted a GNU package, you should use it to get a feel for its current "
-"status and to discover what might need to be fixed."
+"<span class=\"adopted\">[Adopted]</span> <b>Use the software.</b> It should "
+"go without saying that if you have adopted a GNU package, you should use it "
+"to get a feel for its current status and to discover what might need to be "
+"fixed."
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <ol><li>
 msgid ""
-"<b>Pick some tasks and start hacking!</b> There's no substitute for spending "
-"time doing the actual work."
+"<span class=\"all\">[All]</span> <b>Pick some tasks and start hacking!</b> "
+"There's no substitute for spending time doing the actual work."
 msgstr ""
 
 #. type: Content of: <h3>
@@ -127,16 +174,16 @@ msgid ""
 "potential users or even other developers.  It is the best way to let people "
 "know that an old package has been revived or that a new package exists at "
 "all.  (<a href=\"/prep/maintain/html_node/Distributions.html\">About making "
-"releases.</a>)"
+"releases</a>.)"
 msgstr ""
 
 #. type: Content of: <ul><li>
 msgid ""
-"<b>Focus on fixing outstanding bugs first.</b> An excellent way to begin to "
-"learn a new codebase is to fix some outstanding bugs to get a feel for how "
-"the system works.  Besides, new features shouldn't be given much focus if "
-"notable problems already exist.  (<a href=\"/software/devel.html\">About "
-"resources for GNU developers.</a>)"
+"<b>Focus on fixing outstanding bugs first.</b> This is an excellent way to "
+"start learning a new codebase, and get a feel for how the system works.  "
+"Besides, new features shouldn't be given much focus if notable problems "
+"already exist.  (<a href=\"/software/devel.html\">About resources for GNU "
+"developers</a>.)"
 msgstr ""
 
 #. type: Content of: <ul><li>
@@ -163,9 +210,9 @@ msgid ""
 "appropriately</a>, and all else.  This is your privilege and your "
 "responsibility.  Please help us maintain an active and stable collection of "
 "software.  If you have questions or run into problems, do not hesitate to "
-"get in touch via maintainers@gnu.org.  (<a "
+"get in touch via &lt;maintainers@gnu.org&gt;.  (<a "
 "href=\"/prep/maintain/html_node/Recruiting-Developers.html\">About "
-"recruiting developers.</a>)"
+"recruiting developers</a>.)"
 msgstr ""
 
 #. type: Content of: <ul><li>
@@ -176,7 +223,7 @@ msgid ""
 "Being active within GNU is a great way to increase your contact and exposure "
 "to other like-minded volunteers.  If you find an aspect of GNU in which you "
 "would like to be involved, there is almost certainly room for contribution.  "
-"(<a href=\"/help/help.html\">About helping GNU and free software.</a>)"
+"(<a href=\"/help/help.html\">About helping GNU and free software</a>.)"
 msgstr ""
 
 #. type: Content of: <p>
@@ -274,14 +321,14 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <div><p>
-msgid "Copyright &copy; 2014 Free Software Foundation, Inc."
+msgid "Copyright &copy; 2014, 2017, 2018 Free Software Foundation, Inc."
 msgstr ""
 
 #. type: Content of: <div><p>
 msgid ""
 "This page is licensed under a <a rel=\"license\" "
-"href=\"http://creativecommons.org/licenses/by-nd/3.0/us/\">Creative Commons "
-"Attribution-NoDerivs 3.0 United States License</a>."
+"href=\"http://creativecommons.org/licenses/by-nd/4.0/\">Creative Commons "
+"Attribution-NoDerivatives 4.0 International License</a>."
 msgstr ""
 
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.

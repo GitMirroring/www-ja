@@ -1,0 +1,123 @@
+#!/usr/bin/env perl
+# $Id: sendmaintmail,v 1.7 2008/02/15 19:06:53 karl Exp $
+# Send or refrain from sending a message to a maintainer.
+# 
+# Copyright 2007 Free Software Foundation Inc.
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or (at
+# your option) any later version.
+#
+# This program is distributed in the hope that it will be useful, but
+# WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+# General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+# Originally written by Karl Berry.
+#
+# If the email address is recent enough in activity-report.txt, omit.
+# If the package is recent enough in activity-report.txt, omit.
+# If the package is in recentrel.txt, omit.
+# Otherwise send.
+# 
+# When we omit, we write a short string to stdout describing why.
+# When we send, we write nothing to stdout.
+# (The TCL exec function works most naturally this way.)
+# 
+# Although we could of course do the filtering in gnumaint, it was
+# easier for me to implement it in this separate script.
+
+exit (&main ());
+
+sub main
+{
+  my ($maint_email, $pkgref, @msg) = &read_msg ();
+  my @maint_pkgs = @$pkgref;  
+  
+  # Check if any of these package names appear in the recently-released file.
+  # If so, we're done.
+  chomp (my @recent_rel = `cat recentrel.txt`);
+  #
+  for my $p (@maint_pkgs) {
+    if (grep { $_ eq $p } @recent_rel) {
+      print "recent release of $p\n";
+      return 0;
+    }
+  }
+  
+  # Check if either the maintainer email or any package occurs
+  # recently enough in activity-report.txt.
+  # 
+  my $now = time ();
+  my $cutoff = $now - 512 * 24 * 60 * 60;  # don't bother them for 512 days
+  #warn "cutoff seconds: $cutoff\n";
+  #
+  chomp (my @activity = `cat activity-report.txt`);
+  @activity = reverse @activity;  # newest first
+  #
+  for my $a (@activity) {
+    my ($name, $email,$pkg,$time) = split (/\|/, $a);
+    next unless $time;         # last_sendemail has two fields
+    $time =~ tr/./ /;          # date -d wants a space between date and time
+    substr ($time,13,2) = "";  # wipe out seconds, date -d can't handle
+    chomp (my $seconds = `date +%s -d "$time"`);
+    last if $seconds < $cutoff;
+    
+    #warn "checking $email|$pkg|$seconds\n";
+    if ($email eq $maint_email) {
+      print "recent activity for $email/$pkg\n";
+      return 0;
+    } elsif (grep { $_ eq $pkg } @maint_pkgs) {
+      print "recent activity for $pkg/$email\n";
+      return 0;
+    }
+  }
+  
+  #warn "would send mail";
+  local *SENDMAIL;
+#  $SENDMAIL = "|/usr/lib/sendmail -t";
+  $SENDMAIL = "|cat >>/tmp/xyz";
+  open (SENDMAIL) || die "open($SENDMAIL) failed: $!";
+  print SENDMAIL @msg;
+  close (SENDMAIL) || warn "close($SENDMAIL) failed: $!";
+
+  return 0;
+}
+
+
+# return maintainer email, package list reference, and original message
+# from msg on stdin.
+# 
+sub read_msg
+{
+  my @msg = ();
+  my ($to,$subject);
+  for my $line (<>) {
+    push (@msg, $line);
+    ($to = $line) =~ s/^To: // if $line =~ /^To: /;
+    ($subject = $line) =~ s/^Subject: // if $line =~ /^Subject: /;
+  }
+  
+  die "no To: in @msg\n" unless $to;
+  die "no Subject: in @msg\n" unless $subject;
+  chomp ($to);
+  chomp ($subject);
+  #warn "found $to, $subject\n";
+  
+  # extract package names from subject, which looks like this:
+  # Subject: GNU package maintenance: a and b
+  # or
+  # Subject: GNU package maintenance: a, b and c
+  $subject =~ s/^.*: *//;
+  $subject =~ s/ and /, /;
+  my @pkgs = split (/, /, $subject);
+  #warn "pkgs @pkgs from $subject";
+
+  # We can assume the maintainer email is just the value of the To:
+  # header, since we generated it ourselves in gnumaint.
+  return ($to, \@pkgs, @msg);
+}

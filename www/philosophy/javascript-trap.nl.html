@@ -1,4 +1,9 @@
-<!--#set var="ENGLISH_PAGE" value="/philosophy/javascript-trap.en.html" -->
+<!--#set var="PO_FILE"
+ value='<a href="/philosophy/po/javascript-trap.nl.po">
+ https://www.gnu.org/philosophy/po/javascript-trap.nl.po</a>'
+ --><!--#set var="ORIGINAL_FILE" value="/philosophy/javascript-trap.html"
+ --><!--#set var="DIFF_FILE" value="/philosophy/po/javascript-trap.nl-diff.html"
+ --><!--#set var="OUTDATED_SINCE" value="2017-12-11" -->
 
 <!--#include virtual="/server/header.nl.html" -->
 <!-- Parent-Version: 1.79 -->
@@ -8,6 +13,7 @@
 
 <!--#include virtual="/philosophy/po/javascript-trap.translist" -->
 <!--#include virtual="/server/banner.nl.html" -->
+<!--#include virtual="/server/outdated.nl.html" -->
 <h2>De JavaScript-valstrik</h2>
 
 <p>door <a href="http://www.stallman.org/">Richard Stallman</a></p>
@@ -15,18 +21,26 @@
 <p><strong>Waarschijnlijk voer je elke dag niet-vrije programma's uit op je
 computer zonder dat je het door hebt&mdash;via je webbrowser.</strong></p>
 
-<p>In de vrije-software gemeenschap is het bekend dat niet-vrije programma's
-hun gebruikers misbruiken. Sommigen onder ons weigeren wat voor private
-software dan ook te installeren en vele anderen beschouwen onvrijheid als
-een zeer slechte eigenschap van het programma. Veel gebruikers zijn zich
-ervan bewust dat deze kwestie ook van toepassing is op add-ons die in de
-webbrowser ge&iuml;nstalleerd kunnen worden, omdat ook deze vrij of
-niet-vrij kunnen zijn.</p>
+<!-- any links that used to point to the appendices should point to
+     free-your-javascript.html instead.  -->
+<blockquote>
+<p>Websitebeheerders: er zijn <a
+href="/software/librejs/free-your-javascript.html">diverse methoden</a> om
+de licentie van JavaScript-programma's op een website aan te geven.</p>
+</blockquote>
 
-<p>Maar browsers gebruiken andere niet-vrije programma's zonder daar eerst
-toestemming voor te vragen of zelfs over te informeren&mdash;programma's die
-zich in webpagina's bevinden. Deze programma's worden meestal geschreven in
-JavaScript, maar andere programmeertalen worden ook gebruikt.</p>
+<p>In de vrijesoftwaregemeenschap is het bekend dat niet-vrije programma's hun
+gebruikers misbruiken. Sommigen onder ons  verdedigen onze vrijheid weigeren
+door alle private software op onze computers af te wijzen. Vele anderen
+beschouwen onvrijheid als een zeer slechte eigenschap van het programma.</p>
+
+<p>Veel gebruikers zijn zich ervan bewust dat deze kwestie ook van toepassing
+is op add-ons die in de webbrowser ge&iuml;nstalleerd kunnen worden, omdat
+ook deze vrij of niet-vrij kunnen zijn. Maar browsers gebruiken andere
+niet-vrije programma's zonder jou daar eerst toestemming voor te vragen of
+zelfs over te informeren&mdash;programma's die zich in webpagina's
+bevinden. Deze programma's worden meestal geschreven in JavaScript, maar
+andere programmeertalen worden ook gebruikt.</p>
 
 <p>JavaScript (officieel ECMAScript genoemd, maar weinigen gebruiken die naam)
 werd eerst gebruikt voor kleine details in webpagina's, zoals schattige maar
@@ -71,7 +85,7 @@ functioneren van deze programma's af. Dan speelt een ander probleem: zelfs
 als de broncode van het programma beschikbaar is, bieden browsers je geen
 manier aan om jouw aangepaste versie uit te voeren in plaats van de
 originele versie bij het bezoeken van die pagina of website. Het effect
-lijkt op tovoisatie (waarbij je de software niet kunt vervangen), hoewel het
+lijkt op tivoisatie (waarbij je de software niet kunt vervangen), hoewel het
 in principe niet zo moeilijk is op te lossen.</p>
 
 <p>JavaScript is niet de enige programmeertaal die websites gebruiken om
@@ -156,11 +170,11 @@ methoden (Obj.write, Obj.createElement, ...).</li>
   </li>
 </ul>
 
-<p>Hoe kunnen we uitvinden of JavaScript-code vrij is? Aan het einde van dit
-artikel stellen we een conventie voor waarmee niet-triviale
-JavaScript-programma's in een webpagina de URL kunnen aangeven waar de
-broncode staat, alsmede zijn licentie, door middel van gestilleerd
-commentaar.</p>
+<p>Hoe kunnen we uitvinden of JavaScript-code vrij is? In een <a
+href="/licenses/javascript-labels.html">apart artikel</a> stellen we een
+conventie voor waarmee niet-triviale JavaScript-programma's in een webpagina
+de URL kunnen aangeven waar de broncode staat, alsmede zijn licentie, door
+middel van gestilleerd commentaar.</p>
 
 <p>Tenslotte moeten we vrije browsers wijzigen zodat zij niet-triviale,
 niet-vrije JavaScript detecteren en blokkeren. Het programma <a
@@ -186,7 +200,7 @@ is. JavaScript zal geen bijzonder obstakel zijn voor onze
 vrijheid&mdash;niet meer dan C en Java nu zijn. We zullen in staat zijn om
 de niet-vrije, niet-triviale JavaScript-programma's te verwerpen en zelfs te
 vervangen, net zoals we niet-vrije programma's verwerpen en vervangen die
-ons op de reguliere manier ter installatie aangeboden worden. </p>
+ons op de reguliere manier ter installatie aangeboden worden.</p>
 
 <p>In de tussentijd is er &eacute;&eacute;n moment waarop het acceptabel is om
 een niet-vrij JavaScript-programma uit te voeren: om een klacht naar de
@@ -195,87 +209,19 @@ de website zouden moeten bevrijden of verwijderen. Aarzel niet om JavaScript
 tijdelijk aan te zetten om dat te doen&mdash;maar vergeet niet om het na
 afloop weer uit te zetten.</p>
 
-<p><strong>Met dank aan <a href="/people/people.html#mattlee">Matt Lee</a> en
-<a href="http://ejohn.org">John Resig</a> voor hun hulp bij het bepalen van
-de voorgestelde criteria, en aan David Parunakian, die mij geholpen heeft me
-bewust te maken van het probleem.</strong></p>
+<!-- any links that used to point to the appendices should point to
+     free-your-javascript.html instead.  -->
+<blockquote>
+<p>Websitebeheerders: er zijn <a
+href="/software/librejs/free-your-javascript.html">diverse methoden</a> om
+de licentie van JavaScript-programma's op een website aan te geven.</p>
+</blockquote>
 
-<h3 id="AppendixA">Bijlage A: een conventie voor het vrijgeven van vrije JavaScript-programma's</h3>
-
-<p>Voor verwijzingen naar de gerelateerde broncode raden wij het volgende aan:</p>
-<pre dir="ltr">
-
-    // @source:
-
-</pre>
-
-<p>gevolgd door de URL. Dit voldoet aan de eis van de GNU GPL bij het
-verspreiden van broncode. Als de bron zich op een andere website bevindt,
-moet je ervoor zorgen dat je dat <a
-href="/licenses/gpl-faq.html#SourceAndBinaryOnDifferentSites">correct
-afhandelt</a>. Broncode is noodzakelijk voor een vrij programma.
-</p>
-
-<p>Om de licentie van de JavaScript-code die is ingebed in een pagina te
-specificeren, raden wij aan om de licentie-kennisgeving tussen twee notities
-van deze vorm te plaatsen:</p>
-<pre dir="ltr">
-<!--TRANSLATORS: Do not translate these license notices.  The <pre>
-
-    elements have dir="ltr" explicitly set to cater for RTL languages.-->
-
-    @licstart  The following is the entire license notice for the 
-    JavaScript code in this page.
-    ...
-    @licend  The above is the entire license notice
-    for the JavaScript code in this page.
-
-</pre>
-<p>Natuurlijk moet dit alles als commentaar over meerdere regels geplaatst
-worden.</p>
-
-<p>De <a href="/licenses/gpl.html">GNU GPL</a> vereist dat je een kopie van de
-licentie mee-levert bij zowel de broncode als de binaire vorm van het
-programma, zoals veel andere vrije-software-licenties dat ook
-vereisen. Echter is de GNU GPL vrij lang; wanneer de volledige licentietekst
-op een pagina met een JavaScript-programma wordt bijgevoegd kan dit niet
-handig zijn. Voor code waar jij het auteursrecht op hebt, kan je die
-vereiste verwijderen door het volgende te plaatsen:</p>
-<pre dir="ltr">
-
-    Copyright (C) YYYY  Developer
-
-    The JavaScript code in this page is free software: you can
-    redistribute it and/or modify it under the terms of the GNU
-    General Public License (GNU GPL) as published by the Free Software
-    Foundation, either version 3 of the License, or (at your option)
-    any later version.  The code is distributed WITHOUT ANY WARRANTY;
-    without even the implied warranty of MERCHANTABILITY or FITNESS
-    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.
-
-    As additional permission under GNU GPL version 3 section 7, you
-    may distribute non-source (e.g., minimized or compacted) forms of
-    that code without the copy of the GNU GPL normally required by
-    section 4, provided you include this license notice and a URL
-    through which recipients can access the Corresponding Source.
-
-</pre>
-
-<p>Ik bedank Jaffar Rumith voor het onder de aandacht brengen van deze kwestie.</p>
-
-<h3 id="AppendixB">Bijlage B: Vrije JavaScript-programma's uitbrengen als webmaster</h3>
-
-<p>Als je een webmaster bent die vrije JavaScript-software op je website
-aanbiedt, dan helpt duidelijke en consistente uitgave-informatie over de
-licenties en broncode van deze bestanden je bezoekers zeker te zijn dat ze
-vrije software uitvoeren, en het helpt jou om te voldoen aan
-licentievoorwaarden.</p>
-
-<p>E&eacute;n manier om de licenties aan te geven wordt hierboven beschreven in
-<a href="#AppendixA">bijlage A</a>. Een tweede methode, <a
-href="/licenses/javascript-labels.html">weblabels voor
-JavaScript-licenties</a>, kan gemakkelijker zijn voor bibliotheken van
-compacte JavaScript-code, vooral als je ze zelf niet hebt geschreven.</p>
+<p><strong>Dankbetuiging:</strong>Ik dank <a
+href="/people/people.html#mattlee">Matt Lee</a> en <a
+href="http://ejohn.org">John Resig</a> voor hun hulp bij het bepalen van de
+voorgestelde criteria, en aan David Parunakian, die mij geholpen heeft me
+bewust te maken van het probleem.</p>
 
 <div class="translators-notes">
 
@@ -333,7 +279,7 @@ website.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2009-2013, 2016 Richard Stallman</p>
+<p>Copyright &copy; 2009-2013, 2016, 2017 Richard Stallman</p>
 
 <p>Deze pagina is uitgebracht onder een <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
@@ -343,12 +289,13 @@ Naamsvermelding-GeenAfgeleideWerken 4.0 Internationaal licentie</a>.</p>
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
- </div>
+<strong>Vertaling:</strong> <a
+href="//savannah.gnu.org/projects/www-nl">www-nl</a></div>
 
 <p class="unprintable"><!-- timestamp start -->
 Bijgewerkt:
 
-$Date: 2016/11/18 07:32:45 $
+$Date: 2018/03/31 02:00:46 $
 
 <!-- timestamp end -->
 </p>

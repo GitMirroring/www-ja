@@ -1,17 +1,17 @@
 # Spanish translation of http://www.gnu.org/server/mirror.html
-# Copyright (C) 2014-2016 Free Software Foundation, Inc.
+# Copyright (C) 2014-2019 Free Software Foundation, Inc.
 # This file is distributed under the same license as the original article.
 # acidborg <acidborg@ya.com>, 2004.
 # Emilio Silva <silva@toughguy.net>, 2004.
 # Exal de Jesus Garcia Carrillo <exal@gnu.org>, 2007.
-# Dora Scilipoti <dora AT gnu DOT org>, 2014.
-# Javier Fdez. Retenaga <jfrtnaga@gnu.org>, 2015, 2016.
+# Dora Scilipoti <dora AT gnu DOT org>, 2014, 2018.
+# Javier Fdez. Retenaga <jfrtnaga@gnu.org>, 2015-2019.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: mirror.html\n"
-"POT-Creation-Date: 2016-12-08 08:26+0000\n"
-"PO-Revision-Date: 2016-08-25 19:19+0100\n"
+"POT-Creation-Date: 2019-05-06 07:56+0000\n"
+"PO-Revision-Date: 2019-05-07 10:55+0200\n"
 "Last-Translator: Javier Fdez. Retenaga <jfrtnaga@gnu.org>\n"
 "Language-Team: Spanish <www-es-general@gnu.org>\n"
 "Language: es\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"X-Generator: Poedit 1.6.10\n"
+"X-Generator: Poedit 1.8.11\n"
 
 #. type: Content of: <title>
 msgid "Using and Running Mirrors - GNU Project - Free Software Foundation"
@@ -60,12 +60,12 @@ msgstr "Replicar el servidor FTP de GNU"
 
 #. type: Content of: <p>
 msgid ""
-"Mirroring the GNU FTP server requires approximately 46GB disk space (as of "
-"June&nbsp;2013).  You can rsync directly from ftp.gnu.org:"
+"Mirroring the GNU FTP server requires approximately 63GB disk space (as of "
+"February&nbsp;2017).  You can rsync directly from ftp.gnu.org:"
 msgstr ""
-"Para replicar el servidor FTP de GNU se necesitan aproximadamente 46 GB de "
-"espacio (a partir de junio de 2013). Se puede sincronizar con <code>rsync</"
-"code> directamente desde <i>ftp.gnu.org</i>:"
+"Para replicar el servidor FTP de GNU se necesitan aproximadamente 63 GB de "
+"espacio (en junio de 2013). Se puede sincronizar con <code>rsync</code> "
+"directamente desde <i>ftp.gnu.org</i>:"
 
 #. type: Content of: <pre>
 #, no-wrap
@@ -76,82 +76,254 @@ msgstr "rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /you/dir/\n"
 msgid ""
 "However, please consider mirroring from another site, again to reduce load "
 "on the GNU server.  These sites provide access to all the material on ftp."
-"gnu.org.  They update from us nightly (at least) and you may access them "
-"with (via rsync):"
+"gnu.org.  They update from us nightly (at least), and you may access them "
+"via rsync with the same options as above:"
 msgstr ""
-"De todos modos, considere la posibilidad de replicar a partir otro sitio, "
+"No obstante, considere la posibilidad de replicar a partir de otro sitio, "
 "por el motivo ya mencionado de reducir la carga en el servidor de GNU. Los "
 "siguientes sitios proporcionan acceso a todo el material que se encuentra en "
-"<i>ftp.gnu.org</i>. Se actualizan por lo menos una vez al día y se accede a "
-"ellos mediante <code>rsync</code>:"
+"ftp.gnu.org. Se actualizan por lo menos una vez al día y puede acceder a "
+"ellos mediante <code>rsync</code> con las opciones arriba indicadas:"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
-msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brasil)"
+#. type: Content of: <dl><dt>
+msgid "Africa"
+msgstr "África"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.ufs.ac.za/gnu</tt> (South Africa)"
+msgstr "<tt>rsync://mirror.ufs.ac.za/gnu</tt> (África del Sur)"
+
+#. type: Content of: <dl><dt>
+msgid "North America"
+msgstr "América del Norte"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnu.mirror.iweb.com/gnu</tt> (Canada)"
+msgstr "<tt>rsync://gnu.mirror.iweb.com/gnu</tt> (Canadá)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.sergal.org/gnu</tt> (Canada)"
+msgstr "<tt>rsync://mirror.sergal.org/gnu</tt> (Canadá)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.its.dal.ca/gnu</tt> (Canada)"
+msgstr "<tt>rsync://mirror.its.dal.ca/gnu</tt> (Canadá)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.csclub.uwaterloo.ca/gnu/</tt> (Canada)"
+msgstr "<tt>rsync://mirror.csclub.uwaterloo.ca/gnu/</tt> (Canadá)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnu.freemirror.org/gnu</tt> (Canada)"
+msgstr "<tt>rsync://gnu.freemirror.org/gnu</tt> (Canadá)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.keystealth.org/gnu/</tt> (California, USA)"
+msgstr "<tt>rsync://mirror.keystealth.org/gnu/</tt> (California, EE. UU.)"
+
+#. type: Content of: <dl><dd>
 msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
 msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, EE. UU.)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://ca.mirror.babylon.network/gnu</tt> (Canada)"
-msgstr "<tt>rsync://ca.mirror.babylon.network/gnu</tt> (Canadá)"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.syringanetworks.net/gnu/</tt> (Idaho, USA)"
+msgstr "<tt>rsync://mirrors.syringanetworks.net/gnu/</tt> (Idaho, EE. UU.)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://mirror.frgl.pw/gnu</tt> (Canada)"
-msgstr "<tt>rsync://mirror.frgl.pw/gnu</tt> (Canadá)"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.team-cymru.com/gnu/</tt> (Illinois, USA)"
+msgstr "<tt>rsync://mirror.team-cymru.com/gnu/</tt> (Illinois, EE. UU.)"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.leifrogers.com/gnu/gnu/</tt> (Indiana, USA)"
+msgstr "<tt>rsync://mirror.leifrogers.com/gnu/gnu/</tt> (Indiana, EE. UU.)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.tripadvisor.com/gnu/</tt> (Massachusetts, USA)"
+msgstr "<tt>rsync://mirrors.tripadvisor.com/gnu/</tt> (Massachusetts, EE. UU.)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.clarkson.edu/gnu/</tt> (New York, USA)"
+msgstr "<tt>rsync://mirror.clarkson.edu/gnu/</tt> (Nueva York, EE. UU.)"
+
+#. type: Content of: <dl><dt>
+msgid "South America"
+msgstr "América del Sur"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
+msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brasil)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.cedia.org.ec/gnu</tt> (Ecuador)"
+msgstr "<tt>rsync://mirror.cedia.org.ec/gnu</tt> (Ecuador)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://espejito.fder.edu.uy/gnu</tt> (Uruguay)"
+msgstr "<tt>rsync://espejito.fder.edu.uy/gnu</tt> (Uruguay)"
+
+#. type: Content of: <dl><dt>
+msgid "Asia"
+msgstr "Asia"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.ustc.edu.cn/gnu/</tt> (China)"
+msgstr "<tt>rsync://mirrors.ustc.edu.cn/gnu/</tt> (China)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</tt> (China)"
+msgstr "<tt>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</tt> (China)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror-hk.koddos.net/gnu/</tt> (Hong Kong)"
+msgstr "<tt>rsync://mirror-hk.koddos.net/gnu/</tt> (Hong Kong)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.jaist.ac.jp/pub/GNU/</tt> (Japan)"
+msgstr "<tt>rsync://ftp.jaist.ac.jp/pub/GNU/</tt> (Japón)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.jre655.com/GNU</tt> (Japan)"
+msgstr "<tt>rsync://mirror.jre655.com/GNU</tt> (Japón)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.kaist.ac.kr/gnu/</tt> (Korea)"
+msgstr "<tt>rsync://ftp.kaist.ac.kr/gnu/</tt> (Corea)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.ossplanet.net/gnu</tt> (Taiwan)"
+msgstr "<tt>rsync://mirror.ossplanet.net/gnu</tt> (Taiwán)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.yzu.edu.tw/pub/gnu/</tt> (Taiwan)"
+msgstr "<tt>rsync://ftp.yzu.edu.tw/pub/gnu/</tt> (Taiwan)"
+
+#. type: Content of: <dl><dt>
+msgid "Europe"
+msgstr "Europa"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.kumi.systems/gnu/</tt> (Austria)"
+msgstr "<tt>rsync://mirror.kumi.systems/gnu/</tt> (Austria)"
+
+#. type: Content of: <dl><dd>
 msgid "<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finland)"
 msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finlandia)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, EE. UU.)"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://rsync.cyberbits.eu/gnu/</tt> (France)"
+msgstr "<tt>rsync://rsync.cyberbits.eu/gnu/</tt> (Francia)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (North Carolina, USA)"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://rsync://ftp.fau.de/gnu</tt> (Germany)"
+msgstr "<tt>rsync://rsync://ftp.fau.de/gnu</tt> (Alemania)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.netcologne.de/gnu</tt> (Germany)"
+msgstr "<tt>rsync://mirror.netcologne.de/gnu</tt> (Alemania)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://quantum-mirror.hu/gnu/</tt> (Hungary)"
+msgstr "<tt>rsync://quantum-mirror.hu/gnu/</tt> (Hungaria)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.mivocloud.com/gnu/</tt> (Moldova)"
+msgstr "<tt>rsync://mirrors.mivocloud.com/gnu/</tt> (Moldavia)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.snt.utwente.nl/gnu/</tt> (Netherlands)"
+msgstr "<tt>rsync://ftp.snt.utwente.nl/gnu/</tt> (Países Bajos)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.koddos.net/gnu</tt> (Netherlands)"
+msgstr "<tt>rsync://mirror.koddos.net/gnu</tt> (Países Bajos)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnuftp.uib.no/gnuftp/</tt> (Norway)"
+msgstr "<tt>rsync://gnuftp.uib.no/gnuftp/</tt> (Noruega)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.up.pt/pub/gnu/</tt> (Portugal)"
+msgstr "<tt>rsync://mirrors.up.pt/pub/gnu/</tt> (Portugal)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.nav.ro/gnu</tt> (Romania)"
+msgstr "<tt>rsync://mirrors.nav.ro/gnu</tt> (Rumanía)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.sbb.rs/gnu/</tt> (Serbia)"
+msgstr "<tt>rsync://mirror.sbb.rs/gnu/</tt> (Serbia)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</tt> (Sweden)"
+msgstr "<tt>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</tt> (Suecia)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/</tt> (UK)"
 msgstr ""
-"<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (Carolina del Norte, EE. UU.)"
+"<tt>rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/</tt> (Reino Unido)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <ul><li>
+#. type: Content of: <dl><dd>
 msgid "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraine)"
 msgstr "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ucrania)"
 
-#. type: Content of: <p>
-msgid ""
-"rsync is so much more efficient than other protocols that we always "
-"recommend rsync for mirror transfers, with the options above, to ensure an "
-"exact copy."
-msgstr ""
-"<code>rsync</code> es mucho más eficaz que otros protocolos, por eso "
-"recomedamos usarlo para la sincronización de los espejos, con las opciones "
-"mencionadas, para asegurarse de que las copias sean exactas."
+#. type: Content of: <h3>
+msgid "Making your mirror public"
+msgstr "Publicar su espejo"
 
 #. type: Content of: <p>
 msgid ""
-"You can keep your mirror private, but we appreciate the support if you can "
-"make your mirror public.  To add your mirror to the <a href=\"/order/ftp.html"
-"\">public mirror list</a>, we require (and recommend) a daily update "
-"frequency.  <em>After</em> establishing your mirror, please contact <a href="
-"\"mailto:webmasters@gnu.org\">&lt;webmasters@gnu.org&gt;</a> so we can "
-"review it.  Please provide the following:"
+"You can keep your mirror private, but we will be very grateful if you "
+"support free software by making it public. However, your mirror needs to "
+"meet the following guidelines to be accepted on our <a href=\"/prep/ftp.html"
+"\">public mirror list</a>:"
 msgstr ""
-"El espejo puede ser privado, aunque le agradeceríamos que lo hiciera "
-"público. Para agregar un espejo a la <a href=\"/order/ftp.html\">lista "
-"pública de espejos</a> el requisito (y lo que recomendamos) es que se "
-"actualice con una frecuencia diaria. <em>Después</em> de haber configurado "
-"el espejo, escriba a <a href=\"mailto:webmasters@gnu.org\">&lt;"
-"webmasters@gnu.org&gt;</a> para que podamos evaluarlo. Por favor incluya la "
+"El espejo puede ser privado, pero le estaremos muy agradecidos si apoya al "
+"software libre haciéndolo público. No obstante, para que lo incluyamos en "
+"nuestra <a href=\"/prep/ftp.html\">lista de espejos públicos</a> es preciso "
+"que su espejo cumpla las siguientes condiciones:"
+
+#. type: Content of: <ul><li>
+msgid "Text (if any) should be as short as possible, and strictly explanatory."
+msgstr ""
+"El texto (de haber alguno) debe ser lo más breve posible, y meramente "
+"explicativo."
+
+#. type: Content of: <ul><li>
+msgid ""
+"Images, including logos, should be avoided by courtesy to people who use "
+"devices with small screens, except if the images are on the site being "
+"mirrored."
+msgstr ""
+"Han de evitarse las imágenes, incluidos los logotipos, por deferencia a "
+"quienes utilizan dispositivos con pantallas pequeñas, excepto si las "
+"imágenes se encuentran en el sitio web que se está replicando."
+
+#. type: Content of: <ul><li>
+msgid ""
+"The header and footer shouldn't have links, except possibly for bug-"
+"reporting. Extra links are annoying for users, and in some cases are "
+"considered spam."
+msgstr ""
+"En el encabezamiento y en el pie de página no debe haber enlaces, salvo "
+"quizás para reportar fallos. Los enlaces adicionales son molestos para los "
+"usuarios, y en algunos casos se consideran <cite>spam</cite>."
+
+#. type: Content of: <p>
+msgid ""
+"To add your mirror to the public mirror list, we require (and recommend) a "
+"daily update frequency.  <em>After</em> establishing your mirror, please "
+"contact <a href=\"mailto:webmasters@gnu.org\">&lt;webmasters@gnu.org&gt;</a> "
+"so we can review it.  Please provide the following:"
+msgstr ""
+"Para añadir el suyo a la lista de espejos públicos es necesario (y lo "
+"recomendamos) que se actualice a diario. <em>Después</em> de haber "
+"configurado el espejo, escriba a <a href=\"mailto:webmasters@gnu.org\">&lt;"
+"webmasters@gnu.org&gt;</a> para que podamos revisarlo. Por favor, incluya la "
 "siguiente información:"
 
 #. type: Content of: <ul><li>
-msgid "URL of the mirror (ftp/http/rsync as appropriate),"
-msgstr "URL del espejo (ya sea ftp, http o rsync, según corresponda)."
+msgid "URL of the mirror (https/http/ftp/rsync as appropriate),"
+msgstr "URL del espejo (http, http, ftp o rsync, según corresponda)."
 
 #. type: Content of: <ul><li>
 msgid "country where the mirror is located,"
@@ -175,83 +347,34 @@ msgstr ""
 "Indique si su sitio puede o no ser usado también como fuente de origen para "
 "otros espejos."
 
-#. type: Content of: <p>
-msgid ""
-"In general, mirrors run by both individuals and organizations that want to "
-"support free software are welcome and appreciated. Mirrors that are run for "
-"the purpose of gaining advertising links or other recognition from our site, "
-"or that are engaged in unethical activity, are not accepted on our list."
-msgstr ""
-"En general, valoramos la iniciativa y agradecemos a las personas y "
-"organizaciones que quieran apoyar al software libre proporcionando espejos. "
-"Sin embargo, no incluimos en nuestra lista espejos cuyo objetivo sea el de "
-"obtener enlaces publicitarios u otro tipo de reconocimiento en nuestro "
-"sitio, o que estén involucrados en actividades que no son éticas."
-
 #. type: Content of: <h3>
 msgid "Web setup for mirrors"
 msgstr "Configuración de espejos via web"
 
 #. type: Content of: <p>
 msgid ""
-"It is very useful to make your mirror available to users via http, so please "
-"support this if you can.  Please set up your web server configuration to "
-"avoid sending <tt>.gz.sig</tt> files (signatures of compressed files, of "
-"which there are many on our servers) as gzip-encoded.  For Apache, this "
-"means:"
+"It is very useful to make your mirror available to users via HTTP or HTTPS, "
+"so please support this if you can. We highly encourage new mirrors to "
+"support HTTPS as the most secure option."
 msgstr ""
-"Dar a los usuarios la posibilidad de acceder al espejo via http es muy útil, "
-"le pedimos que lo haga si es posible. Configure el servidor web de manera "
-"tal que no envíe archivos <tt>.gz.sig</tt> (firmas y archivos comprimidos, "
-"hay muchos de ellos en nuestros servidores) codificados en <tt>gzip</tt>. En "
-"Apache, esto significa:"
-
-#. type: Content of: <pre>
-#, no-wrap
-msgid ""
-"AddType application/pgp-signature .sig\n"
-"# make sure .sig files are _not_ sent with \"Content-Encoding: gzip\".\n"
-"&lt;Files *.gz.sig&gt;\n"
-"  RemoveEncoding .gz\n"
-"&lt;/Files&gt;\n"
-"&lt;Files *.tgz.sig&gt;\n"
-"  RemoveEncoding .tgz\n"
-"&lt;/Files&gt;\n"
-msgstr ""
-"AddType application/pgp-signature .sig\n"
-"# make sure .sig files are _not_ sent with \"Content-Encoding: gzip\".\n"
-"&lt;Files *.gz.sig&gt;\n"
-"  RemoveEncoding .gz\n"
-"&lt;/Files&gt;\n"
-"&lt;Files *.tgz.sig&gt;\n"
-"  RemoveEncoding .tgz\n"
-"&lt;/Files&gt;\n"
+"Dar a los usuarios la posibilidad de acceder al espejo via HTTP o HTTPS es "
+"muy útil, y le pedimos que así lo haga si es posible. Recomendamos que en "
+"los nuevos espejos se utilice HTTPS, ya que es la opción más segura."
 
 #. type: Content of: <p>
 msgid ""
-"Variation: if your AddEncoding lines do not have a leading dot for the "
-"extension, for instance like this:"
+"Set up your web server configuration to avoid sending the Content-Encoding "
+"header because it causes problems with some gateways."
 msgstr ""
-"Variante: si las líneas de <tt>ADDEncoding</tt> no llevan un punto al inicio "
-"de la extensión, por ejemplo:"
-
-#. type: Content of: <pre>
-#, no-wrap
-msgid "AddEncoding x-gzip gz tgz\n"
-msgstr "AddEncoding x-gzip gz tgz\n"
-
-#. type: Content of: <p>
-msgid "then the RemoveEncoding lines should also not have a leading dot."
-msgstr ""
-"en ese caso las líneas de <tt>RemoveEncoding</tt> tampoco deberán tener un "
-"punto inicial."
+"Configure su servidor web de manera que no envíe la cabecera Content-"
+"Encoding, ya que causa problemas con algunas puertas de enlace."
 
 #. type: Content of: <p>
 msgid ""
-"Finally, we highly recommend the following setting, so that users can see "
-"full filenames in generated listings instead of having them be truncated:"
+"With Apache, we highly recommend the following setting, so that users can "
+"see full filenames in generated listings instead of having them be truncated:"
 msgstr ""
-"Por último, recomendamos vivamente la siguiente configuración, de manera que "
+"Con Apache, recomendamos vivamente la siguiente configuración, de manera que "
 "en las listas que se generan los usuarios puedan ver los nombres completos "
 "de los archivos en lugar de nombres truncados:"
 
@@ -260,26 +383,17 @@ msgstr ""
 msgid "IndexOptions NameWidth=*\n"
 msgstr "IndexOptions NameWidth=*\n"
 
-#. type: Content of: <h3>
-msgid "Ibiblio mailing lists"
-msgstr "Listas de correos de Ibiblio"
-
 #. type: Content of: <p>
 msgid ""
-"For those mirroring from ibiblio, <a href=\"http://lists.ibiblio.org/mailman/"
-"listinfo/ibiblio-mirrors\">ibiblio-mirrors</a> and <a href=\"http://lists."
-"ibiblio.org/mailman/listinfo/ibiblio-announce\">ibiblio-announce</a> are low-"
-"traffic mailing lists for admins of sites mirroring from ibiblio servers.  "
-"Also, specific questions and problem reports can be <a href=\"http://www."
-"ibiblio.org/help/\">submitted to ibiblio</a>."
+"If you set up an HTTPS mirror, please make sure its SSL certificate carries "
+"a valid signature from a certification authority; it's difficult for us to "
+"track mirrors with self-signed certificates. If you don't already have a "
+"valid signature, Let's Encrypt is a good place to get it."
 msgstr ""
-"Para quienes replican desde Ibiblio: <a href=\"http://lists.ibiblio.org/"
-"mailman/listinfo/ibiblio-mirrors\">ibiblio-mirrors</a> e <a href=\"http://"
-"lists.ibiblio.org/mailman/listinfo/ibiblio-announce\">ibiblio-announce</a> "
-"son listas de correos de bajo tráfico para los administradores de sitios "
-"espejo que replican a partir de los servidores de Ibiblio. Además, se pueden "
-"<a href=\"http://www.ibiblio.org/help/\">enviar a Ibiblio</a> preguntas "
-"específicas e informes de problemas."
+"Si monta un espejo HTTPS, asegúrese de que su certificado SSL lleva una "
+"firma válida de una autoridad de certificación; nos resulta complicado "
+"monitorizar espejos con certificados autofirmados. Si todavía no dispone de "
+"una firma válida, Let's Encrypt es un buen sitio para obtenerla."
 
 #. type: Content of: <h3>
 msgid "Mirroring the GNU Alpha release server"
@@ -293,21 +407,62 @@ msgstr ""
 "<i>ftp.gnu.org</i> y los siguientes sitios también ofrecen <i>alpha.gnu.org</"
 "i> (aproximadamente 10 GB) para que se divierta replicando:"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://ftp.gnu.org/alpha/</tt>"
-msgstr "<tt>rsync://ftp.gnu.org/alpha/</tt>"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.gnu.org/alpha/</tt> (USA - primary site)"
+msgstr "<tt>rsync://ftp.gnu.org/alpha/</tt> (EE. UU. - sitio principal)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnualpha.freemirror.org/gnualpha</tt> (Canada)"
+msgstr "<tt>rsync://gnualpha.freemirror.org/gnualpha</tt> (Canadá)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt> (Brazil)"
+msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt> (Brasil)"
 
-#. type: Content of: <ul><li>
-msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>"
-msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>"
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.cedia.org.ec/gnualpha</tt> (Ecuador)"
+msgstr "<tt>rsync://mirror.cedia.org.ec/gnualpha</tt> (Ecuador)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirror.kumi.systems/gnualpha/</tt> (Austria)"
+msgstr "<tt>rsync://mirror.kumi.systems/gnualpha/</tt> (Austria)"
+
+#. type: Content of: <dl><dd>
+msgid ""
+"<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt> (Finland)"
+msgstr ""
+"<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt> (Finlandia)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://rsync.cyberbits.eu/gnu/alpha/</tt> (France)"
+msgstr "<tt>rsync://rsync.cyberbits.eu/gnu/alpha/</tt> (Francia)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://quantum-mirror.hu/gnualpha/</tt> (Hungary)"
+msgstr "<tt>rsync://quantum-mirror.hu/gnualpha/</tt> (Hungaria)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://gnualpha.uib.no/gnualpha</tt> (Norway)"
+msgstr "<tt>rsync://gnualpha.uib.no/gnualpha</tt> (Noruega)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://mirrors.up.pt/pub/gnu-alpha/</tt> (Portugal)"
+msgstr "<tt>rsync://mirrors.up.pt/pub/gnu-alpha/</tt> (Portugal)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</tt> (Sweden)"
+msgstr "<tt>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</tt> (Suecia)"
+
+#. type: Content of: <dl><dd>
+msgid "<tt>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</tt> (UK)"
+msgstr ""
+"<tt>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</tt> (Reino Unido)"
+
+#. type: Content of: <dl><dd>
+msgid ""
+"<tt>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</tt> (Ukraine)"
+msgstr ""
+"<tt>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</tt> (Ucrania)"
 
 #. type: Content of: <p>
 msgid "Nightly updates are sufficient for GNU FTP and Alpha material."
@@ -323,13 +478,13 @@ msgstr "Replicar las versiones <em>nongnu</em> de Savannah"
 msgid ""
 "We also greatly appreciate additional mirrors of the <em>nongnu</em> "
 "projects hosted at <a href=\"http://savannah.nongnu.org/\">savannah.nongnu."
-"org</a>.  The total is currently around 22GB.  To do this, we recommend you "
+"org</a>.  The total is currently around 51GB.  To do this, we recommend you "
 "retrieve and update the files using rsync, with the same options as above "
 "for ftp.gnu.org, namely:"
 msgstr ""
 "Apreciamos también espejos adicionales que repliquen los proyectos "
 "<em>nongnu</em> alojados en <a href=\"http://savannah.nongnu.org/\">savannah."
-"nongnu.org</a>. El total es actualmente de alrededor de 22 GB. Para hacerlo, "
+"nongnu.org</a>. El total es actualmente de alrededor de 51 GB. Para hacerlo, "
 "le sugerimos que obtenga y actualice los archivos mediante <code>rsync</"
 "code>, con las mismas opciones que se indicaron más arriba para <i>ftp.gnu."
 "org</i>, es decir:"
@@ -468,8 +623,12 @@ msgstr ""
 "de este sitio web."
 
 #. type: Content of: <div><p>
-msgid "Copyright &copy; 2014, 2015, 2016 Free Software Foundation, Inc."
-msgstr "Copyright &copy; 2014, 2015, 2016 Free Software Foundation, Inc."
+msgid ""
+"Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019 Free Software "
+"Foundation, Inc."
+msgstr ""
+"Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019 Free Software "
+"Foundation, Inc."
 
 #. type: Content of: <div><p>
 msgid ""
@@ -492,14 +651,81 @@ msgstr " "
 msgid "Updated:"
 msgstr "Última actualización:"
 
-#~ msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
-#~ msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Alemania)"
+#~ msgid ""
+#~ "Set up your web server configuration to avoid sending <tt>.gz.sig</tt> "
+#~ "files (signatures of compressed files, of which there are many on our "
+#~ "servers) as gzip-encoded.  For Apache, this means:"
+#~ msgstr ""
+#~ "Configure el servidor web de manera que no envíe archivos <tt>.gz.sig</"
+#~ "tt> (firmas y archivos comprimidos, de los cuales hay muchos en nuestros "
+#~ "servidores) codificados en <tt>gzip</tt>. En Apache, esto significa:"
 
-#~ msgid "Copyright &copy; 2014, 2015 Free Software Foundation, Inc."
-#~ msgstr "Copyright &copy; 2014, 2015 Free Software Foundation, Inc."
+#~ msgid ""
+#~ "AddType application/pgp-signature .sig\n"
+#~ "# make sure .sig files are _not_ sent with \"Content-Encoding: gzip\".\n"
+#~ "&lt;Files *.gz.sig&gt;\n"
+#~ "  RemoveEncoding .gz\n"
+#~ "&lt;/Files&gt;\n"
+#~ "&lt;Files *.tgz.sig&gt;\n"
+#~ "  RemoveEncoding .tgz\n"
+#~ "&lt;/Files&gt;\n"
+#~ msgstr ""
+#~ "AddType application/pgp-signature .sig\n"
+#~ "# make sure .sig files are _not_ sent with \"Content-Encoding: gzip\".\n"
+#~ "&lt;Files *.gz.sig&gt;\n"
+#~ "  RemoveEncoding .gz\n"
+#~ "&lt;/Files&gt;\n"
+#~ "&lt;Files *.tgz.sig&gt;\n"
+#~ "  RemoveEncoding .tgz\n"
+#~ "&lt;/Files&gt;\n"
 
-#~ msgid "<tt>rsync://mirrors.ispros.com.bd/gnu/</tt> (Bangladesh)"
-#~ msgstr "<tt>rsync://mirrors.ispros.com.bd/gnu/</tt> (Bangladés)"
+#~ msgid ""
+#~ "Variation: if your AddEncoding lines do not have a leading dot for the "
+#~ "extension, for instance like this:"
+#~ msgstr ""
+#~ "Variante: si las líneas de <tt>ADDEncoding</tt> no llevan un punto al "
+#~ "inicio de la extensión, por ejemplo:"
 
-#~ msgid "Copyright &copy; 2014 Free Software Foundation, Inc."
-#~ msgstr "Copyright &copy; 2014 Free Software Foundation, Inc."
+#~ msgid "AddEncoding x-gzip gz tgz\n"
+#~ msgstr "AddEncoding x-gzip gz tgz\n"
+
+#~ msgid "then the RemoveEncoding lines should also not have a leading dot."
+#~ msgstr ""
+#~ "en ese caso las líneas de <tt>RemoveEncoding</tt> tampoco deberán tener "
+#~ "un punto inicial."
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.koddos.net/gnu</tt> (Netherlands)"
+#~ msgid "<tt>rsync://kancloud.zyxel.me:874/gnu</tt> (Thailand)"
+#~ msgstr "<tt>rsync://mirror.koddos.net/gnu</tt> (Países Bajos)"
+
+#~ msgid ""
+#~ "Copyright &copy; 2014, 2015, 2016, 2017, 2018 Free Software Foundation, "
+#~ "Inc."
+#~ msgstr ""
+#~ "Copyright &copy; 2014, 2015, 2016, 2017, 2018 Free Software Foundation, "
+#~ "Inc."
+
+#~ msgid "<tt>rsync://mirrors.peers.community/mirrors/gnu/</tt> (USA)"
+#~ msgstr "<tt>rsync://mirrors.peers.community/mirrors/gnu/</tt> (EE. UU.)"
+
+#~ msgid "<tt>rsync://ftp.heikorichter.name/gnu</tt> (Germany)"
+#~ msgstr "<tt>rsync://ftp.heikorichter.name/gnu</tt> (Alemania)"
+
+#~ msgid "<tt>rsync://mirror.mileswilson.net/rsync/gnu/</tt> (Seychelles)"
+#~ msgstr "<tt>rsync://mirror.mileswilson.net/rsync/gnu/</tt> (Seychelles)"
+
+#~ msgid "<tt>rsync://open-source-box.org/gnu/</tt> (California, USA)"
+#~ msgstr "<tt>rsync://open-source-box.org/gnu/</tt> (California, EE. UU.)"
+
+#~ msgid "Australia"
+#~ msgstr "Australia"
+
+#~ msgid "<tt>rsync://uberglobalmirror.com/gnu</tt> (Australia)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu</tt> (Australia)"
+
+#~ msgid "South Pacific"
+#~ msgstr "Pacífico Sur"
+
+#~ msgid "<tt>rsync://mirror.lagoon.nc/gnu/</tt> (New Caledonia)"
+#~ msgstr "<tt>rsync://mirror.lagoon.nc/gnu/</tt> (Nueva Caledonia)"

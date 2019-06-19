@@ -1,0 +1,84 @@
+#!/usr/bin/env perl
+# $Id: gnufsd,v 1.1 2007/12/30 17:05:09 karl Exp $
+# Extract information about GNU packages from the Free Software Directory.
+
+$DIRDIR = "$ENV{HOME}/gnu/src/directory/";
+exit (&main ());
+
+sub main
+{
+  my %opt;
+  if ($ARGV[0] eq "byname") {
+    $opt{"packages_by_name"} = 1;
+  } elsif ($ARGV[0] eq "bylicense") {
+    $opt{"packages_by_license"} = 1;
+  }
+
+  # what we extract.  should read and return a hash, etc.  no need yet.
+  my %licenses;
+  my @packages;
+  
+  chdir ($DIRDIR) || die "chdir($DIRDIR) failed: $!";
+  opendir (DIR, ".") || die "opendir($DIRDIR) failed: $!";
+  while (my $dirent = readdir (DIR)) {
+    next if $dirent =~ /^(\.\.?|CVS|README)$/;  # ignore . .. CVS README
+
+    open (DIRENT, $dirent) || die "open($dirent) failed: $!";
+
+    my %fsd_entry;
+    
+    while (<DIRENT>) {
+      if (/^%%license:/) {
+        $fsd_entry{"license"} = $_;
+
+#      } elsif (/^%%name:/) {
+#        (undef,$xdirent) = split (" ", $_, 2);
+#      }
+      
+      } elsif (/^%%GNU:/) {
+        s/\s*\n$//;
+        my (undef,$val) = split;
+        $fsd_entry{"gnu"} = $val =~ /yes/i;
+      }
+    }
+    close (DIRENT) || warn "close($dirent) failed: $!";
+    
+    next unless $fsd_entry{"gnu"};  # if nongnu, forget it.
+    (my $pkg = $dirent) =~ s/\.txt$//;
+    
+    if ($opt{"packages_by_name"}) {
+      push (@packages, $pkg);
+    }
+
+    if ($opt{"packages_by_license"}) {
+      # save this package under all the licenses we've got.
+      $fsd_entry{"license"} =~ s/\s*\n$//;
+      my (undef,$license) = split (" ", $fsd_entry{"license"}, 2);
+      $license =~ s/ +and +/, /;
+      my @licenses = split (/ *[,;] */, $license);
+      # warn "$dirent: split $license into @licenses\n";
+
+      for my $l (@licenses) {
+        $licenses{$l} .= " $pkg";
+      }
+    }
+  }
+
+  closedir (DIR) || warn "closedir(dir) failed: $!";
+  
+  if ($opt{"packages_by_name"}) {
+    print map { "$_\n"} sort @packages;
+  }
+  
+  if ($opt{"packages_by_license"}) {
+    for my $k (sort keys %licenses) {
+      my $pkglist = $licenses{$k};
+      my @pkglist = split (" ", $pkglist);
+      print "$k: ";
+      print join (" ", sort @pkglist);
+      print "\n";
+    }
+  }
+  
+  return 0;
+}

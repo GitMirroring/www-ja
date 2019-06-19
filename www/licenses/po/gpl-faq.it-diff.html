@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.77 --&gt;
+&lt;!-- Parent-Version: 1.86 --&gt;
 &lt;title&gt;Frequently Asked Questions about the GNU Licenses
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;style type="text/css" media="screen"&gt;
@@ -22,19 +22,23 @@ span.inserted { background-color: #2f2; color: #000; }
 }
 #template-diagram img { width: 100%; }
 
-table#gpl-compat-matrix {
+table#gpl-compat-matrix <span class="inserted"><ins><em>td, table#gpl-compat-matrix th {
+   border: 1px solid black;
+}
+table#gpl-compat-matrix</em></ins></span> {
    display: block;
    width: 100%;
    overflow: auto;
    padding: .1em;
    margin: auto;
    border-collapse: collapse;
+   <span class="inserted"><ins><em>border: 2px solid black;</em></ins></span>
 }
 table#gpl-compat-matrix td, th.gpl-matrix-border {
    text-align: center;
    padding: .3em;
    margin: 0;
-   border: 1px solid black;
+   <span class="removed"><del><strong>border: 1px solid black;</strong></del></span>
 }
 table#gpl-compat-matrix td.ok { background-color: #ccffcc; }
 table#gpl-compat-matrix td.mok { background-color: #e4ffcc; }
@@ -92,7 +96,7 @@ th.gpl-matrix-license { text-align: left; }
   
     &lt;li&gt;&lt;a href="#AssignCopyright"&gt;Why does the FSF require that
     contributors to FSF-copyrighted programs assign copyright to the
-    FSF?  If I hold copyright on a GPL'ed program, should I do this,
+    FSF?  If I hold copyright on a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, should I do this,
     too?  If so, how?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#ModifyGPL"&gt;Can I modify the GPL and make a modified
@@ -113,14 +117,14 @@ th.gpl-matrix-license { text-align: left; }
     public?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#GPLAndNonfreeOnSameMachine"&gt;Can I have a GPL-covered
-    program and an unrelated non-free program on the same computer?&lt;/a&gt;&lt;/li&gt;
+    program and an unrelated nonfree program on the same computer?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#CanIDemandACopy"&gt;If I know someone has a copy of a
-    GPL-covered program, can I demand <span class="removed"><del><strong>he</strong></del></span> <span class="inserted"><ins><em>they</em></ins></span> give me a copy?&lt;/a&gt;&lt;/li&gt;
+    GPL-covered program, can I demand they give me a copy?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#WhatDoesWrittenOfferValid"&gt;What does &ldquo;written offer
     valid for any third party&rdquo; mean in GPLv2? Does that mean everyone
-    in the world can get the source to any GPL'ed program no matter
+    in the world can get the source to any <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program no matter
     what?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#TheGPLSaysModifiedVersions"&gt;The GPL says that modified
@@ -139,7 +143,8 @@ th.gpl-matrix-license { text-align: left; }
     and/or notify me?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#DoesTheGPLRequireAvailabilityToPublic"&gt;If I distribute
-    GPL'd software for a fee, am I required to also make it available to
+    <span class="removed"><del><strong>GPL'd</strong></del></span>
+    <span class="inserted"><ins><em>GPLed</em></ins></span> software for a fee, am I required to also make it available to
     the public without a charge?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#DoesTheGPLAllowNDA"&gt;Does the GPL allow me to
@@ -192,10 +197,14 @@ th.gpl-matrix-license { text-align: left; }
     &lt;li&gt;&lt;a href="#MereAggregation"&gt;What is the difference between an
     &ldquo;aggregate&rdquo; and other kinds of &ldquo;modified
     versions&rdquo;?&lt;/a&gt;&lt;/li&gt;
+
+    &lt;li&gt;&lt;a href="#AggregateContainers"&gt;When it comes to determining
+    whether two pieces of software form a single work, does the fact
+    that the code is in one or more containers have any effect?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#AssignCopyright"&gt;Why does the FSF require that
     contributors to FSF-copyrighted programs assign copyright to the
-    FSF?  If I hold copyright on a GPL'ed program, should I do this,
+    FSF?  If I hold copyright on a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, should I do this,
     too?  If so, how?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#GPLCommercially"&gt;If I use a piece of software that has
@@ -316,7 +325,7 @@ th.gpl-matrix-license { text-align: left; }
 
     &lt;li&gt;&lt;a href="#ReleaseUnderGPLAndNF"&gt;I would like to release a
     program I wrote under the GNU GPL, but I would like to use the same
-    code in non-free programs.&lt;/a&gt;&lt;/li&gt;
+    code in nonfree programs.&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#CanDeveloperThirdParty"&gt;Can the developer of a program
     who distributed it under the GPL later license it to another party
@@ -351,7 +360,7 @@ th.gpl-matrix-license { text-align: left; }
     system templates?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#NonFreeTools"&gt;Can I release a program under the GPL
-    which I developed using non-free tools?&lt;/a&gt;&lt;/li&gt;
+    which I developed using nonfree tools?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#GiveUpKeys"&gt;I use public key cryptography to sign my
     code to assure its authenticity. Is it true that GPLv3 forces me to
@@ -418,13 +427,18 @@ th.gpl-matrix-license { text-align: left; }
     GPL?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#CompanyGPLCostsMoney"&gt;I just found out that a company
-    has a copy of a GPL'ed program, and it costs money to get it.
+    has a copy of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, and it costs money to get it.
     Aren't they violating the GPL by not making it available on the
     Internet?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#UnreleasedMods"&gt;A company is running a modified
-    version of a GPL'ed program on a web site.  Does the GPL say they
+    version of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program on a web site.  Does the GPL say they
     must release their modified sources?&lt;/a&gt;&lt;/li&gt;
+
+    &lt;li&gt;&lt;a href="#UnreleasedModsAGPL"&gt;A company is running a modified
+    version of a program licensed under the GNU Affero GPL (AGPL) on a
+    web site. Does the AGPL say they must release their modified
+    sources?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#InternalDistribution"&gt;Is use within one organization
     or company &ldquo;distribution&rdquo;?&lt;/a&gt;&lt;/li&gt;
@@ -475,7 +489,7 @@ th.gpl-matrix-license { text-align: left; }
 
     &lt;li&gt;&lt;a href="#v3CoworkerConveying"&gt;If I give a copy of a
     GPLv3-covered program to a coworker at my company, have I
-    &ldquo;conveyed&rdquo; the copy to <span class="removed"><del><strong>him?&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>that coworker?&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &ldquo;conveyed&rdquo; the copy to that coworker?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#SourceInCVS"&gt;Am I complying with GPLv3 if I offer
     binaries on an FTP server and sources by way of a link to a source
@@ -500,11 +514,11 @@ th.gpl-matrix-license { text-align: left; }
 
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#GPLAndNonfreeOnSameMachine"&gt;Can I have a GPL-covered
-    program and an unrelated non-free program on the same
+    program and an unrelated nonfree program on the same
     computer?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#CanIUseGPLToolsForNF"&gt;Can I use GPL-covered editors
-    such as GNU Emacs to develop non-free programs?  Can I use
+    such as GNU Emacs to develop nonfree programs?  Can I use
     GPL-covered tools such as GCC to compile them?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#GPLOutput"&gt;Is there some way that I can GPL the output
@@ -515,7 +529,7 @@ th.gpl-matrix-license { text-align: left; }
     &lt;li&gt;&lt;a href="#WhatCaseIsOutputGPL"&gt;In what cases is the output of a
     GPL program covered by the GPL too?&lt;/a&gt;&lt;/li&gt;
 
-    &lt;li&gt;&lt;a href="#PortProgramToGL"&gt;If I port my program to GNU/Linux,
+    &lt;li&gt;&lt;a href="#PortProgramToGPL"&gt;If I port my program to GNU/Linux,
     does that mean I have to release it as free software under the GPL
     or some other free software license?&lt;/a&gt;&lt;/li&gt;
   
@@ -545,6 +559,9 @@ th.gpl-matrix-license { text-align: left; }
     &lt;li&gt;&lt;a href="#v2v3Compatibility"&gt;Is GPLv3 compatible with
     GPLv2?&lt;/a&gt;&lt;/li&gt;
 
+    &lt;li&gt;&lt;a href="#InstInfo"&gt;Does GPLv2 have a requirement about
+    delivering installation information?&lt;/a&gt;&lt;/li&gt;
+
     &lt;li&gt;&lt;a href="#AllCompatibility"&gt;How are the various GNU licenses
     compatible with each other?&lt;/a&gt;&lt;/li&gt;
 
@@ -570,7 +587,7 @@ th.gpl-matrix-license { text-align: left; }
     (not the LGPL), does that mean that any software which uses it has to
     be under the GPL or a GPL-compatible license?&lt;/a&gt;&lt;/li&gt;
   
-    &lt;li&gt;&lt;a href="#LinkingWithGPL"&gt;You have a GPL'ed program that I'd
+    &lt;li&gt;&lt;a href="#LinkingWithGPL"&gt;You have a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program that I'd
     like to link with my code to build a proprietary program.  Does the
     fact that I link with your program mean I have to GPL my
     program?&lt;/a&gt;&lt;/li&gt;
@@ -595,15 +612,18 @@ th.gpl-matrix-license { text-align: left; }
     &lt;li&gt;&lt;a href="#GPLModuleLicense"&gt;If I add a module to a GPL-covered
     program, do I have to use the GPL as the license for my
     module?&lt;/a&gt;&lt;/li&gt;
+
+    &lt;li&gt;&lt;a href="#GPLPlugins"&gt;When is a program and its plug-ins
+    considered a single combined program?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#GPLAndPlugins"&gt;If I write a plug-in to use with
     a GPL-covered program, what requirements does that impose
     on the licenses I can use for distributing my plug-in?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#GPLPluginsInNF"&gt;Can I apply the GPL when writing a
-    plug-in for a non-free program?&lt;/a&gt;&lt;/li&gt;
+    plug-in for a nonfree program?&lt;/a&gt;&lt;/li&gt;
 
-    &lt;li&gt;&lt;a href="#NFUseGPLPlugins"&gt;Can I release a non-free program
+    &lt;li&gt;&lt;a href="#NFUseGPLPlugins"&gt;Can I release a nonfree program
     that's designed to load a GPL-covered plug-in?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#GPLInProprietarySystem"&gt;I'd like to incorporate
@@ -618,7 +638,7 @@ th.gpl-matrix-license { text-align: left; }
     and the proprietary part?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#FSWithNFLibs"&gt;Can I write free software that uses
-    non-free libraries?&lt;/a&gt;&lt;/li&gt;
+    nonfree libraries?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#SystemLibraryException"&gt;Can I link a GPL program with
     a proprietary system library?&lt;/a&gt;&lt;/li&gt;
@@ -645,7 +665,7 @@ th.gpl-matrix-license { text-align: left; }
     I combine or link Q with a GPL-covered program?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#OOPLang"&gt;In an object-oriented language such as Java,
-    if I use a class that is GPL'ed without modifying, and subclass it,
+    if I use a class that is <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> without modifying, and subclass it,
     in what way does the GPL affect the larger program?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#NonfreeDriverKernelLinux"&gt;Does distributing a
@@ -684,14 +704,14 @@ th.gpl-matrix-license { text-align: left; }
     GPL?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#HeardOtherLicense"&gt;I heard that someone got a copy of
-    a GPL'ed program under another license.  Is this possible?&lt;/a&gt;&lt;/li&gt;
+    a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program under another license.  Is this possible?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#DeveloperViolate"&gt;Is the developer of a GPL-covered
     program bound by the GPL?  Could the developer's actions ever be a
     violation of the GPL?&lt;/a&gt;&lt;/li&gt;
   
     &lt;li&gt;&lt;a href="#CompanyGPLCostsMoney"&gt;I just found out that a company
-    has a copy of a GPL'ed program, and it costs money to get it.
+    has a copy of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, and it costs money to get it.
     Aren't they violating the GPL by not making it available on the
     Internet?&lt;/a&gt;&lt;/li&gt;
 
@@ -839,27 +859,26 @@ it is up to you.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="GPLAndNonfreeOnSameMachine"&gt;Can I have a GPL-covered
-    program and an unrelated non-free program on the same computer?
+    program and an unrelated nonfree program on the same computer?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#GPLAndNonfreeOnSameMachine"
  &gt;#GPLAndNonfreeOnSameMachine&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;Yes.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="CanIDemandACopy"&gt;If I know someone has a copy of a GPL-covered
-    program, can I demand <span class="removed"><del><strong>he</strong></del></span> <span class="inserted"><ins><em>they</em></ins></span> give me a copy?
+    program, can I demand they give me a copy?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#CanIDemandACopy"
  &gt;#CanIDemandACopy&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-No.  The GPL gives <span class="removed"><del><strong>him</strong></del></span> <span class="inserted"><ins><em>a person</em></ins></span> permission to make and redistribute copies
-of the program &lt;em&gt;if and when <span class="removed"><del><strong>he</strong></del></span> <span class="inserted"><ins><em>that person</em></ins></span> chooses to do so&lt;/em&gt;.  <span class="removed"><del><strong>He</strong></del></span>
-<span class="inserted"><ins><em>That person</em></ins></span> also has the right not to <span class="inserted"><ins><em>choose to</em></ins></span> redistribute the <span class="removed"><del><strong>program, when that is what he
-chooses.&lt;/p&gt;&lt;/dd&gt;</strong></del></span>
-<span class="inserted"><ins><em>program.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
+No.  The GPL gives a person permission to make and redistribute copies
+of the program &lt;em&gt;if and when that person chooses to do so&lt;/em&gt;.
+That person also has the right not to choose to redistribute the
+program.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="WhatDoesWrittenOfferValid"&gt;What does &ldquo;written offer
     valid for any third party&rdquo; mean in GPLv2?  Does that mean
-    everyone in the world can get the source to any GPL'ed program
+    everyone in the world can get the source to any <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program
     no matter what?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#WhatDoesWrittenOfferValid"
  &gt;#WhatDoesWrittenOfferValid&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -915,7 +934,15 @@ version at all&lt;/a&gt;).&lt;/p&gt;&lt;/dd&gt;
  &gt;#TranslateCode&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt; Under copyright law, translation of a work is considered a
 kind of modification.  Therefore, what the GPL says about modified
-versions applies also to translated versions.
+versions applies also to translated versions.  The translation is
+covered by the copyright on the original program.&lt;/p&gt;
+
+&lt;p&gt;If the original program carries a free license, that license gives
+permission to translate it.  How you can use and license the
+translated program is determined by that license.  If the original
+program is licensed under certain versions of the GNU GPL, the
+translated program must be covered by the same versions of the GNU
+GPL.
 &lt;/p&gt;&lt;/dd&gt;
 
 
@@ -944,7 +971,9 @@ required written offer to provide source code that must accompany
 binary-only release.)&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="DoesTheGPLAllowDownloadFee"&gt;Does the GPL allow me to charge a
-    fee for downloading the program from my distribution site?&lt;/dt&gt;
+    fee for downloading the program from my distribution site?
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#DoesTheGPLAllowDownloadFee"
+ &gt;#DoesTheGPLAllowDownloadFee&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 Yes.  You can charge any fee you wish for distributing a copy of the
 program.  If you distribute binaries by download, you must provide
@@ -959,7 +988,7 @@ binary.&lt;/p&gt;&lt;/dd&gt;
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#DoesTheGPLAllowRequireFee"
  &gt;#DoesTheGPLAllowRequireFee&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-No.  In fact, a requirement like that would make the program non-free.
+No.  In fact, a requirement like that would make the program nonfree.
 If people have to pay when they get a copy of a program, or if they
 have to notify anyone in particular, then the program is not free.
 See the &lt;a href="/philosophy/free-sw.html"&gt;
@@ -976,7 +1005,7 @@ someone else&lt;/em&gt;.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="DoesTheGPLRequireAvailabilityToPublic"&gt;If I
-    distribute GPL'd software for a fee, am I required to also make
+    distribute <span class="removed"><del><strong>GPL'd</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> software for a fee, am I required to also make
     it available to the public without a charge?
  &lt;span class="anchor-reference-id"&gt;
  (&lt;a href="#DoesTheGPLRequireAvailabilityToPublic"
@@ -1058,7 +1087,7 @@ to carry an appropriate copyright notice.&lt;/p&gt;&lt;/dd&gt;
 &lt;dd&gt;&lt;p&gt; No, this is not permitted under the terms of the GPL. While we
 recognize that proper citation is an important part of academic
 publications, citation cannot be added as an additional requirement to
-the GPL. Requiring citation in research papers which made use of GPL'd
+the GPL. Requiring citation in research papers which made use of <span class="removed"><del><strong>GPL'd</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span>
 software goes beyond what would be an acceptable additional
 requirement under section 7(b) of GPLv3, and therefore would be
 considered an additional restriction under Section 7 of the GPL. And
@@ -1074,7 +1103,7 @@ some other license.&lt;/p&gt;
  &gt;#WhyMustIInclude&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 Including a copy of the license with the work is vital so that
-everyone who gets a copy of the program can know what <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>their</em></ins></span> rights are.&lt;/p&gt;
+everyone who gets a copy of the program can know what their rights are.&lt;/p&gt;
 
 &lt;p&gt;It might be tempting to include a URL that refers to the license,
 instead of the license itself.  But you cannot be sure that the URL
@@ -1209,29 +1238,29 @@ including the list of additional requirements that are permitted.&lt;/p&gt;&lt;/
 
 
 &lt;dt id="FSWithNFLibs"&gt;Can I write
-    free software that uses non-free libraries?
+    free software that uses nonfree libraries?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#FSWithNFLibs"
  &gt;#FSWithNFLibs&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 If you do this, your program won't be fully usable in a free
-environment. If your program depends on a non-free library to do a
+environment. If your program depends on a nonfree library to do a
 certain job, it cannot do that job in the Free World. If it depends on a
-non-free library to run at all, it cannot be part of a free operating
+nonfree library to run at all, it cannot be part of a free operating
 system such as GNU; it is entirely off limits to the Free World.&lt;/p&gt;
 
 &lt;p&gt;So please consider: can you find a way to get the job done without using
 this library? Can you write a free replacement for that library?&lt;/p&gt;
 
-&lt;p&gt;If the program is already written using the non-free library, perhaps it
+&lt;p&gt;If the program is already written using the nonfree library, perhaps it
 is too late to change the decision. You may as well release the program
 as it stands, rather than not release it. But please mention in the
-README that the need for the non-free library is a drawback, and suggest
+README that the need for the nonfree library is a drawback, and suggest
 the task of changing the program so that it does the same job without
-the non-free library.  Please suggest that anyone who thinks of doing
+the nonfree library.  Please suggest that anyone who thinks of doing
 substantial further work on the program first free it from dependence
-on the non-free library.&lt;/p&gt;
+on the nonfree library.&lt;/p&gt;
 
-&lt;p&gt;Note that there may also be legal issues with combining certain non-free
+&lt;p&gt;Note that there may also be legal issues with combining certain nonfree
 libraries with GPL-covered free software.  Please see &lt;a
 href="#GPLIncompatibleLibs"&gt;the question on GPL software with
 GPL-incompatible libraries&lt;/a&gt; for more information.&lt;/p&gt;&lt;/dd&gt;
@@ -1277,9 +1306,9 @@ of the copyright holders of those programs.&lt;/p&gt;
 &lt;p&gt;When other people modify the program, they do not have to make the same
 exception for their code&mdash;it is their choice whether to do so.&lt;/p&gt;
 
-&lt;p&gt;If the libraries you intend to link with are non-free, please also see
+&lt;p&gt;If the libraries you intend to link with are nonfree, please also see
 &lt;a href="#FSWithNFLibs"&gt;the section on writing Free Software which uses
-non-free libraries&lt;/a&gt;.&lt;/p&gt;
+nonfree libraries&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;If you're using GPLv3, you can accomplish this goal by granting an
 additional permission under section 7.  The following license notice will
@@ -1303,7 +1332,7 @@ or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
 for more details.&lt;/p&gt;
 
 &lt;p&gt;You should have received a copy of the GNU General Public License along
-with this program; if not, see &lt;http://www.gnu.org/licenses&gt;.&lt;/p&gt;
+with this program; if not, see &lt;https://www.gnu.org/licenses&gt;.&lt;/p&gt;
 
 &lt;p&gt;Additional permission under GNU GPL version 3 section 7&lt;/p&gt;
 
@@ -1339,7 +1368,7 @@ or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
 for more details.&lt;/p&gt;
 
 &lt;p&gt;You should have received a copy of the GNU General Public License along
-with this program; if not, see &lt;http://www.gnu.org/licenses&gt;.&lt;/p&gt;
+with this program; if not, see &lt;https://www.gnu.org/licenses&gt;.&lt;/p&gt;
  
 &lt;p&gt;Linking &lt;var&gt;[name of your program]&lt;/var&gt; statically or dynamically with
 other modules is making a combined work based on &lt;var&gt;[name of your
@@ -1429,7 +1458,7 @@ instructions&lt;/a&gt;.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="HeardOtherLicense"&gt;I heard that someone got a copy
-    of a GPL'ed program under another license.  Is this possible?
+    of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program under another license.  Is this possible?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#HeardOtherLicense"
  &gt;#HeardOtherLicense&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
@@ -1445,11 +1474,11 @@ license that applies to your copy.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="ReleaseUnderGPLAndNF"&gt;I would like to release a program I wrote
     under the GNU GPL, but I would
-    like to use the same code in non-free programs.
+    like to use the same code in nonfree programs.
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#ReleaseUnderGPLAndNF"
  &gt;#ReleaseUnderGPLAndNF&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-To release a non-free program is always ethically tainted, but
+To release a nonfree program is always ethically tainted, but
 legally there is no obstacle to your doing this.  If you are the copyright
 holder for the code, you can release it under various different
 non-exclusive licenses at various times.&lt;/p&gt;&lt;/dd&gt;
@@ -1481,7 +1510,7 @@ the GPL, and this right cannot be withdrawn.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="CanIUseGPLToolsForNF"&gt;Can I use GPL-covered editors such as
-    GNU Emacs to develop non-free programs?  Can I use GPL-covered tools
+    GNU Emacs to develop nonfree programs?  Can I use GPL-covered tools
     such as GCC to compile them?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#CanIUseGPLToolsForNF"
  &gt;#CanIUseGPLToolsForNF&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -1497,11 +1526,11 @@ by the same license that covers it in the source code.  Meanwhile, the
 part of the output which is derived from the program's input inherits
 the copyright status of the input.&lt;/p&gt;
 
-&lt;p&gt;As it happens, Bison can also be used to develop non-free programs.
+&lt;p&gt;As it happens, Bison can also be used to develop nonfree programs.
 This is because we decided to explicitly permit the use of the Bison
 standard parser program in Bison output files without restriction.  We
 made the decision because there were other tools comparable to Bison
-which already permitted use for non-free programs.&lt;/p&gt;&lt;/dd&gt;
+which already permitted use for nonfree programs.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="GPLFairUse"&gt;Do I have &ldquo;fair use&rdquo;
@@ -1572,15 +1601,16 @@ GPL-incompatible libraries with GPL software?&lt;/a&gt;&lt;/p&gt;&lt;/dd&gt;
 version: v2, v2.1 or v3): &lt;/p&gt;
 
 &lt;blockquote&gt;
-  &lt;p&gt;(1) If you statically link against an LGPL'd library, you must
+  &lt;p&gt;(1) If you statically link against an <span class="removed"><del><strong>LGPL'd</strong></del></span> <span class="inserted"><ins><em>LGPLed</em></ins></span> library, you must
 also provide your application in an object (not necessarily source)
 format, so that a user has the opportunity to modify the library and
 relink the application.&lt;/p&gt;
 
-&lt;p&gt;(2) If you dynamically link against an LGPL'd library &lt;em&gt;already
+&lt;p&gt;(2) If you dynamically link against an <span class="removed"><del><strong>LGPL'd</strong></del></span> <span class="inserted"><ins><em>LGPLed</em></ins></span> library &lt;em&gt;already
 present on the user's computer&lt;/em&gt;, you need not convey the library's
 source. On the other hand, if you yourself convey the executable
-LGPL'd library along with your application, whether linked with
+<span class="removed"><del><strong>LGPL'd</strong></del></span>
+<span class="inserted"><ins><em>LGPLed</em></ins></span> library along with your application, whether linked with
 statically or dynamically, you must also convey the library's sources,
 in one of the ways for which the LGPL provides.&lt;/p&gt;
 &lt;/blockquote&gt;&lt;/dd&gt;
@@ -1595,8 +1625,8 @@ in one of the ways for which the LGPL provides.&lt;/p&gt;
 &lt;dd&gt;&lt;p&gt;
 In general this is legally impossible; copyright law does not give you
 any say in the use of the output people make from their data using
-your program.  If the user uses your program to enter or convert <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>her</em></ins></span>
-own data, the copyright on the output belongs to <span class="removed"><del><strong>him,</strong></del></span> <span class="inserted"><ins><em>her,</em></ins></span> not you.  More
+your program.  If the user uses your program to enter or convert her
+own data, the copyright on the output belongs to her, not you.  More
 generally, when a program translates its input into some other form,
 the copyright status of the output inherits that of the input it was
 generated from.&lt;/p&gt;
@@ -1652,7 +1682,7 @@ under the GPL.  So your module has to be available for use under the
 GPL.&lt;/p&gt;
 
 &lt;p&gt;But you can give additional permission for the use of your code.  You
-can, if you wish, release your program under a license which is more lax
+can, if you wish, release your module under a license which is more lax
 than the GPL but compatible with the GPL.  The
 &lt;a href="/licenses/license-list.html"&gt;license list page&lt;/a&gt; gives a partial
 list of GPL-compatible licenses. &lt;/p&gt;&lt;/dd&gt;
@@ -1664,8 +1694,13 @@ list of GPL-compatible licenses. &lt;/p&gt;&lt;/dd&gt;
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#IfLibraryIsGPL"
  &gt;#IfLibraryIsGPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-Yes, because the software as it is actually run includes the
-library.&lt;/p&gt;&lt;/dd&gt;
+Yes, because the program actually links to the library. As such, 
+the terms of the GPL apply to the entire combination. The software modules
+that link with the library may be under various GPL compatible licenses, but the 
+work as a whole must be licensed under the GPL. See also:
+&lt;a href="#WhatDoesCompatMean"&gt;What does it mean to say a license is
+&ldquo;compatible with the GPL&rdquo;?&lt;/a&gt;
+&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="IfInterpreterIsGPL"&gt;If a programming language interpreter
@@ -1701,7 +1736,7 @@ comes with many Perl modules, and a Java implementation comes with
 many Java classes.  These libraries and the programs that call them
 are always dynamically linked together.&lt;/p&gt;
 
-&lt;p&gt;A consequence is that if you choose to use GPL'd Perl modules or Java
+&lt;p&gt;A consequence is that if you choose to use <span class="removed"><del><strong>GPL'd</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> Perl modules or Java
 classes in your program, you must release the program in a
 GPL-compatible way, regardless of the license used in the Perl or Java
 interpreter that the combined Perl or Java program will run on.
@@ -1756,85 +1791,90 @@ provides just such a further restriction, and thus is GPL-incompatible.&lt;/p&gt
 eliminates the problem.&lt;/p&gt;&lt;/dd&gt;
 
 
+&lt;dt id="GPLPlugins"&gt;When is a program and its plug-ins considered a single combined program?
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#GPLPlugins"
+ &gt;#GPLPlugins&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;&lt;p&gt;
+    It depends on how the main program invokes its plug-ins. If the
+main program uses fork and exec to invoke plug-ins, and they establish
+intimate communication by sharing complex data structures, or shipping
+complex data structures back and forth, that can make them one single
+combined program. A main program that uses simple fork and exec to
+invoke plug-ins and does not establish intimate communication between
+them results in the plug-ins being a separate program.&lt;/p&gt;
+       
+&lt;p&gt; If the main program dynamically links plug-ins, and they make
+function calls to each other and share data structures, we believe
+they form a single combined program, which must be treated as an
+extension of both the main program and the plug-ins. If the main
+program dynamically links plug-ins, but the communication between them
+is limited to invoking the &lsquo;main&rsquo; function of the plug-in
+with some options and waiting for it to return, that is a borderline
+case.&lt;/p&gt;
+
+&lt;p&gt;Using shared memory to communicate with complex data structures is
+pretty much equivalent to dynamic linking.&lt;/p&gt;&lt;/dd&gt;
+
+
 &lt;dt id="GPLAndPlugins"&gt;If I write a plug-in to use with a GPL-covered
   program, what requirements does that impose on the licenses I can
   use for distributing my plug-in?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#GPLAndPlugins"
  &gt;#GPLAndPlugins&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-It depends on how the program invokes its plug-ins.  If the program
-uses fork and exec to invoke plug-ins, then the plug-ins are separate
-programs, so the license for the main program makes no requirements
-for them.&lt;/p&gt;
+Please see this question &lt;a href="#GPLPlugins"&gt;for determining when
+plug-ins and a main program are considered a single combined program
+and when they are considered separate works&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;If the program dynamically links plug-ins, and they make function
-calls to each other and share data structures, we believe they form a
-single program, which must be treated as an extension of both the main
-program and the plug-ins.  This means you must license the plug-in
-under the GPL or a GPL-compatible free software license and distribute
-it with source code in a GPL-compliant way.&lt;/p&gt;
-
-&lt;p&gt;If the program dynamically links plug-ins, but the communication
-between them is limited to invoking the &lsquo;main&rsquo; function of
-the plug-in with some options and waiting for it to return, that is a
-borderline case.&lt;/p&gt;&lt;/dd&gt;
+&lt;p&gt; If the main program and the plugins are a single combined program then this means
+you must license the plug-in under the GPL or a GPL-compatible free
+software license and distribute it with source code in a GPL-compliant
+way. A main program that is separate from its plug-ins makes no
+requirements for the plug-ins. &lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="GPLPluginsInNF"&gt;Can I apply the
-    GPL when writing a plug-in for a non-free program?
+    GPL when writing a plug-in for a nonfree program?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#GPLPluginsInNF"
  &gt;#GPLPluginsInNF&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-If the program uses fork and exec to invoke plug-ins, then the
-plug-ins are separate programs, so the license for the main program
-makes no requirements for them.  So you can use the GPL for a plug-in,
-and there are no special requirements.&lt;/p&gt;
-
-&lt;p&gt;If the program dynamically links plug-ins, and they make function
-calls to each other and share data structures, we believe they form a
-single program, which must be treated as an extension of both the main
-program and the plug-ins.  This means that combination of the
-GPL-covered plug-in with the non-free main program would violate the
-GPL.  However, you can resolve that legal problem by adding an
-exception to your plug-in's license, giving permission to link it with
-the non-free main program.&lt;/p&gt;
+ Please see this question &lt;a href="#GPLPlugins"&gt;for determining when
+plug-ins and a main program are considered a single combined program
+and when they are considered separate programs&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; If they form a
+single combined program this means that combination of the GPL-covered
+plug-in with the nonfree main program would violate the GPL. However,
+you can resolve that legal problem by adding an exception to your
+plug-in's license, giving permission to link it with the nonfree main
+program.&lt;/p&gt;
 
 &lt;p&gt;See also the question &lt;a href="#FSWithNFLibs"&gt;I am
-writing free software that uses a non-free library.&lt;/a&gt;&lt;/p&gt;&lt;/dd&gt;
+writing free software that uses a nonfree library.&lt;/a&gt;&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt id="NFUseGPLPlugins"&gt;Can I release a non-free program
+&lt;dt id="NFUseGPLPlugins"&gt;Can I release a nonfree program
     that's designed to load a GPL-covered plug-in?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#NFUseGPLPlugins"
  &gt;#NFUseGPLPlugins&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
 &lt;dd&gt;&lt;p&gt;
-It depends on how the program invokes its plug-ins.  For instance, if
-the program uses &lt;em&gt;only&lt;/em&gt; simple fork and exec to invoke and
-communicate with plug-ins, then the plug-ins are separate programs, so
-the license of the plug-in makes no requirements about the main
-program.&lt;/p&gt;
-
-&lt;p&gt;If the program dynamically links plug-ins, and they make function
-calls to each other and share data structures, we believe they form a
-single program, which must be treated as an extension of both the main
-program and the plug-ins.  In order to use the GPL-covered plug-ins,
-the main program must be released under the GPL or a GPL-compatible
-free software license, and that the terms of the GPL must be followed
-when the main program is distributed for use with these plug-ins.&lt;/p&gt;
-
-&lt;p&gt;If the program dynamically links plug-ins, but the communication
-between them is limited to invoking the &lsquo;main&rsquo; function of
-the plug-in with some options and waiting for it to return, that is a
-borderline case.&lt;/p&gt;
-
-&lt;p&gt;Using shared memory to communicate with complex data structures
-is pretty much equivalent to dynamic linking.&lt;/p&gt;
+ Please see this question &lt;a href="#GPLPlugins"&gt;for determining when
+plug-ins and a main program are considered a single combined program
+and when they are considered separate programs&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;
+If they form a single combined program then the
+main program must be released under the GPL or a GPL-compatible free
+software license, and the terms of the GPL must be followed when
+the main program is distributed for use with these plug-ins.&lt;/p&gt;
+    
+&lt;p&gt;However, if they are separate works then the license of the plug-in
+makes no requirements about the main program.&lt;/p&gt;
 
 &lt;p&gt;See also the question &lt;a href="#FSWithNFLibs"&gt;I am
-writing free software that uses a non-free library.&lt;/a&gt;&lt;/p&gt;&lt;/dd&gt;
+writing free software that uses a nonfree library.&lt;/a&gt;&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt id="LinkingWithGPL"&gt;You have a GPL'ed program that I'd like
+&lt;dt id="LinkingWithGPL"&gt;You have a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program that I'd like
     to link with my code to build a proprietary program.  Does the fact
     that I link with your program mean I have to GPL my program?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#LinkingWithGPL"
@@ -1955,7 +1995,7 @@ uses that component.  Two examples would be:&lt;/p&gt;
 An &ldquo;aggregate&rdquo; consists of a number of separate programs,
 distributed together on the same CD-ROM or other media.  The GPL permits
 you to create and distribute an aggregate, even when the licenses of the
-other software are non-free or GPL-incompatible.  The only condition is
+other software are nonfree or GPL-incompatible.  The only condition is
 that you cannot release the aggregate under a license that prohibits users
 from exercising rights that each program's individual license would
 grant them.&lt;/p&gt;
@@ -1980,10 +2020,18 @@ intimate enough, exchanging complex internal data structures, that too
 could be a basis to consider the two parts as combined into a larger
 program.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;dt id="AggregateContainers"&gt;When it comes to determining
+    whether two pieces of software form a single work, does the fact
+    that the code is in one or more containers have any effect?
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#AggregateContainers"
+ &gt;#AggregateContainers&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;&lt;p&gt;No, the analysis of whether they are a &lt;a
+href="#MereAggregation"&gt;single work or an
+aggregate&lt;/a&gt; is unchanged by the involvement of containers.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="AssignCopyright"&gt;Why does
     the FSF require that contributors to FSF-copyrighted programs assign
-    copyright to the FSF?  If I hold copyright on a GPL'ed program, should
+    copyright to the FSF?  If I hold copyright on a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, should
     I do this, too?  If so, how?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#AssignCopyright"
  &gt;#AssignCopyright&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -1991,8 +2039,8 @@ program.&lt;/p&gt;&lt;/dd&gt;
 href="/licenses/why-assign.html"&gt;best position to enforce the GPL&lt;/a&gt;
 in court against violators, we should keep the copyright status of the
 program as simple as possible.  We do this by asking each contributor
-to either assign the copyright on <span class="removed"><del><strong>his contribution</strong></del></span> <span class="inserted"><ins><em>contributions</em></ins></span> to the FSF, or
-disclaim copyright on <span class="removed"><del><strong>it and thus put it in the public domain.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>contributions.&lt;/p&gt;</em></ins></span>
+to either assign the copyright on contributions to the FSF, or
+disclaim copyright on contributions.&lt;/p&gt;
 
 &lt;p&gt;We also ask individual contributors to get copyright disclaimers from
 their employers (if any) so that we can be sure those employers won't
@@ -2107,8 +2155,8 @@ permission before releasing that code under another license.&lt;/p&gt;&lt;/dd&gt
 You cannot incorporate GPL-covered software in a proprietary system.
 The goal of the GPL is to grant everyone the freedom to copy,
 redistribute, understand, and modify a program.  If you could
-incorporate GPL-covered software into a non-free system, it would have
-the effect of making the GPL-covered software non-free too.&lt;/p&gt;
+incorporate GPL-covered software into a nonfree system, it would have
+the effect of making the GPL-covered software nonfree too.&lt;/p&gt;
 
 &lt;p&gt;A system incorporating a GPL-covered program is an extended version of
 that program.  The GPL says that any extended version of the program
@@ -2119,7 +2167,7 @@ improvements that they make.&lt;/p&gt;
 
 &lt;p&gt;However, in many cases you can distribute the GPL-covered software
 alongside your proprietary system.  To do this validly, you must make
-sure that the free and non-free programs communicate at arms length,
+sure that the free and nonfree programs communicate at arms length,
 that they are not combined in a way that would make them
 effectively a single program.&lt;/p&gt;
 
@@ -2379,25 +2427,37 @@ in binaries; or the program might have been built against a different
 
 
 &lt;dt id="UnreleasedMods"&gt;A company
-    is running a modified version of a GPL'ed program on a web site.
+    is running a modified version of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program on a web site.
     Does the GPL say they must release their modified sources?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#UnreleasedMods"
  &gt;#UnreleasedMods&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 The GPL permits anyone to make a modified version and use it without
-ever distributing it to others.  What this company is doing is a
-special case of that.  Therefore, the company does not have to release
-the modified sources.&lt;/p&gt;
+ever distributing it to others. What this company is doing is a special
+case of that. Therefore, the company does not have to release the
+modified sources. The situation is different when the modified program
+is licensed under the terms of the &lt;a
+href="#UnreleasedModsAGPL"&gt;GNU Affero GPL&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;It is essential for people to have the freedom to make modifications and
-use them privately, without ever publishing those modifications.  However,
-putting the program on a server machine for the public to talk to is hardly
-&ldquo;private&rdquo; use, so it would be legitimate to require release of
-the source code in that special case.  Developers who wish to address this
-might want to use the
-&lt;a href="/licenses/agpl.html"&gt;GNU&nbsp;Affero&nbsp;GPL&lt;/a&gt; for programs
-designed for network server use.&lt;/p&gt;&lt;/dd&gt;
+&lt;p&gt;Compare this to a situation where the web site contains or links to
+separate <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> programs that are distributed to the user when they
+visit the web site (often written in &lt;a
+href="/philosophy/javascript-trap.html"&gt;JavaScript&lt;/a&gt;, but other
+languages are used as well). In this situation the source code for the
+programs being distributed must be released to the user under the
+terms of the GPL.&lt;/p&gt;&lt;/dd&gt;
 
+&lt;dt id="UnreleasedModsAGPL"&gt;A company is running a modified
+    version of a program licensed under the GNU Affero GPL (AGPL) on a
+    web site. Does the AGPL say they must release their modified
+    sources?
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#UnreleasedModsAGPL"
+ &gt;#UnreleasedModsAGPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dd&gt;&lt;p&gt;The &lt;a href="/licenses/agpl.html"&gt;GNU Affero GPL&lt;/a&gt;
+requires that modified versions of the software offer all users
+interacting with it over a computer network an opportunity to receive
+the source. What the company is doing falls under that meaning, so the
+company must release the modified source code.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="InternalDistribution"&gt;Is making and using multiple copies
     within one organization or company &ldquo;distribution&rdquo;?
@@ -2417,15 +2477,14 @@ to contractors for use off-site is distribution.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="StolenCopy"&gt;If someone steals
     a CD containing a version of a GPL-covered program, does the GPL
-    give <span class="removed"><del><strong>him</strong></del></span> <span class="inserted"><ins><em>the theif</em></ins></span> the right to redistribute that version?
+    give the thief the right to redistribute that version?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#StolenCopy"
  &gt;#StolenCopy&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 If the version has been released elsewhere, then the thief
 probably does have the right to make copies and redistribute them
-under the GPL, but if <span class="removed"><del><strong>he</strong></del></span> <span class="inserted"><ins><em>the theif</em></ins></span> is imprisoned for stealing the <span class="removed"><del><strong>CD he</strong></del></span> <span class="inserted"><ins><em>CD,
-they</em></ins></span> may have to wait until
-<span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>their</em></ins></span> release before doing so.&lt;/p&gt;
+under the GPL, but if the thief is imprisoned for stealing the CD,
+they may have to wait until their release before doing so.&lt;/p&gt;
 
 &lt;p&gt;If the version in question is unpublished and considered by a company
 to be its trade secret, then publishing it may be a violation of trade
@@ -2672,7 +2731,7 @@ not wish to do so, delete this exception statement from your version.
 
 
 &lt;dt id="NonFreeTools"&gt;Can I release
-    a program under the GPL which I developed using non-free tools?
+    a program under the GPL which I developed using nonfree tools?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#NonFreeTools"
  &gt;#NonFreeTools&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
@@ -2680,7 +2739,7 @@ Which programs you used to edit the source code, or to compile it, or
 study it, or record it, usually makes no difference for issues
 concerning the licensing of that source code.&lt;/p&gt;
 
-&lt;p&gt;However, if you link non-free libraries with the source code, that
+&lt;p&gt;However, if you link nonfree libraries with the source code, that
 would be an issue you need to deal with.  It does not preclude
 releasing the source code under the GPL, but if the libraries don't
 fit under the &ldquo;system library&rdquo; exception, you should affix
@@ -2813,29 +2872,29 @@ violations.&lt;/a&gt;
 
 
 &lt;dt id="OOPLang"&gt;In an object-oriented language such as Java,
-    if I use a class that is GPL'ed without modifying, and subclass it,
+    if I use a class that is <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> without modifying, and subclass it,
     in what way does the GPL affect the larger program?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#OOPLang"
  &gt;#OOPLang&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 Subclassing is creating a derivative work.  Therefore, the terms of
-the GPL affect the whole program where you create a subclass of a GPL'ed
+the GPL affect the whole program where you create a subclass of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span>
 class.
 &lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt id="PortProgramToGL"&gt;If I port my program to GNU/Linux,
+&lt;dt id="PortProgramToGPL"&gt;If I port my program to GNU/Linux,
     does that mean I have to release it as free software under the GPL
     or some other Free Software license?
- &lt;span class="anchor-reference-id"&gt;(&lt;a href="#PortProgramToGL"
- &gt;#PortProgramToGL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#PortProgramToGPL"
+ &gt;#PortProgramToGPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 In general, the answer is no&mdash;this is not a legal requirement.  In
 specific, the answer depends on which libraries you want to use and what
 their licenses are.  Most system libraries either use the &lt;a
 href="/licenses/lgpl.html"&gt;GNU Lesser GPL&lt;/a&gt;, or use the GNU GPL plus an
 exception permitting linking the library with anything.  These libraries
-can be used in non-free programs; but in the case of the Lesser GPL, it
+can be used in nonfree programs; but in the case of the Lesser GPL, it
 does have some requirements you must follow.&lt;/p&gt;
 
 &lt;p&gt;Some libraries are released under the GNU GPL alone; you must use a
@@ -2856,7 +2915,7 @@ need to make your software free.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="CompanyGPLCostsMoney"&gt;I just found out that a company has a
-    copy of a GPL'ed program, and it costs money to get it.  Aren't they
+    copy of a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, and it costs money to get it.  Aren't they
     violating the GPL by not making it available on the Internet?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#CompanyGPLCostsMoney"
  &gt;#CompanyGPLCostsMoney&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -2946,7 +3005,7 @@ result, the terms of the GPL do not apply to the installation
 software.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt id="ExportWarranties"&gt;Some distributors of GPL'd software
+&lt;dt id="ExportWarranties"&gt;Some distributors of <span class="removed"><del><strong>GPL'd</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> software
     require me in their umbrella EULAs or as part of their downloading
     process to &ldquo;represent and warrant&rdquo; that I am located in
     the US or that I intend to distribute the software in compliance with
@@ -3075,7 +3134,7 @@ It does not; you can use code released under GPLv3 to develop any
 kind of DRM technology you like.  However, if you do this, section 3
 says that the system will not count as an effective technological
 &ldquo;protection&rdquo; measure, which means that if someone breaks the
-DRM, <span class="removed"><del><strong>he</strong></del></span> <span class="inserted"><ins><em>she</em></ins></span> will be free to distribute <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>her</em></ins></span> software too, unhindered by the DMCA
+DRM, she will be free to distribute her software too, unhindered by the DMCA
 and similar laws.&lt;/p&gt;
 
 &lt;p&gt;As usual, the GNU GPL does not restrict what people do in software,
@@ -3111,9 +3170,9 @@ you conveyed GPLed software inside a User Product, and its hardware
 checked the software for a valid cryptographic signature before it
 would function. In that specific case, you would be required to
 provide anyone who owned the device, on demand, with the key to sign
-and install modified software on <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>the</em></ins></span> device so that it will run.  If
+and install modified software on the device so that it will run.  If
 each instance of the device uses a different key, then you need only
-give each purchaser <span class="removed"><del><strong>the</strong></del></span> <span class="inserted"><ins><em>a</em></ins></span> key for <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>that</em></ins></span> instance.&lt;/p&gt;&lt;/dd&gt;
+give each purchaser a key for that instance.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="v3VotingMachine"&gt;Does GPLv3 require that voters be able to
@@ -3209,14 +3268,36 @@ library.&lt;/p&gt;&lt;/dd&gt;
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#v2v3Compatibility"
  &gt;#v2v3Compatibility&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-No.  Some of the requirements in GPLv3, such as the requirement to
-provide Installation Information, do not exist in GPLv2.  As a result,
-the licenses are not compatible: if you tried to combine code released
-under both these licenses, you would violate section 6 of GPLv2.&lt;/p&gt;
+No.  Many requirements have changed from GPLv2 to GPLv3, which
+means that the precise requirement of GPLv2 is not present in GPLv3,
+and vice versa.  For instance, the Termination conditions of GPLv3 are
+considerably more permissive than those of GPLv2, and thus different
+from the Termination conditions of GPLv2.&lt;/p&gt;
+
+&lt;p&gt;
+Due to these differences, the two licenses are not compatible: if you
+tried to combine code released under GPLv2 with code under GPLv3, you
+would violate section 6 of GPLv2.&lt;/p&gt;
 
 &lt;p&gt;However, if code is released under GPL &ldquo;version 2 or
 later,&rdquo; that is compatible with GPLv3 because GPLv3 is one of the
 options it permits.&lt;/p&gt;&lt;/dd&gt;
+
+
+&lt;dt id="InstInfo"&gt;Does GPLv2 have a requirement about delivering installation
+information?
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#InstInfo"
+ &gt;#InstInfo&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
+&lt;dd&gt;&lt;p&gt;
+GPLv3 explicitly requires redistribution to include the full necessary
+&ldquo;Installation Information.&rdquo;  GPLv2 doesn't use that term,
+but it does require redistribution to include &lt;q&gt;scripts used to
+control compilation and installation of the executable&lt;/q&gt; with the
+complete and corresponding source code.  This covers part, but not
+all, of what GPLv3 calls &ldquo;Installation Information.&rdquo;
+Thus, GPLv3's requirement about installation information is
+stronger.&lt;/p&gt;&lt;/dd&gt;
 
 
 &lt;dt id="Cure"&gt;What does it mean to &ldquo;cure&rdquo; a violation of GPLv3?
@@ -3251,7 +3332,7 @@ reads the notices aloud.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="v3CoworkerConveying"&gt;If I give a copy of a GPLv3-covered
     program to a coworker at my company, have I &ldquo;conveyed&rdquo; the
-    copy to <span class="removed"><del><strong>him?</strong></del></span> <span class="inserted"><ins><em>that coworker?</em></ins></span>
+    copy to that coworker?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#v3CoworkerConveying"
  &gt;#v3CoworkerConveying&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
@@ -3314,7 +3395,13 @@ definitions directly in the license.&lt;/p&gt;&lt;/dd&gt;
 No, because those two goals contradict each other.  The GNU GPL is
 designed specifically to prevent the addition of further restrictions.
 GPLv3 allows a very limited set of them, in section 7, but any other
-added restriction can be removed by the user.&lt;/p&gt;&lt;/dd&gt;
+added restriction can be removed by the user.&lt;/p&gt;
+
+&lt;p&gt;More generally, a license that limits who can use a program, or for
+what,
+is &lt;a href="/philosophy/programs-must-not-limit-freedom-to-run.html"&gt;not
+a free software license&lt;/a&gt;.&lt;/p&gt;
+&lt;/dd&gt;
 
 
 &lt;dt id="ConveyVsDistribute"&gt;Is &ldquo;convey&rdquo; in GPLv3 the same
@@ -3563,30 +3650,14 @@ Nothing.  The GPL does not place any conditions on this activity.&lt;/p&gt;&lt;/
     the servers it interacts with?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#AGPLv3ServerAsUser"
  &gt;#AGPLv3ServerAsUser&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
-<span class="removed"><del><strong>&lt;dd&gt;&lt;p&gt;
-This should not be required in any typical server-client
-relationship.  AGPLv3</strong></del></span>
-<span class="inserted"><ins><em>&lt;dd&gt;
-    &lt;p&gt;AGPLv3</em></ins></span> requires a program to offer source code to &ldquo;all
-users interacting with it remotely through a computer network.&rdquo; <span class="removed"><del><strong>In most server-client architectures, it simply
-wouldn't be reasonable to argue that</strong></del></span>
-<span class="inserted"><ins><em>It doesn't matter if you call</em></ins></span> the <span class="removed"><del><strong>server operator is</strong></del></span> <span class="inserted"><ins><em>program</em></ins></span> a
-<span class="removed"><del><strong>&ldquo;user&rdquo; interacting with</strong></del></span> <span class="inserted"><ins><em>&ldquo;client&rdquo;
-or a &ldquo;server,&rdquo;</em></ins></span> the <span class="removed"><del><strong>client in any meaningful
-sense.&lt;/p&gt;
-
-&lt;p&gt;Consider HTTP as an example.  All HTTP clients expect servers to
-provide certain functionality: they should send specified responses</strong></del></span>
-<span class="inserted"><ins><em>question you need</em></ins></span> to
-<span class="removed"><del><strong>well-formed requests.  The reverse</strong></del></span> <span class="inserted"><ins><em>ask</em></ins></span> is <span class="inserted"><ins><em>whether or</em></ins></span> not <span class="removed"><del><strong>true: servers cannot assume
-that the client will do anything in particular with the data they
-send.  The client may be a web browser, an RSS reader,</strong></del></span> <span class="inserted"><ins><em>there is</em></ins></span> a <span class="removed"><del><strong>spider,</strong></del></span> <span class="inserted"><ins><em>reasonable
-expectation that</em></ins></span> a
-<span class="removed"><del><strong>network monitoring tool, or some special-purpose program.  The server
-can make absolutely no assumptions about what the client</strong></del></span> <span class="inserted"><ins><em>person</em></ins></span> will
-<span class="removed"><del><strong>do&mdash;so there's no meaningful way for the server operator to</strong></del></span> be
-<span class="removed"><del><strong>considered</strong></del></span> <span class="inserted"><ins><em>interacting with the program
-remotely over</em></ins></span> a <span class="removed"><del><strong>user of that software.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>network. &lt;/p&gt;&lt;/dd&gt;</em></ins></span>
+&lt;dd&gt;
+    &lt;p&gt;AGPLv3 requires a program to offer source code to &ldquo;all
+users interacting with it remotely through a computer network.&rdquo;
+It doesn't matter if you call the program a &ldquo;client&rdquo;
+or a &ldquo;server,&rdquo; the
+question you need to ask is whether or not there is a reasonable
+expectation that a person will be interacting with the program
+remotely over a network. &lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="AGPLProxy"&gt;For software that runs a proxy server licensed
     under the AGPL, how can I provide an offer of source to users
@@ -3689,7 +3760,7 @@ compatibility is true for AGPLv3 as well.&lt;/p&gt;
 only&lt;/th&gt;
 &lt;td class="mok"&gt;OK: Convey copied code under GPLv2&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
 &lt;td class="mok"&gt;OK: Convey copied code under GPLv2 or later&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
-&lt;td class="mok"&gt;OK: Convey copied code under GPLv3&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
+&lt;td class="mok"&gt;OK: Convey copied code under <span class="removed"><del><strong>GPLv3&nbsp;&lt;a</strong></del></span> <span class="inserted"><ins><em>GPLv3 or later&nbsp;&lt;a</em></ins></span> href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
 &lt;td class="ok"&gt;OK&lt;/td&gt;
 &lt;td class="ok"&gt;OK&nbsp;&lt;a href="#compat-matrix-footnote-6"&gt;[6]&lt;/a&gt;&lt;/td&gt;
 &lt;td class="mok"&gt;OK: Convey copied code under GPLv3&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;a href="#compat-matrix-footnote-8"&gt;[8]&lt;/a&gt;&lt;/td&gt;
@@ -3700,7 +3771,7 @@ only&lt;/th&gt;
 or later&lt;/th&gt;
 &lt;td class="mok"&gt;OK: Convey copied code under GPLv2&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;a href="#compat-matrix-footnote-1"&gt;[1]&lt;/a&gt;&lt;/td&gt;
 &lt;td class="mok"&gt;OK: Convey copied code under GPLv2 or later&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
-&lt;td class="mok"&gt;OK: Convey code under GPLv3&nbsp;&lt;a href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
+&lt;td class="mok"&gt;OK: Convey code under <span class="removed"><del><strong>GPLv3&nbsp;&lt;a</strong></del></span> <span class="inserted"><ins><em>GPLv3 or later&nbsp;&lt;a</em></ins></span> href="#compat-matrix-footnote-7"&gt;[7]&lt;/a&gt;&lt;/td&gt;
 &lt;td class="ok"&gt;OK&nbsp;&lt;a href="#compat-matrix-footnote-5"&gt;[5]&lt;/a&gt;&lt;/td&gt;
 &lt;td class="ok"&gt;OK&lt;/td&gt;
 &lt;td class="ok"&gt;OK&lt;/td&gt;
@@ -3878,7 +3949,7 @@ of this article.&lt;/p&gt;
      Information document, www.gnu.org/prep/maintain. --&gt;
 
 
-&lt;p&gt;Copyright &copy; 2014, 2015, 2016 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -3888,11 +3959,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2016/07/25 15:28:11 $
+$Date: 2019/04/12 15:31:23 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

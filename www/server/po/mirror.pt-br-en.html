@@ -1,0 +1,288 @@
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.86 -->
+<title>Using and Running Mirrors
+- GNU Project - Free Software Foundation</title>
+<!--#include virtual="/server/po/mirror.translist" -->
+<!--#include virtual="/server/banner.html" -->
+
+<h2>Using and running mirrors</h2>
+
+<h3>Downloading from mirrors</h3>
+
+<p>First, for users/downloaders: the address <a
+href="http://ftpmirror.gnu.org/">http://ftpmirror.gnu.org/</a>
+multiplexes between the mirrors, trying to choose one that is nearby and
+up to date.  E.g., <a
+href="http://ftpmirror.gnu.org/emacs/">http://ftpmirror.gnu.org/emacs/</a>
+goes to a mirror's directory of <a href="/software/emacs/">GNU
+Emacs</a>.  We recommend using this generic ftpmirror.gnu.org address
+wherever possible in links, documentation, etc., to reduce load on the
+main GNU server.</p>
+
+
+<h3>Mirroring the GNU FTP server</h3>
+
+<p>Mirroring the GNU FTP server requires approximately 63GB disk space
+(as of February&nbsp;2017).  You can rsync directly from ftp.gnu.org:</p>
+
+<pre class="emph-box">
+rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
+</pre>
+
+<p>However, please consider mirroring from another site, again to reduce
+load on the GNU server.  These sites provide access to all the material
+on ftp.gnu.org.  They update from us nightly (at least), and you may
+access them via rsync with the same options as above:</p>
+
+<dl class="compact">
+<dt>Africa</dt>
+<dd><tt>rsync://mirror.ufs.ac.za/gnu</tt> (South Africa)</dd>
+
+<dt>North America</dt>
+<dd><tt>rsync://gnu.mirror.iweb.com/gnu</tt> (Canada)</dd>
+<dd><tt>rsync://mirror.sergal.org/gnu</tt> (Canada)</dd>
+<dd><tt>rsync://mirror.its.dal.ca/gnu</tt> (Canada)</dd>
+<dd><tt>rsync://mirror.csclub.uwaterloo.ca/gnu/</tt> (Canada)</dd>
+<dd><tt>rsync://gnu.freemirror.org/gnu</tt> (Canada)</dd>
+<dd><tt>rsync://mirror.keystealth.org/gnu/</tt> (California, USA)</dd>
+<dd><tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)</dd>
+<dd><tt>rsync://mirrors.syringanetworks.net/gnu/</tt> (Idaho, USA)</dd>
+<dd><tt>rsync://mirror.team-cymru.com/gnu/</tt> (Illinois, USA)</dd>
+<dd><tt>rsync://mirror.leifrogers.com/gnu/gnu/</tt> (Indiana, USA)</dd>
+<dd><tt>rsync://mirrors.tripadvisor.com/gnu/</tt> (Massachusetts, USA)</dd>
+<dd><tt>rsync://mirror.clarkson.edu/gnu/</tt> (New York, USA)</dd>
+
+<dt>South America</dt>
+<dd><tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)</dd>
+<dd><tt>rsync://mirror.cedia.org.ec/gnu</tt> (Ecuador)</dd>
+<dd><tt>rsync://espejito.fder.edu.uy/gnu</tt> (Uruguay)</dd>
+
+<dt>Asia</dt>
+<dd><tt>rsync://mirrors.ustc.edu.cn/gnu/</tt> (China)</dd>
+<dd><tt>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</tt> (China)</dd>
+<dd><tt>rsync://mirror-hk.koddos.net/gnu/</tt> (Hong Kong)</dd>
+<dd><tt>rsync://ftp.jaist.ac.jp/pub/GNU/</tt> (Japan)</dd>
+<dd><tt>rsync://mirror.jre655.com/GNU</tt> (Japan)</dd>
+<dd><tt>rsync://ftp.kaist.ac.kr/gnu/</tt> (Korea)</dd>
+<dd><tt>rsync://mirror.ossplanet.net/gnu</tt> (Taiwan)</dd>
+<dd><tt>rsync://ftp.yzu.edu.tw/pub/gnu/</tt> (Taiwan)</dd>
+
+<dt>Europe</dt>
+<dd><tt>rsync://mirror.kumi.systems/gnu/</tt> (Austria)</dd>
+<dd><tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finland)</dd>
+<dd><tt>rsync://rsync.cyberbits.eu/gnu/</tt> (France)</dd>
+<dd><tt>rsync://rsync://ftp.fau.de/gnu</tt> (Germany)</dd>
+<dd><tt>rsync://mirror.netcologne.de/gnu</tt> (Germany)</dd>
+<dd><tt>rsync://quantum-mirror.hu/gnu/</tt> (Hungary)</dd>
+<dd><tt>rsync://mirrors.mivocloud.com/gnu/</tt> (Moldova)</dd>
+<dd><tt>rsync://ftp.snt.utwente.nl/gnu/</tt> (Netherlands)</dd>
+<dd><tt>rsync://mirror.koddos.net/gnu</tt> (Netherlands)</dd>
+<dd><tt>rsync://gnuftp.uib.no/gnuftp/</tt> (Norway)</dd>
+<dd><tt>rsync://mirrors.up.pt/pub/gnu/</tt> (Portugal)</dd>
+<dd><tt>rsync://mirrors.nav.ro/gnu</tt> (Romania)</dd>
+<dd><tt>rsync://mirror.sbb.rs/gnu/</tt> (Serbia)</dd>
+<dd><tt>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</tt> (Sweden)</dd>
+<dd><tt>rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/</tt> (UK)</dd>
+<dd><tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraine)</dd>
+</dl>
+
+<h3 id="mirror-guidelines">Making your mirror public</h3>
+
+<p>You can keep your mirror private, but we will be very grateful if you
+support free software by making it public. However, your mirror needs to
+meet the following guidelines to be accepted on our <a
+href="/prep/ftp.html">public mirror list</a>:</p>
+
+<ul>
+<li>Text (if any) should be as short as possible, and strictly
+    explanatory.</li>
+<li>Images, including logos, should be avoided by courtesy to people who
+    use devices with small screens, except if the images are on the site
+    being mirrored.</li> 
+<li>The header and footer shouldn't have links, except possibly for
+    bug-reporting. Extra links are annoying for users, and in some cases
+    are considered spam.</li>
+</ul>
+
+<p>To add your mirror to the public mirror list, we require (and
+recommend) a daily update frequency.  <em>After</em> establishing your
+mirror, please contact <a
+href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a> so we
+can review it.  Please provide the following:</p>
+
+<ul>
+<li>URL of the mirror (https/http/ftp/rsync as appropriate),</li>
+<li>country where the mirror is located,</li>
+<li>update frequency (once daily is recommended),</li>
+<li>preferred contact information for any mirror-related issues
+    (we will keep all contact information confidential), and</li>
+<li>whether your site can also be a source for other mirrors.</li>
+</ul>
+
+<h3>Web setup for mirrors</h3>
+
+<p>It is very useful to make your mirror available to users via HTTP
+or HTTPS, so please support this if you can. We highly encourage new
+mirrors to support HTTPS as the most secure option.</p>
+
+<p>Set up your web server
+configuration to avoid sending the Content-Encoding header because it
+causes problems with some gateways.</p>
+
+<p>With Apache, we highly recommend the following setting, so that users can
+see full filenames in generated listings instead of having them be
+truncated:</p>
+
+<pre class="emph-box">
+IndexOptions NameWidth=*
+</pre>
+
+<p>If you set up an HTTPS mirror, please make sure its SSL certificate
+carries a valid signature from a certification authority; it's difficult
+for us to track mirrors with self-signed certificates. If you don't
+already have a valid signature, Let's Encrypt is a good place to get it.</p>
+
+<h3>Mirroring the GNU Alpha release server</h3>
+
+<p>ftp.gnu.org and other sites also offer alpha.gnu.org (around 10GB) for
+your mirroring pleasure:</p>
+
+<dl class="compact">
+<dt>North America</dt>
+<dd><tt>rsync://ftp.gnu.org/alpha/</tt> (USA - primary site)</dd>
+<dd><tt>rsync://gnualpha.freemirror.org/gnualpha</tt> (Canada)</dd>
+
+<dt>South America</dt>
+<dd><tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt> (Brazil)</dd>
+<dd><tt>rsync://mirror.cedia.org.ec/gnualpha</tt> (Ecuador)</dd>
+
+<dt>Europe</dt>
+<dd><tt>rsync://mirror.kumi.systems/gnualpha/</tt> (Austria)</dd>
+<dd><tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt> (Finland)</dd>
+<dd><tt>rsync://rsync.cyberbits.eu/gnu/alpha/</tt> (France)</dd>
+<dd><tt>rsync://quantum-mirror.hu/gnualpha/</tt> (Hungary)</dd>
+<dd><tt>rsync://gnualpha.uib.no/gnualpha</tt> (Norway)</dd>
+<dd><tt>rsync://mirrors.up.pt/pub/gnu-alpha/</tt> (Portugal)</dd>
+<dd><tt>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</tt> (Sweden)</dd>
+<dd><tt>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</tt> (UK)</dd>
+<dd><tt>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</tt> (Ukraine)</dd>
+</dl>
+
+<p>Nightly updates are sufficient for GNU FTP and Alpha material.</p>
+
+
+<h3 id="nongnu">Mirroring nongnu releases from Savannah</h3>
+
+<p>We also greatly appreciate additional mirrors of the
+<em>nongnu</em> projects hosted at <a
+href="http://savannah.nongnu.org/">savannah.nongnu.org</a>.  The total is
+currently around 51GB.  To do this, we recommend you retrieve and
+update the files using rsync, with the same options as above for
+ftp.gnu.org, namely:</p>
+
+<pre class="emph-box">
+rsync -rltpHS --delete-excluded rsync://dl.sv.gnu.org/releases/ /your/dir
+</pre>
+
+<p>These options ensure that it is an exact mirror.  (There will
+probably be some permission errors; just ignore them.  They are due to
+choices or mistakes by individual project maintainers.)</p>
+
+<p>It is fine to update savannah/nongnu once a day as well; twice a day
+if you like.  More than that is not worth the bandwidth, the contents
+are not that dynamic.</p>
+
+<p>If you can help with this, please <a
+href="mailto:webmasters@gnu.org">email us</a> with the url to your
+mirror so we can add you to the <a
+href="http://dl.sv.gnu.org/releases/00_MIRRORS.html">list</a>.
+Thanks!</p>
+
+
+<h3>(Not) Mirroring the GNU web server</h3>
+
+<p>We no longer recommend creating web mirrors, because it has turned
+out that (a)&nbsp;few people can make use of them, and (b)&nbsp;many
+mirrors either became out of date or went offline relatively frequently.
+We don't want outdated information about the GNU project to be
+disseminated.</p>
+
+<p>Nonetheless, if you wish to mirror www.gnu.org for your own
+purposes, that is ok with us.  We recommend using <tt>mod_proxy</tt>.
+Here is an
+<i>unsupported</i> recipe of Apache directives for your
+<tt>&lt;VirtualHost&gt;</tt>:</p>
+<pre class="emph-box">
+ServerName gnumirror.example.org
+CacheRoot "/var/cache/mod_proxy"
+CacheDefaultExpire 86400 # for Apache 2.0+, value is in seconds
+ProxyPass / http://www.gnu.org/
+CacheEnable disk /
+</pre>
+
+<p>(Thanks to Juri Hoerner for providing this Apache information.)</p>
+
+</div><!-- for id="content", starts in the include above -->
+<!--#include virtual="/server/footer.html" -->
+<div id="footer">
+<div class="unprintable">
+
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+
+<p><!-- TRANSLATORS: Ignore the original text in this paragraph,
+        replace it with the translation of these two:
+
+        We work hard and do our best to provide accurate, good quality
+        translations.  However, we are not exempt from imperfection.
+        Please send your comments and general suggestions in this regard
+        to <a href="mailto:web-translators@gnu.org">
+        &lt;web-translators@gnu.org&gt;</a>.</p>
+
+        <p>For information on coordinating and submitting translations of
+        our web pages, see <a
+        href="/server/standards/README.translations.html">Translations
+        README</a>. -->
+Please see the <a
+href="/server/standards/README.translations.html">Translations
+README</a> for information on coordinating and submitting translations
+of this article.</p>
+</div>
+
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.</p>
+
+<p>This page is licensed under a <a rel="license"
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+
+<!--#include virtual="/server/bottom-notes.html" -->
+
+<p class="unprintable">Updated:
+<!-- timestamp start -->
+$Date: 2019/05/06 18:01:17 $
+<!-- timestamp end -->
+</p>
+</div>
+</div><!-- for class="inner", starts in the banner include -->
+</body>
+</html>

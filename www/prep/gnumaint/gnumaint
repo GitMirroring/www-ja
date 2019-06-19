@@ -1,0 +1,773 @@
+#!/usr/bin/env tclsh
+# gnumaint - GNU maintainers file maintenance (/gd/gnuorg/maintainers)
+# $Id: gnumaint,v 1.40 2008/02/15 19:06:53 karl Exp $
+#
+# Copyright 2007 Free Software Foundation Inc.
+# 
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or (at
+# your option) any later version.
+#
+# This program is distributed in the hope that it will be useful, but
+# WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+# General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+# Originally written by Jose Marchesi.
+
+# Global variables (configuration section)
+
+variable maintainers_file     "maintainers"
+variable mailtemplate_active  "template-active.txt"
+variable log_file             "email.log"
+variable report_file          "activity-report.txt"
+variable discarded_mbox       "discarded-email.mbox"
+variable processed_mbox       "processed-email.mbox"
+variable sent_mbox            "sent-email.mbox"
+variable formail              "/usr/bin/formail"
+variable sendmail             "sendmaintmail"
+variable email_originator     "maintainers@gnu.org"
+variable email_reply          "gnumaint-reply@gnu.org"
+
+proc do_help_usage {} {
+  global maintainers_file
+  global log_file
+
+  puts "Usage: gnumaint OPERATION \[ARG\]..."
+  puts ""
+  puts "Manage the GNU maintainer list (/gd/gnuorg/maintainers)."
+  puts ""
+  puts "Available OPERATIONs:"
+  puts "   list - retrieve information"
+  puts "   sendemail - send email to maintainers"
+  puts "   recemail - receive email from maintainers"
+  puts ""
+  puts "For more help, run:"
+  puts "   gnumaint help OPERATION"
+  puts ""
+  puts "The maintainer information is taken from the file"
+  puts "  $maintainers_file (GNUMAINT_MAINTAINERS_FILE envvar overrides)."
+  puts "Log messages are written to the file"
+  puts "  $log_file"
+  puts ""
+  puts "Please email gnumaint-discuss@gnu.org with any discussion."
+}
+
+proc do_help_list {} {
+  puts "Usage: gnumaint list TOPIC \[ARG\]..."
+  puts ""
+  puts "List information about GNU maintainers to stdout."
+  puts ""
+  puts "Allowed TOPICs:"
+  puts "  packages \[ARG\]"
+  puts "    all \[or no argument\] - list all packages"
+  puts "    maintained - list all maintained packages"
+  puts "    unmaintained - list all unmaintained packages"
+  puts "    maintainer MAINTAINER - list MAINTAINER's packages"
+  puts "      (search is done in both names and email addresses)"
+  puts ""
+  puts "  maintainers \[ARG\]"
+  puts "    all \[or no argument\] - list all maintainers"
+  puts "    package PACKAGE - list maintainers of PACKAGE"
+  puts "      search is done for \"*PACKAGE*\", case-insensitive"
+  puts "    GLOB"
+  puts "      search for GLOB in maintainers file"
+}
+
+proc do_help_sendemail {} {
+  variable mailtemplate_active
+
+  puts "Usage: gnumaint sendemail EMAIL-TYPE"
+  puts ""
+  puts "Send email to maintainers.  At present we have one EMAIL-TYPE:"
+  puts "  active - send email to all maintainers requesting a reply"
+  puts "           to confirm that they are active.  Template file:"
+  puts "           $mailtemplate_active"
+}
+
+proc do_help_recemail {} {
+  puts "Usage: gnumaint recemail"
+  puts ""
+  puts "Receive email.  This is invoked via /com/mailer/aliases."
+}
+
+proc do_help_operation {topic} {
+  switch $topic {
+    sendemail {
+      do_help_sendemail
+    }
+    recemail {
+      do_help_recemail
+    }
+    list {
+      do_help_list
+    }
+    default {
+      puts "Unknown operation `$topic'"
+      do_help_usage
+    }
+  }
+}
+
+proc add_to_log {text} {
+  global log_file
+  set flog [open $log_file a]
+  puts $flog "[timestamp]: $text"
+  close $flog
+}
+
+# 
+# Maintainers database structure:
+#
+#   { {MAINTAINER-NAME MAINTAINER-EMAIL MAINTAINER-NOTES {PACKAGE1 PACKAGE2 ...}} ...}
+#
+set maintainersdb {}
+
+proc get_entry_value {entry text} {
+  set label_regexp "${entry}:"
+  set entry_regexp "^${label_regexp}(.+)"
+
+  regexp $entry_regexp $text match entry_content
+
+  return [string trim $entry_content]
+}
+
+proc get_entry_label {text} {
+  set entry_regexp {^([^:]+):.+}
+
+  regexp $entry_regexp $text match entry_label
+
+  ;# Bad formed entry line
+  if {![info exist entry_label]} then {
+      return {}
+  }
+
+  return [string trim $entry_label]
+}
+
+proc parse_maintainers {finput lineno} {
+  global maintainers_file
+  global maintainersdb
+
+  if {![eof $finput]} then {
+      gets $finput line
+      incr lineno
+  }
+
+  while {(![eof $finput]) && ([string index $line 0] != "\f")} {
+      # Break if EOF or ^L
+      if {[eof $finput] || ([string index $line 0] == "\f")} then {
+          break;
+      }
+
+      ;# Skip blank lines or comments
+      while {$line == "" || ([string index $line 0] == "#")} {
+          gets $finput line
+      }
+
+      ;# Process this maintainer entry
+      set maintainer_name {}
+      set maintainer_email {}
+      set maintainer_notes {}
+      set maintainer_packages {}
+
+      if {[string match "name:*" $line]} then {
+          set maintainer_name [get_entry_value name $line]
+
+      } else {
+          puts "parse error: $maintainers_file \[line $lineno\]: `name:' expected" 
+          exit 1
+      }
+
+      gets $finput line
+      incr lineno
+
+      while {$line != ""} {
+          set entry_label [get_entry_label $line]
+          switch $entry_label {
+              "email" {
+                  set maintainer_email [get_entry_value email $line]
+              }
+              "note" {
+                  set note_contents [get_entry_value note $line]
+                  lappend maintainer_notes $note_contents
+              }
+              "package" {
+                  set pkgname [get_entry_value package $line]
+                  lappend maintainer_packages $pkgname
+              }
+          }
+
+          gets $finput line
+          incr lineno
+      }
+
+      ;# Add this maintainer entry into maintainersdb
+      lappend maintainersdb [list \
+                                 $maintainer_name \
+                                 $maintainer_email \
+                                 $maintainer_notes \
+                                 $maintainer_packages]
+      ;# Read the next line
+      gets $finput line
+      incr lineno
+  }
+}
+
+proc build_maintainers_db {} {
+  global maintainers_file
+  global maintainersdb
+
+  # Open the maintainers file
+  if {[catch {set finput [open $maintainers_file r]}]} {
+      puts "Cannot open the maintainers file $maintainers_file"
+      puts "Aborting"
+      exit 1
+  }
+
+  # Get the first line
+  set lineno 0
+  gets $finput line
+  incr lineno
+
+  # Skip until second page
+  while {(![eof $finput]) && ([string index $line 0] != "\f")} {
+      gets $finput line
+      incr lineno
+  }
+
+
+  # Parse maintainers
+  parse_maintainers $finput $lineno
+
+  # Close the maintainers file
+  close $finput
+}
+
+# 
+proc do_recemail_operation {opargs} {
+  variable maintainersdb
+  variable formail
+  variable discarded_mbox
+  variable processed_mbox
+
+  ;# Read the email from the standard input
+  set email_contents [read -nonewline stdin]
+
+  ;# Get data fields from the received email
+  set from [exec $formail -c -xFrom: << $email_contents]
+  set subject [exec $formail -c -xSubject << $email_contents]
+  set body [exec $formail -I \"\" << $email_contents]
+    
+  ;# Infer the nature of the email from the subject content
+  set subject [string trim $subject]
+
+  switch -glob $subject {
+      {*GNU package*} {
+          ;# Handle activity response email
+
+          ;# Get the maintainer email
+          set maintainer_email [string trim $from]
+
+          ;# We need to extract the email address from a From: line in
+          ;# any of several formats:
+          ;#   user@dom.ain
+          ;#   <user@dom.ain>
+          ;#   J User <user@dom.ain>
+          ;#   user@dom.ain (J User)
+          ;# We don't attempt to do this perfectly.
+          ;#
+          if { [regexp {<([^>]+)>} $from match maintainer_email] } then {
+            ;# take whatever is inside <...>
+          } elseif { [regexp {^[^ ]*$} $maintainer_email] } then {
+            ;# no spaces, take the whole thing
+          } elseif { [regsub {\(.*\)}  $from "" maintainer_email] } then {
+            ;# (Real Name) removed, now remove space.  regsub won't do it.
+            set maintainer_email [string trim $maintainer_email]
+          } else {
+            puts "could not find email in $from"
+          }
+          set maintainer_email [string tolower $maintainer_email]
+          #puts "got email $maintainer_email"
+          
+          ;# See if this maintainer is in the database
+          set maintainer_found false
+          foreach maintainer $maintainersdb {
+              if { [string tolower [lindex $maintainer 1]] 
+                   == $maintainer_email } then {
+                  set maintainer_found true
+              }
+          }
+          if {!$maintainer_found} then {
+              ;# Maintainer not found => discard email
+              add_to_log "discarded msg from unknown maintainer $from"
+              archive_email $discarded_mbox $email_contents
+              return
+          }
+
+          ;# Log the operation
+          add_to_log "received activity reply from $from"
+          archive_email $processed_mbox $email_contents
+
+          ;# Annotate this packages into the activity file
+          activity_annotate $maintainer_email
+      }
+      default {
+          ;# Unknown email type. Discard it.
+          add_to_log "discarded strange email from $from about $subject"
+          archive_email $discarded_mbox $email_contents
+      }
+  }
+}
+
+proc archive_email {mbox email_contents} {
+  set fout [open $mbox a]
+  puts $fout $email_contents
+  puts $fout "\n"
+  close $fout
+}
+
+
+proc sendemail_annotate {} {
+  variable report_file
+
+  set fout [open $report_file a]
+  set line "last_sendemail|[timestamp]"
+  puts $fout $line
+
+  close $fout
+}
+
+proc activity_annotate {maintainer_email} {
+  variable report_file
+  variable maintainersdb
+
+  set maintainer_name {}
+  set maintainer_packages {}
+
+  ;# Collect information for this maintainer
+  foreach maintainer $maintainersdb {
+      if {[lindex $maintainer 1] == $maintainer_email} then {
+          set maintainer_name [lindex $maintainer 0]
+          set maintainer_packages [lindex $maintainer 3]
+          break;
+      }
+  }
+
+  ;# Make an annotation on file
+  set fout [open $report_file a]
+
+  foreach pkg $maintainer_packages {
+      set pkgline "$maintainer_name|$maintainer_email|$pkg|[timestamp]"
+      puts $fout $pkgline
+  }
+
+  close $fout
+}
+
+proc timestamp {} {
+  return [exec date +%Y%m%d.%H%M%S.%Z]
+}
+
+# 
+proc do_sendemail_operation {opargs} {
+  if {[llength $opargs] == 1} then {
+    puts "Please specify sendemail type"
+    do_help_sendemail
+    exit 1
+  }
+
+  switch [lindex $opargs 1] {
+    active {
+      do_sendemail_operation_active
+    }
+    default {
+      puts "Unknown sendemail type `[lindex $opargs 1]'"
+      do_help_sendemail
+      exit 1
+    }
+  }
+}
+
+proc fill_template {translation_list email_template} {
+  foreach trn $translation_list {	
+    regsub -all -- [lindex $trn 0] $email_template [lindex $trn 1] email_template
+  }
+
+  return $email_template
+}
+
+proc do_sendemail_operation_active {} {
+  variable maintainersdb
+  variable formail
+  variable sendmail
+  variable mailtemplate_active
+  variable email_originator
+  variable email_reply
+  set maintainer_sent 0
+  set maintainer_omit 0
+
+  ;# Read the email template
+  set email_contents_file [open $mailtemplate_active r]
+  gets $email_contents_file subject_template
+  set email_template [read -nonewline $email_contents_file]
+  close $email_contents_file
+
+  foreach maintainer $maintainersdb {
+      set maintainer_name [lindex $maintainer 0]
+      set maintainer_email [lindex $maintainer 1]
+      set maintainer_notes [lindex $maintainer 2]
+      set maintainer_pkgs [lindex $maintainer 3]
+
+      ;# Skip unmaintained and generic addresses.
+      ;#puts "checking $maintainer_name"
+      if {[regexp {^[a-z]} $maintainer_name] == 1} then {
+          puts "skipping $maintainer_name"
+          continue
+      }
+
+      ;# Skip maintainers with no packages
+      if {[llength $maintainer_pkgs] == 0} then {
+          puts "*** no packages for $maintainer_name??"
+          continue
+      }
+
+      # 
+      if {$maintainer_notes == ""} {
+        set maintainer_notes "(none)";
+      }
+
+      ;# Build the list of package names.
+      set pkg_list_str "" 
+      set i 0
+      foreach pkg $maintainer_pkgs {
+          incr i
+          append pkg_list_str "${pkg}"
+          if {$i == [llength $maintainer_pkgs] - 1} then {
+            append pkg_list_str " and "
+          } elseif {$i < [llength $maintainer_pkgs]} then {
+            append pkg_list_str ", "
+          }
+      }
+
+      ;# rms doesn't like "package(s)".
+      if {[llength $maintainer_pkgs] == 1} then {
+        set plural_package "package"
+        set plural_this_package "this package"
+      } else {
+        set plural_package "packages"
+        set plural_this_package "these packages"
+      }
+
+      ;# Fill the template with this package/maintainer pair info
+      set translation_list \
+            [list \
+              [list %PLURAL_PACKAGE $plural_package] \
+              [list %PLURAL_THIS_PACKAGE $plural_this_package] \
+              [list %PACKAGE_LIST $pkg_list_str] \
+              [list %MAINTAINER_ADDRESS $maintainer_notes] \
+              [list %MAINTAINER_NAME $maintainer_name] \
+              [list %MAINTAINER_EMAIL $maintainer_email]]
+      set email_contents [fill_template $translation_list $email_template]
+
+      ;# Append the control line
+      set note_line \
+          "\n\n-- Please make sure to include the following line in the body on your reply --\n"
+
+      set control_line {}
+      append control_line "\$mntemail:$maintainer_email\$ "
+      foreach pkg $maintainer_pkgs {
+          append control_line "\$package:$pkg\$ "
+      }
+      append control_line "\n"
+
+;#        append email_contents $note_line
+;#        append email_contents $control_line
+
+      set subject_contents [fill_template $translation_list $subject_template]
+
+      ;# Build the email with formail
+      set out_email_contents \
+        [exec $formail -i "Reply-To: $email_reply" \
+              -i "From: $email_originator" \
+              -i "To: $maintainer_email" \
+              -i "Subject: $subject_contents" \
+              -i "Precedence: bulk" \
+              << $email_contents]
+      set out_email_contents \
+        [exec $formail -k -X Date -X Reply-to: -X From: -X Subject: -X To: \
+              << $out_email_contents]
+      append out_email_contents "\n";# be sure we end with blank line
+      
+      ;# redo the linebreaks where requested.
+      set out_email_contents \
+        [exec fmt --prefix=fmt: <<$out_email_contents | sed s/fmt:// \
+              << $out_email_contents]
+
+      ;# (Maybe) send the email.
+      puts -nonewline "--- Email to $maintainer_name <$maintainer_email>:"
+      set ret [exec $sendmail << $out_email_contents]
+      if {[string length $ret] == 0} {
+        set log_str "sent"
+        incr maintainer_sent
+        variable sent_mbox
+        archive_email $sent_mbox $out_email_contents
+      } else {
+        set log_str "omitted ($ret)";
+        incr maintainer_omit;
+      }
+      
+      puts " $log_str.";
+      add_to_log "$log_str activity check to $maintainer_email ($maintainer_name) for $pkg_list_str"
+
+  }
+
+  ;# Annotate the sendemail operation
+  sendemail_annotate
+
+  puts "Sent email to $maintainer_sent maintainers, omitted $maintainer_omit."
+}
+
+proc do_list_operation {opargs} {
+  if {[llength $opargs] == 1} then {
+    do_help_list
+    exit 1
+  }
+
+  switch [lindex $opargs 1] {
+      packages {	    
+          if {[llength $opargs] == 2} then {
+              do_list_packages all
+          } else {
+              switch [lindex $opargs 2] {
+                  all {
+                      do_list_packages all
+                  }
+                  maintained {
+                      do_list_packages maintained
+                  }
+                  unmaintained {
+                      do_list_packages unmaintained
+                  }
+                  maintainer {
+                      do_list_packages_maintainer [lindex $opargs 3]
+                  }
+                  default {
+                      puts "Unknown list packages operation: [lindex $opargs 2]"
+                  }
+              }
+          }
+      }
+      maintainers {
+          if {[llength $opargs] == 2} then {
+              do_list_maintainers all
+          } else {
+              switch [lindex $opargs 2] {		
+                  all {
+                      do_list_maintainers all
+                  }
+                  package {
+                      do_list_package_maintainers [lindex $opargs 3]
+                  }
+                  default {
+                      do_list_maintainers [lindex $opargs 2]
+                  }
+              }
+          }
+      }
+
+      help {
+          do_help_list
+      }
+
+      default {
+          puts "Unknown list operation: [lindex $opargs 1]"
+          exit 1
+      }
+  }
+}
+
+proc do_list_maintainers {which} {
+  variable maintainersdb
+
+  foreach maintainer $maintainersdb {
+      set maintainer_name [lindex $maintainer 0]
+      set maintainer_email [lindex $maintainer 1]
+      set maintainer_notes [lindex $maintainer 2]
+
+      if {($which == "all") ||
+          [string match -nocase "*${which}*" $maintainer_name] ||
+          [string match -nocase "*${which}*" $maintainer_email]} {
+
+          ;# List this maintainer
+          puts -nonewline $maintainer_name
+          if {$maintainer_email != ""} then {
+              puts -nonewline " "
+              puts -nonewline "<$maintainer_email>"
+              }
+          foreach note $maintainer_notes {
+              puts -nonewline " "
+              puts -nonewline "($note)"
+          }
+          puts {}
+      }
+  }
+}
+
+proc do_list_package_maintainers {package_name} {
+  variable maintainersdb
+
+  foreach maintainer $maintainersdb {
+      set maintainer_name [lindex $maintainer 0]
+      set maintainer_email [lindex $maintainer 1]
+      set maintainer_notes [lindex $maintainer 2]
+      set maintainer_pkgs [lindex $maintainer 3]
+
+      set to_list false
+      foreach pkg $maintainer_pkgs {
+          if {[string match -nocase "*${package_name}*" $pkg]} then {
+              set to_list true
+              break
+          }
+      }
+
+      if {$to_list} then {
+          ;# List this maintainer
+          puts -nonewline $maintainer_name
+          if {$maintainer_email != ""} then {
+              puts -nonewline " "
+              puts -nonewline "<[lindex $maintainer 1]>"
+          }
+          foreach note $maintainer_notes {
+              puts -nonewline " "
+              puts -nonewline "($note)"
+          }
+          puts {}
+      }
+  }
+}
+
+proc do_list_packages_maintainer {maintainer_info} {
+  variable maintainersdb
+
+  foreach maintainer $maintainersdb {
+      set maintainer_name [lindex $maintainer 0]
+      set maintainer_email [lindex $maintainer 1]
+      set maintainer_pkgs [lindex $maintainer 3]
+
+      if {[string match -nocase "*${maintainer_info}*" $maintainer_name] ||
+          [string match -nocase "*${maintainer_info}*" $maintainer_email]} then {
+
+          foreach pkg $maintainer_pkgs {
+              puts $pkg
+          }
+      }
+  }
+}
+
+proc do_list_packages {which} {
+  variable maintainersdb
+
+  set pkg_list {}
+  foreach maintainer $maintainersdb {
+      set maintainer_name [lindex $maintainer 0]
+      set maintainer_pkgs [lindex $maintainer 3]
+
+      if {(($which == "maintained") && 
+           ($maintainer_name == "Unmaintained")) ||
+          (($which == "unmaintained") &&
+           ($maintainer_name != "Unmaintained"))} then {
+
+          continue
+      }
+
+      foreach pkg $maintainer_pkgs {
+          if {[lsearch -exact $pkg_list $pkg] == -1} then {
+              lappend pkg_list $pkg
+          }
+      }
+  }
+
+  foreach pkg $pkg_list {
+      puts $pkg
+  }
+}
+
+proc parse_command_line_arguments {} {
+  variable argc
+  variable argv
+
+  if {$argc == 0} then {
+      do_help_usage
+      exit 1
+  }
+
+  switch [lindex $argv 0] {
+      help {
+          if {($argc == 1) || ($argc > 2)} then {
+              do_help_usage
+              exit 0
+          }
+          do_help_operation [lindex $argv 1]
+          exit 0
+      }
+      list {
+          do_list_operation $argv
+      }
+      sendemail {
+          do_sendemail_operation $argv
+
+      }
+      recemail {
+          do_recemail_operation $argv
+      }
+      default {
+          do_help_usage
+          exit 1
+      }
+  }
+}
+
+# 
+proc get_environment {} {
+  global env
+  global maintainers_file
+  global mailtemplate_active
+
+  # GNUMAINT_MAINTAINERS_FILE variable
+  if {[info exists env(GNUMAINT_MAINTAINERS_FILE)]} then {
+    set maintainers_file $env(GNUMAINT_MAINTAINERS_FILE)
+  }
+
+  # GNUMAINT_MAILTEMPLATE_ACTIVE
+  if {[info exists env(GNUMAINT_MAILTEMPLATE_ACTIVE)]} then {
+    set mailtemplate_active $env(GNUMAINT_MAILTEMPLATE_ACTIVE)
+  }
+}
+
+proc main {} {
+  ; # cd to our directory so we can easily find our files.
+  global argv0
+  variable mydir
+  regsub {/[^/]*$} $argv0 "" mydir
+  cd $mydir
+
+  variable maintainersdb
+
+  # Override configuration variables from
+  # the environment
+  get_environment
+
+  # Build the maintainers database
+  build_maintainers_db
+
+  # Parse command line arguments
+  parse_command_line_arguments
+}
+
+# Call the main routine
+main

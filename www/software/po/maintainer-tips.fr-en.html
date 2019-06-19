@@ -1,7 +1,12 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.77 -->
+<!-- Parent-Version: 1.86 -->
 <title>Tips for new GNU maintainers
 - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+.all { color: red }
+.new { color: purple }
+.adopted { color: green }
+--></style>
  <!--#include virtual="/software/po/maintainer-tips.translist" -->
 <!--#include virtual="/server/banner.html" -->
 
@@ -21,57 +26,90 @@ href="/prep/standards/">GNU Coding Standards</a>.  Indeed, you should
 have read them already, but they are densely enough written that careful
 re-readings are useful.  In addition, a few experienced GNU contributors
 have volunteered to answer questions about GNU maintenance via
-mentors@gnu.org as well as maintainers@gnu.org.</p>
+&lt;mentors@gnu.org&gt; as well as &lt;maintainers@gnu.org&gt;.</p>
+
 
 <h3>First steps for new maintainers</h3>
 
-<ul>
-<li><b>Update project information on Savannah.</b>  Check under "Update
-Public Info" in the "Main" menu.  Here, you should set the project's
+<p>These tasks are listed in order of priority. The labels
+(<span class="all">[All]</span>, <span class="new">[New]</span>, and
+<span class="adopted">[Adopted]</span>) indicate the category of packages
+each task mostly applies to.</p>
+
+<ol>
+<li><span class="all">[All]</span> <b>Update project information on
+ Savannah.</b>  Go to your project page
+(<code>https://sv.gnu.org/projects/PKG</code>, where PKG is the name of your
+package), log in with your Savannah ID, and check under &ldquo;Update public
+info&rdquo; in the &ldquo;Main&rdquo; menu.  Here, you should set the project's
 full name and, if needed, write both a short and a long description for
-it (please also send those descriptions to maintainers@gnu.org for use
+it (please also send those descriptions to &lt;maintainers@gnu.org&gt; for use
 in the lists of <a href="/software/software.html#allgnupkgs">all GNU
 packages</a>).  You should also set its development status to reflect
 the maturity of the code.  It is essential to do this if you have
-adopted a package, since it will be marked as "Orphan".  (<a
-href="/prep/maintain/html_node/Old-Versions.html">About
-Savannah.</a>)</li>
+adopted a package, since it will be marked as &ldquo;Orphan&rdquo;.</li>
 
-<li><b>Turn to the mailing lists.</b>  If you have a new GNU
-package, you should set up at least one mailing list for the package via
-Savannah.  It is strongly recommended to have one called
-<i>bug-PROJECT@gnu.org</i>; others can wait until traffic warrants.  If
+<li><span class="all">[All]</span> <b>Turn to the mailing lists.</b>  If you
+have a new GNU package, you should set up at least one mailing list for the
+package (&ldquo;Select features&rdquo; in the Main menu).  It is strongly
+recommended to have one called &lt;bug-PKG@gnu.org&gt;;
+others can wait until traffic warrants.  If
 you have adopted an existing package, send an email introducing
 yourself.  Finally, whether lists are newly created or already existing,
 don't forget to subscribe yourself, as this is not automatically done.
 (<a href="/prep/maintain/html_node/Mail.html">About dealing with
-mail.</a>)</li>
+mail</a>.)</li>
 
-<li><b>Check for existing bug reports.</b>  If you have adopted an
-existing package, be sure to look for existing bug reports.  These may
+<li><span class="new">[New]</span> <b>Set up a repository for your source
+code</b> (&ldquo;Select features&rdquo; in the Main menu), and import
+whatever is available (look up the procedures under &ldquo;Source Code
+Manager&rdquo; in the Development Tools section). Experience has shown
+that self-hosting is unreliable. (<a
+href="/prep/maintain/html_node/Old-Versions.html#Old-Versions">About back-up
+files</a>.)</li>
+
+<li><span class="new">[New]</span> <b>Upload your package to the GNU FTP
+site</b> if it is ready for public release. (<a
+href="/prep/maintain/html_node/Automated-FTP-Uploads.html">About the upload
+procedure</a>.)</li>
+
+<li><span class="new">[New]</span> <b>Create a GNU home page</b>, to replace
+the <code>PKG.html</code> file that webmasters have placed in your web repo
+(keep the same name). If you want to make this quick and easy, use our
+standard <a href="/server/standards/boilerplate.html">template</a>. Comment
+out the irrelevant parts, such as Downloading and Documentation if the
+project has barely started; you'll complete them later on. Also put any
+ documentation you already have in a subdirectory called
+&ldquo;manual&rdquo;. (<a
+href="/prep/maintain/html_node/Web-Pages.html">About web pages</a>.)</li>
+
+<li><span class="adopted">[Adopted]</span> <b>Check for existing bug
+reports</b> if you have adopted an existing package.  These may
 be on any or all of a Savannah bug tracker, a mailing list (mbox
 archives are available via <a href="ftp://lists.gnu.org/">ftp</a> and <a
 href="rsync://lists.gnu.org/mbox/">rsync</a>), or at the <a
 href="https://debbugs.gnu.org/">GNU debbugs server</a>.  (<a
 href="/prep/maintain/html_node/Replying-to-Mail.html">About replying to
-bug reports.</a>)</li>
+bug reports</a>.)</li>
 
-<li><b>Contact distro packagers.</b>  If you have adopted
+<li><span class="adopted">[Adopted]</span> <b>Contact distro packagers.</b>
+If you have adopted
 an existing package and it is available in downstream distros, get in
 contact with the packagers.  It is likely that they have unresolved bug
 reports to be addressed, and perhaps even patches that should be
 applied.  You may also like to get involved with the <a
 href="/software/guix/guix.html">GNU Guix</a> package manager.  (<a
-href="/distros/distros.html">About distros.</a>)</li>
+href="/distros/distros.html">About distros</a>.)</li>
 
-<li><b>Use the software.</b>  It should go without saying that if you
+<li><span class="adopted">[Adopted]</span> <b>Use the software.</b>
+It should go without saying that if you
 have adopted a GNU package, you should use it to get a feel for its
 current status and to discover what might need to be fixed.</li>
 
-<li><b>Pick some tasks and start hacking!</b>  There's no substitute for
-spending time doing the actual work.</li>
+<li><span class="all">[All]</span> <b>Pick some tasks and start hacking!</b>
+There's no substitute for spending time doing the actual work.</li>
+</ol>
 
-</ul>
 
 <h3>General tips on maintaining GNU software</h3>
 
@@ -91,14 +129,14 @@ potential users or even other developers.  It is the best way to let
 people know that an old package has been revived or that a new package
 exists at all.  (<a
 href="/prep/maintain/html_node/Distributions.html">About making
-releases.</a>)</li>
+releases</a>.)</li>
 
-<li><b>Focus on fixing outstanding bugs first.</b>  An excellent way to
-begin to learn a new codebase is to fix some outstanding bugs to get a
+<li><b>Focus on fixing outstanding bugs first.</b>  This is an excellent
+way to start learning a new codebase, and get a
 feel for how the system works.  Besides, new features shouldn't be given
 much focus if notable problems already exist.  (<a
 href="/software/devel.html">About resources for GNU
-developers.</a>)</li>
+developers</a>.)</li>
 
 <li><b>Don't try to rewrite the entire thing.</b>  If you've adopted
 a package, we strongly recommend that you not set out to rewrite the
@@ -120,9 +158,9 @@ href="/prep/maintain/html_node/Clean-Ups.html">handle patches
 appropriately</a>, and all else.  This is your privilege and your
 responsibility.  Please help us maintain an active and stable collection
 of software.  If you have questions or run into problems, do not
-hesitate to get in touch via maintainers@gnu.org.  (<a
+hesitate to get in touch via &lt;maintainers@gnu.org&gt;.  (<a
 href="/prep/maintain/html_node/Recruiting-Developers.html">About
-recruiting developers.</a>)</li>
+recruiting developers</a>.)</li>
 
 <li><b>Get involved.</b>  GNU consists entirely of volunteers and
 your participation in the organization is what you make of it!  As a
@@ -131,7 +169,7 @@ low-volume.  Being active within GNU is a great way to increase your
 contact and exposure to other like-minded volunteers.  If you find an
 aspect of GNU in which you would like to be involved, there is almost
 certainly room for contribution.  (<a href="/help/help.html">About
-helping GNU and free software.</a>)</li>
+helping GNU and free software</a>.)</li>
 
 </ul>
 
@@ -201,7 +239,7 @@ of this article.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -216,20 +254,20 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2014 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2017, 2018 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2014/11/26 15:27:59 $
+$Date: 2018/12/15 14:46:50 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

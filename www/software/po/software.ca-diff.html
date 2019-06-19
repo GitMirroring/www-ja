@@ -11,15 +11,15 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.77 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.87</em></ins></span> --&gt;
 &lt;title&gt;Software
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/software/po/software.translist" --&gt;
 
 &lt;style type="text/css" media="print,screen"&gt;
-<span class="inserted"><ins><em>&lt;!--
+&lt;!--
 div.package-list {
-   padding-top: .7em; padding-bottom: 1em;
+   padding: 1em 1.5em;
    margin: 1.5em 0;
 }
 div.package-list a, div.package-list a:visited {
@@ -27,51 +27,49 @@ div.package-list a, div.package-list a:visited {
    width: 9em;
    line-height: 1.5em;
    text-decoration: none;
-}</em></ins></span>
-#dynamic-duo {
-   float: right;
-   width: <span class="removed"><del><strong>24em;</strong></del></span> <span class="inserted"><ins><em>20.8em; max-width: 90%;</em></ins></span>
-   font-style: normal;
-   text-align: center;
-   padding: .8em;
-   margin: .3em <span class="inserted"><ins><em>0</em></ins></span> 1em <span class="removed"><del><strong>1em 1em;</strong></del></span> <span class="inserted"><ins><em>1.5em;</em></ins></span>
-   border: <span class="removed"><del><strong>.5em</strong></del></span> <span class="inserted"><ins><em>.3em</em></ins></span> solid #acc890;
 }
-#dynamic-duo p strong {
-   font-size: 1.3em;
+#dynamic-duo { display: none; }
+@media (min-width: 48em) {
+   #dynamic-duo {
+      display: block;
+      float: right;
+      width: 20em;
+      max-width: 40%;
+      text-align: center;
+      padding: .9em;
+      margin: .3em 0 1em 1.5em;
+      background: #f9f9f9;
+      border: .3em solid #acc890;
+   }
+   #dynamic-duo p strong {
+      font-size: 1.3em;
+   }
+   #dynamic-duo img { width: 100%; }
 }
-#dynamic-duo img { width: 100%; }
-<span class="inserted"><ins><em>--&gt;
+--&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" --&gt;
 &lt;!--
-#content</em></ins></span> #dynamic-duo <span class="removed"><del><strong>p.highlight-para</strong></del></span> {
-   <span class="removed"><del><strong>text-align:</strong></del></span> <span class="inserted"><ins><em>float:</em></ins></span> left;
-   <span class="removed"><del><strong>padding: .5em .8em .7em .8em;</strong></del></span> margin: <span class="removed"><del><strong>.5em;
-   border-width: 1px;</strong></del></span> <span class="inserted"><ins><em>.3em 1.5em 1em 0; } --&gt;
+div.package-list {
+   direction: ltr;
+   text-align: left;
+}
+@media (min-width: 48em) {
+   #dynamic-duo {
+      float: left;
+      margin: .3em 1.5em 1em 0;
+   }
+} --&gt;
 &lt;!--#endif --&gt;
-&lt;!--
-@media (max-width: 46em) {
-   #content #dynamic-duo { display: none; }</em></ins></span>
-} <span class="inserted"><ins><em>--&gt;</em></ins></span>
 &lt;/style&gt;
 
 &lt;!--#include virtual="/server/fs-gang-definitions.html" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;GNU Software&lt;/h2&gt;
 
-<span class="removed"><del><strong>&lt;blockquote id="dynamic-duo"&gt;
-&lt;p&gt;&lt;strong&gt;Download distributions&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="/distros/free-distros.html"&gt;
-&lt;img src="/graphics/gnu-and-penguin-color-300x276.jpg" alt="GNU and Linux" /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p class="highlight-para"&gt;If you're looking for a whole system to
-install, see our &lt;a href="/distros/free-distros.html"&gt;list of
-GNU/Linux distributions which are entirely</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;div class="summary"&gt;
+&lt;div class="summary"&gt;
 &lt;hr class="no-display" /&gt;
 &lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;&lt;a href="/distros/free-distros.html"&gt;Wholly</em></ins></span> free <span class="removed"><del><strong>software&lt;/a&gt;.&lt;/p&gt;
-&lt;/blockquote&gt;</strong></del></span> <span class="inserted"><ins><em>GNU/Linux Distributions&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;&lt;a href="/distros/free-distros.html"&gt;Wholly free GNU/Linux Distributions&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="/distros/distros.html"&gt;GNU/Linux Distributions&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="http://directory.fsf.org/wiki/GNU/"&gt;Free Software Directory&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="/manual/manual.html"&gt;Manuals&lt;/a&gt;&lt;/li&gt;
@@ -79,8 +77,7 @@ GNU/Linux distributions which are entirely</strong></del></span>
   &lt;li&gt;&lt;a href="/software/gethelp.html"&gt;Get help&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr class="no-display" /&gt;
-&lt;/div&gt;</em></ins></span>
-
+&lt;/div&gt;
 &lt;p&gt;&lt;a href="/gnu/about-gnu.html"&gt;GNU&lt;/a&gt; is an operating system which is
 100% free software.  It was launched in 1983 by Richard Stallman (rms)
 and has been developed by many people working together for the sake of
@@ -111,24 +108,26 @@ list of &lt;a href="#allgnupkgs"&gt;all GNU packages&lt;/a&gt; is below.  &lt;a
 href="/doc/doc.html"&gt;Free software documentation links&lt;/a&gt; are listed
 separately.&lt;/p&gt;
 
-&lt;p&gt;Finally, we have a &lt;a href="/software/for-windows.html"&gt;short list of
-free software for Microsoft Windows&lt;/a&gt;, for Windows users who would
-like to try free software.&lt;/p&gt;
+&lt;p&gt;Finally, we have <span class="removed"><del><strong>a</strong></del></span> &lt;a <span class="removed"><del><strong>href="/software/for-windows.html"&gt;short</strong></del></span>
+<span class="inserted"><ins><em>href="https://directory.fsf.org/wiki/Free_Software_Directory:Free_software_replacements"&gt;
+a short</em></ins></span> list of free software <span class="inserted"><ins><em>replacements&lt;/a&gt;</em></ins></span> for <span class="removed"><del><strong>Microsoft Windows&lt;/a&gt;, for Windows users who would
+like to try free software.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>proprietary software
+running on various proprietary systems.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;We have also published a &lt;a href="/software/free-software-for-education.html"&gt;
 list of recommended educational software&lt;/a&gt;.&lt;/p&gt;
 
-
+&lt;div style="clear:both"&gt;&lt;/div&gt;
 &lt;h3 id="getgnu"&gt;How to get GNU software&lt;/h3&gt;
 
-<span class="inserted"><ins><em>&lt;blockquote id="dynamic-duo"&gt;
+&lt;div id="dynamic-duo"&gt;
 &lt;p&gt;&lt;strong&gt;Download distributions&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="/distros/free-distros.html"&gt;
 &lt;img src="/graphics/gnu-and-penguin-color-300x276.jpg" alt="GNU and Linux" /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;If you're looking for a whole system to
 install, see our &lt;a href="/distros/free-distros.html"&gt;list of
 GNU/Linux distributions which are entirely free software&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;</em></ins></span>
+&lt;/div&gt;
 
 &lt;p&gt;GNU software is available by several different methods:&lt;/p&gt;
 
@@ -196,17 +195,13 @@ be useful, along with this information about &lt;a
 href="/software/devel.html"&gt;GNU software developer resources&lt;/a&gt;.&lt;/p&gt;
 
 
-
+&lt;div style="clear:both"&gt;&lt;/div&gt;
 &lt;h3&gt;&lt;a id="allgnupkgs"&gt;All GNU packages&lt;/a&gt;&lt;/h3&gt;
 
-<span class="removed"><del><strong>&lt;p&gt;Here is a list</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;p&gt;Links to the home pages</em></ins></span> of all current GNU <span class="removed"><del><strong>packages,</strong></del></span> <span class="inserted"><ins><em>packages are given
-below,</em></ins></span> using their <span class="removed"><del><strong>package</strong></del></span> identifiers (rather than long names) for <span class="removed"><del><strong>brevity, and</strong></del></span> <span class="inserted"><ins><em>brevity.
-They are</em></ins></span> sorted
-<span class="removed"><del><strong>alphabetically.</strong></del></span> <span class="inserted"><ins><em>alphabetically from left to right.</em></ins></span>  If you have
-corrections to <span class="inserted"><ins><em>this list</em></ins></span> or questions about <span class="removed"><del><strong>this
-list,</strong></del></span> <span class="inserted"><ins><em>it,</em></ins></span> please email &lt;a
+&lt;p&gt;Links to the home pages of all current GNU packages are given
+below, using their identifiers (rather than long names) for brevity.
+They are sorted alphabetically from left to right.  If you have
+corrections to this list or questions about it, please email &lt;a
 href="mailto:maintainers@gnu.org"&gt;&lt;maintainers@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Also available are lists of:&lt;/p&gt;
@@ -220,12 +215,12 @@ href="mailto:maintainers@gnu.org"&gt;&lt;maintainers@gnu.org&gt;&lt;/a&gt;.&lt;/
 &lt;li&gt;&lt;a href="/software/recent-releases.html"&gt;recent GNU releases&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 
-<span class="inserted"><ins><em>&lt;div class="package-list emph-box"&gt;</em></ins></span>
+&lt;div class="package-list emph-box"&gt;
 &lt;!-- regenerate when official list changes, via
        gm generate packages html  (or see the Makefile)
      in the womb/gnumaint CVS source directory on savannah.  --&gt;
 &lt;!--#include virtual="/software/allgnupkgs.html" --&gt;
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 
 &lt;h3&gt;Decommissioned GNU packages&lt;/h3&gt;
 
@@ -238,38 +233,47 @@ is the list; we leave the old project pages up (when they existed):
 
 &lt;a href="aeneas/"&gt;aeneas&lt;/a&gt;,
 &lt;a href="aetherspace/"&gt;aetherspace&lt;/a&gt;,
-&lt;a href="aroundme/"&gt;aroundme&lt;/a&gt;,
-&lt;a href="gnu3dkit/"&gt;3dkit&lt;/a&gt;,
+&lt;a <span class="inserted"><ins><em>href="alexandria/"&gt;alexandria&lt;/a&gt;,
+&lt;a</em></ins></span> href="aroundme/"&gt;aroundme&lt;/a&gt;,
+&lt;a <span class="removed"><del><strong>href="gnu3dkit/"&gt;3dkit&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="gnu3dkit/"&gt;gnu3dkit&lt;/a&gt;,</em></ins></span>
 &lt;a href="abcsh/"&gt;abcsh&lt;/a&gt;,
 &lt;a href="awacs/"&gt;awacs&lt;/a&gt;,
 &lt;a href="cfs-el/"&gt;cfs-el&lt;/a&gt;,
 &lt;a href="checker/"&gt;checker&lt;/a&gt;,
 &lt;a href="cons/"&gt;cons&lt;/a&gt;,
-&lt;a href="dgs/"&gt;dgs&lt;/a&gt; (display&nbsp;ghostscript),
+&lt;a <span class="removed"><del><strong>href="dgs/"&gt;dgs&lt;/a&gt; (display&nbsp;ghostscript),</strong></del></span> <span class="inserted"><ins><em>href="dbmanual/"&gt;dbmanual&lt;/a&gt;,
+&lt;a href="dgs/"&gt;dgs&lt;/a&gt;,</em></ins></span>
 &lt;a href="dld/"&gt;dld&lt;/a&gt;,
 &lt;a href="dotgnu/"&gt;dotgnu&lt;/a&gt;,
 &lt;a href="dotgnu-pnet/"&gt;dotgnu-pnet&lt;/a&gt;,
-&lt;a href="http://directory.fsf.org/project/DrGenius/"&gt;dr.genius&lt;/a&gt;,
+&lt;a <span class="removed"><del><strong>href="http://directory.fsf.org/project/DrGenius/"&gt;dr.genius&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="dotgnu-see/"&gt;dotgnu-see&lt;/a&gt;,
+&lt;a href="drgenius/"&gt;drgenius&lt;/a&gt;,</em></ins></span>
 &lt;a href="elib/"&gt;elib&lt;/a&gt;,
 &lt;a href="fcrypt/"&gt;fcrypt&lt;/a&gt;,
 &lt;a href="ffp/"&gt;ffp&lt;/a&gt;,
 &lt;a href="fhp/"&gt;fhp&lt;/a&gt;,
-&lt;a href="free/"&gt;free&nbsp;(gnu.free)&lt;/a&gt;,
-&lt;a href="gcron/"&gt;gcron&lt;/a&gt; (see &lt;a href="mcron/"&gt;mcron&lt;/a&gt;),
+&lt;a <span class="removed"><del><strong>href="free/"&gt;free&nbsp;(gnu.free)&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="free/"&gt;free&lt;/a&gt;,</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="gcron/"&gt;gcron&lt;/a&gt; (see &lt;a href="mcron/"&gt;mcron&lt;/a&gt;),</strong></del></span> <span class="inserted"><ins><em>href="gcron/"&gt;gcron&lt;/a&gt;,</em></ins></span>
 &lt;a href="gfe/"&gt;gfe&lt;/a&gt;,
-&lt;a href="http://directory.fsf.org/GNU/ggv.html"&gt;ggv&lt;/a&gt; (see &lt;a href="gv/"&gt;gv&lt;/a&gt;),
-gicqd,
-&lt;a href="http://directory.fsf.org/project/giptables/"&gt;giptables&lt;/a&gt;,
+&lt;a <span class="removed"><del><strong>href="http://directory.fsf.org/GNU/ggv.html"&gt;ggv&lt;/a&gt; (see</strong></del></span> <span class="inserted"><ins><em>href="ggv/"&gt;ggv&lt;/a&gt;,</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="gv/"&gt;gv&lt;/a&gt;),
+gicqd,</strong></del></span> <span class="inserted"><ins><em>href="gicqd/"&gt;gicqd&lt;/a&gt;,</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="http://directory.fsf.org/project/giptables/"&gt;giptables&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="giptables/"&gt;giptables&lt;/a&gt;,</em></ins></span>
 &lt;a href="gmorph/"&gt;gmorph&lt;/a&gt;,
-&lt;a href="http://directory.fsf.org/project/gnochive/"&gt;gnochive&lt;/a&gt;,
-gnotary,
-&lt;a href="http://directory.fsf.org/project/gnotepad/"&gt;gnotepad+&lt;/a&gt;,
-gnubios,
+&lt;a <span class="removed"><del><strong>href="http://directory.fsf.org/project/gnochive/"&gt;gnochive&lt;/a&gt;,
+gnotary,</strong></del></span> <span class="inserted"><ins><em>href="gnochive/"&gt;gnochive&lt;/a&gt;,
+&lt;a href="gnotary/"&gt;gnotary&lt;/a&gt;,
+&lt;a href="gnotepad/"&gt;gnotepad&lt;/a&gt;,</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="http://directory.fsf.org/project/gnotepad/"&gt;gnotepad+&lt;/a&gt;,
+gnubios,</strong></del></span> <span class="inserted"><ins><em>href="gnubios/"&gt;gnubios&lt;/a&gt;,</em></ins></span>
 &lt;a href="gnu-arch/"&gt;gnu-arch&lt;/a&gt;,
 &lt;a href="gnu-queue/"&gt;gnu-queue&lt;/a&gt;,
-gnucad,
+<span class="removed"><del><strong>gnucad,</strong></del></span>
+<span class="inserted"><ins><em>&lt;a href="gnucad/"&gt;gnucad&lt;/a&gt;,
+&lt;a href="gnue-sb/"&gt;gnue-sb&lt;/a&gt;,</em></ins></span>
 &lt;a href="gnufi/"&gt;gnufi&lt;/a&gt;,
-gnupedia (see &lt;a href="http://wikipedia.org"&gt;wikipedia&lt;/a&gt;),
+<span class="removed"><del><strong>gnupedia (see</strong></del></span>
+&lt;a <span class="removed"><del><strong>href="http://wikipedia.org"&gt;wikipedia&lt;/a&gt;),</strong></del></span> <span class="inserted"><ins><em>href="gnupedia/"&gt;gnupedia&lt;/a&gt;,</em></ins></span>
 &lt;a href="gnuskies/"&gt;gnuskies&lt;/a&gt;,
 &lt;a href="gnusql/"&gt;gnusql&lt;/a&gt;,
 &lt;a href="gnustep-db/"&gt;gnustep-db&lt;/a&gt;,
@@ -279,28 +283,41 @@ gnupedia (see &lt;a href="http://wikipedia.org"&gt;wikipedia&lt;/a&gt;),
 &lt;a href="goose/"&gt;goose&lt;/a&gt;,
 &lt;a href="gphoto/"&gt;gphoto&lt;/a&gt;,
 &lt;a href="graphics/"&gt;graphics&lt;/a&gt;,
-grover,
+<span class="removed"><del><strong>grover,</strong></del></span>
+<span class="inserted"><ins><em>&lt;a href="grover/"&gt;grover&lt;/a&gt;,</em></ins></span>
 &lt;a href="gtkeditor/"&gt;gtkeditor&lt;/a&gt;,
 &lt;a href="gtkeyboard/"&gt;gtkeyboard&lt;/a&gt;,
 &lt;a href="guss/"&gt;guss&lt;/a&gt;,
 &lt;a href="hegemonie/"&gt;hegemonie&lt;/a&gt;,
-isofsmk,
+<span class="removed"><del><strong>isofsmk,</strong></del></span>
+<span class="inserted"><ins><em>&lt;a href="hydrant/"&gt;hydrant&lt;/a&gt;,
+&lt;a href="isofsmk/"&gt;isofsmk&lt;/a&gt;,</em></ins></span>
 &lt;a href="jdresolve/"&gt;jdresolve&lt;/a&gt;,
-lengualibre,
+<span class="removed"><del><strong>lengualibre,
 leonardo,
-libopts (see &lt;a href="autogen/"&gt;autogen&lt;/a&gt;),
-mana,
+libopts (see</strong></del></span>
+&lt;a <span class="removed"><del><strong>href="autogen/"&gt;autogen&lt;/a&gt;),
+mana,</strong></del></span> <span class="inserted"><ins><em>href="lengualibre/"&gt;lengualibre&lt;/a&gt;,
+&lt;a href="leonardo/"&gt;leonardo&lt;/a&gt;,
+&lt;a href="libcvs-spec/"&gt;libcvs-spec&lt;/a&gt;,
+&lt;a href="libopts/"&gt;libopts&lt;/a&gt;,
+&lt;a href="m68hc11/"&gt;m68hc11&lt;/a&gt;,
+&lt;a href="mana/"&gt;mana&lt;/a&gt;,
+&lt;a href="mathmoon/"&gt;mathmoon&lt;/a&gt;,</em></ins></span>
 &lt;a href="messenger/"&gt;messenger&lt;/a&gt;,
 &lt;a href="mgcp/"&gt;mgcp&lt;/a&gt;,
 &lt;a href="mll2html/"&gt;mll2html&lt;/a&gt;,
 &lt;a href="myserver/"&gt;myserver&lt;/a&gt;,
 &lt;a href="obst/"&gt;obst&lt;/a&gt;,
 &lt;a href="octal/"&gt;octal&lt;/a&gt;,
-p2c,
+<span class="removed"><del><strong>p2c,</strong></del></span>
+<span class="inserted"><ins><em>&lt;a href="p2c/"&gt;p2c&lt;/a&gt;,</em></ins></span>
 &lt;a href="packaging/"&gt;packaging&lt;/a&gt;,
-&lt;a href="patchwork/"&gt;patchwork&lt;/a&gt;,
+&lt;a <span class="inserted"><ins><em>href="paperclips/"&gt;paperclips&lt;/a&gt;,
+&lt;a</em></ins></span> href="patchwork/"&gt;patchwork&lt;/a&gt;,
 &lt;a href="phpgroupware/"&gt;phpgroupware&lt;/a&gt;,
-&lt;a href="pips/"&gt;pips&lt;/a&gt;,
+&lt;a <span class="inserted"><ins><em>href="pier/"&gt;pier&lt;/a&gt;,
+&lt;a</em></ins></span> href="pips/"&gt;pips&lt;/a&gt;,
 &lt;a href="poc/"&gt;poc&lt;/a&gt;,
 &lt;a href="proto/"&gt;proto&lt;/a&gt;,
 &lt;a href="radar/"&gt;radar&lt;/a&gt;,
@@ -309,14 +326,18 @@ p2c,
 &lt;a href="snakecharmer/"&gt;snakecharmer&lt;/a&gt;,
 &lt;a href="songanizer/"&gt;songanizer&lt;/a&gt;,
 &lt;a href="sourceinstall/"&gt;sourceinstall&lt;/a&gt;,
-sovix,
+<span class="removed"><del><strong>sovix,</strong></del></span>
+<span class="inserted"><ins><em>&lt;a href="sovix/"&gt;sovix&lt;/a&gt;,</em></ins></span>
 &lt;a href="sweater/"&gt;sweater&lt;/a&gt;,
 &lt;a href="sxml/"&gt;sxml&lt;/a&gt;,
 &lt;a href="toutdoux/"&gt;toutdoux&lt;/a&gt;,
-&lt;a href="vmslib/"&gt;vmslib&lt;/a&gt;,
-&lt;a href="webpublish/"&gt;webpublish&lt;/a&gt;,
+&lt;a <span class="inserted"><ins><em>href="url/"&gt;url&lt;/a&gt;,
+&lt;a</em></ins></span> href="vmslib/"&gt;vmslib&lt;/a&gt;,
+&lt;a <span class="inserted"><ins><em>href="vtags/"&gt;vtags&lt;/a&gt;,
+&lt;a</em></ins></span> href="webpublish/"&gt;webpublish&lt;/a&gt;,
 &lt;a href="xbase/"&gt;xbase&lt;/a&gt;,
-&lt;a href="xinfo/"&gt;xinfo&lt;/a&gt;,
+&lt;a <span class="inserted"><ins><em>href="xhippo/"&gt;xhippo&lt;/a&gt;,
+&lt;a</em></ins></span> href="xinfo/"&gt;xinfo&lt;/a&gt;,
 &lt;a href="xmhtml/"&gt;xmhtml&lt;/a&gt;,
 &lt;a href="zebra/"&gt;zebra&lt;/a&gt;.
 &lt;/p&gt;
@@ -371,7 +392,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2015, 2016 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2016, 2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -381,11 +402,12 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2016/07/11 08:35:15 $
+$Date: 2019/01/20 16:59:09 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

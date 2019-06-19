@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.77</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.86</em></ins></span> --&gt;
 &lt;title&gt;Avoiding Ruinous Compromises
 - GNU Project - Free Software Foundation&lt;/title&gt;
 <span class="inserted"><ins><em>&lt;style type="text/css" media="print,screen"&gt;
@@ -28,7 +28,32 @@ span.inserted { background-color: #2f2; color: #000; }
     -opera-border-radius: 1em;
   }
  .quote.imgright { margin: .3em 1em 1em 1em; }
- .quote b { font-style: normal; }
+ .quote {
+    font-style: italic;
+  }
+ .quote b {
+    font-style: normal;
+    font-weight: normal;
+  }
+ .imgleft {
+    width: 18em;
+    max-width: 100%;
+ }
+
+@media (max-width:50em) {
+ .imgleft, .imgright {
+     float: none;
+     display: block;
+     margin: auto;
+  }
+ .quote {
+     max-width: none; width: auto;
+     margin: 1em 10%;
+  }  
+}
+@media (min-width:50em) {
+  .quote { max-width: 40%; }
+}
 --&gt;
 &lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/philosophy/po/compromise.translist" --&gt;
@@ -39,7 +64,7 @@ span.inserted { background-color: #2f2; color: #000; }
 background-color: #ececec; padding: 1em; -moz-border-radius: 1em;
 margin-top: 4em;"&gt;&lt;p&gt;&lt;em&gt;&ldquo;Twenty-five</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;p&gt;by &lt;strong&gt;Richard Stallman&lt;/strong&gt;&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;p class="byline"&gt;by Richard Stallman&lt;/p&gt;
 
 &lt;blockquote class="quote imgright"&gt;&lt;p&gt;&ldquo;Twenty-five</em></ins></span> years
 ago &lt;a href="/gnu/initial-announcement.html"&gt;on September 27, 1983, I
@@ -92,7 +117,7 @@ don't fully agree with the groups behind them.&lt;/p&gt;
 
 &lt;p&gt;But we reject certain compromises even though many others in our
 community are willing to make them.  For instance,
-we &lt;a href="/philosophy/free-system-distribution-guidelines.html"&gt;
+we &lt;a <span class="removed"><del><strong>href="/philosophy/free-system-distribution-guidelines.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/distros/free-system-distribution-guidelines.html"&gt;</em></ins></span>
 endorse only the GNU/Linux distributions&lt;/a&gt; that have policies not to
 include nonfree software or lead users to install it.  To endorse
 nonfree distributions would be a &lt;acronym title="ruinous
@@ -114,7 +139,7 @@ such as price and convenience.&lt;/p&gt;
 &lt;p&gt;Dale Carnegie's classic self-help book, &lt;cite&gt;How to Win Friends and
 Influence People&lt;/cite&gt;, advises that the most effective way to
 persuade someone to do something is to present arguments that appeal
-to his values.  There are ways we can appeal to the consumer values
+to <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>per</em></ins></span> values.  There are ways we can appeal to the consumer values
 typical in our society.  For instance, free software obtained gratis
 can save the user money.  Many free programs are convenient and
 reliable, too.  Citing those practical benefits has succeeded in
@@ -129,13 +154,13 @@ source&rdquo; and its associated rhetoric do.&lt;/p&gt;
 
 &lt;p&gt;That approach can get us only part way to the goal of freedom.  People
 who use free software only because it is convenient will stick with it
-only as long as it is convenient.  And they will see no reason not to
-use convenient proprietary programs along with it.&lt;/p&gt;
+only as long as it is <span class="inserted"><ins><em>more</em></ins></span> convenient.  And they will see no reason not
+to use convenient proprietary programs along with it.&lt;/p&gt;
 
 &lt;p&gt;The philosophy of open source presupposes and appeals to consumer
 values, and this affirms and reinforces them.  That's why we
-&lt;a href="/philosophy/open-source-misses-the-point.html"&gt;do not support
-open source.&lt;/a&gt;&lt;/p&gt;
+&lt;a href="/philosophy/open-source-misses-the-point.html"&gt;do not <span class="removed"><del><strong>support</strong></del></span>
+<span class="inserted"><ins><em>advocate</em></ins></span> open source.&lt;/a&gt;&lt;/p&gt;
 
 &lt;img src="/graphics/gnulaptop.png" <span class="removed"><del><strong>alt="" style="float: right;"</strong></del></span>
      <span class="inserted"><ins><em>alt=" [Levitating Gnu with a laptop] " class="imgright"</em></ins></span> /&gt;
@@ -202,7 +227,7 @@ to keep our values straight.&lt;/p&gt;
 &lt;p&gt;If you want to move to free software without compromising the goal
 of freedom, look at &lt;a href="http://www.fsf.org/resources"&gt;the FSF's
 resources area&lt;/a&gt;.  It lists hardware and machine configurations that
-work with free software, &lt;a href="/distros"&gt; totally free GNU/Linux
+work with free software, &lt;a <span class="removed"><del><strong>href="/distros"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/distros/distros.html"&gt;</em></ins></span> totally free GNU/Linux
 distros&lt;/a&gt; to install, and &lt;a href="http://directory.fsf.org/"&gt;
 thousands of free software packages&lt;/a&gt; that
 work in a 100 percent free software environment.  If you want to help the
@@ -215,7 +240,7 @@ and argue from them.&lt;/p&gt;
 wrong place.  Compromise is essential to achieve an ambitious goal,
 but beware of compromises that lead away from the goal.&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr <span class="removed"><del><strong>/&gt;</strong></del></span> <span class="inserted"><ins><em>class="column-limit"/&gt;</em></ins></span>
 
 &lt;p&gt;
 For a similar point in a different area of life,
@@ -253,12 +278,13 @@ href="/server/standards/README.translations.html"&gt;Translations README&lt;/a&g
 information on coordinating and submitting translations of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2008, <span class="removed"><del><strong>2009</strong></del></span> <span class="inserted"><ins><em>2009, 2014, 2015</em></ins></span> &lt;a href="http://www.stallman.org/"&gt;Richard
+&lt;p&gt;Copyright &copy; 2008, <span class="removed"><del><strong>2009</strong></del></span> <span class="inserted"><ins><em>2009, 2014, 2015, 2017, 2018, 2019</em></ins></span> &lt;a href="http://www.stallman.org/"&gt;Richard
 Stallman&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative
-Commons Attribution-NoDerivs 3.0 United States License&lt;/a&gt;.&lt;/p&gt;
+<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
+<span class="inserted"><ins><em>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
+Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
@@ -266,11 +292,12 @@ Commons Attribution-NoDerivs 3.0 United States License&lt;/a&gt;.&lt;/p&gt;
 
 <span class="inserted"><ins><em>&lt;p</em></ins></span> class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2015/05/23 05:09:27 $
+$Date: 2019/04/11 13:00:43 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

@@ -11,23 +11,32 @@
 <p><strong>You may be running nonfree programs on your computer every
 day without realizing it&mdash;through your web browser.</strong></p>
 
+<!-- any links that used to point to the appendices should point to
+     free-your-javascript.html instead.  -->
+
+<blockquote>
+<p>Webmasters: there are
+<a href="/software/librejs/free-your-javascript.html">several ways</a>
+to indicate the license of JavaScript programs in a web site.</p>
+</blockquote>
+
 <p>In the free software community, the idea that nonfree programs
-mistreat their users is familiar.  Some of us refuse entirely to
-install proprietary software, and many others consider nonfreedom a
-strike against the program.  Many users are aware that this issue
-applies to the plug-ins that browsers offer to install, since they can
-be free or nonfree.</p>
+mistreat their users is familiar.  Some of us defend our freedom by
+rejecting all proprietary software on our computers.  Many others
+recognize nonfreeness as a strike against the program.</p>
 
-<p>But browsers run other nonfree programs which they don't ask you
-about or even tell you about&mdash;programs that web pages contain or
-link to.  These programs are most often written in JavaScript, though
-other languages are also used.</p>
+<p>Many users are aware that this issue applies to the plug-ins that
+browsers offer to install, since they can be free or nonfree.  But
+browsers run other nonfree programs which they don't ask you about, or
+even tell you about&mdash;programs that web pages contain or link to.
+These programs are most often written in JavaScript, though other
+languages are also used.</p>
 
-<p>JavaScript (officially called ECMAScript, but few use that name) was
-once used for minor frills in web pages, such as cute but inessential
-navigation and display features.  It was acceptable to consider these
-as mere extensions of HTML markup, rather than as true software; they
-did not constitute a significant issue.</p>
+<p>JavaScript (officially called ECMAScript, but few use that name)
+was once used for minor frills in web pages, such as cute but
+inessential navigation and display features.  It was acceptable to
+consider these as mere extensions of HTML markup, rather than as true
+software, and disregard the issue.</p>
 
 <p>Many sites still use JavaScript that way, but some use it for major
 programs that do large jobs.  For instance, Google Docs tries to download into
@@ -143,8 +152,9 @@ Our tentative policy is to consider a JavaScript program nontrivial if:</p>
   </li>
 </ul>
 
-<p>How do we tell whether the JavaScript code is free?  At the end of
-this article we propose a convention by which a nontrivial JavaScript
+<p>How do we tell whether the JavaScript code is free?  In a <a 
+href="/licenses/javascript-labels.html">separate article</a>,
+we propose a method by which a nontrivial JavaScript
 program in a web page can state the URL where its source code is
 located, and can state its license too, using stylized comments.</p>
 
@@ -180,84 +190,19 @@ operators saying they should free or remove the JavaScript code in the
 site.  Please don't hesitate to enable JavaScript temporarily to do
 that&mdash;but remember to disable it again afterwards.</p>
 
-<p><strong>Thank you to <a href="/people/people.html#mattlee">Matt Lee</a>
+<!-- any links that used to point to the appendices should point to
+     free-your-javascript.html instead.  -->
+
+<blockquote>
+<p>Webmasters: there are
+<a href="/software/librejs/free-your-javascript.html">several ways</a>
+to indicate the license of JavaScript programs in a web site.</p>
+</blockquote>
+
+<p><strong>Acknowledgements:</strong> I thank <a href="/people/people.html#mattlee">Matt Lee</a>
 and <a href="http://ejohn.org">John Resig</a> for their help in
-defining our proposed criterion, and to David Parunakian for
-helping to make me aware of the problem.</strong></p>
-
-<h3 id="AppendixA">Appendix A: a convention for releasing free JavaScript programs</h3>
-
-<p>For references to corresponding source code, we recommend</p>
-<pre dir="ltr">
-
-    // @source:
-
-</pre>
-
-<p>followed by the URL.  This satisfies the GNU GPL's requirement to
-distribute source code.  If the source is on a different site, you
-must take care
-to <a href="/licenses/gpl-faq.html#SourceAndBinaryOnDifferentSites">
-handle that properly</a>.  Source code is necessary for the program to
-be free.
-</p>
-
-<p>To indicate the license of the JavaScript code embedded in a page, we
-recommend putting the license notice between two notes of this form:</p>
-<pre dir="ltr">
-<!--TRANSLATORS: Do not translate these license notices.  The <pre>
-    elements have dir="ltr" explicitly set to cater for RTL languages.-->
-    @licstart  The following is the entire license notice for the 
-    JavaScript code in this page.
-    ...
-    @licend  The above is the entire license notice
-    for the JavaScript code in this page.
-
-</pre>
-<p>Of course, all of this should be contained in a multiline comment.</p>
-
-<p>The <a href="/licenses/gpl.html">GNU GPL</a>, like many other free
-software licenses, requires distribution of a copy of the license with
-both source and binary forms of the program.  However, the GNU GPL is
-long enough that including it in a page with a JavaScript program can
-be inconvenient.  You can remove that requirement, for code that you
-have the copyright on, with a license notice like this:</p>
-<pre dir="ltr">
-
-    Copyright (C) YYYY  Developer
-
-    The JavaScript code in this page is free software: you can
-    redistribute it and/or modify it under the terms of the GNU
-    General Public License (GNU GPL) as published by the Free Software
-    Foundation, either version 3 of the License, or (at your option)
-    any later version.  The code is distributed WITHOUT ANY WARRANTY;
-    without even the implied warranty of MERCHANTABILITY or FITNESS
-    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.
-
-    As additional permission under GNU GPL version 3 section 7, you
-    may distribute non-source (e.g., minimized or compacted) forms of
-    that code without the copy of the GNU GPL normally required by
-    section 4, provided you include this license notice and a URL
-    through which recipients can access the Corresponding Source.
-
-</pre>
-
-<p>I thank Jaffar Rumith for bringing this issue to my attention.</p>
-
-<h3 id="AppendixB">Appendix B: Publishing free JavaScript programs as
-  a webmaster</h3>
-
-<p>If you're a webmaster deploying free JavaScript software
-  on your site, clearly and consistently publishing information about
-  those files' licenses and source code helps your visitors make
-  sure that they're running free software, and help you comply with
-  license conditions.</p>
-
-<p>One method of stating the licenses is the one described above in
-  <a href="#AppendixA">Appendix A</a>.  A second
-  method, <a href="/licenses/javascript-labels.html"> JavaScript
-  license web labels</a>, can be more convenient for libraries of
-  minified JavaScript code, especially when you didn't write them.</p>
+defining our proposed criterion, and David Parunakian for
+bringing the problem to my attention.</p>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -306,7 +251,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2009-2013, 2016 Richard Stallman</p>
+<p>Copyright &copy; 2009-2013, 2016, 2017 Richard Stallman</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -316,7 +261,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2016/11/18 07:32:58 $
+$Date: 2017/06/04 17:28:22 $
 <!-- timestamp end -->
 </p>
 </div>

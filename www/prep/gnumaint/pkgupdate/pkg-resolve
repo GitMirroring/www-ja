@@ -1,0 +1,74 @@
+#!/bin/bash
+# $Id: pkg-resolve,v 1.1 2018/11/10 03:51:46 mikegerwitz Exp $
+# Resolve package names from version listing
+#
+#  Copyright (C) 2018 Mike Gerwitz
+#
+#  This program is free software: you can redistribute it and/or modify
+#  it under the terms of the GNU General Public License as published by
+#  the Free Software Foundation, either version 3 of the License, or
+#  (at your option) any later version.
+#
+#  This program is distributed in the hope that it will be useful,
+#  but WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#  GNU General Public License for more details.
+#
+#  You should have received a copy of the GNU General Public License
+#  along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+# This script is slow, but that is not of practical importance for now.
+##
+
+cd "$( dirname "$0" )"
+
+set -euo pipefail
+
+recfile=../rec/gnupackages.rec
+
+
+find-pkg()
+{
+  local -r pkg="${1?Missing source package string}"
+  local -r op="${2:-=}"
+
+  local -r unix="${pkg//[^a-zA-Z0-9-]/}"
+
+  # TODO: error if multiple
+  local -r result=$(
+    recsel -iC \
+           -e "package $op '$unix' || mundane_name $op '$pkg' || search_alias $op '$pkg'" \
+           -P package \
+           "$recfile" || echo "fail $pkg" >&2 )
+
+  test -n "$result" || return
+
+  # TODO: error if more than one
+  head -n1 <<< "$result"
+}
+
+
+resolve-pkg()
+{
+  local -r pkg="${1?Missing source package string}"
+  local -r clean=$( sed 's/^\(GNU\|FSF\) //i' <<< "$pkg" )
+
+  find-pkg "$pkg" = \
+    || find-pkg "$pkg" \~ \
+    || { test "$pkg" != "$clean" && resolve-pkg "$clean"; }
+}
+
+
+main()
+{
+  local date ver pkg src meta
+
+  while IFS=$'\t' read date ver pkg src meta; do
+    local respkg=$( resolve-pkg "$pkg" )
+    test -n "$respkg" || continue
+
+    echo -e "$date\t$ver\t$respkg\t$src\t$meta"
+  done
+}
+
+main "$@"

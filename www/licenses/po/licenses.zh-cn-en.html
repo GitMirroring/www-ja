@@ -1,19 +1,40 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.77 -->
+<!-- Parent-Version: 1.86 -->
 <title>Licenses
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/licenses/po/licenses.translist" -->
 <!--#include virtual="/server/banner.html" -->
 <h2>Licenses</h2>
 
+<div class="summary">
+<h3 class="no-display">Table of Contents</h3>
+<ul>
+  <li><a href="#Evaluation">Evaluating Licenses</a></li>
+  <li><a href="#CommonResources">Common Resources for our Software Licenses</a></li>
+  <li><a href="#GPL">The GNU General Public License</a></li>
+  <li><a href="#LGPL">The GNU Lesser General Public License</a></li>
+  <li><a href="#AGPL">The GNU Affero General Public License</a></li>
+  <li><a href="#FDL">The GNU Free Documentation License</a></li>
+  <li><a href="#Exceptions">Exceptions to GNU Licenses</a></li>
+  <li><a href="#LicenseURLs">License URLs</a></li>
+  <li><a href="#UnofficialTransl">Unofficial Translations</a></li>
+  <li><a href="#VerbatimCopying">Verbatim Copying and Distribution</a></li>
+  <li><a href="#FSLicenses">List of Free Software Licenses</a></li>
+  <li><a href="#WhatIsCopyleft">What Is Copyleft?</a></li>
+  <li><a href="#OtherWorks">Licenses for Other Types of Works</a></li>
+</ul>
+<hr class="no-display" />
+</div>
+
 <p>
 Published software should be <a href="/philosophy/free-sw.html">free
-software</a>.  To make it free software, you need to release it
-under a free software license.  We normally use the <a
-href="#GPL">GNU General Public License</a> (GNU GPL),
-but occasionally we use <a href="/licenses/license-list.html#SoftwareLicenses">other
-free software licenses</a>.  We use only licenses that are compatible
-with the GNU GPL for GNU software.
+software</a>.  To make it free software, you need to release it under
+a free software license.  We normally use the <a href="#GPL">GNU
+General Public License</a> (GNU GPL), specifying version 3 or any
+later version, but occasionally we
+use <a href="/licenses/license-list.html#SoftwareLicenses">other free
+software licenses</a>.  We use only licenses that are compatible with
+the GNU GPL for GNU software.
 </p>
 
 <p>
@@ -36,16 +57,21 @@ list reference, we have a page that names
 our <a href="/licenses/recommended-copylefts.html">recommended
 copyleft licenses</a>.</p>
 
-<p>We also have a page that discusses <a href="/philosophy/bsd.html">the BSD License Problem</a>.</p>
+<p>We also have a page that discusses <a href="/licenses/bsd.html">the BSD License Problem</a>.</p>
 
-<p>
-Our documentation licenses are currently being revised, and we welcome
-your comments on the proposed texts. Please
-visit <a href="http://gplv3.fsf.org">our license update site</a> to
-read the current drafts and participate in the process.
-</p>
+<h3 id="Evaluation">Evaluating Licenses</h3>
 
-<h3>Common Resources for our Software Licenses</h3>
+<p>If you come across a license not mentioned in our
+<a href="/licenses/license-list.html">license list</a>, you can ask us
+to evaluate whether it is a free license.  Please email a copy of the
+license (and the URL where you found it)
+to <a href="mailto:licensing@fsf.org">licensing@fsf.org</a>.  Our
+licensing experts in the staff and the board of directors will review
+it.  If the license has some unusual conditions, they may pose
+difficult philosophical problems, so we can't promise to decide
+quickly.</p>
+
+<h3 id="CommonResources">Common Resources for our Software Licenses</h3>
 
 <p>We have a number of resources to help people understand and use our
 various licenses:</p>
@@ -58,6 +84,8 @@ various licenses:</p>
   own software</a></li>
   <li><a href="/licenses/gpl-violation.html">What to do if you see a
   violation of a GNU license</a></li>
+  <li><a href="/licenses/license-compatibility.html">License Compatibility
+  and Relicensing</a></li>
   <li><a href="/licenses/license-list.html">List of Free Software Licenses</a></li>
   <li><a href="/philosophy/university.html">Releasing Free Software if
   you work at a university</a></li>
@@ -85,9 +113,12 @@ software packages.  The latest version is version 3.
       <a href="/licenses/gpl.html">HTML</a>,
       <a href="/licenses/gpl.txt">plain text</a>,
       <a href="/licenses/gpl.odt">ODF</a>,
-      <a href="/licenses/gpl.dbk">Docbook</a>,
-      <a href="/licenses/gpl.texi">Texinfo</a>, and
-      <a href="/licenses/gpl.tex">LaTeX</a>.
+      Docbook <a href="/licenses/gpl.dbk">v4</a> or 
+      <a href="/licenses/gpl.xml">v5</a>,
+      <a href="/licenses/gpl.texi">Texinfo</a>,
+      <a href="/licenses/gpl.tex">LaTeX</a>, 
+      <a href="/licenses/gpl.md">Markdown</a>, and
+      <a href="/licenses/gpl.rtf">RTF</a>.
 These documents are not formatted for standalone publishing, and
 are intended to be included in another document.</li>
   <li><a href="/licenses/quick-guide-gplv3.html">A Quick Guide to
@@ -108,8 +139,11 @@ all) GNU libraries.  The latest version is version 3.
       these formats:
       <a href="/licenses/lgpl.html">HTML</a>,
       <a href="/licenses/lgpl.txt">plain text</a>,
-      <a href="/licenses/lgpl.dbk">Docbook</a>, and
-      <a href="/licenses/lgpl.texi">Texinfo</a>.
+      <a href="/licenses/lgpl.dbk">Docbook</a>, 
+      <a href="/licenses/lgpl.texi">Texinfo</a>, 
+      <a href="/licenses/lgpl.md">Markdown</a>, 
+      <a href="/licenses/lgpl.odt">ODF</a>, and
+      <a href="/licenses/lgpl.rtf">RTF</a>.
 These documents are not formatted for standalone publishing, and
 are intended to be included in another document.</li>
   <li><a href="/licenses/why-not-lgpl.html">Why you shouldn't use
@@ -134,8 +168,11 @@ over a network.  The latest version is version 3.
       <a href="/licenses/agpl.html">HTML</a>,
       <a href="/licenses/agpl.txt">plain text</a>,
       <a href="/licenses/agpl.dbk">Docbook</a>,
-      <a href="/licenses/agpl.texi">Texinfo</a>, and
-      <a href="/licenses/agpl.tex">LaTeX</a>.
+      <a href="/licenses/agpl.texi">Texinfo</a>, 
+      <a href="/licenses/agpl.tex">LaTeX</a>, 
+      <a href="/licenses/agpl.md">Markdown</a>, 
+      <a href="/licenses/agpl.odt">ODF</a>, and
+      <a href="/licenses/agpl.rtf">RTF</a>.
 These documents are not formatted for standalone publishing, and
 are intended to be included in another document.</li>
   <li><a href="/licenses/why-affero-gpl.html">Why the Affero GPL</a></li>
@@ -155,9 +192,13 @@ is 1.3.
   <li>The GNU Free Documentation License text is available in these formats:
       <a href="/licenses/fdl.html">HTML</a>,
       <a href="/licenses/fdl.txt">plain text</a>,
-      <a href="/licenses/fdl.xml">Docbook</a>,
-      <a href="/licenses/fdl.texi">Texinfo</a>, and
-      <a href="/licenses/fdl.tex">LaTeX</a>.
+      Docbook <a href="/licenses/fdl.xml">v4</a> or 
+      <a href="/licenses/fdl-db5.xml">v5</a>, 
+      <a href="/licenses/fdl.texi">Texinfo</a>, 
+      <a href="/licenses/fdl.tex">LaTeX</a>, 
+      <a href="/licenses/fdl.md">Markdown</a>, 
+      <a href="/licenses/fdl.odt">ODF</a>, and
+      <a href="/licenses/fdl.rtf">RTF</a>.
 These documents are not formatted for standalone publishing, and
 are intended to be included in another document.</li>
   <li><a href="/licenses/why-gfdl.html">Why publishers should use
@@ -221,7 +262,7 @@ given license.  In those situations, you can use the following links
 <p>See also the <a href="old-licenses/">old licenses page</a>.</p>
 
 
-<h3>Unofficial Translations</h3>
+<h3 id="UnofficialTransl">Unofficial Translations</h3>
 
 <p>
 Legally speaking, the original (English) version of the licenses is what
@@ -242,23 +283,27 @@ they follow our regulations for unofficial translations:
 <h3 id="VerbatimCopying">Verbatim Copying and Distribution</h3>
 
 <p>The standard copyright terms for GNU web pages is now the <a
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.  It used to
-be (and for a few pages still is): <em><span class="highlight">Verbatim
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivs 4.0 International License</a>.  It used to
+be (and for a few pages still is):</p>
+
+<blockquote><p>Verbatim
 copying and distribution of this entire article are permitted worldwide,
 without royalty, in any medium, provided this notice is
-preserved</span>.</em> Please note the following commentary about this
+preserved.</p></blockquote>
+
+<p>Please note the following commentary about this
 &ldquo;verbatim license&rdquo; by Eben Moglen:</p>
 
-<p>
+<blockquote><p>
 &ldquo;Our intention in using the phrase &lsquo;verbatim copying in
 any medium&rsquo; is not to require retention of page headings and
 footers or other formatting features.  Retention of weblinks in both
 hyperlinked and non-hyperlinked media (as notes or some other form of
-printed URL in non-HTML media) is required&rdquo;.
-</p>
+printed URL in non-HTML media) is required.&rdquo;
+</p></blockquote>
 
-<h3>List of Free Software Licenses</h3>
+<h3 id="FSLicenses">List of Free Software Licenses</h3>
 
 <ul>
   <li>
@@ -325,7 +370,7 @@ only because of this.
 
 <p>
 Copyleft also helps programmers who want to contribute
-<a href="/software/software.html#HelpWriteSoftware">improvements</a> to
+<a href="/software/software.html#develop">improvements</a> to
 <a href="/philosophy/free-sw.html">free software</a> get permission to
 do that.  These programmers often work for companies or universities
 that would do almost anything to get more money.  A programmer may
@@ -385,7 +430,7 @@ provision that lets you alter the distribution terms to the ordinary
 GPL, so that you can copy code into another program covered by the GPL.
 </p>
 
-<h3>Licenses for Other Types of Works</h3>
+<h3 id="OtherWorks">Licenses for Other Types of Works</h3>
 
 <p>
 We believe that published software and documentation should be
@@ -439,7 +484,7 @@ of this article.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -454,20 +499,20 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2014 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2015, 2016, 2018 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2014/07/05 04:58:34 $
+$Date: 2018/12/15 14:46:20 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

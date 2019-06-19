@@ -1,0 +1,168 @@
+#!/bin/bash
+# $Id: mkspotlight,v 1.7 2018/12/27 02:27:24 mikegerwitz Exp $
+# Spotlight generation script
+#
+#  Copyright (C) 2018 Mike Gerwitz
+#
+#  This program is free software: you can redistribute it and/or modify
+#  it under the terms of the GNU General Public License as published by
+#  the Free Software Foundation, either version 3 of the License, or
+#  (at your option) any later version.
+#
+#  This program is distributed in the hope that it will be useful,
+#  but WITHOUT ANY WARRANTY; without even the implied warranty of
+#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#  GNU General Public License for more details.
+#
+#  You should have received a copy of the GNU General Public License
+#  along with this program.  If not, see <http://www.gnu.org/licenses/>.
+#
+# This script just automates parts of what Brandon Invergo conveyed to me
+# (Mike Gerwitz) via e-mail.  It is glue code around the existing
+# process.  It may or may not evolve over time.
+##
+
+set -euo pipefail
+
+declare -r makefile=spotlight.mk
+declare -r tmp=spotlight-tmp
+declare -r releases_out="$tmp/releases-this-month.gnu"
+
+declare -r editor="${EDITOR:-editor}"
+
+cd "$(dirname $0)"
+
+
+fail()
+{
+  local -r msg="${1?Missing failure message}"
+
+  echo "error: $msg" >&2
+  exit 1
+}
+
+
+cleanup()
+{
+  read -p 'Remove old spotlight (y/n)? '
+  test "$REPLY" == y || return 0
+
+  echo "cleaning old $tmp..."
+  rm -fv "$tmp"/*
+}
+
+
+package-exists()
+{
+  local -r pkg=${1?Missing package name}
+
+  test "$( recsel -ce "package = '$pkg'" rec/gnupackages.rec )" -gt 0
+}
+
+
+validate-pkgs()
+{
+  local line pkg
+
+  while read line; do
+    pkg=${line%%-[0-9-]*}
+
+    if ! package-exists "$pkg"; then
+      echo "# $line ($pkg not found in gnupackages.rec)"
+      continue
+    fi
+
+    echo "$line"
+  done
+}
+
+
+make-release-out()
+{
+  local -r last_date="${1?Missing last spotlight date}"
+
+  make -f "$makefile" END_DATE="$last_date"
+  test -f "$releases_out" || fail "didn't generate $releases_out!"
+
+  # comment out alpha and beta releases (which shouldn't be on ftp.gnu.org,
+  # but sometimes they are) so that they can be manually verified
+  sed -i 's/^.*\(-alpha\|-beta\)$/#&/' "$releases_out"
+
+  # prepend some useful text (from Brandon's original email); hopefully a
+  # lot of this will be automated as time goes on
+  cat - <( validate-pkgs < "$releases_out" ) > "$releases_out.tmp" <<EOF
+# From Brandon:
+# > Edit releases-this-month.gnu.  Normally this entails removing
+# > multiple releases of the same package (just keep the latest one),
+# > removing language packs (Icecat), dictionaries (aspell), patchsets
+# > (gnuhealth), and adding releases that weren't uploaded to the FTP
+# > server.  For that latter case, I don't methodically search for all
+# > packages; I just cross-check with the info-gnu release announcements
+# > and I double-check for the big ones: gnupg (normally announced on
+# > info-gnu) & gnutls (check the website).
+#
+# (All comments and empty lines will be removed.)
+
+EOF
+
+  # manually edit file
+  "$editor" "$releases_out.tmp"
+
+  # move into place without comments and remove temporary
+  # (*-ready is the ultimate destination)
+  sed '/^#/d;/^$/d' "$releases_out.tmp" > "$releases_out-ready"
+  rm "$releases_out.tmp" "$releases_out"
+}
+
+
+make-markdown()
+{
+  make -f "$makefile" markdown
+
+  # locate the markdown file
+  local -r md=spotlight/spotlight-"$( date +%Y-%m-%d )".md
+
+  test -f "$md" || fail 'error: missing spotlight/*.md output'
+
+  # some common replacements, to be added to over time (maybe extract into
+  # its own file for maintenance)
+  sed -i 's#software/tack#software/ncurses#;
+          s#software/gnuhealth-client#software/health#' \
+      "$md"
+
+  # manually edit final file
+  "$editor" "$md"
+
+  echo "send to campaigns@fsf.org: $md"
+}
+
+
+usage()
+{
+  cat <<EOF
+Usage: $0 LAST_SPOTLIGHT_DATE
+
+Guide generation of GNU Spotlight since last date.
+LAST_SPOTLIGHT_DATE must be of the format YYYYMMDD.
+EOF
+
+  exit 64  # EX_USAGE
+}
+
+
+main()
+{
+  local -r last_date="${1?Missing end date}"
+
+  # sanity check, mostly, since we're about to issue `rm'
+  test -f "$makefile" || fail "missing $makefile"
+
+  cleanup
+  make-release-out "$last_date"
+  make-markdown
+}
+
+
+test $# -gt 0 || usage
+
+main "$@"

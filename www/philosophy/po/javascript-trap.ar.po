@@ -5,11 +5,12 @@
 # Osama Khalid <osamak.wfm@gmail.com>, 2010.
 # Oct 2014: remove a wrong msgstr and retrieve old ones, trivially update a
 # few strings (T. Godefroy).
+# March 2017: clean up, link to LibreJS (shorten sentence aboutNoScript).
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: javascript-trap.html\n"
-"POT-Creation-Date: 2016-03-27 22:25+0000\n"
+"POT-Creation-Date: 2019-03-14 01:26+0000\n"
 "PO-Revision-Date: 2010-03-28 19:22+0200\n"
 "Last-Translator: Hossam Hossny <hossam@gnu.org>\n"
 "Language-Team: Arabic <>\n"
@@ -17,21 +18,18 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Outdated-Since: 2011-09-03 20:25-0300\n"
+"Outdated-Since: 2011-12-25 02:21+0000\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-# type: Content of: <h2>
 #. type: Content of: <h2>
 msgid "The JavaScript Trap"
 msgstr "مأزق جافاسكربت"
 
-# type: Content of: <p>
 #. type: Content of: <p>
 msgid "by <a href=\"http://www.stallman.org/\">Richard Stallman</a>"
 msgstr "بقلم <a href=\"http://www.stallman.org/\">ريتشارد ستولمن</a>"
 
-# type: Content of: <p>
 #. type: Content of: <p>
 msgid ""
 "<strong>You may be running nonfree programs on your computer every day "
@@ -40,47 +38,83 @@ msgstr ""
 "<strong>قد لا تدرك أنك تشغل برمجيات غير حرة يومًا على حاسوبك، عبر متصفحك.</"
 "strong>"
 
-# type: Content of: <p>
-#. type: Content of: <p>
+#. type: Content of: <blockquote><p>
 msgid ""
-"In the free software community, the idea that nonfree programs mistreat "
-"their users is familiar.  Some of us refuse entirely to install proprietary "
-"software, and many others consider nonfreedom a strike against the program.  "
-"Many users are aware that this issue applies to the plug-ins that browsers "
-"offer to install, since they can be free or nonfree."
+"Webmasters: there are <a href=\"/software/librejs/free-your-javascript.html"
+"\">several ways</a> to indicate the license of JavaScript programs in a web "
+"site."
+msgstr ""
+
+# | In the free software community, the idea that nonfree programs mistreat
+# | their users is familiar.  Some of us [-refuse entirely to install-]
+# | {+defend our freedom by rejecting all+} proprietary [-software, and many-]
+# | {+software on our computers.  Many+} others [-consider nonfreedom-]
+# | {+recognize nonfreeness as+} a strike against the program.
+#. type: Content of: <p>
+#, fuzzy
+#| msgid ""
+#| "In the free software community, the idea that nonfree programs mistreat "
+#| "their users is familiar.  Some of us refuse entirely to install "
+#| "proprietary software, and many others consider nonfreedom a strike "
+#| "against the program."
+msgid ""
+"In the free software community, the idea that <a href=\"/philosophy/free-"
+"software-even-more-important.html\"> any nonfree program mistreats its "
+"users</a> is familiar.  Some of us defend our freedom by rejecting all "
+"proprietary software on our computers.  Many others recognize nonfreeness as "
+"a strike against the program."
 msgstr ""
 "يعرف مجتمع البرمجيات الحرة أن البرامج غير الحرة تسيء لمستخدميها، ويرفض بعضنا "
 "بالكلية تثبيت البرمجيات المحتكرة، وآخرون كثيرون يعتبرون نقص الحرية عيبًا "
-"كبيرًا في البرنامج. كثير هم المستخدمون الذين يعرفون أن هذه القضية تنطبق على "
-"الملحقات التي توفرها المتصفحات، وأنها قد تكون حرة وغير حرة."
+"كبيرًا في البرنامج. "
 
-# type: Content of: <p>
 #. type: Content of: <p>
 msgid ""
-"But browsers run other nonfree programs which they don't ask you about or "
-"even tell you about&mdash;programs that web pages contain or link to.  These "
-"programs are most often written in JavaScript, though other languages are "
-"also used."
+"Many users are aware that this issue applies to the plug-ins that browsers "
+"offer to install, since they can be free or nonfree.  But browsers run other "
+"nonfree programs which they don't ask you about, or even tell you "
+"about&mdash;programs that web pages contain or link to.  These programs are "
+"most often written in JavaScript, though other languages are also used."
 msgstr ""
-"بيد أن المتصفحات تشغل برامج غير حرة أخرى لا تسألك عنها بل ولا تعلمك بوجودها، "
-"وهي البرامج التي تحتويها الصفحات أو تتصل بها. تُكتبت هذه البرامج غالبًا "
-"بجافاسكربت، لكن يمكن استخدام لغات أخرى أيضًا."
+"كثير هم المستخدمون الذين يعرفون أن هذه القضية تنطبق على الملحقات التي توفرها "
+"المتصفحات، وأنها قد تكون حرة وغير حرة. بيد أن المتصفحات تشغل برامج غير حرة "
+"أخرى لا تسألك عنها بل ولا تعلمك بوجودها، وهي البرامج التي تحتويها الصفحات أو "
+"تتصل بها. تُكتبت هذه البرامج غالبًا بجافاسكربت، لكن يمكن استخدام لغات أخرى "
+"أيضًا."
 
-# type: Content of: <p>
+# | JavaScript (officially called ECMAScript, but few use that name)  was once
+# | used for minor frills in web pages, such as cute but inessential
+# | navigation and display features.  It was acceptable to consider these as
+# | mere extensions of HTML markup, rather than as true [-software; they did
+# | not constitute a significant-] {+software, and disregard the+} issue.
 #. type: Content of: <p>
+#, fuzzy
+#| msgid ""
+#| "JavaScript (officially called ECMAScript, but few use that name) was once "
+#| "used for minor frills in web pages, such as cute but inessential "
+#| "navigation and display features.  It was acceptable to consider these as "
+#| "mere extensions of HTML markup, rather than as true software; they did "
+#| "not constitute a significant issue."
 msgid ""
-"JavaScript (officially called ECMAScript, but few use that name) was once "
+"JavaScript (officially called ECMAScript, but few use that name)  was once "
 "used for minor frills in web pages, such as cute but inessential navigation "
 "and display features.  It was acceptable to consider these as mere "
-"extensions of HTML markup, rather than as true software; they did not "
-"constitute a significant issue."
+"extensions of HTML markup, rather than as true software, and disregard the "
+"issue."
 msgstr ""
 "كانت جافاسكربت (التي تُسمّى رسميًا ECMAscript، لكن القليل فقط يستخدمون هذا "
 "الاسم) تُستخدم لإضافة تجميلات طفيفة على صفحات الوب، مثل خصائص مساعِدة للتصفح "
 "والعرض. يمكن أن تعتبر تلك امتدادًا لتعليم HTML، لا برمجيات حقيقة لأنها ليست "
 "مؤثرة."
 
-# type: Content of: <p>
+# | Many sites still use JavaScript that way, but some use it for major
+# | programs that do large jobs.  For instance, Google Docs [-downloads-]
+# | {+tries to download+} into your machine a JavaScript program which
+# | measures half a megabyte, in a compacted form that we could call
+# | Obfuscript because it has no comments and hardly any whitespace, and the
+# | method names are one letter long.  The source code of a program is the
+# | preferred form for modifying it; the compacted code is not source code,
+# | and the real source code of this program is not available to the user.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
@@ -93,14 +127,14 @@ msgstr ""
 #| "compacted code is not source code, and the real source code of this "
 #| "program is not available to the user."
 msgid ""
-"Many sites still use JavaScript that way, but some use it for major programs "
-"that do large jobs.  For instance, Google Docs tries to download into your "
-"machine a JavaScript program which measures half a megabyte, in a compacted "
-"form that we could call Obfuscript because it has no comments and hardly any "
-"whitespace, and the method names are one letter long.  The source code of a "
-"program is the preferred form for modifying it; the compacted code is not "
-"source code, and the real source code of this program is not available to "
-"the user."
+"Some sites still use JavaScript that way, but many use it for major programs "
+"that do large jobs.  For instance, Google Docs tries to install into your "
+"browser a JavaScript program which measures half a megabyte, in a compacted "
+"form that we could call Obfuscript.  This compacted form is made from the "
+"source code, by deleting the extra spaces that make the code readable and "
+"the explanatory remarks that make it comprehensible, and replacing each "
+"meaningful name in the code with an arbitrary short name so we can't tell "
+"what it is supposed to mean."
 msgstr ""
 "كثير من المواقع لا تزال تستخدم جافاسكربت بتلك الطريقة، لكن البعض الآخر "
 "يستخدمها لبرامج كبيرة تقوم بمهام كثيرة. فعلى سبيل المثال، تُنزّل مستندات غوغل "
@@ -112,12 +146,37 @@ msgstr ""
 
 #. type: Content of: <p>
 msgid ""
-"In addition to being nonfree, many of these programs are malware because "
-"they <a href=\"http://github.com/w3c/fingerprinting-guidance/"
-"issues/8\">snoop on the user</a>."
+"Part of the <a href=\"/philosophy/free-sw.html\">meaning of free software</"
+"a> is that users have access to the program's source code (its plan).  The "
+"source code of a program means the preferred form for programmers to "
+"modify&mdash;including helpful spacing, explanatory remarks, and meaningful "
+"names.  Compacted code is a bogus, useless substitute for source code; the "
+"real source code of these programs is not available to the users, so users "
+"cannot understand it; therefore the programs are nonfree."
 msgstr ""
 
-# type: Content of: <p>
+#. type: Content of: <p>
+msgid ""
+"In addition to being nonfree, many of these programs are <em>malware</em> "
+"because they <a href=\"http://github.com/w3c/fingerprinting-guidance/"
+"issues/8\">snoop on the user</a>.  Even nastier, some sites use services "
+"which record <a href=\"https://freedom-to-tinker.com/2017/11/15/no-"
+"boundaries-exfiltration-of-personal-data-by-session-replay-scripts/\">all "
+"the user's actions while looking at the page</a>.  The services supposedly "
+"&ldquo;redact&rdquo; the recordings to exclude some sensitive data that the "
+"web site shouldn't get.  But even if that works reliably, the whole purpose "
+"of these services is to give the web site other personal data that it "
+"shouldn't get."
+msgstr ""
+
+# | Browsers don't normally tell you when they load JavaScript programs. 
+# | [-Most-]  {+Some+} browsers have a way to turn off JavaScript entirely,
+# | but [-none of them can check for JavaScript programs that are nontrivial
+# | and nonfree.  Even-] {+even+} if you're aware of this issue, it would take
+# | you considerable trouble to identify {+the nontrivial nonfree programs+}
+# | and [-then-] block [-those programs.-] {+them.+}  However, even in the
+# | free software community most users are not aware of this issue; the
+# | browsers' silence tends to conceal it.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
@@ -142,17 +201,17 @@ msgstr ""
 "المتاعب عند محاولة التعرف على تلك البرامج ومن ثم حجبها؛ لكن -وحتى في مجتمع "
 "البرمجيات الحرة- لا يعلم المستخدمون عن هذه المشكلة، لأن صمت المتصفحات أخفاها."
 
-# type: Content of: <p>
+# | It is possible to release a JavaScript program as free software, by
+# | distributing the source code under a free software license.  {+If the
+# | program is self-contained&mdash;if its functioning and purpose are
+# | independent of the page it came in&mdash;that is fine; you can copy it to
+# | a file on your machine, modify it, and visit that file with a browser to
+# | run it.  But that is an unusual case.+}
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
 #| "It is possible to release a JavaScript program as free software, by "
-#| "distributing the source code under a free software license.  But even if "
-#| "the program's source is available, there is no easy way to run your "
-#| "modified version instead of the original.  Current free browsers do not "
-#| "offer a facility to run your own modified version instead of the one "
-#| "delivered in the page.  The effect is comparable to tivoization, although "
-#| "not quite so hard to overcome."
+#| "distributing the source code under a free software license."
 msgid ""
 "It is possible to release a JavaScript program as free software, by "
 "distributing the source code under a free software license.  If the program "
@@ -160,24 +219,25 @@ msgid ""
 "the page it came in&mdash;that is fine; you can copy it to a file on your "
 "machine, modify it, and visit that file with a browser to run it.  But that "
 "is an unusual case."
-msgstr ""
-"يمكن إصدار برامج جافاسكربت حرة، عبر توزيع الكود المصدري تحت رخصة حرة. لكن "
-"حتى لو توفر مصدر البرنامج، فلا توجد وسيلة سهلة لتشغيل نسختك المعدلة بدلا من "
-"الأصل. متصفحات الوب الحرة الموجودة حاليًا لا توفر وسيلة لتشغيل نسختلك المعدلة "
-"بدلا من الموجودة في الصفحة. إن الأثر مشابه لأثر التيفزة (Tivoization)، غير "
-"أن معالجته أسهل بكثير."
+msgstr "يمكن إصدار برامج جافاسكربت حرة، عبر توزيع الكود المصدري تحت رخصة حرة."
 
-# type: Content of: <p>
+# | [-But-]{+In the usual case, JavaScript programs are meant to work with a
+# | particular page or site, and the page or site depends on them to function.
+# |  Then another problem arises:+} even if the program's source is available,
+# | [-there is no easy way to run your modified version instead of the
+# | original.  Current free-] browsers do not offer a [-facility-] {+way+} to
+# | run your [-own-] modified version instead of the [-one delivered in the
+# | page.-] {+original when visiting that page or site.+}  The effect is
+# | comparable to tivoization, although {+in principle+} not quite so hard to
+# | overcome.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
-#| "It is possible to release a JavaScript program as free software, by "
-#| "distributing the source code under a free software license.  But even if "
-#| "the program's source is available, there is no easy way to run your "
-#| "modified version instead of the original.  Current free browsers do not "
-#| "offer a facility to run your own modified version instead of the one "
-#| "delivered in the page.  The effect is comparable to tivoization, although "
-#| "not quite so hard to overcome."
+#| "But even if the program's source is available, there is no easy way to "
+#| "run your modified version instead of the original.  Current free browsers "
+#| "do not offer a facility to run your own modified version instead of the "
+#| "one delivered in the page.  The effect is comparable to tivoization, "
+#| "although not quite so hard to overcome."
 msgid ""
 "In the usual case, JavaScript programs are meant to work with a particular "
 "page or site, and the page or site depends on them to function.  Then "
@@ -186,13 +246,20 @@ msgid ""
 "visiting that page or site.  The effect is comparable to tivoization, "
 "although in principle not quite so hard to overcome."
 msgstr ""
-"يمكن إصدار برامج جافاسكربت حرة، عبر توزيع الكود المصدري تحت رخصة حرة. لكن "
-"حتى لو توفر مصدر البرنامج، فلا توجد وسيلة سهلة لتشغيل نسختك المعدلة بدلا من "
-"الأصل. متصفحات الوب الحرة الموجودة حاليًا لا توفر وسيلة لتشغيل نسختلك المعدلة "
-"بدلا من الموجودة في الصفحة. إن الأثر مشابه لأثر التيفزة (Tivoization)، غير "
-"أن معالجته أسهل بكثير."
+"لكن حتى لو توفر مصدر البرنامج، فلا توجد وسيلة سهلة لتشغيل نسختك المعدلة بدلا "
+"من الأصل. متصفحات الوب الحرة الموجودة حاليًا لا توفر وسيلة لتشغيل نسختلك "
+"المعدلة بدلا من الموجودة في الصفحة. إن الأثر مشابه لأثر التيفزة "
+"(Tivoization)، غير أن معالجته أسهل بكثير."
 
-# type: Content of: <p>
+# | JavaScript is not the only language web sites use for programs sent to the
+# | user.  Flash supports programming through an extended variant of
+# | [-JavaScript.  We-] {+JavaScript; if we ever have a sufficiently complete
+# | free Flash player, we+} will need to [-study-] {+deal with+} the issue of
+# | {+nonfree+} Flash [-to make suitable recommendations.-] {+programs.+} 
+# | Silverlight seems likely to create a problem similar to Flash, except
+# | worse, since Microsoft uses it as a platform for nonfree codecs.  A free
+# | replacement for Silverlight does not do the job for the free world unless
+# | it normally comes with free replacement codecs.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
@@ -220,7 +287,6 @@ msgstr ""
 "تستخدم منصتها تلك للتراميز غير الحرة. لن يؤدي أي بديل حر لسلفرلايت مهمته في "
 "العالم الحر بدون أن يُصاحب ببدائل حرة للتراميز."
 
-# type: Content of: <p>
 #. type: Content of: <p>
 msgid ""
 "Java applets also run in the browser, and raise similar issues.  In general, "
@@ -237,23 +303,36 @@ msgid ""
 "It is theoretically possible to program in HTML and CSS, but in practice "
 "this capability is limited and inconvenient; merely to make it do something "
 "is an impressive hack.  Such programs ought to be free, but CSS is not a "
-"serious problem for users' freedom as of 2016."
+"serious problem for users' freedom as of 2019."
 msgstr ""
 
-# type: Content of: <p>
 #. type: Content of: <p>
+#, fuzzy
+#| msgid ""
+#| "A strong movement has developed that calls for web sites to communicate "
+#| "only through formats and protocols that are free (some say &quot;"
+#| "open&quot;); that is to say, whose documentation is published and which "
+#| "anyone is free to implement.  With the presence of programs in web pages, "
+#| "that criterion is necessary, but not sufficient.  JavaScript itself, as a "
+#| "format, is free, and use of JavaScript in a web site is not necessarily "
+#| "bad.  However, as we've seen above, it also isn't necessarily OK.  When "
+#| "the site transmits a program to the user, it is not enough for the "
+#| "program to be written in a documented and unencumbered language; that "
+#| "program must be free, too.  &ldquo;Only free programs transmitted to the "
+#| "user&rdquo; must become part of the criterion for proper behavior by web "
+#| "sites."
 msgid ""
 "A strong movement has developed that calls for web sites to communicate only "
 "through formats and protocols that are free (some say &quot;open&quot;); "
 "that is to say, whose documentation is published and which anyone is free to "
-"implement.  With the presence of programs in web pages, that criterion is "
-"necessary, but not sufficient.  JavaScript itself, as a format, is free, and "
-"use of JavaScript in a web site is not necessarily bad.  However, as we've "
-"seen above, it also isn't necessarily OK.  When the site transmits a program "
-"to the user, it is not enough for the program to be written in a documented "
-"and unencumbered language; that program must be free, too.  &ldquo;Only free "
-"programs transmitted to the user&rdquo; must become part of the criterion "
-"for proper behavior by web sites."
+"implement.  However, the presence of JavaScript programs in web pages makes "
+"that criterion insufficient.  The JavaScript language itself, as a format, "
+"is free, and use of JavaScript in a web site is not necessarily bad.  "
+"However, as we've seen above, it can be bad&mdash;if the JavaScript program "
+"is nonfree.  When the site transmits a program to the user, it is not enough "
+"for the program to be written in a documented and unencumbered language; "
+"that program must be free, too.  &ldquo;Transmits only free programs to the "
+"user&rdquo; must become part of the criterion for an ethical web site."
 msgstr ""
 "ثمة حركة قوية تدعو لأن تتواصل المواقع مع المستخدمين عبر الأنساق "
 "والبروتوكولات الحرة (التي يسميها البعض \"المفتوحة\")، أي التي توثيقها منشور "
@@ -265,7 +344,18 @@ msgstr ""
 "&rdquo;تُنقل البرمجيات الحرة وحدها إلى المستخدم&ldquo; جزءًا من معيار سلوك "
 "المواقع السليم."
 
-# type: Content of: <p>
+# | Silently loading and running nonfree programs is one among several issues
+# | raised by &quot;web applications&quot;.  The term &quot;web
+# | application&quot; was designed to disregard the fundamental distinction
+# | between software delivered to users and software running on [-the-] {+a+}
+# | server.  It can refer to a specialized client program running in a
+# | [-browser.-] {+browser; it can refer to specialized server software; it
+# | can refer to a specialized client program that works hand in hand with
+# | specialized server software.+}  The client and server sides raise
+# | different ethical issues, even if they are so closely integrated that they
+# | arguably form parts of a single program.  This article addresses only the
+# | issue of the client-side software.  We are addressing the server issue
+# | separately.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
@@ -273,13 +363,11 @@ msgstr ""
 #| "raised by &quot;web applications&quot;.  The term &quot;web "
 #| "application&quot; was designed to disregard the fundamental distinction "
 #| "between software delivered to users and software running on the server.  "
-#| "It can refer to a specialized client program running in a browser; it can "
-#| "refer to specialized server software; it can refer to a specialized "
-#| "client program that works hand in hand with specialized server software.  "
-#| "The client and server sides raise different ethical issues, even if they "
-#| "are so closely integrated that they arguably form parts of a single "
-#| "program.  This article addresses only the issue of the client-side "
-#| "software.  We are addressing the server issue separately."
+#| "It can refer to a specialized client program running in a browser.  The "
+#| "client and server sides raise different ethical issues, even if they are "
+#| "so closely integrated that they arguably form parts of a single program.  "
+#| "This article addresses only the issue of the client-side software.  We "
+#| "are addressing the server issue separately."
 msgid ""
 "Silently loading and running nonfree programs is one among several issues "
 "raised by &quot;web applications&quot;.  The term &quot;web "
@@ -293,28 +381,34 @@ msgid ""
 "addresses only the issue of the client-side software.  We are addressing the "
 "server issue separately."
 msgstr ""
-"إن مشكلة تحميل وتشغيل البرامج غير الحرة بصمت هي إحدى مشاكل \"تطبيقات الوب\". "
-"إن مصطلح \"تطبيق وب\" اختُرع لتجاهل الفرق الجوهري بين البرامج التي تُسلّم "
-"للمستخدم والبرامج التي تعمل على الخادوم، ,فيمكن أن يشير إلى برمجية تعمل "
-"خصيصًا في متصفح العميل؛ ويمكن أن يشير إلى برمجية تعمل خصيصًا في الخادوم. إن "
-"برمجيات جهة العميل وجهة الخادوم يسببان قضايا أخلاقية مختلفة، حتى لو كانا "
-"مدموجين ويمكن القول أنهما جزآن لبرنامج واحد. تتناول هذه المقالة مشكلة "
-"برمجيات جهة العميل، وسوف نناقش مشكلة الخادوم في مقالة أخرى."
+"إن مشكلة تحميل وتشغيل البرامج غير الحرة بصمت هي إحدى مشاكل ”تطبيقات الوب“. "
+"إن مصطلح ”تطبيق وب“ اختُرع لتجاهل الفرق الجوهري بين البرامج التي تُسلّم "
+"للمستخدم والبرامج التي تعمل على الخادوم. فيمكن أن يشير إلى برمجية تعمل خصيصًا "
+"في متصفح العميل؛ ويمكن أن يشير إلى برمجية تعمل خصيصًا في الخادوم. إن برمجيات "
+"جهة العميل وجهة الخادوم يسببان قضايا أخلاقية مختلفة، حتى لو كانا مدموجين "
+"ويمكن القول أنهما جزآن لبرنامج واحد. تتناول هذه المقالة مشكلة برمجيات جهة "
+"العميل، وسوف نناقش مشكلة الخادوم في مقالة أخرى."
 
-# type: Content of: <p>
+# | In practical terms, how can we deal with the problem of nonfree JavaScript
+# | programs in web sites? [-Here's a plan of action.-] {+The first step is to
+# | avoid running it.+}
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
-#| "In practical terms, how can we deal with the problem of non-free "
+#| "In practical terms, how can we deal with the problem of nonfree "
 #| "JavaScript programs in web sites? Here's a plan of action."
 msgid ""
-"In practical terms, how can we deal with the problem of nonfree JavaScript "
-"programs in web sites? The first step is to avoid running it."
+"In practical terms, how can we deal with the problem of nontrivial nonfree "
+"JavaScript programs in web sites? The first step is to avoid running it."
 msgstr ""
 "كيف يمكننا التعامل مع مشكلة برامج جافاسكربت غير الحرة في مواقع الوب؟ هنا خطة "
 "عملية."
 
-# type: Content of: <p>
+# | [-First,-]{+What do+} we [-need a practical criterion for nontrivial
+# | JavaScript programs.  Since &quot;nontrivial&quot;-] {+mean by
+# | &quot;nontrivial&quot;? It+} is a matter of degree, {+so+} this is a
+# | matter of designing a simple criterion that gives good results, rather
+# | than [-determining-] {+finding+} the one correct answer.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
@@ -331,58 +425,86 @@ msgstr ""
 "مسألة حكمية، فإن علينا تصميم معيار سهل يعطي نتائج جيدة بدلا من وضع إجابة "
 "محددة واحدة."
 
-# type: Content of: <p>
+# | Our [-proposal-] {+tentative policy+} is to consider a JavaScript program
+# | nontrivial [-if it makes an AJAX request, and consider it nontrivial if it
+# | defines methods and either loads an external script or is loaded as one.-]
+# | {+if:+}
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
 #| "Our proposal is to consider a JavaScript program nontrivial if it makes "
 #| "an AJAX request, and consider it nontrivial if it defines methods and "
 #| "either loads an external script or is loaded as one."
-msgid "Our tentative policy is to consider a JavaScript program nontrivial if:"
+msgid ""
+"Our current criterion is to consider a JavaScript program nontrivial if any "
+"of these conditions is met:"
 msgstr ""
 "نقترح أن يعتبر برنامج جافاسكربت كبيرًا إذا أجرى طلب AJAX، وأن يعتبر كبيرًا إذا "
 "عرّف طرقًا (methods) وإذا حمّل سكربتًا خارجيًا أو كان هو كذلك."
 
 #. type: Content of: <ul><li>
-msgid ""
-"it makes an AJAX request or is loaded along with scripts that make an AJAX "
-"request,"
+msgid "it is referred to as an external script (from another page)."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid "it declares an array more than 50 elements long."
 msgstr ""
 
 #. type: Content of: <ul><li>
 msgid ""
-"it loads external scripts dynamically or is loaded along with scripts that "
-"do,"
+"it defines a named entity (function or method) that calls anything other "
+"than a primitive."
 msgstr ""
 
 #. type: Content of: <ul><li>
 msgid ""
-"it defines functions or methods and either loads an external script (from "
-"html) or is loaded as one,"
+"it defines a named entity with more than three conditional constructs and "
+"loop construction."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid ""
+"code outside of named definitions calls anything but primitives and "
+"functions defined further up in the page."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid ""
+"code outside of named definitions contains more than three conditional "
+"constructs and loop construction, total."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid "it calls <b>eval</b>."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid "it does Ajax calls."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid ""
+"it uses bracket notation for dynamic object property access, which looks "
+"like <b><em>object</em>[<em>property</em>]</b>."
+msgstr ""
+
+#. type: Content of: <ul><li>
+msgid "it alters the DOM."
 msgstr ""
 
 #. type: Content of: <ul><li>
 msgid ""
 "it uses dynamic JavaScript constructs that are difficult to analyze without "
 "interpreting the program, or is loaded along with scripts that use such "
-"constructs.  These constructs are:"
+"constructs.  Specifically, using any other construct than a string literal "
+"with certain methods (<b>Obj.write</b>, <b>Obj.createElement</b>, and "
+"others)."
 msgstr ""
 
-#. type: Content of: <ul><li><ul><li>
-msgid "using the eval function,"
-msgstr ""
-
-#. type: Content of: <ul><li><ul><li>
-msgid "calling methods with the square bracket notation,"
-msgstr ""
-
-#. type: Content of: <ul><li><ul><li>
-msgid ""
-"using any other construct than a string literal with certain methods (Obj."
-"write, Obj.createElement, ...)."
-msgstr ""
-
-# type: Content of: <p>
+# | {+How do we tell whether the JavaScript code is free?+} At the end of this
+# | article we propose a convention by which a nontrivial JavaScript program
+# | in a web page can state the URL where its source code is located, and can
+# | state its license too, using stylized comments.
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
@@ -390,24 +512,30 @@ msgstr ""
 #| "JavaScript program in a web page can state the URL where its source code "
 #| "is located, and can state its license too, using stylized comments."
 msgid ""
-"How do we tell whether the JavaScript code is free? At the end of this "
-"article we propose a convention by which a nontrivial JavaScript program in "
-"a web page can state the URL where its source code is located, and can state "
-"its license too, using stylized comments."
+"How do we tell whether the JavaScript code is free? In a <a href=\"/licenses/"
+"javascript-labels.html\">separate article</a>, we propose a method by which "
+"a nontrivial JavaScript program in a web page can state the URL where its "
+"source code is located, and can state its license too, using stylized "
+"comments."
 msgstr ""
 "سوف نقترح في نهاية المقالة وسيلة يمكن عبرها لبرنامج جافاسكربت الكبير في صفحة "
 "الوب أن يشير إلى مسار كوده المصدري، ويمكن عبرها أن يشير إلى رخصته أيضًا "
 "باستخدام تعليق مُنسّق."
 
-# type: Content of: <p>
+# | Finally, we need to change free browsers to [-support freedom for users of
+# | pages with JavaScript.  First of all, browsers should be able to tell the
+# | user about-] {+detect and block+} nontrivial nonfree JavaScript
+# | [-programs, rather than running them.-] {+in web pages.  The program+} <a
+# | href=\"/software/librejs/\">LibreJS</a> [-does this.-] {+detects nonfree,
+# | nontrivial JavaScript in pages you visit, and blocks it.  LibreJS is
+# | included in IceCat, and available as an add-on for Firefox.+}
 #. type: Content of: <p>
 #, fuzzy
 #| msgid ""
 #| "Finally, we need to change free browsers to support freedom for users of "
 #| "pages with JavaScript.  First of all, browsers should be able to tell the "
-#| "user about nontrivial non-free JavaScript programs, rather than running "
-#| "them.  Perhaps <a href=\"https://addons.mozilla.org/en-US/firefox/"
-#| "addon/722\">NoScript</a> could be adapted to do this."
+#| "user about nontrivial nonfree JavaScript programs, rather than running "
+#| "them.  <a href=\"/software/librejs/\">LibreJS</a> does this."
 msgid ""
 "Finally, we need to change free browsers to detect and block nontrivial "
 "nonfree JavaScript in web pages.  The program <a href=\"/software/librejs/"
@@ -417,11 +545,9 @@ msgid ""
 msgstr ""
 "ينبغي علينا آخيرًا أن نُغيّر متصفحات الوب الحرة لتدعم حرية مستخدمي صفحات الوب "
 "التي تحتوي جافاسكربت. بداية يجب أن تتاح للمتصفحات خاصية إخبار المستخدمين "
-"بوجود برامج جافاسكربت كبيرة غير حرة قبل تشغيلها. ربما يمكن تكييف <a href="
-"\"https://addons.mozilla.org/en-US/firefox/addon/722\">NoScript</a> ليدعم "
-"ذلك."
+"بوجود برامج جافاسكربت كبيرة غير حرة قبل تشغيلها. <a href=\"/software/librejs/"
+"\">LibreJS</a> يدعم ذلك."
 
-# type: Content of: <p>
 #. type: Content of: <p>
 msgid ""
 "Browser users also need a convenient facility to specify JavaScript code to "
@@ -444,7 +570,6 @@ msgstr ""
 "ومواقع يمكن عبرها تبادل التغييرات. سوف يوصي مشروع غنو بالمواقع المُخصّص "
 "للتغييرات الحرة فقط."
 
-# type: Content of: <p>
 #. type: Content of: <p>
 msgid ""
 "These features will make it possible for a JavaScript program included in a "
@@ -470,174 +595,28 @@ msgid ""
 "disable it again afterwards."
 msgstr ""
 
-# type: Content of: <p>
 #. type: Content of: <p>
+#, fuzzy
+#| msgid ""
+#| "<strong>Thank you to <a href=\"/people/people.html#mattlee\">Matt Lee</a> "
+#| "and <a href=\"http://ejohn.org\">John Resig</a> for their help in "
+#| "defining our proposed criterion, and to David Parunakian for helping to "
+#| "make me aware of the problem.</strong>"
 msgid ""
-"<strong>Thank you to <a href=\"/people/people.html#mattlee\">Matt Lee</a> "
-"and <a href=\"http://ejohn.org\">John Resig</a> for their help in defining "
-"our proposed criterion, and to David Parunakian for helping to make me aware "
-"of the problem.</strong>"
+"<strong>Acknowledgements:</strong> I thank <a href=\"/people/people."
+"html#mattlee\">Matt Lee</a> and <a href=\"http://ejohn.org\">John Resig</a> "
+"for their help in defining our proposed criterion, and David Parunakian for "
+"bringing the problem to my attention."
 msgstr ""
 "<strong>شكرًا ل<a href=\"/people/people.html#mattlee\">Matt Lee</a> و <a href="
 "\"http://ejohn.org\">John Resig</a> على مساعدتهما في صياغة معيارنا المقترح، "
 "ولDavid Parunakian لإعلامي بالمشكلة.</strong>"
 
-# type: Content of: <h3>
-#. type: Content of: <h3>
-#, fuzzy
-#| msgid "Appendix: a convention for releasing free JavaScript programs"
-msgid "Appendix A: a convention for releasing free JavaScript programs"
-msgstr "ملحق: وسيلة لإصدار برامج جافاسكربت حرة."
-
-# type: Content of: <p>
-#. type: Content of: <p>
-msgid "For references to corresponding source code, we recommend"
-msgstr "للإشارة إلى الكود المصدري المرافق، نوصي باستخدام:"
-
-# type: Content of: <pre>
-#. type: Content of: <pre>
-#, no-wrap
-msgid ""
-"    // @source:\n"
-"\n"
-msgstr ""
-"    // @source:\n"
-"\n"
-
-#. type: Content of: <p>
-#, fuzzy
-#| msgid "followed by the URL."
-msgid ""
-"followed by the URL.  This satisfies the GNU GPL's requirement to distribute "
-"source code.  If the source is on a different site, you must take care to <a "
-"href=\"/licenses/gpl-faq.html#SourceAndBinaryOnDifferentSites\"> handle that "
-"properly</a>.  Source code is necessary for the program to be free."
-msgstr "يتبعها المسار."
-
-# type: Content of: <p>
-#. type: Content of: <p>
-msgid ""
-"To indicate the license of the JavaScript code embedded in a page, we "
-"recommend putting the license notice between two notes of this form:"
-msgstr ""
-"للإشارة إلى رخصة كود جافاسكربت المُضمّن في الصفحة، نوصي بوضع إخطار الرخصة بين "
-"ملاحظتين على هذا النحو:"
-
-# type: Content of: <pre>
-#. TRANSLATORS: Do not translate these license notices.  The <pre>
-#.     elements have dir="ltr" explicitly set to cater for RTL languages.
-#. type: Content of: <pre>
-#, no-wrap
-msgid ""
-"\n"
-"    @licstart  The following is the entire license notice for the \n"
-"    JavaScript code in this page.\n"
-"    ...\n"
-"    @licend  The above is the entire license notice\n"
-"    for the JavaScript code in this page.\n"
-"\n"
-msgstr ""
-"\n"
-"    @licstart  The following is the entire license notice for the \n"
-"    JavaScript code in this page.\n"
-"    ...\n"
-"    @licend  The above is the entire license notice\n"
-"    for the JavaScript code in this page.\n"
-"\n"
-
-# type: Content of: <p>
-#. type: Content of: <p>
-msgid "Of course, all of this should be contained in a multiline comment."
-msgstr "يجب أن يكون كل ذلك ضمن تعليق ذو أسطر عديدة."
-
-# type: Content of: <p>
-#. type: Content of: <p>
-msgid ""
-"The <a href=\"/licenses/gpl.html\">GNU GPL</a>, like many other free "
-"software licenses, requires distribution of a copy of the license with both "
-"source and binary forms of the program.  However, the GNU GPL is long enough "
-"that including it in a page with a JavaScript program can be inconvenient.  "
-"You can remove that requirement, for code that you have the copyright on, "
-"with a license notice like this:"
-msgstr ""
-"تطلب <a href=\"/licenses/gpl.html\">غنو جي&#8203;بي&#8203;إل</a> -مثل كثير "
-"من تراخيص البرمجيات الحرة الأخرى- توزيع نسخة من الرخصة مع المصدر والصيغة "
-"الثنائية للبرنامج. لكن غنو جي&#8203;بي&#8203;إل طويلة لدرجة تُصعّب من تضمينها "
-"في الصفحة مع برنامج جافاسكربت. يمكن أن تزيل هذا المُتطلّب من الكود الذي تملك "
-"أنت حقوق نشره عبر إخطار ترخيص كالآتي:"
-
-# type: Content of: <pre>
-#. type: Content of: <pre>
-#, no-wrap
-msgid ""
-"    Copyright (C) YYYY  Developer\n"
-"\n"
-"    The JavaScript code in this page is free software: you can\n"
-"    redistribute it and/or modify it under the terms of the GNU\n"
-"    General Public License (GNU GPL) as published by the Free Software\n"
-"    Foundation, either version 3 of the License, or (at your option)\n"
-"    any later version.  The code is distributed WITHOUT ANY WARRANTY;\n"
-"    without even the implied warranty of MERCHANTABILITY or FITNESS\n"
-"    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.\n"
-"\n"
-"    As additional permission under GNU GPL version 3 section 7, you\n"
-"    may distribute non-source (e.g., minimized or compacted) forms of\n"
-"    that code without the copy of the GNU GPL normally required by\n"
-"    section 4, provided you include this license notice and a URL\n"
-"    through which recipients can access the Corresponding Source.\n"
-"\n"
-msgstr ""
-"    Copyright (C) YYYY  Developer\n"
-"\n"
-"    The JavaScript code in this page is free software: you can\n"
-"    redistribute it and/or modify it under the terms of the GNU\n"
-"    General Public License (GNU GPL) as published by the Free Software\n"
-"    Foundation, either version 3 of the License, or (at your option)\n"
-"    any later version.  The code is distributed WITHOUT ANY WARRANTY;\n"
-"    without even the implied warranty of MERCHANTABILITY or FITNESS\n"
-"    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.\n"
-"\n"
-"    As additional permission under GNU GPL version 3 section 7, you\n"
-"    may distribute non-source (e.g., minimized or compacted) forms of\n"
-"    that code without the copy of the GNU GPL normally required by\n"
-"    section 4, provided you include this license notice and a URL\n"
-"    through which recipients can access the Corresponding Source.\n"
-"\n"
-
-# type: Content of: outside any tag (error?)
-#. type: Content of: <p>
-msgid "I thank Jaffar Rumith for bringing this issue to my attention."
-msgstr "أشكر Jaffar Rumith على لفت انتباهي لهذه القضية. "
-
-# type: Content of: <h3>
-#. type: Content of: <h3>
-msgid "Appendix B: Publishing free JavaScript programs as a webmaster"
-msgstr ""
-
-#. type: Content of: <p>
-msgid ""
-"If you're a webmaster deploying free JavaScript software on your site, "
-"clearly and consistently publishing information about those files' licenses "
-"and source code helps your visitors make sure that they're running free "
-"software, and help you comply with license conditions."
-msgstr ""
-
-#. type: Content of: <p>
-msgid ""
-"One method of stating the licenses is the one described above in <a href="
-"\"#AppendixA\">Appendix A</a>.  A second method, <a href=\"/licenses/"
-"javascript-labels.html\"> JavaScript license web labels</a>, can be more "
-"convenient for libraries of minified JavaScript code, especially when you "
-"didn't write them."
-msgstr ""
-
-# type: Content of: <div>
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.
 #. type: Content of: <div>
 msgid "*GNUN-SLOT: TRANSLATOR'S NOTES*"
 msgstr " "
 
-# type: Content of: <div><p>
 #. type: Content of: <div><div><p>
 msgid ""
 "Please send general FSF &amp; GNU inquiries to <a href=\"mailto:gnu@gnu.org"
@@ -652,7 +631,6 @@ msgstr ""
 "يرجى إرسال الوصلات المنقطعة وأي تصحيحات أو اقتراحات إلى <a href=\"mailto:"
 "webmasters@gnu.org\">&lt;webmasters@gnu.org&gt;</a>."
 
-# type: Content of: <div><p>
 #.  TRANSLATORS: Ignore the original text in this paragraph,
 #.         replace it with the translation of these two:
 #.         We work hard and do our best to provide accurate, good quality
@@ -677,29 +655,23 @@ msgstr ""
 "تنسيق وتقديم ترجمات موقعنا الإلكتروني، يرجى الاطلاع على الرابط التالي <a "
 "href=\"/server/standards/README.translations.html\">دليل الترجمة</a>."
 
-# type: Content of: <div><p>
+# | Copyright &copy; [-2009, 2010-] {+2009-2013, 2016, 2017+} Richard Stallman
 #. type: Content of: <div><p>
 #, fuzzy
 #| msgid "Copyright &copy; 2009, 2010 Richard Stallman"
-msgid "Copyright &copy; 2009-2013, 2016 Richard Stallman"
+msgid "Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019 Richard Stallman"
 msgstr "Copyright &copy; 2009، 2010 ريتشارد ستولمن"
 
 #. type: Content of: <div><p>
-#, fuzzy
-#| msgid ""
-#| "This page is licensed under a <a rel=\"license\" href=\"http://"
-#| "creativecommons.org/licenses/by-nd/3.0/us/\">Creative Commons Attribution-"
-#| "NoDerivs 3.0 United States License</a>."
 msgid ""
 "This page is licensed under a <a rel=\"license\" href=\"http://"
 "creativecommons.org/licenses/by-nd/4.0/\">Creative Commons Attribution-"
 "NoDerivatives 4.0 International License</a>."
 msgstr ""
 "هذا المُصنَّف مرخص بموجب <a rel=\"license\" href=\"http://creativecommons.org/"
-"licenses/by-nd/3.0/us/deed.ar\">رخصة المشاع الإبداعي نسب المصنف - منع "
-"الاشتقاق 3.0 الولايات المتحدة</a>."
+"licenses/by-nd/4.0/deed.ar\">رخصة المشاع الإبداعي نسب المصنف - منع الاشتقاق "
+"4.0 دولي</a>."
 
-# type: Content of: <div><div>
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.
 #. type: Content of: <div><div>
 msgid "*GNUN-SLOT: TRANSLATOR'S CREDITS*"
@@ -707,11 +679,105 @@ msgstr ""
 "ترجمها <a href=\"mailto:osamak.wfm@gmail.com\"><em>أسامة خالد</em></a><br />."
 "فريق الترجمة العربية بإشراف <em>حسام حسني</em>."
 
-# type: Content of: <div><p>
 #.  timestamp start 
 #. type: Content of: <div><p>
 msgid "Updated:"
 msgstr "حُدّثت:"
+
+#~ msgid "I thank Jaffar Rumith for bringing this issue to my attention."
+#~ msgstr "أشكر Jaffar Rumith على لفت انتباهي لهذه القضية. "
+
+#~ msgid "Appendix: a convention for releasing free JavaScript programs"
+#~ msgstr "ملحق: وسيلة لإصدار برامج جافاسكربت حرة."
+
+#~ msgid "For references to corresponding source code, we recommend"
+#~ msgstr "للإشارة إلى الكود المصدري المرافق، نوصي باستخدام:"
+
+#~ msgid ""
+#~ "    // @source:\n"
+#~ "\n"
+#~ msgstr ""
+#~ "    // @source:\n"
+#~ "\n"
+
+#~ msgid "followed by the URL."
+#~ msgstr "يتبعها المسار."
+
+#~ msgid ""
+#~ "To indicate the license of the JavaScript code embedded in a page, we "
+#~ "recommend putting the license notice between two notes of this form:"
+#~ msgstr ""
+#~ "للإشارة إلى رخصة كود جافاسكربت المُضمّن في الصفحة، نوصي بوضع إخطار الرخصة "
+#~ "بين ملاحظتين على هذا النحو:"
+
+#~ msgid ""
+#~ "\n"
+#~ "    @licstart  The following is the entire license notice for the \n"
+#~ "    JavaScript code in this page.\n"
+#~ "    ...\n"
+#~ "    @licend  The above is the entire license notice\n"
+#~ "    for the JavaScript code in this page.\n"
+#~ "\n"
+#~ msgstr ""
+#~ "\n"
+#~ "    @licstart  The following is the entire license notice for the \n"
+#~ "    JavaScript code in this page.\n"
+#~ "    ...\n"
+#~ "    @licend  The above is the entire license notice\n"
+#~ "    for the JavaScript code in this page.\n"
+#~ "\n"
+
+#~ msgid "Of course, all of this should be contained in a multiline comment."
+#~ msgstr "يجب أن يكون كل ذلك ضمن تعليق ذو أسطر عديدة."
+
+#~ msgid ""
+#~ "The <a href=\"/licenses/gpl.html\">GNU GPL</a>, like many other free "
+#~ "software licenses, requires distribution of a copy of the license with "
+#~ "both source and binary forms of the program.  However, the GNU GPL is "
+#~ "long enough that including it in a page with a JavaScript program can be "
+#~ "inconvenient.  You can remove that requirement, for code that you have "
+#~ "the copyright on, with a license notice like this:"
+#~ msgstr ""
+#~ "تطلب <a href=\"/licenses/gpl.html\">غنو جي&#8203;بي&#8203;إل</a> -مثل "
+#~ "كثير من تراخيص البرمجيات الحرة الأخرى- توزيع نسخة من الرخصة مع المصدر "
+#~ "والصيغة الثنائية للبرنامج. لكن غنو جي&#8203;بي&#8203;إل طويلة لدرجة تُصعّب "
+#~ "من تضمينها في الصفحة مع برنامج جافاسكربت. يمكن أن تزيل هذا المُتطلّب من "
+#~ "الكود الذي تملك أنت حقوق نشره عبر إخطار ترخيص كالآتي:"
+
+#~ msgid ""
+#~ "    Copyright (C) YYYY  Developer\n"
+#~ "\n"
+#~ "    The JavaScript code in this page is free software: you can\n"
+#~ "    redistribute it and/or modify it under the terms of the GNU\n"
+#~ "    General Public License (GNU GPL) as published by the Free Software\n"
+#~ "    Foundation, either version 3 of the License, or (at your option)\n"
+#~ "    any later version.  The code is distributed WITHOUT ANY WARRANTY;\n"
+#~ "    without even the implied warranty of MERCHANTABILITY or FITNESS\n"
+#~ "    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.\n"
+#~ "\n"
+#~ "    As additional permission under GNU GPL version 3 section 7, you\n"
+#~ "    may distribute non-source (e.g., minimized or compacted) forms of\n"
+#~ "    that code without the copy of the GNU GPL normally required by\n"
+#~ "    section 4, provided you include this license notice and a URL\n"
+#~ "    through which recipients can access the Corresponding Source.\n"
+#~ "\n"
+#~ msgstr ""
+#~ "    Copyright (C) YYYY  Developer\n"
+#~ "\n"
+#~ "    The JavaScript code in this page is free software: you can\n"
+#~ "    redistribute it and/or modify it under the terms of the GNU\n"
+#~ "    General Public License (GNU GPL) as published by the Free Software\n"
+#~ "    Foundation, either version 3 of the License, or (at your option)\n"
+#~ "    any later version.  The code is distributed WITHOUT ANY WARRANTY;\n"
+#~ "    without even the implied warranty of MERCHANTABILITY or FITNESS\n"
+#~ "    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.\n"
+#~ "\n"
+#~ "    As additional permission under GNU GPL version 3 section 7, you\n"
+#~ "    may distribute non-source (e.g., minimized or compacted) forms of\n"
+#~ "    that code without the copy of the GNU GPL normally required by\n"
+#~ "    section 4, provided you include this license notice and a URL\n"
+#~ "    through which recipients can access the Corresponding Source.\n"
+#~ "\n"
 
 #~ msgid ""
 #~ "This page is licensed under a <a rel=\"license\" href=\"http://"

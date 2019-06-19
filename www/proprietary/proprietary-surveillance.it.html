@@ -1,4 +1,9 @@
-<!--#set var="ENGLISH_PAGE" value="/proprietary/proprietary-surveillance.en.html" -->
+<!--#set var="PO_FILE"
+ value='<a href="/proprietary/po/proprietary-surveillance.it.po">
+ https://www.gnu.org/proprietary/po/proprietary-surveillance.it.po</a>'
+ --><!--#set var="ORIGINAL_FILE" value="/proprietary/proprietary-surveillance.html"
+ --><!--#set var="DIFF_FILE" value="/proprietary/po/proprietary-surveillance.it-diff.html"
+ --><!--#set var="OUTDATED_SINCE" value="2017-06-10" -->
 
 <!--#include virtual="/server/header.it.html" -->
 <!-- Parent-Version: 1.79 -->
@@ -30,6 +35,7 @@
 <!-- GNUN: localize URL /graphics/dog.small.jpg -->
 <!--#include virtual="/proprietary/po/proprietary-surveillance.translist" -->
 <!--#include virtual="/server/banner.it.html" -->
+<!--#include virtual="/server/outdated.it.html" -->
 <h2>Sorveglianza proprietaria</h2>
 
 <p>Il software non libero (proprietario) è molto spesso malware, progettato per
@@ -111,6 +117,7 @@ pubblicitari sul suo monitor..." /></a>
       </ul>
     </li>
     <li><a href="#SpywareEverywhere">Spyware dappertutto</a></li> 
+    <li><a href="#SpywareInVR">Spyware nella reltà virtuale (VR)</a></li>
   </ul>
 </div>
 
@@ -175,6 +182,12 @@ href="#SpywareInWindows">#SpywareInWindows</a>)</span>
 </div>
 
 <ul>
+  <li><p>I file DRM di Windows <a
+href="https://yro.slashdot.org/story/17/02/02/231229/windows-drm-protected-files-used-to-decloak-tor-browser-users">possono
+essere usati per identificare chi naviga con Tor</a>. La vulnerabilità si
+applica solo agli utenti Windows.
+  </p></li>
+
   <li><p>Per impostazione predefinita, Windows 10 <a
 href="http://betanews.com/2016/11/24/microsoft-shares-windows-10-telemetry-data-with-third-parties">invia
 informazioni di debug a Microsoft</a>, incluse relazioni dettagliate sulle
@@ -333,6 +346,74 @@ href="#SpywareInAndroid">#SpywareInAndroid</a>)</span>
 </div>
 
 <ul>
+<li>
+  <p><a
+href="http://www.privmetrics.org/wp-content/uploads/2015/06/wisec2015.pdf">Uno
+studio del 2015</a> ha trovato che il 90% delle più diffuse applicazioni
+Android proprietarie gratuite contenevano librerie per il tracciamento degli
+utenti, mentre nel caso delle applicazioni a pagamento la percentuale
+scendeva al 60%.</p>
+
+  <p>L'articolo fa confusione dato che usa &ldquo;free&rdquo; (NdT: libero, ma
+anche gratuito) per applicazioni che non sono in realtà <a
+href="/philosophy/free-sw.html">software libero</a>.  Usa anche la brutta
+parola &ldquo;monetizzare&rdquo;. Meglio dire &ldquo;sfruttare&rdquo; in
+questo e altri contesti.</p>
+</li>
+
+<li>
+  <p>Le applicazioni per BART <a
+href="https://consumerist.com/2017/05/23/passengers-say-commuter-rail-app-illegally-collects-personal-user-data/">spiano
+gli utenti</a>.</p>
+  <p>Se si usassero applicazioni libere, gli utenti potrebbero <em>controllare
+con certezza</em> di non essere spiati.</p>
+  <p>Con applicazioni proprietarie, si può solo sperare.</p>
+</li>
+
+<li>
+  <p>Uno studio ha trovato 234 applicazioni Android che tracciano gli utenti <a
+href="https://www.bleepingcomputer.com/news/security/234-android-applications-are-currently-using-ultrasonic-beacons-to-track-users/">ascoltando
+ultrasuoni emessi da apparati installati nei negozi o da programmi
+televisivi</a>.
+	</p>
+
+</li>
+
+<li>
+  <p>Coppie di applicazioni Android possono associarsi per trasmettere i dati
+personali degli utenti a server esterni. <a
+href="https://www.theatlantic.com/technology/archive/2017/04/when-apps-collude-to-steal-your-data/522177/">Uno
+studio ha trovato decine di migliaia di casi.</a></p>
+</li>
+
+<li>
+<p>Google Play intenzionalmente invia a chi sviluppa un'applicazione <a
+href="http://gadgets.ndtv.com/apps/news/google-play-store-policy-raises-privacy-concerns-331116">
+i dettagli personali degli utenti che la installano</a>.</p>
+
+<p>Chiedere una semplice "autorizzazione" all'utente non basta per rendere
+legittime azioni come questa: molti utenti ormai non leggono più i "Termini
+e condizioni" a cui "acconsentono". Google deve identificare chiaramente e
+onestamente le informazioni che raccoglie sugli utenti, invece di
+nasconderle in un'EULA difficile da leggere.</p>
+
+<p>Tuttavia, per proteggere davvero la privacy degli utenti, dobbiamo evitare
+che Google e altre aziende ottengano i dati personali!</p>
+</li>
+
+  <li>
+    <p>Google Play (parte di Android) <a
+href="https://www.extremetech.com/mobile/235594-yes-google-play-is-tracking-you-and-thats-just-the-tip-of-a-very-large-iceberg">
+tiene traccia degli spostamenti degli utenti</a> senza il loro permesso.</p>
+
+    <p>Anche se si disattivano Google Maps e la cronologia delle posizioni, bisogna
+disattivare Google Play per fermare completamente il tracciamento. Questo è
+un altro esempio di software non libero che in apparenza ubbidisce
+all'utente quando in realtà sta facendo altro. Nel software libero
+quest'eventualità sarebbe molto remota.</p>
+
+  </li>
+  
   <li><p>Oltre il 73% delle applicazioni Android più comuni <a
 href="http://jots.pub/a/2015103001/index.php">condivide con terze parti
 informazioni personali, di comportamento e di posizione</a> riguardo gli
@@ -394,6 +475,12 @@ href="#SpywareIniThings">#SpywareIniThings</a>)</span>
 </div>
 
 <ul>
+  <li><p>Apple propone <a
+href="https://www.theguardian.com/technology/2017/feb/15/apple-removing-iphone-home-button-fingerprint-scanning-screen">un
+touch screen con supporto per le impronte digitali</a>, che di fatto
+significherebbe che non lo si può usare senza farsi prendere le impronte
+digitali. Gli utenti non potrebbero sapere se il telefono li sta spiando.</p></li>
+
   <li><p>Gli iPhone <a
 href="https://theintercept.com/2016/11/17/iphones-secretly-send-call-history-to-apple-security-firm-says">inviano
 ai server di Apple molti dati personali</a>.  Là sono a disposizione del
@@ -412,7 +499,7 @@ se si usano solo applicazioni gratuite</a>) senza dare un indirizzo e-mail
 valido e convalidarlo tramite un codice che Apple invia a tale indirizzo.</p>
   </li>
 
-  <li><p>Circa il 47% delle applicazioni iOS più comuni <a
+  <li><p>Circa il 47% delle applicazioni iOS più comuni <a class="not-a-duplicate"
 href="http://jots.pub/a/2015103001/index.php">condivide con terze parti
 informazioni personali, di comportamento e di posizione</a> riguardo gli
 utenti.</p>
@@ -445,7 +532,7 @@ violare la sicurezza di Apple, ma la NSA ha accesso a tutto tramite <a
 href="/philosophy/surveillance-vs-democracy.html#digitalcash">PRISM</a>.
   </p></li>
 
-  <li><p>Spyware negli iGadget di Apple: l'<a
+  <li><p>Spyware negli iGadget di Apple: l'<a class="not-a-duplicate"
 href="http://finance.yahoo.com/blogs/the-exchange/privacy-advocates-worry-over-new-apple-iphone-tracking-feature-161836223.html">iBeacon</a>
 permette ai negozi di determinare la posizione precisa di uno dei vari
 iGadget e di ottenere altre informazioni.</p>
@@ -545,6 +632,37 @@ href="#SpywareInMobileApps">#SpywareInMobileApps</a>)</span>
 </div>
 
 <ul>
+  <li>
+		<p>Sembra che Faceapp faccia molta sorveglianza, a giudicare dalla frequenza
+con cui <a
+href="https://www.washingtonpost.com/news/the-intersect/wp/2017/04/26/everything-thats-wrong-with-faceapp-the-latest-creepy-photo-app-for-your-face/">
+accede ai dati personali immagazzinati nel dispositivo</a>.
+		</p>
+  </li>
+
+  <li>
+   <p>Verizon <a
+href="https://yro.slashdot.org/story/17/03/30/0112259/verizon-to-force-appflash-spyware-on-android-phones">
+ha annunciato un'applicazione proprietaria che preinstallerà</a> sui propri
+telefoni. L'applicazione fornirà a Verizon le stesse informazioni sulle
+ricerche dell'utente che Google normalmente ottiene quando gli utenti lo
+usano.</p>
+
+   <p>Al momento l'applicazione è <a
+href="https://www.eff.org/deeplinks/2017/04/update-verizons-appflash-pre-installed-spyware-still-spyware">
+preinstallata su un solo modello</a> e l'utente deve dare un consenso
+esplicito. Tuttavia, anche se opzionale, rimane uno "spyware".</p>
+  </li>
+
+  <li><p>L'applicazione di modifica foto di Meitu <a
+href="https://theintercept.com/2017/01/21/popular-selfie-app-sending-user-data-to-china-researchers-say/">invia
+dati dell'utente a un'azienda cinese</a>.</p></li>
+
+  <li><p>Un'applicazione per il test di gravidanza non solo può spiare vari dati nel
+telefono, ma <a
+href="http://www.theverge.com/2016/4/25/11503718/first-response-pregnancy-pro-test-bluetooth-app-security">li
+può anche modificare</a>.
+  </p></li>
 
   <li><p>L'applicazione Uber <a
 href="https://techcrunch.com/2016/11/28/uber-background-location-data-collection/">registra
@@ -668,29 +786,56 @@ href="#SpywareInToys">#SpywareInToys</a>)</span>
 </div>
 
 <ul>
+  <li>
+    <p>I giocattoli &ldquo;smart&rdquo; My Friend Cayla and i-Que inviano <a
+href="https://www.forbrukerradet.no/siste-nytt/connected-toys-violate-consumer-laws">le
+conversazioni dei bambini a Nuance Communications</a>, un'azienda
+statunitense per il riconoscimento vocale.</p>
 
-   <li><p>Un'azienda che produce vibratori controllati via Internet <a
+    <p>Questi giocattoli contengono anche grosse falle di sicurezza: i
+malintenzionati possono controllare da remoto i giocattoli con un telefono
+cellulare, e potrebbero in teoria ascoltare i discorsi di un bambino e anche
+parlare attraverso i giocattoli.</p>
+  </li>
+
+  <li>
+    <p>Un vibratore computerizzato <a
+href="https://www.theguardian.com/technology/2016/aug/10/vibrator-phone-app-we-vibe-4-plus-bluetooth-hack">spiava
+gli utenti attraverso l'applicazione che lo controlla</a>.</p>
+    
+    <p>L'applicazione registrava ogni minuto la temperatura (permettendo quindi di
+sapere se l'oggetto era all'interno di un corpo umano) e la frequenza di
+vibrazione.</p>
+    
+    <p>Notare che la soluzione proposta non è adeguata: viene proposto uno standard
+che impegni i produttori a dare garanzie sui loro prodotti invece che
+consigliare l'utilizzo di software libero.</p>
+    
+    <p>L'azienda che produce quei vibratori <a
 href="https://www.theguardian.com/us-news/2016/sep/14/wevibe-sex-toy-data-collection-chicago-lawsuit">è
 stata portata in tribunale per la raccolta di molte informazioni personali
 su come gli utenti usano il prodotto</a>.</p>
-
-       <p>La dichiarazione dell'azienda che i dati sono raccolti in forma anonima può
-essere vera, ma questo non importa: se vende i dati a uno specialista, lo
-specialista può capire chi è l'utente.</p>
+    
+    <p>La dichiarazione dell'azienda che i dati erano raccolti in forma anonima può
+essere vera, ma questo non importa: se avesse venduto i dati a uno
+specialista, lo specialista avrebbe potuto capire chi era l'utente.</p>
+    
+    <p>In seguito a questa causa, <a
+href="https://www.theguardian.com/technology/2017/mar/14/we-vibe-vibrator-tracking-users-sexual-habits">
+l'azienda ha dovuto pagare consistenti risarcimenti</a> ai suoi clienti.</p>
   </li>
+  
+  <li><p> I giochi con microfono &ldquo;CloudPets&rdquo; <a
+href="https://www.theguardian.com/technology/2017/feb/28/cloudpets-data-breach-leaks-details-of-500000-children-and-adults">forniscono
+all'azienda produttrice le conversazioni dei bambini</a>. E come c'era da
+aspettarsi <a
+href="https://motherboard.vice.com/en_us/article/internet-of-things-teddy-bear-leaked-2-million-parent-and-kids-message-recordings">i
+malintenzionati possono accedere ai dati</a> raccolti da questa operazione
+di spionaggio.</p>
 
-  <li><p>Un vibratore computerizzato <a
-href="https://www.theguardian.com/technology/2016/aug/10/vibrator-phone-app-we-vibe-4-plus-bluetooth-hack">spia
-gli utenti attraverso l'applicazione che lo controlla</a>.</p>
-
-      <p>L'applicazione registra ogni minuto la temperatura (permettendo quindi di
-sapere se l'oggetto è all'interno di un corpo umano) e la frequenza di
-vibrazione.</p>
-
-      <p>Notare che la soluzione proposta non è adeguata: viene proposto uno standard
-che impegni i produttori a dare garanzie sui loro prodotti invece che
-consigliare l'utilizzo di software libero.</p>
-  </li>
+    <p>Era comunque già inaccettabile il fatto che il produttore e l'FBI potessero
+ascoltare queste conversazioni.</p></li>
+  
   <li><p>Barbie <a
 href="http://www.mirror.co.uk/news/technology-science/technology/wi-fi-spy-barbie-records-childrens-5177673">spia
 bambini e adulti</a>.</p>
@@ -830,7 +975,7 @@ href="http://www.bloomberg.com/news/articles/2016-07-12/your-car-s-been-studying
 spiano gli utenti</a>.</p>
   </li>
 
-  <li><p>La Nissan Leaf ha un modem che permette a chiunque di <a
+  <li id="nissan-modem"><p>La Nissan Leaf ha un modem che permette a chiunque di <a
 href="https://www.troyhunt.com/controlling-vehicle-features-of-nissan/">accedere
 da remoto al computer di bordo e modificare alcune impostazioni</a>.</p>
 
@@ -846,7 +991,7 @@ seguire i movimenti dell'auto in tempo reale grazie alla presenza del modem;
 ma è possibile rimuovere il modem.</p>
   </li>
 
-  <li><p>Il software proprietario nelle auto <a
+  <li id="records-drivers"><p>Il software proprietario nelle auto <a
 href="http://www.usatoday.com/story/money/cars/2013/03/24/car-spying-edr-data-privacy/1991751/">registra
 informazioni sui movimenti dei guidatori</a> e ke rende disponibili ai
 produttori di auto, alle compagnie assicurative e ad altri.</p>
@@ -877,6 +1022,11 @@ href="#SpywareAtHome">#SpywareAtHome</a>)</span>
 <div style="clear: left;"></div>
 
 <ul>
+  <li><p>I termometri Nest inviano <a
+href="http://bgr.com/2014/07/17/google-nest-jailbreak-hack">molte
+informazioni sull'utente</a>.</p>
+  </li>
+
   <li><p><a
 href="http://consumerman.com/Rent-to-own%20giant%20accused%20of%20spying%20on%20its%20customers.htm">Dei
 computer dati in "affitto con riscatto" sono stati programmati per
@@ -898,6 +1048,29 @@ schermo&rdquo;. Evidentemente questo è successo prima che esistessero le
 &ldquo;smart&rdquo; TV di Amazon.</p>
 
 <ul>
+  <li>
+    <p>Le TV di Vizio &ldquo;smart&rdquo; <a
+href="https://www.ftc.gov/news-events/blogs/business-blog/2017/02/what-vizio-was-doing-behind-tv-screen">segnalano
+tutto quello che l'utente vede, non solo le trasmissioni televisive</a>, e
+quindi anche immagini provenienti dal computer personale dell'utente. Anche
+se esiste un modo -difficile- di disattivare questa funzione, la
+sorveglianza non è legittima.</p>
+  </li>
+
+  <li><p>Quasi tutte le TV &ldquo;smart&rdquo; <a
+href="http://www.myce.com/news/reseachers-all-smart-tvs-spy-on-you-sony-monitors-all-channel-switches-72851/">spiano
+i loro utenti</a>.</p>
+
+    <p>Il rapporto si riferisce al 2014 ma non crediamo che la situazione sia
+migliorata.</p>
+
+    <p>Questo mostra che le leggi che richiedono il consenso di un utente prima di
+raccogliere i suoi dati personali sono completamente inadeguate. E se un
+utente nega il consenso? Probabilmente la TV si rifiuterà di funzionare.</p>
+
+    <p>Una legge adeguata invece direbbe che le TV non possono segnalare quello che
+il loro utente sta guardando, senza eccezioni!</p>
+  </li>
   <li><p>Vizio fa un ulteriore passo avanti nello spionaggio rispetto agli altri
 produttori di TV: le loro <a
 href="http://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you">
@@ -941,6 +1114,10 @@ riserva di conservare questi dati e che potrebbe in teoria essere obbligata
 a darli al governo statunitense o di un'altra nazione.</p>
       <p>Il riconoscimento vocale non deve mai essere considerato fidato, a meno che
 non sia fatto da software libero sul vostro computer.</p>
+
+      <p>Nelle sue linee guida sulla privacy, Samsung conferma esplicitamente che <a
+href="http://theweek.com/speedreads/538379/samsung-warns-customers-not-discuss-personal-information-front-smart-tvs">dati
+vocali con informazioni sensibili sono trasmessi a terze parti</a>.</p>
   </li>
   <li><p>Lo spyware nelle <a
 href="http://doctorbeet.blogspot.co.uk/2013/11/lg-smart-tvs-logging-usb-filenames-and.html">&ldquo;smart&rdquo;
@@ -977,6 +1154,21 @@ href="#SpywareAtPlay">#SpywareAtPlay</a>)</span>
 <div style="clear: left;"></div>
 
 <ul>
+<li><p>Gli utenti stanno facendo causa a Bose perché <a
+href="https://www.washingtonpost.com/news/the-switch/wp/2017/04/19/bose-headphones-have-been-spying-on-their-customers-lawsuit-claims/">
+distribuirebeb un'applicazione spyware</a> per le sue cuffie.  Per la
+precisione, l'applicazione registrerebbe i nomi dei file audio ascoltati
+dagli utenti insieme al numero di serie delle cuffie.
+</p>
+
+<p>L'accusa legale è che questo avviene senza consenso dell'utente, ma se anche
+fosse scritto in righe piccole da qualche parte che l'utente acconsente a
+questo, tutto ciò non sarebbe accettabile comunque! Vogliamo che sia <a
+href="/philosophy/surveillance-vs-democracy.html"> illegale progettare
+un'applicazione che spia</a>, in tutti i casi.
+</p>
+</li>
+
   <li><p>Molte console per videogiochi <a
 href="http://www.thestar.com/news/canada/2015/12/29/how-much-data-are-video-games-collecting-about-you.html/">
 spiano l'utente e inviano dati via Internet</a>, persino il peso degli
@@ -1018,6 +1210,20 @@ chiamarli &ldquo;liberi&rdquo; o &ldquo;proprietari&rdquo;</a>, ma la
 sorveglianza rimane comunque un abuso.</p>
 
 <ul>
+
+  <li><p>Quando una pagina usa Disqus per i commenti, <a
+href="https://blog.dantup.com/2017/01/visiting-a-site-that-uses-disqus-comments-when-not-logged-in-sends-the-url-to-facebook">il
+software proprietario di Disqus carica un'applicazione di Facebook nel
+browser di qualsiasi visitatore della pagina, e rende disponibile a Facebook
+l'URL della pagina</a>.
+  </p></li>
+
+  <li><p>Le vendite online, attraverso tracciamento e sorveglianza degli utenti, <a
+href="https://www.theguardian.com/commentisfree/2016/dec/06/cookie-monsters-why-your-browsing-history-could-mean-rip-off-prices">possono
+permettere alle aziende di mostrare prezzi diversi a persone diverse</a>. Il
+tracciamento è svolto principalmente registrando le interazioni con i
+server, ma il software proprietario aiuta.</p>
+  </li>
 
   <li><p><a
 href="http://japandailypress.com/government-warns-agencies-against-using-chinas-baidu-application-after-data-transmissions-discovered-2741553/">Le
@@ -1064,6 +1270,16 @@ href="#SpywareInChrome">#SpywareInChrome</a>)</span>
 </div>
 
 <ul>
+  <li><p>Google Chrome contiene un keylogger che <a
+href="http://www.favbrowser.com/google-chrome-spyware-confirmed/"> invia a
+Google ogni URL digitato</a>, un tasto alla volta.</p>
+  </li>
+  
+  <li><p>Google Chrome contiene un modulo che <a
+href="https://www.privateinternetaccess.com/blog/2015/06/google-chrome-listening-in-to-your-room-shows-the-importance-of-privacy-defense-in-depth/">
+attiva i microfoni e invia l'audio ai server di Google</a>.</p>
+  </li>
+  
   <li><p>In Google Chrome è semplice per un'estensione fare <a
 href="https://labs.detectify.com/2015/07/28/how-i-disabled-your-chrome-security-extensions">spionaggio
 completo sulle attività dell'utente</a>, e molte estensioni lo fanno.</p>
@@ -1116,6 +1332,28 @@ I dispositivi Intel potranno ascoltare i discorsi sempre, anche quando
 saranno apparentemente spenti</a>.</p>
   </li>
 </ul>
+
+<!-- #SpywareInVR -->
+<div class="big-section">
+    <h3 id="SpywareInVR">Spyware nella realtà virtuale (VR)</h3>
+    <span class="anchor-reference-id">(<a
+href="#SpywareInVR">#SpywareInVR</a>)</span>
+</div>
+<div style="clear: left;"></div>
+
+<ul>
+  <li><p>L'equipaggiamento per realtà virtuale, che registra ogni minimo movimento,
+crea il potenziale per la sorveglianza più intima possibile; per realizzare
+questo potenziale basta <a
+href="https://theintercept.com/2016/12/23/virtual-reality-allows-the-most-detailed-intimate-digital-surveillance-yet/">un
+programma malevolo come molti altri elencati in questa pagina</a>.</p>
+
+    <p>C'è da aspettarsi che Facebook metterà la massima sorveglianza possibile sui
+dispositivi Oculus Rift. La morale è: non fidarsi mai di un sistema di
+realtà virtuale che contiene software non libero.</p>
+  </li>
+</ul>
+
 
 <div class="translators-notes">
 
@@ -1177,7 +1415,7 @@ href="/server/standards/README.translations.html">Guida alle traduzioni</a>.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2015, 2016 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2015, 2016, 2017 Free Software Foundation, Inc.</p>
 
 <p>Questa pagina è distribuita secondo i termini della licenza <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
@@ -1193,7 +1431,7 @@ Andrea Pescetti.</div>
 <p class="unprintable"><!-- timestamp start -->
 Ultimo aggiornamento:
 
-$Date: 2016/12/08 20:57:31 $
+$Date: 2017/09/05 05:31:22 $
 
 <!-- timestamp end -->
 </p>
