@@ -1,5 +1,5 @@
 #!/bin/sh
-# $Id: update-recent-releases,v 1.8 2013/03/30 09:31:42 ineiev Exp $
+# $Id: update-recent-releases,v 1.11 2019/06/24 12:04:54 ineiev Exp $
 # Public domain.  Originally written by Karl Berry, January 2013.
 # This script is run (more than daily) from gnun@fencepost cron.
 # 
@@ -25,9 +25,17 @@ else
 fi
 cd $www_software_dir || exit 1
 
-# need to work in tmp dir.  This is .cvsignored.
-test -d recent-releases-tmp || mkdir recent-releases-tmp
-cd recent-releases-tmp || exit 1
+www_software_dir=`pwd`
+
+var_dir="$www_software_dir/recent-releases-tmp"
+
+if test $# -gt 1; then
+  var_dir=$2
+fi
+
+# Need to work in tmp dir.
+test -d "$var_dir" || mkdir "$var_dir"
+cd "$var_dir" || exit 1
 
 wget="wget -q"
 info_gnu=http://lists.gnu.org/archive/html/info-gnu
@@ -73,11 +81,26 @@ fix_month () {
 }
 
 (fix_month $thismonth.html $thismonth; fix_month lastmonth.html $lastmonth) \
->../recent-releases-include.html
-cd .. || exit 1
+  > "$www_software_dir/recent-releases-include.html"
+
+# Make HTML elements like links invisible for the translators.
+sed '1 i\
+<!--#set var="LINK_CLOSE" value="</a>, <i>" -->
+/<li><a / {
+  s,http:,,
+  s,<a href="\([^"]*\)">,<!--#set var="LINK" \
+value='"'"'<a href="\1">'"'"' --><!--#echo \
+encoding="none" var="LINK" -->,
+  s:</a>, <i>:<span class="gnun-split"></span><!--#echo \
+encoding="none" var="LINK_CLOSE" -->:
+  s:\(</i>, <tt>.*</tt>\):<span class="gnun-split"></span><!--#set \
+var="TIME" value="\1" --><!--#echo encoding="none" var="TIME" -->:
+}' -i ../recent-releases-include.html
+
+cd "$www_software_dir" || exit 1
 
 validate_file () {
-  (echo '<html>'; cat $1; echo '</html>') | xmllint --noout - 2> /dev/null
+  (echo '<html>'; cat "$1"; echo '</html>') | xmllint --noout - 2> /dev/null
 }
 
 # Try to fix validation errors.
@@ -86,10 +109,10 @@ if validate_file recent-releases-include.html; then
 else
   echo "$0: fixing validation errors."
   sed 's,^</li></ul>$,</ul></li>,' recent-releases-include.html \
-    > recent-releases-tmp/recent-releases-include.html
-  if validate_file recent-releases-tmp/recent-releases-include.html; then
+    > "$var_dir/recent-releases-include.html"
+  if validate_file "$var_dir/recent-releases-include.html"; then
     echo "$0: the errors were fixed."
-    cp recent-releases-tmp/recent-releases-include.html .
+    cp "$var_dir/recent-releases-include.html" .
   else
     echo "$0: failed to fix."
   fi
