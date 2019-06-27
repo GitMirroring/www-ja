@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/distros/po/common-distros.ja.po">
- https://www.gnu.org/distros/po/common-distros.ja.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/distros/common-distros.html"
- --><!--#set var="DIFF_FILE" value="/distros/po/common-distros.ja-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2017-04-21" -->
+<!--#set var="ENGLISH_PAGE" value="/distros/common-distros.en.html" -->
 
 <!--#include virtual="/server/header.ja.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -16,7 +11,6 @@
 
 <!--#include virtual="/distros/po/common-distros.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
-<!--#include virtual="/server/outdated.ja.html" -->
 <h2>他のシステムを推奨しない理由を説明する</h2>
 
 <!--#include virtual="/licenses/fsf-licensing.ja.html" -->
@@ -44,8 +38,11 @@ href="mailto:webmasters@gnu.org">わたしたちに知らせてください</a>�
      alphabetically, then all the non-GNU systems alphabetically. -->
 <h3 id="Arch">Arch GNU/Linux</h3>
 
-<p>Archには二つのよくある問題があります:
-どういったソフトウェアが含まれるのか、不自由なブロブはカーネルLinuxとともに配布されるのか、について明確なポリシーがありません。Archは、また、不自由なソフトウェアを通常のチャネルでは配布しないということについて、なんのポリシーもありません。</p>
+<p>Archは不自由なソフトウェアをその通常の経路で配布しないことについてなんのポリシーもなく、不自由なブロブはカーネルLinuxとともに配布されています。</p>
+
+<p>この不自由なディストリビューションではなく、<a
+href="/distros/free-distros.html#for-pc">Parabola</a>もしくは<a
+href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>を使いましょう。これは自由なディストロでArchを元に作られています。</p>
 
 <h3 id="Canaima">Canaima</h3>
 
@@ -65,10 +62,14 @@ href="mailto:webmasters@gnu.org">わたしたちに知らせてください</a>�
 
 <p>&ldquo;contrib&rdquo;リポジトリもあります。パッケージは自由ですが別に配布されているプロプライエタリなプログラムをロードするようなものが存在します。これもまたDebianのmainの配布から十分に分離されていません。</p>
 
-<p>以前のDebianのリリースは不自由なブロブをカーネルLinuxとともに含みます。2011年2月のDebian 6.0
-(&ldquo;squeeze&rdquo;)をもって、これらのブロブはメイン・ディストリビューションから外され、別のパッケージとなり、不自由リポジトリに置かれました。しかし、問題は一部残っています。インストーラは、この不自由なファームウェアのファイルを(インストールされる)マシンの周辺機器のために推奨する場合があります。</p>
+<p>Debianはよくある非推奨のディストリビューションの中で唯一、不自由なブロブをそのメイン・ディストリビューションから外しすようにしています。しかし、問題は一部残っています。不自由なファームウェアファイルはDえびあんの不自由リポジトリに置かれ続けており、debian.orgのドキュメンテーションから参照されています。インストーラは、この不自由なファームウェアのファイルを(インストールされる)マシンの周辺機器のために推奨する場合があります。</p>
+
+<p>Debianのwikiには不自由なファームウェアをインストールすることについてのページがあります。</p>
 
 <!-- https://wiki.debian.org/ATIProprietary -->
+<p>この不自由なディストリビューションではなく、Debianを元に作られた自由なディストロの一つを使いましょう: <a
+href="/distros/free-distros.html#for-pc">gNewSense</a>と <a
+href="/distros/free-distros.html#for-pc">PureOS</a>です。</p>
 
 <h3 id="Fedora">Fedora</h3>
 
@@ -134,6 +135,11 @@ href="https://www.ubuntu.com/legal/intellectual-property-policy#your-use-of-ubun
 <p>このページは誤解を招く<a href="/philosophy/not-ipr.html">&ldquo;intellectual property
 rights&rdquo;</a>の用語を用い、混乱をまき散らしています。これは、商標の法律と特許法といくつかのそのほかの法律が一つの概念的な枠組みに属するという間違った前提です。この用語の使用は例外なく有害で、ほかの誰かがこの用語を使っているとの参照をするだけで、わたしたちは常にこれを拒否するべきです。しかし、これは、UbuntuのGNU/Linuxディストリビューションとしての主要な問題ではありません。</p>
 
+<p>この不自由なディストリビューションではなく、これを元に作られた自由なディストロの一つを使いましょう: <a
+href="/distros/free-distros.html#for-pc">Dyne:bolic</a>、<a
+href="/distros/free-distros.html#for-pc">Trisquel</a>、そして<a
+href="/distros/free-distros.html#for-pc">Ututo S</a>です。</p>
+
 <h2>そのほかのディストロ</h2>
 
 <p>ここで、よく知られたあるいは重要なGNU/Linuxではないシステム・ディストロで、自由とはいえないものを論じます。</p>
@@ -150,7 +156,15 @@ href="/licenses/copyleft.html">コピーレフト</a>ではなく)ので、ア�
 
 <p>Linuxカーネルで使われる不自由なファームウェア・プログラムは「ブロブ」と呼ばれ、これがわたしたちが使う用語です。BSDの語法では、「ブロブ」という用語は別のもの、不自由なドライバを指します。OpenBSDとおそらくはほかのBSDディストリビューション(BSD開発者は「プロジェクト」と呼びます)は、不自由なドライバを含まないというポリシーを持っています。ドライバについてこれは正しいポリシーです。しかし、開発者が、「ブロブは一つもありません」、と言うときには、誤解を生みます。かれらは、ファームウェア・ブロブについて言ってるのではないのです。</p>
 
-<p>どのBSDディストリビューションもプロプライエタリなバイナリだけのファームウェアに反対するポリシーを持っていません。自由なドライバでさえ、それをロードするかもしれないのに。</p>
+<p>これらのどのBSDディストリビューションもプロプライエタリなバイナリだけのファームウェアに反対するポリシーを持っていません。自由なドライバでさえ、それをロードするかもしれないのに。</p>
+
+<h3 id="ChromeOS">Chrome OS</h3>
+
+<p>Chrome OSの中心部分は不自由なChromeブラウザです。ほかの不自由なソフトウェアも同様に含まれるでしょう。</p>
+
+<h3 id="e">/e/</h3>
+
+<p>/e/ (以前は eelo)はアンドロイドの修正版で、不自由なライブラリを含みます。</p>
 
 <h3 id="Haiku">Haiku</h3>
 
@@ -158,7 +172,8 @@ href="/licenses/copyleft.html">コピーレフト</a>ではなく)ので、ア�
 
 <h3 id="LineageOS">LineageOS</h3>
 
-<p>このアンドロイドの修正版は不自由なライブラリを含みます。またグーグルがアンドロイドと一緒に配布している不自由なアプリケーションをどのようにインストールするかも説明します。</p>
+<p>LineageOS
+(以前はCyanogenMod)はアンドロイドの修正版で、不自由なライブラリを含みます。また、グーグルがアンドロイドと一緒に配布している不自由なアプリケーションのインストールの仕方も説明します。</p>
 
 <h3 id="ReactOS">ReactOS</h3>
 
@@ -207,14 +222,17 @@ href="/server/standards/README.translations.html">翻訳 README</a>をご覧く�
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
      document was modified, or published.
+     
      If you wish to list earlier years, that is ok too.
      Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
      years, as long as each year in the range is in fact a copyrightable
      year, i.e., a year in which the document was published (including
      being publicly visible on the web or in a revision control system).
+     
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2014, 2015, 2016, 2017 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019 Free Software
+Foundation, Inc.</p>
 
 <p>このページは<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.ja">Creative
@@ -229,7 +247,7 @@ Commons Attribution-NoDerivs 4.0 International License</a>の条件で許諾さ�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2019/06/05 16:04:25 $
+$Date: 2019/06/26 07:27:46 $
 
 <!-- timestamp end -->
 </p>

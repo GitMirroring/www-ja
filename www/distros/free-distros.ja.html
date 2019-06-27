@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/distros/po/free-distros.ja.po">
- https://www.gnu.org/distros/po/free-distros.ja.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/distros/free-distros.html"
- --><!--#set var="DIFF_FILE" value="/distros/po/free-distros.ja-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2017-01-28" -->
+<!--#set var="ENGLISH_PAGE" value="/distros/free-distros.en.html" -->
 
 <!--#include virtual="/server/header.ja.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -37,17 +32,29 @@ td.icon img { max-width: 100%; max-height: 4em; }
 
 <!--#include virtual="/distros/po/free-distros.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
-<!--#include virtual="/server/outdated.ja.html" -->
 <h2>自由なGNU/Linuxディストリビューション</h2>
 
 <!--#include virtual="/licenses/fsf-licensing.ja.html" -->
+<div class="summary">
+<h3 class="no-display">もくじ</h3>
+<ul>
+  <li><a href="#intro">はじめに</a></li>
+  <li><a href="#for-pc">GNU/Linuxディストロ、PCまたはワークステーション向け</a></li>
+  <li><a href="#small-distros">小さなGNU/Linuxディストロ</a></li>
+  <li><a href="#howto-get">自由なGNU/Linuxディストロの取得方法</a></li>
+  <li><a href="#NewDistro">わたちたちが見逃しているものをみつけましたか?</a></li>
+  <li><a href="#Historical">歴史的なもの</a></li>
+</ul>
+<p class="highlight"><em><a
+href="http://www.fsf.org/">フリーソフトウェアファウンデーション</a>は、ほかのwebサイトについて責任を持ちません。その情報がどれくらい最新となっているかについても責任を持ちません。</em></p> 
+</div>
+<hr class="no-display" />
 
-<p><em><span class="highlight"><a
-href="http://www.fsf.org/">フリーソフトウェアファウンデーション</a>は、ほかのwebサイトについて責任を持ちません。その情報がどれくらい最新となっているかについても責任を持ちません。</span></em></p> 
+<h3 id="intro">はじめに</h3>
 
 <p>このページには、自由の意味において完全に<a href="/philosophy/free-sw.html">フリー</a>である<a
-href="/gnu/linux-and-gnu.html">GNU/Linux</a>ディストリビューションを、掲載します。GNUベースでない自由なシステム・ディストリビューションは<a
-href="/distros/free-non-gnu-distros.html">別のファイル</a>に掲載されています。</p>
+href="/gnu/linux-and-gnu.html">GNU/Linux</a>ディストリビューションを、掲載します。<a
+href="/distros/free-non-gnu-distros.html">GNUベースでない自由なシステム・ディストリビューション</a>は別に掲載されています。</p>
 
 <p>フリーソフトウェアファウンデーションはこれらのGNU/Linuxディストロを推奨し支持します。しかし、<strong>わたしたちは、これらのディストロを自由以外の範疇を元にして判断したり比較しないようにしています</strong>。ですから、ここでは、アルファベット順で一覧しています。</p>
 
@@ -62,9 +69,11 @@ Bucks)を貯める</a>ことができ、一方、わたしたちは開発者に�
 
 <p>わたしたちはほかの既存のGNU/Linuxが完全に自由ソフトウェアとなり、ここに掲載できることを望みます。自由なディストロの状態を改善したいと考える場合、既存の自由なディストロを開発するのを支援する方が、新しいものを始めるよりも、貢献するでしょう。</p>
 
-<p>自由の世界ではすべてのハードウェアが動くわけではありません。どのハードウェアがサポートされているかについては、それぞれのディストロのサイトをご覧ください。対応するウェブサイトやほかの情報を確認し、あなたにとってもっともよいものを判断することを提案します。</p>
+<p>ご注意ください、自由の世界ではすべてのハードウェアが動くわけではありません。どのハードウェアがサポートされているかについては、それぞれのサイトに説明があるでしょう。以下の短い記述を読んだのち、それぞれのディストロのサイトやほかの利用可能な情報を確認ください。そうして、あなたにとってもっともよいものを判断することを提案します。</p>
 
-<p>以下に掲載されるすべてのディストリビューションはコンピュータのディスクにインストールできるもので、多くはライブCDなどで実行できます。</p>
+<h3 id="for-pc">GNU/Linuxディストロ、PCまたはワークステーション向け</h3>
+
+<p>以下に掲載されるディストリビューションはコンピュータのディスクにインストールできるものであるか、そして/もしくは、ライブCDで実行できます。</p>
 
 <!-- Do not add or remove anything from this list without a lot of
      discussion, following the usual process, and confirmation by RMS. See 
@@ -72,36 +81,38 @@ Bucks)を貯める</a>ことができ、一方、わたしたちは開発者に�
 <table class="listing">
   <thead><tr>
     <th>ディストリビューション</th>
-    <th>説明</th>
+    <th>簡潔な説明</th>
   </tr></thead>
 
  <tr class="even">
    <td class="icon"><a href="https://dragora.org/en/index.html">
        <img src="/graphics/distros-dragora.png"
             alt="Dragora GNU/Linux-Libre" /></a></td>
-   <td>Dragora GNU/Linux-Libre, シンプルであることをコンセプトとした独自のGNU/Linuxディストリビューション</td></tr>
+   <td>Dragora GNU/Linux-Libre, シンプルであることをコンセプトとした独自のGNU/Linuxディストリビューション。</td></tr>
 
  <tr class="odd">
    <td class="icon"><a href="https://www.dyne.org/software/dynebolic/">
        <img src="/graphics/distros-dyen.png" alt="Dyne:bolic" /></a></td>
-   <td>Dynebolic, 音声とビデオの編集に特化したGNU/Linuxディストリビューション</td></tr>
+   <td>Dyne:bolic,
+音声とビデオの編集に特化したGNU/Linuxディストリビューション。これは&ldquo;スタティック&rdquo;なディストロで、通常ライブCDで実行されます。セキュリティのアップデートを受けませんから、オフラインで使うべきでしょう。</td></tr>
 
  <tr class="even">
    <td class="icon"><a href="http://www.gnewsense.org/">
        <img src="/graphics/distros-gnewsense.png" alt="gNewSense" /></a></td>
-   <td>gNewSense, DebianをもとにしたGNU/Linuxディストリビューション(FSFからの支援を受けて作成されている)</td></tr>
+   <td>gNewSense, DebianをもとにしたGNU/Linuxディストリビューション(FSFからの支援を受けて作成されている)。</td></tr>
 
  <tr class="odd">
    <td class="icon"><a href="/software/guix/">
        <img src="/software/guix/static/base/img/Guix.png" alt="guix" /></a></td>
-   <td>Guix システム・ディストリビューションは、GNU
-Guix(GNUシステムのための純粋に関数的なパッケージマネージャで、「ギークス」と発音します)上に構築された先進的なGNU/Linuxディストロです。 </td></tr>
+   <td>Guix システム、先進的なGNU/Linuxディストロは、GNU
+Guix(GNUシステムのための純粋に関数的なパッケージマネージャで、「ギークス」と発音します)上に構築されています。 </td></tr>
 
  <tr class="even">
    <td class="icon"><a href="https://www.hyperbola.info/?gnu-free-stros-page">
        <img src="/graphics/distro-hyperbola.png" alt="Hyperbola" /></a></td>
    <td>
-   Hyperbola GNU/Linux-libre
+   Hyperbola GNU/Linux-libre, 長期サポートの単純さにフォーカスしたArch
+GNU/Linuxをもとにしたディストリビューション。
    </td>
  </tr>
 
@@ -115,25 +126,29 @@ Guix(GNUシステムのための純粋に関数的なパッケージマネージ
    <td class="icon"><a href="https://pureos.net/">
        <img src="/graphics/pureos-logo-small.png" style="max-height: 1.8em;"
             alt="PureOS" /></a></td>
-   <td>PureOS, DebianをもとにしたGNU/Linuxディストリビューション</td></tr>
+   <td>PureOS, DebianをもとにしたGNU/Linuxディストリビューションで、プライバシとセキュリティ、利便性にフォーカスしています。</td></tr>
+ 
  <tr class="odd">
    <td class="icon"><a href="https://trisquel.info/">
        <img src="/graphics/distros-trisquel.png" alt="Trisquel" /></a></td>
-   <td>Trisquel, Ubuntuを元にした、小さな企業、地域の利用者、教育センターを指向したGNU/Linuxディストリビューション</td></tr>
+   <td>Trisquel, Ubuntuをもとにした、小さな企業、地域の利用者、教育センターを指向したGNU/Linuxディストリビューション</td></tr>
 
 <tr class="even">
    <td class="icon"><a href="http://www.ututo.org/">
        <img src="/graphics/distros-ututo.png" alt="Ututo" /></a></td>
-   <td>Ututo S, GNU/Linuxディストリビューション。GNU Projectにより最初に認められた完全に自由なGNU/Linuxシステムです。</td></tr>
+   <td>Ututo S, 100%自由なGNU/Linuxディストリビューション。GNU
+Projectにより最初に認められた完全に自由なGNU/Linuxシステムです。</td></tr>
 
 </table>
+
+<h3 id="small-distros">小さいGNU/Linuxディストロ</h3>
 
 <p>以下は、小さいシステムディストリビューションのリストです。これらのディストリビューションは、たとえば無線ルータなど、制限されたリソースのデバイスに使うことを意図されています。自由な小さいシステムディストリビューションはセルフホスティングではありませんが上記で挙げられた自由な完全システムの一つで、だいたい、小さいシステムディストリビューションに付属する自由なツールの助けを借りて、開発しビルドすることができます。</p>
 
 <table class="listing">
   <thead><tr>
     <th>ディストリビューション</th>
-    <th>説明</th>
+    <th>簡潔な説明</th>
   </tr></thead>
 
  <tr class="odd">
@@ -147,6 +162,8 @@ Guix(GNUシステムのための純粋に関数的なパッケージマネージ
    <td>ProteanOSは新しい、小さくて速い組込みデバイスのためのディストリビューションです。プラットフォームのコンフィグレーション機能によって、異なるハードウェアとユースケースに対して構築時、実行時にコンフィグすることができます。</td></tr>
 
 </table>
+
+<h3 id="howto-get">自由なGNU/Linuxディストロの取得方法</h3>
 
 <p>かれら自身のサイトに加えて、多くのこれらのディストリビューションは、<a
 href="http://mirror.fsf.org/">mirror.fsf.org</a>から入手可能です。ご自由に、ダウンロードするか、(できれば
@@ -168,6 +185,33 @@ href="/distros/free-system-distribution-guidelines.html">わたしたちのガ�
 <p>もし、あなたが<a
 href="/distros/free-system-distribution-guidelines.html">自由システム・ディストリビューション・ガイドライン</a>に従うディストリビューションを保守していて、ここに掲載されたい場合、こちら<a
 href="mailto:webmasters@fsf.org">&lt;webmasters@fsf.org&gt;</a>にメールして、紹介とプロジェクトのウェブサイトのリンクを連絡してください。そうすれば、わたしたちは、わたしたちの評価プロセスをより詳しく説明し、迅速に評価を進めます。連絡をお待ちしています。</p>
+
+<h3 id="Historical">歴史的なもの</h3>
+
+<p>以下のディストリビューションは以前に掲載されていたもので、もはや推奨されないものです。</p>
+
+<table class="listing">
+  <thead><tr>
+    <th>ディストリビューション</th>
+    <th>簡潔な説明</th>
+    <th>引退情報</th>
+  </tr></thead>
+
+  <tr class="odd">
+   <td class="icon"><a href="http://www.blagblagblag.org/">
+       <img src="/graphics/distros-blag.jpg" alt="BLAG Linux and GNU" /></a></td>
+   <td>BLAG Linux and GNU, FedoraをもとにしたGNU/Linuxディストリビューション</td>
+   <td><em>2018年6月に削除</em>。メンテナからの依頼により削除しました。保守が停止されたためです。</td>
+  </tr>
+
+  <tr class="even">
+   <td class="icon"><a href="https://musixdistro.wordpress.com/">
+       <img src="/graphics/distros-musix.png" alt="Musix GNU+Linux" /></a></td>
+   <td>Musix,
+Knoppixをもととし、音声の生成に特化したGNU+Linuxディストリビューション。これは&ldquo;スタティック&rdquo;なディストロで、通常ライブCDで実行されます。セキュリティのアップデートを受けませんから、オフラインで使うべきでしょう。</td>
+   <td><em>2019年3月に削除</em>。メンテナからの依頼により削除しました。保守が停止されたためです。</td>
+  </tr>
+</table>
 
 <div class="translators-notes">
 
@@ -212,14 +256,17 @@ href="/server/standards/README.translations.html">翻訳 README</a>をご覧く�
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
      document was modified, or published.
+     
      If you wish to list earlier years, that is ok too.
      Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
      years, as long as each year in the range is in fact a copyrightable
      year, i.e., a year in which the document was published (including
      being publicly visible on the web or in a revision control system).
+     
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2014, 2015, 2016, 2017 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019 Free Software
+Foundation, Inc.</p>
 
 <p>このページは<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.ja">Creative
@@ -234,7 +281,7 @@ Commons Attribution-NoDerivs 4.0 International License</a>の条件で許諾さ�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2019/06/16 18:41:05 $
+$Date: 2019/06/26 15:58:54 $
 
 <!-- timestamp end -->
 </p>
