@@ -13,49 +13,73 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--#include virtual="/server/header.html" --&gt;
 <span class="inserted"><ins><em>&lt;!-- Parent-Version: 1.79 --&gt;</em></ins></span>
 &lt;title&gt;The Right to Read
-- GNU Project - Free Software <span class="removed"><del><strong>Foundation (FSF)&lt;/title&gt;</strong></del></span> <span class="inserted"><ins><em>Foundation&lt;/title&gt;
+- GNU Project - Free Software <span class="removed"><del><strong>Foundation (FSF)&lt;/title&gt;
+&lt;!--#include virtual="/server/banner.html"</strong></del></span> <span class="inserted"><ins><em>Foundation&lt;/title&gt;
 &lt;style type="text/css" media="print,screen"&gt;&lt;!--
-blockquote {
+blockquote, .comment {
    font-style: italic;
-   margin: 0 6%;
 }
 blockquote cite {
    font-style: normal;
 }
 .announcement {
-   margin: 2em 0;
+   text-align: center;
+   background: #f5f5f5;
+   border-left: .3em solid #fc7;
+   border-right: .3em solid #fc7;   
+   margin: 2.5em 0;
 }
 #AuthorsNote ul, #AuthorsNote li {
    margin: 0;
 }
 #AuthorsNote li p {
-   margin-top: 1em;
+   margin: 1em 0;
 }
-#AuthorsNote li p.emph-box {
-   margin: .5em 3%;
+.emph-box {
    background: #f7f7f7;
    border-color: #e74c3c;
 }
+#AuthorsNote p.emph-box {
+   margin: 1em 6%;
+}
+#BadNews p.emph-box {
+   margin: 2.5em 6% 1em;
+}
+#References {
+   margin: 3em 0 2em;
+}
+#References h3 {
+   font-size: 1.2em;
+}
 @media (min-width: 53em) {
-   .announcement {
-      text-align: center;
-      background: #f5f5f5;
-      border-left: .3em solid #fc7;
-      border-right: .3em solid #fc7;   
-   }
    #AuthorsNote .columns &gt; p:first-child,
     #AuthorsNote li p.inline-block {
       margin-top: 0;
    }
-   #AuthorsNote .columns p.emph-box {
-      margin: .5em 6%;
+   .comment { text-align: center; }
+   .table { display: table; }
+   .table-cell {
+      display: table-cell;
+      width: 50%;
+      vertical-align: middle;
    }
-}
---&gt;&lt;/style&gt;</em></ins></span>
-&lt;!--#include <span class="removed"><del><strong>virtual="/server/banner.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/philosophy/po/right-to-read.translist"</em></ins></span> --&gt;
-&lt;!--#include <span class="removed"><del><strong>virtual="/philosophy/po/right-to-read.translist"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/banner.html"</em></ins></span> --&gt;
+   .left { padding-right: .75em; }
+   .right { padding-left: .75em; }
+   }
+}--&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/"</em></ins></span> --&gt;
+<span class="inserted"><ins><em>&lt;!--
+@media (min-width: 53em) {
+   .left { padding-left: .75em; }
+   .right { padding-right: .75em; }
+   }
+}--&gt;
+&lt;!--#endif --&gt;
+&lt;/style&gt;</em></ins></span>
+&lt;!--#include virtual="/philosophy/po/right-to-read.translist" --&gt;
 <span class="removed"><del><strong>&lt;h2&gt;The</strong></del></span>
-<span class="inserted"><ins><em>&lt;h2 class="center"&gt;The</em></ins></span> Right to Read&lt;/h2&gt;
+<span class="inserted"><ins><em>&lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;h2 class="center"&gt;The</em></ins></span> Right to Read&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;p&gt;</strong></del></span>
 
@@ -74,7 +98,7 @@ of <span class="removed"><del><strong>&lt;strong&gt;Communications</strong></del
 <span class="inserted"><ins><em>&lt;hr class="thin" /&gt;
 
 &lt;div class="article"&gt;
-&lt;blockquote class="center"&gt;&lt;p&gt;</em></ins></span>
+&lt;blockquote class="center comment"&gt;&lt;p&gt;</em></ins></span>
 	     From &lt;cite&gt;The Road To Tycho&lt;/cite&gt;, a collection of
 	     articles about the antecedents of the Lunarian
 	     Revolution, published in Luna City in 2096.
@@ -234,7 +258,7 @@ universal right to read soon became one of its central aims.&lt;/p&gt;
 
 &lt;ul class="no-bullet"&gt;
 &lt;li&gt;
-&lt;div class="columns"&gt;
+&lt;div class="reduced-width"&gt;
 &lt;p&gt;This story is supposedly a historical article that will be written in
 the future by someone else, describing Dan Halbert's youth under a
 repressive society shaped by the unjust forces that use &ldquo;pirate&rdquo; as
@@ -264,10 +288,9 @@ DRM.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;blockquote class="center"&gt;
-&lt;p&gt;The following</em></ins></span> note has been updated several times since the first
+&lt;p class="comment"&gt;
+The following</em></ins></span> note has been updated several times since the first
 publication of the <span class="removed"><del><strong>story.]&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>story.&lt;/p&gt;
-&lt;/blockquote&gt;
 
 &lt;ul class="no-bullet"&gt;
 &lt;li&gt;
@@ -298,32 +321,32 @@ so-called &ldquo;free trade&rdquo; treaties.
 &lt;a href="https://stallman.org/business-supremacy-treaties.html"&gt;
 Business-supremacy treaties&lt;/a&gt; is</em></ins></span> a <span class="removed"><del><strong>long-term trend: computer systems</strong></del></span> <span class="inserted"><ins><em>more fitting term for them, since
 they</em></ins></span> are <span class="removed"><del><strong>increasingly set up</strong></del></span> <span class="inserted"><ins><em>designed</em></ins></span> to give <span class="removed"><del><strong>absentees with clout control</strong></del></span> <span class="inserted"><ins><em>business dominion</em></ins></span> over <span class="removed"><del><strong>the people actually using the
-computer system.</strong></del></span> <span class="inserted"><ins><em>nominally democratic
-states.</em></ins></span>  The <span class="removed"><del><strong>SSSCA was later renamed to the unpronounceable
+computer system.  The SSSCA was later renamed to the unpronounceable
 CBDTPA, which was glossed as the &ldquo;Consume But Don't Try
 Programming Act&rdquo;.
-&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>DMCA's policy of criminalizing programs that
-break DRM is one of many unjust policies that these treaties impose
-across a wide range of fields.&lt;/p&gt;</em></ins></span>
+&lt;/p&gt;
 
-&lt;p&gt;
-The <span class="removed"><del><strong>Republicans took control of the US senate shortly thereafter.
+&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>nominally democratic
+states.</em></ins></span>  The <span class="removed"><del><strong>Republicans took control</strong></del></span> <span class="inserted"><ins><em>DMCA's policy</em></ins></span> of <span class="removed"><del><strong>the US senate shortly thereafter.
 They are less tied to Hollywood than the Democrats, so they did not
-press these proposals.  Now that the Democrats are back in control,
+press these proposals.  Now</strong></del></span> <span class="inserted"><ins><em>criminalizing programs</em></ins></span> that <span class="removed"><del><strong>the Democrats are back in control,
 the danger is once again higher.&lt;/p&gt;
 
 &lt;p&gt;
 In 2001 the US began attempting to use the proposed Free Trade Area of
 the Americas (FTAA) treaty to impose the same rules on all the countries in
-the Western Hemisphere.  The FTAA is one of the so-called free
+the Western Hemisphere.  The FTAA</strong></del></span>
+<span class="inserted"><ins><em>break DRM</em></ins></span> is one of <span class="removed"><del><strong>the so-called free
 trade treaties, which are actually designed to give business
 increased power over democratic governments; imposing laws like the
 DMCA is typical of this spirit.  The FTAA was effectively killed by
-Lula, President of Brazil, who rejected the DMCA requirement and
-others.&lt;/p&gt;
+Lula, President</strong></del></span> <span class="inserted"><ins><em>many unjust policies that these treaties impose
+across a wide range</em></ins></span> of <span class="removed"><del><strong>Brazil, who rejected the DMCA requirement and
+others.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>fields.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;
-Since then, the</strong></del></span> US has imposed <span class="removed"><del><strong>similar</strong></del></span> <span class="inserted"><ins><em>DMCA</em></ins></span> requirements on <span class="removed"><del><strong>countries such
+<span class="removed"><del><strong>Since then, the</strong></del></span>
+<span class="inserted"><ins><em>The</em></ins></span> US has imposed <span class="removed"><del><strong>similar</strong></del></span> <span class="inserted"><ins><em>DMCA</em></ins></span> requirements on <span class="removed"><del><strong>countries such
 as Australia</strong></del></span> <span class="inserted"><ins><em>Australia, Panama, Colombia</em></ins></span>
 and <span class="removed"><del><strong>Mexico</strong></del></span> <span class="inserted"><ins><em>South Korea</em></ins></span> through bilateral <span class="removed"><del><strong>&ldquo;free trade&rdquo;</strong></del></span> agreements, and on countries such as
 Costa Rica through another treaty, CAFTA.  <span class="removed"><del><strong>Ecuador's President Correa refused to sign a
@@ -344,15 +367,17 @@ official part of the web specifications.&lt;/p&gt;
 &lt;/li&gt;
 
 &lt;li&gt;
-&lt;div class="columns"&gt;
+&lt;div class="table"&gt;
+&lt;div class="table-cell left"&gt;
 &lt;p class="emph-box"&gt;
 Nonfree software tends to have &lt;a href="/proprietary/"&gt;abusive
 features of many kinds&lt;/a&gt;, which lead to the conclusion that
 &lt;a href="/philosophy/free-software-even-more-important.html"&gt;you can
 never trust a nonfree program&lt;/a&gt;.  We must insist on free (libre)
 software only, and reject nonfree programs.&lt;/p&gt;
+&lt;/div&gt;
 
-&lt;p class="inline-block"&gt;
+&lt;p class="table-cell right"&gt;
 With Windows Vista, Microsoft admitted it had built</em></ins></span> in <span class="removed"><del><strong>2003.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>a back door:
 Microsoft can use it to forcibly install software
 &ldquo;upgrades,&rdquo; even if users consider them rather to be
@@ -378,25 +403,25 @@ The proponents of this scheme <span class="removed"><del><strong>have given it</
 it &lt;a href="/philosophy/can-you-trust.html"&gt;&ldquo;treacherous
 computing&rdquo;&lt;/a&gt; because the effect is to make your computer obey
 companies even to the extent of disobeying and defying you.  This was
-implemented in 2007 as part of &lt;a href="http://badvista.org/"&gt;Windows
-Vista&lt;/a&gt;; we expect Apple to do something similar.  In this scheme,
-it is the manufacturer that keeps the secret code,</strong></del></span> <span class="inserted"><ins><em>&ldquo;Palladium&rdquo;,</em></ins></span> but
-<span class="removed"><del><strong>the &lt;abbr&gt;FBI&lt;/abbr&gt; would have little trouble getting it.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>as
-ultimately put into use, it is called &ldquo;secure boot&rdquo;.&lt;/p&gt;</em></ins></span>
+implemented in 2007</strong></del></span> <span class="inserted"><ins><em>&ldquo;Palladium&rdquo;, but</em></ins></span> as <span class="removed"><del><strong>part of &lt;a href="http://badvista.org/"&gt;Windows
+Vista&lt;/a&gt;; we expect Apple to do something similar.  In this scheme,</strong></del></span>
+<span class="inserted"><ins><em>ultimately put into use,</em></ins></span> it is <span class="removed"><del><strong>the manufacturer that keeps the secret code, but
+the &lt;abbr&gt;FBI&lt;/abbr&gt; would have little trouble getting it.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>called &ldquo;secure boot&rdquo;.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;
 What Microsoft keeps is not exactly a password in the traditional
 sense; no person ever types it on a terminal.  Rather, it is a
 signature and encryption key that corresponds to a second key stored
 in your computer.  This enables Microsoft, and potentially any web
-sites that cooperate with Microsoft, the ultimate control over what
-the user can do on <span class="removed"><del><strong>his</strong></del></span> <span class="inserted"><ins><em>per</em></ins></span> own <span class="removed"><del><strong>computer.&lt;/p&gt;
+sites that cooperate with Microsoft, the <span class="removed"><del><strong>ultimate control over what
+the user can do on his own computer.&lt;/p&gt;
 
 &lt;p&gt;
-Vista also gives Microsoft additional powers; for instance,</strong></del></span> <span class="inserted"><ins><em>computer.</em></ins></span>  Microsoft
-<span class="removed"><del><strong>can forcibly install upgrades, and it can order all machines running
+Vista also gives Microsoft additional powers; for instance, Microsoft
+can forcibly install upgrades, and it</strong></del></span> <span class="inserted"><ins><em>ultimate control over what
+the user</em></ins></span> can <span class="removed"><del><strong>order all machines running
 Vista to refuse to run a certain device driver.  The main purpose of
-Vista's many restrictions</strong></del></span> is <span class="inserted"><ins><em>likely</em></ins></span> to <span class="removed"><del><strong>impose DRM (Digital Restrictions
+Vista's many restrictions</strong></del></span> <span class="inserted"><ins><em>do on per own computer.  Microsoft</em></ins></span> is <span class="inserted"><ins><em>likely</em></ins></span> to <span class="removed"><del><strong>impose DRM (Digital Restrictions
 Management)</strong></del></span> <span class="inserted"><ins><em>use</em></ins></span> that <span class="removed"><del><strong>users can't overcome.  The threat</strong></del></span>
 <span class="inserted"><ins><em>control on behalf</em></ins></span> of <span class="removed"><del><strong>DRM is why we
 have established</strong></del></span> the <span class="inserted"><ins><em>FBI when asked: it
@@ -463,16 +488,20 @@ monitoring to University authorities and/or law enforcement officials.
 &lt;p&gt;
 This is an interesting approach to the Fourth Amendment: pressure most
 everyone to agree, in advance, to waive their rights under it.&lt;/p&gt;
+
+<span class="removed"><del><strong>&lt;h3 id="BadNews"&gt;Bad</strong></del></span>
 <span class="inserted"><ins><em>&lt;/div&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class="column-limit"&gt;&lt;/div&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 
-&lt;h3 id="BadNews"&gt;Bad News&lt;/h3&gt;
+&lt;div id="BadNews"&gt;
+&lt;h3&gt;Bad</em></ins></span> News&lt;/h3&gt;
 
-<span class="inserted"><ins><em>&lt;div class="columns"&gt;</em></ins></span>
-&lt;p&gt;
+<span class="removed"><del><strong>&lt;p&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;p class="reduced-width"&gt;</em></ins></span>
 The battle for the right to read is <span class="removed"><del><strong>already in progress,</strong></del></span> <span class="inserted"><ins><em>going against us so far.</em></ins></span>
 The enemy is organized, <span class="removed"><del><strong>while</strong></del></span> <span class="inserted"><ins><em>and</em></ins></span> we are <span class="removed"><del><strong>not, so it is going against us.
 Here are articles about bad things that have happened since the
@@ -482,6 +511,7 @@ original publication of this article.&lt;/p&gt;
 &lt;li&gt;Today's</strong></del></span> <span class="inserted"><ins><em>not.
 &lt;/p&gt;
 
+&lt;div class="columns"&gt;
 &lt;p&gt;Today's</em></ins></span> commercial <span class="removed"><del><strong>ebooks</strong></del></span>
 <span class="inserted"><ins><em>e-books</em></ins></span> &lt;a href="/philosophy/the-danger-of-ebooks.html"&gt; abolish
 readers' traditional <span class="removed"><del><strong>freedoms.&lt;/a&gt;&lt;/li&gt;
@@ -504,7 +534,7 @@ text, and any notes the user enters.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;p&gt;It has DRM, which is intended to block users from
 sharing copies.&lt;/p&gt;&lt;/li&gt;
 
-&lt;li&gt;&lt;p class="inline-block"&gt;It has a back door with which Amazon</em></ins></span> can <span class="removed"><del><strong>access only</strong></del></span> <span class="inserted"><ins><em>remotely erase any book.
+&lt;li&gt;&lt;p&gt;It has a back door with which Amazon</em></ins></span> can <span class="removed"><del><strong>access only</strong></del></span> <span class="inserted"><ins><em>remotely erase any book.
 In 2009, it erased thousands of copies of 1984,</em></ins></span> by <span class="removed"><del><strong>signing</strong></del></span> <span class="inserted"><ins><em>George Orwell.&lt;/p&gt;&lt;/li&gt;
 
 &lt;li&gt;&lt;p class="inline-block"&gt;In case all that isn't Orwellian enough, there is</em></ins></span> a <span class="removed"><del><strong>&lt;a href="http://www.nature.com/principles/viewTermsOfUse"&gt;</strong></del></span> <span class="inserted"><ins><em>universal
@@ -527,10 +557,13 @@ place.  Therefore, I refuse</em></ins></span> to <span class="removed"><del><str
 &lt;li&gt;&lt;a href="http://www.microsoft.com/en-us/news/press/1999/Aug99/SeyboldPR.aspx"&gt;Books
      inside Computers:&lt;/a&gt; Software</strong></del></span> <span class="inserted"><ins><em>agree</em></ins></span> to <span class="removed"><del><strong>control who can read
      books and documents on a PC.&lt;/li&gt;
-&lt;/ul&gt;</strong></del></span> <span class="inserted"><ins><em>such contracts, whether for
-software, for e-books, for music, or for anything else.&lt;/p&gt;</em></ins></span>
+&lt;/ul&gt;
 
-&lt;p&gt;If we want to stop the bad news and create some good news, we need
+&lt;p&gt;If</strong></del></span> <span class="inserted"><ins><em>such contracts, whether for
+software, for e-books, for music, or for anything else.&lt;/p&gt;
+
+&lt;p class="emph-box"&gt;
+If</em></ins></span> we want to stop the bad news and create some good news, we need
 to organize and fight.  <span class="removed"><del><strong>The</strong></del></span>  <span class="inserted"><ins><em>Subscribe to the</em></ins></span>
 FSF's &lt;a href="http://defectivebydesign.org"&gt; Defective by Design&lt;/a&gt;
 campaign <span class="removed"><del><strong>has made a start &mdash; subscribe to the campaign's mailing
@@ -539,11 +572,15 @@ can</em></ins></span> &lt;a href="http://www.fsf.org/associate"&gt;join the FSF&
 our work more generally.  There is also a &lt;a href="/help/help.html"&gt;list of ways
 to participate in</em></ins></span> our <span class="removed"><del><strong>work.</strong></del></span> <span class="inserted"><ins><em>work&lt;/a&gt;.</em></ins></span>
 &lt;/p&gt;
-<span class="inserted"><ins><em>&lt;/div&gt;
-&lt;div class="column-limit"&gt;&lt;/div&gt;
-&lt;/div&gt;</em></ins></span>
 
-&lt;h3 <span class="removed"><del><strong>id="References"&gt;References&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>id="References" style="font-size: 1.2em"&gt;References&lt;/h3&gt;</em></ins></span>
+<span class="removed"><del><strong>&lt;h3 id="References"&gt;References&lt;/h3&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="column-limit"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id="References"&gt;
+&lt;h3&gt;References&lt;/h3&gt;</em></ins></span>
 
 &lt;ul&gt;
   &lt;li&gt;The administration's &ldquo;White Paper&rdquo;: Information
@@ -568,6 +605,7 @@ to participate in</em></ins></span> our <span class="removed"><del><strong>work.
        Domain&lt;/a&gt;&mdash;an organization which aims to resist and
        reverse the overextension of copyright and patent powers.&lt;/li&gt;
 &lt;/ul&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;hr <span class="inserted"><ins><em>class="thin"</em></ins></span> /&gt;
 <span class="removed"><del><strong>&lt;h4&gt;This</strong></del></span>
@@ -664,7 +702,7 @@ Updated:</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDer
 
 &lt;p class="unprintable"&gt;Updated:</em></ins></span>
 &lt;!-- timestamp start --&gt;
-$Date: 2019/05/19 19:00:02 $
+$Date: 2019/07/23 15:29:07 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

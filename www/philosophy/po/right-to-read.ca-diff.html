@@ -16,45 +16,69 @@ span.inserted { background-color: #2f2; color: #000; }
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;style type="text/css" media="print,screen"&gt;&lt;!--
 <span class="removed"><del><strong>hr</strong></del></span>
-<span class="inserted"><ins><em>blockquote {
+<span class="inserted"><ins><em>blockquote, .comment {
    font-style: italic;
-   margin: 0 6%;
 }
 blockquote cite {
    font-style: normal;
 }
 .announcement {
-   margin: 2em 0;
+   text-align: center;
+   background: #f5f5f5;
+   border-left: .3em solid #fc7;
+   border-right: .3em solid #fc7;   
+   margin: 2.5em 0;
 }
 #AuthorsNote ul, #AuthorsNote li</em></ins></span> {
    margin: <span class="removed"><del><strong>1.2em</strong></del></span> 0;
 }
 <span class="removed"><del><strong>#content ul</strong></del></span>
-<span class="inserted"><ins><em>#AuthorsNote</em></ins></span> li p {
-   margin-top: 1em;
+<span class="inserted"><ins><em>#AuthorsNote</em></ins></span> li p { <span class="removed"><del><strong>margin-top:</strong></del></span>
+   <span class="inserted"><ins><em>margin: 1em 0;
 }
-#AuthorsNote <span class="removed"><del><strong>ul</strong></del></span> li <span class="inserted"><ins><em>p.emph-box {
-   margin: .5em 3%;
+.emph-box {
    background: #f7f7f7;
    border-color: #e74c3c;
 }
+#AuthorsNote p.emph-box {
+   margin: 1em 6%;
+}
+#BadNews p.emph-box {
+   margin: 2.5em 6%</em></ins></span> 1em;
+}
+<span class="inserted"><ins><em>#References {
+   margin: 3em 0 2em;
+}
+#References h3 {
+   font-size: 1.2em;
+}
 @media (min-width: 53em) {
-   .announcement {
-      text-align: center;
-      background: #f5f5f5;
-      border-left: .3em solid #fc7;
-      border-right: .3em solid #fc7;   
-   }
-   #AuthorsNote .columns &gt; p:first-child,
-    #AuthorsNote li p.inline-block</em></ins></span> {
+   #AuthorsNote .columns &gt; p:first-child,</em></ins></span>
+    #AuthorsNote <span class="removed"><del><strong>ul</strong></del></span> li <span class="inserted"><ins><em>p.inline-block</em></ins></span> {
       margin-top: <span class="removed"><del><strong>1.3em;</strong></del></span> <span class="inserted"><ins><em>0;</em></ins></span>
    }
 <span class="removed"><del><strong>#content div.announcement</strong></del></span>
-   <span class="inserted"><ins><em>#AuthorsNote .columns p.emph-box</em></ins></span> { <span class="removed"><del><strong>margin-bottom: 2em;</strong></del></span>
-      <span class="inserted"><ins><em>margin: .5em 6%;
-   }</em></ins></span>
-}
---&gt;&lt;/style&gt;
+   <span class="inserted"><ins><em>.comment</em></ins></span> { <span class="removed"><del><strong>margin-bottom: 2em;</strong></del></span> <span class="inserted"><ins><em>text-align: center; }
+   .table { display: table; }
+   .table-cell {
+      display: table-cell;
+      width: 50%;
+      vertical-align: middle;
+   }
+   .left { padding-right: .75em; }
+   .right { padding-left: .75em; }
+   }
+}--&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" --&gt;
+&lt;!--
+@media (min-width: 53em) {
+   .left { padding-left: .75em; }
+   .right { padding-right: .75em;</em></ins></span> }
+<span class="removed"><del><strong>--&gt;&lt;/style&gt;</strong></del></span>
+   <span class="inserted"><ins><em>}
+}--&gt;
+&lt;!--#endif --&gt;
+&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/philosophy/po/right-to-read.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 <span class="removed"><del><strong>&lt;h2&gt;The</strong></del></span>
@@ -75,7 +99,7 @@ of &lt;cite&gt;Communications of the ACM&lt;/cite&gt; (Volume 40, Number
 <span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;div class="article"&gt;
-&lt;blockquote class="center"&gt;&lt;p&gt;</em></ins></span>
+&lt;blockquote class="center comment"&gt;&lt;p&gt;</em></ins></span>
 	     From &lt;cite&gt;The Road To Tycho&lt;/cite&gt;, a collection of
 	     articles about the antecedents of the Lunarian
 	     Revolution, published in Luna City in 2096.
@@ -235,7 +259,7 @@ universal right to read soon became one of its central aims.&lt;/p&gt;
 
 <span class="inserted"><ins><em>&lt;ul class="no-bullet"&gt;
 &lt;li&gt;
-&lt;div class="columns"&gt;
+&lt;div class="reduced-width"&gt;
 &lt;p&gt;This</em></ins></span> story is supposedly a historical article that will be written in
 the future by someone else, describing Dan Halbert's youth under a
 repressive society shaped by the unjust forces that use &ldquo;pirate&rdquo; as
@@ -256,23 +280,23 @@ kinds of published works) are known as DRM, short for
 eliminate DRM, the Free Software Foundation has
 established the &lt;a href="http://DefectiveByDesign.org"&gt;Defective by
 Design&lt;/a&gt; campaign.  We ask for your support.&lt;/p&gt;
+<span class="removed"><del><strong>&lt;/li&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;The Electronic Frontier Foundation, a separate organization not
+&lt;li&gt;</strong></del></span>
+
+&lt;p&gt;The <span class="inserted"><ins><em>Electronic Frontier Foundation, a separate organization not
 related to the Free Software Foundation, also campaigns against
 DRM.&lt;/p&gt;
 &lt;/div&gt;
-&lt;div class="column-limit"&gt;&lt;/div&gt;</em></ins></span>
+&lt;div class="column-limit"&gt;&lt;/div&gt;
 &lt;/li&gt;
+&lt;/ul&gt;
 
-<span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;/ul&gt;
-
-&lt;blockquote class="center"&gt;</em></ins></span>
-&lt;p&gt;The following note has been updated several times since the first
+&lt;p class="comment"&gt;
+The</em></ins></span> following note has been updated several times since the first
 publication of the story.&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;/blockquote&gt;
 
-&lt;ul class="no-bullet"&gt;
+<span class="inserted"><ins><em>&lt;ul class="no-bullet"&gt;
 &lt;li&gt;
 &lt;div class="columns"&gt;</em></ins></span>
 &lt;p&gt;
@@ -328,15 +352,17 @@ official part of the web specifications.&lt;/p&gt;
 &lt;/li&gt;
 
 &lt;li&gt;
-&lt;div class="columns"&gt;
+&lt;div class="table"&gt;
+&lt;div class="table-cell left"&gt;
 &lt;p class="emph-box"&gt;</em></ins></span>
 Nonfree software tends to have &lt;a href="/proprietary/"&gt;abusive
 features of many kinds&lt;/a&gt;, which <span class="removed"><del><strong>support</strong></del></span> <span class="inserted"><ins><em>lead to</em></ins></span> the conclusion that
 &lt;a href="/philosophy/free-software-even-more-important.html"&gt;you can
 never trust a nonfree program&lt;/a&gt;.  We must insist on free (libre)
 software only, and reject nonfree programs.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;p class="inline-block"&gt;
+&lt;p class="table-cell right"&gt;
 With Windows Vista, Microsoft admitted it had built in a back door:
 Microsoft can use it to forcibly install software
 &ldquo;upgrades,&rdquo; even if users consider them rather to be
@@ -436,14 +462,19 @@ everyone to agree, in advance, to waive their rights under it.&lt;/p&gt;
 <span class="inserted"><ins><em>&lt;div class="column-limit"&gt;&lt;/div&gt;</em></ins></span>
 &lt;/div&gt;
 
-&lt;h3 id="BadNews"&gt;Bad News&lt;/h3&gt;
+<span class="removed"><del><strong>&lt;h3 id="BadNews"&gt;Bad</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;div class="columns"&gt;</em></ins></span>
-&lt;p&gt;
+<span class="inserted"><ins><em>&lt;div id="BadNews"&gt;
+&lt;h3&gt;Bad</em></ins></span> News&lt;/h3&gt;
+
+<span class="removed"><del><strong>&lt;p&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;p class="reduced-width"&gt;</em></ins></span>
 The battle for the right to read is <span class="removed"><del><strong>already in progress,</strong></del></span> <span class="inserted"><ins><em>going against us so far.</em></ins></span>
 The enemy is organized, <span class="removed"><del><strong>while</strong></del></span> <span class="inserted"><ins><em>and</em></ins></span> we are <span class="removed"><del><strong>not, so it is going against us.</strong></del></span> <span class="inserted"><ins><em>not.</em></ins></span>
 &lt;/p&gt;
 
+<span class="inserted"><ins><em>&lt;div class="columns"&gt;</em></ins></span>
 &lt;p&gt;Today's commercial
 <span class="removed"><del><strong>ebooks</strong></del></span>
 <span class="inserted"><ins><em>e-books</em></ins></span> &lt;a href="/philosophy/the-danger-of-ebooks.html"&gt; abolish
@@ -465,9 +496,7 @@ text, and any notes the user enters.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;p&gt;It has DRM, which is intended to block users from
 sharing copies.&lt;/p&gt;&lt;/li&gt;
 
-<span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;It</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;li&gt;&lt;p class="inline-block"&gt;It</em></ins></span> has a back door with which Amazon can remotely erase any book.
+&lt;li&gt;&lt;p&gt;It has a back door with which Amazon can remotely erase any book.
 In 2009, it erased thousands of copies of 1984, by George Orwell.&lt;/p&gt;&lt;/li&gt;
 
 <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;In</strong></del></span>
@@ -482,11 +511,14 @@ user and records what books the user obtains.  It also requires users
 to agree to an antisocial contract that they won't share copies with
 others.  My conscience tells me that, if I had agreed to such a
 contract, the lesser evil would be to defy it and share copies anyway;
-however, to be entirely good, <span class="removed"><del><strong>we</strong></del></span> <span class="inserted"><ins><em>I</em></ins></span> should not agree to it in the first <span class="removed"><del><strong>place.&lt;/p&gt;</strong></del></span>
-<span class="inserted"><ins><em>place.  Therefore, I refuse to agree to such contracts, whether for
-software, for e-books, for music, or for anything else.&lt;/p&gt;</em></ins></span>
+however, to be entirely good, <span class="removed"><del><strong>we</strong></del></span> <span class="inserted"><ins><em>I</em></ins></span> should not agree to it in the first <span class="removed"><del><strong>place.&lt;/p&gt;
 
-&lt;p&gt;If we want to stop the bad news and create some good news, we need
+&lt;p&gt;If</strong></del></span>
+<span class="inserted"><ins><em>place.  Therefore, I refuse to agree to such contracts, whether for
+software, for e-books, for music, or for anything else.&lt;/p&gt;
+
+&lt;p class="emph-box"&gt;
+If</em></ins></span> we want to stop the bad news and create some good news, we need
 to organize and fight.  <span class="removed"><del><strong>The</strong></del></span>  <span class="inserted"><ins><em>Subscribe to the</em></ins></span>
 FSF's &lt;a href="http://defectivebydesign.org"&gt; Defective by Design&lt;/a&gt;
 campaign <span class="removed"><del><strong>has made a start; subscribe to the campaign's mailing
@@ -495,11 +527,15 @@ can</em></ins></span> &lt;a href="http://www.fsf.org/associate"&gt;join the FSF&
 our <span class="removed"><del><strong>work.</strong></del></span> <span class="inserted"><ins><em>work more generally.  There is also a &lt;a href="/help/help.html"&gt;list of ways
 to participate in our work&lt;/a&gt;.</em></ins></span>
 &lt;/p&gt;
-<span class="inserted"><ins><em>&lt;/div&gt;
-&lt;div class="column-limit"&gt;&lt;/div&gt;
-&lt;/div&gt;</em></ins></span>
 
-&lt;h3 <span class="removed"><del><strong>id="References"&gt;References&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>id="References" style="font-size: 1.2em"&gt;References&lt;/h3&gt;</em></ins></span>
+<span class="removed"><del><strong>&lt;h3 id="References"&gt;References&lt;/h3&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="column-limit"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id="References"&gt;
+&lt;h3&gt;References&lt;/h3&gt;</em></ins></span>
 
 &lt;ul&gt;
   &lt;li&gt;The administration's &ldquo;White Paper&rdquo;: Information
@@ -524,6 +560,7 @@ to participate in our work&lt;/a&gt;.</em></ins></span>
        Domain&lt;/a&gt;&mdash;an organization which aims to resist and
        reverse the overextension of copyright and patent powers.&lt;/li&gt;
 &lt;/ul&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;hr <span class="inserted"><ins><em>class="thin"</em></ins></span> /&gt;
 &lt;blockquote id="fsfs"&gt;&lt;p class="big"&gt;This essay is published
@@ -598,7 +635,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/05/19 19:00:02 $
+$Date: 2019/07/23 15:29:07 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
