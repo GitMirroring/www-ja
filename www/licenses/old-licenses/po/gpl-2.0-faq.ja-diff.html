@@ -290,7 +290,12 @@ Table</em></ins></span> of <span class="removed"><del><strong>Contents&lt;/h4&gt
     version?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#TradeSecretRelease" name="TOCTradeSecretRelease"&gt;
-    What if a company distributes a copy as a trade secret?&lt;/a&gt;&lt;/li&gt;
+    What if a company distributes a copy <span class="inserted"><ins><em>of some other developers'
+    GPL-covered work to me as a trade secret?&lt;/a&gt;&lt;/li&gt;
+
+    &lt;li&gt;&lt;a href="#TradeSecretRelease2" name="TOCTradeSecretRelease2"&gt;
+    What if a company distributes a copy of its own GPL-covered work to
+    me</em></ins></span> as a trade secret?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#DistributeSubsidiary" name="TOCDistributeSubsidiary"&gt; 
     Does moving a copy to a majority-owned, and controlled, subsidiary
@@ -1422,16 +1427,18 @@ release a <span class="removed"><del><strong>non-free</strong></del></span> <spa
 plug-in?&lt;/a&gt;&lt;/b&gt;&lt;/dt&gt;
 
 &lt;dd&gt;
-<span class="removed"><del><strong>It depends on how the</strong></del></span>
+<span class="removed"><del><strong>It depends on how the program invokes its plug-ins.
+If the program uses fork and exec to invoke plug-ins, then the
+plug-ins are separate programs, so the license of the plug-in
+makes no requirements about the</strong></del></span>
  <span class="inserted"><ins><em>Please see this question &lt;a href="#GPLPlugins"&gt;for determining when
-plug-ins and a main</em></ins></span> program <span class="removed"><del><strong>invokes its plug-ins.
-If the</strong></del></span> <span class="inserted"><ins><em>are considered a single combined</em></ins></span> program <span class="removed"><del><strong>uses fork</strong></del></span>
-and <span class="removed"><del><strong>exec to invoke plug-ins, then the
-plug-ins</strong></del></span> <span class="inserted"><ins><em>when they</em></ins></span> are <span class="inserted"><ins><em>considered</em></ins></span> separate <span class="removed"><del><strong>programs, so the license of the plug-in
-makes no requirements about the main program.</strong></del></span> <span class="inserted"><ins><em>programs&lt;/a&gt;.</em></ins></span>
+plug-ins and a</em></ins></span> main <span class="removed"><del><strong>program.
 &lt;p&gt;
-If <span class="removed"><del><strong>the program dynamically links plug-ins, and they make function
-calls to each other and share data structures, we believe</strong></del></span> they form a single <span class="removed"><del><strong>program, which must be treated as an extension of both the main</strong></del></span> <span class="inserted"><ins><em>combined</em></ins></span> program <span class="removed"><del><strong>and the plug-ins.  In order to use the GPL-covered plug-ins,</strong></del></span> <span class="inserted"><ins><em>then</em></ins></span> the
+If the</strong></del></span> program <span class="removed"><del><strong>dynamically links plug-ins,</strong></del></span> <span class="inserted"><ins><em>are considered a single combined program</em></ins></span>
+and <span class="inserted"><ins><em>when</em></ins></span> they <span class="removed"><del><strong>make function
+calls to each other and share data structures, we believe</strong></del></span> <span class="inserted"><ins><em>are considered separate programs&lt;/a&gt;.
+&lt;p&gt;
+If</em></ins></span> they form a single <span class="removed"><del><strong>program, which must be treated as an extension of both the main</strong></del></span> <span class="inserted"><ins><em>combined</em></ins></span> program <span class="removed"><del><strong>and the plug-ins.  In order to use the GPL-covered plug-ins,</strong></del></span> <span class="inserted"><ins><em>then</em></ins></span> the
 main program must be released under the GPL or a GPL-compatible free
 software license, and <span class="removed"><del><strong>that</strong></del></span> the terms of the GPL must be followed when
 the main program is distributed for use with these plug-ins.&lt;/p&gt;
@@ -2038,17 +2045,39 @@ as a trade secret, that would violate the GPL, but if the company
 hasn't released this version, no such violation has occurred.
 &lt;/p&gt;&lt;/dd&gt;
 
+
 &lt;dt&gt;&lt;b&gt;&lt;a href="#TOCTradeSecretRelease"
-    name="TradeSecretRelease"&gt;What if a company distributes a copy as
-    a trade secret?&lt;/a&gt;&lt;/b&gt;&lt;/dt&gt;
+    name="TradeSecretRelease"&gt;What if a company distributes a copy <span class="inserted"><ins><em>of
+    some other developers' GPL-covered work to me</em></ins></span> as a trade
+    secret?&lt;/a&gt;&lt;/b&gt;&lt;/dt&gt;
+
 &lt;dd&gt;
-If a company distributes a copy to you and claims it is a trade
-secret, the company has violated the GPL and will have to cease
-distribution.  Note how this differs from the theft case above; the
+<span class="removed"><del><strong>If a company distributes a copy to you and claims it is a trade
+secret, the</strong></del></span>
+<span class="inserted"><ins><em>The</em></ins></span> company has violated the GPL and will have to cease
+<span class="removed"><del><strong>distribution.</strong></del></span> <span class="inserted"><ins><em>distribution
+of that program.</em></ins></span> Note how this differs from the theft case above; the
 company does not intentionally distribute a copy when a copy is
 stolen, so in that case the company has not violated the GPL.
 <span class="removed"><del><strong>&lt;p&gt;&lt;/p&gt;&lt;/dd&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;/dd&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;/dd&gt;
+
+
+&lt;dt&gt;&lt;b&gt;&lt;a href="#TOCTradeSecretRelease2"
+    name="TradeSecretRelease2"&gt;What if a company distributes a copy
+    of its own GPL-covered work to me as a trade secret?&lt;/a&gt;&lt;/b&gt;&lt;/dt&gt;
+
+&lt;dd&gt;
+If the program distributed does not incorporate anyone else's
+GPL-covered work, then the company is not violating the GPL (see
+&ldquo;&lt;a href="#DeveloperViolate"&gt;Is the developer of a GPL-covered
+program bound by the GPL?&lt;/a&gt;&rdquo; for more information). But it is
+making two contradictory statements about what you can do with that
+program: that you can redistribute it, and that you can't. It would
+make sense to demand clarification of the terms for use of that program
+before you accept a copy.
+&lt;/dd&gt;</em></ins></span>
+
 
 &lt;dt&gt;&lt;b&gt;&lt;a href="#TOCWhySomeGPLAndNotLGPL"
   name="WhySomeGPLAndNotLGPL"&gt;Why are some GNU libraries released under
@@ -2557,7 +2586,7 @@ href="/server/standards/README.translations.html"&gt;Translations README&lt;/a&g
 information on coordinating and submitting translations of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2001, 2006, 2007, 2008, 2014, <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2017, 2018</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2001, 2006, 2007, 2008, 2014, <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2017, 2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -2567,7 +2596,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/06/26 20:32:16 $
+$Date: 2019/08/01 09:59:00 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

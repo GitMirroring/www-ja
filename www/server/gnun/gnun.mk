@@ -1,14 +1,14 @@
 # Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014,
 #   2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
 
-# This file is part of GNUnited Nations.
+# This file is input for GNUnited Nations.
 
-# GNUnited Nations is free software: you can redistribute it and/or
+# This file is free software: you can redistribute it and/or
 # modify it under the terms of the GNU General Public License as
 # published by the Free Software Foundation, either version 3 of the
 # License, or (at your option) any later version.
 
-# GNUnited Nations is distributed in the hope that it will be useful,
+# This file is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU General Public License for more details.
@@ -18,13 +18,13 @@
 
 # TRANSLATORS: Add here your language code.  Please keep the
 # alphabetical order.
-TEMPLATE_LINGUAS := af ar bg ca cs da de el es fa fr he hr id it ja ko lt ml \
-                    nb nl pl pt-br ro ru sk sq sr sv ta te tr uk zh-cn zh-tw
+TEMPLATE_LINGUAS := af ar bg ca cs da de el es fa fi fr he hr id it ja ko lt \
+                    ml ms nb nl pl pt-br ro ru sk sq sr sv ta te tr uk zh-cn zh-tw
 
 # TRANSLATORS: Add here your language code if you want PO files with wdiffs
 # to previous msgids.
-FUZZY_DIFF_LINGUAS := af ar bg ca cs da de el es fr he hr id it ko lt ml nb nl \
-                      pl ro ru sk sv ta te
+FUZZY_DIFF_LINGUAS := af ar bg ca cs da de el es fi fr he hr id it ko lt ml \
+                      ms nb nl pl ro ru sk sv ta te zh-tw
 
 # List of articles for which GRACE do not apply; i.e. they are
 # regenerated even if there are fuzzy strings.

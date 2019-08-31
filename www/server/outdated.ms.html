@@ -1,0 +1,66 @@
+<div id="outdated">
+<p>
+
+<!--#set var="ORIGINAL_LINK" value="<a href=\"${ORIGINAL_FILE}.en\">" -->
+<!--#if expr='${OUTDATED_SINCE}' -->
+<!-- TRANSLATORS: The date will follow this string. -->
+Terjemahan ini mungkin tak menunjukkan perubahan yang dibuat sejak
+
+
+<!--#echo encoding="none" var="OUTDATED_SINCE" -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+dalam
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+halaman Inggeris asal</a>.
+
+<!--#else -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+Terjemahan ini mungkin tidak menunjukkan perubahan terkini terhadap
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+halaman Inggeris asal</a><span>.</span>
+
+
+<!--#endif -->
+<!--#if expr='${DIFF_FILE}' -->
+<!--#set var="DIFF_LINK" value="<a href=\"${DIFF_FILE}\">" -->
+<!--
+TRANSLATORS: The link to the page with differences
+             will follow this string. -->
+Anda patut lihat 
+
+<!--#echo encoding="none" var="DIFF_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+pada perubahan-perubahan itu</a><span class="outdated-html-dummy-span">.</span>
+
+
+<!--#endif -->
+<!--#if expr='${LANGUAGE_SUFFIX} = /^[.](de|es|fr)$/' -->
+<!--
+TRANSLATORS: Please replace web-translators@gnu.org with the email address
+             of your translation team. -->
+Sekiranya anda berminat untuk menyelenggara halaman ini, tolong hubungi <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
+</p>
+
+<!--#else -->
+Tolong lihat <a
+href="/server/standards/README.translations.html">Translations README</a>
+untuk maklumat tentang bagaimana untuk menyelenggara terjemahan-terjemahan
+artikel ini.</p>
+
+<!--#endif -->
+</div>

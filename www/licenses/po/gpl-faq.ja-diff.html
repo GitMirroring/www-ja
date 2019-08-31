@@ -448,7 +448,11 @@ th.gpl-matrix-license { text-align: left; }
     redistribute that version?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#TradeSecretRelease"&gt;What if a company distributes a
-    copy as a trade secret?&lt;/a&gt;&lt;/li&gt;
+    copy <span class="inserted"><ins><em>of some other developers' GPL-covered work to me as a trade
+    secret?&lt;/a&gt;&lt;/li&gt;
+
+    &lt;li&gt;&lt;a href="#TradeSecretRelease2"&gt;What if a company distributes a
+    copy of its own GPL-covered work to me</em></ins></span> as a trade secret?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#GPLFairUse"&gt;Do I have &ldquo;fair use&rdquo; rights in
     using the source code of a GPL-covered program?&lt;/a&gt;&lt;/li&gt;
@@ -977,10 +981,14 @@ binary-only release.)&lt;/p&gt;&lt;/dd&gt;
  &gt;#DoesTheGPLAllowDownloadFee&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
 &lt;dd&gt;&lt;p&gt;
 Yes.  You can charge any fee you wish for distributing a copy of the
-program.  If you distribute binaries by download, you must provide
-&ldquo;equivalent access&rdquo; to download the source&mdash;therefore, the
-fee to download source may not be greater than the fee to download the
-binary.&lt;/p&gt;&lt;/dd&gt;
+program.  <span class="removed"><del><strong>If</strong></del></span>  <span class="inserted"><ins><em>Under GPLv2, if</em></ins></span> you distribute binaries by download, you
+must provide &ldquo;equivalent access&rdquo; to download the
+source&mdash;therefore, the fee to download source may not be greater
+than the fee to download the
+<span class="removed"><del><strong>binary.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>binary.  If the binaries being
+distributed are licensed under the GPLv3, then you must offer
+equivalent access to the source code in the same way through the same
+place at no further charge.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
 
 
 &lt;dt id="DoesTheGPLAllowRequireFee"&gt;Does the GPL allow me to require
@@ -1839,12 +1847,13 @@ pretty much equivalent to dynamic linking.&lt;/p&gt;&lt;/dd&gt;</em></ins></span
  &gt;#GPLPluginsInNF&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>href="#GPLAndPlugins"
  &gt;#GPLAndPlugins&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
 &lt;dd&gt;&lt;p&gt;
+<span class="removed"><del><strong>If the program uses fork</strong></del></span>
 <span class="inserted"><ins><em>Please see this question &lt;a href="#GPLPlugins"&gt;for determining when
-plug-ins and a main program are considered a single combined program
-and when they are considered separate works&lt;/a&gt;.&lt;/p&gt;
+plug-ins</em></ins></span> and <span class="removed"><del><strong>exec to invoke plug-ins, then the
+plug-ins</strong></del></span> <span class="inserted"><ins><em>a main program are considered a single combined program
+and when they</em></ins></span> are <span class="inserted"><ins><em>considered</em></ins></span> separate <span class="removed"><del><strong>programs, so</strong></del></span> <span class="inserted"><ins><em>works&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;</em></ins></span> If the <span class="inserted"><ins><em>main</em></ins></span> program <span class="removed"><del><strong>uses fork</strong></del></span> and <span class="removed"><del><strong>exec to invoke plug-ins, then</strong></del></span> the
-<span class="removed"><del><strong>plug-ins</strong></del></span> <span class="inserted"><ins><em>plugins</em></ins></span> are <span class="removed"><del><strong>separate programs, so the</strong></del></span> <span class="inserted"><ins><em>a single combined program then this means
+&lt;p&gt; If the main program and</em></ins></span> the <span class="inserted"><ins><em>plugins are a single combined program then this means
 you must</em></ins></span> license <span class="removed"><del><strong>for</strong></del></span> the <span class="inserted"><ins><em>plug-in under the GPL or a GPL-compatible free
 software license and distribute it with source code in a GPL-compliant
 way. A</em></ins></span> main program <span class="inserted"><ins><em>that is separate from its plug-ins</em></ins></span> makes no
@@ -1857,9 +1866,9 @@ requirements for <span class="removed"><del><strong>them.  So you can use</stron
  &gt;#GPLPluginsInNF&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
  Please see this question &lt;a href="#GPLPlugins"&gt;for determining when
-plug-ins</em></ins></span> and <span class="removed"><del><strong>there are no special requirements.&lt;/p&gt;
+plug-ins</em></ins></span> and <span class="removed"><del><strong>there</strong></del></span> <span class="inserted"><ins><em>a main program</em></ins></span> are <span class="removed"><del><strong>no special requirements.&lt;/p&gt;
 
-&lt;p&gt;If the</strong></del></span> <span class="inserted"><ins><em>a main program are considered a single combined</em></ins></span> program <span class="removed"><del><strong>dynamically links plug-ins,</strong></del></span>
+&lt;p&gt;If the</strong></del></span> <span class="inserted"><ins><em>considered a single combined</em></ins></span> program <span class="removed"><del><strong>dynamically links plug-ins,</strong></del></span>
 and <span class="inserted"><ins><em>when</em></ins></span> they <span class="removed"><del><strong>make function
 calls to each other and share data structures, we believe</strong></del></span> <span class="inserted"><ins><em>are considered separate programs&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt; If</em></ins></span> they form a
@@ -1894,12 +1903,12 @@ calls to each other and share data structures, we believe</strong></del></span> 
 If</em></ins></span> they form a single <span class="removed"><del><strong>program, which must be treated as an extension of both the main</strong></del></span> <span class="inserted"><ins><em>combined</em></ins></span> program <span class="removed"><del><strong>and the plug-ins.  In order to use the GPL-covered plug-ins,</strong></del></span> <span class="inserted"><ins><em>then</em></ins></span> the
 main program must be released under the GPL or a GPL-compatible free
 software license, and <span class="removed"><del><strong>that</strong></del></span> the terms of the GPL must be followed when
-the main program is distributed for use with these plug-ins.&lt;/p&gt;
+the main program is <span class="removed"><del><strong>distributed for use with these plug-ins.&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;p&gt;If the program dynamically links plug-ins, but the communication
-between them is limited to invoking</strong></del></span>
+&lt;p&gt;If the program dynamically links plug-ins, but the communication
+between them is limited to invoking</strong></del></span> <span class="inserted"><ins><em>distributed for use with these plug-ins.&lt;/p&gt;
     
-<span class="inserted"><ins><em>&lt;p&gt;However, if they are separate works then</em></ins></span> the <span class="removed"><del><strong>&lsquo;main&rsquo; function</strong></del></span> <span class="inserted"><ins><em>license</em></ins></span> of the plug-in <span class="removed"><del><strong>with some options and waiting for it to return, that is a
+&lt;p&gt;However, if they are separate works then</em></ins></span> the <span class="removed"><del><strong>&lsquo;main&rsquo; function</strong></del></span> <span class="inserted"><ins><em>license</em></ins></span> of the plug-in <span class="removed"><del><strong>with some options and waiting for it to return, that is a
 borderline case.&lt;/p&gt;
 
 &lt;p&gt;Using shared memory to communicate with complex data structures
@@ -2053,20 +2062,19 @@ communication mechanisms normally used between two separate programs.
 So when they are used for communication, the modules normally are
 separate programs.  But if the semantics of the communication are
 intimate enough, exchanging complex internal data structures, that too
-could be a basis to consider the <span class="removed"><del><strong>two parts as combined into</strong></del></span> <span class="inserted"><ins><em>two parts as combined into a larger
+could be a basis to consider the two parts as combined into a larger
 program.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt id="AggregateContainers"&gt;When it comes to determining
+&lt;dt <span class="inserted"><ins><em>id="AggregateContainers"&gt;When it comes to determining
     whether two pieces of software form a single work, does the fact
     that the code is in one or more containers have any effect?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#AggregateContainers"
  &gt;#AggregateContainers&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
-&lt;dd&gt;&lt;p&gt;No, the analysis of whether they are</em></ins></span> a <span class="removed"><del><strong>larger
-program.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;a
+&lt;dd&gt;&lt;p&gt;No, the analysis of whether they are a &lt;a
 href="#MereAggregation"&gt;single work or an
-aggregate&lt;/a&gt; is unchanged by the involvement of containers.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
+aggregate&lt;/a&gt; is unchanged by the involvement of containers.&lt;/p&gt;&lt;/dd&gt;
 
-&lt;dt id="AssignCopyright"&gt;Why does
+&lt;dt</em></ins></span> id="AssignCopyright"&gt;Why does
     the FSF require that contributors to FSF-copyrighted programs assign
     copyright to the FSF?  If I hold copyright on a <span class="removed"><del><strong>GPL'ed</strong></del></span> <span class="inserted"><ins><em>GPLed</em></ins></span> program, should
     I do this, too?  If so, how?
@@ -2470,36 +2478,38 @@ in binaries; or the program might have been built against a different
  &gt;#UnreleasedMods&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
 The GPL permits anyone to make a modified version and use it without
-ever distributing it to others. What this company is doing is a special
+ever distributing it to <span class="removed"><del><strong>others.</strong></del></span> <span class="inserted"><ins><em>others. What this company is doing is a special
 case of that. Therefore, the company does not have to release the
-modified <span class="removed"><del><strong>sources.&lt;/p&gt;
-
-&lt;p&gt;It</strong></del></span> <span class="inserted"><ins><em>sources. The situation</em></ins></span> is <span class="removed"><del><strong>essential for people</strong></del></span> <span class="inserted"><ins><em>different when the modified program
+modified sources. The situation is different when the modified program
 is licensed under the terms of the &lt;a
 href="#UnreleasedModsAGPL"&gt;GNU Affero GPL&lt;/a&gt;.&lt;/p&gt;
 
-&lt;p&gt;Compare this</em></ins></span> to <span class="removed"><del><strong>have</strong></del></span> <span class="inserted"><ins><em>a situation where</em></ins></span> the <span class="removed"><del><strong>freedom</strong></del></span> <span class="inserted"><ins><em>web site contains or links</em></ins></span> to <span class="removed"><del><strong>make modifications and
-use them privately, without ever publishing those modifications.  However,
-putting</strong></del></span>
-<span class="inserted"><ins><em>separate GPLed programs that are distributed to the user when they
+&lt;p&gt;Compare this to a situation where the web site contains or links to
+separate GPLed programs that are distributed to the user when they
 visit the web site (often written in &lt;a
 href="/philosophy/javascript-trap.html"&gt;JavaScript&lt;/a&gt;, but other
 languages are used as well). In this situation the source code for the
 programs being distributed must be released to the user under the
-terms of</em></ins></span> the <span class="inserted"><ins><em>GPL.&lt;/p&gt;&lt;/dd&gt;
+terms of the GPL.&lt;/p&gt;&lt;/dd&gt;
 
 &lt;dt id="UnreleasedModsAGPL"&gt;A company is running a modified
-    version of a</em></ins></span> program <span class="inserted"><ins><em>licensed under the GNU Affero GPL (AGPL)</em></ins></span> on a <span class="removed"><del><strong>server machine for</strong></del></span>
-    <span class="inserted"><ins><em>web site. Does</em></ins></span> the <span class="removed"><del><strong>public to talk</strong></del></span> <span class="inserted"><ins><em>AGPL say they must release their modified
+    version of a program licensed under the GNU Affero GPL (AGPL) on a
+    web site. Does the AGPL say they must release their modified
     sources?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#UnreleasedModsAGPL"
  &gt;#UnreleasedModsAGPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;The &lt;a href="/licenses/agpl.html"&gt;GNU Affero GPL&lt;/a&gt;
 requires that modified versions of the software offer all users
-interacting with it over a computer network an opportunity</em></ins></span> to <span class="inserted"><ins><em>receive
-the source. What the company</em></ins></span> is <span class="removed"><del><strong>hardly
-&ldquo;private&rdquo; use,</strong></del></span> <span class="inserted"><ins><em>doing falls under that meaning,</em></ins></span> so <span class="removed"><del><strong>it would be legitimate to require</strong></del></span> <span class="inserted"><ins><em>the
-company must</em></ins></span> release <span class="removed"><del><strong>of</strong></del></span> the <span class="inserted"><ins><em>modified</em></ins></span> source <span class="removed"><del><strong>code in that special case.  Developers who wish to address this
+interacting with it over a computer network an opportunity to receive
+the source.</em></ins></span> What <span class="removed"><del><strong>this</strong></del></span> <span class="inserted"><ins><em>the</em></ins></span> company is doing <span class="removed"><del><strong>is a
+special case of that.  Therefore,</strong></del></span> <span class="inserted"><ins><em>falls under that meaning, so</em></ins></span> the
+company <span class="removed"><del><strong>does not have to</strong></del></span> <span class="inserted"><ins><em>must</em></ins></span> release the modified <span class="removed"><del><strong>sources.&lt;/p&gt;
+
+&lt;p&gt;It is essential for people to have the freedom to make modifications and
+use them privately, without ever publishing those modifications.  However,
+putting the program on a server machine for the public to talk to is hardly
+&ldquo;private&rdquo; use, so it would be legitimate to require release of
+the</strong></del></span> source <span class="removed"><del><strong>code in that special case.  Developers who wish to address this
 might want to use the
 &lt;a href="/licenses/agpl.html"&gt;GNU&nbsp;Affero&nbsp;GPL&lt;/a&gt; for programs
 designed for network server use.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>code.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
@@ -2539,19 +2549,37 @@ as a trade secret, that would violate the GPL, but if the company
 hasn't released this version, no such violation has occurred.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt id="TradeSecretRelease"&gt;What if a company distributes a copy as
-    a trade secret?
+&lt;dt id="TradeSecretRelease"&gt;What if a company distributes a copy <span class="inserted"><ins><em>of
+    some other developers' GPL-covered work to me</em></ins></span> as a trade secret?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#TradeSecretRelease"
  &gt;#TradeSecretRelease&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 &lt;dd&gt;&lt;p&gt;
-If a company distributes a copy to you and claims it is a trade
-secret, the company has violated the GPL and will have to cease
-distribution.  Note how this differs from the theft case above; the
+<span class="removed"><del><strong>If a company distributes a copy to you and claims it is a trade
+secret, the</strong></del></span>
+<span class="inserted"><ins><em>The</em></ins></span> company has violated the GPL and will have to cease
+<span class="removed"><del><strong>distribution.</strong></del></span> <span class="inserted"><ins><em>distribution
+of that program.</em></ins></span> Note how this differs from the theft case above; the
 company does not intentionally distribute a copy when a copy is
 stolen, so in that case the company has not violated the GPL.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt id="WhySomeGPLAndNotLGPL"&gt;Why are some GNU libraries released under
+&lt;dt <span class="inserted"><ins><em>id="TradeSecretRelease2"&gt;What if a company distributes a copy
+    of its own GPL-covered work to me as a trade secret?
+ &lt;span class="anchor-reference-id"&gt;(&lt;a href="#TradeSecretRelease2"
+ &gt;#TradeSecretRelease2&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
+&lt;dd&gt;&lt;p&gt;
+If the program distributed does not incorporate anyone else's
+GPL-covered work, then the company is not violating the GPL (see
+&ldquo;&lt;a href="#DeveloperViolate"&gt;Is the developer of a GPL-covered
+program bound by the GPL?&lt;/a&gt;&rdquo; for more information). But it is
+making two contradictory statements about what you can do with that
+program: that you can redistribute it, and that you can't. It would
+make sense to demand clarification of the terms for use of that program
+before you accept a copy.&lt;/p&gt;&lt;/dd&gt;
+
+
+&lt;dt</em></ins></span> id="WhySomeGPLAndNotLGPL"&gt;Why are some GNU libraries released under
     the ordinary GPL rather than the Lesser GPL?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#WhySomeGPLAndNotLGPL"
  &gt;#WhySomeGPLAndNotLGPL&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -4005,7 +4033,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/06/26 20:32:16 $
+$Date: 2019/08/22 17:01:18 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

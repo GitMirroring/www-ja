@@ -1,0 +1,68 @@
+<div id="outdated">
+<p>
+
+<!--#set var="ORIGINAL_LINK" value="<a href=\"${ORIGINAL_FILE}.en\">" -->
+<!--#if expr='${OUTDATED_SINCE}' -->
+<!-- TRANSLATORS: The date will follow this string. -->
+Tämä käännös ei ehkä näytä muutoksia, jotka on tehty tämän päivämäärän
+jälkeen:
+
+
+<!--#echo encoding="none" var="OUTDATED_SINCE" -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+ 
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+alkuperäisessä englanninkielisessä versiossa</a>.
+
+<!--#else -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+Tämä käännös ei ehkä näytä uusimpia muutoksia jotka ovat
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+alkuperäisessä englanninkielisessä versiossa</a><span>.</span>
+
+
+<!--#endif -->
+<!--#if expr='${DIFF_FILE}' -->
+<!--#set var="DIFF_LINK" value="<a href=\"${DIFF_FILE}\">" -->
+<!--
+TRANSLATORS: The link to the page with differences
+             will follow this string. -->
+Sinun pitäisi katsoa 
+
+<!--#echo encoding="none" var="DIFF_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+niitä muutoksia</a><span class="outdated-html-dummy-span">.</span>
+
+
+<!--#endif -->
+<!--#if expr='${LANGUAGE_SUFFIX} = /^[.](de|es|fr)$/' -->
+<!--
+TRANSLATORS: Please replace web-translators@gnu.org with the email address
+             of your translation team. -->
+Jos haluat auttaa meitä ylläpitämään tätä sivua, lähetä sähköpostia
+osoitteeseen <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
+</p>
+
+<!--#else -->
+Ole hyvä ja katso linkkiä <a
+href="/server/standards/README.translations.html">Translations README</a>
+jos haluat lisätietoa tämän artikkelin käännösten toimittamisesta ja
+koordinoinnista.</p>
+
+<!--#endif -->
+</div>
