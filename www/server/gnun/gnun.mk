@@ -320,6 +320,7 @@ graphics :=	3dbabygnutux \
 		license-logos \
 		listen \
 		meditate \
+		modern_art_gnu \
 		nandakumar-gnu \
 		navaneeth-gnu \
 		package-logos \
@@ -674,11 +675,13 @@ proprietary :=	malware-adobe \
 		proprietary-coverups \
 		proprietary-deception \
 		proprietary-drm \
+		proprietary-fraud \
 		proprietary-incompatibility \
 		proprietary-insecurity \
 		proprietary-interference \
 		proprietary-jails \
 		proprietary-manipulation \
+		proprietary-obsolescence \
 		proprietary-sabotage \
 		proprietary-subscriptions \
 		proprietary-surveillance \
