@@ -12,6 +12,7 @@ span.inserted { background-color: #2f2; color: #000; }
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
 &lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit &lt;ul class="blurbs"&gt;!
@@ -20,20 +21,38 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary DRM - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
 &lt;!--#include virtual="/proprietary/po/proprietary-drm.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;h2&gt;Proprietary DRM&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Proprietary DRM&lt;/h2&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
+&lt;div class="article"&gt;
+&lt;p class="edu-breadcrumb"&gt;</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary.html"&gt;Other examples of proprietary</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary.html"&gt;Proprietary</em></ins></span> malware&lt;/a&gt; <span class="inserted"><ins><em>&rarr;
+DRM&lt;/p&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;!--#endif --&gt;
+&lt;!--#endif --&gt;
+&lt;h2 id="main-heading"&gt;Proprietary DRM&lt;/h2&gt;
 
-&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;
-
-<span class="inserted"><ins><em>&lt;div class="comment"&gt;</em></ins></span>
+&lt;div id="about-dir"&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
 href="/philosophy/free-software-even-more-important.html"&gt;that is the
-basic injustice&lt;/a&gt;. The developers often exercise that power to the
-detriment of the users they ought to serve.&lt;/p&gt;
+basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and manufacturers</em></ins></span> often exercise
+that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
+<span class="inserted"><ins><em>&lt;p&gt;This typically takes the form of malicious functionalities.&lt;/p&gt;
+&lt;hr class="thin" /&gt;
+&lt;/div&gt;
+
+&lt;div id="about-page"&gt;</em></ins></span>
 &lt;p&gt;Here are examples of proprietary programs and systems that
 implement &lt;em&gt;digital restrictions management&lt;/em&gt; (DRM):
 functionalities designed intentionally to restrict what users can do.
@@ -51,8 +70,9 @@ to &lt;a href="http://DefectiveByDesign.org/"&gt;abolish DRM&lt;/a&gt;.
 <span class="removed"><del><strong>&lt;ul&gt;
 &lt;li&gt;&lt;p&gt;DRM does more nastiness to published works than merely stopping
 people from looking at and/or copying them. Even when it allows</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;div class="important"&gt;
+&lt;div class="important"&gt;
 &lt;p&gt;If</em></ins></span> you <span class="inserted"><ins><em>know of an example that ought</em></ins></span> to
 <span class="removed"><del><strong>look, it harasses you</strong></del></span> <span class="inserted"><ins><em>be</em></ins></span> in <span class="removed"><del><strong>many ways. Cory Doctorow's article presents</strong></del></span> <span class="inserted"><ins><em>this page but isn't
 here, please write
@@ -69,7 +89,7 @@ protect users from harassment.&lt;/p&gt;
 
 &lt;p&gt;The fundamental cause of this harassment,</strong></del></span> <span class="inserted"><ins><em>serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+
 &lt;div class="column-limit" id="proprietary-drm"&gt;&lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
@@ -114,43 +134,42 @@ HDCP&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>person who 
     href="https://boingboing.net/2019/02/08/inkjet-dystopias.html"&gt;
     &ldquo;ink subscription&rdquo; cartridges have</em></ins></span> DRM <span class="removed"><del><strong>system</strong></del></span> that <span class="removed"><del><strong>encrypts video and audio data from the
 processor</strong></del></span> <span class="inserted"><ins><em>constantly
-    communicates with HP servers&lt;/a&gt;</em></ins></span> to <span class="inserted"><ins><em>make sure</em></ins></span> the <span class="removed"><del><strong>monitor. It</strong></del></span> <span class="inserted"><ins><em>user</em></ins></span> is <span class="removed"><del><strong>implemented mainly in hardware, but</strong></del></span> <span class="inserted"><ins><em>still
-    paying for</em></ins></span> the <span class="removed"><del><strong>system software also participates, which makes</strong></del></span> <span class="inserted"><ins><em>subscription, and hasn't printed more pages than were
+    communicates with HP servers&lt;/a&gt;</em></ins></span> to <span class="inserted"><ins><em>make sure</em></ins></span> the <span class="removed"><del><strong>monitor. It</strong></del></span> <span class="inserted"><ins><em>user</em></ins></span> is <span class="removed"><del><strong>implemented mainly</strong></del></span> <span class="inserted"><ins><em>still
+    paying for the subscription, and hasn't printed more pages than were
     paid for.&lt;/p&gt;
 
     &lt;p&gt;Even though the ink subscription program may be cheaper in some
-    specific cases,</em></ins></span> it <span class="removed"><del><strong>qualify as
+    specific cases, it spies on users, and involves totally unacceptable
+    restrictions</em></ins></span> in <span class="removed"><del><strong>hardware, but</strong></del></span> the <span class="removed"><del><strong>system software also participates, which makes it qualify as
 malware.&lt;/p&gt;
 
-&lt;p&gt;Besides controlling</strong></del></span> <span class="inserted"><ins><em>spies on</em></ins></span> users, <span class="removed"><del><strong>HDCP denies their fair-use rights</strong></del></span> and
-<span class="removed"><del><strong>causes numerous practical problems.&lt;/p&gt;
-&lt;/li&gt;
-
-&lt;li&gt;&lt;p&gt;iTunes videos have DRM, which allows Apple to &lt;a
-href="https://en.wikipedia.org/wiki/FairPlay"&gt;dictate where its customers can
-watch</strong></del></span> <span class="inserted"><ins><em>involves totally unacceptable
-    restrictions in</em></ins></span> the <span class="removed"><del><strong>videos they purchased&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>use of ink cartridges that would otherwise be in
-    working order.&lt;/p&gt;
+&lt;p&gt;Besides controlling users, HDCP denies their fair-use rights and
+causes numerous practical problems.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>use of ink cartridges that would otherwise be in
+    working order.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li id="M201810150"&gt;
+<span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;iTunes videos</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201810150"&gt;
     &lt;p&gt;Printer manufacturers are very innovative&mdash;at blocking the
     use of independent replacement ink cartridges. Their &ldquo;security
     upgrades&rdquo; occasionally impose new forms of cartridge DRM. &lt;a
     href="https://motherboard.vice.com/en_us/article/pa98ab/printer-makers-are-crippling-cheap-ink-cartridges-via-bogus-security-updates"&gt;
-    HP and Epson have done this&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+    HP and Epson</em></ins></span> have <span class="removed"><del><strong>DRM, which allows Apple</strong></del></span> <span class="inserted"><ins><em>done this&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201806250"&gt;
+    &lt;p&gt;The game Metal Gear Rising for
+    MacOS was tethered</em></ins></span> to <span class="inserted"><ins><em>a server.  The company</em></ins></span> &lt;a
+<span class="removed"><del><strong>href="https://en.wikipedia.org/wiki/FairPlay"&gt;dictate where its customers can
+watch</strong></del></span>
+    <span class="inserted"><ins><em>href="http://www.gamerevolution.com/news/400087-metal-gear-rising-mac-unplayable-drm"&gt;
+    shut down</em></ins></span> the <span class="removed"><del><strong>videos they purchased&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>server, and all copies stopped working&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
 <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201806250"&gt;
-    &lt;p&gt;The game Metal Gear Rising for
-    MacOS was tethered to a server.  The company &lt;a
-    href="http://www.gamerevolution.com/news/400087-metal-gear-rising-mac-unplayable-drm"&gt;
-    shut down the server, and all copies stopped working&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201711250"&gt;
+  <span class="inserted"><ins><em>&lt;li id="M201711250"&gt;
     &lt;p&gt;The</em></ins></span> DMCA and the EU Copyright Directive make it &lt;a
     href="https://boingboing.net/2017/11/25/la-la-la-cant-hear-you.html"&gt;
     illegal to study how iOS <span class="removed"><del><strong>cr...apps</strong></del></span> <span class="inserted"><ins><em>cr&hellip;apps</em></ins></span> spy on users&lt;/a&gt;, because
@@ -185,8 +204,8 @@ watch</strong></del></span> <span class="inserted"><ins><em>involves totally una
     term used to promote DRM.  Nonetheless it serves as a reference for
     the facts.&lt;/p&gt;
 
-    &lt;p&gt;We refer to that product as the &lt;a
-    href="/philosophy/why-call-it-the-swindle.html"&gt; Amazon Swindle&lt;/a&gt;
+    &lt;p&gt;We refer to that product as the</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://yro.slashdot.org/story/17/02/02/231229/windows-drm-protected-files-used-to-decloak-tor-browser-users"&gt;can</strong></del></span>
+    <span class="inserted"><ins><em>href="/philosophy/why-call-it-the-swindle.html"&gt; Amazon Swindle&lt;/a&gt;
     because of this and &lt;a href="/philosophy/ebooks.html"&gt; other malicious
     functionalities&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
@@ -198,10 +217,10 @@ watch</strong></del></span> <span class="inserted"><ins><em>involves totally una
     brick it if an &ldquo;unauthorized&rdquo; repair shop fixes it&lt;/a&gt;.
     &ldquo;Unauthorized&rdquo; essentially means anyone besides Apple.&lt;/p&gt;
 
-    &lt;p&gt;The article uses the term &ldquo;lock&rdquo;
-    to describe the DRM, but we prefer to use the term</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://yro.slashdot.org/story/17/02/02/231229/windows-drm-protected-files-used-to-decloak-tor-browser-users"&gt;can</strong></del></span>
-    <span class="inserted"><ins><em>href="/philosophy/words-to-avoid.html#DigitalLocks"&gt; digital
-    handcuffs&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;&lt;small&gt;(The article uses the term &ldquo;lock&rdquo;
+    to describe the DRM, but we prefer to use the term &lt;a
+    href="/philosophy/words-to-avoid.html#DigitalLocks"&gt; digital
+    handcuffs&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201702020"&gt;
@@ -456,6 +475,7 @@ DRM in Cars Will Drive Consumers Crazy&lt;/a&gt;.
   &lt;/li&gt;
 &lt;/ul&gt;
 
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -514,7 +534,7 @@ Commons Attribution 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/09/07 13:29:57 $
+$Date: 2019/11/18 15:05:18 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

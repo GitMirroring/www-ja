@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -8,36 +9,42 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -->
 <title>Proprietary Surveillance - GNU Project - Free Software Foundation</title>
-<style type="text/css" media="print,screen"><!--
-.announcement { 
-   background: none;
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
+<style type="text/css" media="screen,print"><!--
+.pict {
+    width: 18em;
+    margin: 2em auto;
 }
-#surveillance div.toc {
-   width: 24.5em; max-width: 94%;
-   margin: 1em 0;
+.pict p {
+    font-size: .9em;
 }
-@media (min-width: 48em) {
-   #surveillance div.toc {
-      float: left;
-      width: auto; max-width: 48%;
-      margin: 1.2em 0 1em;
-   }
-   #surveillance .medium {
-      width: 43%;
-      margin: 7em 0 1em 1.5em;
-   }
+@media (min-width: 46em) {
+    .pict {
+        width: 18em;
+        float: right;
+        margin: .3em 0 1em 2em;
+    }
 }
 --></style>
 <!-- GNUN: localize URL /graphics/dog.small.jpg -->
 <!--#include virtual="/proprietary/po/proprietary-surveillance.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Surveillance</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Surveillance</h2>
 
-<h2>Proprietary Surveillance</h2>
-
-<p><a href="/proprietary/proprietary.html">
-   Other examples of proprietary malware</a></p>
-
-<div class="comment">
+<div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
@@ -45,63 +52,62 @@ href="/philosophy/free-software-even-more-important.html">that is the
 basic injustice</a>. The developers and manufacturers often exercise
 that power to the detriment of the users they ought to serve.</p>
 
-<p>One common form of mistreatment is to snoop on the user.  This page
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
+
+<div id="surveillance" class="pict">
+<a href="/graphics/dog.html">
+<img src="/graphics/dog.small.jpg" alt="Cartoon of a dog, wondering at the three ads that popped up on his computer screen..." /></a>
+<p>&ldquo;How did they find out I'm a dog?&rdquo;</p>
+</div>
+
+<div id="about-page">
+<p>A common malicious functionality is to snoop on the user.  This page
 records <strong>clearly established cases of proprietary software that
 spies on or tracks users</strong>.  Manufacturers even refuse
 to <a href="https://techcrunch.com/2018/10/19/smart-home-devices-hoard-data-government-demands/">say
 whether they snoop on users for the state</a>.</p>
 
 <p>All appliances and applications that are tethered to a specific
-server are snoopers by nature.  We do not list them in this page
-because they have their own
-page: <a href="/proprietary/proprietary-tethers.html">Proprietary
+server are snoopers by nature.  We do not list them here because they
+have their own page: <a
+href="/proprietary/proprietary-tethers.html#about-page">Proprietary
 Tethers</a>.</p>
+</div>
 
-<div class="important" style="margin-bottom: 2em">
+<div class="important" style="clear: both">
 <p>If you know of an example that ought to be in this page but isn't
 here, please write
 to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
-</div>
 
-<div id="surveillance">
-
-<div class="pict medium">
-<a href="/graphics/dog.html">
-<img src="/graphics/dog.small.jpg" alt="Cartoon of a dog, wondering at the three ads that popped up on his computer screen..." /></a>
-<p>&ldquo;How did they find out I'm a dog?&rdquo;</p>
-</div>
-
-<div class="toc">
-<h3 id="TableOfContents">Table of Contents</h3>
-<ul>
-  <li><a href="#Introduction">Introduction</a></li>
-  <li><a href="#OSSpyware">Spyware in Laptops and Desktops</a>
+<div id="TOC">
+    <h3 id="TableOfContents">Table of Contents</h3>
+    <h4><a href="#Introduction">Introduction</a></h4>
+    <h4><a href="#OSSpyware">Spyware in Laptops and Desktops</a></h4>
     <ul>
       <li><a href="#SpywareInWindows">Windows</a></li>
       <li><a href="#SpywareInMacOS">MacOS</a></li>
       <li><a href="#SpywareInBIOS">BIOS</a></li>
     </ul>
-  </li>
-  <li><a href="#SpywareOnMobiles">Spyware on Mobiles</a>
+    <h4><a href="#SpywareOnMobiles">Spyware on Mobiles</a></h4>
     <ul>
       <li><a href="#SpywareInTelephones">All &ldquo;Smart&rdquo; Phones</a></li>
       <li><a href="#SpywareIniThings">iThings</a></li>
       <li><a href="#SpywareInAndroid">Android Telephones</a></li>
       <li><a href="#SpywareInElectronicReaders">E-Readers</a></li>
      </ul>
-  </li>
-  <li><a href="#SpywareInApplications">Spyware in Applications</a>
+    <h4><a href="#SpywareInApplications">Spyware in Applications</a></h4>
     <ul>
       <li><a href="#SpywareInDesktopApps">Desktop Apps</a></li>
       <li><a href="#SpywareInMobileApps">Mobile Apps</a></li>
       <li><a href="#SpywareInSkype">Skype</a></li>
       <li><a href="#SpywareInGames">Games</a></li>
     </ul>
-  </li>
-  <li><a href="#SpywareInEquipment">Spyware in Connected Equipment</a>
+    <h4><a href="#SpywareInEquipment">Spyware in Connected Equipment</a></h4>
     <ul>
       <li><a href="#SpywareInTVSets">TV Sets</a></li>
       <li><a href="#SpywareInCameras">Cameras</a></li>
@@ -116,19 +122,13 @@ to serve as specific substantiation.</p>
       <li><a href="#SpywareInVehicles">Vehicles</a></li>
       <li><a href="#SpywareInVR">Virtual Reality</a></li>
     </ul>
-  </li>
-  <li><a href="#SpywareOnTheWeb">Spyware on the Web</a>
+    <h4><a href="#SpywareOnTheWeb">Spyware on the Web</a></h4>
     <ul>
       <li><a href="#SpywareInChrome">Chrome</a></li>
       <li><a href="#SpywareInJavaScript">JavaScript</a></li>
       <li><a href="#SpywareInFlash">Flash</a></li>
     </ul>
-  </li>
-  <li><a href="#SpywareInNetworks">Spyware in Networks</a></li>
-</ul>
-</div>
-<div style="clear: left;"></div>
-
+    <h4><a href="#SpywareInNetworks">Spyware in Networks</a></h4>
 </div>
 
 <div class="big-section">
@@ -494,6 +494,18 @@ Malware section.</p>
 </div>
 
 <ul class="blurbs">
+  <li id="M201910131">
+    <p>Safari occasionally <a
+    href="https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/">
+    sends browsing data from Apple devices in China to the Tencent Safe
+    Browsing service</a>, to check URLs that possibly correspond to
+    &ldquo;fraudulent&rdquo; websites. Since Tencent collaborates
+    with the Chinese government, its Safe Browsing black list most certainly
+    contains the websites of political opponents. By linking the requests
+    originating from single IP addresses, the government can identify
+    dissenters in China and Hong Kong, thus endangering their lives.</p>
+  </li>
+
   <li id="M201905280">
     <p>In spite of Apple's supposed commitment to
     privacy, iPhone apps contain trackers that are busy at night <a
@@ -804,6 +816,34 @@ Malware section.</p>
 </div>
 
 <ul class="blurbs">
+  <li id="M201910130">
+    <p>The Chinese Communist Party's &ldquo;Study
+    the Great Nation&rdquo; app requires users to grant it <a
+    href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962">
+    access to the phone's microphone, photos, text messages, contacts, and
+    internet history</a>, and the Android version was found to contain a
+    back-door allowing developers to run any code they wish in the users'
+    phone, as &ldquo;superusers.&rdquo; Downloading and using this
+    app is mandatory at some workplaces.</p>
+
+    <p>Note: The <a
+    href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html">
+    Washington Post version of the article</a> (partly obfuscated, but
+    readable after copy-pasting in a text editor) includes a clarification
+    saying that the tests were only performed on the Android version
+    of the app, and that, according to Apple, &ldquo;this kind of
+    &lsquo;superuser&rsquo; surveillance could not be conducted on
+    Apple's operating system.&rdquo;</p>
+  </li>
+
+  <li id="M201909091">
+    <p>The Facebook app <a
+    href="https://eu.usatoday.com/story/tech/talkingtech/2019/09/09/facebook-app-social-network-tracking-your-every-move/2270305001/">
+    tracks users even when it is turned off</a>, after tricking them
+    into giving the app broad permissions in order to use one of its
+    functionalities.</p>
+  </li>
+
   <li id="M201909090">
     <p>Some nonfree period-tracking apps including MIA Fem and Maya <a
     href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem">
@@ -981,9 +1021,9 @@ Malware section.</p>
     href="https://www.top10vpn.com/free-vpn-app-investigation/">half of
     the top 10 gratis VPN apps have lousy privacy policies</a>.</p>
 
-    <p>It is unfortunate that these articles talk about &ldquo;free
+    <p><small>(It is unfortunate that these articles talk about &ldquo;free
     apps.&rdquo; These apps are gratis, but they are <em>not</em> <a
-    href="/philosophy/free-sw.html">free software</a>.</p>
+    href="/philosophy/free-sw.html">free software</a>.)</small></p>
   </li>
 
   <li id="M201901050">
@@ -1100,9 +1140,11 @@ Malware section.</p>
     <p>The Sarahah app <a
     href="https://theintercept.com/2017/08/27/hit-app-sarahah-quietly-uploads-your-address-book/">
     uploads all phone numbers and email addresses</a> in user's address
-    book to developer's server.  Note that this article misuses the words
+    book to developer's server.</p>
+
+    <p><small>(Note that this article misuses the words
     &ldquo;<a href="/philosophy/free-sw.html">free software</a>&rdquo;
-    referring to zero price.</p>
+    referring to zero price.)</small></p>
   </li>
 
   <li id="M201707270">
@@ -1321,7 +1363,7 @@ Malware section.</p>
   </li>
 
   <li id="M201510300">
-    <p>More than 73% and 47% of mobile applications, from Android and iOS
+    <p>More than 73% and 47% of mobile applications, for Android and iOS
     respectively <a href="https://techscience.org/a/2015103001/">share
     personal, behavioral and location information</a> of their users with
     third parties.</p>
@@ -1547,8 +1589,8 @@ Malware section.</p>
 
     <p>Don't be a sucker&mdash;reject all the stings.</p>
 
-    <p>It is unfortunate that the article uses the term <a
-    href="/philosophy/words-to-avoid.html#Monetize">&ldquo;monetize&rdquo;</a>.</p>
+    <p><small>(It is unfortunate that the article uses the term <a
+    href="/philosophy/words-to-avoid.html#Monetize">&ldquo;monetize&rdquo;</a>.)</small></p>
   </li>
 </ul>
 
@@ -1964,9 +2006,9 @@ before Amazon &ldquo;smart&rdquo; TVs.</p>
     told Amazon to do this, or cease to sell the product in that country,
     do you think Amazon would have the moral fiber to say no?</p>
 
-    <p>These crackers are probably hackers too, but please <a
+    <p><small>(These crackers are probably hackers too, but please <a
     href="https://stallman.org/articles/on-hacking.html"> don't use
-    &ldquo;hacking&rdquo; to mean &ldquo;breaking security&rdquo;</a>.</p>
+    &ldquo;hacking&rdquo; to mean &ldquo;breaking security&rdquo;</a>.)</small></p>
   </li>
 
   <li id="M201804140">
@@ -2435,7 +2477,7 @@ before Amazon &ldquo;smart&rdquo; TVs.</p>
   </li>
 </ul>
 
-
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -2494,7 +2536,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/18 16:30:46 $
+$Date: 2019/11/19 07:01:53 $
 <!-- timestamp end -->
 </p>
 </div>

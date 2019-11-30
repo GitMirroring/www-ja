@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -9,26 +10,47 @@
 -->
 <title>Proprietary Subscriptions
 - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
  <!--#include virtual="/proprietary/po/proprietary-subscriptions.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Subscriptions</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Subscriptions</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Subscriptions</h2>
 
-<p><a href="/proprietary/proprietary.html">Other examples of proprietary malware</a></p>
-
-<div class="comment">
+<div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
 href="/philosophy/free-software-even-more-important.html">that is the
-basic injustice</a>. The developers often exercise that power to the
-detriment of the users they ought to serve.</p>
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
+
+<div id="about-page">
 <p>It sounds simple to say that a certain program &ldquo;requires a
 subscription.&rdquo;  What that means concretely is that it contains a
 time bomb, so that it will refuse to operate after that date.  Or else
-it is <a href="/proprietary/proprietary-tethers.html">tethered to a
-server</a>, and that server checks the date.  Either one is a
+it is <a href="/proprietary/proprietary-tethers.html#about-page">tethered
+to a server</a>, and that server checks the date.  Either one is a
 malicious functionality.</p>
+
+<p>Examples of software subscriptions that harmed users directly are
+given below.</p>
+</div>
 
 <div class="important">
 <p>If you know of an example that ought to be in this page but isn't
@@ -37,10 +59,18 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
-</div>
+
 <div class="column-limit" id="proprietary-subscriptions"></div>
 
 <ul class="blurbs">
+  <li id="M201910071">
+    <p>Adobe has <a
+    href="https://www.bleepingcomputer.com/news/software/adobe-to-ban-users-from-venezuela-due-to-us-executive-order/">
+    cancelled the software subscriptions of all users in
+    Venezuela</a>. This demonstrates how a requirement for subscription can be
+    turned into a tool for sabotage.</p>
+  </li>
+
   <li id="M201902080">
     <p>The HP <a
     href="https://boingboing.net/2019/02/08/inkjet-dystopias.html">
@@ -92,13 +122,14 @@ to serve as specific substantiation.</p>
     When a program proprietary, and even malware, don't get distracted
     by the secondary issues like price.</p>
 
-    <p>Please don't repeat the marketing term &ldquo;Creative
+    <p><small>(Please don't repeat the marketing term &ldquo;Creative
     Cloud&rdquo; except to express revulsion for it.  The <a
     href="/philosophy/words-to-avoid.html#CloudComputing"> term
-    &ldquo;cloud&rdquo; is designed to cloud users' minds</a>.</p>
+    &ldquo;cloud&rdquo; is designed to cloud users' minds</a>.)</small></p>
   </li>
 </ul>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -157,7 +188,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/04/21 08:59:55 $
+$Date: 2019/11/24 10:00:33 $
 <!-- timestamp end -->
 </p>
 </div>

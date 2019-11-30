@@ -19,27 +19,49 @@
 <!--
 #skiplinks .button { float: left; margin: .5em; }
 #skiplinks .button a { display: inline-block; }
+#about-section { font-size: 1.1em; font-style: italic; }
 table#TOC {
    display: block;
    max-width: 100%;
    overflow: auto;
+   border: .2em solid #e0dfda;
    margin: 2.5em auto;
-   background: #f5f5f5;
 }
-#TOC th { font-size: 1.1em; }
-#TOC th, #TOC td { padding: .7em; text-align: center; }
-#TOC ul { padding-bottom: .5em; }
-#TOC ul li { margin: .5em 0; list-style: none; }
+#TOC th, #TOC td {
+   text-align: center;
+   padding: .7em;
+   border-collapse: collapse;
+}
+#TOC th {
+   vertical-align: middle;
+   font-size: 1.1em;
+   font-weight: bold;
+   background: #fffae0;
+}
+#TOC td {
+   vertical-align: top;
+}
+#TOC ul { padding-top: .5em; margin: 0; }
+#TOC ul li { padding-bottom: .5em; margin: 0; list-style: none; }
 #TOC ol { text-align: left; margin: 0; }
 #TOC ol li { margin: .5em 5%; }
+#TOC a, #TOC a:visited,
+ #skiplinks a, #skiplinks a:visited {
+   color: #004caa;
+   text-decoration: none;
+}
+#TOC a { text-decoration: none; }
+#TOC a:hover { text-decoration: underline; }
 -->
 
 </style>
 <style type="text/css" media="print,screen">
-#TOC { width: 55em; }
+  .reduced-width { width: 55em; }
 </style>
 
 <!--#include virtual="/server/banner.es.html" -->
+<div class="reduced-width">
+
 <h2>El software privativo a menudo es <cite>malware</cite></h2>
 
 <div id="skiplinks">
@@ -48,6 +70,7 @@ table#TOC {
 </div>
 <div style="clear: both"></div>
 
+<div id="about-section">
 <p>Software privativo, también llamado «software que no es libre», se refiere
 al software que  <a href="/philosophy/free-sw.html">no respeta la libertad
 de los usuarios ni a su comunidad</a>. Un programa privativo coloca a su
@@ -68,9 +91,11 @@ beneficio a cota de los usuarios. Eso no lo hace menos ruin o más legítimo.</p
 <p>Ceder a esta tentación se ha vuelto cada vez más frecuente, y es hoy en día
 una práctica habitual. El software privativo moderno es una manera habitual
 de ser engañado.</p>
+<hr class="thin" />
+</div>
 
-<p>Hasta abril de 2019, las páginas de este directorio ofrecían una lista de
-alrededor de 400 ejemplos de funcionalidades maliciosas (con más de 450
+<p>Hasta octubre de 2019, las páginas de este directorio ofrecían una lista de
+alrededor de 500 ejemplos de funcionalidades maliciosas (con más de 450
 referencias de apoyo), pero seguramente hay miles más que desconocemos.</p>
 
 <table id="TOC">
@@ -80,7 +105,7 @@ referencias de apoyo), pero seguramente hay miles más que desconocemos.</p>
  </tr>
  <tr>
   <td>
-   <ul>
+   <ul class="columns">
     <li><a href="/proprietary/proprietary-addictions.html">Adicciones</a></li>
     <li><a href="/proprietary/proprietary-back-doors.html">Puertas
 traseras</a>&nbsp;(<a href="#f1">1</a>)</li>
@@ -155,62 +180,129 @@ href="/philosophy/free-software-even-more-important.html">software libre
 usuarios quienes ejercen el control, de modo que pueden defenderse muy bien
 de las funcionalidades maliciosas del software.</p>
 
-
 <h3 id="latest">Añadidos recientes</h3>
 
 <ul class="blurbs">
-  <li id="M201909090">
-    <p>Algunas aplicaciones privativas para controlar el ciclo menstrual, incluidas
-MIA Fem y Maya <a
-href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem">envían
-a Facebook detalles íntimos de la vida de las usuarias</a>.</p>
+  <li id="M201803210">
+    <p>Algunas aplicaciones de <span>redes sociales</span> están <a
+href="https://www.jeffbullas.com/facebook-creates-addiction/">diseñadas para
+crear adicción en los usuarios</a>. Tratan de integrarse en su vida diaria
+explotando la presión social y el natural deseo de socialización,
+convirtiendo gestos habituales en una auténtica adicción. Como ya se señaló
+con respecto a los juegos, la adictividad se basa fundamentalmente en
+recompensas aleatorias. En ese caso, las recompensas son mensajes de amigos
+y seguidores, «likes», noticias, vídeos interesantes, etc. El software está
+diseñado para generar en el usuario el deseo de obtener esas gratificaciones
+y mantener vivo ese deseo el mayor tiempo posible.</p>
+
+    <ul>
+      <li>De manera predeterminada, las notificaciones se envían cada vez que entra un
+nuevo contenido, en lugar de, por ejemplo, una vez al día. Van vinculados a
+sonidos o vibraciones que los hacen aún más apremiantes. (Recuerde el
+experimento con ratas de Paulov.) Esos detonantes son opcionales, y a muchos
+usuarios no se les ocurre desactivarlos. Su mayor efectividad se da cuando
+la aplicación está instalada en un dispositivo móvil que el usuario lleva
+encima en todo momento y está siempre encendido. Como efecto colateral,
+pueden contribuir a la <a
+href="https://www.psychologytoday.com/us/blog/reading-between-the-headlines/201307/smartphone-addiction">adicción
+a los teléfonos «inteligentes»</a>.</li>
+
+      <li>A los usuarios se les sirve material seleccionado que pueda suscitar su
+interés, basándose en su <a
+href="https://theconversation.com/facebook-is-killing-democracy-with-its-personality-profiling-data-93611">perfil</a>.
+(A la vez, esto allana el camino a la <a
+href="/proprietary/proprietary-manipulation.html">manipulación</a>.)</li>
+
+      <li>La interfaz de la aplicación está diseñada para que los usuarios permanezcan
+en el sitio web el mayor tiempo posible, para lo que se utiliza, por
+ejemplo, el <a
+href="https://uxplanet.org/ux-infinite-scrolling-vs-pagination-1030d29376f1">deslizamiento
+infinito</a>.</li>
+
+      <li>La compañía propietaria de la red social trata de cubrir las necesidades del
+usuario de la manera más completa posible, <a
+href="https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Facebook">
+adquiriendo otras compañías</a> si es preciso. Una vez que los usuarios han
+concentrado la mayor parte de sus actividades en al red y gran cantidad de
+datos personales en una única plataforma (o en una serie de plataformas
+pertenecientes al mismo grupo), les resulta <a
+href="https://www.theguardian.com/lifeandstyle/2018/jan/01/antisocial-media-why-decided-cut-back-facebook-instagram">casi
+imposible dejarla</a>. E incluso si quisieran hacerlo, tendrían que
+enfrentarse a la ardua tarea de localizar las opciones adecuadas, y la
+aplicación no dejaría de atosigarles para que se quedaran.</li>
+    </ul>
+
+    <p>Una buena manera de disminuir el riesgo de adicción, aparte de evitarlas, es
+desactivar las notificaciones y dejar la menor cantidad posible de datos
+personales en la plataforma.</p>
   </li>
 
-  <li id="M201909160">
-    <p>Los usuarios de Tesla denuncian que Tesla <a
-href="https://www.reuters.com/article/us-tesla-battery/tesla-owner-lawsuit-claims-software-update-fraudulently-cut-battery-capacity-idUSKCN1UY2TW">ha
-instalado software de manera forzosa a fin de recortar la autonomía de las
-baterías</a>, en lugar de sustituir las baterías defectuosas. Tesla ha hecho
-esto para evitar la ejecución de la garantía.</p>
-
-    <p>Esto significa que el software privativo puede llegar a ser un instrumento
-para cometer perjurio impunemente.</p>
+  <li id="M201910131">
+    <p>Safari, de vez en cuando, <a
+href="https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/">envía
+datos de navegación desde los dispositivos Apple situados en China al
+servicio <cite>Safe Browsing</cite> de Tencent</a>, a fin de verificar las
+URL que pudieran corresponder a sitios «fraudulentos». Dado que Tencent
+colabora con el Gobierno chino, su lista negra de «Navegación Segura»
+contiene sin duda sitios web de opositores políticos. Al relacionar las
+solicitudes procedentes de direcciones IP individuales, el Gobierno puede
+identificar a los disidentes de China y Hong Kong, lo que pone en riesgo sus
+vidas.</p>
   </li>
 
-  <li id="M201908220">
-    <p>Los ChromeBooks están programados para quedar obsoletos: ChromeOS tiene una
-puerta trasera universal que es utilizada para las actualizaciones y que <a
-href="https://www.theregister.co.uk/2019/08/22/buying_a_chromebook_dont_forget_to_check_when_it_expires/">deja
-de funcionar en una fecha predeterminada</a>. A partir de ese momento parece
-que el ordenador deja de recibir toda asistencia.</p>
+  <li id="M201904080">
+    <p>Apple se propone exigir que <a
+href="https://www.macrumors.com/2019/04/08/mac-apps-notarization-macos-10-14-5/">todas
+las aplicaciones para MacOS sean antes aprobadas por Apple</a>.</p>
 
-    <p>En otras palabras, cuando uno deja de ser ultrajado por la puerta trasera,
-empieza a ser ultrajado por la obsolescencia.</p>
+    <p>Ofrecer un servicio de verificación como algo opcional podría ser útil y no
+tendría nada de malo. Exigir que los usuarios obtengan la aprobación de
+Apple es tiranía. Apple dice que la verificación buscará únicamente software
+malicioso (sin contar el software malicioso que <a
+href="/proprietary/malware-apple.html#TOC">forma parte del sistema
+operativo</a>), pero Apple podría cambiar ir cambiando de idea poco a poco,
+o quizás clasificar como software malicioso cualquier aplicación que no sea
+del gusto de China.</p>
+
+    <p>Para el software libre, esto significa que los usuarios tendrán que obtener
+la aprobación de Apple tras la compilación. Esto supone un sistema de
+vigilancia de la utilización de programas libres.</p>
   </li>
 
-  <li id="M201908210">
-    <p>Microsoft ha grabado a los usuarios de la Xbox y tenía <a
-href="https://www.vice.com/en_us/article/43kv4q/microsoft-human-contractors-listened-to-xbox-owners-homes-kinect-cortana">trabajadores
-dedicados a escuchar las grabaciones</a>.</p>
+  <li id="M201910130">
+    <p>La aplicación del Partido Comunista Chino <cite>Study the Great
+Nation</cite> requiere que los usuarios le permitan <a
+href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962">
+acceder al micrófono del teléfono, a las fotos, mensajes de texto, contactos
+e historial de navegación</a>, y en la versión para Android se ha
+descubierto una puerta trasera que permite a los desarrolladores ejecutar en
+el teléfono, como «supeusuarios», el código que deseen. Descargarse y
+utilizar esta aplicación es obligatorio en algunos centros de trabajo.</p>
 
-    <p>Desde el punto de vista moral no vemos ninguna diferencia entre tener
-trabajadores humanos a la escucha y tener sistemas de reconocimiento del
-habla.</p>
+    <p>Nota: La <a
+href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html">versión
+del artículo en el Washington Post</a> (en parte ocultada, pero legible si
+se copia y pega en un editor de texto) incluye una explicación en la que
+dice que las pruebas se han hecho únicamente en la versión de la aplicación
+para Android, y que, según Apple, «esta clase de vigilancia como
+"superusuario" no puede llevarse a cabo en el sistema operativo de Apple».</p>
   </li>
 
-  <li id="M201909060">
-    <p>Mantener un registro de quienes se descargan un programa privativo es una
-forma de vigilancia. Existe un programa privativo para ajustar la mira de
-cierto rifle telescópico. <a
-href="https://www.forbes.com/sites/thomasbrewster/2019/09/06/exclusive-feds-demand-apple-and-google-hand-over-names-of-10000-users-of-a-gun-scope-app/">Un
-fiscal estadounidense ha solicitado la lista de las 10.000 o más personas
-que se lo han instalado</a>.</p>
+  <li id="M201910070">
+    <p>Apple <a
+href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html">censura
+la bandera de Taiwan en iOS</a> en nombre del Gobierno chino. Cuando como
+región se indica Hong Kong, su bandera no es visible en la ventana de
+selección de emojis, aunque aún se puede acceder a ella. Cuando como región
+se indica China continental, cualquier intento de mostrarla acaba con un
+icono de «emoji vacío», como si la bandera nunca hubiera existido.</p>
 
-    <p>Con un programa libre no existiría ninguna lista de los que se lo han
-descargado.</p>
+    <p>De modo que Apple utiliza no solo la <cite>App Store</cite> como instrumento
+de censura, también lo hace con el sistema operativo de las iCosas.</p>
   </li>
 </ul>
 
+</div>
 
 <div class="translators-notes">
 
@@ -287,7 +379,7 @@ Commons Reconocimiento 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2019/09/19 09:29:37 $
+$Date: 2019/11/21 22:30:02 $
 
 <!-- timestamp end -->
 </p>

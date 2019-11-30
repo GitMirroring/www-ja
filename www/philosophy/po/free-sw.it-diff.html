@@ -11,10 +11,15 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.85</em></ins></span> --&gt;
+&lt;!-- Parent-Version: 1.86 --&gt;
 &lt;title&gt;What is free software?
 - GNU Project - Free Software Foundation&lt;/title&gt;
-
+&lt;style type="text/css" media="print,screen"&gt;&lt;!--
+.note { margin-left: 6%; margin-right: 6%; }
+@media (min-width: 48em) {
+   .note { margin-top: .8em; }
+}
+--&gt;&lt;/style&gt;
 &lt;meta http-equiv="Keywords" content="GNU, FSF, Free Software Foundation, Linux, Emacs, GCC, Unix, Free Software, Operating System, GNU Kernel, HURD, GNU HURD, Hurd" /&gt;
 &lt;meta http-equiv="Description" content="Since 1983, developing the free Unix style operating system GNU, so that computer users can have the freedom to share and improve the software they use." /&gt;
 
@@ -23,6 +28,9 @@ span.inserted { background-color: #2f2; color: #000; }
 
 &lt;h2&gt;What is free software?&lt;/h2&gt;
 
+&lt;div class="article"&gt;
+&lt;h3&gt;The Free Software Definition&lt;/h3&gt;
+
 &lt;blockquote class="note" id="fsf-licensing"&gt;&lt;p style="font-size: 80%"&gt;
 Have a question about free software licensing not answered here?
 See our other &lt;a href="http://www.fsf.org/licensing"&gt;licensing resources&lt;/a&gt;,
@@ -30,9 +38,7 @@ and if necessary contact the FSF Compliance Lab
 at &lt;a href="mailto:licensing@fsf.org"&gt;licensing@fsf.org&lt;/a&gt;.&lt;/p&gt;
 &lt;/blockquote&gt;
 
-&lt;h3&gt;The Free Software Definition&lt;/h3&gt;
-
-&lt;blockquote&gt;
+&lt;div class="comment"&gt;
 &lt;p&gt;
 The free software definition presents the criteria for whether a
 particular software program qualifies as free software.  From time to
@@ -42,15 +48,15 @@ below for a list of changes that affect the definition of free
 software.
 &lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;
+&lt;p&gt;
 &ldquo;Open source&rdquo; is something different: it has a very
 different philosophy based on different values.  Its practical
 definition is different too, but nearly all open source programs are
 in fact free.  We explain the
 difference in &lt;a href="/philosophy/open-source-misses-the-point.html"&gt;
 Why &ldquo;Open Source&rdquo; misses the point of Free Software&lt;/a&gt;.
-&lt;/p&gt;</em></ins></span>
-&lt;/blockquote&gt;
+&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;p&gt;
 &ldquo;Free software&rdquo; means software that respects users'
@@ -80,17 +86,17 @@ an instrument of unjust power&lt;/a&gt;.
 
 &lt;p&gt;
 A program is free software if the program's users have the
-four essential freedoms: <span class="inserted"><ins><em>&lt;a href="#f1"&gt;[1]&lt;/a&gt;</em></ins></span>
+four essential freedoms: &lt;a href="#f1"&gt;[1]&lt;/a&gt;
 &lt;/p&gt;
 
-&lt;ul&gt;
+&lt;ul class="important"&gt;
   &lt;li&gt;The freedom to run the program as you wish,
       for any purpose (freedom 0).&lt;/li&gt;
   &lt;li&gt;The freedom to study how the program works, and change it so it
       does your computing as you wish (freedom 1). Access to the source
       code is a precondition for this.
   &lt;/li&gt;
-  &lt;li&gt;The freedom to redistribute copies so you can help <span class="removed"><del><strong>your neighbor</strong></del></span> <span class="inserted"><ins><em>others</em></ins></span>
+  &lt;li&gt;The freedom to redistribute copies so you can help others
       (freedom 2).
   &lt;/li&gt;
   &lt;li&gt;The freedom to distribute copies of your modified versions
@@ -125,8 +131,23 @@ you always have the freedom to copy and change the software, even to
 &lt;a href="/philosophy/selling.html"&gt;sell copies&lt;/a&gt;.
 &lt;/p&gt;
 
-&lt;p&gt;The rest of this page clarifies certain points about what makes
-specific freedoms adequate or not.&lt;/p&gt;
+&lt;p&gt;
+A free program must offer the four freedoms to any user that obtains a
+copy of the software, provided the user has complied thus far with the
+conditions of the free license covering the software.  Putting some of
+the freedoms off limits to some users, or requiring that users pay, in
+money or in kind, to exercise them, is tantamount to not granting the
+freedoms in question, and thus renders the program nonfree.
+&lt;/p&gt;
+
+<span class="removed"><del><strong>&lt;p&gt;The</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3&gt;Clarifying the line at various points&lt;/h3&gt;
+
+&lt;p&gt;In the</em></ins></span> rest of this <span class="removed"><del><strong>page clarifies certain points about what makes
+specific</strong></del></span> <span class="inserted"><ins><em>article we explain more precisely how far the
+various</em></ins></span> freedoms <span class="removed"><del><strong>adequate or not.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>need to extend, on various issues, in order for a
+program to be free.&lt;/p&gt;</em></ins></span>
 
 &lt;h4&gt;The freedom to run the program as you wish&lt;/h4&gt;
 
@@ -148,11 +169,20 @@ functionality the program has, whether it is technically capable of
 functioning in any given environment, or whether it is useful for any
 particular computing activity.&lt;/p&gt;
 
+<span class="inserted"><ins><em>&lt;p&gt;For example, if the code arbitrarily rejects certain meaningful
+inputs&mdash;or even fails unconditionally&mdash;that may make the
+program less useful, perhaps even totally useless, but it does not
+deny users the freedom to run the program, so it does not conflict
+with freedom 0.  If the program is free, the users can overcome the
+loss of usefulness, because freedoms 1 and 3 permit users and
+communities to make and distribute modified versions without the
+arbitrary nuisance code.&lt;/p&gt;</em></ins></span>
+
 &lt;h4&gt;The freedom to study the source code and make changes&lt;/h4&gt;
 
 &lt;p&gt;
 In order for freedoms 1 and 3 (the freedom to make changes and the
-freedom to publish the changed versions) to be meaningful, you must have
+freedom to publish the changed versions) to be meaningful, you <span class="removed"><del><strong>must</strong></del></span> <span class="inserted"><ins><em>need to</em></ins></span> have
 access to the source code of the program.  Therefore, accessibility of
 source code is a necessary condition for free software.  Obfuscated
 &ldquo;source code&rdquo; is not real source code and does not count
@@ -435,6 +465,7 @@ it refers to freedom rather than price, it calls to mind freedom.  The
 word &ldquo;open&rdquo; &lt;a href="/philosophy/open-source-misses-the-point.html"&gt;
 never refers to freedom&lt;/a&gt;.
 &lt;/p&gt;
+&lt;/div&gt;
 
 &lt;h3 id="History"&gt;History&lt;/h3&gt;
 
@@ -443,6 +474,12 @@ the list of substantive changes, along with links to show exactly what
 was changed.&lt;/p&gt;
 
 &lt;ul&gt;
+
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.162&amp;r2=1.163"&gt;Version
+1.163&lt;/a&gt;:</strong></del></span> <span class="inserted"><ins><em>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.164&amp;r2=1.165"&gt;Version
+1.165&lt;/a&gt;:</em></ins></span> Clarify that <span class="inserted"><ins><em>arbitrary annoyances in</em></ins></span> the <span class="removed"><del><strong>four freedoms apply to any and all users,</strong></del></span> <span class="inserted"><ins><em>code do not
+negate freedom 0,</em></ins></span> and that <span class="removed"><del><strong>requiring</strong></del></span> <span class="inserted"><ins><em>freedoms 1 and 3 enable</em></ins></span> users to <span class="removed"><del><strong>pay to exercise some of these freedoms is
+a way of denying</strong></del></span> <span class="inserted"><ins><em>remove</em></ins></span> them.&lt;/li&gt;
 
 &lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.152&amp;r2=1.153"&gt;Version
 1.153&lt;/a&gt;: Clarify that freedom to run the program means nothing stops
@@ -566,14 +603,14 @@ You can review the complete list of changes to the page through
 the &lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;view=log"&gt;cvsweb
 interface&lt;/a&gt;.&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;h3 style="font-size:1em"&gt;Footnote&lt;/h3&gt;
+&lt;h3 style="font-size:1em"&gt;Footnote&lt;/h3&gt;
 &lt;ol&gt;
 &lt;li id="f1"&gt;The reason they are numbered 0, 1, 2 and 3 is historical. Around
 1990 there were three freedoms, numbered 1, 2 and 3. Then we realized that
 the freedom to run the program needed to be mentioned explicitly.
 It was clearly more basic than the other three, so it properly should
 precede them. Rather than renumber the others, we made it freedom&nbsp;0.&lt;/li&gt;
-&lt;/ol&gt;</em></ins></span>
+&lt;/ol&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -622,7 +659,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 1996, 2002, 2004-2007, 2009-2018
+&lt;p&gt;Copyright &copy; 1996, 2002, 2004-2007, 2009-2019
 Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
@@ -633,11 +670,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2018/05/30 00:59:20 $
+$Date: 2019/09/27 21:59:10 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

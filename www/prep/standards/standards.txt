@@ -16,15 +16,16 @@ GNU Coding Standards
   4.3 Library Behavior
   4.4 Formatting Error Messages
   4.5 Standards for Interfaces Generally
-  4.6 Standards for Graphical Interfaces
-  4.7 Standards for Command Line Interfaces
-    4.7.1 '--version'
-    4.7.2 '--help'
-  4.8 Standards for Dynamic Plug-in Interfaces
-  4.9 Table of Long Options
-  4.10 OID Allocations
-  4.11 Memory Usage
-  4.12 File Usage
+  4.6 Finding the Program's Executable and Associated Files
+  4.7 Standards for Graphical Interfaces
+  4.8 Standards for Command Line Interfaces
+    4.8.1 '--version'
+    4.8.2 '--help'
+  4.9 Standards for Dynamic Plug-in Interfaces
+  4.10 Table of Long Options
+  4.11 OID Allocations
+  4.12 Memory Usage
+  4.13 File Usage
 5 Making The Best Use of C
   5.1 Formatting Your Source Code
   5.2 Commenting Your Work
@@ -70,11 +71,11 @@ Index
 GNU Coding Standards
 ********************
 
-The GNU coding standards, last updated February 19, 2019.
+The GNU coding standards, last updated August 14, 2019.
 
    Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000,
 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012,
-2013, 2014, 2015, 2016, 2017, 2018 Free Software Foundation, Inc.
+2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
 
    Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -135,8 +136,8 @@ maintainable by others.
 coding standards for a trivial program.
 <https://www.gnu.org/software/hello/hello.html>.
 
-   This release of the GNU Coding Standards was last updated February
-19, 2019.
+   This release of the GNU Coding Standards was last updated August 14,
+2019.
 
 2 Keeping Free Software Free
 ****************************
@@ -697,11 +698,14 @@ end with a period.
 
 Please don't make the behavior of a utility depend on the name used to
 invoke it.  It is useful sometimes to make a link to a utility with a
-different name, and that should not change what it does.
+different name, and that should not change what it does.  Thus, if you
+make 'foo' a link to 'ls', the program should behave the same regardless
+of which of those names is used to invoke it.
 
    Instead, use a run time option or a compilation switch or both to
 select among the alternate behaviors.  You can also build two versions
-of the program, with different names and different default behaviors.
+of the program, with different default behaviors, and install them under
+two different names.
 
    Likewise, please don't make the behavior of a command-line program
 depend on the type of output device it gets as standard output or
@@ -733,7 +737,71 @@ output device type.  For example, we provide a 'dir' program much like
 'ls' except that its default output format is always multi-column
 format.
 
-4.6 Standards for Graphical Interfaces
+4.6 Finding the Program's Executable and Associated Files
+=========================================================
+
+A program may need to find the executable file it was started with, so
+as to relaunch the same program.  It may need to find associated files,
+either source files or files constructed by building, that it uses at
+run time.
+
+   The way to find them starts with looking at 'argv[0]'.
+
+   If that string contains a slash, it is by convention the file name of
+the executable and its directory part is the directory that contained
+the executable.  This is the case when the program was not found through
+'PATH', which normally means it was built but not installed, and run
+from the build directory.  The program can use the 'argv[0]' file name
+to relaunch itself, and can look in its directory part for associated
+files.  If that file name is not absolute, then it is relative to the
+working directory in which the program started.
+
+   If 'argv[0]' does not contain a slash, it is a command name whose
+executable was found via 'PATH'.  The program should search for that
+name in the directories in 'PATH', interpreting '.' as the working
+directory that was current when the program started.
+
+   If this procedure finds the executable, we call the directory it was
+found in the "iinvocation directory".  The program should check for the
+presence in that directory of the associated files it needs.
+
+   If the program's executable is normally built in a subdirectory of
+the main build directory, and the main build directory contains
+associated files (perhaps including subdirectories), the program should
+look at the parent of the invocation directory, checking for the
+associated files and subdirectories the main build directory should
+contain.
+
+   If the invocation directory doesn't contain what's needed, but the
+executable file name is a symbolic link, the program should try using
+the link target's containing directory as the invocation directory.
+
+   If this procedure doesn't come up with an invocation directory that
+is valid--normally the case for an installed program that was found via
+'PATH'--the program should look for the associated files in the
+directories where the program's makefile installs them.  *Note Directory
+Variables::.
+
+   Providing valid information in 'argv[0]' is a convention, not
+guaranteed.  Well-behaved programs that launch other programs, such as
+shells, follow the convention; your code should follow it too, when
+launching other programs.  But it is always possible to launch the
+program and give a nonsensical value in 'argv[0]'.
+
+   Therefore, any program that needs to know the location of its
+executable, or that of of other associated files, should offer the user
+environment variables to specify those locations explicitly.
+
+   *Don't give special privilege, such as with the 'setuid' bit, to
+programs that will search heuristically for associated files or for
+their own executables when invoked that way.*  Limit that privilege to
+programs that find associated files in hard-coded installed locations
+such as under '/usr' and '/etc'.
+
+   *Note (Bash)Bourne Shell Variables::, for more information about
+'PATH'.
+
+4.7 Standards for Graphical Interfaces
 ======================================
 
 When you write a program that provides a graphical user interface,
@@ -760,7 +828,7 @@ screen readers (see
 <https://www.gnu.org/accessibility/accessibility.html>).  This should be
 automatic if you use GTK+.
 
-4.7 Standards for Command Line Interfaces
+4.8 Standards for Command Line Interfaces
 =========================================
 
 It is a good idea to follow the POSIX guidelines for the command-line
@@ -794,7 +862,7 @@ also if given as the 'PATH_INFO'; for instance, visiting
 'http://example.org/p.cgi/--help' in a browser should output the same
 information as invoking 'p.cgi --help' from the command line.
 
-4.7.1 '--version'
+4.8.1 '--version'
 -----------------
 
 The standard '--version' option should direct the program to print
@@ -937,12 +1005,12 @@ X11
      Window System, <https://www.xfree86.org/3.3.6/COPYRIGHT2.html#3>.
 
 Zlib
-     The license for Zlib, <https://www.zlib.net/zlib_license.html>.
+     The license for Zlib, <http://www.zlib.net/zlib_license.html>.
 
    More information about these licenses and many more are on the GNU
 licensing web pages, <https://www.gnu.org/licenses/license-list.html>.
 
-4.7.2 '--help'
+4.8.2 '--help'
 --------------
 
 The standard '--help' option should output brief documentation for how
@@ -961,7 +1029,7 @@ help using GNU programs.  The format should be like this:
 
    It is ok to mention other appropriate mailing lists and web pages.
 
-4.8 Standards for Dynamic Plug-in Interfaces
+4.9 Standards for Dynamic Plug-in Interfaces
 ============================================
 
 Another aspect of keeping free programs free is encouraging development
@@ -993,8 +1061,8 @@ distribute proprietary plug-ins to legally defend themselves.  If a case
 about this got to court, we can point to that symbol as evidence that
 the plug-in developer understood that the license had this requirement.
 
-4.9 Table of Long Options
-=========================
+4.10 Table of Long Options
+==========================
 
 Here is a table of long options used by GNU programs.  It is surely
 incomplete, but we aim to list all the options that a new program might
@@ -2081,7 +2149,7 @@ so we can update the table.
 'zeros'
      '-z' in 'gprof'.
 
-4.10 OID Allocations
+4.11 OID Allocations
 ====================
 
 The OID (object identifier) 1.3.6.1.4.1.11591 has been assigned to the
@@ -2140,7 +2208,7 @@ OID assignments.
      1.3.6.1.4.1.11591.15 ellipticCurve
        1.3.6.1.4.1.11591.15.1 Ed25519
 
-4.11 Memory Usage
+4.12 Memory Usage
 =================
 
 If a program typically uses just a few meg of memory, don't bother
@@ -2165,7 +2233,7 @@ complicate a program merely to avoid their false alarms.  For example,
 if memory is used until just before a process exits, don't free it
 simply to silence such a tool.
 
-4.12 File Usage
+4.13 File Usage
 ===============
 
 Programs should be prepared to operate when '/usr' and '/etc' are
@@ -2930,10 +2998,10 @@ reference points.  Decades from now, all but old folks will have very
 different cultural reference points; many things that "everyone knows
 about" today may be mostly forgotten.
 
-   For this reason, try to avoid writing in a way that crucially depends
-on cultural reference points for understanding, or that refers to them
-in ways that would impede reading for someone that doesn't recognize
-them.
+   For this reason, try to avoid writing in a way that depends on
+cultural reference points for proper understanding, or that refers to
+them in ways that would impede reading for someone that doesn't
+recognize them.
 
    Likewise, be conservative in your choice of words (aside from
 technical terms), linguistic constructs, and spelling: aim to make them
@@ -2944,6 +3012,12 @@ trendiness, GNU writing should not even qualify to enter.
 localized reference points or facts, if it is directly pertinent or as
 an aside.  Changing these few things (which in any case stand out) when
 they no longer make sense will not be a lot of work.
+
+   By contrast, it is always proper to refer to concepts of GNU and the
+free software movement, when they are pertinent.  These are a central
+part of our message, so we should take advantage of opportunities to
+mention them.  They are fundamental moral positions, so they will rarely
+if ever change.
 
    Programmers tend to carry over the structure of the program as the
 structure for its documentation.  But this structure is not necessarily
@@ -4703,8 +4777,8 @@ use of any non-free program.  Proprietary software is a social and
 ethical problem, and our aim is to put an end to that problem.  We can't
 stop some people from writing proprietary programs, or stop other people
 from using them, but we can and should refuse to advertise them to new
-potential customers, or to give the public the idea that their existence
-is ethical.
+potential customers, or to give the public the impression that their
+existence is legitimate.
 
    The GNU definition of free software is found on the GNU web site at
 <https://www.gnu.org/philosophy/free-sw.html>, and the definition of
@@ -4723,7 +4797,7 @@ in passing--that is harmless, since users who might want to use it
 probably already know about it.  For instance, it is fine to explain how
 to build your package on top of some widely used non-free operating
 system, or how to use it together with some widely used non-free
-program.
+program, after first explaining how to use it on the GNU system.
 
    However, you should give only the necessary information to help those
 who already use the non-free program to use your program with it--don't
@@ -4735,6 +4809,11 @@ advice they need about how to use your free program with it, while
 people who don't already use the proprietary program will not see
 anything likely to lead them to take an interest in it.
 
+   You shouldn't recommend any non-free add-ons for the non-free
+program, but it is ok to mention free add-ons that help it to work with
+your program, and how to install the free add-ons even if that requires
+running some non-free program.
+
    If a non-free program or system is obscure in your program's domain,
 your program should not mention or support it at all, since doing so
 would tend to popularize the non-free program more than it popularizes
@@ -4743,17 +4822,18 @@ program among the users of Foobar, if the existence of Foobar is not
 generally known among people who might want to use your program.)
 
    Sometimes a program is free software in itself but depends on a
-non-free platform in order to run.  For instance, many Java programs
-depend on some non-free Java libraries.  To recommend or promote such a
-program is to promote the other programs it needs.  This is why we are
-careful about listing Java programs in the Free Software Directory: we
-don't want to promote the non-free Java libraries.
+non-free platform in order to run.  For instance, it used to be the case
+that many Java programs depended on some non-free Java libraries.  (See
+<https://www.gnu.org/philosophy/java-trap.html>.)  To recommend or
+promote such a program is to promote the other programs it needs;
+therefore, judge mentions of the former as if they were mentions of the
+latter.  For this reason, we were careful about listing Java programs in
+the Free Software Directory: we wanted to avoid promoting the non-free
+Java libraries.
 
-   We hope this particular problem with Java will be gone by and by, as
-we replace the remaining non-free standard Java libraries with free
-software, but the general principle will remain the same: don't
-recommend, promote or legitimize programs that depend on non-free
-software to run.
+   Java no longer has this problem, but the general principle will
+remain the same: don't recommend, promote or legitimize programs that
+depend on non-free software to run.
 
    Some free programs strongly encourage the use of non-free software.
 A typical example is 'mplayer'.  It is free software in itself, and the
@@ -4786,25 +4866,25 @@ program is promoting that program, so please do not make links to (or
 mention by name) web sites that contain such material.  This policy is
 relevant particularly for the web pages for a GNU package.
 
-   Following links from nearly any web site can lead eventually to
-non-free software; this is inherent in the nature of the web.  So it
-makes no sense to criticize a site for having such links.  As long as
-the site does not itself recommend a non-free program, there is no need
-to consider the question of the sites that it links to for other
-reasons.
+   What about chains of links?  Following links from nearly any web site
+can lead eventually to promotion of non-free software; this is inherent
+in the nature of the web.  Here's how we treat that.
 
-   Thus, for example, you should not refer to AT&T's web site if that
-recommends AT&T's non-free software packages; you should not refer to a
-page P that links to AT&T's site presenting it as a place to get some
-non-free program, because that part of the page P itself recommends and
-legitimizes the non-free program.  However, that P contains a link to
-AT&T's web site for some other purpose (such as long-distance telephone
-service) is not an objection against it.
+   You should not refer to AT&T's web site if that recommends AT&T's
+non-free software packages; you should not refer to a page P that links
+to AT&T's site presenting it as a place to get some non-free program,
+because that part of the page P itself recommends and legitimizes the
+non-free program.
 
-   A web page recommends a program in a particularly strong way if it
-requires users to run that program in order to use the page.  Many pages
-contain Javascript code which they recommend in this way.  This
-Javascript code may be free or nonfree, but nonfree is the usual case.
+   However, if P contains a link to AT&T's web site for some other
+purpose (such as long-distance telephone service), that is no reason you
+should not link to P.
+
+   A web page recommends a program in an implicit but particularly
+strong way if it requires users to run that program in order to use the
+page.  Many pages contain Javascript code which they recommend in this
+way.  This Javascript code may be free or nonfree, but nonfree is the
+usual case.
 
    If the purpose for which you would refer to the page cannot be
 carried out without running nonfree Javascript code, then you should not
@@ -5308,235 +5388,235 @@ Index
 
 * Menu:
 
-* #endif, commenting:                    Comments.           (line 2379)
-* --help output:                         --help.             (line  947)
-* --version output:                      --version.          (line  799)
+* #endif, commenting:                    Comments.           (line 2447)
+* --help output:                         --help.             (line 1015)
+* --version output:                      --version.          (line  867)
 * -Wall compiler option:                 Syntactic Conventions.
-                                                             (line 2412)
-* accepting contributions:               Contributions.      (line  183)
-* address for bug reports:               --help.             (line  952)
-* ANSI C standard:                       Standard C.         (line  353)
-* arbitrary limits on data:              Semantics.          (line  512)
-* ASCII characters:                      Character Set.      (line 2834)
-* autoconf:                              System Portability. (line 2585)
+                                                             (line 2480)
+* accepting contributions:               Contributions.      (line  184)
+* address for bug reports:               --help.             (line 1020)
+* ANSI C standard:                       Standard C.         (line  354)
+* arbitrary limits on data:              Semantics.          (line  513)
+* ASCII characters:                      Character Set.      (line 2902)
+* autoconf:                              System Portability. (line 2653)
 * avoiding proprietary code:             Reading Non-Free Code.
-                                                             (line  149)
+                                                             (line  150)
 * batch of changes:                      Change Log Concepts.
-                                                             (line 3167)
-* behavior, dependent on program's name: User Interfaces.    (line  697)
+                                                             (line 3241)
+* behavior, dependent on program's name: User Interfaces.    (line  698)
 * binary packages:                       Install Command Categories.
-                                                             (line 4589)
+                                                             (line 4663)
 * bindir:                                Directory Variables.
-                                                             (line 3923)
-* braces, in C source:                   Formatting.         (line 2195)
-* bug reports:                           --help.             (line  952)
-* bug-standards@gnu.org email address:   Preface.            (line  112)
-* C compatibility:                       Compatibility.      (line  290)
-* C library functions, and portability:  System Functions.   (line 2683)
-* canonical name of a program:           --version.          (line  805)
-* casting pointers to integers:          CPU Portability.    (line 2671)
+                                                             (line 3997)
+* braces, in C source:                   Formatting.         (line 2263)
+* bug reports:                           --help.             (line 1020)
+* bug-standards@gnu.org email address:   Preface.            (line  113)
+* C compatibility:                       Compatibility.      (line  291)
+* C library functions, and portability:  System Functions.   (line 2751)
+* canonical name of a program:           --version.          (line  873)
+* casting pointers to integers:          CPU Portability.    (line 2739)
 * CGI programs, standard options for:    Command-Line Interfaces.
-                                                             (line  790)
-* change logs:                           Change Logs.        (line 3156)
+                                                             (line  858)
+* change logs:                           Change Logs.        (line 3230)
 * change logs, conditional changes:      Conditional Changes.
-                                                             (line 3308)
+                                                             (line 3382)
 * change logs, style:                    Style of Change Logs.
-                                                             (line 3217)
+                                                             (line 3291)
 * change set:                            Change Log Concepts.
-                                                             (line 3167)
-* character set:                         Character Set.      (line 2834)
+                                                             (line 3241)
+* character set:                         Character Set.      (line 2902)
 * clang:                                 Syntactic Conventions.
-                                                             (line 2419)
-* command-line arguments, decoding:      Semantics.          (line  543)
+                                                             (line 2487)
+* command-line arguments, decoding:      Semantics.          (line  544)
 * command-line interface:                Command-Line Interfaces.
-                                                             (line  765)
-* commenting:                            Comments.           (line 2325)
-* compatibility with C and POSIX standards: Compatibility.   (line  290)
+                                                             (line  833)
+* commenting:                            Comments.           (line 2393)
+* compatibility with C and POSIX standards: Compatibility.   (line  291)
 * compiler warnings:                     Syntactic Conventions.
-                                                             (line 2412)
+                                                             (line 2480)
 * conditional changes, and change logs:  Conditional Changes.
-                                                             (line 3308)
-* conditionals, comments for:            Comments.           (line 2379)
-* configure:                             Configuration.      (line 3440)
-* control-L:                             Formatting.         (line 2317)
+                                                             (line 3382)
+* conditionals, comments for:            Comments.           (line 2447)
+* configure:                             Configuration.      (line 3514)
+* control-L:                             Formatting.         (line 2385)
 * conventions for makefiles:             Makefile Conventions.
-                                                             (line 3618)
+                                                             (line 3692)
 * CORBA:                                 Graphical Interfaces.
-                                                             (line  749)
-* credits for manuals:                   Manual Credits.     (line 3121)
+                                                             (line  817)
+* credits for manuals:                   Manual Credits.     (line 3195)
 * D-bus:                                 Graphical Interfaces.
-                                                             (line  749)
-* data structures, in Gnulib:            System Functions.   (line 2721)
-* data types, and portability:           CPU Portability.    (line 2624)
+                                                             (line  817)
+* data structures, in Gnulib:            System Functions.   (line 2789)
+* data types, and portability:           CPU Portability.    (line 2692)
 * description, change log entry:         Change Log Concepts.
-                                                             (line 3175)
-* DESTDIR:                               DESTDIR.            (line 3828)
+                                                             (line 3249)
+* DESTDIR:                               DESTDIR.            (line 3902)
 * directories, creating installation:    Directory Variables.
-                                                             (line 3886)
-* documentation:                         Documentation.      (line 2899)
-* doschk:                                Names.              (line 2554)
-* double quote:                          Quote Characters.   (line 2850)
-* downloading this manual:               Preface.            (line   96)
+                                                             (line 3960)
+* documentation:                         Documentation.      (line 2967)
+* doschk:                                Names.              (line 2622)
+* double quote:                          Quote Characters.   (line 2918)
+* downloading this manual:               Preface.            (line   97)
 * dynamic plug-ins:                      Dynamic Plug-In Interfaces.
-                                                             (line  966)
-* encodings:                             Character Set.      (line 2834)
-* enum types, formatting:                Formatting.         (line 2234)
-* error messages:                        Semantics.          (line  522)
-* error messages, formatting:            Errors.             (line  632)
-* error messages, in Gnulib:             System Functions.   (line 2721)
+                                                             (line 1034)
+* encodings:                             Character Set.      (line 2902)
+* enum types, formatting:                Formatting.         (line 2302)
+* error messages:                        Semantics.          (line  523)
+* error messages, formatting:            Errors.             (line  633)
+* error messages, in Gnulib:             System Functions.   (line 2789)
 * exec_prefix:                           Directory Variables.
-                                                             (line 3905)
-* expressions, splitting:                Formatting.         (line 2280)
+                                                             (line 3979)
+* expressions, splitting:                Formatting.         (line 2348)
 * FDL, GNU Free Documentation License:   GNU Free Documentation License.
-                                                             (line 4829)
-* file usage:                            File Usage.         (line 2170)
-* file-name limitations:                 Names.              (line 2554)
-* formatting error messages:             Errors.             (line  632)
-* formatting source code:                Formatting.         (line 2192)
-* formfeed:                              Formatting.         (line 2317)
+                                                             (line 4909)
+* file usage:                            File Usage.         (line 2238)
+* file-name limitations:                 Names.              (line 2622)
+* formatting error messages:             Errors.             (line  633)
+* formatting source code:                Formatting.         (line 2260)
+* formfeed:                              Formatting.         (line 2385)
 * function argument, declaring:          Syntactic Conventions.
-                                                             (line 2408)
-* function definitions, formatting:      Formatting.         (line 2195)
-* function prototypes:                   Standard C.         (line  369)
+                                                             (line 2476)
+* function definitions, formatting:      Formatting.         (line 2263)
+* function prototypes:                   Standard C.         (line  370)
 * getopt:                                Command-Line Interfaces.
-                                                             (line  765)
+                                                             (line  833)
 * gettext:                               Internationalization.
-                                                             (line 2739)
+                                                             (line 2807)
 * GNOME:                                 Graphical Interfaces.
-                                                             (line  749)
-* GNOME and Guile:                       Source Language.    (line  279)
-* Gnulib:                                System Functions.   (line 2714)
-* gnustandards project repository:       Preface.            (line  112)
-* gnustandards-commit@gnu.org mailing list: Preface.         (line  106)
+                                                             (line  817)
+* GNOME and Guile:                       Source Language.    (line  280)
+* Gnulib:                                System Functions.   (line 2782)
+* gnustandards project repository:       Preface.            (line  113)
+* gnustandards-commit@gnu.org mailing list: Preface.         (line  107)
 * GNUstep:                               Graphical Interfaces.
-                                                             (line  738)
+                                                             (line  806)
 * graphical user interface:              Graphical Interfaces.
-                                                             (line  738)
-* grave accent:                          Quote Characters.   (line 2850)
+                                                             (line  806)
+* grave accent:                          Quote Characters.   (line 2918)
 * GTK+:                                  Graphical Interfaces.
-                                                             (line  738)
-* Guile:                                 Source Language.    (line  279)
+                                                             (line  806)
+* Guile:                                 Source Language.    (line  280)
 * implicit int:                          Syntactic Conventions.
-                                                             (line 2408)
-* impossible conditions:                 Semantics.          (line  569)
+                                                             (line 2476)
+* impossible conditions:                 Semantics.          (line  570)
 * installation directories, creating:    Directory Variables.
-                                                             (line 3886)
-* installations, staged:                 DESTDIR.            (line 3828)
+                                                             (line 3960)
+* installations, staged:                 DESTDIR.            (line 3902)
 * interface styles:                      Graphical Interfaces.
-                                                             (line  738)
+                                                             (line  806)
 * internationalization:                  Internationalization.
-                                                             (line 2739)
+                                                             (line 2807)
 * keyboard interface:                    Graphical Interfaces.
-                                                             (line  749)
-* LDAP:                                  OID Allocations.    (line 2086)
-* left quote:                            Quote Characters.   (line 2850)
-* legal aspects:                         Legal Issues.       (line  143)
-* legal papers:                          Contributions.      (line  183)
-* length of source lines:                Formatting.         (line 2192)
+                                                             (line  817)
+* LDAP:                                  OID Allocations.    (line 2154)
+* left quote:                            Quote Characters.   (line 2918)
+* legal aspects:                         Legal Issues.       (line  144)
+* legal papers:                          Contributions.      (line  184)
+* length of source lines:                Formatting.         (line 2260)
 * libexecdir:                            Directory Variables.
-                                                             (line 3936)
-* libiconv:                              Semantics.          (line  517)
-* libraries:                             Libraries.          (line  604)
-* library functions, and portability:    System Functions.   (line 2683)
+                                                             (line 4010)
+* libiconv:                              Semantics.          (line  518)
+* libraries:                             Libraries.          (line  605)
+* library functions, and portability:    System Functions.   (line 2751)
 * library interface:                     Graphical Interfaces.
-                                                             (line  749)
+                                                             (line  817)
 * license for manuals:                   License for Manuals.
-                                                             (line 3102)
-* line length:                           Formatting.         (line 2192)
+                                                             (line 3176)
+* line length:                           Formatting.         (line 2260)
 * lint:                                  Syntactic Conventions.
-                                                             (line 2419)
-* locale-specific quote characters:      Quote Characters.   (line 2850)
-* long option names:                     Option Table.       (line  998)
+                                                             (line 2487)
+* locale-specific quote characters:      Quote Characters.   (line 2918)
+* long option names:                     Option Table.       (line 1066)
 * long-named options:                    Command-Line Interfaces.
-                                                             (line  771)
+                                                             (line  839)
 * makefile, conventions for:             Makefile Conventions.
-                                                             (line 3618)
-* malloc return value:                   Semantics.          (line  528)
-* man pages:                             Man Pages.          (line 3370)
+                                                             (line 3692)
+* malloc return value:                   Semantics.          (line  529)
+* man pages:                             Man Pages.          (line 3444)
 * manual structure:                      Manual Structure Details.
-                                                             (line 3075)
-* memory allocation failure:             Semantics.          (line  528)
-* memory leak:                           Memory Usage.       (line 2162)
-* memory usage:                          Memory Usage.       (line 2145)
+                                                             (line 3149)
+* memory allocation failure:             Semantics.          (line  529)
+* memory leak:                           Memory Usage.       (line 2230)
+* memory usage:                          Memory Usage.       (line 2213)
 * message text, and internationalization: Internationalization.
-                                                             (line 2762)
-* mmap:                                  Mmap.               (line 2882)
+                                                             (line 2830)
+* mmap:                                  Mmap.               (line 2950)
 * multiple variables in a line:          Syntactic Conventions.
-                                                             (line 2445)
-* names of variables, functions, and files: Names.           (line 2522)
-* NEWS file:                             NEWS File.          (line 3142)
-* non-ASCII characters:                  Character Set.      (line 2834)
-* non-POSIX systems, and portability:    System Portability. (line 2594)
-* non-standard extensions:               Using Extensions.   (line  322)
-* NUL characters:                        Semantics.          (line  517)
-* OID allocations for GNU:               OID Allocations.    (line 2086)
-* open brace:                            Formatting.         (line 2195)
-* opening quote:                         Quote Characters.   (line 2850)
-* optional features, configure-time:     Configuration.      (line 3532)
-* options for compatibility:             Compatibility.      (line  298)
+                                                             (line 2513)
+* names of variables, functions, and files: Names.           (line 2590)
+* NEWS file:                             NEWS File.          (line 3216)
+* non-ASCII characters:                  Character Set.      (line 2902)
+* non-POSIX systems, and portability:    System Portability. (line 2662)
+* non-standard extensions:               Using Extensions.   (line  323)
+* NUL characters:                        Semantics.          (line  518)
+* OID allocations for GNU:               OID Allocations.    (line 2154)
+* open brace:                            Formatting.         (line 2263)
+* opening quote:                         Quote Characters.   (line 2918)
+* optional features, configure-time:     Configuration.      (line 3606)
+* options for compatibility:             Compatibility.      (line  299)
 * options, standard command-line:        Command-Line Interfaces.
-                                                             (line  790)
-* output device and program's behavior:  User Interfaces.    (line  705)
-* packaging:                             Releases.           (line 4616)
+                                                             (line  858)
+* output device and program's behavior:  User Interfaces.    (line  709)
+* packaging:                             Releases.           (line 4690)
 * PATH_INFO, specifying standard options as: Command-Line Interfaces.
-                                                             (line  790)
+                                                             (line  858)
 * plug-ins:                              Dynamic Plug-In Interfaces.
-                                                             (line  966)
+                                                             (line 1034)
 * plugin_is_GPL_compatible:              Dynamic Plug-In Interfaces.
-                                                             (line  977)
-* portability, and data types:           CPU Portability.    (line 2624)
-* portability, and library functions:    System Functions.   (line 2683)
-* portability, between system types:     System Portability. (line 2568)
-* POSIX compatibility:                   Compatibility.      (line  290)
-* POSIX functions, and portability:      System Functions.   (line 2683)
-* POSIXLY_CORRECT, environment variable: Compatibility.      (line  305)
+                                                             (line 1045)
+* portability, and data types:           CPU Portability.    (line 2692)
+* portability, and library functions:    System Functions.   (line 2751)
+* portability, between system types:     System Portability. (line 2636)
+* POSIX compatibility:                   Compatibility.      (line  291)
+* POSIX functions, and portability:      System Functions.   (line 2751)
+* POSIXLY_CORRECT, environment variable: Compatibility.      (line  306)
 * post-installation commands:            Install Command Categories.
-                                                             (line 4515)
+                                                             (line 4589)
 * pre-installation commands:             Install Command Categories.
-                                                             (line 4515)
+                                                             (line 4589)
 * prefix:                                Directory Variables.
-                                                             (line 3895)
-* program configuration:                 Configuration.      (line 3440)
-* program design:                        Design Advice.      (line  255)
-* program name and its behavior:         User Interfaces.    (line  697)
-* program's canonical name:              --version.          (line  805)
-* programming languages:                 Source Language.    (line  261)
+                                                             (line 3969)
+* program configuration:                 Configuration.      (line 3514)
+* program design:                        Design Advice.      (line  256)
+* program name and its behavior:         User Interfaces.    (line  698)
+* program's canonical name:              --version.          (line  873)
+* programming languages:                 Source Language.    (line  262)
 * proprietary programs:                  Reading Non-Free Code.
-                                                             (line  149)
-* quote characters:                      Quote Characters.   (line 2850)
-* README file:                           Releases.           (line 4631)
-* references to non-free material:       References.         (line 4700)
-* releasing:                             Managing Releases.  (line 3429)
-* right quote:                           Quote Characters.   (line 2850)
-* Savannah repository for gnustandards:  Preface.            (line  112)
+                                                             (line  150)
+* quote characters:                      Quote Characters.   (line 2918)
+* README file:                           Releases.           (line 4705)
+* references to non-free material:       References.         (line 4774)
+* releasing:                             Managing Releases.  (line 3503)
+* right quote:                           Quote Characters.   (line 2918)
+* Savannah repository for gnustandards:  Preface.            (line  113)
 * sbindir:                               Directory Variables.
-                                                             (line 3929)
-* signal handling:                       Semantics.          (line  558)
-* single quote:                          Quote Characters.   (line 2850)
-* SNMP:                                  OID Allocations.    (line 2086)
-* spaces before open-paren:              Formatting.         (line 2274)
-* staged installs:                       DESTDIR.            (line 3828)
+                                                             (line 4003)
+* signal handling:                       Semantics.          (line  559)
+* single quote:                          Quote Characters.   (line 2918)
+* SNMP:                                  OID Allocations.    (line 2154)
+* spaces before open-paren:              Formatting.         (line 2342)
+* staged installs:                       DESTDIR.            (line 3902)
 * standard command-line options:         Command-Line Interfaces.
-                                                             (line  790)
+                                                             (line  858)
 * standards for makefiles:               Makefile Conventions.
-                                                             (line 3618)
-* struct types, formatting:              Formatting.         (line 2234)
+                                                             (line 3692)
+* struct types, formatting:              Formatting.         (line 2302)
 * syntactic conventions:                 Syntactic Conventions.
-                                                             (line 2408)
-* table of long options:                 Option Table.       (line  998)
-* temporary files:                       Semantics.          (line  583)
+                                                             (line 2476)
+* table of long options:                 Option Table.       (line 1066)
+* temporary files:                       Semantics.          (line  584)
 * temporary variables:                   Syntactic Conventions.
-                                                             (line 2433)
-* texinfo.tex, in a distribution:        Releases.           (line 4688)
+                                                             (line 2501)
+* texinfo.tex, in a distribution:        Releases.           (line 4762)
 * title, change log entry:               Change Log Concepts.
-                                                             (line 3175)
-* TMPDIR environment variable:           Semantics.          (line  583)
-* trademarks:                            Trademarks.         (line  227)
+                                                             (line 3249)
+* TMPDIR environment variable:           Semantics.          (line  584)
+* trademarks:                            Trademarks.         (line  228)
 * user interface styles:                 Graphical Interfaces.
-                                                             (line  738)
-* valgrind:                              Memory Usage.       (line 2162)
-* version numbers, for releases:         Releases.           (line 4616)
-* where to obtain standards.texi:        Preface.            (line   96)
-* X.509:                                 OID Allocations.    (line 2086)
-* xmalloc, in Gnulib:                    System Functions.   (line 2721)
+                                                             (line  806)
+* valgrind:                              Memory Usage.       (line 2230)
+* version numbers, for releases:         Releases.           (line 4690)
+* where to obtain standards.texi:        Preface.            (line   97)
+* X.509:                                 OID Allocations.    (line 2154)
+* xmalloc, in Gnulib:                    System Functions.   (line 2789)
 

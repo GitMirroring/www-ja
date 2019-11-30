@@ -7,7 +7,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="guix"
+<!--#set var="DISTRO" value="hyperbola"
 -->
 <!--#endif -->
 
@@ -68,7 +68,6 @@ h2.first {
    padding-bottom: .2em;
 }
 .thumbs td {
-   width: 33.3%;
    vertical-align: top;
    padding: .1em;
    border: 0;
@@ -214,15 +213,16 @@ abaixo</a>.</p>
 <div style="clear: left"></div>
 
 <div id="gnu-linux">
-<!--#if expr="$DISTRO = trisquel8" -->
+<!--#if expr="$DISTRO = dragora" -->
 <div class="screenshot">
- <a href="/distros/screenshots/trisquel8-mate.jpg"><img
-   src="/distros/screenshots/trisquel8-mate-medium.jpg"
-   alt="&nbsp;[Captura de tela de Trisquel&nbsp;8 com o MATE desktop]&nbsp;" /></a>
+ <a href="/distros/screenshots/dragora-ice.png"><img
+   src="/distros/screenshots/dragora-ice.png"
+   alt="&nbsp;[Captura de tela de Dragora&nbsp;3.0-beta1 com o gerenciador de janela
+IceWM]&nbsp;" /></a>
 </div>
-<p><small><a href="https://trisquel.info">Trisquel&nbsp;8</a> com <a
-href="https://mate-desktop.org/">MATE</a> desktop, Abrowser (navegador web)
-e Inkscape (editor de gráficos vetoriais)</small></p>
+<p><small><a href="https://dragora.org/en/index.html">
+Dragora&nbsp;3.0-beta1</a> com um gerenciador de janela <a
+href="https://ice-wm.org/"> IceWM</a> personalizado</small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = guix" -->
@@ -236,7 +236,19 @@ href="https://www.gnome.org/">GNOME&nbsp;3</a> desktop, navegador web
 Epiphany, reprodutor de vídeo Totem e emulador de terminal do GNOME</small></p>
 <!--#endif
 -->
-<!--#if expr="$DISTRO = pureos8" -->
+<!--#if expr="$DISTRO = hyperbola" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/hyperbola-i3.png"><img
+   src="/distros/screenshots/hyperbola-i3.png"
+   alt="&nbsp;[Captura de tela de Hyberbola com o gerenciador de janela i3]&nbsp;" /></a>
+</div>
+<p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> com <a
+href="https://i3wm.org/">gerenciador de janela i3</a>, cool-retro-term
+(emulador de terminal), Gimp (editor de imagens) e Iceweasel-UXP (navegador
+web)</small></p>
+<!--#endif
+-->
+<!--#if expr="$DISTRO = pureos" -->
 <div class="screenshot">
  <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
    src="/distros/screenshots/gnome3-medium.jpg"
@@ -245,27 +257,48 @@ Epiphany, reprodutor de vídeo Totem e emulador de terminal do GNOME</small></p>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a> com <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a> desktop, PureBrowser
 (navegador web) e Gimp (editor de imagem)</small></p>
-
+<!--#endif
+-->
+<!--#if expr="$DISTRO = trisquel" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/trisquel8-mate.jpg"><img
+   src="/distros/screenshots/trisquel8-mate-medium.jpg"
+   alt="&nbsp;[Captura de tela de Trisquel&nbsp;8 com o MATE desktop]&nbsp;" /></a>
+</div>
+<p><small><a href="https://trisquel.info">Trisquel&nbsp;8</a> com <a
+href="https://mate-desktop.org/">MATE</a> desktop, Abrowser (navegador web)
+e Inkscape (editor de gráficos vetoriais)</small></p>
 <!--#endif -->
+</div>
+
 <table class="thumbs">
  <tr class="image">
-  <td><a href="/home.html?distro=trisquel8#gnu-linux"><img
-   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
-   alt="&nbsp;[Captura de tela de Trisquel&nbsp;8 com o MATE desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=dragora#gnu-linux"><img
+   src="/distros/screenshots/dragora-ice-thumb.jpg"
+   alt="&nbsp;[Captura de tela de Dragora&nbsp;3.0-beta1 com o gerenciador de janela
+IceWM]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[Captura de tela do GuixSD&nbsp;0.15 com GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=pureos8#gnu-linux"><img
+   alt="&nbsp;[Captura de tela do Guix&nbsp;0.15 com GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
+   src="/distros/screenshots/hyperbola-i3-thumb.jpg"
+   alt="&nbsp;[Captura de tela de Hyberbola&nbsp;0.3 com o gerenciador de janela
+i3]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=pureos#gnu-linux"><img
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[Captura de tela do PureOS&nbsp;8 com GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=trisquel#gnu-linux"><img
+   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
+   alt="&nbsp;[Captura de tela de Trisquel&nbsp;8 com o MATE desktop]&nbsp;" /></a></td>
  </tr>
  <tr class="caption">
-  <td><small>Trisquel&nbsp;8 &amp; MATE</small></td>
-  <td><small>Guix &amp; GNOME&nbsp;3</small></td>
-  <td><small>PureOS&nbsp;8 &amp; GNOME&nbsp;3</small></td>
+  <td><small>Dragora / IceWM</small></td>
+  <td><small>Guix / GNOME3</small></td>
+  <td><small>Hyperbola / i3</small></td>
+  <td><small>PureOS / GNOME3</small></td>
+  <td><small>Trisquel / MATE</small></td>
  </tr>
 </table>
-</div>
 
 <p class="button btn-right">
   ... ou <a
@@ -349,17 +382,20 @@ desenvolvendo o Hurd porque ele é um projeto técnico interessante.</p>
 <!-- /first-column -->
 <div class="second-column">
 
+<div class="emph-box beige">
+<p><strong>O Projeto GNU incentiva a comunidade a se comunicar em formas que
+sejam amistosas, receptivas e gentis. Veja as <a
+href="/philosophy/kind-communication.html"> Diretrizes de Comunicação Gentil
+do GNU</a></strong>.</p>
+</div>
+
 <div id="Flashes" class="emph-box white">
-<h3><a href="https://planet.gnu.org/">Planeta GNU</a> <a
-href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>Planet GNU <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS Feed" /></a></h3>
 <div class="ltr">
 
 <!--#include virtual="/planetfeeds.pt-br.html" -->
 </div>
-<p>Para mais notícias, acesse <a href="http://planet.gnu.org/">Planet GNU</a> e
-a lista de <a href="/software/recent-releases.html">lançamentos recentes
-GNU</a>.</p>
 </div>
 
 <div id="Action" class="emph-box beige">
@@ -530,7 +566,7 @@ href="mailto:d4n1@d4n1.org">&lt;d4n1@d4n1.org&gt;</a>, 2017.</div>
 <p class="unprintable"><!-- timestamp start -->
 Última atualização:
 
-$Date: 2019/08/29 11:30:22 $
+$Date: 2019/11/06 14:59:12 $
 
 <!-- timestamp end -->
 </p>

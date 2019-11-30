@@ -13,7 +13,9 @@ RedirectPermanent /server/standards/README.translations.id.html /server/standard
 RedirectPermanent /server/standards/README.translations.uk.html /server/standards/README.translations.en.html
 
 # Redirecting /software/gnuradio to gnuradio.org per RT # 775877
-RedirectPermanent /software/gnuradio/ http://gnuradio.org/
+# and gnuradio/manual to gnuradio.org/docs (RT #1441735).
+RedirectPermanent /software/gnuradio/ https://gnuradio.org/
+RedirectMatch permanent "^/software/gnuradio/manual(/.*)?" "https://gnuradio.org/docs/"
 
 # Redirecting html-info to gnu-html-info.
 RedirectPermanent /software/html-info /software/gnu-html-info

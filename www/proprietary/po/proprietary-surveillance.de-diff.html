@@ -12,6 +12,7 @@ span.inserted { background-color: #2f2; color: #000; }
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
 &lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit &lt;ul class="blurbs"&gt;!
@@ -20,37 +21,55 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary Surveillance - GNU Project - Free Software Foundation&lt;/title&gt;
-&lt;style type="text/css" media="print,screen"&gt;&lt;!--
-.announcement { 
-   background: none;
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
+&lt;style type="text/css" <span class="removed"><del><strong>media="print,screen"&gt;&lt;!--
+.announcement</strong></del></span> <span class="inserted"><ins><em>media="screen,print"&gt;&lt;!--
+.pict</em></ins></span> { 
+   <span class="removed"><del><strong>background: none;</strong></del></span>
+    <span class="inserted"><ins><em>width: 18em;
+    margin: 2em auto;</em></ins></span>
 }
-#surveillance div.toc {
-   width: 24.5em; max-width: 94%;
-   <span class="removed"><del><strong>margin-bottom: 1em;</strong></del></span>
-   <span class="inserted"><ins><em>margin: 1em 0;</em></ins></span>
+<span class="removed"><del><strong>#surveillance div.toc</strong></del></span>
+<span class="inserted"><ins><em>.pict p</em></ins></span> {
+   <span class="removed"><del><strong>width: 24.5em; max-width: 94%;
+   margin-bottom: 1em;</strong></del></span>
+    <span class="inserted"><ins><em>font-size: .9em;</em></ins></span>
 }
-@media (min-width: 48em) {
-   #surveillance div.toc {
-      float: left;
+@media (min-width: <span class="removed"><del><strong>48em) {
+   #surveillance div.toc</strong></del></span> <span class="inserted"><ins><em>46em)</em></ins></span> {
+      <span class="removed"><del><strong>float: left;
       width: auto; max-width: 48%;
-      margin: <span class="removed"><del><strong>.2em</strong></del></span> <span class="inserted"><ins><em>1.2em</em></ins></span> 0 1em;
+      margin: .2em 0 1em;
    }
-   #surveillance .medium {
-      width: 43%;
-      margin: 7em 0 1em 1.5em;
-   }
+   #surveillance .medium</strong></del></span>
+    <span class="inserted"><ins><em>.pict</em></ins></span> {
+        width: <span class="removed"><del><strong>43%;</strong></del></span> <span class="inserted"><ins><em>18em;
+        float: right;</em></ins></span>
+        margin: <span class="removed"><del><strong>7em</strong></del></span> <span class="inserted"><ins><em>.3em</em></ins></span> 0 1em <span class="removed"><del><strong>1.5em;</strong></del></span> <span class="inserted"><ins><em>2em;</em></ins></span>
+    }
 }
 --&gt;&lt;/style&gt;
 &lt;!-- GNUN: localize URL /graphics/dog.small.jpg --&gt;
 &lt;!--#include virtual="/proprietary/po/proprietary-surveillance.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 
-&lt;h2&gt;Proprietary Surveillance&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
+&lt;div class="article"&gt;
+&lt;p class="edu-breadcrumb"&gt;
+&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
+Surveillance&lt;/p&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;!--#endif --&gt;
+&lt;!--#endif --&gt;
+&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Surveillance&lt;/h2&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;
-   Other examples of proprietary malware&lt;/a&gt;&lt;/p&gt;
-
-&lt;div class="comment"&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div id="about-dir"&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
@@ -58,110 +77,118 @@ href="/philosophy/free-software-even-more-important.html"&gt;that is the
 basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and manufacturers</em></ins></span> often exercise
 that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;div  class="announcement"&gt;
-&lt;p&gt;This document attempts</strong></del></span>
+<span class="removed"><del><strong>&lt;div  class="announcement"&gt;</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;p&gt;One common form of mistreatment is</em></ins></span> to
-<span class="removed"><del><strong>track</strong></del></span> <span class="inserted"><ins><em>snoop on the user.  This page
-records</em></ins></span> &lt;strong&gt;clearly established cases of proprietary software that
-spies on or tracks <span class="removed"><del><strong>users&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;This <span class="removed"><del><strong>document attempts to
+track &lt;strong&gt;clearly established cases of proprietary software that
+spies on or tracks users&lt;/strong&gt;.&lt;/p&gt;
 
 &lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;
-   Other examples</strong></del></span> <span class="inserted"><ins><em>users&lt;/strong&gt;.  Manufacturers even refuse
-to &lt;a href="https://techcrunch.com/2018/10/19/smart-home-devices-hoard-data-government-demands/"&gt;say
-whether they snoop on users for the state&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;All appliances and applications that are tethered to a specific
-server are snoopers by nature.  We do not list them in this page
-because they have their own
-page: &lt;a href="/proprietary/proprietary-tethers.html"&gt;Proprietary
-Tethers&lt;/a&gt;.&lt;/p&gt;
-
-&lt;div class="important" style="margin-bottom: 2em"&gt;
-&lt;p&gt;If you know</em></ins></span> of <span class="removed"><del><strong>proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>an example that ought to be in this page but isn't
-here, please write
-to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;
-to inform us. Please include the URL of a trustworthy reference or two
-to serve as specific substantiation.&lt;/p&gt;
-&lt;/div&gt;</em></ins></span>
+   Other examples</strong></del></span> <span class="inserted"><ins><em>typically takes the form</em></ins></span> of <span class="removed"><del><strong>proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>malicious functionalities.&lt;/p&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 &lt;/div&gt;
 
-&lt;div id="surveillance"&gt;
+&lt;div <span class="removed"><del><strong>id="surveillance"&gt;
 
-&lt;div class="pict medium"&gt;
+&lt;div class="pict medium"&gt;</strong></del></span> <span class="inserted"><ins><em>id="surveillance" class="pict"&gt;</em></ins></span>
 &lt;a href="/graphics/dog.html"&gt;
 &lt;img src="/graphics/dog.small.jpg" alt="Cartoon of a dog, wondering at the three ads that popped up on his computer screen..." /&gt;&lt;/a&gt;
 &lt;p&gt;&ldquo;How did they find out I'm a dog?&rdquo;&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;div class="toc"&gt;
-&lt;h3 id="TableOfContents"&gt;Table of Contents&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="#Introduction"&gt;Introduction&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="#OSSpyware"&gt;Spyware in <span class="removed"><del><strong>Operating Systems&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>Laptops and Desktops&lt;/a&gt;</em></ins></span>
+&lt;div <span class="removed"><del><strong>class="toc"&gt;</strong></del></span> <span class="inserted"><ins><em>id="about-page"&gt;
+&lt;p&gt;A common malicious functionality is to snoop on the user.  This page
+records &lt;strong&gt;clearly established cases of proprietary software that
+spies on or tracks users&lt;/strong&gt;.  Manufacturers even refuse
+to &lt;a href="https://techcrunch.com/2018/10/19/smart-home-devices-hoard-data-government-demands/"&gt;say
+whether they snoop on users for the state&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;All appliances and applications that are tethered to a specific
+server are snoopers by nature.  We do not list them here because they
+have their own page: &lt;a
+href="/proprietary/proprietary-tethers.html#about-page"&gt;Proprietary
+Tethers&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="important" style="clear: both"&gt;
+&lt;p&gt;If you know of an example that ought to be in this page but isn't
+here, please write
+to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;
+to inform us. Please include the URL of a trustworthy reference or two
+to serve as specific substantiation.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div id="TOC"&gt;</em></ins></span>
+    &lt;h3 id="TableOfContents"&gt;Table of Contents&lt;/h3&gt;
+  <span class="removed"><del><strong>&lt;ul&gt;
+    &lt;li&gt;&lt;a href="#Introduction"&gt;Introduction&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a</strong></del></span>
+    <span class="inserted"><ins><em>&lt;h4&gt;&lt;a href="#Introduction"&gt;Introduction&lt;/a&gt;&lt;/h4&gt;
+    &lt;h4&gt;&lt;a</em></ins></span> href="#OSSpyware"&gt;Spyware in <span class="removed"><del><strong>Operating Systems&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>Laptops and Desktops&lt;/a&gt;&lt;/h4&gt;</em></ins></span>
     &lt;ul&gt;
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInWindows"&gt;Spyware in Windows&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInWindows"&gt;Windows&lt;/a&gt;&lt;/li&gt;</em></ins></span>
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInMacOS"&gt;Spyware in MacOS&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInMacOS"&gt;MacOS&lt;/a&gt;&lt;/li&gt;</em></ins></span>
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInAndroid"&gt;Spyware in Android&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInBIOS"&gt;BIOS&lt;/a&gt;&lt;/li&gt;</em></ins></span>
     &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a href="#SpywareOnMobiles"&gt;Spyware on Mobiles&lt;/a&gt;
+    <span class="removed"><del><strong>&lt;/li&gt;
+    &lt;li&gt;&lt;a</strong></del></span>
+    <span class="inserted"><ins><em>&lt;h4&gt;&lt;a</em></ins></span> href="#SpywareOnMobiles"&gt;Spyware on <span class="removed"><del><strong>Mobiles&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>Mobiles&lt;/a&gt;&lt;/h4&gt;</em></ins></span>
     &lt;ul&gt;
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareIniThings"&gt;Spyware in iThings&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInTelephones"&gt;All &ldquo;Smart&rdquo; Phones&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInTelephones"&gt;Spyware in Telephones&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareIniThings"&gt;iThings&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInMobileApps"&gt;Spyware in Mobile Applications&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInAndroid"&gt;Android Telephones&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInToys"&gt;Spyware in Toys&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInElectronicReaders"&gt;E-Readers&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInTelephones"&gt;Spyware in</strong></del></span> <span class="inserted"><ins><em>href="#SpywareIniThings"&gt;iThings&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#SpywareInAndroid"&gt;Android</em></ins></span> Telephones&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInMobileApps"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInElectronicReaders"&gt;E-Readers&lt;/a&gt;&lt;/li&gt;
      &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareOnSmartWatches"&gt;Spyware on Smart Watches&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="#SpywareAtLowLevel"&gt;Spyware at Low Level&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInApplications"&gt;Spyware in Applications&lt;/a&gt;</em></ins></span>
-    &lt;ul&gt;
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInBIOS"&gt;Spyware in BIOS&lt;/a&gt;&lt;/li&gt;
+    &lt;h4&gt;&lt;a href="#SpywareInApplications"&gt;Spyware</em></ins></span> in <span class="removed"><del><strong>Mobile Applications&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>Applications&lt;/a&gt;&lt;/h4&gt;
+    &lt;ul&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInToys"&gt;Spyware in Toys&lt;/a&gt;&lt;/li&gt;
       &lt;/ul&gt;
     &lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInDesktopApps"&gt;Desktop Apps&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareAtWork"&gt;Spyware at Work&lt;/a&gt;
-      &lt;ul&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInMobileApps"&gt;Mobile Apps&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInSkype"&gt;Spyware in Skype&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInSkype"&gt;Skype&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href="#SpywareInGames"&gt;Games&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareOnSmartWatches"&gt;Spyware on Smart Watches&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInMobileApps"&gt;Mobile Apps&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareAtLowLevel"&gt;Spyware at Low Level&lt;/a&gt;
+      &lt;ul&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInSkype"&gt;Skype&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInBIOS"&gt;Spyware in BIOS&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInGames"&gt;Games&lt;/a&gt;&lt;/li&gt;</em></ins></span>
     &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareOnTheRoad"&gt;Spyware on the Road&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInEquipment"&gt;Spyware in Connected Equipment&lt;/a&gt;</em></ins></span>
+    <span class="removed"><del><strong>&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#SpywareAtWork"&gt;Spyware at Work&lt;/a&gt;</strong></del></span>
+    <span class="inserted"><ins><em>&lt;h4&gt;&lt;a href="#SpywareInEquipment"&gt;Spyware in Connected Equipment&lt;/a&gt;&lt;/h4&gt;</em></ins></span>
     &lt;ul&gt;
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInCameras"&gt;Spyware in Cameras&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInTVSets"&gt;TV Sets&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInElectronicReaders"&gt;Spyware in e-Readers&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInCameras"&gt;Cameras&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInSkype"&gt;Spyware in Skype&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInTVSets"&gt;TV Sets&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareOnTheRoad"&gt;Spyware on the Road&lt;/a&gt;
+      &lt;ul&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInCameras"&gt;Cameras&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInCameras"&gt;Spyware in Cameras&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInToys"&gt;Toys&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInElectronicReaders"&gt;Spyware in e-Readers&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInDrones"&gt;Drones&lt;/a&gt;&lt;/li&gt;</em></ins></span>
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInVehicles"&gt;Spyware in Vehicles&lt;/a&gt;&lt;/li&gt;
       &lt;/ul&gt;
-    &lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInToys"&gt;Toys&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareAtHome"&gt;Spyware at Home&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInDrones"&gt;Drones&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href="#SpywareAtHome"&gt;Other Appliances&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href="#SpywareOnWearables"&gt;Wearables&lt;/a&gt;</em></ins></span>
+    &lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareAtHome"&gt;Other Appliances&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareAtHome"&gt;Spyware at Home&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareOnWearables"&gt;Wearables&lt;/a&gt;</em></ins></span>
         &lt;ul&gt;
           &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInTVSets"&gt;Spyware in TV Sets&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareOnSmartWatches"&gt;&ldquo;Smart&rdquo; Watches&lt;/a&gt;&lt;/li&gt;</em></ins></span>
         &lt;/ul&gt;
       &lt;/li&gt;
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInGames"&gt;Spyware in Games&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInVehicles"&gt;Vehicles&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInRecreation"&gt;Spyware in Recreation&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInVR"&gt;Virtual Reality&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInGames"&gt;Spyware in Games&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#SpywareInRecreation"&gt;Spyware in Recreation&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInVehicles"&gt;Vehicles&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="inserted"><ins><em>href="#SpywareInVR"&gt;Virtual Reality&lt;/a&gt;&lt;/li&gt;
     &lt;/ul&gt;
-  &lt;/li&gt;</em></ins></span>
-  &lt;li&gt;&lt;a href="#SpywareOnTheWeb"&gt;Spyware on the Web&lt;/a&gt;
+    &lt;h4&gt;&lt;a</em></ins></span> href="#SpywareOnTheWeb"&gt;Spyware on the <span class="removed"><del><strong>Web&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>Web&lt;/a&gt;&lt;/h4&gt;</em></ins></span>
     &lt;ul&gt;
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInChrome"&gt;Spyware in Chrome&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInChrome"&gt;Chrome&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInFlash"&gt;Spyware in JavaScript and Flash&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInJavaScript"&gt;JavaScript&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href="#SpywareInFlash"&gt;Flash&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInChrome"&gt;Spyware in Chrome&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#SpywareInFlash"&gt;Spyware in JavaScript and Flash&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;&lt;a href="#SpywareInDrones"&gt;Spyware in Drones&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInChrome"&gt;Chrome&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareEverywhere"&gt;Spyware Everywhere&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInJavaScript"&gt;JavaScript&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+      &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInVR"&gt;Spyware In VR&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInFlash"&gt;Flash&lt;/a&gt;&lt;/li&gt;</em></ins></span>
     &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInDrones"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInNetworks"&gt;Spyware</em></ins></span> in <span class="removed"><del><strong>Drones&lt;/a&gt;&lt;/li&gt; 
-    &lt;li&gt;&lt;a href="#SpywareEverywhere"&gt;Spyware Everywhere&lt;/a&gt;&lt;/li&gt; 
-    &lt;li&gt;&lt;a href="#SpywareInVR"&gt;Spyware In VR&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>Networks&lt;/a&gt;&lt;/li&gt;</em></ins></span>
-&lt;/ul&gt;
+    <span class="inserted"><ins><em>&lt;h4&gt;&lt;a href="#SpywareInNetworks"&gt;Spyware in Networks&lt;/a&gt;&lt;/h4&gt;</em></ins></span>
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div style="clear: left;"&gt;&lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;!-- #Introduction --&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
+&lt;!-- #Introduction --&gt;</strong></del></span>
 
 &lt;div class="big-section"&gt;
   &lt;h3 id="Introduction"&gt;Introduction&lt;/h3&gt;
@@ -235,7 +262,7 @@ Malware section.&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 <span class="removed"><del><strong>&lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;Windows</strong></del></span>
+  &lt;li&gt;&lt;p&gt;Windows 10 telemetry</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
   &lt;li id="M201712110"&gt;
@@ -245,7 +272,7 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   &lt;li id="M201710134"&gt;
-    &lt;p&gt;Windows</em></ins></span> 10 telemetry program sends information to Microsoft about
+    &lt;p&gt;Windows 10 telemetry</em></ins></span> program sends information to Microsoft about
     the user's computer and their use of the computer.&lt;/p&gt;
 
     &lt;p&gt;Furthermore, for users who installed the
@@ -312,8 +339,7 @@ Malware section.&lt;/p&gt;</em></ins></span>
     href="http://www.ghacks.net/2016/01/05/microsoft-may-be-collecting-more-data-than-initially-thought/"&gt;
     Windows 10 sends data to Microsoft about what applications are 
       <span class="removed"><del><strong>running&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;p&gt;A downgrade to Windows 10 deleted surveillance-detection
-      applications.  Then another</strong></del></span>
+  &lt;li&gt;&lt;p&gt;A</strong></del></span>
     <span class="inserted"><ins><em>running&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -324,8 +350,8 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   &lt;li id="M201511264"&gt;
-    &lt;p&gt;A downgrade to Windows 10 deleted surveillance-detection
-    applications.  Then another</em></ins></span> downgrade inserted a general spying
+    &lt;p&gt;A</em></ins></span> downgrade to Windows 10 deleted surveillance-detection
+    applications.  Then another downgrade inserted a general spying
     program.  Users noticed this and complained, so Microsoft renamed it &lt;a <span class="removed"><del><strong>href="https://web.archive.org/web/20160407082751/http://www.theregister.co.uk/2015/11/26/microsoft_renamed_data_slurper_reinserted_windows_10/"&gt;</strong></del></span>
     <span class="inserted"><ins><em>href="https://www.theregister.co.uk/2015/11/26/microsoft_renamed_data_slurper_reinserted_windows_10/"&gt;</em></ins></span>
     to give users the impression it was gone&lt;/a&gt;.&lt;/p&gt;
@@ -495,10 +521,7 @@ Malware section.&lt;/p&gt;</em></ins></span>
     that Apple has not talked about&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;&lt;a href="http://finance.yahoo.com/blogs/the-exchange/privacy-advocates-worry-over-new-apple-iphone-tracking-feature-161836223.html"&gt;
-      Spotlight search&lt;/a&gt; sends users' search terms to Apple.&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;</strong></del></span>
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;&lt;a</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201410200"&gt;
     &lt;p&gt;Various operations in &lt;a
@@ -507,11 +530,11 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   &lt;li id="M201401100.1"&gt;
-    &lt;p&gt;&lt;a
+    &lt;p&gt;&lt;a</em></ins></span>
     href="http://finance.yahoo.com/blogs/the-exchange/privacy-advocates-worry-over-new-apple-iphone-tracking-feature-161836223.html"&gt;
     Spotlight search&lt;/a&gt; sends users' search terms to Apple.&lt;/p&gt;
   &lt;/li&gt;
-&lt;/ul&gt;</em></ins></span>
+&lt;/ul&gt;
 
 
 &lt;p&gt;There's a lot more &lt;a href="#SpywareIniThings"&gt;iThing spyware&lt;/a&gt;, and
@@ -583,32 +606,17 @@ Malware section.&lt;/p&gt;</em></ins></span>
 
   &lt;p&gt;Google could demand the source code for these apps, and study</strong></del></span> <span class="inserted"><ins><em>can't &ldquo;fool&rdquo;</em></ins></span>
     the
-    <span class="removed"><del><strong>source code somehow</strong></del></span> <span class="inserted"><ins><em>monitoring&lt;/a&gt;.&lt;/p&gt;
+    <span class="removed"><del><strong>source code somehow to determine</strong></del></span> <span class="inserted"><ins><em>monitoring&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201510050"&gt;
-    &lt;p&gt;According</em></ins></span> to <span class="removed"><del><strong>determine whether they mistreat users in
-    various ways. If it did a good job of this, it could more or less
-    prevent such snooping, except when the app developers are clever
-    enough</strong></del></span> <span class="inserted"><ins><em>Edward Snowden, &lt;a
+    &lt;p&gt;According to Edward Snowden, &lt;a
     href="http://www.bbc.com/news/uk-34444233"&gt;agencies can take over
     smartphones&lt;/a&gt; by sending hidden text messages which enable
-    them</em></ins></span> to <span class="removed"><del><strong>outsmart</strong></del></span> <span class="inserted"><ins><em>turn</em></ins></span> the <span class="removed"><del><strong>checking.&lt;/p&gt;
-
-  &lt;p&gt;But since Google itself develops malicious apps, we cannot trust
-    Google to protect us. We must demand release of source code</strong></del></span> <span class="inserted"><ins><em>phones on and off, listen</em></ins></span> to the
-    <span class="removed"><del><strong>public, so we can depend on each other.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-  &lt;p&gt;A
-    &lt;a href="https://research.csiro.au/ng/wp-content/uploads/sites/106/2016/08/paper-1.pdf"&gt;
-      research paper&lt;/a&gt; that investigated</strong></del></span> <span class="inserted"><ins><em>microphone,
-    retrieve geo-location data from</em></ins></span> the <span class="removed"><del><strong>privacy</strong></del></span> <span class="inserted"><ins><em>GPS, take photographs, read
-    text messages, read call, location</em></ins></span> and <span class="removed"><del><strong>security
-    of 283 Android VPN apps concluded that &ldquo;in spite of the
-    promises for privacy, security,</strong></del></span> <span class="inserted"><ins><em>web browsing history,</em></ins></span> and <span class="removed"><del><strong>anonymity given by</strong></del></span>
-    <span class="inserted"><ins><em>read</em></ins></span> the
-    <span class="removed"><del><strong>majority of VPN apps&mdash;millions of users may be unawarely subject</strong></del></span> <span class="inserted"><ins><em>contact list. This malware is designed</em></ins></span> to <span class="removed"><del><strong>poor security guarantees</strong></del></span> <span class="inserted"><ins><em>disguise itself
+    them to turn the phones on and off, listen to the microphone,
+    retrieve geo-location data from the GPS, take photographs, read
+    text messages, read call, location and web browsing history, and
+    read the contact list. This malware is designed to disguise itself
     from investigation.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -616,37 +624,20 @@ Malware section.&lt;/p&gt;</em></ins></span>
     &lt;p&gt;&lt;a
     href="https://web.archive.org/web/20180816030205/http://www.spiegel.de/international/world/privacy-scandal-nsa-can-spy-on-smart-phone-data-a-920971.html"&gt;
     The NSA can tap data in smart phones, including iPhones,
-    Android,</em></ins></span> and <span class="removed"><del><strong>abusive practices inflicted by
-    VPN apps.&rdquo;&lt;/p&gt;
-
-  &lt;p&gt;Following</strong></del></span> <span class="inserted"><ins><em>BlackBerry&lt;/a&gt;.  While there</em></ins></span> is <span class="removed"><del><strong>a non-exhaustive list of proprietary VPN apps from
-    the research paper</strong></del></span> <span class="inserted"><ins><em>not much
-    detail here, it seems</em></ins></span> that <span class="removed"><del><strong>tracks and infringes</strong></del></span> <span class="inserted"><ins><em>this does not operate via</em></ins></span>
-    the <span class="removed"><del><strong>privacy</strong></del></span> <span class="inserted"><ins><em>universal back door that we know nearly all portable
+    Android, and BlackBerry&lt;/a&gt;.  While there is not much
+    detail here, it seems that this does not operate via
+    the universal back door that we know nearly all portable
     phones have. It may involve exploiting various bugs.  There are &lt;a
     href="http://www.osnews.com/story/27416/The_second_operating_system_hiding_in_every_mobile_phone"&gt;
-    lots</em></ins></span> of
-    <span class="removed"><del><strong>users:&lt;/p&gt;
-
-  &lt;dl&gt;
-    &lt;dt&gt;SurfEasy&lt;/dt&gt;
-    &lt;dd&gt;Includes tracking libraries such as NativeX and Appflood,
-      meant to track users and show them targeted ads.&lt;/dd&gt;
-
-    &lt;dt&gt;sFly Network Booster&lt;/dt&gt;
-    &lt;dd&gt;Requests</strong></del></span> <span class="inserted"><ins><em>bugs in</em></ins></span> the <span class="removed"><del><strong>&lt;code&gt;READ_SMS&lt;/code&gt;</strong></del></span> <span class="inserted"><ins><em>phones' radio software&lt;/a&gt;.&lt;/p&gt;
+    lots of bugs in the phones' radio software&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201307000"&gt;
     &lt;p&gt;Portable phones with GPS &lt;a
     href="http://www.aclu.org/government-location-tracking-cell-phones-gps-devices-and-license-plate-readers"&gt;
-    will send their GPS location on remote command,</em></ins></span> and <span class="removed"><del><strong>&lt;code&gt;SEND_SMS&lt;/code&gt;
-      permissions upon installation, meaning</strong></del></span> <span class="inserted"><ins><em>users cannot stop
-    them&lt;/a&gt;. (The US says</em></ins></span> it <span class="removed"><del><strong>has full access</strong></del></span> <span class="inserted"><ins><em>will eventually require all new portable phones</em></ins></span>
-    to
-      <span class="removed"><del><strong>users' text messages.&lt;/dd&gt;
-
-    &lt;dt&gt;DroidVPN</strong></del></span> <span class="inserted"><ins><em>have GPS.)&lt;/p&gt;
+    will send their GPS location on remote command, and users cannot stop
+    them&lt;/a&gt;. (The US says it will eventually require all new portable phones
+    to have GPS.)&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
@@ -657,6 +648,18 @@ Malware section.&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
+  &lt;li id="M201910131"&gt;
+    &lt;p&gt;Safari occasionally &lt;a
+    href="https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/"&gt;
+    sends browsing data from Apple devices in China to the Tencent Safe
+    Browsing service&lt;/a&gt;, to check URLs that possibly correspond to
+    &ldquo;fraudulent&rdquo; websites. Since Tencent collaborates
+    with the Chinese government, its Safe Browsing black list most certainly
+    contains the websites of political opponents. By linking the requests
+    originating from single IP addresses, the government can identify
+    dissenters in China and Hong Kong, thus endangering their lives.&lt;/p&gt;
+  &lt;/li&gt;
+
   &lt;li id="M201905280"&gt;
     &lt;p&gt;In spite of Apple's supposed commitment to
     privacy, iPhone apps contain trackers that are busy at night &lt;a
@@ -695,7 +698,7 @@ Malware section.&lt;/p&gt;</em></ins></span>
     href="https://www.theguardian.com/technology/2017/feb/15/apple-removing-iphone-home-button-fingerprint-scanning-screen"&gt;a
     fingerprint-scanning touch screen&lt;/a&gt;&mdash;which would mean no way
     to use it without having your fingerprints taken. Users would have
-    no way to tell whether the phone is snooping on them.&lt;/p&gt;
+    no way to tell</em></ins></span> whether <span class="inserted"><ins><em>the phone is snooping on them.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201611170"&gt;
@@ -967,6 +970,34 @@ Malware section.&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
+  &lt;li id="M201910130"&gt;
+    &lt;p&gt;The Chinese Communist Party's &ldquo;Study
+    the Great Nation&rdquo; app requires users to grant it &lt;a
+    href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962"&gt;
+    access to the phone's microphone, photos, text messages, contacts, and
+    internet history&lt;/a&gt;, and the Android version was found to contain a
+    back-door allowing developers to run any code they wish in the users'
+    phone, as &ldquo;superusers.&rdquo; Downloading and using this
+    app is mandatory at some workplaces.&lt;/p&gt;
+
+    &lt;p&gt;Note: The &lt;a
+    href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html"&gt;
+    Washington Post version of the article&lt;/a&gt; (partly obfuscated, but
+    readable after copy-pasting in a text editor) includes a clarification
+    saying that the tests were only performed on the Android version
+    of the app, and that, according to Apple, &ldquo;this kind of
+    &lsquo;superuser&rsquo; surveillance could not be conducted on
+    Apple's operating system.&rdquo;&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201909091"&gt;
+    &lt;p&gt;The Facebook app &lt;a
+    href="https://eu.usatoday.com/story/tech/talkingtech/2019/09/09/facebook-app-social-network-tracking-your-every-move/2270305001/"&gt;
+    tracks users even when it is turned off&lt;/a&gt;, after tricking them
+    into giving the app broad permissions in order to use one of its
+    functionalities.&lt;/p&gt;
+  &lt;/li&gt;
+
   &lt;li id="M201909090"&gt;
     &lt;p&gt;Some nonfree period-tracking apps including MIA Fem and Maya &lt;a
     href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem"&gt;
@@ -1144,19 +1175,20 @@ Malware section.&lt;/p&gt;</em></ins></span>
     href="https://www.top10vpn.com/free-vpn-app-investigation/"&gt;half of
     the top 10 gratis VPN apps have lousy privacy policies&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;It is unfortunate that these articles talk about &ldquo;free
-    apps.&rdquo; These apps are gratis, but they are &lt;em&gt;not&lt;/em&gt; &lt;a
-    href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;&lt;small&gt;(It is unfortunate that these articles talk about &ldquo;free
+    apps.&rdquo; These apps are gratis, but</em></ins></span> they <span class="removed"><del><strong>mistreat</strong></del></span> <span class="inserted"><ins><em>are &lt;em&gt;not&lt;/em&gt; &lt;a
+    href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201901050"&gt;
     &lt;p&gt;The Weather Channel app &lt;a
     href="https://www.theguardian.com/technology/2019/jan/04/weather-channel-app-lawsuit-location-data-selling"&gt;
     stored users' locations to the company's server&lt;/a&gt;. The company is
-    being sued, demanding that it notify the users of what it will do
+    being sued, demanding that it notify the</em></ins></span> users <span class="removed"><del><strong>in
+    various ways. If</strong></del></span> <span class="inserted"><ins><em>of what</em></ins></span> it <span class="removed"><del><strong>did</strong></del></span> <span class="inserted"><ins><em>will do
     with the data.&lt;/p&gt;
 
-    &lt;p&gt;We think that lawsuit is about a side issue. What the company does
+    &lt;p&gt;We think that lawsuit is about</em></ins></span> a <span class="removed"><del><strong>good job</strong></del></span> <span class="inserted"><ins><em>side issue. What the company does
     with the data is a secondary issue. The principal wrong here is that
     the company gets that data at all.&lt;/p&gt;
 
@@ -1167,12 +1199,13 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   &lt;li id="M201812290"&gt;
-    &lt;p&gt;Around 40% of gratis Android apps &lt;a
+    &lt;p&gt;Around 40%</em></ins></span> of <span class="removed"><del><strong>this,</strong></del></span> <span class="inserted"><ins><em>gratis Android apps &lt;a
     href="https://privacyinternational.org/report/2647/how-apps-android-share-data-facebook-report"&gt;
     report on the user's actions to Facebook&lt;/a&gt;.&lt;/p&gt;
 
     &lt;p&gt;Often they send the machine's &ldquo;advertising ID,&rdquo; so that
-    Facebook can correlate the data it obtains from the same machine via
+    Facebook can correlate the data</em></ins></span> it <span class="removed"><del><strong>could more or less
+    prevent such snooping, except</strong></del></span> <span class="inserted"><ins><em>obtains from the same machine via
     various apps. Some of them send Facebook detailed information about
     the user's activities in the app; others only say that the user is
     using that app, but that alone is often quite informative.&lt;/p&gt;
@@ -1190,15 +1223,16 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;li id="M201808030"&gt;
     &lt;p&gt;Some Google apps on Android &lt;a
     href="https://www.theguardian.com/technology/2018/aug/13/google-location-tracking-android-iphone-mobile"&gt;
-    record the user's location even when users disable &ldquo;location
+    record the user's location even</em></ins></span> when <span class="inserted"><ins><em>users disable &ldquo;location
     tracking&rdquo;&lt;/a&gt;.&lt;/p&gt;
 
     &lt;p&gt;There are other ways to turn off the other kinds of location
-    tracking, but most users will be tricked by the misleading control.&lt;/p&gt;
+    tracking, but most users will be tricked by</em></ins></span> the <span class="inserted"><ins><em>misleading control.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201806110"&gt;
-    &lt;p&gt;The Spanish football streaming app &lt;a
+    &lt;p&gt;The Spanish football streaming</em></ins></span> app <span class="removed"><del><strong>developers are clever
+    enough</strong></del></span> <span class="inserted"><ins><em>&lt;a
     href="https://boingboing.net/2018/06/11/spanish-football-app-turns-use.html"&gt;tracks
     the user's movements and listens through the microphone&lt;/a&gt;.&lt;/p&gt;
 
@@ -1214,18 +1248,30 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;li id="M201804160"&gt;
     &lt;p&gt;More than &lt;a
     href="https://www.theguardian.com/technology/2018/apr/16/child-apps-games-android-us-google-play-store-data-sharing-law-privacy"&gt;50%
-    of the 5,855 Android apps studied by researchers were found to snoop
-    and collect information about its users&lt;/a&gt;.  40% of the apps were
-    found to insecurely snitch on its users.  Furthermore, they could
-    detect only some methods of snooping, in these proprietary apps whose
-    source code they cannot look at.  The other apps might be snooping
+    of the 5,855 Android apps studied by researchers were found</em></ins></span> to <span class="removed"><del><strong>outsmart</strong></del></span> <span class="inserted"><ins><em>snoop
+    and collect information about its users&lt;/a&gt;.  40% of</em></ins></span> the <span class="removed"><del><strong>checking.&lt;/p&gt;
+
+  &lt;p&gt;But since Google itself develops malicious apps, we cannot trust
+    Google</strong></del></span> <span class="inserted"><ins><em>apps were
+    found</em></ins></span> to <span class="removed"><del><strong>protect us. We must demand release</strong></del></span> <span class="inserted"><ins><em>insecurely snitch on its users.  Furthermore, they could
+    detect only some methods</em></ins></span> of <span class="inserted"><ins><em>snooping, in these proprietary apps whose</em></ins></span>
+    source code <span class="removed"><del><strong>to the
+    public, so we can depend on each other.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+  &lt;p&gt;A
+    &lt;a href="https://research.csiro.au/ng/wp-content/uploads/sites/106/2016/08/paper-1.pdf"&gt;
+      research paper&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>they cannot look at.  The other apps might be snooping
     in other ways.&lt;/p&gt;
 
-    &lt;p&gt;This is evidence that proprietary apps generally work against
-    their users.  To protect their privacy and freedom, Android users
-    need to get rid of the proprietary software&mdash;both proprietary
-    Android by &lt;a href="https://replicant.us"&gt;switching to Replicant&lt;/a&gt;,
-    and the proprietary apps by getting apps from the free software
+    &lt;p&gt;This is evidence</em></ins></span> that <span class="removed"><del><strong>investigated the</strong></del></span> <span class="inserted"><ins><em>proprietary apps generally work against
+    their users.  To protect their</em></ins></span> privacy and <span class="removed"><del><strong>security
+    of 283</strong></del></span> <span class="inserted"><ins><em>freedom,</em></ins></span> Android <span class="removed"><del><strong>VPN apps concluded that &ldquo;in spite</strong></del></span> <span class="inserted"><ins><em>users
+    need to get rid</em></ins></span> of the
+    <span class="removed"><del><strong>promises for privacy, security,</strong></del></span> <span class="inserted"><ins><em>proprietary software&mdash;both proprietary
+    Android by &lt;a href="https://replicant.us"&gt;switching to Replicant&lt;/a&gt;,</em></ins></span>
+    and <span class="removed"><del><strong>anonymity given</strong></del></span> <span class="inserted"><ins><em>the proprietary apps</em></ins></span> by <span class="inserted"><ins><em>getting apps from</em></ins></span> the
+    <span class="removed"><del><strong>majority of VPN apps&mdash;millions of</strong></del></span> <span class="inserted"><ins><em>free software
     only &lt;a href="https://f-droid.org/"&gt;F-Droid store&lt;/a&gt; that &lt;a
     href="https://f-droid.org/wiki/page/Antifeatures"&gt; prominently warns
     the user if an app contains anti-features&lt;/a&gt;.&lt;/p&gt;
@@ -1234,27 +1280,30 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;li id="M201804020"&gt;
     &lt;p&gt;Grindr collects information about &lt;a
     href="https://www.commondreams.org/news/2018/04/02/egregious-breach-privacy-popular-app-grindr-supplies-third-parties-users-hiv-status"&gt;
-    which users are HIV-positive, then provides the information to
+    which</em></ins></span> users <span class="removed"><del><strong>may</strong></del></span> <span class="inserted"><ins><em>are HIV-positive, then provides the information to
     companies&lt;/a&gt;.&lt;/p&gt;
 
     &lt;p&gt;Grindr should not have so much information about its users.
-    It could be designed so that users communicate such info to each
+    It could</em></ins></span> be <span class="removed"><del><strong>unawarely subject</strong></del></span> <span class="inserted"><ins><em>designed so that users communicate such info</em></ins></span> to <span class="removed"><del><strong>poor security guarantees</strong></del></span> <span class="inserted"><ins><em>each
     other but not to the server's database.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201803050"&gt;
-    &lt;p&gt;The moviepass app and dis-service
+    &lt;p&gt;The moviepass app</em></ins></span> and <span class="removed"><del><strong>abusive practices inflicted by
+    VPN apps.&rdquo;&lt;/p&gt;
+
+  &lt;p&gt;Following is</strong></del></span> <span class="inserted"><ins><em>dis-service
     spy on users even more than users expected. It &lt;a
     href="https://techcrunch.com/2018/03/05/moviepass-ceo-proudly-says-the-app-tracks-your-location-before-and-after-movies/"&gt;records
-    where they travel before and after going to a movie&lt;/a&gt;.&lt;/p&gt;
+    where they travel before and after going to</em></ins></span> a <span class="removed"><del><strong>non-exhaustive list of proprietary VPN</strong></del></span> <span class="inserted"><ins><em>movie&lt;/a&gt;.&lt;/p&gt;
 
     &lt;p&gt;Don't be tracked&mdash;pay cash!&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201711240"&gt;
-    &lt;p&gt;Tracking software in popular Android apps
-    is pervasive</em></ins></span> and <span class="removed"><del><strong>TigerVPN&lt;/dt&gt;
-    &lt;dd&gt;Requests</strong></del></span> <span class="inserted"><ins><em>sometimes very clever. Some trackers can &lt;a
+    &lt;p&gt;Tracking software in popular Android</em></ins></span> apps <span class="removed"><del><strong>from
+    the research paper that tracks</strong></del></span>
+    <span class="inserted"><ins><em>is pervasive and sometimes very clever. Some trackers can &lt;a
     href="https://theintercept.com/2017/11/24/staggering-variety-of-clandestine-trackers-found-in-popular-android-apps/"&gt;
     follow a user's movements around a physical store by noticing WiFi
     networks&lt;/a&gt;.&lt;/p&gt;
@@ -1263,24 +1312,40 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;li id="M201708270"&gt;
     &lt;p&gt;The Sarahah app &lt;a
     href="https://theintercept.com/2017/08/27/hit-app-sarahah-quietly-uploads-your-address-book/"&gt;
-    uploads all phone numbers and email addresses&lt;/a&gt; in user's address
-    book to developer's server.  Note that this article misuses</em></ins></span> the <span class="removed"><del><strong>&lt;code&gt;READ_LOGS&lt;/code&gt; permission</strong></del></span> <span class="inserted"><ins><em>words
+    uploads all phone numbers</em></ins></span> and <span class="removed"><del><strong>infringes</strong></del></span> <span class="inserted"><ins><em>email addresses&lt;/a&gt; in user's address
+    book to developer's server.&lt;/p&gt;
+
+    &lt;p&gt;&lt;small&gt;(Note that this article misuses</em></ins></span> the <span class="removed"><del><strong>privacy of
+    users:&lt;/p&gt;
+
+  &lt;dl&gt;
+    &lt;dt&gt;SurfEasy&lt;/dt&gt;
+    &lt;dd&gt;Includes tracking libraries such as NativeX and Appflood,
+      meant</strong></del></span> <span class="inserted"><ins><em>words
     &ldquo;&lt;a href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;&rdquo;
-    referring</em></ins></span> to <span class="removed"><del><strong>read logs
-      for other</strong></del></span> <span class="inserted"><ins><em>zero price.&lt;/p&gt;
+    referring</em></ins></span> to <span class="removed"><del><strong>track users</strong></del></span> <span class="inserted"><ins><em>zero price.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201707270"&gt;
-    &lt;p&gt;20 dishonest Android</em></ins></span> apps <span class="inserted"><ins><em>recorded &lt;a
+    &lt;p&gt;20 dishonest Android apps recorded &lt;a
     href="https://arstechnica.com/information-technology/2017/07/stealthy-google-play-apps-recorded-calls-and-stole-e-mails-and-texts"&gt;phone
-    calls</em></ins></span> and <span class="removed"><del><strong>also core system logs. TigerVPN developers
+    calls</em></ins></span> and <span class="removed"><del><strong>show</strong></del></span> <span class="inserted"><ins><em>sent</em></ins></span> them <span class="removed"><del><strong>targeted ads.&lt;/dd&gt;
+
+    &lt;dt&gt;sFly Network Booster&lt;/dt&gt;
+    &lt;dd&gt;Requests the &lt;code&gt;READ_SMS&lt;/code&gt;</strong></del></span> and <span class="removed"><del><strong>&lt;code&gt;SEND_SMS&lt;/code&gt;
+      permissions upon installation, meaning it has full access to
+      users'</strong></del></span> text <span class="removed"><del><strong>messages.&lt;/dd&gt;
+
+    &lt;dt&gt;DroidVPN and TigerVPN&lt;/dt&gt;
+    &lt;dd&gt;Requests the &lt;code&gt;READ_LOGS&lt;/code&gt; permission to read logs
+      for other apps</strong></del></span> <span class="inserted"><ins><em>messages</em></ins></span> and <span class="removed"><del><strong>also core system logs. TigerVPN developers
       have confirmed this.&lt;/dd&gt;
 
     &lt;dt&gt;HideMyAss&lt;/dt&gt;
-    &lt;dd&gt;Sends traffic to LinkedIn. Also, it stores detailed logs
-      and may turn</strong></del></span> <span class="inserted"><ins><em>sent</em></ins></span> them <span class="removed"><del><strong>over</strong></del></span> <span class="inserted"><ins><em>and text messages and emails</em></ins></span> to <span class="inserted"><ins><em>snoopers&lt;/a&gt;.&lt;/p&gt;
+    &lt;dd&gt;Sends traffic</strong></del></span> <span class="inserted"><ins><em>emails</em></ins></span> to <span class="removed"><del><strong>LinkedIn. Also, it stores detailed logs
+      and may turn them over</strong></del></span> <span class="inserted"><ins><em>snoopers&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;Google did not intend to make these apps spy; on</em></ins></span> the <span class="removed"><del><strong>UK government if
+    &lt;p&gt;Google did not intend</em></ins></span> to <span class="inserted"><ins><em>make these apps spy; on</em></ins></span> the <span class="removed"><del><strong>UK government if
       requested.&lt;/dd&gt;
 
     &lt;dt&gt;VPN Services HotspotShield&lt;/dt&gt;
@@ -1636,7 +1701,7 @@ href="https://boingboing.net/2017/11/25/la-la-la-cant-hear-you.html"&gt;
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Around</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201510300"&gt;
-    &lt;p&gt;More than 73% and</em></ins></span> 47% of <span class="removed"><del><strong>the most popular</strong></del></span> <span class="inserted"><ins><em>mobile applications, from Android and</em></ins></span> iOS <span class="removed"><del><strong>apps</strong></del></span>
+    &lt;p&gt;More than 73% and</em></ins></span> 47% of <span class="removed"><del><strong>the most popular</strong></del></span> <span class="inserted"><ins><em>mobile applications, for Android and</em></ins></span> iOS <span class="removed"><del><strong>apps</strong></del></span>
     <span class="inserted"><ins><em>respectively</em></ins></span> &lt;a <span class="removed"><del><strong>class="not-a-duplicate" 
 	 href="http://jots.pub/a/2015103001/index.php"&gt;share</strong></del></span> <span class="inserted"><ins><em>href="https://techscience.org/a/2015103001/"&gt;share</em></ins></span>
     personal, behavioral and location information&lt;/a&gt; of their users with
@@ -1827,7 +1892,7 @@ href="https://www.techdirt.com/articles/20171121/09030238658/investigation-finds
     &lt;p&gt;The</em></ins></span> nonfree Snapchat app's principal purpose is to restrict the
     use of data on the user's computer, but it does surveillance too: &lt;a
     href="http://www.theguardian.com/media/2013/dec/27/snapchat-may-be-exposed-hackers"&gt;
-    it tries to get the <span class="removed"><del><strong>user's list</strong></del></span> <span class="inserted"><ins><em>user's list of other people's phone
+    it tries to <span class="removed"><del><strong>get</strong></del></span> <span class="inserted"><ins><em>get the user's list of other people's phone
     numbers&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -1838,7 +1903,7 @@ href="https://www.techdirt.com/articles/20171121/09030238658/investigation-finds
 
     &lt;p&gt;The FTC criticized this app because it asked the user to
     approve sending personal data to the app developer but did not ask
-    about sending it to other companies.  This shows the weakness</em></ins></span> of <span class="removed"><del><strong>other people's phone
+    about sending it to other companies.  This shows</em></ins></span> the <span class="removed"><del><strong>user's list</strong></del></span> <span class="inserted"><ins><em>weakness</em></ins></span> of <span class="removed"><del><strong>other people's phone
       numbers.&lt;/a&gt;&lt;/p&gt;</strong></del></span>
     <span class="inserted"><ins><em>the reject-it-if-you-dislike-snooping &ldquo;solution&rdquo; to
     surveillance: why should a flashlight app send any information to
@@ -1935,11 +2000,11 @@ href="https://www.techdirt.com/articles/20171121/09030238658/investigation-finds
   &lt;/li&gt;
 
   &lt;li&gt;
-   &lt;p&gt;Verizon</strong></del></span> <span class="inserted"><ins><em>massive
-    multiplayer game Guild Wars 2.  The spyware allowed ArenaNet</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://yro.slashdot.org/story/17/03/30/0112259/verizon-to-force-appflash-spyware-on-android-phones"&gt;
+   &lt;p&gt;Verizon &lt;a href="https://yro.slashdot.org/story/17/03/30/0112259/verizon-to-force-appflash-spyware-on-android-phones"&gt;
 	 announced an opt-in proprietary search app that it will&lt;/a&gt;
-	 pre-install</strong></del></span>
-    <span class="inserted"><ins><em>href="https://techraptor.net/content/arenanet-used-spyware-anti-cheat-for-guild-wars-2-banwave"&gt;
+	 pre-install</strong></del></span> <span class="inserted"><ins><em>massive
+    multiplayer game Guild Wars 2.  The spyware allowed ArenaNet &lt;a
+    href="https://techraptor.net/content/arenanet-used-spyware-anti-cheat-for-guild-wars-2-banwave"&gt;
     to snoop on all open processes running</em></ins></span> on <span class="removed"><del><strong>some of</strong></del></span> its <span class="removed"><del><strong>phones. The app will give Verizon the same</strong></del></span> <span class="inserted"><ins><em>user's computer&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -2056,9 +2121,9 @@ scans your mobile phone's photo collections for known faces&lt;/a&gt;,
       &lt;p&gt;This spyware feature seems to require online access to some
       known-faces database, which means</strong></del></span> <span class="inserted"><ins><em>stings.&lt;/p&gt;
 
-    &lt;p&gt;It is unfortunate that</em></ins></span> the <span class="removed"><del><strong>pictures are likely to be
+    &lt;p&gt;&lt;small&gt;(It is unfortunate that</em></ins></span> the <span class="removed"><del><strong>pictures are likely to be
       sent across</strong></del></span> <span class="inserted"><ins><em>article uses</em></ins></span> the <span class="removed"><del><strong>wire</strong></del></span> <span class="inserted"><ins><em>term &lt;a
-    href="/philosophy/words-to-avoid.html#Monetize"&gt;&ldquo;monetize&rdquo;&lt;/a&gt;.&lt;/p&gt;
+    href="/philosophy/words-to-avoid.html#Monetize"&gt;&ldquo;monetize&rdquo;&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
@@ -2749,9 +2814,9 @@ href="https://www.theverge.com/circuitbreaker/2017/10/4/16426394/canary-smart-ho
 &lt;!-- #SpywareAtHome --&gt;
 &lt;!-- WEBMASTERS: make sure</strong></del></span> <span class="inserted"><ins><em>moral fiber</em></ins></span> to <span class="removed"><del><strong>place new items</strong></del></span> <span class="inserted"><ins><em>say no?&lt;/p&gt;
 
-    &lt;p&gt;These crackers are probably hackers too, but please &lt;a
+    &lt;p&gt;&lt;small&gt;(These crackers are probably hackers too, but please &lt;a
     href="https://stallman.org/articles/on-hacking.html"&gt; don't use
-    &ldquo;hacking&rdquo; to mean &ldquo;breaking security&rdquo;&lt;/a&gt;.&lt;/p&gt;
+    &ldquo;hacking&rdquo; to mean &ldquo;breaking security&rdquo;&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201804140"&gt;
@@ -2777,7 +2842,7 @@ href="https://www.theverge.com/circuitbreaker/2017/10/4/16426394/canary-smart-ho
 
     &lt;p&gt;Today's technological practice does not include any way of making
     a device that can obey your voice commands without potentially spying
-    on you.  Even if it is air-gapped, it could be saving up <span class="removed"><del><strong>records about you for later examination.&lt;/p&gt;
+    on you.  Even if it is air-gapped, it could be saving up records <span class="removed"><del><strong>about you for later examination.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li&gt;&lt;p&gt;Nest thermometers
@@ -2809,8 +2874,8 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
     and cable&lt;/a&gt;. Even if the image is coming from the user's own
     computer, the TV reports what it is. The existence of a way to
     disable the surveillance, even if it were not hidden as it was in
-    these TVs, does not legitimize the surveillance.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>records
-    about you for later examination.&lt;/p&gt;</em></ins></span>
+    these TVs, does not legitimize the surveillance.&lt;/p&gt;</strong></del></span>
+    <span class="inserted"><ins><em>about you for later examination.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;More or less all &ldquo;smart&rdquo; TVs</strong></del></span>
@@ -3301,7 +3366,7 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
     href="https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/"&gt;which
     can then be used to reproduce the whole session&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;If you use LibreJS, it will block that <span class="removed"><del><strong>malicious JavaScript
+    &lt;p&gt;If you use LibreJS, it will block <span class="removed"><del><strong>that malicious JavaScript
     code.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -3315,7 +3380,7 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 
   &lt;li&gt;&lt;p&gt;Flash Player's
       &lt;a href="http://www.imasuper.com/66/technology/flash-cookies-the-silent-privacy-killer/"&gt;
-      cookie feature helps web sites track visitors&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>malicious JavaScript
+      cookie feature helps web sites track visitors&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>that malicious JavaScript
     code.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
@@ -3418,10 +3483,10 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 
 &lt;ul&gt;
   &lt;li&gt;
-    &lt;p&gt;While you're using a DJI drone</strong></del></span>
+    &lt;p&gt;While you're using</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201506180"&gt;
-    &lt;p&gt;Google Chrome includes a module that &lt;a
+    &lt;p&gt;Google Chrome includes</em></ins></span> a <span class="removed"><del><strong>DJI drone</strong></del></span> <span class="inserted"><ins><em>module that &lt;a
     href="https://www.privateinternetaccess.com/blog/2015/06/google-chrome-listening-in-to-your-room-shows-the-importance-of-privacy-defense-in-depth/"&gt;
     activates microphones and transmits audio</em></ins></span> to <span class="removed"><del><strong>snoop</strong></del></span> <span class="inserted"><ins><em>its servers&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
@@ -3513,7 +3578,7 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
-
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -3573,7 +3638,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/09/18 16:01:42 $
+$Date: 2019/11/18 15:05:19 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

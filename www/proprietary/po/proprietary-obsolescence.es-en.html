@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.87 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -8,40 +9,56 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -->
 <title>Proprietary Obsolescence - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
  <!--#include virtual="/proprietary/po/proprietary-obsolescence.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Obsolescence</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Obsolescence</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Obsolescence</h2>
 
-<p><a href="/proprietary/proprietary.html">Other examples of proprietary malware</a></p>
+<div id="about-dir">
+<hr class="thin" />
+<p>Nonfree (proprietary) software is very often malware (designed to
+mistreat the user). Nonfree software is controlled by its developers,
+which puts them in a position of power over the users; <a
+href="/philosophy/free-software-even-more-important.html">that is the
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
-<div class="comment">
-  <p>Nonfree (proprietary) software is very often malware (designed to
-    mistreat the user). Nonfree software is controlled by its
-    developers, which puts them in a position of power over the
-    users; <a href="/philosophy/free-software-even-more-important.html">that
-    is the basic injustice</a>. The developers often exercise that
-    power to the detriment of the users they ought to serve.</p>
-  
-  <p>As in any human activity, informatics has an environmental
-    impact. When the software is proprietary, it is even more harmful
-    to the planet because it encourages the user to change devices
-    when they are no longer updated, or to buy back other components
-    when they are no longer supported, or to discard a defective one
-    that, if it was free, would be repairable.</p>
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
 
-  <p>Here are examples of proprietary software designed to break the
-    devices with which they are associated or to make them
-    irreparable. Users cannot avoid this constraint and are forced to
-    &ldquo;upgrade&rdquo; the material because they have no control
-    over the software.</p>
-  
-  <div class="important">
-    <p>If you know of an example that ought to be in this page but
-      isn't here, please write
-      to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
-      to inform us. Please include the URL of a trustworthy reference
-      or two to serve as specific substantiation.</p>
-  </div>
+<div id="about-page">
+<p>Programmed obsolescence is one of the malicious functionalities that
+may be designed into proprietary software.</p>
+
+<p>Computer technology inevitably has an environmental impact, but
+proprietary software makes it worse because it is often designed to lead
+or pressure users to discard devices sooner because support for them has
+ceased, or to discard defective hardware which could have been made
+repairable.</p>
+
+<p>Here are examples of proprietary programs that make hardware devices
+prematurely obsolete.</p>
+</div>
+
+<div class="important">
+<p>If you know of an example that ought to be in this page but isn't
+here, please write
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
+to inform us. Please include the URL of a trustworthy reference or two
+to serve as specific substantiation.</p>
 </div>
 
 <div class="column-limit" id="proprietary-obsolescence"></div>
@@ -121,6 +138,8 @@
   </li>
 </ul>
 
+</div>
+
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer">
@@ -178,7 +197,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/15 16:01:38 $
+$Date: 2019/11/24 12:02:32 $
 <!-- timestamp end -->
 </p>
 </div>

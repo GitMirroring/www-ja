@@ -1,10 +1,10 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated February 19, 2019.
+<!-- The GNU coding standards, last updated August 14, 2019.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
-2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018 Free Software Foundation, Inc.
+2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -12,8 +12,9 @@ any later version published by the Free Software Foundation; with no
 Invariant Sections, no Front-Cover Texts, and no Back-Cover
 Texts.  A copy of the license is included in the section entitled
 "GNU Free Documentation License". -->
-<!-- Created by GNU Texinfo 6.1, http://www.gnu.org/software/texinfo/ -->
+<!-- Created by GNU Texinfo 6.5, http://www.gnu.org/software/texinfo/ -->
 <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>GNU Coding Standards</title>
 
 <meta name="description" content="GNU Coding Standards">
@@ -21,7 +22,6 @@ Texts.  A copy of the license is included in the section entitled
 <meta name="resource-type" content="document">
 <meta name="distribution" content="global">
 <meta name="Generator" content="makeinfo">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <link href="#Top" rel="start" title="Top">
 <link href="#Index" rel="index" title="Index">
 <link href="#SEC_Contents" rel="contents" title="Table of Contents">
@@ -95,17 +95,18 @@ ul.no-bullet {list-style: none}
     <li><a name="toc-Library-Behavior" href="#Libraries">4.3 Library Behavior</a></li>
     <li><a name="toc-Formatting-Error-Messages" href="#Errors">4.4 Formatting Error Messages</a></li>
     <li><a name="toc-Standards-for-Interfaces-Generally" href="#User-Interfaces">4.5 Standards for Interfaces Generally</a></li>
-    <li><a name="toc-Standards-for-Graphical-Interfaces" href="#Graphical-Interfaces">4.6 Standards for Graphical Interfaces</a></li>
-    <li><a name="toc-Standards-for-Command-Line-Interfaces" href="#Command_002dLine-Interfaces">4.7 Standards for Command Line Interfaces</a>
+    <li><a name="toc-Finding-the-Program_0027s-Executable-and-Associated-Files" href="#Finding-Program-Files">4.6 Finding the Program&rsquo;s Executable and Associated Files</a></li>
+    <li><a name="toc-Standards-for-Graphical-Interfaces" href="#Graphical-Interfaces">4.7 Standards for Graphical Interfaces</a></li>
+    <li><a name="toc-Standards-for-Command-Line-Interfaces" href="#Command_002dLine-Interfaces">4.8 Standards for Command Line Interfaces</a>
     <ul class="no-bullet">
-      <li><a name="toc-_002d_002dversion-1" href="#g_t_002d_002dversion">4.7.1 <samp>--version</samp></a></li>
-      <li><a name="toc-_002d_002dhelp-1" href="#g_t_002d_002dhelp">4.7.2 <samp>--help</samp></a></li>
+      <li><a name="toc-_002d_002dversion-1" href="#g_t_002d_002dversion">4.8.1 <samp>--version</samp></a></li>
+      <li><a name="toc-_002d_002dhelp-1" href="#g_t_002d_002dhelp">4.8.2 <samp>--help</samp></a></li>
     </ul></li>
-    <li><a name="toc-Standards-for-Dynamic-Plug_002din-Interfaces" href="#Dynamic-Plug_002dIn-Interfaces">4.8 Standards for Dynamic Plug-in Interfaces</a></li>
-    <li><a name="toc-Table-of-Long-Options" href="#Option-Table">4.9 Table of Long Options</a></li>
-    <li><a name="toc-OID-Allocations-1" href="#OID-Allocations">4.10 OID Allocations</a></li>
-    <li><a name="toc-Memory-Usage-1" href="#Memory-Usage">4.11 Memory Usage</a></li>
-    <li><a name="toc-File-Usage-1" href="#File-Usage">4.12 File Usage</a></li>
+    <li><a name="toc-Standards-for-Dynamic-Plug_002din-Interfaces" href="#Dynamic-Plug_002dIn-Interfaces">4.9 Standards for Dynamic Plug-in Interfaces</a></li>
+    <li><a name="toc-Table-of-Long-Options" href="#Option-Table">4.10 Table of Long Options</a></li>
+    <li><a name="toc-OID-Allocations-1" href="#OID-Allocations">4.11 OID Allocations</a></li>
+    <li><a name="toc-Memory-Usage-1" href="#Memory-Usage">4.12 Memory Usage</a></li>
+    <li><a name="toc-File-Usage-1" href="#File-Usage">4.13 File Usage</a></li>
   </ul></li>
   <li><a name="toc-Making-The-Best-Use-of-C" href="#Writing-C">5 Making The Best Use of C</a>
   <ul class="no-bullet">
@@ -171,11 +172,11 @@ Next: <a href="#Preface" accesskey="n" rel="next">Preface</a>, Up: <a href="/man
 <a name="GNU-Coding-Standards"></a>
 <h1 class="top">GNU Coding Standards</h1>
 
-<p>The GNU coding standards, last updated February 19, 2019.
+<p>The GNU coding standards, last updated August 14, 2019.
 </p>
 <p>Copyright &copy; 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
-2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018 Free Software Foundation, Inc.
+2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
 </p>
 <p>Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -276,7 +277,7 @@ coding standards for a trivial program.
 <a href="https://www.gnu.org/software/hello/hello.html">https://www.gnu.org/software/hello/hello.html</a>.
 </p>
 <p>This release of the GNU Coding Standards was last updated
-February 19, 2019.
+August 14, 2019.
 </p>
 
 <hr>
@@ -744,13 +745,16 @@ command line interface, and how libraries should behave.
 </td></tr>
 <tr><td align="left" valign="top">&bull; <a href="#User-Interfaces" accesskey="5">User Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards about interfaces generally.
 </td></tr>
-<tr><td align="left" valign="top">&bull; <a href="#Graphical-Interfaces" accesskey="6">Graphical Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards for graphical interfaces.
+<tr><td align="left" valign="top">&bull; <a href="#Finding-Program-Files" accesskey="6">Finding Program Files</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">How to find the program&rsquo;s executable
+                                  and other files that go with it.
 </td></tr>
-<tr><td align="left" valign="top">&bull; <a href="#Command_002dLine-Interfaces" accesskey="7">Command-Line Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards for command line interfaces.
+<tr><td align="left" valign="top">&bull; <a href="#Graphical-Interfaces" accesskey="7">Graphical Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards for graphical interfaces.
 </td></tr>
-<tr><td align="left" valign="top">&bull; <a href="#Dynamic-Plug_002dIn-Interfaces" accesskey="8">Dynamic Plug-In Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards for dynamic plug-in interfaces.
+<tr><td align="left" valign="top">&bull; <a href="#Command_002dLine-Interfaces" accesskey="8">Command-Line Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards for command line interfaces.
 </td></tr>
-<tr><td align="left" valign="top">&bull; <a href="#Option-Table" accesskey="9">Option Table</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Table of long options.
+<tr><td align="left" valign="top">&bull; <a href="#Dynamic-Plug_002dIn-Interfaces" accesskey="9">Dynamic Plug-In Interfaces</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Standards for dynamic plug-in interfaces.
+</td></tr>
+<tr><td align="left" valign="top">&bull; <a href="#Option-Table">Option Table</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Table of long options.
 </td></tr>
 <tr><td align="left" valign="top">&bull; <a href="#OID-Allocations">OID Allocations</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Table of OID slots for GNU.
 </td></tr>
@@ -1051,20 +1055,23 @@ end with a period.
 <a name="User-Interfaces"></a>
 <div class="header">
 <p>
-Next: <a href="#Graphical-Interfaces" accesskey="n" rel="next">Graphical Interfaces</a>, Previous: <a href="#Errors" accesskey="p" rel="prev">Errors</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+Next: <a href="#Finding-Program-Files" accesskey="n" rel="next">Finding Program Files</a>, Previous: <a href="#Errors" accesskey="p" rel="prev">Errors</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Standards-for-Interfaces-Generally"></a>
 <h3 class="section">4.5 Standards for Interfaces Generally</h3>
 
 <a name="index-program-name-and-its-behavior"></a>
 <a name="index-behavior_002c-dependent-on-program_0027s-name"></a>
-<p>Please don&rsquo;t make the behavior of a utility depend on the name used
-to invoke it.  It is useful sometimes to make a link to a utility
-with a different name, and that should not change what it does.
+<p>Please don&rsquo;t make the behavior of a utility depend on the name used to
+invoke it.  It is useful sometimes to make a link to a utility with a
+different name, and that should not change what it does.  Thus, if you
+make <samp>foo</samp> a link to <samp>ls</samp>, the program should behave the
+same regardless of which of those names is used to invoke it.
 </p>
 <p>Instead, use a run time option or a compilation switch or both to
 select among the alternate behaviors.  You can also build two versions
-of the program, with different names and different default behaviors.
+of the program, with different default behaviors, and install them
+under two different names.
 </p>
 <a name="index-output-device-and-program_0027s-behavior"></a>
 <p>Likewise, please don&rsquo;t make the behavior of a command-line program
@@ -1098,13 +1105,84 @@ like <code>ls</code> except that its default output format is always
 multi-column format.
 </p>
 <hr>
+<a name="Finding-Program-Files"></a>
+<div class="header">
+<p>
+Next: <a href="#Graphical-Interfaces" accesskey="n" rel="next">Graphical Interfaces</a>, Previous: <a href="#User-Interfaces" accesskey="p" rel="prev">User Interfaces</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+</div>
+<a name="Finding-the-Program_0027s-Executable-and-Associated-Files"></a>
+<h3 class="section">4.6 Finding the Program&rsquo;s Executable and Associated Files</h3>
+
+<p>A program may need to find the executable file it was started with, so
+as to relaunch the same program.  It may need to find associated
+files, either source files or files constructed by building, that 
+it uses at run time.
+</p>
+<p>The way to find them starts with looking at <code>argv[0]</code>.
+</p>
+<p>If that string contains a slash, it is by convention the file name of
+the executable and its directory part is the directory that contained
+the executable.  This is the case when the program was not found
+through <code>PATH</code>, which normally means it was built but not
+installed, and run from the build directory.  The program can use the
+<code>argv[0]</code> file name to relaunch itself, and can look in its
+directory part for associated files.  If that file name is not
+absolute, then it is relative to the working directory in which the
+program started.
+</p>
+<p>If <code>argv[0]</code> does not contain a slash, it is a command name whose
+executable was found via <code>PATH</code>.  The program should search for
+that name in the directories in <code>PATH</code>, interpreting <samp>.</samp> as
+the working directory that was current when the program started.
+</p>
+<p>If this procedure finds the executable, we call the directory it was
+found in the <em>iinvocation directory</em>.  The program should check
+for the presence in that directory of the associated files it needs.
+</p>
+<p>If the program&rsquo;s executable is normally built in a subdirectory of the
+main build directory, and the main build directory contains associated
+files (perhaps including subdirectories), the program should look at
+the parent of the invocation directory, checking for the associated
+files and subdirectories the main build directory should contain.
+</p>
+<p>If the invocation directory doesn&rsquo;t contain what&rsquo;s needed, but the
+executable file name is a symbolic link, the program should try using
+the link target&rsquo;s containing directory as the invocation directory.
+</p>
+<p>If this procedure doesn&rsquo;t come up with an invocation directory that is
+valid&mdash;normally the case for an installed program that was found via
+<code>PATH</code>&mdash;the program should look for the associated files in the
+directories where the program&rsquo;s makefile installs them.
+See <a href="#Directory-Variables">Directory Variables</a>.
+</p>
+<p>Providing valid information in <code>argv[0]</code> is a convention, not
+guaranteed.  Well-behaved programs that launch other programs, such as
+shells, follow the convention; your code should follow it too, when
+launching other programs.  But it is always possible to launch the
+program and give a nonsensical value in <code>argv[0]</code>.
+</p>
+<p>Therefore, any program that needs to know the location of its
+executable, or that of of other associated files, should offer the
+user environment variables to specify those locations explicitly.
+</p>
+<p><strong>Don&rsquo;t give special privilege, such as with the <code>setuid</code>
+bit, to programs that will search heuristically for associated files
+or for their own executables when invoked that way.</strong>  Limit that
+privilege to programs that find associated files in hard-coded
+installed locations such as under <samp>/usr</samp> and <samp>/etc</samp>.
+</p>
+
+<p>See <a href="Bash.html#Bourne-Shell-Variables">Bourne Shell Variables</a> in <cite>Bash Reference Manual</cite>,
+for more information about <code>PATH</code>.
+</p>
+<hr>
 <a name="Graphical-Interfaces"></a>
 <div class="header">
 <p>
-Next: <a href="#Command_002dLine-Interfaces" accesskey="n" rel="next">Command-Line Interfaces</a>, Previous: <a href="#User-Interfaces" accesskey="p" rel="prev">User Interfaces</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+Next: <a href="#Command_002dLine-Interfaces" accesskey="n" rel="next">Command-Line Interfaces</a>, Previous: <a href="#Finding-Program-Files" accesskey="p" rel="prev">Finding Program Files</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Standards-for-Graphical-Interfaces"></a>
-<h3 class="section">4.6 Standards for Graphical Interfaces</h3>
+<h3 class="section">4.7 Standards for Graphical Interfaces</h3>
 <a name="index-graphical-user-interface"></a>
 <a name="index-interface-styles"></a>
 <a name="index-user-interface-styles"></a>
@@ -1147,7 +1225,7 @@ be automatic if you use GTK+.
 Next: <a href="#Dynamic-Plug_002dIn-Interfaces" accesskey="n" rel="next">Dynamic Plug-In Interfaces</a>, Previous: <a href="#Graphical-Interfaces" accesskey="p" rel="prev">Graphical Interfaces</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Standards-for-Command-Line-Interfaces"></a>
-<h3 class="section">4.7 Standards for Command Line Interfaces</h3>
+<h3 class="section">4.8 Standards for Command Line Interfaces</h3>
 <a name="index-command_002dline-interface"></a>
 
 <a name="index-getopt"></a>
@@ -1203,7 +1281,7 @@ command line.
 Next: <a href="#g_t_002d_002dhelp" accesskey="n" rel="next">--help</a>, Up: <a href="#Command_002dLine-Interfaces" accesskey="u" rel="up">Command-Line Interfaces</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="g_t_002d_002dversion-1"></a>
-<h4 class="subsection">4.7.1 <samp>--version</samp></h4>
+<h4 class="subsection">4.8.1 <samp>--version</samp></h4>
 
 <a name="index-_002d_002dversion-output"></a>
 
@@ -1366,7 +1444,7 @@ System, <a href="https://www.xfree86.org/3.3.6/COPYRIGHT2.html#3">https://www.xf
 </p>
 </dd>
 <dt>Zlib</dt>
-<dd><p>The license for Zlib, <a href="https://www.zlib.net/zlib_license.html">https://www.zlib.net/zlib_license.html</a>.
+<dd><p>The license for Zlib, <a href="http://www.zlib.net/zlib_license.html">http://www.zlib.net/zlib_license.html</a>.
 </p>
 </dd>
 </dl>
@@ -1383,7 +1461,7 @@ licensing web pages,
 Previous: <a href="#g_t_002d_002dversion" accesskey="p" rel="prev">--version</a>, Up: <a href="#Command_002dLine-Interfaces" accesskey="u" rel="up">Command-Line Interfaces</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="g_t_002d_002dhelp-1"></a>
-<h4 class="subsection">4.7.2 <samp>--help</samp></h4>
+<h4 class="subsection">4.8.2 <samp>--help</samp></h4>
 
 <a name="index-_002d_002dhelp-output"></a>
 
@@ -1415,7 +1493,7 @@ General help using GNU software: &lt;https://www.gnu.org/gethelp/&gt;
 Next: <a href="#Option-Table" accesskey="n" rel="next">Option Table</a>, Previous: <a href="#Command_002dLine-Interfaces" accesskey="p" rel="prev">Command-Line Interfaces</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Standards-for-Dynamic-Plug_002din-Interfaces"></a>
-<h3 class="section">4.8 Standards for Dynamic Plug-in Interfaces</h3>
+<h3 class="section">4.9 Standards for Dynamic Plug-in Interfaces</h3>
 <a name="index-plug_002dins"></a>
 <a name="index-dynamic-plug_002dins"></a>
 
@@ -1458,7 +1536,7 @@ the plug-in developer understood that the license had this requirement.
 Next: <a href="#OID-Allocations" accesskey="n" rel="next">OID Allocations</a>, Previous: <a href="#Dynamic-Plug_002dIn-Interfaces" accesskey="p" rel="prev">Dynamic Plug-In Interfaces</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Table-of-Long-Options"></a>
-<h3 class="section">4.9 Table of Long Options</h3>
+<h3 class="section">4.10 Table of Long Options</h3>
 <a name="index-long-option-names"></a>
 <a name="index-table-of-long-options"></a>
 
@@ -2933,7 +3011,7 @@ a directory to start processing with.
 Next: <a href="#Memory-Usage" accesskey="n" rel="next">Memory Usage</a>, Previous: <a href="#Option-Table" accesskey="p" rel="prev">Option Table</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="OID-Allocations-1"></a>
-<h3 class="section">4.10 OID Allocations</h3>
+<h3 class="section">4.11 OID Allocations</h3>
 <a name="index-OID-allocations-for-GNU"></a>
 <a name="index-SNMP"></a>
 <a name="index-LDAP"></a>
@@ -3007,7 +3085,7 @@ assigned:
 Next: <a href="#File-Usage" accesskey="n" rel="next">File Usage</a>, Previous: <a href="#OID-Allocations" accesskey="p" rel="prev">OID Allocations</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Memory-Usage-1"></a>
-<h3 class="section">4.11 Memory Usage</h3>
+<h3 class="section">4.12 Memory Usage</h3>
 <a name="index-memory-usage"></a>
 
 <p>If a program typically uses just a few meg of memory, don&rsquo;t bother making any
@@ -3041,7 +3119,7 @@ free it simply to silence such a tool.
 Previous: <a href="#Memory-Usage" accesskey="p" rel="prev">Memory Usage</a>, Up: <a href="#Program-Behavior" accesskey="u" rel="up">Program Behavior</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="File-Usage-1"></a>
-<h3 class="section">4.12 File Usage</h3>
+<h3 class="section">4.13 File Usage</h3>
 <a name="index-file-usage"></a>
 
 <p>Programs should be prepared to operate when <samp>/usr</samp> and <samp>/etc</samp>
@@ -4098,8 +4176,8 @@ reference points.  Decades from now, all but old folks will have very
 different cultural reference points; many things that &quot;everyone knows
 about&quot; today may be mostly forgotten.
 </p>
-<p>For this reason, try to avoid writing in a way that crucially depends on
-cultural reference points for understanding, or that refers to them in
+<p>For this reason, try to avoid writing in a way that depends on
+cultural reference points for proper understanding, or that refers to them in
 ways that would impede reading for someone that doesn&rsquo;t recognize them.
 </p>
 <p>Likewise, be conservative in your choice of words (aside from technical
@@ -4111,6 +4189,12 @@ trendiness, GNU writing should not even qualify to enter.
 localized reference points or facts, if it is directly pertinent or as
 an aside.  Changing these few things (which in any case stand out) when
 they no longer make sense will not be a lot of work.
+</p>
+<p>By contrast, it is always proper to refer to concepts of GNU and the
+free software movement, when they are pertinent.  These are a central
+part of our message, so we should take advantage of opportunities to
+mention them.  They are fundamental moral positions, so they will
+rarely if ever change.
 </p>
 <p>Programmers tend to carry over the structure of the program as the
 structure for its documentation.  But this structure is not
@@ -6300,7 +6384,7 @@ ethical problem, and our aim is to put an end to that problem.  We
 can&rsquo;t stop some people from writing proprietary programs, or stop
 other people from using them, but we can and should refuse to
 advertise them to new potential customers, or to give the public the
-idea that their existence is ethical.
+impression that their existence is legitimate.
 </p>
 <p>The GNU definition of free software is found on the GNU web site at
 <a href="https://www.gnu.org/philosophy/free-sw.html">https://www.gnu.org/philosophy/free-sw.html</a>, and the definition
@@ -6319,7 +6403,8 @@ passing&mdash;that is harmless, since users who might want to use it
 probably already know about it.  For instance, it is fine to explain
 how to build your package on top of some widely used non-free
 operating system, or how to use it together with some widely used
-non-free program.
+non-free program, after first explaining how to use it on the GNU
+system.
 </p>
 <p>However, you should give only the necessary information to help those
 who already use the non-free program to use your program with
@@ -6332,6 +6417,11 @@ program with it, while people who don&rsquo;t already use the proprietary
 program will not see anything likely to lead them to take an interest
 in it.
 </p>
+<p>You shouldn&rsquo;t recommend any non-free add-ons for the non-free program,
+but it is ok to mention free add-ons that help it to work with your
+program, and how to install the free add-ons even if that requires
+running some non-free program.
+</p>
 <p>If a non-free program or system is obscure in your program&rsquo;s domain,
 your program should not mention or support it at all, since doing so
 would tend to popularize the non-free program more than it popularizes
@@ -6340,17 +6430,18 @@ program among the users of Foobar, if the existence of Foobar is not
 generally known among people who might want to use your program.)
 </p>
 <p>Sometimes a program is free software in itself but depends on a
-non-free platform in order to run.  For instance, many Java programs
-depend on some non-free Java libraries.  To recommend or promote such
-a program is to promote the other programs it needs.  This is why we
-are careful about listing Java programs in the Free Software
-Directory: we don&rsquo;t want to promote the non-free Java libraries.
+non-free platform in order to run.  For instance, it used to be the
+case that many Java programs depended on some non-free Java libraries.
+(See <a href="https://www.gnu.org/philosophy/java-trap.html">https://www.gnu.org/philosophy/java-trap.html</a>.)
+To recommend or promote such a program is to promote the other
+programs it needs; therefore, judge mentions of the former as if they
+were mentions of the latter.  For this reason, we were careful about
+listing Java programs in the Free Software Directory: we wanted to
+avoid promoting the non-free Java libraries.
 </p>
-<p>We hope this particular problem with Java will be gone by and by, as
-we replace the remaining non-free standard Java libraries with free
-software, but the general principle will remain the same: don&rsquo;t
-recommend, promote or legitimize programs that depend on non-free
-software to run.
+<p>Java no longer has this problem, but the general principle will remain
+the same: don&rsquo;t recommend, promote or legitimize programs that depend
+on non-free software to run.
 </p>
 <p>Some free programs strongly encourage the use of non-free software.  A
 typical example is <code>mplayer</code>.  It is free software in itself,
@@ -6384,25 +6475,25 @@ program is promoting that program, so please do not make links to (or
 mention by name) web sites that contain such material.  This policy is
 relevant particularly for the web pages for a GNU package.
 </p>
-<p>Following links from nearly any web site can lead eventually to
-non-free software; this is inherent in the nature of the web.  So it
-makes no sense to criticize a site for having such links.  As long as
-the site does not itself recommend a non-free program, there is no
-need to consider the question of the sites that it links to for other
-reasons.
+<p>What about chains of links?  Following links from nearly any web site
+can lead eventually to promotion of non-free software; this is
+inherent in the nature of the web.  Here&rsquo;s how we treat that.
 </p>
-<p>Thus, for example, you should not refer to AT&amp;T&rsquo;s web site if that
-recommends AT&amp;T&rsquo;s non-free software packages; you should not refer to
-a page <var>p</var> that links to AT&amp;T&rsquo;s site presenting it as a place to get
-some non-free program, because that part of the page <var>p</var> itself
-recommends and legitimizes the non-free program.  However, that <var>p</var>
-contains a link to AT&amp;T&rsquo;s web site for some other purpose (such as
-long-distance telephone service) is not an objection against it.
+<p>You should not refer to AT&amp;T&rsquo;s web site if that recommends AT&amp;T&rsquo;s
+non-free software packages; you should not refer to a page <var>p</var>
+that links to AT&amp;T&rsquo;s site presenting it as a place to get some
+non-free program, because that part of the page <var>p</var> itself
+recommends and legitimizes the non-free program.
 </p>
-<p>A web page recommends a program in a particularly strong way if it
-requires users to run that program in order to use the page.  Many
-pages contain Javascript code which they recommend in this way.  This
-Javascript code may be free or nonfree, but nonfree is the usual case.
+<p>However, if <var>p</var> contains a link to AT&amp;T&rsquo;s web site for some other
+purpose (such as long-distance telephone service), that is no reason
+you should not link to <var>p</var>.
+</p>
+<p>A web page recommends a program in an implicit but particularly strong
+way if it requires users to run that program in order to use the page.
+Many pages contain Javascript code which they recommend in this way.
+This Javascript code may be free or nonfree, but nonfree is the usual
+case.
 </p>
 <p>If the purpose for which you would refer to the page cannot be carried
 out without running nonfree Javascript code, then you should not refer
@@ -6443,7 +6534,7 @@ Everyone is permitted to copy and distribute verbatim copies
 of this license document, but changing it is not allowed.
 </pre></div>
 
-<ol>
+<ol start="0">
 <li> PREAMBLE
 
 <p>The purpose of this License is to make a manual, textbook, or other
@@ -6619,7 +6710,7 @@ Version filling the role of the Document, thus licensing distribution
 and modification of the Modified Version to whoever possesses a copy
 of it.  In addition, you must do these things in the Modified Version:
 </p>
-<ol>
+<ol type="A" start="1">
 <li> Use in the Title Page (and on the covers, if any) a title distinct
 from that of the Document, and from those of previous versions
 (which should, if there were any, be listed in the History section

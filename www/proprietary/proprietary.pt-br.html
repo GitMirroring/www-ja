@@ -19,27 +19,49 @@
 <!--
 #skiplinks .button { float: left; margin: .5em; }
 #skiplinks .button a { display: inline-block; }
+#about-section { font-size: 1.1em; font-style: italic; }
 table#TOC {
    display: block;
    max-width: 100%;
    overflow: auto;
+   border: .2em solid #e0dfda;
    margin: 2.5em auto;
-   background: #f5f5f5;
 }
-#TOC th { font-size: 1.1em; }
-#TOC th, #TOC td { padding: .7em; text-align: center; }
-#TOC ul { padding-bottom: .5em; }
-#TOC ul li { margin: .5em 0; list-style: none; }
+#TOC th, #TOC td {
+   text-align: center;
+   padding: .7em;
+   border-collapse: collapse;
+}
+#TOC th {
+   vertical-align: middle;
+   font-size: 1.1em;
+   font-weight: bold;
+   background: #fffae0;
+}
+#TOC td {
+   vertical-align: top;
+}
+#TOC ul { padding-top: .5em; margin: 0; }
+#TOC ul li { padding-bottom: .5em; margin: 0; list-style: none; }
 #TOC ol { text-align: left; margin: 0; }
 #TOC ol li { margin: .5em 5%; }
+#TOC a, #TOC a:visited,
+ #skiplinks a, #skiplinks a:visited {
+   color: #004caa;
+   text-decoration: none;
+}
+#TOC a { text-decoration: none; }
+#TOC a:hover { text-decoration: underline; }
 -->
 
 </style>
 <style type="text/css" media="print,screen">
-#TOC { width: 55em; }
+  .reduced-width { width: 55em; }
 </style>
 
 <!--#include virtual="/server/banner.pt-br.html" -->
+<div class="reduced-width">
+
 <h2>Software proprietário frequentemente é malware</h2>
 
 <div id="skiplinks">
@@ -48,6 +70,7 @@ table#TOC {
 </div>
 <div style="clear: both"></div>
 
+<div id="about-section">
 <p>Software proprietário, também chamado de software não livre, significa
 software que não <a href="/philosophy/free-sw.html">respeita a comunidade e
 liberdade do usuário</a>. Um programa proprietário coloca seu desenvolvedor
@@ -67,9 +90,11 @@ a custo dos usuários. Isso não torna menos desagradável ou mais legítimo.</p
 <p>Se entregar a essa tentação tornou-se cada vez mais frequente; hoje em dia é
 uma prática padrão. O software proprietário moderno geralmente é uma maneira
 de ser mal.</p>
+<hr class="thin" />
+</div>
 
-<p>Até abril de 2019, as páginas neste diretório listam quase 400 exemplos de
-funcionalidades maliciosas (com mais de 450 referências para confirmá-las),
+<p>Até outubro de 2019, as páginas neste diretório listam quase 400 exemplos de
+funcionalidades maliciosas (com mais de 500 referências para confirmá-las),
 mas com certeza há mais milhares das quais nós não temos conhecimento.</p>
 
 <table id="TOC">
@@ -79,7 +104,7 @@ mas com certeza há mais milhares das quais nós não temos conhecimento.</p>
  </tr>
  <tr>
   <td>
-   <ul>
+   <ul class="columns">
     <li><a href="/proprietary/proprietary-addictions.html">Vícios</a></li>
     <li><a href="/proprietary/proprietary-back-doors.html">Back doors</a>&nbsp;(<a
 href="#f1">1</a>)</li>
@@ -135,7 +160,7 @@ qual o programa está instalado, enviar comandos para ele.</li>
 projetadas para restringir o que usuários podem fazer com os dados em seus
 computadores.</li>
 
-    <li id="f3"><em>Prisões:</em>&nbsp; sistemas que impõem cenura a programas.</li>
+    <li id="f3"><em>Prisões:</em>&nbsp; sistemas que impõem censura a programas.</li>
 
     <li id="f4"><em>Amarração:</em>&nbsp; funcionalidade que requer conexão permanente (ou
 muito frequente) a um servidor.</li>
@@ -154,67 +179,125 @@ href="/philosophy/free-software-even-more-important.html">software livre
 por seus usuários, eles têm uma boa defesa contra a funcionalidade de
 software maliciosa.</p>
 
-
 <h3 id="latest">Últimas adições</h3>
 
 <ul class="blurbs">
-  <li id="M201909160">
-    <p>Os usuários da Tesla alegam que a Tesla <a
-href="https://www.reuters.com/article/us-tesla-battery/tesla-owner-lawsuit-claims-software-update-fraudulently-cut-battery-capacity-idUSKCN1UY2TW">instalou
-à força o software para reduzir a duração da bateria</a>, em vez de
-substituir as baterias com defeito. Tesla fez isso para evitar ter que
-atender a sua garantia.</p>
+  <li id="M201803210">
+    <p>Alguns aplicativos de <span>redes sociais</span> são <a
+href="https://www.jeffbullas.com/facebook-creates-addiction/"> projetados
+para deixar os usuários viciados</a>. Eles tentam se fundir à sua rotina
+diária, explorando a pressão social e seu desejo natural de socialização,
+convertendo os gestos habituais em um vício completo. Como já observado nos
+jogos, a dependência é essencialmente baseada em recompensas aleatórias. No
+presente caso, as recompensas são mensagens de amigos e seguidores, <i
+lang="en">“likes”</i> notícias, vídeos interessantes etc. O software foi
+projetado para despertar o desejo dos usuários por essas recompensas e
+manter esse desejo vivo o maior tempo possível.</p>
 
-    <p>Isso significa que o software proprietário pode ser uma maneira de cometer
-perjúrio com impunidade.</p>
+    <ul>
+      <li>Por padrão, as notificações são enviadas toda vez que um novo item aparece,
+em vez de, digamos, uma vez por dia. Eles estão associados a sons ou
+vibrações que os tornam ainda mais atraentes. (Lembre-se das experiências de
+Pavlov com ratos.) Esses gatilhos geralmente estão desativados e muitos
+usuários não tentam desativá-los. Eles são mais eficazes quando o aplicativo
+é instalado em um dispositivo móvel que está sempre ativado e nunca sai do
+usuário. Como efeito colateral, eles podem contribuir para a <a
+href="https://www.psychologytoday.com/us/blog/reading-between-the-headlines/201307/smartphone-addiction">
+dependência de telefones “inteligentes”</a>.</li>
+
+      <li>Usuários são servidos com materiais selecionados que provavelmente os
+interessa, com base em <a
+href="https://theconversation.com/facebook-is-killing-democracy-with-its-personality-profiling-data-93611">perfilamento</a>.
+(Aliás, isso pavimenta o caminho para <a
+href="/proprietary/proprietary-manipulation.html">manipulação</a>.)</li>
+
+      <li>A interface do aplicativo é projetada para fazer os usuários ficarem no site
+o máximo possível, usando <a
+href="https://uxplanet.org/ux-infinite-scrolling-vs-pagination-1030d29376f1">
+rolagem infinita</a>, por exemplo.</li>
+
+      <li>A empresa proprietária da rede social tenta cobrir as necessidades dos
+usuários o mais extensamente possível, <a
+href="https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Facebook">
+adquirindo outras empresas</a>, se necessário. Depois que os usuários
+concentram a maioria de suas atividades online e muitos dados pessoais em
+uma única plataforma (ou um conjunto de plataformas que pertencem ao mesmo
+grupo), eles o encontram <a
+href="https://www.theguardian.com/lifeandstyle/2018/jan/01/antisocial-media-why-decided-cut-back-facebook-instagram">
+quase impossível sair</a>. E mesmo se quisessem, eles teriam dificuldade em
+descobrir as opções relevantes, e o aplicativo os importunaria
+agressivamente para ficar.</li>
+    </ul>
+
+    <p>Uma boa maneira de minimizar o risco de dependência, além de evitar as
+mídias sociais, é desativar as notificações e deixar o mínimo possível de
+seus próprios dados na plataforma.</p>
   </li>
 
-  <li id="M201908220">
-    <p>O ChromeBooks está programado para obsolescência: o ChromeOS possui um
-<em>back door</em> universal usado para atualizações e <a
-href="https://www.theregister.co.uk/2019/08/22/buying_a_chromebook_dont_forget_to_check_when_it_expires/">
-deixa de funcionar em uma data predefinida</a>. A partir de então, parece
-não haver suporte para o computador.</p>
-
-    <p>Em outras palavras, quando você para de se ferrar pela porta dos fundos,
-começa a se ferrar pela obsolescência.</p>
+  <li id="M201910131">
+    <p>O Safari ocasionalmente <a
+href="https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/">
+envia dados de navegação de dispositivos Apple na China ao serviço de
+Navegação Segura da Tencent</a>, para verificar URLs que possivelmente
+correspondem a sites “fraudulentos”. Como a Tencent colabora com o governo
+chinês, sua lista negra de Navegação segura certamente contém os sites de
+oponentes políticos. Ao vincular as solicitações originárias de endereços IP
+únicos, o governo pode identificar dissidentes na China e em Hong Kong,
+colocando em risco suas vidas.</p>
   </li>
 
-  <li id="M201908210">
-    <p>Microsoft gravou usuários de Xboxes e tinha <a
-href="https://www.vice.com/en_us/article/43kv4q/microsoft-human-contractors-listened-to-xbox-owners-homes-kinect-cortana">
-trabalhadores humanos ouvindo às gravações</a>.</p>
+  <li id="M201904080">
+    <p>Apple planeja exigir que <a
+href="https://www.macrumors.com/2019/04/08/mac-apps-notarization-macos-10-14-5/">
+todos aplicativos para MacOS sejam primeiro aprovados pela Apple</a>.</p>
 
-    <p>Moralmente, não vejo diferença entre ter trabalhadores humanos ouvindo ou
-sistemas de reconhecimento de fala ouvindo. Ambos se intrometem na
-privacidade.</p>
+    <p>Oferecer um serviço de verificação como opção poderia ser útil e não estaria
+errado. Exigir que os usuários obtenham a aprovação da Apple é uma
+tirania. A Apple diz que a verificação procurará apenas malware (sem contar
+o malware que é <a href="/proprietary/malware-apple.html#TOC">parte do
+sistema operacional</a>), mas a Apple pode mudar essa política passo a
+passo. Ou talvez a Apple defina malware para incluir qualquer aplicativo que
+a China não goste.</p>
+
+    <p>Para software livre, isso significa que os usuários precisarão obter a
+aprovação da Apple após a compilação. Isso equivale a um sistema de
+monitoramento do uso de programas livres.</p>
   </li>
 
-  <li id="M201909060">
-    <p>Manter rastro de quem faz o download de um programa proprietário é uma forma
-de vigilância. Existe um programa proprietário para ajustar uma certa mira
-de rifle. <a
-href="https://www.forbes.com/sites/thomasbrewster/2019/09/06/exclusive-feds-demand-apple-and-google-hand-over-names-of-10000-users-of-a-gun-scope-app/">
-Um promotor dos EUA exigiu a lista de todas as 10.000 ou mais pessoas que
-instalaram-no</a>.</p>
+  <li id="M201910130">
+    <p>O aplicativo “Study the Great Nation” do Partido Comunista Chinês exige que
+os usuários o concedam <a
+href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962">
+acesso ao microfone, fotos, mensagens de texto, contatos e histórico da
+Internet do telefone</a>, e a versão Android contém uma <i lang="en">back
+door</i> que permite que os desenvolvedores executem qualquer código que
+desejarem desejo no telefone dos usuários, como “superusuários”. Baixar e
+usar este aplicativo é obrigatório em alguns locais de trabalho.</p>
 
-    <p>Com um programa livre, não haveria uma lista de quem o instalou.</p>
+    <p>Nota: A <a
+href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html">
+versão de artigo do Washington Post</a> (parcialmente ofuscada, mas legível
+após copiar e colar em um editor de texto) inclui um esclarecimento dizendo
+que os testes foram realizados apenas na versão Android do aplicativo e que,
+segundo a Apple, “esse tipo de vigilância de ‘superusuário’ não pôde ser
+realizado em Sistema operacional da Apple”.</p>
   </li>
 
-  <li id="M201908310">
-    <p>Uma série de vulnerabilidades <a
-href="https://www.forbes.com/sites/gordonkelly/2019/08/31/apple-iphone-ipad-security-ios-upgrade-iphone-xs-max-xr-update/">encontradas
-no iOS permitiu que invasores tivessem acesso a informações confidenciais,
-incluindo mensagens privadas, senhas, fotos e contatos armazenados no
-iMonstro do usuário</a>.</p>
+  <li id="M201910070">
+    <p>A Apple <a
+href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html">
+censura a bandeira de Taiwan no iOS</a> em favor do governo chinês. Quando a
+região está definida para Hong Kong, essa bandeira não está visível no
+widget de seleção de emojis, mas ainda está acessível. Quando a região está
+definida para a China continental, todas as tentativas de exibi-la vão
+resultar no ícone “emoji vazio” como se a bandeira nunca existisse.</p>
 
-    <p>A profunda insegurança do iMonstros é ainda mais pertinente, uma vez que o
-software proprietário da Apple torna os usuários totalmente dependentes da
-Apple para um mínimo de segurança. Isso também significa que os dispositivos
-nem tentam oferecer segurança contra a própria Apple.</p>
+    <p>Então, não apenas a Apple usa a App Store como um instrumento de censura,
+ela também usa o sistema operacional do iCoisa para esse propósito.</p>
   </li>
 </ul>
 
+</div>
 
 <div class="translators-notes">
 
@@ -291,7 +374,7 @@ href="mailto:rafaelff@gnome.org">&lt;rafaelff@gnome.org&gt;</a>, 2018, 2019.</di
 <p class="unprintable"><!-- timestamp start -->
 Última atualização:
 
-$Date: 2019/09/16 22:58:45 $
+$Date: 2019/11/27 02:28:58 $
 
 <!-- timestamp end -->
 </p>

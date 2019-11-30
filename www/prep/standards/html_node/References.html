@@ -1,10 +1,10 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated February 19, 2019.
+<!-- The GNU coding standards, last updated August 14, 2019.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
-2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018 Free Software Foundation, Inc.
+2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -12,16 +12,16 @@ any later version published by the Free Software Foundation; with no
 Invariant Sections, no Front-Cover Texts, and no Back-Cover
 Texts.  A copy of the license is included in the section entitled
 "GNU Free Documentation License". -->
-<!-- Created by GNU Texinfo 6.1, http://www.gnu.org/software/texinfo/ -->
+<!-- Created by GNU Texinfo 6.5, http://www.gnu.org/software/texinfo/ -->
 <head>
-<title>GNU Coding Standards: References</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>References (GNU Coding Standards)</title>
 
-<meta name="description" content="GNU Coding Standards: References">
-<meta name="keywords" content="GNU Coding Standards: References">
+<meta name="description" content="References (GNU Coding Standards)">
+<meta name="keywords" content="References (GNU Coding Standards)">
 <meta name="resource-type" content="document">
 <meta name="distribution" content="global">
 <meta name="Generator" content="makeinfo">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <link href="index.html#Top" rel="start" title="Top">
 <link href="Index.html#Index" rel="index" title="Index">
 <link href="index.html#SEC_Contents" rel="contents" title="Table of Contents">
@@ -77,7 +77,7 @@ ethical problem, and our aim is to put an end to that problem.  We
 can&rsquo;t stop some people from writing proprietary programs, or stop
 other people from using them, but we can and should refuse to
 advertise them to new potential customers, or to give the public the
-idea that their existence is ethical.
+impression that their existence is legitimate.
 </p>
 <p>The GNU definition of free software is found on the GNU web site at
 <a href="https://www.gnu.org/philosophy/free-sw.html">https://www.gnu.org/philosophy/free-sw.html</a>, and the definition
@@ -96,7 +96,8 @@ passing&mdash;that is harmless, since users who might want to use it
 probably already know about it.  For instance, it is fine to explain
 how to build your package on top of some widely used non-free
 operating system, or how to use it together with some widely used
-non-free program.
+non-free program, after first explaining how to use it on the GNU
+system.
 </p>
 <p>However, you should give only the necessary information to help those
 who already use the non-free program to use your program with
@@ -109,6 +110,11 @@ program with it, while people who don&rsquo;t already use the proprietary
 program will not see anything likely to lead them to take an interest
 in it.
 </p>
+<p>You shouldn&rsquo;t recommend any non-free add-ons for the non-free program,
+but it is ok to mention free add-ons that help it to work with your
+program, and how to install the free add-ons even if that requires
+running some non-free program.
+</p>
 <p>If a non-free program or system is obscure in your program&rsquo;s domain,
 your program should not mention or support it at all, since doing so
 would tend to popularize the non-free program more than it popularizes
@@ -117,17 +123,18 @@ program among the users of Foobar, if the existence of Foobar is not
 generally known among people who might want to use your program.)
 </p>
 <p>Sometimes a program is free software in itself but depends on a
-non-free platform in order to run.  For instance, many Java programs
-depend on some non-free Java libraries.  To recommend or promote such
-a program is to promote the other programs it needs.  This is why we
-are careful about listing Java programs in the Free Software
-Directory: we don&rsquo;t want to promote the non-free Java libraries.
+non-free platform in order to run.  For instance, it used to be the
+case that many Java programs depended on some non-free Java libraries.
+(See <a href="https://www.gnu.org/philosophy/java-trap.html">https://www.gnu.org/philosophy/java-trap.html</a>.)
+To recommend or promote such a program is to promote the other
+programs it needs; therefore, judge mentions of the former as if they
+were mentions of the latter.  For this reason, we were careful about
+listing Java programs in the Free Software Directory: we wanted to
+avoid promoting the non-free Java libraries.
 </p>
-<p>We hope this particular problem with Java will be gone by and by, as
-we replace the remaining non-free standard Java libraries with free
-software, but the general principle will remain the same: don&rsquo;t
-recommend, promote or legitimize programs that depend on non-free
-software to run.
+<p>Java no longer has this problem, but the general principle will remain
+the same: don&rsquo;t recommend, promote or legitimize programs that depend
+on non-free software to run.
 </p>
 <p>Some free programs strongly encourage the use of non-free software.  A
 typical example is <code>mplayer</code>.  It is free software in itself,
@@ -161,25 +168,25 @@ program is promoting that program, so please do not make links to (or
 mention by name) web sites that contain such material.  This policy is
 relevant particularly for the web pages for a GNU package.
 </p>
-<p>Following links from nearly any web site can lead eventually to
-non-free software; this is inherent in the nature of the web.  So it
-makes no sense to criticize a site for having such links.  As long as
-the site does not itself recommend a non-free program, there is no
-need to consider the question of the sites that it links to for other
-reasons.
+<p>What about chains of links?  Following links from nearly any web site
+can lead eventually to promotion of non-free software; this is
+inherent in the nature of the web.  Here&rsquo;s how we treat that.
 </p>
-<p>Thus, for example, you should not refer to AT&amp;T&rsquo;s web site if that
-recommends AT&amp;T&rsquo;s non-free software packages; you should not refer to
-a page <var>p</var> that links to AT&amp;T&rsquo;s site presenting it as a place to get
-some non-free program, because that part of the page <var>p</var> itself
-recommends and legitimizes the non-free program.  However, that <var>p</var>
-contains a link to AT&amp;T&rsquo;s web site for some other purpose (such as
-long-distance telephone service) is not an objection against it.
+<p>You should not refer to AT&amp;T&rsquo;s web site if that recommends AT&amp;T&rsquo;s
+non-free software packages; you should not refer to a page <var>p</var>
+that links to AT&amp;T&rsquo;s site presenting it as a place to get some
+non-free program, because that part of the page <var>p</var> itself
+recommends and legitimizes the non-free program.
 </p>
-<p>A web page recommends a program in a particularly strong way if it
-requires users to run that program in order to use the page.  Many
-pages contain Javascript code which they recommend in this way.  This
-Javascript code may be free or nonfree, but nonfree is the usual case.
+<p>However, if <var>p</var> contains a link to AT&amp;T&rsquo;s web site for some other
+purpose (such as long-distance telephone service), that is no reason
+you should not link to <var>p</var>.
+</p>
+<p>A web page recommends a program in an implicit but particularly strong
+way if it requires users to run that program in order to use the page.
+Many pages contain Javascript code which they recommend in this way.
+This Javascript code may be free or nonfree, but nonfree is the usual
+case.
 </p>
 <p>If the purpose for which you would refer to the page cannot be carried
 out without running nonfree Javascript code, then you should not refer

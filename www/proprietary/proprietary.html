@@ -14,25 +14,47 @@
 <!--
 #skiplinks .button { float: left; margin: .5em; }
 #skiplinks .button a { display: inline-block; }
+#about-section { font-size: 1.1em; font-style: italic; }
 table#TOC {
    display: block;
    max-width: 100%;
    overflow: auto;
+   border: .2em solid #e0dfda;
    margin: 2.5em auto;
-   background: #f5f5f5;
 }
-#TOC th { font-size: 1.1em; }
-#TOC th, #TOC td { padding: .7em; text-align: center; }
-#TOC ul { padding-bottom: .5em; }
-#TOC ul li { margin: .5em 0; list-style: none; }
+#TOC th, #TOC td {
+   text-align: center;
+   padding: .7em;
+   border-collapse: collapse;
+}
+#TOC th {
+   vertical-align: middle;
+   font-size: 1.1em;
+   font-weight: bold;
+   background: #fffae0;
+}
+#TOC td {
+   vertical-align: top;
+}
+#TOC ul { padding-top: .5em; margin: 0; }
+#TOC ul li { padding-bottom: .5em; margin: 0; list-style: none; }
 #TOC ol { text-align: left; margin: 0; }
 #TOC ol li { margin: .5em 5%; }
+#TOC a, #TOC a:visited,
+ #skiplinks a, #skiplinks a:visited {
+   color: #004caa;
+   text-decoration: none;
+}
+#TOC a { text-decoration: none; }
+#TOC a:hover { text-decoration: underline; }
 -->
 </style>
 <style type="text/css" media="print,screen">
-#TOC { width: 55em; }
+  .reduced-width { width: 55em; }
 </style>
 <!--#include virtual="/server/banner.html" -->
+<div class="reduced-width">
+
 <h2>Proprietary Software Is Often Malware</h2>
 
 <div id="skiplinks">
@@ -41,6 +63,7 @@ table#TOC {
 </div>
 <div style="clear: both"></div>
 
+<div id="about-section">
 <p>Proprietary software, also called nonfree software,
 means software that doesn't
 <a href="/philosophy/free-sw.html">respect users' freedom and
@@ -63,9 +86,11 @@ more legitimate.</p>
 <p>Yielding to that temptation has become ever more frequent; nowadays
 it is standard practice.  Modern proprietary software is typically
 a way to be had.</p>
+<hr class="thin" />
+</div>
 
-<p>As of April, 2019, the pages in this directory list around 400
-instances of malicious functionalities (with more than 450 references to
+<p>As of October, 2019, the pages in this directory list around 400
+instances of malicious functionalities (with more than 500 references to
 back them up), but there are surely thousands more we don't know about.</p>
 
 <table id="TOC">
@@ -75,7 +100,7 @@ back them up), but there are surely thousands more we don't know about.</p>
  </tr>
  <tr>
   <td>
-   <ul>
+   <ul class="columns">
     <li><a href="/proprietary/proprietary-addictions.html">Addictions</a></li>
     <li><a href="/proprietary/proprietary-back-doors.html">Back doors</a>&nbsp;(<a href="#f1">1</a>)</li>
     <li><a href="/proprietary/proprietary-censorship.html">Censorship</a></li>
@@ -145,60 +170,129 @@ of mistreatment.  The way to avoid them is by insisting on
 by its users, they have a pretty good defense against malicious
 software functionality.</p>
 
-
 <h3 id="latest">Latest additions</h3>
 
 <ul class="blurbs">
-  <li id="M201909090">
-    <p>Some nonfree period-tracking apps including MIA Fem and Maya <a
-    href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem">
-    send intimate details of users' lives to Facebook</a>.</p>
+  <li id="M201803210">
+    <p>Some <span>social networking</span> apps are <a
+    href="https://www.jeffbullas.com/facebook-creates-addiction/">
+    designed to get users addicted</a>. These try to merge into your daily
+    routine by exploiting social pressure and your natural desire for
+    socialization, converting habitual gestures into thorough addiction. As
+    already noted for games, addictiveness is essentially based on random
+    rewards. In the present case, the rewards are messages from friends
+    and followers, &ldquo;likes,&rdquo; news, interesting videos, etc. The
+    software is designed to trigger users' desire for these rewards,
+    and keep this desire alive as long as possible.</p>
+
+    <ul>
+      <li>By default, notifications are sent every time a new item comes
+      in, instead of, say, once a day. They are associated with sounds or
+      vibrations which make them even more compelling. (Remember Pavlov's
+      experiments with rats.) These triggers are often opt-out, and many
+      users don't try to turn them off. They are most effective when the
+      app is installed on a mobile device which is always on and never
+      leaves the user. As a side effect, they may contribute to the <a
+      href="https://www.psychologytoday.com/us/blog/reading-between-the-headlines/201307/smartphone-addiction">
+      addictiveness of &ldquo;smart&rdquo; phones</a>.</li>
+
+      <li>Users are served selected material
+      that is likely to interest   them, based on <a
+      href="https://theconversation.com/facebook-is-killing-democracy-with-its-personality-profiling-data-93611">
+      profiling</a>. (This paves the way to <a
+      href="/proprietary/proprietary-manipulation.html">manipulation</a>,
+      by the way.)</li>
+
+      <li>The app interface is designed to make   users
+      stay on the site as long as possible, using <a
+      href="https://uxplanet.org/ux-infinite-scrolling-vs-pagination-1030d29376f1">
+      infinite scrolling</a> for example.</li>
+
+      <li>The company that owns the social network tries
+      to cover   users' needs as extensively as possible, by <a
+      href="https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Facebook">
+      acquiring other companies</a> if needed. Once users
+      have concentrated   most of their online activities and
+      a lot of their personal data on   a single platform (or
+      a set of platforms that belong to the same   group), they find it <a
+      href="https://www.theguardian.com/lifeandstyle/2018/jan/01/antisocial-media-why-decided-cut-back-facebook-instagram">
+      almost impossible to leave</a>. And even if they wanted to, they
+      would have a hard time digging out the relevant options, and the
+      app would aggressively nag them to stay.</li>
+    </ul>
+
+    <p>A good way to minimize the risk of addiction, short of avoiding
+    social media altogether, is to turn off notifications and leave as
+    little as possible of your own data on the platform.</p>
   </li>
 
-  <li id="M201909160">
-    <p>Tesla users claim Tesla <a
-    href="https://www.reuters.com/article/us-tesla-battery/tesla-owner-lawsuit-claims-software-update-fraudulently-cut-battery-capacity-idUSKCN1UY2TW">force-installed
-    software to cut down on battery range</a>, rather than replace the
-    defective batteries. Tesla did this to avoid having to run their
-    warranty.</p>
-
-    <p>This means that proprietary software can potentially be a way to
-    commit perjury with impunity.</p>
+  <li id="M201910131">
+    <p>Safari occasionally <a
+    href="https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/">
+    sends browsing data from Apple devices in China to the Tencent Safe
+    Browsing service</a>, to check URLs that possibly correspond to
+    &ldquo;fraudulent&rdquo; websites. Since Tencent collaborates
+    with the Chinese government, its Safe Browsing black list most certainly
+    contains the websites of political opponents. By linking the requests
+    originating from single IP addresses, the government can identify
+    dissenters in China and Hong Kong, thus endangering their lives.</p>
   </li>
 
-  <li id="M201908220">
-    <p>ChromeBooks are programmed for obsolescence:
-    ChromeOS has a universal back door that is used for updates and <a
-    href="https://www.theregister.co.uk/2019/08/22/buying_a_chromebook_dont_forget_to_check_when_it_expires/">
-    ceases to operate at a predefined date</a>. From then on, there
-    appears to be no support whatsoever for the computer.</p>
+  <li id="M201904080">
+    <p>Apple plans to require that <a
+    href="https://www.macrumors.com/2019/04/08/mac-apps-notarization-macos-10-14-5/">
+    all application software for MacOS be approved by Apple first</a>.</p>
 
-    <p>In other words, when you stop getting screwed by the back door,
-    you start getting screwed by the obsolescence.</p>
+    <p>Offering a checking service as an option could be
+    useful and would not be wrong.  Requiring users to get
+    Apple's approval is tyranny. Apple says the check will
+    only look for malware (not counting the malware that is <a
+    href="/proprietary/malware-apple.html#TOC">part of
+    the operating system</a>), but Apple could change that policy step
+    by step.  Or perhaps Apple will define malware to include any app
+    that China does not like.</p>
+
+    <p>For free software, this means users will need to get Apple's
+    approval after compilation.  This amounts to a system of surveilling
+    the use of free programs.</p>
   </li>
 
-  <li id="M201908210">
-    <p>Microsoft recorded users of Xboxes and had <a
-    href="https://www.vice.com/en_us/article/43kv4q/microsoft-human-contractors-listened-to-xbox-owners-homes-kinect-cortana">
-    human workers listen to the recordings</a>.</p>
+  <li id="M201910130">
+    <p>The Chinese Communist Party's &ldquo;Study
+    the Great Nation&rdquo; app requires users to grant it <a
+    href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962">
+    access to the phone's microphone, photos, text messages, contacts, and
+    internet history</a>, and the Android version was found to contain a
+    back-door allowing developers to run any code they wish in the users'
+    phone, as &ldquo;superusers.&rdquo; Downloading and using this
+    app is mandatory at some workplaces.</p>
 
-    <p>Morally, we see no difference between having human workers listen and
-    having speech-recognition systems listen.  Both intrude on privacy.</p>
+    <p>Note: The <a
+    href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html">
+    Washington Post version of the article</a> (partly obfuscated, but
+    readable after copy-pasting in a text editor) includes a clarification
+    saying that the tests were only performed on the Android version
+    of the app, and that, according to Apple, &ldquo;this kind of
+    &lsquo;superuser&rsquo; surveillance could not be conducted on
+    Apple's operating system.&rdquo;</p>
   </li>
 
-  <li id="M201909060">
-    <p>Keeping track of who downloads a proprietary
-    program is a form of surveillance.  There is a
-    proprietary program for adjusting a certain telescopic rifle sight. <a
-    href="https://www.forbes.com/sites/thomasbrewster/2019/09/06/exclusive-feds-demand-apple-and-google-hand-over-names-of-10000-users-of-a-gun-scope-app/">
-    A US prosecutor has demanded the list of all the 10,000 or more people
-    who have installed it</a>.</p>
+  <li id="M201910070">
+    <p>Apple <a
+    href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html">
+    censors the Taiwan flag in iOS</a> on behalf of the Chinese
+    government. When the region is set to Hong Kong, this flag is not
+    visible in the emoji selection widget but is still accessible. When the
+    region is set to mainland China, all attempts to display it will result
+    in the &ldquo;empty emoji&rdquo; icon as if the flag never existed.</p>
 
-    <p>With a free program there would not be a list of who has installed
-    it.</p>
+    <p>Thus, not only does Apple use the App Store as an instrument
+    of censorship, it also uses the iThing operating system for that
+    purpose.</p>
   </li>
 </ul>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -257,7 +351,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/18 15:41:07 $
+$Date: 2019/11/19 14:16:24 $
 <!-- timestamp end -->
 </p>
 </div>

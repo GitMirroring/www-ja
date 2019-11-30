@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -9,23 +10,47 @@
 -->
 <title>Proprietary Tethers
 - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
  <!--#include virtual="/proprietary/po/proprietary-tethers.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Tethers</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Tethers</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Tethers</h2>
 
-<p><a href="/proprietary/proprietary.html">Other examples of proprietary malware</a></p>
-
-<div class="comment">
+<div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
 href="/philosophy/free-software-even-more-important.html">that is the
-basic injustice</a>. The developers often exercise that power to the
-detriment of the users they ought to serve.</p>
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
-<p>Tethering a product or program to a specific server is an injustice
-in itself.  This page reports instances where tethering was used to
-harm the users directly.</p>
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
+
+<div id="about-page">
+<p>Tethering a product or program means designing it to work only by
+communicating with a specific server.  That is always an injustice
+since it means you can't use the program without that server.  It is
+also a secondary injustice if you can't communicate with the server in
+another way.</p>
+
+<p>In some cases, tethering is used to do specific nasty things to the
+users.  This page reports instances where tethering was used to harm
+the users directly.</p>
+</div>
 
 <div class="important">
 <p>If you know of an example that ought to be in this page but isn't
@@ -34,7 +59,7 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
-</div>
+
 <div class="column-limit" id="proprietary-tethers"></div>
 
 <ul class="blurbs">
@@ -137,6 +162,14 @@ to serve as specific substantiation.</p>
     a temptation to commit sabotage.</p>
   </li>
 
+  <li id="M201708310">
+    <p>The recent versions of Microsoft Office require the user to <a
+    href="https://products.office.com/en-us/microsoft-office-for-home-and-school-faq?legRedir=true&amp;CorrelationId=c9c5b549-11ad-4f71-bf81-b7e069fdb372">
+    connect to Microsoft servers at least every thirty-one
+    days</a>. Otherwise, the software will refuse to edit any documents
+    or create new ones. It will be restricted to viewing and printing.</p>
+  </li>
+
   <li id="M201705180">
     <p>Bird and rabbit pets were implemented for Second
     Life by a company that tethered their food to a server.  <a
@@ -200,6 +233,7 @@ to serve as specific substantiation.</p>
   </li>
 </ul>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -258,7 +292,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/18 16:30:46 $
+$Date: 2019/11/19 07:01:53 $
 <!-- timestamp end -->
 </p>
 </div>

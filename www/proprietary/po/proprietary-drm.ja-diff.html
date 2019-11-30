@@ -12,6 +12,7 @@ span.inserted { background-color: #2f2; color: #000; }
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
 &lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit &lt;ul class="blurbs"&gt;!
@@ -20,20 +21,38 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary DRM - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
 &lt;!--#include virtual="/proprietary/po/proprietary-drm.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;h2&gt;Proprietary DRM&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Proprietary DRM&lt;/h2&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
+&lt;div class="article"&gt;
+&lt;p class="edu-breadcrumb"&gt;</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary.html"&gt;Other examples of proprietary</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary.html"&gt;Proprietary</em></ins></span> malware&lt;/a&gt; <span class="inserted"><ins><em>&rarr;
+DRM&lt;/p&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;!--#endif --&gt;
+&lt;!--#endif --&gt;
+&lt;h2 id="main-heading"&gt;Proprietary DRM&lt;/h2&gt;
 
-&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;
-
-<span class="inserted"><ins><em>&lt;div class="comment"&gt;</em></ins></span>
+&lt;div id="about-dir"&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
 href="/philosophy/free-software-even-more-important.html"&gt;that is the
-basic injustice&lt;/a&gt;. The developers often exercise that power to the
-detriment of the users they ought to serve.&lt;/p&gt;
+basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and manufacturers</em></ins></span> often exercise
+that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
+<span class="inserted"><ins><em>&lt;p&gt;This typically takes the form of malicious functionalities.&lt;/p&gt;
+&lt;hr class="thin" /&gt;
+&lt;/div&gt;
+
+&lt;div id="about-page"&gt;</em></ins></span>
 &lt;p&gt;Here are examples of proprietary programs and systems that
 implement &lt;em&gt;digital restrictions management&lt;/em&gt; (DRM):
 functionalities designed intentionally to restrict what users can do.
@@ -47,6 +66,7 @@ the handcuffs.  Instead of these laws, DRM <span class="removed"><del><strong>it
 Please support our campaign
 to &lt;a href="http://DefectiveByDesign.org/"&gt;abolish DRM&lt;/a&gt;.
 &lt;/p&gt;
+&lt;/div&gt;
 
 &lt;div class="important"&gt;
 &lt;p&gt;If you know of an example that ought to be in this page but isn't
@@ -55,7 +75,7 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+
 &lt;div class="column-limit" id="proprietary-drm"&gt;&lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
@@ -152,10 +172,10 @@ to serve as specific substantiation.&lt;/p&gt;
     brick it if an &ldquo;unauthorized&rdquo; repair shop fixes it&lt;/a&gt;.
     &ldquo;Unauthorized&rdquo; essentially means anyone besides Apple.&lt;/p&gt;
 
-    &lt;p&gt;The article uses the term &ldquo;lock&rdquo;
+    &lt;p&gt;&lt;small&gt;(The article uses the term &ldquo;lock&rdquo;
     to describe the DRM, but we prefer</em></ins></span> to <span class="inserted"><ins><em>use the term &lt;a
     href="/philosophy/words-to-avoid.html#DigitalLocks"&gt; digital
-    handcuffs&lt;/a&gt;.&lt;/p&gt;
+    handcuffs&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201702020"&gt;
@@ -239,9 +259,12 @@ facilities specifically to support DRM.&lt;/a&gt;&lt;/p&gt;</strong></del></span
 href="https://www.techdirt.com/articles/20151214/07452133070/lightbulb-drm-philips-locks-purchasers-out-third-party-bulbs-with-firmware-update.shtml"&gt;
 have</strong></del></span> <span class="inserted"><ins><em>had initially</em></ins></span> been
     designed <span class="removed"><del><strong>not</strong></del></span> to interact with other companies' smart 
-<span class="removed"><del><strong>lightbulbs&lt;/a&gt;.&lt;/p&gt;
+<span class="removed"><del><strong>lightbulbs&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>light bulbs, but &lt;a
+    href="https://www.techdirt.com/articles/20151214/07452133070/lightbulb-drm-philips-locks-purchasers-out-third-party-bulbs-with-firmware-update.shtml"&gt;
+    later the company updated the firmware to disallow
+    interoperability&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
 
-&lt;p&gt;If a product is &ldquo;smart&rdquo;, and you didn't build it, it is 
+    &lt;p&gt;If a product is &ldquo;smart&rdquo;, and you <span class="removed"><del><strong>didn't build it, it is 
 cleverly serving its manufacturer &lt;em&gt;against you&lt;/em&gt;.&lt;/p&gt;
 &lt;/li&gt;
 
@@ -265,24 +288,19 @@ other malicious functionalities&lt;/a&gt;.
 
 &lt;li&gt;
 &lt;p&gt;&lt;a href="http://arstechnica.com/apple/2007/08/aacs-tentacles/"&gt;DRM
-in Windows&lt;/a&gt;, introduced to cater to</strong></del></span> <span class="inserted"><ins><em>light bulbs, but</em></ins></span> &lt;a <span class="removed"><del><strong>href="#bluray"&gt;Bluray&lt;/a&gt;
-disks.  (The article talks about how the same malware would</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.techdirt.com/articles/20151214/07452133070/lightbulb-drm-philips-locks-purchasers-out-third-party-bulbs-with-firmware-update.shtml"&gt;</em></ins></span>
-    later <span class="removed"><del><strong>be
-introduced in MacOS.  That had not been done at</strong></del></span> the <span class="removed"><del><strong>time, but it was
+in Windows&lt;/a&gt;, introduced to cater to &lt;a href="#bluray"&gt;Bluray&lt;/a&gt;
+disks.  (The article talks about how the same malware would later be
+introduced in MacOS.  That had not been done at the time, but it was
 done subsequently.)
 &lt;/p&gt;
 &lt;/li&gt;
 
 &lt;li&gt;
 &lt;p&gt;&lt;a href="https://www.eff.org/deeplinks/2008/11/apple-downgrades-macbook-video-drm"&gt;DRM
-in MacOS&lt;/a&gt;.  This article focuses on</strong></del></span> <span class="inserted"><ins><em>company updated</em></ins></span> the <span class="removed"><del><strong>fact that a new model of
-Macbook introduced a requirement for monitors</strong></del></span> <span class="inserted"><ins><em>firmware</em></ins></span> to <span class="removed"><del><strong>have malicious
-hardware, but DRM software in MacOS</strong></del></span> <span class="inserted"><ins><em>disallow
-    interoperability&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;If a product</em></ins></span> is <span class="removed"><del><strong>involved in activating the
-hardware.  The software for accessing iTunes</strong></del></span> <span class="inserted"><ins><em>&ldquo;smart&rdquo;, and you didn't build it,
+in MacOS&lt;/a&gt;.  This article focuses on the fact that a new model of
+Macbook introduced a requirement for monitors to have malicious
+hardware, but DRM software in MacOS is involved in activating the
+hardware.  The software for accessing iTunes</strong></del></span> <span class="inserted"><ins><em>didn't build it,
     it</em></ins></span> is <span class="removed"><del><strong>also responsible.
 &lt;/p&gt;
 
@@ -373,12 +391,12 @@ DRM in Flash Player&lt;/a&gt;.
 
   <span class="inserted"><ins><em>&lt;li id="M200811210"&gt;</em></ins></span>
     &lt;p&gt;&lt;a <span class="removed"><del><strong>href="https://www.eff.org/deeplinks/2013/11/drm-cars-will-drive-consumers-crazy"&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.eff.org/deeplinks/2008/11/apple-downgrades-macbook-video-drm"&gt;
-    DRM (digital restrictions mechanisms) in MacOS&lt;/a&gt;. This article
+    <span class="inserted"><ins><em>href="https://www.eff.org/deeplinks/2008/11/apple-downgrades-macbook-video-drm"&gt;</em></ins></span>
+    DRM <span class="inserted"><ins><em>(digital restrictions mechanisms)</em></ins></span> in <span class="removed"><del><strong>Cars Will Drive Consumers Crazy&lt;/a&gt;.
+&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>MacOS&lt;/a&gt;. This article
     focuses on the fact that a new model of Macbook introduced a
-    requirement for monitors to have malicious hardware, but</em></ins></span> DRM <span class="inserted"><ins><em>software</em></ins></span>
-    in <span class="removed"><del><strong>Cars Will Drive Consumers Crazy&lt;/a&gt;.
-&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>MacOS is involved in activating the hardware. The software for
+    requirement for monitors to have malicious hardware, but DRM software
+    in MacOS is involved in activating the hardware. The software for
     accessing iTunes is also responsible.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -416,6 +434,7 @@ DRM in Flash Player&lt;/a&gt;.
   &lt;/li&gt;
 &lt;/ul&gt;
 
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -475,7 +494,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/09/07 13:29:58 $
+$Date: 2019/11/18 15:05:18 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

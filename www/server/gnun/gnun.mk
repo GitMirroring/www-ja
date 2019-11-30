@@ -56,6 +56,7 @@ optional-templates :=	education/education-menu \
 			licenses/fsf-licensing \
 			manual/allgnupkgs \
 			philosophy/philosophy-menu \
+			proprietary/proprietary-menu \
 			planetfeeds \
 			server/fs-gang \
 			server/home-pkgblurbs \
@@ -281,6 +282,8 @@ graphics :=	3dbabygnutux \
 		digital-restrictions-management \
 		dog \
 		emacs-ref \
+		freedo  \
+		freedo_on_the_beach \
 		freedom \
 		freedom-reflection \
 		free-software-dealers \
@@ -311,8 +314,10 @@ graphics :=	3dbabygnutux \
 		gnusvgart \
 		graphics \
 		groff-head \
+		happy_gnu_year_2019 \
 		heckert_gnu \
 		hitflip-gnu \
+		holiday_deliveries \
 		httptunnel-logo \
 		hurd_mf \
 		jesus-cartoon \

@@ -7,7 +7,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="guix"
+<!--#set var="DISTRO" value="hyperbola"
 -->
 <!--#endif -->
 
@@ -69,7 +69,6 @@ h2.first {
    padding-bottom: .2em;
 }
 .thumbs td {
-   width: 33.3%;
    vertical-align: top;
    padding: .1em;
    border: 0;
@@ -217,15 +216,17 @@ plus sur GNU, voir ci-dessous</a>.</p>
 <div style="clear: left"></div>
 
 <div id="gnu-linux">
-<!--#if expr="$DISTRO = trisquel8" -->
+<!--#if expr="$DISTRO = dragora" -->
 <div class="screenshot">
- <a href="/distros/screenshots/trisquel8-mate.jpg"><img
-   src="/distros/screenshots/trisquel8-mate-medium.jpg"
-   alt="&nbsp;[Capture d'écran de Trisquel&nbsp;8 avec le bureau MATE]&nbsp;" /></a>
+ <a href="/distros/screenshots/dragora-ice.png"><img
+   src="/distros/screenshots/dragora-ice.png"
+   alt="&nbsp;[Capture d'écran de Dragora&nbsp;3.0-beta1 avec le gestionnaire de
+fenêtres IceWM]&nbsp;" /></a>
 </div>
-<p><small><a href="https://trisquel.info">Trisquel&nbsp;8</a> avec le bureau <a
-href="https://mate-desktop.org/">MATE</a>, le navigateur web Abrowser et
-l'éditeur de dessin vectoriel Inkscape</small></p>
+<p><small><a
+href="https://dragora.org/en/index.html">Dragora&nbsp;3.0-beta1</a> avec un
+gestionnaire de fenêtres <a href="https://ice-wm.org/">IceWM</a>
+personnalisé</small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = guix" -->
@@ -239,7 +240,20 @@ href="https://www.gnome.org/">GNOME&nbsp;3</a>, le navigateur web Epiphany,
 le lecteur vidéo Totem et l'émulateur de terminal de GNOME</small></p>
 <!--#endif
 -->
-<!--#if expr="$DISTRO = pureos8" -->
+<!--#if expr="$DISTRO = hyperbola" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/hyperbola-i3.png"><img
+   src="/distros/screenshots/hyperbola-i3.png"
+   alt="&nbsp;[Capture d'écran de Hyperbola avec le gestionnaire de fenêtres
+i3]&nbsp;" /></a>
+</div>
+<p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> avec le
+<a href="https://i3wm.org/">gestionnaire de fenêtres i3 window manager</a>,
+l'émulateur de terminal cool-retro-term , l'éditeur d'image Gimp et le
+navigateur web Iceweasel-UXP</small></p>
+<!--#endif
+-->
+<!--#if expr="$DISTRO = pureos" -->
 <div class="screenshot">
  <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
    src="/distros/screenshots/gnome3-medium.jpg"
@@ -248,28 +262,48 @@ le lecteur vidéo Totem et l'émulateur de terminal de GNOME</small></p>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a> avec le bureau <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>, le navigateur web
 PureBrowser et l'éditeur d'image Gimp</small></p>
-
+<!--#endif
+-->
+<!--#if expr="$DISTRO = trisquel" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/trisquel8-mate.jpg"><img
+   src="/distros/screenshots/trisquel8-mate-medium.jpg"
+   alt="&nbsp;[Capture d'écran de Trisquel&nbsp;8 avec le bureau MATE]&nbsp;" /></a>
+</div>
+<p><small><a href="https://trisquel.info">Trisquel&nbsp;8</a> avec le bureau <a
+href="https://mate-desktop.org/">MATE</a>, le navigateur web Abrowser et
+l'éditeur de dessin vectoriel Inkscape</small></p>
 <!--#endif -->
+</div>
+
 <table class="thumbs">
  <tr class="image">
-  <td><a href="/home.html?distro=trisquel8#gnu-linux"><img
-   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
-   alt="&nbsp;[Capture d'écran de Trisquel&nbsp;8 avec le bureau MATE]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=dragora#gnu-linux"><img
+   src="/distros/screenshots/dragora-ice-thumb.jpg"
+   alt="&nbsp;[Capture d'écran de Dragora&nbsp;3.0-beta1 avec le gestionnaire de
+fenêtres IceWM]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[Capture d'écran de GuixSD&nbsp;0.15 avec le bureau
-GNOME&nbsp;3]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=pureos8#gnu-linux"><img
+   alt="&nbsp;[Capture d'écran de Guix&nbsp;0.15 avec le bureau GNOME&nbsp;3]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
+   src="/distros/screenshots/hyperbola-i3-thumb.jpg"
+   alt="&nbsp;[Capture d'écran de Hyperbola&nbsp;0.3 avec le gestionnaire de
+fenêtres i3]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=pureos#gnu-linux"><img
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[Capture d'écran de PureOS&nbsp;8 avec le bureau GNOME&nbsp;3]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=trisquel#gnu-linux"><img
+   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
+   alt="&nbsp;[Capture d'écran de Trisquel&nbsp;8 avec le bureau MATE]&nbsp;" /></a></td>
  </tr>
  <tr class="caption">
-  <td><small>Trisquel&nbsp;8 &amp; MATE</small></td>
-  <td><small>Guix &amp; GNOME&nbsp;3</small></td>
-  <td><small>PureOS&nbsp;8 &amp; GNOME&nbsp;3</small></td>
+  <td><small>Dragora / IceWM</small></td>
+  <td><small>Guix / GNOME3</small></td>
+  <td><small>Hyperbola / i3</small></td>
+  <td><small>PureOS / GNOME3</small></td>
+  <td><small>Trisquel / MATE</small></td>
  </tr>
 </table>
-</div>
 
 <p class="button btn-right">
   ... ou <a
@@ -356,17 +390,20 @@ développer parce que c'est un projet technique intéressant.</p>
 <!-- /first-column -->
 <div class="second-column">
 
+<div class="emph-box beige">
+<p><strong>Le projet GNU invite les membres de la communauté à se montrer
+courtois, accueillants et bienveillants dans leurs échanges. Voir la <a
+href="/philosophy/kind-communication.html">Charte de GNU pour une
+communication bienveillante</a></strong>.</p>
+</div>
+
 <div id="Flashes" class="emph-box white">
-<h3><a href="https://planet.gnu.org/">Planet GNU</a> <a
-href="http://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>Planet GNU <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS Feed" /></a></h3>
 <div class="ltr">
 
 <!--#include virtual="/planetfeeds.fr.html" -->
 </div>
-<p>Tenez-vous au courant avec <a href="http://planet.gnu.org/">Planet GNU</a>
-et la <a href="/software/recent-releases.html">liste des publications
-récentes de GNU</a>.</p>
 </div>
 
 <div id="Action" class="emph-box beige">
@@ -537,7 +574,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2019/09/14 19:29:06 $
+$Date: 2019/11/06 17:29:37 $
 
 <!-- timestamp end -->
 </p>

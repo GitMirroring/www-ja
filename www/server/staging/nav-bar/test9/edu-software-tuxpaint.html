@@ -1,51 +1,49 @@
-<!--#include virtual="/server/html5-header.html" -->
-<!-- Parent-Version: 1.77 -->
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.79 -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
-
 <title>Tux Paint
 - GNU Project - Free Software Foundation</title>
-
-<!--#include virtual="/education/po/edu-software-tuxpaint.translist" -->
-
+<link rel="stylesheet" type="text/css" href="/server/staging/education.css" media="screen" />
 <style type="text/css" media="screen,print">
 <!--
-#content .stamp { float: right; width: 12em; margin: 0 1em; }
-#content .stamp img, #content .stamp p {
-   width: 100%; padding: 0; margin: 0;
+#navlinks {
+   background: #f3fbea;
 }
-#content .stamp p { margin-bottom: 2em; font-style: italic; }
-@media (max-width: 50em) {
-   #content #flowers { width: 14em; float: right; }
+.pict {
+   width: 24em;
+   border: .2em solid #bbb;
+   margin: 2em auto;
 }
-@media (max-width: 37em) {
-   #content #flowers { width: 100%; }
-   #content .stamp { float: none; margin: auto; }
+.stamp {
+   display: inline-block;
+   vertical-align: top;
+   width: 10.8em;
+   padding: 0 .5em 1em;
+}
+.stamp img, #content .stamp p {
+   width: 100%;
+   padding: 0;
+   margin: 0;
+}
+.stamp p {
+   font-size: .9em;
+   font-style: italic;
+}
+@media (max-width: 35em) {
+   #flowers {
+      width: 11.8em;
+   }
 }
 -->
 </style>
-
-<!--#include virtual="/server/staging/nav-bar/test9/banner.html" -->
-
-<div id="education-content">
-
-<!-- begin edu navigation bar -->
-<ul id="edu-navigation">
-  <li><a href="/education/edu-contents.html">Education Contents</a></li>
-  <li><a href="/education/edu-cases.html">Case Studies</a></li>
-  <li class="active"><a href="/education/edu-resources.html">Educational 
-      Resources</a></li>
-  <li><a href="/education/edu-projects.html">Education Projects</a></li>
-  <li><a href="/education/edu-faq.html">FAQ</a></li>
-  <li><a href="/education/edu-team.html">The Education Team</a></li>
-</ul><!-- end edu navigation bar -->
-
-</div> <!-- id="edu-content" -->
-
+<!--#include virtual="/education/po/edu-software-tuxpaint.translist" -->
+<!--#include virtual="/server/staging/banner.html" -->
+<!--#include virtual="/server/staging/education-menu.html" -->
+<div class="article">
 <p class="edu-breadcrumb"><a href="/education/education.html">Education</a> &rarr; 
 <a href="/education/edu-resources.html">Educational Resources</a> &rarr; 
 <a href="/education/edu-software.html">Educational Free Software</a> &rarr;
 Tux Paint</p>
-
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -53,20 +51,11 @@ Tux Paint</p>
 <!--#include virtual="/server/top-addendum.html" -->
 <!--#endif -->
 <!--#endif -->
-
-<h2 class="c">Tux Paint</h2>
+<h2  id="main-heading" class="c">Tux Paint</h2>
 
 <h3>Description</h3>
 
-<div class="landscape">
-
-<!-- GNUN: localize URL /education/misc/tuxpaint-start-sm.png, /education/misc/tuxpaint-start.png -->
-
-<a href="/education/misc/tuxpaint-start.png">
-<img src="/education/misc/tuxpaint-start-sm.png" 
-alt="Screenshot of the Tux Paint interface."/></a>
-</div>
-
+<div class="announcement italic">
 <p>Tux Paint is a cross-platform drawing program created specifically 
 for children. Little kids as young as 3 years old have no difficulty in 
 finding their way around its clear and intuitive interface which 
@@ -75,12 +64,20 @@ the child can easily recognize them. At the center of the screen there
 is a white canvas for the child to draw making use of a wide variety of
 tools and paint brushes. As a start, the child can load outlined 
 pictures to be colored, as in a coloring-book.</p>
+</div>
 
 <p>The program includes all of the most common drawing tools such as 
 lines and brushes for free-hand drawing and coloring, geometric shapes, 
 sizing, an eraser, the "Redo" and "Undo" options, plus sound that plays 
 while painting and a special tool called "Magic" for impressive effects: 
 rainbow, glitter, chalk, blur, flip, and more.</p>
+
+<div class="pict">
+<!-- GNUN: localize URL /education/misc/tuxpaint-start-sm.png, /education/misc/tuxpaint-start.png -->
+<a href="/education/misc/tuxpaint-start.png">
+<img src="/education/misc/tuxpaint-start-sm.png" 
+alt="Screenshot of the Tux Paint interface."/></a>
+</div>
 
 <p>Along with the Magic tool, the other popular feature among children 
 is "Stamp", which contains loads of pictures and clip art that can 
@@ -98,16 +95,9 @@ result of contributions made by users from all over the world.</p>
 
 <p>To learn more: <a href="http://directory.fsf.org/project/TuxPaint/">
 FSF Directory</a>, <a href="http://tuxpaint.org">
-Tux Paint Official Website</a></p>                                                            
+Tux Paint Official Website</a></p>
 
 <h3>Who's Using It and How</h3>
-
-<div class="landscape">
-
-<a href="/education/misc/tuxpaint-stamps.jpg">
-<img src="/education/misc/tuxpaint-stamps-sm.jpg" 
-alt="Screenshot of the Tux Paint interface in Malayalam with native flowers."/></a>
-</div>
 
 <p>Comments by <a href="http://tuxpaint.org/comments/">home users</a>
 and stories from <a href="http://tuxpaint.org/schools/">schools</a>
@@ -122,6 +112,12 @@ one of the freedoms is that the user is allowed to install the program
 in as many work stations as needed, which is specially important for 
 schools.</p>
 
+<div class="pict">
+<a href="/education/misc/tuxpaint-stamps.jpg">
+<img src="/education/misc/tuxpaint-stamps-sm.jpg" 
+alt="Screenshot of the Tux Paint interface in Malayalam with native flowers."/></a>
+</div>
+
 <p>Another significant freedom that Free Software guarantees is the 
 freedom to modify the program so as to adapt it to the user's needs and 
 to redistribute copies of the modified version. It is thanks to this
@@ -129,29 +125,25 @@ freedom that Tux Paint is available in so many languages, including
 those spoken by minority groups. In fact, translations into less widely
 spoken languages have been provided by the users themselves. This is so
 because most of the time, companies whose business consists of
-development of non-free software adopt policies on the basis of market
+development of nonfree software adopt policies on the basis of market
 size: if the market is not large enough to ensure profit, they are
 generally reluctant to invest on it.</p>
 
-<div id="flowers">
+<div id="flowers" class="pict">
 <div class="stamp">
-
-<a href="/education/misc/appooppanthaady.jpg">
-<img src="/education/misc/appooppanthaady-sm.jpg"
-alt="Image of the Appooppan Thaady flower." /></a>
-
-<p class="c"><a href="/education/misc/appooppanthady.ogg">Listen</a> to a student 
-pronounce the name of the Appooppan Thaady flower in Malayalam.</p>
-</div> <!-- /stamp -->
-
-<div class="stamp">
-
 <a href="/education/misc/anthoorium.jpg">
 <img src="/education/misc/anthoorium-sm.jpg"
 alt="Image of the Anthoorium flower." /></a>
-
 <p class="c"><a href="/education/misc/anthoorium.ogg">Listen</a> to a student 
 pronounce the name of the Anthoorium flower in Malayalam.</p>
+</div> <!-- /stamp -->
+
+<div class="stamp">
+<a href="/education/misc/appooppanthaady.jpg">
+<img src="/education/misc/appooppanthaady-sm.jpg"
+alt="Image of the Appooppan Thaady flower." /></a>
+<p class="c"><a href="/education/misc/appooppanthady.ogg">Listen</a> to a student 
+pronounce the name of the Appooppan Thaady flower in Malayalam.</p>
 </div> <!-- /stamp -->
 </div> <!-- /#flowers -->
 
@@ -205,20 +197,20 @@ flora. Most importantly, they learned that anyone, even non programmers
 or children, can actually influence and improve information 
 technology when software freedom is granted.</p>
 
+<div class="infobox">
 <hr />
-
-<h4>Credits</h4>
-
+<h3>Credits</h3>
 <p>Images of the Tux Paint interface in Malayalam with native flowers, 
 of the Appooppan Thaady and Anthoorium flowers, as well as both sound
 files are courtesy of the Vocational Higher Secondary School Irimpanam
 and are licensed under CC-BY-SA, 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">
 Creative Commons Attribution-ShareAlike 3.0 Unported</a>.</p> 
-
+</div>
+</div>
 </div><!-- for id="content", starts in the include above -->
 
-<!--#include virtual="/server/staging/nav-bar/test9/footer-text.html" -->
+<!--#include virtual="/server/footer.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -247,7 +239,7 @@ README</a> for information on coordinating and submitting translations
 of this article.</p>
 </div>
 
-<p>Copyright &copy; 2011, 2012, 2014, 2015 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2011, 2012, 2014, 2016, 2019 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -257,7 +249,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2015/11/02 11:32:53 $
+$Date: 2019/11/27 11:26:06 $
 <!-- timestamp end -->
 </p>
 </div>

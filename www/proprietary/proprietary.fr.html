@@ -19,27 +19,49 @@
 <!--
 #skiplinks .button { float: left; margin: .5em; }
 #skiplinks .button a { display: inline-block; }
+#about-section { font-size: 1.1em; font-style: italic; }
 table#TOC {
    display: block;
    max-width: 100%;
    overflow: auto;
+   border: .2em solid #e0dfda;
    margin: 2.5em auto;
-   background: #f5f5f5;
 }
-#TOC th { font-size: 1.1em; }
-#TOC th, #TOC td { padding: .7em; text-align: center; }
-#TOC ul { padding-bottom: .5em; }
-#TOC ul li { margin: .5em 0; list-style: none; }
+#TOC th, #TOC td {
+   text-align: center;
+   padding: .7em;
+   border-collapse: collapse;
+}
+#TOC th {
+   vertical-align: middle;
+   font-size: 1.1em;
+   font-weight: bold;
+   background: #fffae0;
+}
+#TOC td {
+   vertical-align: top;
+}
+#TOC ul { padding-top: .5em; margin: 0; }
+#TOC ul li { padding-bottom: .5em; margin: 0; list-style: none; }
 #TOC ol { text-align: left; margin: 0; }
 #TOC ol li { margin: .5em 5%; }
+#TOC a, #TOC a:visited,
+ #skiplinks a, #skiplinks a:visited {
+   color: #004caa;
+   text-decoration: none;
+}
+#TOC a { text-decoration: none; }
+#TOC a:hover { text-decoration: underline; }
 -->
 
 </style>
 <style type="text/css" media="print,screen">
-#TOC { width: 55em; }
+  .reduced-width { width: 55em; }
 </style>
 
 <!--#include virtual="/server/banner.fr.html" -->
+<div class="reduced-width">
+
 <h2>Le logiciel privateur est souvent malveillant</h2>
 
 <div id="skiplinks">
@@ -48,6 +70,7 @@ table#TOC {
 </div>
 <div style="clear: both"></div>
 
+<div id="about-section">
 <p>On appelle logiciel privateur, ou logiciel non libre, un logiciel qui ne
 respecte pas <a href="/philosophy/free-sw.html">la liberté des utilisateurs
 et leur communauté</a>. Un programme privateur met son développeur ou son
@@ -69,10 +92,12 @@ légitime.</p>
 <p>Succomber à cette tentation devient de plus en plus fréquent ; c'est
 pratique courante de nos jours. Le logiciel privateur moderne est
 typiquement un moyen de mal se conduire.</p>
+<hr class="thin" />
+</div>
 
-<p>En avril 2019, les pages de ce répertoire dénombraient à peu près 400 cas de
-fonctionnalités malveillante (appuyés par plus de 450 références), mais il y
-en a sûrement des milliers d'autres dont nous ne savons rien.</p>
+<p>En octobre 2019, les pages de ce répertoire dénombraient à peu près 400 cas
+de fonctionnalités malveillante (appuyés par plus de 500 références), mais
+il y en a sûrement des milliers d'autres dont nous ne savons rien.</p>
 
 <table id="TOC">
  <tr>
@@ -81,7 +106,7 @@ en a sûrement des milliers d'autres dont nous ne savons rien.</p>
  </tr>
  <tr>
   <td>
-   <ul>
+   <ul class="columns">
     <li><a href="/proprietary/proprietary-addictions.html">Addiction</a></li>
     <li><a href="/proprietary/proprietary-back-doors.html">Portes dérobées</a> (<a
 href="#f1">1</a>)</li>
@@ -96,7 +121,7 @@ href="#f1">1</a>)</li>
     <li><a href="/proprietary/proprietary-jails.html">Prisons</a> (<a
 href="#f3">3</a>)</li>
     <li><a href="/proprietary/proprietary-manipulation.html">Manipulation</a></li>
-    <li><a href="/proprietary/proprietary-obsolescencen.html">Obsolescence</a></li>
+    <li><a href="/proprietary/proprietary-obsolescence.html">Obsolescence</a></li>
     <li><a href="/proprietary/proprietary-sabotage.html">Sabotage</a></li>
     <li><a href="/proprietary/proprietary-subscriptions.html">Abonnements</a></li>
     <li><a href="/proprietary/proprietary-surveillance.html">Surveillance</a></li>
@@ -138,8 +163,8 @@ limiter ce que les utilisateurs peuvent faire avec leurs ordinateurs.</li>
     <li id="f3"><em>Prison :</em>  système qui impose une censure aux programmes
 d'application.</li>
 
-    <li id="f4"><em>Ancrage à un serveur :</em>  nécessité d'une connexion fréquente ou
-permanente à un serveur.</li>
+    <li id="f4"><em>Ancrage :</em>  nécessité d'une connexion fréquente ou permanente à un
+serveur.</li>
 
     <li id="f5"><em>Tyrannie :</em>  rejet de tout système d'exploitation non « autorisé »
 par le fabricant.</li>
@@ -155,61 +180,131 @@ href="/philosophy/free-software-even-more-important.html">logiciel libre
 se défendre contre les fonctionnalités malveillantes puisque ce sont eux qui
 le contrôlent.</p>
 
-
 <h3 id="latest">Ajouts récents</h3>
 
 <ul class="blurbs">
-  <li id="M201909090">
-    <p>Certaines applis non libres surveillant le cycle menstruel, en particulier
-MIA Fem et Maya, <a
-href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem">envoient
-des détails intimes de la vie de leurs utilisatrices à Facebook</a>.</p>
+  <li id="M201803210">
+    <p>Certaines applis pour <span>réseaux sociaux</span> sont <a
+href="https://www.jeffbullas.com/facebook-creates-addiction/">conçues pour
+être addictives</a>. Elles tentent de s'immiscer dans votre vie de tous les
+jours en exploitant la pression sociale et votre désir naturel de
+socialisation, afin de convertir des gestes habituels en dépendance
+caractérisée. Comme dans le cas des jeux, leur pouvoir addictif est
+essentiellement basé sur des récompenses aléatoires. Il s'agit ici de
+messages d'amis ou followers, de likes, de nouvelles et vidéos
+intéressantes, etc. Le logiciel est conçu pour susciter un désir pour ces
+récompenses et le garder vivace le plus longtemps possible.</p>
+
+    <ul>
+      <li>Une notification est envoyée par défaut à chaque arrivée d'une nouvelle ou
+d'un message, plutôt que, disons, une fois par jour. Elle est associée à un
+son ou à une vibration qui la rend encore plus irrésistible (rappelez-vous
+les expériences de Pavlov avec les rats). Ce alarmes sont souvent actives
+par défaut et de nombreux utilisateurs n'essaient pas de les
+désactiver. Elles sont d'autant plus efficaces si l'appli est installée sur
+un appareil mobile qui est toujours allumé et ne quitte jamais
+l'utilisateur. Accessoirement, elle pourraient contribuer au <a
+href="https://www.psychologytoday.com/us/blog/reading-between-the-headlines/201307/smartphone-addiction">pouvoir
+addictif des téléphones « intelligents »</a>.</li>
+
+      <li>Les utilisateurs se voient proposer des documents correspondant à leur <a
+href="https://theconversation.com/facebook-is-killing-democracy-with-its-personality-profiling-data-93611">profil</a>,
+donc susceptibles d'éveiller leur intérêt (ce qui, incidemment, ouvre la
+voie à la <a
+href="/proprietary/proprietary-manipulation.html">manipulation</a>).</li>
+
+      <li>L'interface de l'appli est conçue pour inciter les utilisateurs à rester sur
+le site le plus longtemps possible, par exemple au moyen de techniques comme
+le <a
+href="https://uxplanet.org/ux-infinite-scrolling-vs-pagination-1030d29376f1">défilement
+continu</a>.</li>
+
+      <li>La société qui possède le réseau social essaie de couvrir les besoins des
+utilisateurs le plus complètement possible, au besoin en <a
+href="https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Facebook">rachetant
+d'autres sociétés</a>. Une fois que les utilisateurs ont rassemblé la
+plupart de leurs activités en ligne et une grande partie de leurs données
+personnelles sur une plateforme unique (ou un ensemble de plateformes
+appartenant au même groupe), ils constatent qu'il leur est <a
+href="https://www.theguardian.com/lifeandstyle/2018/jan/01/antisocial-media-why-decided-cut-back-facebook-instagram">presque
+impossible de partir</a>. Et même s'ils le voulaient, ils auraient beaucoup
+de mal à déterrer les options adéquates, et l'appli n'arrêterait pas de les
+harceler pour qu'ils restent.</li>
+    </ul>
+
+    <p>Une bonne manière de minimiser le risque de dépendance envers les réseaux
+sociaux, à part les fuir, est d'inactiver les notifications et de laisser le
+moins possible de données personnelles sur leurs plateformes.</p>
   </li>
 
-  <li id="M201909160">
-    <p>Les utilisateurs de voitures Tesla affirment que ce constructeur, plutôt que
-de remplacer les batteries défectueuses <a
-href="https://www.reuters.com/article/us-tesla-battery/tesla-owner-lawsuit-claims-software-update-fraudulently-cut-battery-capacity-idUSKCN1UY2TW">a
-installé de force un logiciel qui réduit leur autonomie</a>. Tesla a fait
-cela pour éviter d'avoir à les remplacer sous garantie.</p>
-
-    <p>Cela signifie qu'un logiciel privateur peut être un moyen de se parjurer en
-toute impunité.</p>
+  <li id="M201910131">
+    <p>Safari <a
+href="https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/">envoie
+parfois des données de navigation provenant d'appareils localisés en Chine à
+<cite>Tencent Safe Browsing</cite></a> pour vérifier les URL qui pourraient
+correspondre à des sites « frauduleux ». Puisque Tencent collabore avec le
+gouvernement chinois, sa liste noire contient certainement des sites
+d'opposants politiques. En reliant les requêtes provenant d'une même adresse
+IP, le gouvernement peut identifier les dissidents en Chine et à Hong Kong,
+ce qui met leur vie en danger.</p>
   </li>
 
-  <li id="M201908220">
-    <p>Les ChromeBooks sont programmés pour l'obsolescence: ChromeOS a une porte
-dérobée universelle qui est utilisée pour les mises à jour et <a
-href="https://www.theregister.co.uk/2019/08/22/buying_a_chromebook_dont_forget_to_check_when_it_expires/">cesse
-de fonctionner à une date prédéterminée</a>. Ensuite, il semble que
-l'ordinateur n'ait plus aucun suivi.</p>
+  <li id="M201904080">
+    <p>Apple a l'intention d'exiger que <a
+href="https://www.macrumors.com/2019/04/08/mac-apps-notarization-macos-10-14-5/">toutes
+les applications pour MacOS reçoivent son approbation préalable</a>.</p>
 
-    <p>En d'autres termes, quand vous cessez de vous faire avoir par la porte
-dérobée, vous commencez à vous faire avoir par l'obsolescence.</p>
+    <p>Proposer un service de vérification en option serait légitime et pourrait
+avoir son utilité. En revanche, exiger des utilisateurs qu'ils reçoivent
+l'approbation d'Apple est de la tyrannie. Apple dit que cette vérification
+ne fera que rechercher les programmes malveillants (à l'exclusion de ceux
+qui <a href="/proprietary/malware-apple.html#TOC">font partie du système
+d'exploitation</a>), mais Apple pourrait modifier cette pratique petit à
+petit, ou peut-être inclure parmi les programmes malveillants toute
+application qui ne plaît pas à la Chine.</p>
+
+    <p>Pour le logiciel libre, cela signifie que les utilisateurs devront obtenir
+l'approbation d'Apple après compilation. Cela équivaut à un système de
+surveillance de l'utilisation des programmes libres.</p>
   </li>
 
-  <li id="M201908210">
-    <p>Microsoft enregistrait les utilisateurs de Xbox et demandait à <a
-href="https://www.vice.com/en_us/article/43kv4q/microsoft-human-contractors-listened-to-xbox-owners-homes-kinect-cortana">des
-employés humains d'écouter les enregistrements</a>.</p>
+  <li id="M201910130">
+    <p>L'appli du parti communiste chinois « Étudie la grande nation » oblige les
+utilisateurs à lui <a
+href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962">donner
+accès au micro du téléphone, ainsi qu'aux photos, textos, carnets d'adresses
+et historique Internet</a> qui y sont stockés. De plus, la version Android
+s'est révélée contenir une porte dérobée permettant aux développeurs
+d'exécuter le code de leur choix sur le téléphone de l'utilisateur avec des
+privilèges de « super-utilisateur ». Le téléchargement et l'utilisation de
+cette appli sont obligatoires sur certains lieux de travail.</p>
 
-    <p>Du point de vue éthique, nous ne voyons aucune différence entre l'écoute par
-des employés humains et l'écoute par des systèmes de reconnaissance
-vocale. Toutes deux portent atteinte à la vie privée.</p>
+    <p>Note : la <a
+href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html">version
+de cet article publiée par le Washington Post</a> (partiellement cachée mais
+lisible après copié-collé dans un éditeur de texte) inclut une mise au point
+disant que les tests ont été faits uniquement sur la version Android de
+l'appli et que, d'après Apple, ce genre de surveillance avec privilèges de
+“super-utilisateur” ne pouvait pas fonctionner sur le système d'exploitation
+d'Apple ».</p>
   </li>
 
-  <li id="M201909060">
-    <p>Garder la trace des personnes qui ont téléchargé un programme privateur est
-une forme de surveillance. Il existe un programme privateur destiné au
-réglage d'un certain modèle de lunette de tir. <a
-href="https://www.forbes.com/sites/thomasbrewster/2019/09/06/exclusive-feds-demand-apple-and-google-hand-over-names-of-10000-users-of-a-gun-scope-app/">Un
-procureur fédéral américain a exigé la liste des 10 000 personne ou plus qui
-l'ont installé</a>.</p>
+  <li id="M201910070">
+    <p>Apple <a
+href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html">censure
+le drapeau de Taiwan dans iOS</a> pour le compte du gouvernement
+chinois. Quand les paramètres régionaux sont réglés sur Hong Kong, ce
+drapeau n'est pas visible dans le widget de sélection des émojis, mais reste
+accessible. Quand la région est la Chine continentale, toutes les tentatives
+d'affichage donnent le symbole du caractère manquant, comme si ce drapeau
+n'avait jamais existé.</p>
 
-    <p>Avec un programme libre, il n'y aurait pas de liste des utilisateurs.</p>
+    <p>Ainsi, Apple utilise non seulement l'App Store, mais également le système
+d'exploitation des iTrucs comme instruments de censure.</p>
   </li>
 </ul>
 
+</div>
 
 <div class="translators-notes">
 
@@ -286,7 +381,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2019/09/18 19:29:00 $
+$Date: 2019/11/23 14:29:13 $
 
 <!-- timestamp end -->
 </p>

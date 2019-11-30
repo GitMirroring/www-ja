@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -8,23 +9,39 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -->
 <title>Proprietary Jails - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
  <!--#include virtual="/proprietary/po/proprietary-jails.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Jails</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Jails</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Jails</h2>
 
-<p><a href="/proprietary/proprietary.html">Other examples of proprietary malware</a></p>
-
-<div class="comment">
+<div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
 href="/philosophy/free-software-even-more-important.html">that is the
-basic injustice</a>. The developers often exercise that power to the
-detriment of the users they ought to serve.</p>
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
-<p>Here are examples of proprietary operating systems that are
-<em>jails</em>: they are designed to impose censorship of which
-applications the user can install.
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
+
+<div id="about-page">
+<p>The &ldquo;jails&rdquo; are malicious operating systems that are
+designed to impose censorship of which applications the user can install.
 The <a href="http://i.imgur.com/ZRViDum.jpg">image of the iPrison</a>
 illustrates this issue.</p>
 <!-- embed http://i.imgur.com/ZRViDum.jpg here -->
@@ -35,42 +52,96 @@ that owns the system.  Selling products designed as platforms for a
 company to impose censorship ought to be forbidden by law, but it
 isn't.</p>
 
+<p>This page lists a few jails, along with some of the methods they use
+to censor apps, and includes specific examples of apps that were blocked
+using this censorship power.</p>
+</div>
+
 <div class="important">
-<p>We also include specific examples of apps that were blocked using
-that censorship power.  If you know of additional examples, please
-email the specifics to webmasters@ our domain.</p>
+<p>If you know of an example that ought to be in this page but isn't
+here, please write
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
+to inform us. Please include the URL of a trustworthy reference or two
+to serve as specific substantiation.</p>
 </div>
+
+<div id="TOC">
+<ul>
+  <li>&nbsp;<a href="#apple">Apple</a>&nbsp;</li>
+  <li>&nbsp;<a href="#microsoft">Microsoft</a>&nbsp;</li>
+  <li>&nbsp;<a href="#consoles">Game&nbsp;consoles</a>&nbsp;</li>
+</ul>
 </div>
 
-<p class="c">
-&nbsp;<a href="#apple">Apple&nbsp;jails</a>&nbsp;
-&nbsp;<a href="#microsoft">Microsoft&nbsp;jails</a>&nbsp;
-&nbsp;<a href="#consoles">Game consoles</a>&nbsp;
-</p>
-
-<h3 id="apple">Apple jails</h3>
-
-<p><a href="https://en.wikipedia.org/w/index.php?title=IOS_jailbreaking&amp;oldid=835861046">
-iOS, the operating system of the Apple iThings, is the prototype
-of a jail</a>.  It was Apple that introduced the practice of
-designing general purpose computers with censorship of application
-programs.</p>
-
-<p>Here is an article about the <a
-href="http://weblog.rogueamoeba.com/2008/03/07/code-signing-and-you/">
-code signing</a> that the iThings use to lock up the user.</p>
-
-<p>Curiously, Apple is beginning to allow limited passage through the
-walls of the iThing jail: users can now install apps built from
-source code, provided the source code is written in Swift.  Users
-cannot do this freely because they are required to identify
-themselves. <a href="https://developer.apple.com/xcode/">Here
-are details</a>. While this is a crack in the prison walls, it is not
-big enough to mean that the iThings are no longer jails.</p>
-
-<h4>Examples of censorship by Apple jails</h4>
+<h3 id="apple">Apple</h3>
 
 <ul class="blurbs">
+  <li id="M201904080">
+    <p>Apple plans to require that <a
+    href="https://www.macrumors.com/2019/04/08/mac-apps-notarization-macos-10-14-5/">
+    all application software for MacOS be approved by Apple first</a>.</p>
+
+    <p>Offering a checking service as an option could be
+    useful and would not be wrong.  Requiring users to get
+    Apple's approval is tyranny. Apple says the check will
+    only look for malware (not counting the malware that is <a
+    href="/proprietary/malware-apple.html#TOC">part of
+    the operating system</a>), but Apple could change that policy step
+    by step.  Or perhaps Apple will define malware to include any app
+    that China does not like.</p>
+
+    <p>For free software, this means users will need to get Apple's
+    approval after compilation.  This amounts to a system of surveilling
+    the use of free programs.</p>
+  </li>
+
+  <li id="M200803070">
+    <p><a href="https://en.wikipedia.org/w/index.php?title=IOS_jailbreaking&amp;oldid=835861046">
+    iOS, the operating system of the Apple iThings, is the prototype
+    of a jail</a>.  It was Apple that introduced the practice of
+    designing general purpose computers with censorship of application
+    programs.</p>
+
+    <p>Here is an article about the <a
+    href="http://weblog.rogueamoeba.com/2008/03/07/code-signing-and-you/">
+    code signing</a> that the iThings use to lock up the user.</p>
+
+    <p>Curiously, Apple is beginning to allow limited passage through the
+    walls of the iThing jail: users can now install apps built from
+    source code, provided the source code is written in Swift.  Users
+    cannot do this freely because they are required to identify
+    themselves. <a href="https://developer.apple.com/xcode/">Here
+    are details</a>. While this is a crack in the prison walls, it is not
+    big enough to mean that the iThings are no longer jails.</p>
+  </li>
+</ul>
+
+<h4 id="apple-censorship">Examples of censorship by Apple jails</h4>
+
+<ul class="blurbs">
+  <li id="M201910100">
+    <p>Apple has <a
+    href="https://www.theguardian.com/world/2019/oct/10/hong-kong-protests-apple-pulls-tracking-app-after-china-criticism">
+    banned the app that Hong Kong protesters use to communicate</a>.</p>
+
+    <p>Obeying the &ldquo;local laws&rdquo; about what people can do with
+    software is no excuse for censoring what software people can use.</p>
+  </li>
+
+  <li id="M201910070">
+    <p>Apple <a
+    href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html">
+    censors the Taiwan flag in iOS</a> on behalf of the Chinese
+    government. When the region is set to Hong Kong, this flag is not
+    visible in the emoji selection widget but is still accessible. When the
+    region is set to mainland China, all attempts to display it will result
+    in the &ldquo;empty emoji&rdquo; icon as if the flag never existed.</p>
+
+    <p>Thus, not only does Apple use the App Store as an instrument
+    of censorship, it also uses the iThing operating system for that
+    purpose.</p>
+  </li>
+
   <li id="M201905150">
     <p>Users caught in the jail of an iMonster are <a
     href="https://boingboing.net/2019/05/15/brittle-security.html"> sitting
@@ -87,7 +158,7 @@ big enough to mean that the iThings are no longer jails.</p>
     censoring apps for the US government too</a>. Specifically, it is
     deleting apps developed by Iranians.</p>
 
-    <p>The root of these wrongs are in Apple. If Apple had not designed
+    <p>The root of these wrongs is in Apple. If Apple had not designed
     the iMonsters to let Apple censor applications, Apple would not have
     had the power to stop users from installing whatever kind of apps.</p>
   </li>
@@ -187,7 +258,7 @@ big enough to mean that the iThings are no longer jails.</p>
 </ul>
 
 
-<h3 id="microsoft">Microsoft jails</h3>
+<h3 id="microsoft">Microsoft</h3>
 
 <ul class="blurbs">
   <li id="M201706130">
@@ -215,9 +286,10 @@ big enough to mean that the iThings are no longer jails.</p>
 <h3 id="consoles">Game consoles</h3>
 
 <p>No game can run on the console unless the console's manufacturer
-has authorized it.  Alas, I can't find a article to cite as a reference
+has authorized it.  Alas, we can't find a article to cite as a reference
 for this fact.  Please inform us if you know of one.</p>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -276,7 +348,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/05/18 08:59:41 $
+$Date: 2019/11/19 07:01:53 $
 <!-- timestamp end -->
 </p>
 </div>

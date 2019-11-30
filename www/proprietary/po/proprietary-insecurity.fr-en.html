@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -9,38 +10,49 @@
 -->
 <title>Proprietary Insecurity
 - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
  <!--#include virtual="/proprietary/po/proprietary-insecurity.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Insecurity</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Insecurity</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Insecurity</h2>
 
-<a href="/proprietary/proprietary.html">Other examples of proprietary malware</a>
-
-<div class="comment">
+<div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
 href="/philosophy/free-software-even-more-important.html">that is the
-basic injustice</a>. The developers often exercise that power to the
-detriment of the users they ought to serve.</p>
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
-<p>It is incorrect to compare free software with a fictitious idea of
-proprietary software as perfect, but the press often implicitly does
-that whenever a security hole in a free program is discovered.  The
-examples below show that proprietary software isn't perfect, and
-is often quite sloppy.</p>
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
 
-<p>It would be equally incorrect to compare proprietary software with
-a fictitious idea of free software as perfect.  Every nontrivial
-program has bugs, and any system, free or proprietary, may have
-security flaws.  To err is human, and not culpable.  But proprietary
-software developers frequently disregard gaping holes, or even
-introduce them deliberately.  In any case, they keep users
-<em>helpless to fix any security problems that arise</em>.  Keeping the
-users helpless is what's culpable about proprietary software.</p>
-
+<div id="about-page">
 <p>This page lists clearly established cases of insecurity in
 proprietary software that has grave consequences or is otherwise
-noteworthy.</p>
+noteworthy. Even though most of these security flaws are unintentional,
+thus are not malicious functionalities in a strict sense, we report
+them to show that proprietary software is not immune to bugs, and is
+often quite sloppy.</p>
+
+<p>All complex programs, whether free or proprietary, contain bugs. What
+makes bugs more dangerous in proprietary software is that users are
+<em>helpless to fix any security problems that arise</em>.  Keeping
+the users helpless is what's culpable about proprietary software.</p>
+</div>
 
 <div class="important">
 <p>If you know of an example that ought to be in this page but isn't
@@ -49,7 +61,7 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
-</div>
+
 <div class="column-limit" id="proprietary-insecurity"></div>
 
 <ul class="blurbs">
@@ -74,9 +86,9 @@ to serve as specific substantiation.</p>
     permissions or contained advertising trackers, with seven being more
     risky than the average of the 100 most popular Android apps.</p>
 
-    <p>Note that the article refers to these proprietary apps as
+    <p><small>(Note that the article refers to these proprietary apps as
     &ldquo;free&rdquo;. It should have said &ldquo;gratis&rdquo;
-    instead.</p>
+    instead.)</small></p>
   </li>
 
   <li id="M201907080">
@@ -142,9 +154,9 @@ to serve as specific substantiation.</p>
     told Amazon to do this, or cease to sell the product in that country,
     do you think Amazon would have the moral fiber to say no?</p>
 
-    <p>These crackers are probably hackers too, but please <a
+    <p><small>(These crackers are probably hackers too, but please <a
     href="https://stallman.org/articles/on-hacking.html"> don't use
-    &ldquo;hacking&rdquo; to mean &ldquo;breaking security&rdquo;</a>.</p>
+    &ldquo;hacking&rdquo; to mean &ldquo;breaking security&rdquo;</a>.)</small></p>
   </li>
 
   <li id="M201807100">
@@ -195,9 +207,9 @@ to serve as specific substantiation.</p>
     href="https://www.techdirt.com/articles/20170920/09450338247/smart-hospital-iv-pump-vulnerable-to-remote-hack-attack.shtml">
     its security has been cracked</a>.</p>
 
-    <p>Note that this article misuses the term <a
+    <p><small>(Note that this article misuses the term <a
     href="/philosophy/words-to-avoid.html#Hacker">&ldquo;hackers&rdquo;</a>
-    referring to crackers.</p>
+    referring to crackers.)</small></p>
   </li>
 
   <li id="M201708280">
@@ -207,8 +219,8 @@ to serve as specific substantiation.</p>
 
     <p>Don't be a sucker&mdash;reject all the stings.</p>
 
-    <p>It is unfortunate that the article uses the term <a
-    href="/philosophy/words-to-avoid.html#Monetize">&ldquo;monetize&rdquo;</a>.</p>
+    <p><small>(It is unfortunate that the article uses the term <a
+    href="/philosophy/words-to-avoid.html#Monetize">&ldquo;monetize&rdquo;</a>.)</small></p>
   </li>
 
   <li id="M201706200.1">
@@ -310,9 +322,9 @@ to serve as specific substantiation.</p>
     turn the Oculus Rift sensors into spy cameras</a> after breaking into
     the computer they are connected to.</p>
 
-    <p>Unfortunately, the article <a
-    href="/philosophy/words-to-avoid.html#Hacker">improperly refers to crackers
-    as &ldquo;hackers&rdquo;</a>.</p>
+    <p><small>(Unfortunately, the article <a
+    href="/philosophy/words-to-avoid.html#Hacker">improperly refers
+    to crackers as &ldquo;hackers&rdquo;</a>.)</small></p>
   </li>
 
   <li id="M201701270">
@@ -656,6 +668,7 @@ to serve as specific substantiation.</p>
   </li>
 </ul>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -714,7 +727,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/18 19:29:00 $
+$Date: 2019/11/19 07:01:52 $
 <!-- timestamp end -->
 </p>
 </div>

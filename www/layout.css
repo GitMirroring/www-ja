@@ -164,7 +164,7 @@ body {
    margin: auto;
    background-color: white;
    border: .1em solid #bbb;
-   border-top: 1px solid transparent;
+   border-top: 2px solid transparent;
    -moz-box-shadow: 0 0 5px 5px #bbb;
    -webkit-box-shadow: 0 0 5px 5px #bbb;
    -icab-box-shadow: 0 0 5px 5px #bbb;
@@ -176,12 +176,12 @@ body {
 #searcher {
    font-family: "sans-serif", "FreeSans", sans-serif;
    padding: .3em 3%;
-   background-color: #d4d4d4;
+   background-color: #d9d8d3;
 }
 #translations {
    font-family: "FreeSans", sans-serif;
    padding: 0 3%;
-   background-color: #f5f5f5;
+   background-color: #f7f6f4;
 }  
 #header {
    font-family: "sans-serif", "FreeSans", sans-serif;
@@ -196,7 +196,7 @@ body {
 }
 #footer {
    padding: 1.5em 3%;
-   background-color: #f5f5f5;
+   background-color: #f7f6f4;
 }
 /* #navigation, #edu-navigation, #back-to-top and #fsf-links are defined after
    the #header elements. */
@@ -539,7 +539,7 @@ blockquote#fsfs p { padding: .3em 0; }
 /* the urgent div should be enabled when we have something urgent to
    appear on every page - these typically come from johns, peterb or rms
    at the fsf */
-#urgent {
+/* #urgent {
    text-align: center;
    font-size: .9em; font-weight: bold;
    line-height: 2.6em;
@@ -550,7 +550,7 @@ blockquote#fsfs p { padding: .3em 0; }
 #urgent a, #urgent a:visited {
    color: blue;
 }
-#urgent a:hover { color: #777; }
+#urgent a:hover { color: #777; } */
 
 /* For the note saying the page is a translation. */
 .trans-disclaimer {
@@ -561,11 +561,12 @@ blockquote#fsfs p { padding: .3em 0; }
    margin-top: 1.2em;
 }
 .trans-disclaimer a,
- .trans-disclaimer a:visited { color: #333; }
+ .trans-disclaimer a:visited { color: #555; }
 .trans-disclaimer a:hover { color: #777; }
 
 /* For outdated translations  */
 #outdated {
+   font-size: .9em;
    text-align: center;
    padding: .4em 0;
    margin: .8em 0;
@@ -689,6 +690,7 @@ div.translators-notes h3 { font-size: 1.2em; }
 .pict p {
    text-align: center;
    font-style: italic;
+   font-size: .9em;
    margin-top: .5em;
 }
 
@@ -808,7 +810,7 @@ div.translators-notes h3 { font-size: 1.2em; }
    clear: both;
    font-size: .9em;
    text-align: left;
-   border-bottom: .2em solid #d4d4d4;
+   border-bottom: .2em solid #d9d8d3;
 }
 #translations p {
    line-height: 1.2em;
@@ -992,8 +994,8 @@ li#more-links {
 #back-to-top a span { display: none; }
 
 #navigation { background-color: #a42e2b; }
-ul#edu-navigation { background-color: #eee; }
-#fsf-links { background-color: #d4d4d4; }
+ul#edu-navigation { background-color: #eeedeb; }
+#fsf-links { background-color: #d9d8d3; }
 
 #navigation, #navigation a, #navigation a:visited { color: white; }
 ul#edu-navigation, ul#edu-navigation a, ul#edu-navigation a:visited,
@@ -1039,7 +1041,14 @@ p.byline {
    margin-bottom: 1.5em;
 }
 .article { font-size: 1.1em; }
+.article h2 { font-size: 1.8em; }
 .article h3 { font-size: 1.4em; }
+.article h4 { font-size: 1.15em; }
+.article .big-section h3 { font-size: 1.6em; }
+.article .big-subsection h4 { font-size: 1.4em; }
+.article .edu-breadcrumb { font-size: .8em; }
+.article .trans-disclaimer,
+ .article #outdated { font-size: .9em; }
 
 h3.subheader {
    padding-bottom: .2em;
@@ -1052,7 +1061,6 @@ h3.subheader {
 }
 .columns p.inline-block {
    display: inline-block;
-   vertical-align: top;
    margin: 0;
 }
 
@@ -1134,7 +1142,7 @@ h3.subheader {
 #footer {
    font-size: .9em;
    color: #333;
-   border-top: 1px solid #ccc;
+   border-top: .1em solid #d9d8d3;
 }
 #footer p, #bottom-notes {
    line-height: 1.3em;
@@ -1153,7 +1161,7 @@ h3.subheader {
 .edu-breadcrumb {
    font-size: .9em;
    font-weight: bold;
-   padding-top: .4em;
+   padding-top: .8em;
    margin-top: 0;
    color: #333;
 }

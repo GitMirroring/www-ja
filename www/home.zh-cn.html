@@ -7,7 +7,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="guix"
+<!--#set var="DISTRO" value="hyperbola"
 -->
 <!--#endif -->
 
@@ -65,7 +65,6 @@ h2.first {
    padding-bottom: .2em;
 }
 .thumbs td {
-   width: 33.3%;
    vertical-align: top;
    padding: .1em;
    border: 0;
@@ -205,15 +204,14 @@ href="#More-GNU">更多关于 GNU</a>。</p>
 <div style="clear: left"></div>
 
 <div id="gnu-linux">
-<!--#if expr="$DISTRO = trisquel8" -->
+<!--#if expr="$DISTRO = dragora" -->
 <div class="screenshot">
- <a href="/distros/screenshots/trisquel8-mate.jpg"><img
-   src="/distros/screenshots/trisquel8-mate-medium.jpg"
-   alt="&nbsp;[带MATE桌面的Trisquel&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a>
+ <a href="/distros/screenshots/dragora-ice.png"><img
+   src="/distros/screenshots/dragora-ice.png"
+   alt="&nbsp;[带有 IceWM 窗口管理器的 Dragora&nbsp;3.0-beta1 截图]&nbsp;" /></a>
 </div>
-<p><small><a
-href="https://trisquel.info">Trisquel&nbsp;8&nbsp;GNU/Linux发行版</a>，带有<a
-href="https://mate-desktop.org/">MATE</a>桌面、Abrowser（浏览器）和Inkscape（矢量图形编辑器）</small></p>
+<p><small>带有自定义 <a href="https://ice-wm.org/">IceWM</a> 窗口管理器的 <a
+href="https://dragora.org/en/index.html"> Dragora&nbsp;3.0-beta1</a></small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = guix" -->
@@ -226,7 +224,18 @@ href="https://mate-desktop.org/">MATE</a>桌面、Abrowser（浏览器）和Inks
 href="https://www.gnome.org/">GNOME&nbsp;3&nbsp;</a>桌面、Epiphany浏览器、Totem视频播放器和GNOME终端模拟器</small></p>
 <!--#endif
 -->
-<!--#if expr="$DISTRO = pureos8" -->
+<!--#if expr="$DISTRO = hyperbola" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/hyperbola-i3.png"><img
+   src="/distros/screenshots/hyperbola-i3.png"
+   alt="&nbsp;[带有 i3 窗口管理器的 Hyperbola 截图]&nbsp;" /></a>
+</div>
+<p><small>带有 <a href="https://i3wm.org/">i3
+窗口管理器</a>、cool-retro-term（终端模拟器）、Gimp（图像编辑器）和 Iceweasel-UXP（网络浏览器）的<a
+href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a></small></p>
+<!--#endif
+-->
+<!--#if expr="$DISTRO = pureos" -->
 <div class="screenshot">
  <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
    src="/distros/screenshots/gnome3-medium.jpg"
@@ -234,27 +243,46 @@ href="https://www.gnome.org/">GNOME&nbsp;3&nbsp;</a>桌面、Epiphany浏览器�
 </div>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a>GNU/Linux发行版，带有<a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>桌面，PureBrowser（浏览器）和Gimp（图像编辑器）</small></p>
-
+<!--#endif
+-->
+<!--#if expr="$DISTRO = trisquel" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/trisquel8-mate.jpg"><img
+   src="/distros/screenshots/trisquel8-mate-medium.jpg"
+   alt="&nbsp;[带MATE桌面的Trisquel&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a>
+</div>
+<p><small><a
+href="https://trisquel.info">Trisquel&nbsp;8&nbsp;GNU/Linux发行版</a>，带有<a
+href="https://mate-desktop.org/">MATE</a>桌面、Abrowser（浏览器）和Inkscape（矢量图形编辑器）</small></p>
 <!--#endif -->
+</div>
+
 <table class="thumbs">
  <tr class="image">
-  <td><a href="/home.html?distro=trisquel8#gnu-linux"><img
-   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
-   alt="&nbsp;[带MATE桌面的Trisquel&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=dragora#gnu-linux"><img
+   src="/distros/screenshots/dragora-ice-thumb.jpg"
+   alt="&nbsp;[带有 IceWM 窗口管理器的 Dragora&nbsp;3.0-beta1 截图]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的GuixSD&nbsp;0.15发行版截图]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=pureos8#gnu-linux"><img
+   alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的Guix&nbsp;0.15发行版截图]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
+   src="/distros/screenshots/hyperbola-i3-thumb.jpg"
+   alt="&nbsp;[带有 i3 窗口管理器的 Hyperbola&nbsp;0.3 截图]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=pureos#gnu-linux"><img
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的PureOS&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=trisquel#gnu-linux"><img
+   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
+   alt="&nbsp;[带MATE桌面的Trisquel&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a></td>
  </tr>
  <tr class="caption">
-  <td><small>Trisquel&nbsp;8 &amp; MATE</small></td>
-  <td><small>Guix &amp; GNOME&nbsp;3</small></td>
-  <td><small>PureOS&nbsp;8 &amp; GNOME&nbsp;3</small></td>
+  <td><small>Dragora / IceWM</small></td>
+  <td><small>Guix / GNOME3</small></td>
+  <td><small>Hyperbola / i3</small></td>
+  <td><small>PureOS / GNOME3</small></td>
+  <td><small>Trisquel / MATE</small></td>
  </tr>
 </table>
-</div>
 
 <p class="button btn-right">
   ...或者<a
@@ -311,16 +339,18 @@ Hurd</a>，开始于1990年（早于Linux）。志愿者们仍在继续开发Hur
 <!-- /first-column -->
 <div class="second-column">
 
+<div class="emph-box beige">
+<p><strong>GNU 工程鼓励社区以欢迎、友好和善意的方式沟通。请参看 <a
+href="/philosophy/kind-communication.html">GNU 友善沟通指南</a></strong>。</p>
+</div>
+
 <div id="Flashes" class="emph-box white">
-<h3><a href="https://planet.gnu.org/">Planet GNU</a> <a
-href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>Planet GNU <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS 订阅" /></a></h3>
 <div class="ltr">
 
 <!--#include virtual="/planetfeeds.zh-cn.html" -->
 </div>
-<p>更多新闻，参看<a href="http://planet.gnu.org/">Planet GNU</a>和<a
-href="/software/recent-releases.html">最新GNU发布</a>列表。</p>
 </div>
 
 <div id="Action" class="emph-box beige">
@@ -479,7 +509,7 @@ href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017-2019�
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2019/08/31 12:59:22 $
+$Date: 2019/11/11 23:28:29 $
 
 <!-- timestamp end -->
 </p>

@@ -12,6 +12,7 @@ span.inserted { background-color: #2f2; color: #000; }
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
 &lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit &lt;ul class="blurbs"&gt;!
@@ -20,24 +21,49 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary Interference - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
  &lt;!--#include virtual="/proprietary/po/proprietary-interference.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;h2&gt;Proprietary Interference&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
+&lt;div class="article"&gt;
+&lt;p class="edu-breadcrumb"&gt;
+&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
+Interference&lt;/p&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;!--#endif --&gt;
+&lt;!--#endif --&gt;
+&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Interference&lt;/h2&gt;
 
-<span class="inserted"><ins><em>&lt;div class="comment"&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div id="about-dir"&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
 href="/philosophy/free-software-even-more-important.html"&gt;that is the
-basic injustice&lt;/a&gt;. The developers often exercise that power to the
-detriment of the users they ought to serve.&lt;/p&gt;
+basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and manufacturers</em></ins></span> often exercise
+that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
-&lt;p&gt;
-This page describes how various proprietary programs <span class="removed"><del><strong>mess up</strong></del></span> <span class="inserted"><ins><em>harass or annoy</em></ins></span>
-the
-<span class="removed"><del><strong>user's system. They</strong></del></span> <span class="inserted"><ins><em>user, or cause trouble for the user.  These actions</em></ins></span> are like <span class="removed"><del><strong>sabotage,</strong></del></span>
-<span class="inserted"><ins><em>sabotage</em></ins></span> but <span class="removed"><del><strong>they</strong></del></span> <span class="inserted"><ins><em>the word &ldquo;sabotage&rdquo; is too strong for them.
+<span class="removed"><del><strong>&lt;p&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;p&gt;This typically takes the form of malicious functionalities.&lt;/p&gt;
+&lt;hr class="thin" /&gt;
+&lt;/div&gt;
+
+&lt;div id="about-page"&gt;
+&lt;p&gt;One kind of malicious functionality mediates developer's interference
+into the use of the software.</em></ins></span> This page describes how various proprietary
+programs <span class="removed"><del><strong>mess up</strong></del></span> <span class="inserted"><ins><em>harass or annoy</em></ins></span> the
+<span class="removed"><del><strong>user's system. They</strong></del></span> <span class="inserted"><ins><em>user, or cause trouble for the user.  These
+actions</em></ins></span> are like <span class="removed"><del><strong>sabotage,</strong></del></span> <span class="inserted"><ins><em>&lt;a
+href="proprietary/proprietary-sabotage#about-page"&gt;sabotage&lt;/a&gt;,</em></ins></span> but <span class="removed"><del><strong>they</strong></del></span> <span class="inserted"><ins><em>the
+word &ldquo;sabotage&rdquo; is too strong for them.
 &lt;/p&gt;
+&lt;/div&gt;
 
 &lt;div class="important"&gt;
 &lt;p&gt;If you know of an example that ought to be in this page but isn't
@@ -46,7 +72,7 @@ href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+
 &lt;div class="column-limit" id="proprietary-interference"&gt;&lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
@@ -61,9 +87,9 @@ to serve as specific substantiation.&lt;/p&gt;
   &lt;li id="M201901230"&gt;
     &lt;p&gt;Google is modifying Chromium so that &lt;a
     href="https://tech.slashdot.org/story/19/01/23/0048202/google-proposes-changes-to-chromium-browser-that-will-break-content-blocking-extensions-including-various-ad-blockers"&gt;
-    extensions won't be able</em></ins></span> to <span class="removed"><del><strong>qualify for</strong></del></span> <span class="inserted"><ins><em>alter or block whatever</em></ins></span> the <span class="inserted"><ins><em>page
+    extensions won't be able</em></ins></span> to <span class="removed"><del><strong>qualify for</strong></del></span> <span class="inserted"><ins><em>alter or block whatever the page
     contains&lt;/a&gt;. Users could conceivably reverse the change in a fork
-    of Chromium, but surely Chrome (nonfree) will have the same change,
+    of Chromium, but surely Chrome (nonfree) will have</em></ins></span> the <span class="inserted"><ins><em>same change,
     and users can't fix it there.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -86,7 +112,7 @@ to serve as specific substantiation.&lt;/p&gt;
   &lt;li id="M201809120"&gt;
     &lt;p&gt;One version of Windows 10 &lt;a
     href="https://www.ghacks.net/2018/09/12/microsoft-intercepting-firefox-chrome-installation-on-windows-10/"&gt;
-    harangues users if they try to install Firefox (or Chrome)&lt;/a&gt;.&lt;/p&gt;
+    harangues users if</em></ins></span> they <span class="inserted"><ins><em>try to install Firefox (or Chrome)&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201807310"&gt;
@@ -101,13 +127,15 @@ to serve as specific substantiation.&lt;/p&gt;
     href="https://www.pcmag.com/news/360968/400-websites-secretly-served-cryptocurrency-miners-to-visito"&gt;
     inject a &ldquo;miner&rdquo; in web pages&lt;/a&gt; served to visitors. This
     type of malware hijacks the computer's processor to mine a
-    cryptocurrency. (Note that the article refers to the infected software
+    cryptocurrency.&lt;/p&gt;
+
+    &lt;p&gt;&lt;small&gt;(Note that the article refers to the infected software
     as &ldquo;content management system&rdquo;. A better term would be
     &ldquo;&lt;a href="/philosophy/words-to-avoid.html#Content"&gt;website
-    revision system&lt;/a&gt;&rdquo;.)&lt;/p&gt;
+    revision system&lt;/a&gt;&rdquo;.)&lt;/small&gt;&lt;/p&gt;
 
     &lt;p&gt;Since the miner was a nonfree JavaScript program,
-    visitors wouldn't have been affected if</em></ins></span> they <span class="inserted"><ins><em>had used &lt;a
+    visitors wouldn't have been affected if they had used &lt;a
     href="/software/librejs/index.html"&gt;LibreJS&lt;/a&gt;. Some
     browser extensions that &lt;a
     href="https://www.cnet.com/how-to/how-to-stop-sites-from-using-your-cpu-to-mine-coins/"&gt;
@@ -162,29 +190,29 @@ nagging users obnoxiously</strong></del></span>
 
     &lt;p&gt;The article's author starts from the premise that Microsoft has
     a right</em></ins></span> to <span class="removed"><del><strong>install</strong></del></span> <span class="inserted"><ins><em>control what</em></ins></span> Windows <span class="removed"><del><strong>10&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>does to users, as long as it doesn't
-    go &ldquo;too far&rdquo;. We disagree.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201701110"&gt;
-    &lt;p&gt;An upgrade package for Acrobat Reader &lt;a
-    href="https://www.bleepingcomputer.com/news/software/adobe-acrobat-reader-dc-update-installs-chrome-browser-extension/"&gt;silently
-    alters Chrome&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201612140"&gt;
-    &lt;p&gt;The Microsoft Telemetry Compatibility service &lt;a
-    href="https://answers.microsoft.com/en-us/windows/forum/windows_10-performance/microsoft-telemetry-compatibility/cefa7c8e-49c9-4965-aef6-2d5f01bb38f2?tab=AllReplies#tabs"&gt;
-    drastically reduces the performances of machines running
-    Windows&nbsp;10&lt;/a&gt;, and can't be disabled easily.&lt;/p&gt;</em></ins></span>
+    go &ldquo;too far&rdquo;. We disagree.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
 <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Microsoft</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201608170"&gt;
-    &lt;p&gt; After</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://news.softpedia.com/news/windows-10-upgrade-reportedly-starting-automatically-on-windows-7-pcs-501651.shtml"&gt;is
-      tricking users&lt;/a&gt; &lt;a
-href="https://web.archive.org/web/20160522062607/http://www.theregister.co.uk/2016/03/17/microsoft_windows_10_upgrade_gwx_vs_humanity/"&gt;
-into replacing</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/malware-microsoft.html#windows10-forcing"&gt;forcing the download of Windows 10&lt;/a&gt;
+  <span class="inserted"><ins><em>&lt;li id="M201701110"&gt;
+    &lt;p&gt;An upgrade package for Acrobat Reader</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://news.softpedia.com/news/windows-10-upgrade-reportedly-starting-automatically-on-windows-7-pcs-501651.shtml"&gt;is
+      tricking users&lt;/a&gt;</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.bleepingcomputer.com/news/software/adobe-acrobat-reader-dc-update-installs-chrome-browser-extension/"&gt;silently
+    alters Chrome&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201612140"&gt;
+    &lt;p&gt;The Microsoft Telemetry Compatibility service</em></ins></span> &lt;a
+<span class="removed"><del><strong>href="https://web.archive.org/web/20160522062607/http://www.theregister.co.uk/2016/03/17/microsoft_windows_10_upgrade_gwx_vs_humanity/"&gt;
+into replacing</strong></del></span>
+    <span class="inserted"><ins><em>href="https://answers.microsoft.com/en-us/windows/forum/windows_10-performance/microsoft-telemetry-compatibility/cefa7c8e-49c9-4965-aef6-2d5f01bb38f2?tab=AllReplies#tabs"&gt;
+    drastically reduces the performances of machines running
+    Windows&nbsp;10&lt;/a&gt;, and can't be disabled easily.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201608170"&gt;
+    &lt;p&gt; After &lt;a href="/proprietary/malware-microsoft.html#windows10-forcing"&gt;forcing the download of Windows 10&lt;/a&gt;
     on computers that were running</em></ins></span> Windows 7 <span class="removed"><del><strong>with</strong></del></span> <span class="inserted"><ins><em>and 8, Microsoft &lt;a
     href="https://www.computerworld.com/article/3012278/microsoft-sets-stage-for-massive-windows-10-upgrade-strategy.html"&gt;
     repeatedly switched on a flag that urged users to
@@ -272,6 +300,7 @@ fail to notice and say no.
   &lt;/li&gt;</em></ins></span>
 &lt;/ul&gt;
 
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -331,7 +360,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/08/15 10:30:31 $
+$Date: 2019/11/18 15:05:18 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

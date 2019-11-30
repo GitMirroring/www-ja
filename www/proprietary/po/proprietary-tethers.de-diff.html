@@ -12,6 +12,7 @@ span.inserted { background-color: #2f2; color: #000; }
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
 &lt;!-- Parent-Version: <span class="removed"><del><strong>1.85</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit &lt;ul class="blurbs"&gt;!
@@ -21,32 +22,59 @@ span.inserted { background-color: #2f2; color: #000; }
 --&gt;
 &lt;title&gt;Proprietary Tethers
 - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
  &lt;!--#include virtual="/proprietary/po/proprietary-tethers.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;h2&gt;Proprietary Tethers&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
+&lt;div class="article"&gt;
+&lt;p class="edu-breadcrumb"&gt;
+&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
+Tethers&lt;/p&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;!--#endif --&gt;
+&lt;!--#endif --&gt;
+&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Tethers&lt;/h2&gt;
 
-&lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;div class="comment"&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div id="about-dir"&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
 href="/philosophy/free-software-even-more-important.html"&gt;that is the
-basic injustice&lt;/a&gt;. The developers often exercise that power to the
-detriment of the users they ought to serve.&lt;/p&gt;
+basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and manufacturers</em></ins></span> often exercise
+that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
-&lt;p&gt;Tethering a product or program to a specific server is an injustice
-in itself.  This page reports instances where tethering was used to
-harm the users directly.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;p&gt;This typically takes the form of malicious functionalities.&lt;/p&gt;
+&lt;hr class="thin" /&gt;
+&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;div class="important"&gt;</em></ins></span>
+&lt;div id="about-page"&gt;</em></ins></span>
+&lt;p&gt;Tethering a product or program <span class="inserted"><ins><em>means designing it</em></ins></span> to <span class="inserted"><ins><em>work only by
+communicating with</em></ins></span> a specific <span class="removed"><del><strong>server</strong></del></span> <span class="inserted"><ins><em>server.  That</em></ins></span> is <span class="inserted"><ins><em>always</em></ins></span> an injustice
+<span class="inserted"><ins><em>since it means you can't use the program without that server.  It is
+also a secondary injustice if you can't communicate with the server</em></ins></span> in <span class="removed"><del><strong>itself.</strong></del></span>
+<span class="inserted"><ins><em>another way.&lt;/p&gt;
+
+&lt;p&gt;In some cases, tethering is used to do specific nasty things to the
+users.</em></ins></span>  This page reports instances where tethering was used to harm
+the users directly.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;
+
+&lt;div class="important"&gt;</em></ins></span>
 &lt;p&gt;If you know of an example that ought to be in this page but isn't
 here, please write
 to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;
 to inform us. Please include the URL of a trustworthy reference or two
 to <span class="removed"><del><strong>present</strong></del></span> <span class="inserted"><ins><em>serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+
 &lt;div class="column-limit" id="proprietary-tethers"&gt;&lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
@@ -166,7 +194,15 @@ shut down</strong></del></span> <span class="inserted"><ins><em>href="https://ww
 
 <span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201705180"&gt;</em></ins></span>
+  <span class="inserted"><ins><em>&lt;li id="M201708310"&gt;
+    &lt;p&gt;The recent versions of Microsoft Office require the user to &lt;a
+    href="https://products.office.com/en-us/microsoft-office-for-home-and-school-faq?legRedir=true&amp;CorrelationId=c9c5b549-11ad-4f71-bf81-b7e069fdb372"&gt;
+    connect to Microsoft servers at least every thirty-one
+    days&lt;/a&gt;. Otherwise, the software will refuse to edit any documents
+    or create new ones. It will be restricted to viewing and printing.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201705180"&gt;</em></ins></span>
     &lt;p&gt;Bird and rabbit pets were implemented for Second
     Life by a company that tethered their food to a server.  &lt;a
     href="https://www.rockpapershotgun.com/2017/05/19/second-life-ozimals-pet-rabbits-dying"&gt;
@@ -248,6 +284,7 @@ The lesson is, reject all such products.</strong></del></span> <span class="inse
   &lt;/li&gt;</em></ins></span>
 &lt;/ul&gt;
 
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -306,7 +343,7 @@ Commons Attribution 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/09/18 16:01:43 $
+$Date: 2019/11/18 15:05:19 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

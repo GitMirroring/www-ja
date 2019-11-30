@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -9,18 +10,45 @@
 -->
 <title>Proprietary Incompatibility
 - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
  <!--#include virtual="/proprietary/po/proprietary-incompatibility.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Incompatibility</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Incompatibility</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Incompatibility</h2>
 
-<p><a href="/proprietary/proprietary.html">Other examples of proprietary malware</a></p>
+<div id="about-dir">
+<hr class="thin" />
+<p>Nonfree (proprietary) software is very often malware (designed to
+mistreat the user). Nonfree software is controlled by its developers,
+which puts them in a position of power over the users; <a
+href="/philosophy/free-software-even-more-important.html">that is the
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
-<div class="comment">
-<p>The &ldquo;incompatibility&rdquo; category includes the use of secret
-formats or protocols in proprietary software. This directly blocks or
-hinders users from switching to any alternative program&mdash;and, in
-particular, from switching to free software which can liberate the
-device the software runs on.</p>
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
+
+<div id="about-page">
+<p>One of these malicious functionalities is the deliberate
+incompatibility of a program with third party software that operates on
+the same data types.</p>
+
+<p>A fairly common sort of incompatibility is the use of secret formats
+or protocols. This directly blocks or hinders users from switching to
+any other program&mdash;and, in particular, from switching to free
+software which can liberate the device the software runs on.</p>
 
 <p>Apart from being deliberately anticompetitive, secret formats put users'
 digital data at risk. For instance, retrieval of old data will become very
@@ -37,7 +65,8 @@ href="https://www.eff.org/deeplinks/2019/07/interoperability-fix-internet-not-te
 artificial restrictions</a> on the interoperability of their products to
 monopolize the market, and this is often achieved through proprietary
 malware.</p>
- 
+</div>
+
 <div class="important">
 <p>If you know of an example that ought to be in this page but isn't
 here, please write
@@ -45,7 +74,7 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
-</div>
+
 <div class="column-limit" id="proprietary-incompatibility"></div>
 
 <ul class="blurbs">
@@ -81,6 +110,7 @@ to serve as specific substantiation.</p>
   </li>
 </ul>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -139,7 +169,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/07/19 10:58:45 $
+$Date: 2019/11/19 07:01:52 $
 <!-- timestamp end -->
 </p>
 </div>

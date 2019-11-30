@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.86 -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -8,22 +9,41 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -->
 <title>Proprietary Sabotage - GNU Project - Free Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
 <!--#include virtual="/proprietary/po/proprietary-sabotage.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Proprietary Sabotage</h2>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
+<div class="article">
+<p class="edu-breadcrumb">
+<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
+Sabotage</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Sabotage</h2>
 
-<a href="/proprietary/proprietary.html">Other examples of proprietary malware</a>
-
-<div class="comment">
+<div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
 href="/philosophy/free-software-even-more-important.html">that is the
-basic injustice</a>. The developers often exercise that power to the
-detriment of the users they ought to serve.</p>
+basic injustice</a>. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.</p>
 
-<p>Here are examples of proprietary software that has something worse
-than a back door.</p>
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
+</div>
+
+<div id="about-page">
+<p>Some malicious functionalities mediate sabotage, i.e. abusive
+interference of the developer into the use of the software, with harmful
+consequences for the users. Examples of such situations are listed below.</p>
+</div>
 
 <div class="important">
 <p>If you know of an example that ought to be in this page but isn't
@@ -32,10 +52,18 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
-</div>
+
 <div class="column-limit" id="proprietary-sabotage"></div>
 
 <ul class="blurbs">
+  <li id="M201910071">
+    <p>Adobe has <a
+    href="https://www.bleepingcomputer.com/news/software/adobe-to-ban-users-from-venezuela-due-to-us-executive-order/">
+    cancelled the software subscriptions of all users in
+    Venezuela</a>. This demonstrates how a requirement for subscription can be
+    turned into a tool for sabotage.</p>
+  </li>
+
   <li id="M201909160">
     <p>Tesla users claim Tesla <a
     href="https://www.reuters.com/article/us-tesla-battery/tesla-owner-lawsuit-claims-software-update-fraudulently-cut-battery-capacity-idUSKCN1UY2TW">force-installed
@@ -280,10 +308,10 @@ to serve as specific substantiation.</p>
     brick it if an &ldquo;unauthorized&rdquo; repair shop fixes it</a>.
     &ldquo;Unauthorized&rdquo; essentially means anyone besides Apple.</p>
 
-    <p>The article uses the term &ldquo;lock&rdquo;
+    <p><small>(The article uses the term &ldquo;lock&rdquo;
     to describe the DRM, but we prefer to use the term <a
     href="/philosophy/words-to-avoid.html#DigitalLocks"> digital
-    handcuffs</a>.</p>
+    handcuffs</a>.)</small></p>
   </li>
 
   <li id="M201612200">
@@ -566,6 +594,7 @@ to serve as specific substantiation.</p>
   </li>
 </ul>
 
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -624,7 +653,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/19 09:29:37 $
+$Date: 2019/11/21 22:30:04 $
 <!-- timestamp end -->
 </p>
 </div>

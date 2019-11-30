@@ -17,7 +17,8 @@ Version
     6.6.2 Canonical License Sources
     6.6.3 License Notices for Code
     6.6.4 License Notices for Documentation
-    6.6.5 License Notices for Other Files
+    6.6.5 License Notices for Code Examples
+    6.6.6 License Notices for Other Files
   6.7 External Libraries
   6.8 Crediting Authors
 7 Cleaning Up Changes
@@ -66,12 +67,12 @@ Index
 Version
 *******
 
-Information for maintainers of GNU software, last updated February 19,
+Information for maintainers of GNU software, last updated November 12,
 2019.
 
    Copyright © 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000,
 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012,
-2013, 2014, 2015, 2016, 2017 Free Software Foundation, Inc.
+2013, 2014, 2015, 2016, 2017, 2019 Free Software Foundation, Inc.
 
    Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -121,7 +122,7 @@ to maintain freedom for all users of per work, and this way perse knows
 perse has done the right thing.”
 
    This release of the GNU Maintainer Information was last updated
-February 19, 2019.
+November 12, 2019.
 
 2 Getting Help
 **************
@@ -141,7 +142,7 @@ committee members.  Additional information is in ‘/gd/gnuorg/advisory’.
 
    If you find that any GNU computer systems (‘fencepost.gnu.org’,
 ‘ftp.gnu.org’, ‘www.gnu.org’, ‘savannah.gnu.org’, ...) seem to be down,
-you can check the current status at <https://quitter.im/fsfstatus>.
+you can check the current status at <https://hostux.social/@fsfstatus>.
 Most likely the problem, if it can be alleviated at the FSF end, is
 already being worked on.
 
@@ -157,10 +158,13 @@ The directory ‘/gd/gnuorg’ mentioned throughout this document is
 available on the general GNU server, currently ‘fencepost.gnu.org’.  If
 you are the maintainer of a GNU package, you should have an account
 there.  If you don’t have one already, see
-<https://www.gnu.org/software/README.accounts.html>.  You can also ask
-for accounts for people who significantly help you in working on the
-package.  Such GNU login accounts include email (see
+<https://www.gnu.org/software/README.accounts.html>.  Such GNU login
+accounts include email (see
 <https://www.fsf.org/about/systems/sending-mail-via-fencepost>).
+
+   You can request for accounts for people who significantly help you in
+working on the package; we will do this in special cases when there is a
+good reason.
 
    Other resources available to GNU maintainers are described at
 <https://www.gnu.org/software/devel.html>, as well as throughout this
@@ -284,10 +288,13 @@ papers arrive.
 available on the general GNU server, currently ‘fencepost.gnu.org’.  If
 you are the maintainer of a GNU package, you should have an account
 there.  If you don’t have one already, see
-<https://www.gnu.org/software/README.accounts.html>.  You can also ask
-for accounts for people who significantly help you in working on the
-package.  Such GNU login accounts include email (see
+<https://www.gnu.org/software/README.accounts.html>.  Such GNU login
+accounts include email (see
 <https://www.fsf.org/about/systems/sending-mail-via-fencepost>).
+
+   You can request for accounts for people who significantly help you in
+working on the package; we will do this in special cases when there is a
+good reason.
 
    In order for the contributor to know person should sign papers, you
 need to ask per for the necessary papers.  If you don’t know per well,
@@ -399,6 +406,18 @@ the collection.  Then you can use the files ‘request-assign.program’,
 much prefer an assignment for a new separate program or manual, unless
 it is quite small, but a disclaimer is acceptable if the contributor
 insists on handling the matter that way.
+
+   When a copyright holder has signed an assignment for all future
+changes to the package, and contributes a change made up of new files
+which require no change to any of the old files, we want to avoid any
+uncertainty about whether these files are intended as a change to the
+package and thus covered by that assignment.  The way to do this is to
+ask the contributor to say so in a message to you — for instance, “My
+modules ‘frog’ and ‘kangaroo’ are intended as changes to the program
+Hoppers.” Forward the message to <assign@gnu.org>, who will save it
+permanently.  A variation on this procedure: the contributor who wrote
+the new files can send copies of the new files which contain such a
+message.
 
    If a contributor wants the FSF to publish only a pseudonym, that is
 ok.  The contributor should say this, and state the desired pseudonym,
@@ -861,7 +880,22 @@ copy of the GFDL, unless they are set up to be printed and published
 only together.  Therefore, it is usually simplest to include the GFDL in
 each manual.
 
-6.6.5 License Notices for Other Files
+6.6.5 License Notices for Code Examples
+---------------------------------------
+
+When a code example in documentation is more than two or three lines,
+and specific enough that people might want to copy and adapt it, we
+suggest putting a copy of the example in a file of code and releasing
+that under some free software license.  That means it will be released
+under two different licenses: in the manual under the GFDL, and in the
+code example file under a software license.
+
+   If the example is important and nontrivial, and 40 lines or more, we
+suggest releasing the code copy under the same license as the program it
+pertains to.  Otherwise, we recommend releasing it under the X11
+license.
+
+6.6.6 License Notices for Other Files
 -------------------------------------
 
 Small supporting files, short manuals (under 300 lines long) and rough
@@ -1971,8 +2005,9 @@ correspondence about ‘gendocs’ to <bug-texinfo@gnu.org>.
 
 Since ‘www.gnu.org’ works through CVS, CVS keywords in your manual, such
 as ‘$Log: maintain.txt,v $
-as ‘Revision 1.115  2019/02/19 19:24:50  th_g
-as ‘Update a link (RT #1359149).
+as ‘Revision 1.117  2019/11/12 14:23:00  th_g
+as ‘Regenerate (RT #1448598) with update from 2019-09-30 (link to fsfstatus)
+as ‘which isn't in the gnustandards repo yet; update copyright year.
 as ‘’, need special treatment (even if you don’t happen to maintain
 your manual in CVS).
 
@@ -2888,184 +2923,184 @@ Index
 * Menu:
 
 * $ keywords in web pages:               CVS Keywords in Web Pages.
-                                                             (line 1972)
-* /gd/gnuorg directory:                  Copyright Papers.   (line  282)
-* advisory committee:                    Getting Help.       (line  134)
-* alpha.gnu.org, test release site:      Test Releases.      (line 1306)
+                                                             (line 2006)
+* /gd/gnuorg directory:                  Copyright Papers.   (line  286)
+* advisory committee:                    Getting Help.       (line  135)
+* alpha.gnu.org, test release site:      Test Releases.      (line 1340)
 * announcement mailing list, project-specific: Announcements.
-                                                             (line 1739)
-* announcements:                         Announcements.      (line 1723)
+                                                             (line 1773)
+* announcements:                         Announcements.      (line 1757)
 * announcements, mailing list for:       Standard Mailing Lists.
-                                                             (line 1070)
-* assignments, copyright:                Copyright Papers.   (line  248)
+                                                             (line 1104)
+* assignments, copyright:                Copyright Papers.   (line  252)
 * AUTHORS file:                          Recording Contributors.
-                                                             (line  508)
+                                                             (line  527)
 * automake:                              Distribution tar Files.
-                                                             (line 1229)
-* beta releases:                         Test Releases.      (line 1306)
-* bug reports, email tracker for:        Replying to Mail.   (line 1152)
-* bug reports, handling:                 Replying to Mail.   (line 1117)
-* bug reports, web tracker for:          Replying to Mail.   (line 1152)
+                                                             (line 1263)
+* beta releases:                         Test Releases.      (line 1340)
+* bug reports, email tracker for:        Replying to Mail.   (line 1186)
+* bug reports, handling:                 Replying to Mail.   (line 1151)
+* bug reports, web tracker for:          Replying to Mail.   (line 1186)
 * <bug-gnu-utils@gnu.org>:               Standard Mailing Lists.
-                                                             (line 1056)
-* bug-standards@gnu.org email address:   Preface.            (line   99)
-* contents of announcements:             Announcements.      (line 1745)
-* contributions, accepting:              Clean Ups.          (line  963)
-* copyright notices in program files:    Copyright Notices.  (line  584)
-* copyright papers:                      Copyright Papers.   (line  248)
+                                                             (line 1090)
+* bug-standards@gnu.org email address:   Preface.            (line  100)
+* contents of announcements:             Announcements.      (line 1779)
+* contributions, accepting:              Clean Ups.          (line  997)
+* copyright notices in program files:    Copyright Notices.  (line  603)
+* copyright papers:                      Copyright Papers.   (line  252)
 * creating mailing lists:                Creating Mailing Lists.
-                                                             (line 1083)
-* crediting authors:                     Crediting Authors.  (line  951)
+                                                             (line 1117)
+* crediting authors:                     Crediting Authors.  (line  985)
 * CVS keywords in web pages:             CVS Keywords in Web Pages.
-                                                             (line 1972)
-* CVS repository:                        Hosting.            (line 2265)
-* data base of GNU copyright assignments: Copyright Papers.  (line  276)
+                                                             (line 2006)
+* CVS repository:                        Hosting.            (line 2299)
+* data base of GNU copyright assignments: Copyright Papers.  (line  280)
 * development method, open source:       Free Software and Open Source.
-                                                             (line 2131)
+                                                             (line 2165)
 * development resources:                 GNU Accounts and Resources.
-                                                             (line  155)
+                                                             (line  156)
 * diff:                                  Distribution Patches.
-                                                             (line 1253)
+                                                             (line 1287)
 * directive file, for FTP uploads:       FTP Upload Directive File.
-                                                             (line 1490)
+                                                             (line 1524)
 * directives for ftp uploads, standalone: FTP Upload Standalone Directives.
-                                                             (line 1614)
+                                                             (line 1648)
 * directory trees, in ftp uploads:       FTP Upload Directory Trees.
-                                                             (line 1561)
+                                                             (line 1595)
 * Directory, Free Software:              Free Software Directory.
-                                                             (line 2350)
-* disclaimers:                           Copyright Papers.   (line  248)
+                                                             (line 2384)
+* disclaimers:                           Copyright Papers.   (line  252)
 * distribution, tar files:               Distribution tar Files.
-                                                             (line 1203)
+                                                             (line 1237)
 * documentation output, generating:      Invoking gendocs.sh.
-                                                             (line 1896)
-* Donations, for packages:               Donations.          (line 2298)
-* down, when GNU machines are:           Getting Help.       (line  141)
-* email:                                 Mail.               (line 1042)
+                                                             (line 1930)
+* Donations, for packages:               Donations.          (line 2332)
+* down, when GNU machines are:           Getting Help.       (line  142)
+* email:                                 Mail.               (line 1076)
 * ethics:                                Ethical and Philosophical Consideration.
-                                                             (line 2002)
+                                                             (line 2036)
 * FDL, GNU Free Documentation License:   GNU Free Documentation License.
-                                                             (line 2406)
+                                                             (line 2440)
 * fencepost.gnu.org GNU login host:      GNU Accounts and Resources.
-                                                             (line  155)
+                                                             (line  156)
 * formats for documentation, desired:    Manuals on Web Pages.
-                                                             (line 1870)
+                                                             (line 1904)
 * Free Software Directory:               Free Software Directory.
-                                                             (line 2350)
+                                                             (line 2384)
 * free software movement:                Free Software and Open Source.
-                                                             (line 2131)
-* FSF system administrators:             Getting Help.       (line  147)
-* FTP site:                              Hosting.            (line 2265)
+                                                             (line 2165)
+* FSF system administrators:             Getting Help.       (line  148)
+* FTP site:                              Hosting.            (line 2299)
 * ftp uploads, automated:                Automated FTP Uploads.
-                                                             (line 1356)
+                                                             (line 1390)
 * FTP uploads, of release files:         FTP Upload Release File Triplet.
-                                                             (line 1467)
+                                                             (line 1501)
 * ftp.gnu.org, the GNU release site:     Distribution on ftp.gnu.org.
-                                                             (line 1295)
+                                                             (line 1329)
 * gendocs.sh:                            Invoking gendocs.sh.
-                                                             (line 1896)
+                                                             (line 1930)
 * generating documentation output:       Invoking gendocs.sh.
-                                                             (line 1896)
+                                                             (line 1930)
 * GNU ftp site:                          Distribution on ftp.gnu.org.
-                                                             (line 1295)
-* GNU system administrators:             Getting Help.       (line  147)
-* GNU/Linux:                             GNU and Linux.      (line 2156)
-* gnustandards project repository:       Preface.            (line   99)
-* gnustandards-commit@gnu.org mailing list: Preface.         (line  107)
+                                                             (line 1329)
+* GNU system administrators:             Getting Help.       (line  148)
+* GNU/Linux:                             GNU and Linux.      (line 2190)
+* gnustandards project repository:       Preface.            (line  100)
+* gnustandards-commit@gnu.org mailing list: Preface.         (line  108)
 * help for users, mailing list for:      Standard Mailing Lists.
-                                                             (line 1064)
-* help requests, handling:               Replying to Mail.   (line 1117)
-* help, getting:                         Getting Help.       (line  128)
+                                                             (line 1098)
+* help requests, handling:               Replying to Mail.   (line 1151)
+* help, getting:                         Getting Help.       (line  129)
 * hierarchy, under ftp upload directory: FTP Upload Directory Trees.
-                                                             (line 1561)
-* hosting:                               Hosting.            (line 2265)
-* <https://bugs.gnu.org>:                Replying to Mail.   (line 1152)
-* <https://planet.gnu.org>:              Announcements.      (line 1731)
-* <https://quitter.im/fsfstatus>:        Getting Help.       (line  141)
+                                                             (line 1595)
+* hosting:                               Hosting.            (line 2299)
+* <https://bugs.gnu.org>:                Replying to Mail.   (line 1186)
+* <https://hostux.social/@fsfstatus>:    Getting Help.       (line  142)
+* <https://planet.gnu.org>:              Announcements.      (line 1765)
 * Hydra:                                 GNU Accounts and Resources.
-                                                             (line  178)
-* info-gnu mailing list:                 Announcements.      (line 1723)
-* legal matters:                         Legal Matters.      (line  242)
-* legal papers for changes in manuals:   Copyright Papers.   (line  368)
-* license notices in program files:      License Notices.    (line  684)
-* Linux:                                 GNU and Linux.      (line 2156)
+                                                             (line  182)
+* info-gnu mailing list:                 Announcements.      (line 1757)
+* legal matters:                         Legal Matters.      (line  246)
+* legal papers for changes in manuals:   Copyright Papers.   (line  375)
+* license notices in program files:      License Notices.    (line  703)
+* Linux:                                 GNU and Linux.      (line 2190)
 * mailing list for bug reports:          Standard Mailing Lists.
-                                                             (line 1049)
-* mailing lists, creating:               Creating Mailing Lists.
                                                              (line 1083)
+* mailing lists, creating:               Creating Mailing Lists.
+                                                             (line 1117)
 * mailing lists, standard names of:      Standard Mailing Lists.
-                                                             (line 1049)
-* <maintainers@gnu.org>:                 Stepping Down.      (line  193)
-* mentors@gnu.org mailing list:          Getting Help.       (line  128)
-* Money, donated to packages:            Donations.          (line 2298)
+                                                             (line 1083)
+* <maintainers@gnu.org>:                 Stepping Down.      (line  197)
+* mentors@gnu.org mailing list:          Getting Help.       (line  129)
+* Money, donated to packages:            Donations.          (line 2332)
 * movement, free software:               Free Software and Open Source.
-                                                             (line 2131)
+                                                             (line 2165)
 * open source:                           Free Software and Open Source.
-                                                             (line 2131)
-* outage, of GNU machines:               Getting Help.       (line  141)
+                                                             (line 2165)
+* outage, of GNU machines:               Getting Help.       (line  142)
 * patch:                                 Distribution Patches.
-                                                             (line 1253)
+                                                             (line 1287)
 * patches, against previous releases:    Distribution Patches.
-                                                             (line 1235)
+                                                             (line 1269)
 * philosophy:                            Ethical and Philosophical Consideration.
-                                                             (line 2002)
-* Piercy, Marge:                         Preface.            (line  113)
+                                                             (line 2036)
+* Piercy, Marge:                         Preface.            (line  114)
 * platform-testers mailing list:         GNU Accounts and Resources.
-                                                             (line  178)
-* pretest releases:                      Test Releases.      (line 1306)
+                                                             (line  182)
+* pretest releases:                      Test Releases.      (line 1340)
 * proofreading:                          Using the Proofreaders List.
-                                                             (line 2361)
-* quality of changes suggested by others: Clean Ups.         (line  963)
+                                                             (line 2395)
+* quality of changes suggested by others: Clean Ups.         (line  997)
 * RCS keywords in web pages:             CVS Keywords in Web Pages.
-                                                             (line 1972)
+                                                             (line 2006)
 * recording contributors:                Recording Contributors.
-                                                             (line  477)
+                                                             (line  496)
 * registration for uploads:              Automated Upload Registration.
-                                                             (line 1367)
-* release site:                          Hosting.            (line 2265)
+                                                             (line 1401)
+* release site:                          Hosting.            (line 2299)
 * replacing uploaded files:              FTP Upload File Replacement.
-                                                             (line 1582)
-* repository:                            Hosting.            (line 2265)
-* resigning as maintainer:               Stepping Down.      (line  184)
+                                                             (line 1616)
+* repository:                            Hosting.            (line 2299)
+* resigning as maintainer:               Stepping Down.      (line  188)
 * resources for GNU developers:          GNU Accounts and Resources.
-                                                             (line  155)
-* responding to bug reports:             Replying to Mail.   (line 1117)
-* Savannah repository for gnustandards:  Preface.            (line   99)
-* Savannah, news area:                   Announcements.      (line 1731)
-* savannah-announce@gnu.org mailing list: Old Versions.      (line 1188)
-* savannah-hackers@gnu.org:              Old Versions.       (line 1175)
+                                                             (line  156)
+* responding to bug reports:             Replying to Mail.   (line 1151)
+* Savannah repository for gnustandards:  Preface.            (line  100)
+* Savannah, news area:                   Announcements.      (line 1765)
+* savannah-announce@gnu.org mailing list: Old Versions.      (line 1222)
+* savannah-hackers@gnu.org:              Old Versions.       (line 1209)
 * shell account, on fencepost:           GNU Accounts and Resources.
-                                                             (line  155)
-* source repository:                     Hosting.            (line 2265)
+                                                             (line  156)
+* source repository:                     Hosting.            (line 2299)
 * spam prevention:                       Creating Mailing Lists.
-                                                             (line 1100)
+                                                             (line 1134)
 * standalone directives, for ftp uploads: FTP Upload Standalone Directives.
-                                                             (line 1614)
+                                                             (line 1648)
 * standard mailing lists:                Standard Mailing Lists.
-                                                             (line 1049)
-* stepping down as maintainer:           Stepping Down.      (line  184)
-* sysadmin, FSF:                         Getting Help.       (line  147)
-* terminology:                           Terminology.        (line 2124)
-* test releases:                         Test Releases.      (line 1306)
+                                                             (line 1083)
+* stepping down as maintainer:           Stepping Down.      (line  188)
+* sysadmin, FSF:                         Getting Help.       (line  148)
+* terminology:                           Terminology.        (line 2158)
+* test releases:                         Test Releases.      (line 1340)
 * time stamp in diffs:                   Distribution Patches.
-                                                             (line 1253)
+                                                             (line 1287)
 * uploads:                               Automated Upload Procedure.
-                                                             (line 1420)
+                                                             (line 1454)
 * uploads, directory trees in:           FTP Upload Directory Trees.
-                                                             (line 1561)
+                                                             (line 1595)
 * uploads, registration for:             Automated Upload Registration.
-                                                             (line 1367)
+                                                             (line 1401)
 * uploads, replacing:                    FTP Upload File Replacement.
-                                                             (line 1582)
-* version control:                       Old Versions.       (line 1163)
-* version control system:                Hosting.            (line 2265)
-* web pages:                             Web Pages.          (line 1768)
+                                                             (line 1616)
+* version control:                       Old Versions.       (line 1197)
+* version control system:                Hosting.            (line 2299)
+* web pages:                             Web Pages.          (line 1802)
 * web pages, and CVS keywords:           CVS Keywords in Web Pages.
-                                                             (line 1972)
+                                                             (line 2006)
 * web pages, freedom for:                Freedom for Web Pages.
-                                                             (line 1837)
+                                                             (line 1871)
 * web pages, hosting for:                Hosting for Web Pages.
-                                                             (line 1812)
+                                                             (line 1846)
 * web pages, including manuals on:       Manuals on Web Pages.
-                                                             (line 1870)
+                                                             (line 1904)
 
