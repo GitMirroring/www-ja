@@ -1,35 +1,85 @@
 <!-- start of server/body-include-2 -->
+<div id="header">
+
+<span id="switches">
+<span id="searcher-button" class="switch">
+ <a href="//www.gnu.org/cgi-bin/estseek.cgi">
+  <img id="search-icon"
+       src="/server/staging/layout/search.png"
+       alt="&nbsp;[Search www.gnu.org]&nbsp;"
+       title="Search www.gnu.org" /></a>&nbsp;
+</span>
+
+<label for="language-input"  id="language-button" class="switch">
+ <img id="language-icon"
+      src="/server/staging/layout/translation-opt.1.png"
+      alt="&nbsp;[Languages - Toggle translation list]&nbsp;"
+      title="Languages - Toggle translation list" />
+</label>
+
+<label for="navbar-input"  id="navbar-button" class="switch">
+ <img id="navbar-icon" src="/server/staging/layout/menu.png"
+      alt="[Toggle main navigation bar]&nbsp;"
+      title="Toggle main navigation bar" />
+</label>
+</span>
+
+<input type="checkbox" id="language-input" />
+<input type="checkbox" id="navbar-input" />
+
+<!-- For text-based browsers -->
+<span style="display: none">&nbsp;(The last 2 buttons and the checkboxes
+are inactive without CSS.)</span>
+
+<p id="gnu-banner">
+<a href="/">
+<img src="/graphics/heckert_gnu.transp.small.png"
+     alt=" [A GNU head] " /><strong>GNU</strong> <span id="os" class="hide">オペレーティング・システム</span></a><br />
+<span id="fsf-support" class="hide"><a href="#mission-statement">フリーソフトウェアファウンデーション</a>主催</span>
+</p><!-- /gnu-banner -->
+
+<!--
+<div id="searcher">
+ <form method="get" action="//www.gnu.org/cgi-bin/estseek.cgi" class="header">
+  <div>
+  <input name="phrase" id="phrase" type="text" size="18" accesskey="s"
+         value="Why GNU/Linux?" onfocus="this.value=''" />
+  <input type="submit" value="Search" />
+  </div>
+ </form>
+</div>
+-->
 <div style="clear: both"></div>
 
-<div id="header">
-<div id="fsf-frame">
-<p id="join-fsf"><a href="https://www.fsf.org/associate/support_freedom?referrer=4052">JOIN&nbsp;THE&nbsp;FSF</a></p><div id="fssbox">
-<p><a href="//www.fsf.org/fss">Free Software Supporter</a></p>
-<form action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
- method="post" class="header">
- <div>
-  <input name="postURL" type="hidden" value="" />
-  <input type="hidden" name="group[25]" value="1" />
-  <input name="cancelURL" type="hidden" value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" />
-  <input name="_qf_default" type="hidden" value="Edit:cancel" />
- </div>
- <p>
-  <input type="text" id="frmEmail" name="email-Primary" size="18" maxlength="80"
-         value="email address" onfocus="this.value=''"/>
-  <input type="submit" name="_qf_Edit_next" value="Sign up" />
- </p>
-</form>
-</div><!-- /fssbox -->
-</div><!-- /fsf-frame -->
+<div id="languages">
+<p id="set-language">
+ <span class="gnun-split"></span><!--#echo
+ encoding="none" var="language_selector" -->Set
+ language<span class="gnun-split"></span><!--#echo
+ encoding="none" var="closing_anchor" --></p>
 
-<div id="gnu-banner">
- <a href="/">
- <img src="/graphics/heckert_gnu.transp.small.png"
-      alt=" [A GNU head] " /><strong>GNU</strong> Operating System</a>
-<p id="fsf-support">Sponsored by the <a href="#mission-statement">Free Software Foundation</a></p>
-</div><!-- /gnu-banner -->
-<div style="clear:both"></div>
-</div><!-- /header -->
+<div id="translations" title="Available for this page">
+<p>
+<span dir="ltr" class="original"><span class='lang-abbr'>[en]</span><a lang="en" hreflang="en" href="/education/edu-software.en.html">English</a></span>
+<span dir="ltr"><span class='lang-abbr'>[ar]</span><a lang="ar" hreflang="ar" href="/education/edu-software.ar.html">العربية</a></span>
+<span dir="ltr"><span class='lang-abbr'>[de]</span><a lang="de" hreflang="de" href="/education/edu-software.de.html">Deutsch</a></span>
+<span dir="ltr"><span class='lang-abbr'>[es]</span><a lang="es" hreflang="es" href="/education/edu-software.es.html">español</a></span>
+<span dir="ltr"><span class='lang-abbr'>[fr]</span><a lang="fr" hreflang="fr" href="/education/edu-software.fr.html">français</a></span>
+<span dir="ltr"><span class='lang-abbr'>[hr]</span><a lang="hr" hreflang="hr" href="/education/edu-software.hr.html">hrvatski</a></span>
+<span dir="ltr"><span class='lang-abbr'>[it]</span><a lang="it" hreflang="it" href="/education/edu-software.it.html">italiano</a></span>
+<span dir="ltr"><span class='lang-abbr'>[ja]</span><a lang="ja" hreflang="ja" href="/education/edu-software.ja.html">日本語</a></span>
+<span dir="ltr"><span class='lang-abbr'>[lt]</span><a lang="lt" hreflang="lt" href="/education/edu-software.lt.html">lietuvių</a></span>
+<span dir="ltr"><span class='lang-abbr'>[nl]</span><a lang="nl" hreflang="nl" href="/education/edu-software.nl.html">Nederlands</a></span>
+<span dir="ltr"><span class='lang-abbr'>[pl]</span><a lang="pl" hreflang="pl" href="/education/edu-software.pl.html">polski</a></span>
+<span dir="ltr"><span class='lang-abbr'>[pt-br]</span><a lang="pt-br" hreflang="pt-br" href="/education/edu-software.pt-br.html">português do Brasil</a></span>
+<span dir="ltr"><span class='lang-abbr'>[ru]</span><a lang="ru" hreflang="ru" href="/education/edu-software.ru.html">русский</a></span>
+<span dir="ltr"><span class='lang-abbr'>[uk]</span><a lang="uk" hreflang="uk" href="/education/edu-software.uk.html">українська</a></span>
+<span dir="ltr"><span class='lang-abbr'>[zh-cn]</span><a lang="zh-cn" hreflang="zh-cn" href="/education/edu-software.zh-cn.html">简体中文</a></span>
+</p>
+</div>
+</div>
+
+<div style="clear: both"></div>
 
 <div id="navigation">
  <ul>
@@ -95,6 +145,17 @@
 <!--#else -->
   <li id="tabDoc"><a href="/doc/doc.html">DOCS</a></li>
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/proprietary\//" -->
+  <li id="tabMalware" class="active">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/proprietary/proprietary.html">MALWARE</a>
+    <span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" -->
+  </li>
+<!--#else -->
+  <li id="tabMalware"><a href="/proprietary/proprietary.html">MALWARE</a>
+</li>
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/help\//" -->
   <li id="tabHelp" class="active">
     <!--#echo encoding="none" var="MARK_START" -->
@@ -107,7 +168,7 @@
 <!--#endif -->
   <li id="more-links"><a href="#fsf-links">More &#9660;</a></li>
  </ul>
- <div style="clear:both"></div>
-</div><!--  /navigation -->
+<div style="clear: both"></div>
+</div>
+</div><!-- /header -->
 <!-- end of server/body-include-2 -->
-

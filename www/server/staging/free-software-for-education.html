@@ -1,41 +1,34 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.79 -->
+<!-- Parent-Version: 1.86 -->
 
 <title>Free Software for Education - GNU Project - Free Software Foundation</title>
 
-<!--#include virtual="/server/gnun/initial-translations-list.html" -->
-
+<!--#include virtual="/software/po/free-software-for-education.translist" -->
+<link rel="stylesheet" type="text/css" href="education.css" media="screen" />
 <style type="text/css" media="print,screen">
 <!--
-table#TOC {
-   width: 100%;
+table.programs {
+   display: block;
+   overflow: auto;
    border-collapse: collapse;
-   margin: 2.5em auto 0em auto;
+   margin: 2em auto;
 }
-#TOC td, #TOC th {
-   border: 1px solid #6989b6;
+table.programs td, table.programs th {
+   border: 1px solid #bbb;
 }
-#TOC thead {
-   background-color: #fff898;
-   border: 2px solid #6989b6;
+table.programs thead {
+   background-color: #fff1c0;
+   border: 2px solid #bbb;
 }
-#TOC tbody {
-   background-color: #f0f2f4;
-   border-left: 2px solid #6989b6;
-   border-right: 2px solid #6989b6;
-}
-div#notes {
-   border-top: 1px solid #6989b6;
-   border-left: 2px solid #6989b6;
-   border-right: 2px solid #6989b6;
-   border-bottom: 2px solid #6989b6;
-   margin-top: 0;
+table.programs tbody {
+   background-color: #f7f7f7;
+   border: 2px solid #bbb;
 }
 -->
 </style>
 
 <!--#include virtual="/server/fs-gang-definitions.html" -->
-<!--#include virtual="/server/banner.html" -->
+<!--#include virtual="/server/staging/banner.html" -->
 
 
 <h2>Free Software for Education</h2>
@@ -58,8 +51,8 @@ while respecting the freedom of others.</p>
 
 <p>Everyone should use free software, because only free software gives
 users the freedom to control their own computers. However, there are
-<a href="/education/edu-schools.html">other reasons</a> that apply
-specifically to education.</p>
+<a href="/education/edu-schools.html">specific ethical reasons</a> that 
+apply to education.</p>
 
 <p>In addition to the wrong of nonfree software, the use of third-party
 network services in schools poses yet another problem: <a 
@@ -68,11 +61,11 @@ the collection of students (and teachers) personal data by companies</a>.</p>
 
 <p>But even if the school never used those services, it could not be sure
 that the machines are not sending data. In fact, the source code of
-proprietary programs is secret, so users don't know what the software is
-really doing.</p>
+proprietary programs (with a few exceptions) is secret, so users don't 
+know what the software is really doing.</p>
 
 
-<table>
+<table class="programs">
   <thead>
     <tr>
       <th>Category</th>
@@ -110,9 +103,11 @@ really doing.</p>
       <td>Microsoft Office, Office 365</td>
     </tr>
     <tr>
-      <td><a href="http://directory.fsf.org/wiki/Etherpad">Etherpad</a></td>
-      <td>Real-time collaborative editor that runs in your browser.</td>
-      <td>Google Docs, Sheets, Slides</td>
+      <td><a href="http://directory.fsf.org/wiki/Etherpad">Etherpad</a>, 
+          <a href="https://ethercalc.net/">EtherCalc</a></td>
+      <td>Real-time collaborative text editor and spreadsheet that run in 
+          your browser.</td>
+      <td>Google Docs, Sheets</td>
       <td>----</td>
     </tr>
 
@@ -145,7 +140,7 @@ really doing.</p>
 
     <tr>
       <td>Email</td>
-      <td><a href="https://kolab.org/">Kolab</a></td>
+      <td><a href="https://docs.kolab.org/">Kolab</a></td>
       <td>Entirely self-hosted. Complete groupware solution which includes 
           email, calendar, address books, file synching and tasks. Clients 
           are based on Roundcube (web interface) by default but any other 
@@ -158,7 +153,7 @@ really doing.</p>
     <tr>
       <td>Chat (audio,video, text)</td>
       <td><a href="https://jitsi.org/">Jitsi</a>, 
-          <a href="https://jitsi.org/Projects/JitsiMeet">Jitsi Meet</a> 
+          <a href="https://jitsi.org/jitsi-meet/">Jitsi Meet</a> 
           (browser-based)</td>
       <td>Entirely self-hosted 
           (<a href="http://directory.fsf.org/wiki/Prosody">Prosody</a> 
@@ -185,7 +180,7 @@ really doing.</p>
 
 <p>Here's some additional free software useful for educational purposes:</p>
 
-<table>
+<table class="programs">
   <thead>
     <tr>
       <th>Category</th>
@@ -241,13 +236,20 @@ really doing.</p>
     </tr>
 
     <tr>
+      <td rowspan="1">Physics</td>
+      <td><a href="http://directory.fsf.org/wiki/Fisicalab">FisicaLab</a></td>
+      <td>Solve physics problems creatively. Focus in physics concepts 
+          while the program takes care of the mathematical details.</td>
+    </tr>
+
+    <tr>
       <td rowspan="3">Music</td>
       <td><a href="http://directory.fsf.org/wiki/Solfege">GNU Solfege</a></td>
       <td>Ear and music training program.</td>
     </tr>
 
     <tr>
-      <td><a href="http://directory.fsf.org/wiki/Linux_Multimedia_studio">LMMS</a></td>
+      <td><a href="http://directory.fsf.org/wiki/LMMS">LMMS</a></td>
       <td>Professional-grade (but easy to use) music creation software and 
           digital audio workstation.</td>
     </tr>
@@ -332,20 +334,22 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2016 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2016, 2017, 2018, 2019 Free Software Foundation, Inc.</p>
 
-<p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
-Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+<p>Permission is granted to copy, distribute and/or modify this
+document under the terms of the GNU Free Documentation License,
+Version 1.2 or any later version published by the Free Software
+Foundation; with no Invariant Sections, no Front-Cover Texts,
+and no Back-Cover Texts.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2016/02/08 10:32:55 $
+$Date: 2019/12/08 16:25:29 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

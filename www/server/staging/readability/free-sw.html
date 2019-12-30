@@ -1,32 +1,29 @@
 <!--#include virtual="/server/header.html" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
+<!--#set var="TAGS" value="essay aboutfs" -->
 <title>What is free software?
 - GNU Project - Free Software Foundation</title>
-<link rel="stylesheet" type="text/css" href="../education.css" media="screen" />
+<link rel="stylesheet" type="text/css" href="/server/staging/education.css" media="screen" />
 <style type="text/css" media="print,screen"><!--
-#navlinks {
-    background: #f5ffff;
-}
-.note {
-    width: 20em; max-width: 92%;
-}
+.note { width: 20em; max-width: 92%; }
 @media (min-width: 48em) {
-    .left { width: 75% }
-    .note { width: 21%; box-shadow: none; }
+    .left { width: 57% }
+    .note { width: 38%; box-shadow: none; }
 }
 --></style>
 <meta http-equiv="Keywords" content="GNU, FSF, Free Software Foundation, Linux, Emacs, GCC, Unix, Free Software, Operating System, GNU Kernel, HURD, GNU HURD, Hurd" />
 <meta http-equiv="Description" content="Since 1983, developing the free Unix style operating system GNU, so that computer users can have the freedom to share and improve the software they use." />
 
 <!--#include virtual="/philosophy/po/free-sw.translist" -->
-<!--#include virtual="/server/staging/banner.html" -->
-<!--#include virtual="/server/staging/nav-bar/test9/philosophy-menu.html" -->
-<div class="article">
-<p class="edu-breadcrumb">
+<!--#include virtual="/server/staging/layout/banner.html" -->
+<div id="main-text" class="article">
+
+<p id="breadcrumb">
 <a href="/philosophy/philosophy.html">Philosophy</a> &rarr;
 <a href="/philosophy/essays-and-articles.html#content">Essays &amp; articles</a>
 &rarr; <a href="/philosophy/essays-and-articles.html#aboutfs">About free
 software</a> &rarr; What is free software?</p>
+<!--#include virtual="/server/staging/nav-bar/test9/philosophy-menu.html" -->
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -36,38 +33,8 @@ software</a> &rarr; What is free software?</p>
 <!--#endif -->
 <h2 id="main-heading">What is free software?</h2>
 
-<h3>The Free Software Definition</h3>
-
-<div class="italic">
-<hr class="thin" />
+<div class="comment italic">
 <p>
-The free software definition presents the criteria for whether a
-particular software program qualifies as free software.  From time to
-time we revise this definition, to clarify it or to resolve questions
-about subtle issues.  See the <a href="#History">History section</a>
-below for a list of changes that affect the definition of free
-software.
-</p>
-
-<p>
-&ldquo;Open source&rdquo; is something different: it has a very
-different philosophy based on different values.  Its practical
-definition is different too, but nearly all open source programs are
-in fact free.  We explain the
-difference in <a href="/philosophy/open-source-misses-the-point.html">
-Why &ldquo;Open Source&rdquo; misses the point of Free Software</a>.
-</p>
-<hr class="thin" />
-</div>
-
-<blockquote class="note" id="fsf-licensing"><p style="font-size: 80%">
-Have a question about free software licensing not answered here?
-See our other <a href="http://www.fsf.org/licensing">licensing resources</a>,
-and if necessary contact the FSF Compliance Lab
-at <a href="mailto:licensing@fsf.org">licensing@fsf.org</a>.</p>
-</blockquote>
-
-<p class="left">
 &ldquo;Free software&rdquo; means software that respects users'
 freedom and community.  Roughly, it means that <b>the users have the
 freedom to run, copy, distribute, study, change and improve the
@@ -79,6 +46,7 @@ software,&rdquo; borrowing the French or Spanish word for
 &ldquo;free&rdquo; as in freedom, to show we do not mean the software
 is gratis.
 </p>
+</div>
 
 <p>
 We campaign for these freedoms because everyone deserves them.  With
@@ -91,8 +59,27 @@ program <a href="/philosophy/free-software-even-more-important.html">
 an instrument of unjust power</a>.
 </p>
 
-<h4> The four essential freedoms</h4>
+<p>
+&ldquo;Open source&rdquo; is something different: it has a very
+different philosophy based on different values.  Its practical
+definition is different too, but nearly all open source programs are
+in fact free.  We explain the
+difference in <a href="/philosophy/open-source-misses-the-point.html">
+Why &ldquo;Open Source&rdquo; misses the point of Free Software</a>.
+</p>
 
+<h3 class="subheader">The Free Software Definition</h3>
+
+<p>
+The free software definition presents the criteria for whether a
+particular software program qualifies as free software.  From time to
+time we revise this definition, to clarify it or to resolve questions
+about subtle issues.  See the <a href="#History">History section</a>
+below for a list of changes that affect the definition of free
+software.
+</p>
+
+<h4> The four essential freedoms</h4>
 <p>
 A program is free software if the program's users have the
 four essential freedoms: <a href="#f1">[1]</a>
@@ -115,7 +102,14 @@ four essential freedoms: <a href="#f1">[1]</a>
   </li>
 </ul>
 
-<p>
+<blockquote class="note" id="fsf-licensing"><p style="font-size: 80%">
+Have a question about free software licensing not answered here?
+See our other <a href="http://www.fsf.org/licensing">licensing resources</a>,
+and if necessary contact the FSF Compliance Lab
+at <a href="mailto:licensing@fsf.org">licensing@fsf.org</a>.</p>
+</blockquote>
+
+<p class="left">
 A program is free software if it gives users adequately all of these
 freedoms.  Otherwise, it is nonfree.  While we can distinguish various
 nonfree distribution schemes in terms of how far they fall short of
@@ -149,7 +143,7 @@ money or in kind, to exercise them, is tantamount to not granting the
 freedoms in question, and thus renders the program nonfree.
 </p>
 
-<h3>Clarifying the line at various points</h3>
+<h3 class="subheader">Clarifying the line at various points</h3>
 
 <p>In the rest of this article we explain more precisely how far the
 various freedoms need to extend, on various issues, in order for a
@@ -386,19 +380,6 @@ legitimate, we will have to think about it, and we will probably conclude
 it is nonfree.
 </p>
 
-<h4>Use the right words when talking about free software</h4>
-
-<p>
-When talking about free software, it is best to avoid using terms
-like &ldquo;give away&rdquo; or &ldquo;for free,&rdquo; because those terms imply that
-the issue is about price, not freedom.  Some common terms such
-as &ldquo;piracy&rdquo; embody opinions we hope you won't endorse.  See 
-<a href="/philosophy/words-to-avoid.html">Confusing Words and Phrases that
-are Worth Avoiding</a> for a discussion of these terms.  We also have
-a list of proper <a href="/philosophy/fs-translations.html">translations of
-&ldquo;free software&rdquo;</a> into various languages.
-</p>
-
 <h4>How we interpret these criteria</h4>
 
 <p>
@@ -415,7 +396,7 @@ a conclusion about a new issue, we often update these criteria to make
 it easier to see why certain licenses do or don't qualify.
 </p>
 
-<h4>Get help with free licenses</h4>
+<h3 class="subheader">Get help with free licenses</h3>
 
 <p>
 If you are interested in whether a specific license qualifies as a free
@@ -439,7 +420,29 @@ help you can ensure that the license really is a free software license
 and avoid various practical problems.
 </p>
 
-<h3 id="beyond-software">Beyond Software</h3>
+<h3 id="terminology" class="subheader">Use the right terms</h3>
+
+<p>
+When talking about free software, it is best to avoid using terms
+like &ldquo;give away&rdquo; or &ldquo;for free,&rdquo; because those terms imply that
+the issue is about price, not freedom.  Some common terms such
+as &ldquo;piracy&rdquo; embody opinions we hope you won't endorse.  See 
+<a href="/philosophy/words-to-avoid.html">Confusing Words and Phrases that
+are Worth Avoiding</a> for a discussion of these terms.  We also have
+a list of proper <a href="/philosophy/fs-translations.html">translations of
+&ldquo;free software&rdquo;</a> into various languages.
+</p>
+
+<p id="open-source">
+Another group uses the term &ldquo;open source&rdquo; to mean
+something close (but not identical) to &ldquo;free software&rdquo;.  We
+prefer the term &ldquo;free software&rdquo; because, once you have heard that
+it refers to freedom rather than price, it calls to mind freedom.  The
+word &ldquo;open&rdquo; <a href="/philosophy/open-source-misses-the-point.html">
+never refers to freedom</a>.
+</p>
+
+<h3 id="beyond-software" class="subheader">Beyond Software</h3>
 
 <p>
 <a href="/philosophy/free-doc.html">Software manuals must be free</a>,
@@ -459,17 +462,6 @@ example.
 Any kind of work <em>can</em> be free, and the definition of free software
 has been extended to a definition of <a href="http://freedomdefined.org/">
 free cultural works</a> applicable to any kind of works.
-</p>
-
-<h3 id="open-source">Open Source?</h3>
-
-<p>
-Another group uses the term &ldquo;open source&rdquo; to mean
-something close (but not identical) to &ldquo;free software&rdquo;.  We
-prefer the term &ldquo;free software&rdquo; because, once you have heard that
-it refers to freedom rather than price, it calls to mind freedom.  The
-word &ldquo;open&rdquo; <a href="/philosophy/open-source-misses-the-point.html">
-never refers to freedom</a>.
 </p>
 <div class="column-limit"></div>
 
@@ -621,7 +613,7 @@ precede them. Rather than renumber the others, we made it freedom&nbsp;0.</li>
 </div><!-- /.article -->
 
 </div><!-- for id="content", starts in the include above -->
-<!--#include virtual="/server/footer.html" -->
+<!--#include virtual="/server/staging/layout/footer-text.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -678,7 +670,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/11/27 16:41:24 $
+$Date: 2019/12/26 10:42:37 $
 <!-- timestamp end -->
 </p>
 </div>

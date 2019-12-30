@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
-<!--#include virtual="/server/header.ru.html" -->
-<!-- Parent-Version: 1.86 -->
+<!--#include virtual="/server/html5-header.ru.html" -->
+<!-- Parent-Version: 1.90 -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 -->
 <!--#set var="DISTRO" value="$1"
@@ -197,6 +197,35 @@ h3 img {
 <div id="home">
 <div class="first-column">
 
+<div style="max-width: 40em; margin: 2.3em auto 0">
+<video width="100%" controls="controls" crossorigin="anonymous"
+poster="https://static.fsf.org/nosvn/videos/fsf-shoetool/thumbnails/ShoeTool-Cover-1.jpg">
+
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.webm"
+type="video/webm" />
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.ogv"
+type="video/ogg" />
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.mp4"
+type="video/mp4" />
+
+<track kind="subtitles" label="English" srclang="en"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_en.vtt"
+default="default" />
+<track kind="subtitles" label="Nederlands" srclang="nl"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_nl.vtt" />
+<track kind="subtitles" label="Romanian" srclang="ro"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ro.vtt" />
+</video>
+</div>
+
+<p class="c">
+<a
+href="https://www.fsf.org/blogs/community/presenting-shoetool-happy-holidays-from-the-fsf">
+Сапожная машинка &mdash; ФСПО поздравляет с праздниками!</a></p>
+
 <h2 class="first">Что такое GNU?</h2>
 
 <p>GNU&nbsp;&mdash; операционная система типа Unix, программы которой <a
@@ -382,9 +411,10 @@ href="/software/hurd/hurd.html">Hurd</a>, начались в 1990&nbsp;году
 <div class="second-column">
 
 <div class="emph-box beige">
-<p><strong>Проект GNU призывает сообщество общаться дружелюбно, приветливо и
-доброжелательно. См. <a href="/philosophy/kind-communication.html">
-Рекомендации GNU по общению в проекте</a></strong>.</p>
+<p><strong>Проект GNU настоятельно призывает сообщество общаться дружелюбно,
+приветливо и доброжелательно. См. <a
+href="/philosophy/kind-communication.html"> Рекомендации GNU по общению в
+проекте</a></strong>.</p>
 </div>
 
 <div id="Flashes" class="emph-box white">
@@ -560,7 +590,7 @@ Creative Commons Attribution-NoDerivs (<em>Атрибуция&nbsp;&mdash; Бе�
 <p class="unprintable"><!-- timestamp start -->
 Обновлено:
 
-$Date: 2019/11/06 15:28:39 $
+$Date: 2019/12/27 11:31:23 $
 
 <!-- timestamp end -->
 </p>

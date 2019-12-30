@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
-<!--#include virtual="/server/header.de.html" -->
-<!-- Parent-Version: 1.86 -->
+<!--#include virtual="/server/html5-header.de.html" -->
+<!-- Parent-Version: 1.90 -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 -->
 <!--#set var="DISTRO" value="$1"
@@ -195,6 +195,35 @@ Freiheit zu geben. Was ist GNU und welche Freiheit steht auf dem Spiel?</p>
 <div id="home">
 <div class="first-column">
 
+<div style="max-width: 40em; margin: 2.3em auto 0">
+<video width="100%" controls="controls" crossorigin="anonymous"
+poster="https://static.fsf.org/nosvn/videos/fsf-shoetool/thumbnails/ShoeTool-Cover-1.jpg">
+
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.webm"
+type="video/webm" />
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.ogv"
+type="video/ogg" />
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.mp4"
+type="video/mp4" />
+
+<track kind="subtitles" label="English" srclang="en"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_en.vtt"
+default="default" />
+<track kind="subtitles" label="Nederlands" srclang="nl"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_nl.vtt" />
+<track kind="subtitles" label="Romanian" srclang="ro"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ro.vtt" />
+</video>
+</div>
+
+<p class="c">
+<a
+href="https://www.fsf.org/blogs/community/presenting-shoetool-happy-holidays-from-the-fsf">
+ShoeTool &mdash; HAPPY HOLIDAYS FROM THE FSF!</a></p>
+
 <h2 class="first">Was ist GNU?</h2>
 
 <p><b>GNU</b> ist ein Betriebssystem, das <a href="/philosophy/free-sw">Freie
@@ -231,8 +260,8 @@ angepasstem <a href="https://ice-wm.org/">IceWM</a>-Fenstermanager</small></p>
 <div class="screenshot">
  <a href="/distros/screenshots/guixSD-gnome3.jpg"><img
    src="/distros/screenshots/guixSD-gnome3-medium.jpg"
-   alt="&nbsp;[Bildschirmfoto von Guix&nbsp;0.15 mit GNOME&nbsp;3
--Arbeitsoberfläche]&nbsp;" /></a>
+   alt="&nbsp;[Bildschirmfoto von Guix&nbsp;0.15 mit
+GNOME&nbsp;3-Arbeitsoberfläche]&nbsp;" /></a>
 </div>
 <p><small><a href="/software/guix/">Guix&nbsp;0.15</a> mit <a
 href="//www.gnome.org/">GNOME&nbsp;3</a>-Arbeitsoberfläche, Epiphany
@@ -284,8 +313,8 @@ Vektorgrafiken)</small></p>
 IceWM-Fenstermanager]&#160;" /></a></td>
   <td><a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[Bildschirmfoto von Guix&nbsp;0.15 mit GNOME&nbsp;3
--Arbeitsoberfläche]&nbsp;" /></a></td>
+   alt="&nbsp;[Bildschirmfoto von Guix&nbsp;0.15 mit
+GNOME&nbsp;3-Arbeitsoberfläche]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
    src="/distros/screenshots/hyperbola-i3-thumb.jpg"
    alt="&#160;[Bildschirmfoto von Hyperbola&#160;0.3 mit i3-Fenstermanager]&#160;" /></a></td>
@@ -340,7 +369,7 @@ besitzen:</p>
 <p>Die Freiheit,</p>
 
 <ul>
-<li><!--Die Freiheit, -->das Programm nach Ihren Wünschen und zu jedem Zweck
+<li><!--Die Freiheit, -->das Programm nach eigenen Wünschen und zu jedem Zweck
 auszuführen. <em>(Freiheit 0)</em>.</li>
 <li><!--Die Freiheit, -->die Funktionsweise des Programms zu untersuchen und zu
 ändern, so dass es die Datenverarbeitung nach eigenen Wünschen durchführt
@@ -397,9 +426,9 @@ vor von engagierten Freiwilligen weiterentwickelt.</p>
 <div class="second-column">
 
 <div class="emph-box beige">
-<p><strong>Das GNU-Projekt ermutigt die Gemeinschaft, auf nette, einladende und
-freundliche Weise zu kommunizieren. Siehe <a
-href="/philosophy/kind-communication.html">GNU Kind Communications
+<p><strong>The GNU Project strongly urges the community to communicate in ways
+that are friendly, welcoming and kind. See the <a
+href="/philosophy/kind-communication.html"> GNU Kind Communications
 Guidelines</a></strong>.</p>
 </div>
 
@@ -456,7 +485,7 @@ unterrepräsentiert sind,</li>
 </ul>
 
 <p><strong>Interesse <a href="/server/takeaction.html#unmaint">ein unbetreutes
-GNU-Paket als Projektbetreuer (m/w)</a> zu übernehmen?:</strong></p>
+GNU-Paket als Projektbetreuer (m/w)</a> zu übernehmen?</strong></p>
 <ul>
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
@@ -464,17 +493,18 @@ href="/software/freetalk/">freetalk</a>, <a
 href="/software/halifax/">halifax</a>, <a href="/software/mcron/">mcron</a>,
 <a href="/software/quickthreads/">quickthreads</a> sind alle auf der Suche.</li>
 
-<li>Auch diese Pakete sind auf der Suche nach Mitbetreuern (m/w):
+<li> 
 
   <a href="/software/aspell/">aspell</a>, <a
 href="/software/bison/">bison</a>, <a href="/software/gnuae/">gnuae</a>, <a
 href="/software/gnubik/">gnubik</a>, <a
 href="/software/metaexchange/">metaexchange</a>, <a
-href="/software/powerguru/">powerguru</a>, <a
-href="/software/xboard/">xboard</a>.</li>
+href="/software/powerguru/">powerguru</a> und <a
+href="/software/xboard/">xboard</a> sind ebenfalls auf der Suche nach
+Mitbetreuern (m/w/d).</li>
 </ul>
 
-<p>Weitere Informationen unter den Internetseiten des Pakets.</p>
+<p>Weitere Informationen unter der Startseiten des Pakets.</p>
 </div>
 
 <div id="blurb" class="emph-box white">
@@ -585,7 +615,7 @@ href="//savannah.gnu.org/projects/www-de">&lt;www-de&gt;</a>, 2018.</div>
 <p class="unprintable"><!-- timestamp start -->
 Letzte Änderung:
 
-$Date: 2019/11/22 05:29:25 $
+$Date: 2019/12/27 11:31:22 $
 
 <!-- timestamp end -->
 </p>

@@ -1,37 +1,63 @@
 <!-- start of server/body-include-1.html -->
 <!--#set var="HTML_BODY" value="yes" -->
 <!--#set var="cb" value="$REQUEST_URI" -->
-<!--#if expr="$cb = /^([^?]*)[?]/" -->
-<!--#set var="cb" value="$1" -->
-<!--#endif -->
+<!--#if expr="$cb = /^([^?]*)[?]/"
+ --><!--#set var="cb" value="$1"
+ --><!--#endif -->
 <!--#set var="language_selector"
- value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+ value='<a title="Set your preferred language for this session"
+ href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
 <!--#set var="closing_anchor" value='</a>' -->
-
+<!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
+<!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
+<!--#if expr="$QUERY_STRING = /navbar=([^&#]+)/"
+ --><!--#set var="nd" value="$1"
+ --><!--#endif -->
+<!--#if expr="$QUERY_STRING = /searcher=([^&#]+)/"
+ --><!--#set var="sd" value="$1"
+ --><!--#endif -->
+<!--#if expr="$QUERY_STRING = /languages=([^&#]+)/"
+ --><!--#set var="ld" value="$1"
+ --><!--#endif -->
+<!--#set var="navbar_on" value='<a
+ href="?navbar=on&amp;searcher=$sd&amp;languages=$ld">' -->
+<!--#set var="navbar_off" value='<a
+ href="?navbar=off&amp;searcher=$sd&amp;languages=$ld">' -->
+<!--#set var="searcher_on" value='<a
+ href="?searcher=on&amp;navbar=$nd&amp;languages=$ld">' -->
+<!--#set var="searcher_off" value='<a
+ href="?searcher=off&amp;navbar=$nd&amp;languages=$ld">' -->
+<!--#set var="languages_on" value='<a
+ href="?languages=on&amp;searcher=$sd&amp;navbar=$nd">' -->
+<!--#set var="languages_off" value='<a
+ href="?languages=off&amp;searcher=$sd&amp;navbar=$nd">' -->
+<!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
+<!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
 <div id="toplinks">
- <a href="#content">Skip to main text</a>
- <span class="gnun-split"></span>
- <!--#echo encoding="none" var="language_selector" -->
- Set language
- <span class="gnun-split"></span>
- <!--#echo encoding="none" var="closing_anchor" -->
-</div> <!-- /toplinks -->
 
-<div id="searcher">
- <form method="get" action="//www.gnu.org/cgi-bin/estseek.cgi">
-  <div>
-  <input name="phrase" id="phrase" type="text" size="18" accesskey="s"
-         value="Why GNU/Linux?" onfocus="this.value=''" />
-  <input type="submit" value="Search" />
-  </div>
- </form>
-</div><!-- /searcher -->
-<!--#if expr="$TRANSLATION_LIST" -->
-<!--#echo encoding="none" var="TRANSLATION_LIST" -->
-<!--#elif expr="$INITIAL_TRANSLATIONS_LIST = included" -->
-<!-- if initial translation list isn't included before banner.html,
-     then the file may use an old boilerplate that contains
-     div#translations in its body, and we mustn't duplicate it here. -->
-<!--#include virtual="/server/gnun/initial-translations-list.html" -->
-<!--#endif -->
+<span id="skip"><b><a title="Skip to main text"
+href="#content">Skip to main text</a></b></span>
+
+<p id="join-fsf" class="button">
+<a href="https://www.fsf.org/associate/support_freedom?referrer=4052">Prisijunkite prie FSF</a></p>
+
+<div id="fssbox">
+<span id="fss-link"><a href="//www.fsf.org/fss">Laisvos programinės<br />įrangos palaikytojas</a></span>
+<form id="fss-sign-up" action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
+ method="post" class="header">
+ <span>
+  <input name="postURL" type="hidden" value="" />
+  <input type="hidden" name="group[25]" value="1" />
+  <input name="cancelURL" type="hidden" value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" />
+  <input name="_qf_default" type="hidden" value="Edit:cancel" />
+  <input type="text" id="frmEmail" name="email-Primary"
+         value="el. pašto adresas" onfocus="this.value=''"/>
+  <input type="submit" name="_qf_Edit_next" value="Prisiregistruokite" />
+ </span>
+</form>
+</div>
+
+</div>
+
+<div style="clear: both"></div>
 <!-- end of server/body-include-1.html -->

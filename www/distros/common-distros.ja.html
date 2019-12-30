@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/distros/po/common-distros.ja.po">
- https://www.gnu.org/distros/po/common-distros.ja.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/distros/common-distros.html"
- --><!--#set var="DIFF_FILE" value="/distros/po/common-distros.ja-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2019-07-31" --><!--#set var="ENGLISH_PAGE" value="/distros/common-distros.en.html" -->
+<!--#set var="ENGLISH_PAGE" value="/distros/common-distros.en.html" -->
 
 <!--#include virtual="/server/header.ja.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -16,7 +11,6 @@
 
 <!--#include virtual="/distros/po/common-distros.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
-<!--#include virtual="/server/outdated.ja.html" -->
 <h2>他のシステムを推奨しない理由を説明する</h2>
 
 <!--#include virtual="/licenses/fsf-licensing.ja.html" -->
@@ -46,16 +40,19 @@ href="mailto:webmasters@gnu.org">わたしたちに知らせてください</a>�
 
 <p>Archは不自由なソフトウェアをその通常の経路で配布しないことについてなんのポリシーもなく、不自由なブロブはカーネルLinuxとともに配布されています。</p>
 
-<p>この不自由なディストリビューションではなく、<a
-href="/distros/free-distros.html#for-pc">Parabola</a>もしくは<a
-href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>を使いましょう。これは自由なディストロでArchを元に作られています。</p>
-
+<!--
+<p>
+Instead of this nonfree distribution, use <a
+href="/distros/free-distros.html#for-pc">Parabola</a> or <a
+href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>,
+free distros which are made from it.</p>
+-->
 <h3 id="Canaima">Canaima</h3>
 
 <p>Canaima GNU/Linux
 はベネズエラ政府によって作られた、GNU/Linuxとともにコンピュータを配布するための、ディストリビューションです。全体の計画は賞賛されるべきですが、Canaimaは不自由なソフトウェアを含むという欠点があります。</p>
 
-<p>&ldquo;不自由なソフトウェアをインストールする&rdquo;というオプションがメイン・メニューにあり、不自由なドライバすべて(不必要なものまでも)をインストールします。また、このディストロはカーネルLinuxのブロブを提供し、そして、Flashプレイヤーを含む不自由なアプリケーションをインストールするよう誘います。</p>
+<p>&ldquo;不自由なソフトウェアをインストールする&rdquo;というオプションがメイン・メニューにあり、不自由なドライバすべて(不必要なものまでも)をインストールします。また、このディストロはカーネルLinuxのブロブを送り出し、そして、Flashプレイヤーを含む不自由なアプリケーションをインストールするよう誘います。</p>
 
 <h3 id="CentOS">CentOS</h3>
 
@@ -64,19 +61,24 @@ href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>を使いま
 
 <h3 id="Debian">Debian GNU/Linux</h3>
 
-<p>Debianの社会契約は、Debianをぜんぶ自由ソフトウェアとする目標を述べ、公式なDebianシステムから不自由なソフトウェアを誠実に締め出しています。しかし、Debianは、不自由なソフトウェアのリポジトリも提供しています。プロジェクトによれば、このソフトウェアは「Debianシステムの一部ではない」とされますが、リポジトリはたくさんのプロジェクトのメイン・サーバーにホストされています。そして、人々はDebianのオンライン・パッケージ・データベースやwikiを閲覧し、これらの不自由なパッケージについて簡単に見つけることができます。</p>
+<p>Debianの社会契約は、Debianをぜんぶ自由ソフトウェアとする目標を述べ、公式なDebianシステムから不自由なソフトウェアを誠実に締め出しています。しかし、Debianは、不自由なソフトウェアのリポジトリも保守しています。プロジェクトによれば、このソフトウェアは「Debianシステムの一部ではない」とされますが、リポジトリはたくさんのプロジェクトのメイン・サーバーにホストされています。そして、人々はDebianのオンライン・パッケージ・データベースやwikiを閲覧し、これらの不自由なパッケージについて簡単に見つけることができます。</p>
 
 <p>&ldquo;contrib&rdquo;リポジトリもあります。パッケージは自由ですが別に配布されているプロプライエタリなプログラムをロードするようなものが存在します。これもまたDebianのmainの配布から十分に分離されていません。</p>
 
-<p>Debianはよくある非推奨のディストリビューションの中で唯一、不自由なブロブをそのメイン・ディストリビューションから外しすようにしています。しかし、問題は一部残っています。不自由なファームウェアファイルはDえびあんの不自由リポジトリに置かれ続けており、debian.orgのドキュメンテーションから参照されています。インストーラは、この不自由なファームウェアのファイルを(インストールされる)マシンの周辺機器のために推奨する場合があります。</p>
+<p>Debianはよくある非推奨のディストリビューションの中で唯一、不自由なブロブをそのメイン・ディストリビューションから外しすようにしています。しかし、問題は一部残っています。不自由なファームウェアファイルはDebianの不自由リポジトリに置かれ続けており、debian.orgのドキュメンテーションから参照されています。インストーラは、この不自由なファームウェアのファイルを(インストールされる)マシンの周辺機器のために推奨する場合があります。</p>
 
-<p>Debianのwikiには不自由なファームウェアをインストールすることについてのページがあります。</p>
+<p>加えて、Debianの公式部分の自由ソフトウェアのいくつかは、不自由なプログラムをインストールすることをユーザに促します。具体的には、Debian版のFirefoxとChromiumは不自由なプラグインをインストールすることを提案します。</p>
+
+<p>Debianのwikiには不自由なファームウェアをインストールすることについてのページもあります。</p>
 
 <!-- https://wiki.debian.org/ATIProprietary -->
-<p>この不自由なディストリビューションではなく、Debianを元に作られた自由なディストロの一つを使いましょう: <a
-href="/distros/free-distros.html#for-pc">gNewSense</a>と <a
-href="/distros/free-distros.html#for-pc">PureOS</a>です。</p>
-
+<!--
+<p>
+Instead of this nonfree distribution, use one of the free distros
+which are made from it: <a
+href="/distros/free-distros.html#for-pc">gNewSense</a>, and <a
+href="/distros/free-distros.html#for-pc">PureOS</a>.</p>
+-->
 <h3 id="Fedora">Fedora</h3>
 
 <p>Fedoraは、ディストリビューションに何が含まれるかについて明確なポリシーを持ち、注意深くしたがっているように見えます。ポリシーでは、ほとんどのソフトウェアとすべてのフォントについて自由ソフトウェアのライセンスのもと入手可能であることが要求されます。しかし、ある種の不自由なファームウェアについては、例外を作っています。残念ながら、そのようなファームウェアを認めるこのポリシーの決定は、Fedoraを自由システム・ディストリビューション・ガイドラインに一致させることから遠ざけてしまいました。</p>
@@ -89,7 +91,11 @@ href="/distros/free-distros.html#for-pc">PureOS</a>です。</p>
 
 <p>Mandrivaはメイン・システムに何が含まれるかについての定まったポリシーを持ちます。これはFedoraのそれをもとにしており、ある種の不自由なファームウェアは含まれることを容認されることを意味します。加えて、オリジナルのArtisticライセンスでリリースされたソフトウェアも含むことを容認されます。これは不自由なライセンスなのにもかかわらず。</p>
 
-<p>Mandrivaは不自由なソフトウェアをそれ専用のリポジトリによって提供しています。</p>
+<p>Mandrivaは不自由なソフトウェアをそれ専用のリポジトリによって送り出しています。</p>
+
+<h3 id="Manjaro">Manjaro GNU/Linux</h3>
+
+<p>Manjaroには不自由なソフトウェアが通常のチャネルを通じて含まれ、不自由なブロブをそのカーネルLinuxとともに送り出しています。プロプライエタリなオフィス・スイートとDRM付のプロプライエタリなゲームが含まれます。このディストロは、また、不自由なドライバのインストールも勧めます。</p>
 
 <h3 id="Mint">Mint GNU/Linux</h3>
 
@@ -141,11 +147,14 @@ href="https://www.ubuntu.com/legal/intellectual-property-policy#your-use-of-ubun
 <p>このページは誤解を招く<a href="/philosophy/not-ipr.html">&ldquo;intellectual property
 rights&rdquo;</a>の用語を用い、混乱をまき散らしています。これは、商標の法律と特許法といくつかのそのほかの法律が一つの概念的な枠組みに属するという間違った前提です。この用語の使用は例外なく有害で、ほかの誰かがこの用語を使っているとの参照をするだけで、わたしたちは常にこれを拒否するべきです。しかし、これは、UbuntuのGNU/Linuxディストリビューションとしての主要な問題ではありません。</p>
 
-<p>この不自由なディストリビューションではなく、これを元に作られた自由なディストロの一つを使いましょう: <a
-href="/distros/free-distros.html#for-pc">Dyne:bolic</a>、<a
-href="/distros/free-distros.html#for-pc">Trisquel</a>、そして<a
-href="/distros/free-distros.html#for-pc">Ututo S</a>です。</p>
-
+<!--
+<p>
+Instead of this nonfree distribution, use one of the free distros
+which are made from it: <a
+href="/distros/free-distros.html#for-pc">Dyne:bolic</a>, <a
+href="/distros/free-distros.html#for-pc">Trisquel</a>, and <a
+href="/distros/free-distros.html#for-pc">Ututo S</a>.</p>
+-->
 <h2>そのほかのディストロ</h2>
 
 <p>ここで、よく知られたあるいは重要なGNU/Linuxではないシステム・ディストロで、自由とはいえないものを論じます。</p>
@@ -253,7 +262,7 @@ Commons Attribution-NoDerivs 4.0 International License</a>の条件で許諾さ�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2019/09/29 11:29:06 $
+$Date: 2019/11/30 23:58:46 $
 
 <!-- timestamp end -->
 </p>

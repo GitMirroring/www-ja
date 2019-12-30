@@ -755,4 +755,5 @@ thankgnus :=	1997supporters \
 		2017supporters \
 		2018supporters \
 		2019supporters \
+		2020supporters \
 		thankgnus

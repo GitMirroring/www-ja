@@ -3,36 +3,46 @@
 <title>Educational Free Software
 - GNU Project - Free Software Foundation</title>
 <link rel="stylesheet" type="text/css" href="education.css" media="screen" />
+<!-- The Japanese font that comes with Debian is larger that latin fonts.
+We need to find out whether other Japanese fonts also have this problem. -->
 <style type="text/css" media="screen">
 <!--
-#navlinks {
-    background: #f3fbea;
-}
+#gnu-banner span#os { font-size: .85em; position: relative; bottom: .03em; }
 -->
 </style>
-<!--#include virtual="/education/po/edu-software.translist" -->
 <!--#include virtual="/server/staging/banner.html" -->
 <!--#include virtual="/server/staging/education-menu.html" -->
-<div class="article">
-<p class="edu-breadcrumb">
+<div id="main-text" class="article">
+<p id="breadcrumb">
 <a href="/education/education.html">Education</a> &rarr; 
 <a href="/education/edu-resources.html">Educational Resources</a> &rarr;
-Educational Free Software</p>
-<!--GNUN: OUT-OF-DATE NOTICE-->
-<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
-<!--#if expr="$LANGUAGE_SUFFIX" -->
-<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
-<!--#include virtual="/server/top-addendum.html" -->
-<!--#endif -->
-<!--#endif -->
-<h2 id="main-heading">Educational Free Software</h2>
+Educational Free Software
+</p>
 
-<hr class="thin">
-<p id="start-article"><em>The GNU project maintains a 
+<label for="outdated-input"  id="outdated-button" class="switch">
+ <img id="outdated-icon"
+      src="/server/staging/layout/translation-warn.png"
+      alt="&nbsp;[Outdated translation]&nbsp;"
+      title="Outdated translation" />
+</label>
+<input type="checkbox" id="outdated-input" />
+
+<div id="outdated">
+<p>
+This translation may not reflect the changes made since
+2020-13-32 in the <a href="/education/edu-software.html.en">
+English original</a>. Please see the <a
+href="/server/standards/README.translations.html">Translations README</a>
+for information on maintaining translations of this article.</p>
+
+</div><h2 id="main-heading">Educational Free Software</h2>
+
+<hr class="thin" />
+<p><em>The GNU project maintains a 
 <a href="/software/free-software-for-education.html">list of high 
 quality free programs for education at all levels</a> that we 
 recommend.</em></p>
-<hr class="thin">
+<hr class="thin" />
 
 <div class="important">
 <p>Before addressing the subject in this section, we would like to 
@@ -59,11 +69,13 @@ applied.</p>
 
 <!-- begin adding programs in alphabetical order -->
 
+<div class="menu">
 <p>
-<a href="/education/edu-software-gcompris.html">GCompris</a> | 
-<a href="/education/edu-software-gimp.html">GIMP</a> |
-<a href="/education/edu-software-tuxpaint.html">Tux Paint</a> 
+&nbsp;<a href="/education/edu-software-gcompris.html">GCompris</a>&nbsp;
+&nbsp;<a href="/education/edu-software-gimp.html">GIMP</a>&nbsp;
+&nbsp;<a href="/education/edu-software-tuxpaint.html">Tux Paint</a>&nbsp;
 </p>
+</div>
 
 <!-- end adding programs -->
 
@@ -102,8 +114,7 @@ that can be used for educational purposes. Contact
 
 </div>
 </div><!-- for id="content", starts in the include above -->
-
-<!--#include virtual="/server/footer.html" -->
+<!--#include virtual="/server/staging/layout/footer-text.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -142,7 +153,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/11/27 11:16:08 $
+$Date: 2019/12/25 20:17:24 $
 <!-- timestamp end -->
 </p>
 </div>
