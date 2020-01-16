@@ -1,27 +1,39 @@
 <!-- start of server/body-include-1.html -->
-<div id="header">
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/"
+ --><!--#set var="cb" value="$1"
+ --><!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
+<!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
 
-<p id="toplinks">
- <span class="netscape4"><a href="#content">Skip to main text</a></span>
-</p> <!-- /toplinks -->
+<div id="toplinks">
+<a href="#content"><b>Skip to main text</b></a>
 
-<div id="gnu-banner">
-<a href="/">
-<img src="gnu-logo.square-small.fr.png" alt=" [GNU logo] " /></a>
-</div><!-- /gnu-banner -->
+<p id="join-fsf" class="button">
+<a href="https://www.fsf.org/associate/support_freedom?referrer=4052">¡Únase a la FSF!</a></p>
 
-<div id="searcher">
- <form method="get" action="//www.gnu.org/cgi-bin/estseek.cgi">
-  <div>
-  <input name="phrase" id="phrase" type="text" accesskey="s"
-         value="Why GNU/Linux?" onfocus="this.value=''" />
-  <input type="submit" value="Search" />
-  </div>
- </form>
-</div><!-- /searcher -->
-
-<p id="fsf-support" class="no-display">Sponsorisé par la
-<strong><a href="#mission-statement">FSF</a></strong></p>
-
-
+<div id="fssbox">
+<p>Boletín «<cite><a href=\"//www.fsf.org/fss\">Free Software Supporter</a></"
+"cite>» (también en español):</p>
+<form action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
+ method="post" class="header">
+ <div>
+  <input name="postURL" type="hidden" value="" />
+  <input type="hidden" name="group[25]" value="1" />
+  <input name="cancelURL" type="hidden" value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" />
+  <input name="_qf_default" type="hidden" value="Edit:cancel" />
+ </div>
+ <p>
+  <input type="text" id="frmEmail" name="email-Primary" size="18" maxlength="80"
+         value="email address" onfocus="this.value=''"/>
+  <input type="submit" name="_qf_Edit_next" value="Suscribirse" />
+ </p>
+</form>
+</div>
+<div stylr="clear: both"></div>
+</div>
 <!-- end of server/body-include-1.html -->

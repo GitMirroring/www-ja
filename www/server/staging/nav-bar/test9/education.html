@@ -1,38 +1,40 @@
 <!--#include virtual="/server/html5-header.html" -->
-<!-- Parent-Version: 1.77 -->
-
+<!-- Parent-Version: 1.79 -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 
 <title>Free Software and Education 
 - GNU Project - Free Software Foundation</title>
 
 <!--#include virtual="/education/po/education.translist" -->
+
 <style type="text/css" media="screen">
 <!--
-#content #video-container {
-   max-width: 40em;
-   margin: 2em auto;
+#video-container {
+   width: 40em; max-width: 100%;
+   margin: 1.5em auto;
 }
-#content #video-container p { text-align: justify; }
-#rms-movie { width: 100%; margin-bottom: .3em; }
--->
+#video-container p { text-align: justify; }
+#rms-movie { width: 100%; }
+@media (min-width: 48em) {
+   #content .edu-note {
+      float: right;
+      max-width: 40%;
+      margin: 3.2em 0 2.5em 1.5em;
+   }
+}-->
+<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--
+@media (min-width: 48em) {
+   #content .edu-note {
+      float: left;
+      margin: 3.4em 1.5em 2.5em 0;
+   }
+}-->
+<!--#endif -->
 </style>
-<!--#include virtual="/server/staging/nav-bar/test9/banner.html" -->
+<!--#include virtual="/server/banner.html" -->
 
-<div id="education-content">		
-
-<!-- begin edu navigation bar -->
-<ul id="edu-navigation">
-  <li><a href="/education/edu-contents.html">Education Contents</a></li>
-  <li><a href="/education/edu-cases.html">Case Studies</a></li>
-  <li><a href="/education/edu-resources.html">Educational Resources</a></li>
-  <li><a href="/education/edu-projects.html">Education Projects</a></li>
-  <li><a href="/education/edu-faq.html">FAQ</a></li>
-  <li><a href="/education/edu-team.html">The Education Team</a></li>
-</ul>
-<!-- end edu navigation bar -->
-
-</div> <!-- id="education-content" -->
+<!--#include virtual="/education/education-menu.html" -->
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -41,17 +43,9 @@
 <!--#endif -->
 <!--#endif -->
 
-<div class="center">
-<h2>Free Software and Education</h2>
-</div>
+<h2 class="c">Free Software and Education</h2>
 
 <h3>How Does Free Software Relate to Education?</h3>
-
-<blockquote class="note"><p>
-We are looking for free educational games, or information about free games 
-that can be used for educational purposes. Contact 
-<a href="mailto:education@gnu.org">&lt;education@gnu.org&gt;</a>.
-</p></blockquote>
 
 <p>Software freedom plays a fundamental role in education. 
 Educational institutions of all levels should use and teach Free 
@@ -75,7 +69,6 @@ beneficial to human progress.</p>
 and our article on 
 <a href="/philosophy/shouldbefree.html">why software should be free</a>
 (as in freedom).</p>
-
 
 <h3>The Basics</h3>
 <p>The GNU Project was 
@@ -126,9 +119,15 @@ SubRip subtitle files are also available for download in
 <a href="/education/misc/edu-misc.html#subtitles-rms-education">other 
    languages</a>. 
 </p></div> <!-- /.emph-box -->
-</div> <!-- /#video-container -->
+</div>
 
-<h3>In Depth</h3>
+<div class="edu-note"><p>
+We are looking for free educational games, or information about free games 
+that can be used for educational purposes. Contact 
+<a href="mailto:education@gnu.org">&lt;education@gnu.org&gt;</a>.
+</p></div>
+
+<h3 id="indepth">In Depth</h3>
 <ul>
 <li>Learn about the <a href="/education/edu-why.html">Reasons Why</a> 
 educational institutions should use and teach exclusively Free Software.</li>
@@ -142,7 +141,7 @@ Free Software</a></li>
 </ul>
 </div> <!-- for id="content", starts in the include above -->
 
-<!--#include virtual="/server/staging/nav-bar/test9/footer-text.html" -->
+<!--#include virtual="/server/footer.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -171,7 +170,7 @@ README</a> for information on coordinating and submitting translations
 of this article.</p>
 </div>
 
-<p>Copyright &copy; 2011, 2012, 2014, 2015 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2011, 2012, 2014, 2016, 2020 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -181,7 +180,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2015/10/08 16:18:26 $
+$Date: 2020/01/01 14:26:20 $
 <!-- timestamp end -->
 </p>
 </div>

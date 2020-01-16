@@ -1,5 +1,16 @@
-<!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.87 -->
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<link rev="made" href="mailto:webmasters@gnu.org" />
+<link rel="icon" type="image/png" href="/graphics/gnu-head-mini.png" />
+<meta name="ICBM" content="42.355469,-71.058627" />
+<meta name="DC.title" content="gnu.org" />
+<link rel="stylesheet" type="text/css" href="/reset.css" media="screen" />
+<link rel="stylesheet" type="text/css" href="/mini.css" media="handheld" />
+<link rel="stylesheet" type="text/css" href="/server/staging/layout.css" media="screen" />
+<link rel="stylesheet" type="text/css" href="/print.min.css" media="print" />
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -8,50 +19,51 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -->
 <title>Proprietary Obsolescence - GNU Project - Free Software Foundation</title>
-<style type="text/css" media="print,screen"><!--
-.article h2 { font-size: 1.8em; }
-#about-dir { font-size: .91em; color: #444; }
-#about-page { font-style: italic; }
-#about-page p { margin: .5em 0; }
-.important { margin: 2em 0; }
---></style>
+<link rel="stylesheet" type="text/css" href="/server/staging/education.css" media="screen" />
  <!--#include virtual="/proprietary/po/proprietary-obsolescence.translist" -->
-<!--#include virtual="/server/banner.html" -->
-<p class="edu-breadcrumb">
+<!--#include virtual="/server/staging/banner.html" -->
+<!--#include virtual="/server/staging/proprietary/proprietary-menu.html" -->
+<div id="main-text" class="article">
+<p id="breadcrumb">
 <a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
-Obsolescence</p>
+By type &rarr; Obsolescence</p>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
+<!--#if expr="$LANGUAGE_SUFFIX" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
+<!--#include virtual="/server/top-addendum.html" -->
+<!--#endif -->
+<!--#endif -->
+<h2 id="main-heading">Proprietary Obsolescence</h2>
 
-<div class="article reduced-width">
-
-<h2>Proprietary Obsolescence</h2>
-
-<hr class="thin">
 <div id="about-dir">
+<hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
 href="/philosophy/free-software-even-more-important.html">that is the
 basic injustice</a>. The developers and manufacturers often exercise
 that power to the detriment of the users they ought to serve.</p>
+
+<p>This typically takes the form of malicious functionalities.</p>
+<hr class="thin" />
 </div>
-<hr class="thin">
 
 <div id="about-page">
-  <p>As in any human activity, informatics has an environmental
-    impact. When the software is proprietary, it is even more harmful
-    to the planet because it encourages the user to change devices
-    when they are no longer updated, or to buy back other components
-    when they are no longer supported, or to discard a defective one
-    that, if it was free, would be repairable.</p>
+<p>Programmed obsolescence is one of the malicious functionalities that
+may be designed into proprietary software.</p>
 
-  <p>Here are examples of proprietary software designed to break the
-    devices with which they are associated or to make them
-    irreparable. Users cannot avoid this constraint and are forced to
-    &ldquo;upgrade&rdquo; the material because they have no control
-    over the software.</p>
+<p>Computer technology inevitably has an environmental impact, but
+proprietary software makes it worse because it is often designed to lead
+or pressure users to discard devices sooner because support for them has
+ceased, or to discard defective hardware which could have been made
+repairable.</p>
+
+<p>Here are examples of proprietary programs that make hardware devices
+prematurely obsolete.</p>
 </div>
 
-<div class="important">
+<div class="announcement">
 <p>If you know of an example that ought to be in this page but isn't
 here, please write
 to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
@@ -139,7 +151,7 @@ to serve as specific substantiation.</p>
 </div>
 
 </div><!-- for id="content", starts in the include above -->
-<!--#include virtual="/server/footer.html" -->
+<!--#include virtual="/server/staging/layout/footer-text.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -185,7 +197,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2019 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2019, 2020 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by/4.0/">Creative
@@ -195,7 +207,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/11/02 15:38:10 $
+$Date: 2020/01/01 16:01:48 $
 <!-- timestamp end -->
 </p>
 </div>

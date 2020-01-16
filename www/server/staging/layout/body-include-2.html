@@ -1,8 +1,14 @@
 <!-- start of server/body-include-2 -->
 <div id="header">
 
-<span id="switches">
-<span id="searcher-button" class="switch">
+<div id="switches">
+<label for="navbar-input"  id="navbar-button" class="switch">
+ <img id="navbar-icon" src="/server/staging/layout/menu.png"
+      alt="[Toggle main navigation bar]&nbsp;"
+      title="Toggle main navigation bar" />
+</label>
+
+<span id="search-button" class="switch">
  <a href="//www.gnu.org/cgi-bin/estseek.cgi">
   <img id="search-icon"
        src="/server/staging/layout/search.png"
@@ -10,70 +16,45 @@
        title="Search www.gnu.org" /></a>&nbsp;
 </span>
 
-<label for="language-input"  id="language-button" class="switch">
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" --><label
+ for="language-input"  id="language-button" class="switch">
  <img id="language-icon"
-      src="/server/staging/layout/translation-opt.1.png"
+      src="/server/staging/layout/flags.1.png"
       alt="&nbsp;[Languages - Toggle translation list]&nbsp;"
       title="Languages - Toggle translation list" />
-</label>
-
-<label for="navbar-input"  id="navbar-button" class="switch">
- <img id="navbar-icon" src="/server/staging/layout/menu.png"
-      alt="[Toggle main navigation bar]&nbsp;"
-      title="Toggle main navigation bar" />
-</label>
-</span>
-
-<input type="checkbox" id="language-input" />
-<input type="checkbox" id="navbar-input" />
-
-<!-- For text-based browsers -->
-<span style="display: none">&nbsp;(The last 2 buttons and the checkboxes
-are inactive without CSS.)</span>
+</label><!--#endif -->
+</div>
 
 <p id="gnu-banner">
 <a href="/">
 <img src="/graphics/heckert_gnu.transp.small.png"
-     alt=" [A GNU head] " /><strong>GNU</strong> <span id="os" class="hide">オペレーティング・システム</span></a><br />
-<span id="fsf-support" class="hide"><a href="#mission-statement">フリーソフトウェアファウンデーション</a>主催</span>
+     alt=" [A GNU head] " /><span class="hide">El sistema
+operativo </span><strong>GNU</strong></a><br />
+<span id="fsf-support" class="hide">Patrocinado por la <a
+href="#mission-statement">Free Software Foundation</a></span>
 </p><!-- /gnu-banner -->
 
-<!--
-<div id="searcher">
- <form method="get" action="//www.gnu.org/cgi-bin/estseek.cgi" class="header">
-  <div>
-  <input name="phrase" id="phrase" type="text" size="18" accesskey="s"
-         value="Why GNU/Linux?" onfocus="this.value=''" />
-  <input type="submit" value="Search" />
-  </div>
- </form>
 </div>
--->
-<div style="clear: both"></div>
 
+</div><!-- /#header -->
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<input  type="checkbox" id="language-input" />
 <div id="languages">
-<p id="set-language">
+<p id="set-language" title="Set your preferred language on gnu.org">
  <span class="gnun-split"></span><!--#echo
  encoding="none" var="language_selector" -->Set
  language<span class="gnun-split"></span><!--#echo
- encoding="none" var="closing_anchor" --></p>
+ encoding="none" var="closing_anchor" -->
+</p>
 
-<!--#if expr="$TRANSLATION_LIST" -->
 <!--#echo encoding="none" var="TRANSLATION_LIST" -->
-<!--#elif expr="$INITIAL_TRANSLATIONS_LIST = included" -->
-<!-- if initial translation list isn't included before banner.html,
-     then the file may use an old boilerplate that contains
-     div#translations in its body, and we mustn't duplicate it here. -->
-<!--#include virtual="/server/gnun/initial-translations-list.html" -->
-<!--#endif -->
 </div>
+</div><!--#endif -->
 
-<div style="clear: both"></div>
-
+<input type="checkbox" id="navbar-input" />
 <div id="navigation">
  <ul>
-<!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
-<!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
 <!--#if expr="$REQUEST_URI = /^\/gnu\//" -->
   <li id="tabAboutGNU" class="active">
     <!--#echo encoding="none" var="MARK_START" -->
@@ -104,7 +85,7 @@ are inactive without CSS.)</span>
 <!--#else -->
   <li id="tabLicenses"><a href="/licenses/licenses.html">LICENSES</a></li>
 <!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\//" -->
+<!--#if expr="$REQUEST_URI = /edu-/" -->
   <li id="tabEducation" class="active">
     <!--#echo encoding="none" var="MARK_START" -->
     <a href="/education/education.html">EDUCATION</a>
@@ -134,17 +115,6 @@ are inactive without CSS.)</span>
 <!--#else -->
   <li id="tabDoc"><a href="/doc/doc.html">DOCS</a></li>
 <!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/proprietary\//" -->
-  <li id="tabMalware" class="active">
-    <!--#echo encoding="none" var="MARK_START" -->
-    <a href="/proprietary/proprietary.html">MALWARE</a>
-    <span class="gnun-split"></span>
-    <!--#echo encoding="none" var="MARK_END" -->
-  </li>
-<!--#else -->
-  <li id="tabMalware"><a href="/proprietary/proprietary.html">MALWARE</a>
-</li>
-<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/help\//" -->
   <li id="tabHelp" class="active">
     <!--#echo encoding="none" var="MARK_START" -->
@@ -159,5 +129,4 @@ are inactive without CSS.)</span>
  </ul>
 <div style="clear: both"></div>
 </div>
-</div><!-- /header -->
 <!-- end of server/body-include-2 -->

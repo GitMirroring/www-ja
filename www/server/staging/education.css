@@ -2,192 +2,11 @@
 created November 27, 2019.
 This file is in the public domain. */
 
-
-/***************************/
-/*  Changes to layout.css  */
-/***************************/
-
-/* Style and asides */
-
-body {
-    border-top: .15em solid #a42e2b;
-}
-#header {
-    border-bottom: .15em solid #a42e2b;
-}
-
-#gnu-banner strong {
-    font-weight: normal;
-}
-#languages, #translations, #translations p, #set-language {
-    background: #f7f7f7;
-}
-form.header input, #join-fsf a, #fssbox a, #fssbox a:visited {
-    font-weight: normal;
-}
-span.lang-abbr {
-    color: #a42e2b;
-}
-
-.italic {
-    font-style: italic;
-}
-.small {
-    font-size: .9em;
-}
-.article h2 {
-    font-size: 1.7em;
-    margin: .8em 0;
-    padding: .2em .3em;
-    border-left: .7em solid #eee;
-}
-.article h2, h3 {
-    font-family: serif;
-}
-.announcement, .important {
-    font-size: inherit;
-    padding: .1em 1em .7em;
-    margin: 1.5em 0;
-    color: #333;
-    background: none;
-}
-.announcement blockquote { margin: 0; }
-.announcement p, .important p { margin: .5em 0 0; }
-.announcement ul, .important ul { margin: 0 1em; }
-.announcement ul li, .important ul li { margin-top: .5em; }
-.announcement h3, .important h3 {
-    font-size: 1.3em;
-    margin: .4em 0;
-}
-/* For information that isn't part of the article. The border is
-   green. */
-.announcement { border-left: .3em solid #22b965; }
-/* For important information inside an article. The border is orange. */
-.important    { border-left: .3em solid #fc7; }
-.note, .edu-note p{
-    border: .15em solid #22b965;
-}
-.pict p {
-    font-size: .9em;
-}
-@media (max-width: 30em) {
-    .comment {
-        margin: 1.5em 3%;
-    }
-}
-#outdated {
-    color: black;
-    padding: .5em;
-    border: .2em solid #fc7;
-}
-
-/* Article layout */
-
-#main-text, #main-text ~ .translators-notes {
-    max-width: 50rem;
-    margin: auto;
-}
-
-
-/***********************/
-/*  Links and buttons  */
-/***********************/
-
-/* Basic definitions */
-
-a[href]:link {
-   color: #004caa;
-}
-a[href]:visited {
-   color: #004caa;
-   text-decoration: underline #333 solid;
-}
-a[href]:link:hover, a[href]:visited:hover {
-   color: #006400;
-   text-decoration: underline #006400 dotted;
-}
-a[href]:active {
-   text-decoration: none;
-}
-
-/* Variants */
-
-#set-language a[href]:link, #set-language a[href]:visited,
- #translations span a[href], #translations span a[href]:visited {
-    color: #004caa;
-}
-#gnu-banner a[href]:link, #gnu-banner a[href]:visited,
- #gnu-banner a[href]:link strong, #gnu-banner a[href]:visited strong,
- .switch a[href]:link, .switch a[href]:visited {
-    color: #333;
-}
-.menu a[href]:link, .menu a[href]:visited,
- #navlinks a[href], #navlinks a[href]:visited,
- #breadcrumb a[href]:link, #breadcrumb a[href]:visited {
-    text-decoration: none;
-}
-#join-fsf a[href]:link, #join-fsf a[href]:visited,
- #fss-link a[href]:link, #fss-link a[href]:visited {
-    color: #555;
-    border-color:  #ccc;
-}
-#join-fsf a[href]:link, #join-fsf a[href]:visited {
-    background: #e7f2e2;
-}
-
-#fsf-support a[href]:link:hover, #fsf-support a[href]:visited:hover {
-    color: #006400;
-    text-decoration: underline #006400 dotted;
-}
-#fss-link a[href]:link:hover, #fss-link a[href]:visited:hover {
-    color: #006400;
-    text-decoration: underline #006400 dotted;
-}
-#join-fsf a[href]:link:hover, #join-fsf a[href]:visited:hover,
- .switch a[href]:link:hover, .switch a[href]:visited:hover,
- .button a[href]:link:hover, .button a[href]:visited:hover {
-    color: #006400;
-    border-color: #006400;
-}
-#join-fsf a[href]:link:hover, #join-fsf a[href]:visited:hover {
-    background: white;
-}
-.switch img:hover {
-    opacity: 0.5;
-    filter: alpha(opacity=50); /* For IE8 and earlier */
-    cursor: pointer;
-}
-.menu a[href]:link:hover, .menu a[href]:visited:hover,
- #navlinks a[href]:link:hover, #navlinks a[href]:visited:hover,
- #breadcrumb a[href]:link:hover, #breadcrumb a[href]:visited:hover,
- #set-language a[href]:link:hover, #set-language a[href]:visited:hover,
- #translations p span a:hover, #translations p span a:visited:hover,
- #translations p span.original a:hover, #translations p span.original a:visited:hover {
-    color: #006400;
-    text-decoration: underline #006400 dotted;
-}
-#fssbox input[type="submit"] {
-   color: #555;
-   background: #e7f2e2;
-   border-color: #ccc;
-}
-#fssbox form.header input[type="text"]:focus {
-   color: #333;
-   border: .1em solid #006400;
-}
-#fssbox form.header input[type="text"]:focus + input[type="submit"],
- #fssbox form.header input[type="submit"]:hover {
-   color: #006400;
-   background: white;
-   border-color: #006400;
-}
-
-
 /***********************************************/
 /*  Page navigation for CSS3-unaware browsers  */
 /***********************************************/
 
-/* Linear table of contents */
+/* Linear tables of contents */
 
 .menu {
     text-align: center;
@@ -197,18 +16,32 @@ a[href]:active {
 .menu a {
     display: inline-block;
     padding: .3em .5em;
-    background: #f3f3f3;
     border: .1em solid #ccc;
     margin: .3em;
 }
 
-/* Breadcrumb */
-
-#breadcrumb {
-    line-height: 1.7em;
-    font-size: 1.0rem;
-    padding: .6em 0 0;
+#TOC {
+    font-size: .9em;
+    text-align: center;
+    padding: .2em 3% 1.2em;
+    margin: 1em auto;
+}
+#TOC h3 {
+    display: none;
+}
+#TOC h4 {
+    font-size: 1em;
+    margin: 1em 0 .2em;
+}
+#TOC ul, #TOC li {
+    display: inline;
     margin: 0;
+}
+#TOC li a {
+    display: inline-block;
+    padding: .1em .4em;
+    margin: .3em;
+    border: 1px solid #d9d8d3;
 }
 
 /* Section menu */
@@ -219,8 +52,6 @@ a[href]:active {
 #navlinks {
     font-size: 1.0rem;
     padding: 0 0 1em;
-    background: #fafafa;
-    border: .1em solid #ddd;
     margin: 0;
 }
 #navlinks h3 {
@@ -250,30 +81,14 @@ a[href]:active {
     padding-left: 4.0em;
 }
 
-/* The style of #navigation will match this (no more underline). */
-
-li.current {
-    font-style: italic;
-    background: #eee;
-}
-li.current ul {
-    font-style: normal;
-    background: #f7f7f7;
-}
-
 
 /***************************************/
 /*  Media queries for page navigation  */
 /***************************************/
 
-@media (min-width: 0) {
-    #main-text, #main-text ~ .translators-notes {
-        max-width: 50rem;
-        margin: auto;
-    }
-}
+@media (min-width: 55em) {
+    #content { position: relative }
 
-@media (min-width: 60em) {
     #navlinks {
         display: inline-block;
         width: 14rem;
@@ -290,29 +105,26 @@ li.current ul {
 }
 
 
-/***********************/
-/*  From graphics.css  */
-/***********************/
+/***************************/
+/*  Page navigation style  */
+/***************************/
 
-.infobox {
-    font-size: .9em;
-    line-height: 1.3em;
-    margin: 2.5em 0 0;  
+#navlinks {
+    background: white; /* #f7f7f7; */
+    border-right: .1em solid #ddd;
 }
-.infobox h3 {
-    font-size: 1.2em;
-    margin-top: 0;
+
+.menu a, #TOC a, #navlinks a {
+    background: #f3f3f3;
 }
-.infobox p {
-    margin: .3em 0 0;
+.menu a[href], .menu a[href],:hover,
+#TOC a[href], #TOC a[href]:hover,
+#navlinks a[href], #navlinks a[href]:hover {
+    text-decoration: none;
 }
-.infobox hr {
-    display: block;
-    width: 15em; max-width: 100%;
-    height: 1px;
-    background: #999;
-    border: none;
-    margin: 0 0 1em 0;
+#navlinks li.current > a {
+    background: #e6e6e6;
+    font-style: italic;
 }
 
 
@@ -332,309 +144,34 @@ li.current ul {
 }
 
 
-/**********************************************/
-/*  Header layout for CSS3-unaware browsers.  */
-/**********************************************/
+/*******************************/
+/*  For the Education section  */
+/*******************************/
 
-body {
-    position: relative;
+.edu-breadcrumb {
+   line-height: 1.7em;
+   font-size: .9em;
+   padding: .6em 0 0;
+   margin: 0;
 }
-#content {
-    position: relative;
-    margin-bottom: 3em;
+.edu-breadcrumb a[href]:link, .edu-breadcrumb a[href]:visited {
+   text-decoration: none;
 }
-#toplinks {
-    width: 94%;
-    padding: 0 3%;
-}
-#skip {
-    display: none;
+.edu-breadcrumb a[href]:link:hover, .edu-breadcrumb a[href]:visited:hover {
+   text-decoration: underline #006400 dotted;
 }
 
-/* FSF stuff */
-
-#fssbox {
-    display: none;
-    float: none;
-    font-weight: normal;
-    margin: 0 1.5em .5em 0;
+/* Subsections of /education "Case Studies" */
+.edu-cases {
+   width: 52em; max-width: 100%;
+   padding: 0 0 .8em;
+   margin: 2em auto;
+   border-top: 3px ridge #3465a4;
+   border-bottom: 3px ridge #3465a4;
 }
-#fss-link {
-    display: inline-block;
-    vertical-align: middle;
-    font-weight: normal;
-    line-height: 1.1em;
-    padding: 0;
-    margin: 0;
+.edu-cases ul, .edu-cases ol {
+   margin: 1em 4%;
 }
-#fssbox form {
-    display: inline-block;
-    font-size: .9em;
-    vertical-align: middle;
-    padding: .7em 0;
-}
-#join-fsf {
-    float: right;
-    margin: .7em 0 .7em 1.5em;
-}
-#join-fsf a {
-    padding: .25em .4em;
-    margin: 0;
-}
-
-/* GNU stuff */
-
-#header {
-    font-family: "FreeSans", sans-serif;
-    font-weight: normal;
-    text-align: center;
-    padding: 0;
-}
-p#gnu-banner {
-    display: inline-block;
-    text-align: center;
-    font-family: "FreeSans", sans-serif;
-    line-height: 1em;
-    font-weight: normal;
-    margin: .1em 3% .4em;
-    padding: 0;
-}
-
-/* Languages */
-
-#languages {
-    display: block;
-    text-align: left;
-    margin: auto;
-    font-size: 1em;
-    padding: .1em 3% 0;
-    border-top: .1em solid #999;
-}
-p#set-language {
-    float: right;
-    font-weight: bold;
-    padding-left: 1em;
-}
-#languages p {
-    display: inline-block;
-    margin: .4em 0;
-}
-#translations {
-    display:  inline-block;
-    padding: 0;
-    border: none;
-}
-#translations p {
-    display:  inline-block;
-    padding: .3em 0;
-    margin: 0;
-}
-#translations p > span, #translations p > span.original {
-    display:  inline-block;
-    vertical-align: middle;
-    font-size: 1.1em;
-    line-height: 1.1em;
-    width: 8em;
-    white-space: nowrap;
-    padding: 0;
-    margin: .1em 0;
-}
-#translations p span a {
-    white-space: normal;
-    font-size: 1em;
-    line-height: 1.1em;
-    font-weight: normal;
-    padding: 0;
-    margin: 0;
-}
-#translations span.original a {
-    font-weight: bold;
-}
-
-/* Main navbar */
-
-#navigation {
-    clear: both;
-    position: relative;
-}
-#navigation li, ul#edu-navigation li, #fsf-links li {
-    font-family: "FreeSans", sans-serif;
-}
-#navigation ul {
-    text-align: left;
-}
-
-/* Toggle switches to display navbar and languages,
-   and searcher button. */
-
-#switches {
-    display: inline-block;
-    clear: right;
-    float: right;
-    vertical-align: top;
-    max-width: 6em;
-    padding: .3em 1em .3em 0;
-}
-#searcher, #navbar-input, #language-input, #outdated-input,
- #navbar-button, #language-button, #outdated-button {
-    display: none;
-}
-.switch {
-    vertical-align: middle;
-    height: 2em;
-    padding: 0;
-    margin: 0 .3em;
-}
-.switch img {
-    display: inline-block;
-    vertical-align: middle;
-    height: 100%;
-}
-#navbar-button {
-    height: 1.4em;
-    padding: .3em 0;
-}
-#searcher-button {
-    display: inline-block;
-    height: 1.8em;
-    padding: .1em 0;
-}
-
-
-/******************************/
-/*  Media queries for header  */
-/******************************/
-
-@media (min-width: 0) {
-    /* Reduce font size below 40em. */
-    html {
-        font-size: .9em;
-    }
-    #gnu-banner .hide {
-        display: none;
-    }
-    #language-button {
-        display: inline-block;
-    }
-    #navbar-button {
-        display: none;
-    }
-    #languages {
-        display: none;
-    }
-    #language-input:checked ~ #languages {
-        display: block;
-    }
-    #translations p span, #translations p span.original {
-        padding: .1em 0;
-    }
-    #translations p span a {
-        padding: .1em .3em;
-    }
-    #navigation {
-        display: none;
-    }
-    #navbar-button {
-        display: inline-block;
-    }
-    #navbar-input:checked ~ #navigation {
-        display: block;
-    }
-    #edu-navigation {
-        display: none;
-    }
-    #outdated-button {
-        display: inline-block;
-        float: right;
-    }
-    #outdated {
-        display: none;
-    }
-    #outdated-input:checked ~ #outdated {
-        display: block;
-    }
-}
-
-@media (min-width: 25em) {
-    #navigation, #edu-navigation {
-        display: block;
-    }
-    #navbar-button {
-        display: none;
-    }
-}
-@media (min-width: 40em) {
-    html {
-        font-size: 1em;
-    }
-    #fsf-support {
-        display: inline;
-        font-size: .44em;
-        margin: .3em 0 0;
-    }
-    #gnu-banner .hide {
-        display: inline;
-    }
-    #gnu-banner img {
-        top: .3em;
-    }
-    p#gnu-banner {
-        float: none;
-    }
-    #navigation {
-        display: block;
-    }
-    #outdated-button {
-        display: none;
-    }
-    #outdated {
-        display: block;
-    }
-}
-
-@media (min-width: 60em) {
-    #join-fsf {
-        display: block;
-    }
-    #fssbox {
-        display: inline;
-    }
-    #switches {
-        padding: .3em 3% .3em 0;
-    }
-    #navigation ul, ul#edu-navigation {
-        text-align: center;
-    }
-
-@media (min-width: 77.5em) {
-    body {
-        margin-left: .5em;
-    }
-    .inner {
-        overflow: visible;
-    }
-@media (min-width: 86em) {
-    #languages {
-        display: block;
-        width: 8em;
-        position: absolute;
-        top: -.15em; left: 100%;
-        border: .1em solid #999;
-        border-top: 2px solid #a42e2b;
-        padding: 1em;
-    }
-    #language-button {
-        display: none;
-    }
-    #translations p span, #translations p span.original {
-        padding: .2em 0;
-    }
-    #translations p span a {
-        padding: .2em .3em;
-    }
-    p#set-language {
-        float: none;
-        text-align: left;
-        padding: 0;
-    }
+.edu-cases h3 {
+   font-size: 1.3em;
 }

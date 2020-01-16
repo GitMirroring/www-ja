@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.90 -->
 <title>How to choose a license for your own work
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/licenses/po/license-recommendations.translist" -->
@@ -119,16 +119,26 @@ we recommend using that one.</p>
 
 <p>For libraries, we distinguish three kind of cases.</p>
 
-<p>Some libraries implement free standards that are competing against
-restricted standards, such as Ogg Vorbis (which competes against MP3
-audio) and WebM (which competes against MPEG-4 video).  For these
-projects, widespread use of the code is vital for advancing the cause
-of free software, and does more good than a copyleft on the project's
-code would do.</p>
+<p>Some libraries implement free data formats that are competing
+against restricted data formats, such as Ogg Vorbis (which competes
+against MP3 audio) and WebM (which competes against MPEG-4 video).
+The success of the free format requires allowing many proprietary
+application programs to link in the code to handle the format.  For
+instance, we wanted nonfree media players, especially appliances, to
+include the code for Ogg Vorbis as well as MP3.</p>
 
-<p>In these special situations, we recommend
+<p>In these special situations, if you are aiming to convince
+proprietary application developers to use the library for the free
+format, you would need to make that easy by licensing the library
+under a weak license, such as
 the <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache
 License 2.0</a>.</p>
+
+<p>However, we must recognize that this strategy did not succeed for
+Ogg Vorbis.  Even after changing the copyright license to permit easy
+inclusion of that library code in proprietary applications,
+proprietary developers generally did not include it.  The sacrifice
+made in the choice of license ultimately won us little.</p>
 
 <p>For all other libraries, we recommend some kind of copyleft.  If
 developers are already using an established alternative library
@@ -278,7 +288,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2011, 2013, 2014, 2015, 2017, 2018 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2011, 2013, 2014, 2015, 2017, 2018, 2019 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -288,7 +298,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/08/31 01:58:33 $
+$Date: 2019/12/31 05:59:08 $
 <!-- timestamp end -->
 </p>
 </div>
