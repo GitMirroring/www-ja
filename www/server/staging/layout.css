@@ -324,7 +324,7 @@ form.header input[type="text"] {
 }
 form.header input[type="submit"] {
    font-weight: bold;
-   padding: .25em;
+   padding: .3em .3em .2em;
 }
 
 
@@ -615,17 +615,20 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 
 /*** LANGUAGES ***/
 
-#languages { font-size: .9em; padding: 0 3%; }
+#languages {
+   font-size: .9em;
+   padding: .6em 3%;
+}
 #set-language {
    float: right;
    font-weight: bold;
    padding: .2em 0;
-   margin: .3em 0 0 1em;
+   margin: .4em 0 0 1em;
 }
 #languages h3 {
    display: inline-block;
    font-size: 1em;
-   margin: .6em 0 0;
+   margin: .5em 0 0;
 }
 
 /* Could apply to div#translations or p#translations. */
@@ -639,7 +642,7 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 #translations span {
    display:  inline-block;
    vertical-align: middle;
-   width: 14em;
+   width: 14.5em;
    padding: 0;
    margin: .1em 0;
 }
@@ -828,36 +831,39 @@ li#more-links {
       margin: .1em 0 .1em 2em;
    }
    #join-fsf a {
-      padding: .25em .4em;
+      padding: .3em .4em .2em;
    }
 }
 
-@media (min-width: 77.5em) {
+@media (min-width: 77em) {
    body { margin-left: .5em; }
-   .inner { overflow: visible; }
    #navigation ul, ul#edu-navigation, #fsf-links ul { text-align: center; }
    li#more-links { float: none; }
 }
 
-@media (min-width: 89em) {
-   body { position: relative; }
-
+@media (min-width: 90em) {
+   .inner {
+      position: relative;
+      overflow: visible;
+   }
    #gnu-banner { padding-left: 2.35em; }
 
    #language-button { display: none; }
    #languages {
       display: block;
-      width: 15em;
+      width: 13.6rem;
       position: absolute;
-      top: -3px; left: 100%;
-      padding: 1em;
+      top: 0; left: 76rem;
+      overflow: auto;
+      padding: 0 1em;
+      margin-top: .7em;
    }
    #translations span { padding: .2em 0; }
    #translations span a { padding: .2em .3em; }
    #set-language {
       float: none;
       text-align: left;
-      margin: 0;
+      margin-left: 0;
    }
 }
 
@@ -982,7 +988,7 @@ div.translators-notes h3 { font-size: 1.2em; }
 }
 #support-the-fsf a {
    display: inline-block;
-   padding: .5em .8em;
+   padding: .55em .8em .45em;
    margin: 1em 1.5em 0; 
 }
 
@@ -1010,8 +1016,9 @@ div.translators-notes h3 { font-size: 1.2em; }
 a[href] { font-family: sans-serif; }
 
 #toplinks, #toplinks a, #header, #header a,
-#edu-navigation a, #fsf-links a, #languages, #languages a {
-   font-family: "FreeSans", sans-serif;
+#edu-navigation a, #fsf-links a, #languages, #languages a,
+#support-the-fsf a {
+   font-family: "FreeSans", "Liberation Sans", sans-serif;
 }
 
 h2, h3 { font-family: serif; }
@@ -1062,7 +1069,7 @@ html { background: #e4e4e4; }
 
 body {
    background: white;
-   border: 2px solid #bbb;
+   border: .1em solid #bbb;
    border-top: 3px solid #a42e2b;
    -moz-box-shadow: 0 0 5px 5px #bbb;
    -webkit-box-shadow: 0 0 5px 5px #bbb;
@@ -1071,26 +1078,15 @@ body {
    box-shadow: 0 0 5px 5px #bbb;
 }
 
-#header { background: white; }
-
 #toplinks {
    background: #eee;
 }
 #languages {
-   background: #f5f5f5;
-   border-top: .1em solid #bbb;
-}
-@media (min-width: 89em) {
-   #languages {
-      border: .1em solid #999;
-      border-top: 3px solid #a42e2b;
-   }
+   background: #f7f7f7;
+   border-top: .1em solid #ddd;
 }
 #languages h3, #translations { color: #a42e2b; }
 
-#mission-statement {
-   background: white;
-}
 #footer {
    color: #333;
    background: #f7f7f7;
