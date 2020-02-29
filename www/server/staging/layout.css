@@ -91,7 +91,7 @@ From top to bottom:
      - navbars & back-to-top (layout, style)
      - languages for CSS3-unaware browsers
      - media queries for header, navbars & languages
-         #fsf-frame (57em)
+         #fsf-frame (> 57em)
      - #content
          navigation (breadcrumb & edu-breadcrumb)
          byline
@@ -324,7 +324,7 @@ ul#edu-navigation { margin: 0 -3.2%; }
    white-space: nowrap;
    display: inline;
    display: inline-block;
-   line-height: 2em;
+   line-height: 1.8em;
    padding: 1px;
    margin: 0;
    font-weight: bold;
@@ -337,18 +337,15 @@ ul#edu-navigation { margin: 0 -3.2%; }
    padding: 0 .4em;
    margin: 0;
 }
-
-#more-links { float: right; padding: 0; }
-#more-links span { font-size: 1.1em; line-height: .8em; }
-#more-links sup { font-size: 1.2em; }
-
-#back-to-top { position: static; margin: .15em 3% 0 1em; }
-
-@media (min-width: 57em) {
-   #navigation ul, ul#edu-navigation, #fsf-links ul { text-align: center; }
-   li#more-links { float: none; margin-left: 2em; }
+#more-links {
+   float: right;
+   padding: 0;
 }
-
+#more-links sup {
+   font-size: 1.5em;
+   line-height: .6em;
+}
+#back-to-top { margin: .12em 3% 0 1em; }
 
 /** STYLE **/
 
@@ -481,7 +478,7 @@ ul#edu-navigation li.current {
    input#language-input:checked ~ #languages {
       display: block;
       position: absolute;
-      top: 6em; left: 0;
+      top: 0; right: 0;
       z-index: 10;
       overflow: auto;
       width: auto;
@@ -492,7 +489,7 @@ ul#edu-navigation li.current {
    #translations {
       display: block;
       column-width: 9.5em;
-      column-count: 4;
+      column-count: 3;
    }
    #translations p {
       line-height: .1em;
@@ -593,6 +590,13 @@ ul#edu-navigation li.current {
    #join-fsf a {
       float: right;
       margin: 0 0 0 2em;
+   }
+   #navigation ul, ul#edu-navigation, #fsf-links ul {
+      text-align: center;
+   }
+   li#more-links {
+      float: none;
+      margin-left: 2em;
    }
 }
 
@@ -1087,7 +1091,9 @@ table { margin: 1em 0; }
 /*  IMAGES  */
 /************/
 
+/* This removes the extended background below images. */
 img { vertical-align: top; }
+
 .imgright, .imgleft { max-width: 100%; }
 .imgright { float: right; margin: .3em 0 1em 2em; }
 .imgleft  { float: left;  margin: .3em 2em 1em 0; }
