@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/distros/po/common-distros.zh-tw.po">
- https://www.gnu.org/distros/po/common-distros.zh-tw.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/distros/common-distros.html"
- --><!--#set var="DIFF_FILE" value="/distros/po/common-distros.zh-tw-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2019-07-31" --><!--#set var="ENGLISH_PAGE" value="/distros/common-distros.en.html" -->
+<!--#set var="ENGLISH_PAGE" value="/distros/common-distros.en.html" -->
 
 <!--#include virtual="/server/header.zh-tw.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -16,7 +11,6 @@
 
 <!--#include virtual="/distros/po/common-distros.translist" -->
 <!--#include virtual="/server/banner.zh-tw.html" -->
-<!--#include virtual="/server/outdated.zh-tw.html" -->
 <h2>解釋我們為何不讚許其他系統</h2>
 
 <!--#include virtual="/licenses/fsf-licensing.zh-tw.html" -->
@@ -47,16 +41,19 @@ href="mailto:webmasters@gnu.org">告訴我們</a>。一般而言，唯獨在散�
 
 <p>Arch 並沒有政策反對以一般管道散布非自由軟體，而且他們的 Linux 核心附有非自由的 blob。</p>
 
-<p>請改用 <a href="/distros/free-distros.html#for-pc">Parabola</a> 或<a
-href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>
-來取代這套非自由的散布版。這兩套是以 Arch 做成的自由散布版。</p>
-
+<!--
+<p>
+Instead of this nonfree distribution, use <a
+href="/distros/free-distros.html#for-pc">Parabola</a> or <a
+href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>,
+free distros which are made from it.</p>
+-->
 <h3 id="Canaima">Canaima</h3>
 
 <p>Canaima GNU/Linux 是個委內瑞拉政府製作用以分發電腦的 GNU/Linux。雖然整體計畫令人欽佩，Canaima
 的缺陷是收錄非自由軟體。</p>
 
-<p>它的主要選單有個「安裝非自由軟體」選項可安裝非自由的驅動程式（即使這些驅動程式沒有必要）。該散布版也為 Linux 核心提供
+<p>它的主要選單有個「安裝非自由軟體」選項可安裝非自由的驅動程式（即使這些驅動程式沒有必要）。該散布版也為 Linux 核心供應
 blob，還會邀請使用者安裝非自由的應用程式如 Flash Player。</p>
 
 <h3 id="CentOS">CentOS</h3>
@@ -67,7 +64,7 @@ blob。當然，由於沒有穩固的政策反對非自由軟體，代表可能�
 <h3 id="Debian">Debian GNU/Linux</h3>
 
 <p>Debian 的《社會契約 (Social Contract)》中表明其目標在於使 Debian 完全成為自由軟體，並且 Debian
-會認真負責地讓非自由軟體遠離官方 Debian 系統。然而，Debian 卻也提供非自由軟體的軟體庫。根據該專案的說法，這些軟體「不是 Debian
+會認真負責地讓非自由軟體遠離官方 Debian 系統。然而，Debian 卻也維護非自由軟體的軟體庫。根據該專案的說法，這些軟體「不是 Debian
 系統的一部分」，但是這個軟體庫卻由該專案中的許多主要伺服器代管，人們甚至可以隨意瀏覽 Debian 的線上軟體包資料庫和其 wiki
 就輕鬆找到這些非自由軟體。</p>
 
@@ -78,13 +75,19 @@ blob。當然，由於沒有穩固的政策反對非自由軟體，代表可能�
 將非自由的韌體檔案放在 nofree 軟體庫中，而這個軟體庫又在 debian.org
 中的文件提及引用，甚至安裝程式在某些情況下會推薦機器的周邊設備採用這些韌體以求正常運作。</p>
 
-<p>Debian 的 wiki 頁面中載有安裝非自由韌體的相關資訊。</p>
+<p>此外，有些屬於 Debian 官方部分的自由軟體，會邀請使用者安裝某些非自由的軟體。例如，Debian 版本的 Firefox 和 Chromium
+會建議安裝非自由的外掛程式。</p>
+
+<p>Debian 的 wiki 頁面中也載有安裝非自由韌體的相關資訊。</p>
 
 <!-- https://wiki.debian.org/ATIProprietary -->
-<p>請改用其他以 Debian 做成的自由散布版，來取代這套非自由的散布版：<a
-href="/distros/free-distros.html#for-pc">gNewSense</a> 或 <a
-href="/distros/free-distros.html#for-pc">PureOS</a>。</p>
-
+<!--
+<p>
+Instead of this nonfree distribution, use one of the free distros
+which are made from it: <a
+href="/distros/free-distros.html#for-pc">gNewSense</a>, and <a
+href="/distros/free-distros.html#for-pc">PureOS</a>.</p>
+-->
 <h3 id="Fedora">Fedora</h3>
 
 <p>Fedora
@@ -100,7 +103,12 @@ Fedora 無法滿足自由系統散布版的規則。</p>
 <p>Mandriva 確實有政策宣明主要系統中可以收錄什麼軟體。它的政策係根據 Fedora
 而來，這代表它也允許收錄特定類型的非自由韌體。除此之外，它還允許收錄採用原始 Artistic License 授權的軟體，即便那是種非自由軟體授權。</p>
 
-<p>Mandriva 也透過專用的軟體庫提供非自由軟體。</p>
+<p>Mandriva 也透過專用的軟體庫供應非自由軟體。</p>
+
+<h3 id="Manjaro">Manjaro GNU/Linux</h3>
+
+<p>Manjoro 包含以一般管道散布的非自由軟體，而且供應的核心附有非自由的 blob。它還包含專有的辦公套裝軟體、具有 DRM
+的專有軟體。該散布版也推薦安裝非自由的驅動程式。</p>
 
 <h3 id="Mint">Mint GNU/Linux</h3>
 
@@ -141,7 +149,7 @@ Restrictions Management)</a> 對它所散布的軟體、以及 Steam 商店上�
 
 <h3 id="Ubuntu">Ubuntu GNU/Linux</h3>
 
-<p>Ubuntu 提供非自由軟體的專用軟體庫，而且 Canonical 擺明在採用 Ubuntu 名號的軟體散布頻道中宣傳並推薦非自由軟體。Ubuntu
+<p>Ubuntu 維護非自由軟體的專用軟體庫，而且 Canonical 擺明在採用 Ubuntu 名號的軟體散布頻道中宣傳並推薦非自由軟體。Ubuntu
 提供選項讓你僅只安裝自由軟體；反過來說，它也提供選項讓你安裝非自由軟體。此外，Ubuntu 所包含的 Linux 內核心版本中亦含有韌體 blob。</p>
 
 <p>「Ubuntu 軟體中心」裡將專有軟體和自由軟體混雜在一塊。這導致<a
@@ -156,11 +164,14 @@ href="https://www.ubuntu.com/legal/terms-and-policies/intellectual-property-poli
 href="/philosophy/not-ipr.html">「智慧財產權」</a>一詞散播令人混淆的訊息。該詞語錯誤假定商標法、專利法和許多其他法律都落在同個單一概念性框架下。使用該詞語將造成社群的傷害，毫無例外；所以在引用其他人如何使用該詞語之外，我們自身必當拒絕使用這個詞語。不過，對於
 Ubuntu 身為 GNU/Linux 散布版這件事而言，這實質上不算是重大問題。</p>
 
-<p>請改用其他以 Ubuntu 做成的自由散布版，來取代這套非自由的散布版：<a
-href="/distros/free-distros.html#for-pc">Dyne:bolic</a>、<a
-href="/distros/free-distros.html#for-pc">Trisquel</a>、<a
-href="/distros/free-distros.html#for-pc">Ututo S</a>。</p>
-
+<!--
+<p>
+Instead of this nonfree distribution, use one of the free distros
+which are made from it: <a
+href="/distros/free-distros.html#for-pc">Dyne:bolic</a>, <a
+href="/distros/free-distros.html#for-pc">Trisquel</a>, and <a
+href="/distros/free-distros.html#for-pc">Ututo S</a>.</p>
+-->
 <h2>一些其他散布版</h2>
 
 <p>這裡我們討論一些著名或重要的非 GNU/Linux 系統散布版，它們也不屬於自由之列。</p>
@@ -238,8 +249,8 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>。</p>
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 我們努力盡所能提供貼切、品質良善的翻譯。然而，我們無法十全十美，還請將你的意見評述與一般建議寄給 <a
-href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>。</p>
-<p>請參照 <a href="/server/standards/README.translations.html">翻譯讀我 README</a>
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a></p><p>請參照
+<a href="/server/standards/README.translations.html">翻譯讀我 README</a>
 來瞭解協調和提交我們的網頁翻譯相關事宜。</p>
 </div>
 
@@ -264,7 +275,7 @@ Foundation, Inc.</p>
 
 <p>本頁面採用<a rel="license"
 href="https://creativecommons.org/licenses/by-nd/4.0/deed.zh_TW">創用 CC
-授權姓名標示-禁止改作 4.0 國際</a>條款給予授權。</p>
+姓名標示-禁止改作 4.0 國際</a>條款給予授權。</p>
 
 <!--#include virtual="/server/bottom-notes.zh-tw.html" -->
 <div class="translators-credits">
@@ -279,7 +290,7 @@ href="https://creativecommons.org/licenses/by-nd/4.0/deed.zh_TW">創用 CC
 <p class="unprintable"><!-- timestamp start -->
 更新時間︰
 
-$Date: 2019/09/29 11:29:06 $
+$Date: 2020/02/08 09:59:57 $
 
 <!-- timestamp end -->
 </p>

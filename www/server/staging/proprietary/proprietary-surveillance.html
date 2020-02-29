@@ -26,6 +26,7 @@
     width: 18em;
     margin: 2em auto;
 }
+.toc-inline { margin-bottom: 1.5em; }
 @media (min-width: 46em) {
     .pict {
         width: 18em;
@@ -37,11 +38,20 @@
 <!-- GNUN: localize URL /graphics/dog.small.jpg -->
 <!--#include virtual="/proprietary/po/proprietary-surveillance.translist" -->
 <!--#include virtual="/server/staging/banner.html" -->
-<!--#include virtual="/server/staging/proprietary/proprietary-menu.html" -->
-<div id="main-text" class="article">
-<p id="breadcrumb">
-<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
-By type &rarr; Surveillance</p>
+<div id="main">
+
+<div id="section-menu">
+ <a id="sect-menu-button" class="switch" href="#navlinks">
+ <img id="sect-menu-icon" height="32"
+       src="/server/staging/layout/sect-menu.png"
+       alt="Section menu" /></a>
+</div>
+<p class="breadcrumb">
+ <a href="/proprietary/proprietary.html#content">Proprietary malware</a> &gt;
+<a href="/proprietary/proprietary.html#types">By type</a> &gt;
+ Surveillance
+</p>
+
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -51,7 +61,7 @@ By type &rarr; Surveillance</p>
 <!--#endif -->
 <h2 id="main-heading">Proprietary Surveillance</h2>
 
-<div id="about-dir">
+<div class="about-dir">
 <hr class="thin" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
@@ -70,7 +80,8 @@ that power to the detriment of the users they ought to serve.</p>
 <p>&ldquo;How did they find out I'm a dog?&rdquo;</p>
 </div>
 
-<div id="about-page">
+<div class="article">
+<div class="about-page">
 <p>A common malicious functionality is to snoop on the user.  This page
 records <strong>clearly established cases of proprietary software that
 spies on or tracks users</strong>.  Manufacturers even refuse
@@ -92,7 +103,7 @@ to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
 
-<div id="TOC">
+<div class="toc-inline">
     <h3 id="TableOfContents">Table of Contents</h3>
     <h4><a href="#Introduction">Introduction</a></h4>
     <h4><a href="#OSSpyware">Spyware in Laptops and Desktops</a></h4>
@@ -2486,9 +2497,9 @@ before Amazon &ldquo;smart&rdquo; TVs.</p>
 </ul>
 
 </div>
-
-</div><!-- for id="content", starts in the include above -->
-<!--#include virtual="/server/footer.html" -->
+</div>
+<!--#include virtual="/server/staging/proprietary/proprietary-menu.html" -->
+<!--#include virtual="/server/staging/nav-bar/test9/footer-text.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -2544,7 +2555,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/01/01 16:01:49 $
+$Date: 2020/02/19 19:00:16 $
 <!-- timestamp end -->
 </p>
 </div>

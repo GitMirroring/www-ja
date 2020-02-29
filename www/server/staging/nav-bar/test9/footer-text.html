@@ -1,20 +1,31 @@
 <!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
 <div style="clear:both"></div>
-<hr class="no-display" />
-<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
-<div id="languages">
-<p id="set-language" title="Set your preferred language on gnu.org">
- <span class="gnun-split"></span><!--#echo
- encoding="none" var="language_selector" -->Set
- language<span class="gnun-split"></span><!--#echo
- encoding="none" var="closing_anchor" -->
-</p>
 
-<h3>Available for this page:</h3>
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<input type="checkbox" id="language-input" tabindex="-1" />
+<div id="languages" class="rounded-corners">
+<hr class="no-display" />
+<div id="set-language" class="button">
+ <!--#echo encoding="none" var="language_selector" --><span
+ class="gnun-split"></span>Set language on gnu.org<span
+ class="gnun-split"></span><!--#echo encoding="none" var="closing_anchor" -->
+</div>
+<p>Available for this page:</p>
 <!--#echo encoding="none" var="TRANSLATION_LIST" -->
 </div><!--#endif -->
 
-<div id="back-to-top"><a href="#navigation"><span>TOP </span>&#9650;</a></div>
+<div id="back-to-top" class="backtotop">
+ <hr class="no-display" />
+ <a href="#header"><span>TOP </span>&#9650;</a>
+</div>
 
 <div id="fsf-links">
  <ul>
@@ -25,23 +36,22 @@
   <li><a href="//directory.fsf.org">SOFTWARE&nbsp;DIRECTORY</a></li>
   <li><a href="https://h-node.org/">HARDWARE</a></li>
  </ul>
-</div><!-- /fsf-links -->
+</div>
 
 <div id="mission-statement">
 <hr class="no-display" />
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt=" [FSF logo] "/></a><strong>
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[FSF logo]&nbsp;"/></a><strong>
 &ldquo;The Free Software Foundation (FSF) is a nonprofit with a worldwide
 mission to promote computer user freedom. We defend the rights of all
 software users.&rdquo;</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join" href="//www.fsf.org/associate/support_freedom?referrer=4052">JOIN</a>
-  <a class="donate" href="//donate.fsf.org/">DONATE</a>
-  <a class="shop" href="//shop.fsf.org/">SHOP</a>
-</p>
-
-</div><!-- /mission-statement -->
+<div id="support-the-fsf" class="button">
+ <a class="join" href="//www.fsf.org/associate/support_freedom?referrer=4052">JOIN</a>
+ <a class="donate" href="//donate.fsf.org/">DONATE</a>
+ <a class="shop" href="//shop.fsf.org/">SHOP</a>
+</div>
+</div>
 <!-- end server/footer-text.html -->

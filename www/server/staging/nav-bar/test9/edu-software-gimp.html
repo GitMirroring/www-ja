@@ -1,5 +1,6 @@
+<!--#set var="ENGLISH_PAGE" value="/education/edu-cases.en.html" -->
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
 <head>
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <link rev="made" href="mailto:webmasters@gnu.org" />
@@ -10,7 +11,6 @@
 <link rel="stylesheet" type="text/css" href="/mini.css" media="handheld" />
 <link rel="stylesheet" type="text/css" href="/server/staging/layout.css" media="screen" />
 <link rel="stylesheet" type="text/css" href="/print.min.css" media="print" />
-<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>GIMP - GNU Project - Free Software Foundation</title>
 <link rel="stylesheet" type="text/css" href="/server/staging/education.css" media="screen" />
 <style type="text/css" media="screen">
@@ -20,26 +20,46 @@
    margin: 2em auto;
 }
 #mani-movie video { width: 100%; margin-bottom: .3em; }
-#mani-movie p { margin: .5em 0 0; text-align: justify; }
+#mani-movie p {
+   font-size: .941em;
+   text-align: justify;
+   margin: .5em 0 0;
+}
 -->
 </style>
+<!--#include virtual="/education/po/edu-software-gimp.translist" -->
 <!--#include virtual="/server/staging/banner.html" -->
-<!--#include virtual="/server/staging/education-menu.html" -->
-<div id="main-text" class="article">
-<p class="edu-breadcrumb"><a href="/education/education.html">Education</a> &rarr; 
-<a href="/education/edu-resources.html">Educational Resources</a> &rarr; 
-<a href="/education/edu-software.html">Educational Free Software</a> &rarr;
-GIMP</p>
+<div id="main">
 
-<!--GNUN: OUT-OF-DATE NOTICE-->
-<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
-<!--#if expr="$LANGUAGE_SUFFIX" -->
-<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
-<!--#include virtual="/server/top-addendum.html" -->
-<!--#endif -->
-<!--#endif -->
+<a id="sect-menu-button" href="#navlinks"><img height="32"
+   src="/server/staging/layout/sect-menu.png"
+   alt="Section menu" /></a>
+<p class="breadcrumb">
+ <a href="/education/education.html">Education</a> &gt;
+ <a href="/education/edu-contents.html">Contents</a> &gt;
+ <a href="/education/edu-resources.html">Resources</a> &gt;
+ <a href="/education/edu-software.html">Educational Software</a> &gt;
+ GIMP
+</p>
+
+<label for="outdated-input" id="outdated-button" class="switch">
+ <img id="outdated-icon" width="1" height="1"
+      src="/server/staging/layout/flags-warn.png"
+      alt="&nbsp;[Show/hide outdated-translation warning]&nbsp;" />
+</label>
+<input type="checkbox" id="outdated-input" tabindex="-1" />
+<div id="outdated">
+<p>
+This translation may not reflect the changes made since
+2020-13-32 in the <a href="/education/edu-software.en.html">
+English original</a>. Please see the <a
+href="/server/standards/README.translations.html">Translations README</a>
+for information on maintaining translations of this article.</p>
+</div>
+
 <h2 id="main-heading">GIMP</h2>
 
+<div class="article">
 <h3>Description</h3>
 
 <p>GIMP stands for &ldquo;GNU Image Manipulation Program&rdquo;, 
@@ -111,7 +131,7 @@ endeavor to learn Free Software.</p>
     type='video/ogg; codecs="theora, vorbis"' />
 </video>
 
-<div class="emph-box small">
+<div class="emph-box">
 <p>Watch and download the video as 
 <a href="http://audio-video.gnu.org/video/we_use_gnu-linux_high.ogv">
 Ogg Theora</a> at a higher resolution.</p>
@@ -253,8 +273,9 @@ decision by developers can ever stop the advancement of GIMP nor can
 the program be made proprietary.</p>
 
 </div>
-</div><!-- for id="content", starts in the include above -->
-<!--#include virtual="/server/staging/layout/footer-text.html" -->
+</div><!-- /#main -->
+<!--#include virtual="/server/staging/education-menu.html" -->
+<!--#include virtual="/server/staging/nav-bar/test9/footer-text.html" -->
 <div id="footer">
 <div class="unprintable">
 
@@ -293,7 +314,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/01/01 14:26:20 $
+$Date: 2020/02/16 18:08:47 $
 <!-- timestamp end -->
 </p>
 </div>

@@ -1,5 +1,5 @@
 # Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014,
-#   2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
+#   2015, 2016, 2017, 2018, 2019, 2020 Free Software Foundation, Inc.
 
 # This file is input for GNUnited Nations.
 
@@ -242,7 +242,8 @@ fun/jokes :=	10-kinds-of-people \
 		purchase.agreement \
 		users-lightbulb
 
-gnu :=		about-gnu \
+gnu :=		2020-announcement-1 \
+		about-gnu \
 		byte-interview \
 		gnu \
 		gnu-history \

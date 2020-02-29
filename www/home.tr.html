@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
-<!--#include virtual="/server/html5-header.tr.html" -->
-<!-- Parent-Version: 1.90 -->
+<!--#include virtual="/server/header.tr.html" -->
+<!-- Parent-Version: 1.91 -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 -->
 <!--#set var="DISTRO" value="$1"
@@ -23,6 +23,8 @@ işletim sistemi GNU geliştiriliyor." />
 
 <style type="text/css" media="print,screen">
 <!--
+blockquote.highlight-para { margin: 1.5em 0 0; }
+
 .first-column, .second-column {
    width: 46em; max-width: 100%;
    margin: auto;
@@ -194,46 +196,6 @@ işletim sistemidir. GNU nedir ve hangi özgürlük tehlikede?</p>
 <div id="home">
 <div class="first-column">
 
-<div style="max-width: 40em; margin: 2.3em auto 0">
-<video width="100%" controls="controls" crossorigin="anonymous"
-poster="https://static.fsf.org/nosvn/videos/fsf-shoetool/thumbnails/ShoeTool-Cover-1.jpg">
-
-<source
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.webm"
-type="video/webm" />
-<source
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.ogv"
-type="video/ogg" />
-<source
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.mp4"
-type="video/mp4" />
-
-<!-- GNUN: localize URL /server/banners/shoetoolfsf.vtt -->
-<track kind="subtitles" label="default" default="default"
-src="/server/banners/shoetoolfsf.vtt" />
-<track kind="subtitles" label="English" srclang="en"
-src="/server/banners/shoetoolfsf.en.vtt" />
-<track kind="subtitles" label="español" srclang="es"
-src="/server/banners/shoetoolfsf.es.vtt" />
-<track kind="subtitles" label="euskara" srclang="eu"
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_eu.vtt" />
-<track kind="subtitles" label="français" srclang="fr"
-src="/server/banners/shoetoolfsf.fr.vtt" />
-<track kind="subtitles" label="Nederlands" srclang="nl"
-src="/server/banners/shoetoolfsf.nl.vtt" />
-<track kind="subtitles" label="română" srclang="ro"
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ro.vtt" />
-<track kind="subtitles" label="தமிழ்" srclang="ta"
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ta.vtt" />
-<track kind="subtitles" label="українська" srclang="uk"
-src="/server/banners/shoetoolfsf.uk.vtt" />
-</video>
-</div>
-<p class="c">
-<a
-href="https://www.fsf.org/blogs/community/presenting-shoetool-happy-holidays-from-the-fsf">
-ShoeTool &mdash; FSF'DEN MUTLU TATİLLER!</a></p>
-
 <h2 class="first">GNU Nedir?</h2>
 
 <p>GNU, <a href="/philosophy/free-sw.html">özgür yazılım</a> olan bir işletim
@@ -395,7 +357,7 @@ yapın (özgürlük 1). Kaynak koduna erişim bunun için bir ön koşuldur.</li
 verebilirsiniz. Kaynak koduna erişim bunun için bir ön koşuldur.</li>
 </ul>
 
-<p>Teknoloji ve ağ kullanımındaki gelişmeler bu özgürlükleri 1983’te olduğundan
+<p>Teknoloji ve ağ kullanımındaki gelişmeler bu özgürlükleri 1983'te olduğundan
 <a href="/philosophy/free-software-even-more-important.html">daha da
 önemli</a> hâle getirmiştir.</p>
 
@@ -440,8 +402,8 @@ devam ediyor çünkü ilginç bir teknik proje.</p>
 <div class="second-column">
 
 <div class="emph-box beige">
-<p><strong>GNU Projesi; topluluğu arkadaşça, samimi ve kibar bir şekilde
-iletişim kurma konusunda ısrarcıdır. <a
+<p><strong>GNU Projesi; topluluğun arkadaşça, samimi ve kibar bir şekilde
+iletişim kurması konusunda çok ciddi biçimde ısrarcıdır. <a
 href="/philosophy/kind-communication.html">GNU Kibar İletişim
 Yönergeleri</a>'ne bakınız</strong>.</p>
 </div>
@@ -498,6 +460,7 @@ bakımına</a> yardımcı olabilir misiniz?</strong></p>
 <ul>
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
+href="/software/freedink/">freedink</a>, <a
 href="/software/freetalk/">freetalk</a>, <a
 href="/software/halifax/">halifax</a>, <a href="/software/mcron/">mcron</a>,
 <a href="/software/quickthreads/">quickthreads</a>, hepsi sorumlu arıyorlar.</li>
@@ -548,7 +511,7 @@ Açıklamalar</a></strong></p>
 <p id="sisters"><a href="http://www.fsf.org/">FSF</a>'nin ayrıca <a
 href="http://www.fsfe.org">Avrupa</a>, <a href="http://www.fsfla.org/">Latin
 Amerika</a> ve <a href="http://fsf.org.in/">Hindistan</a>'da kardeş
-kuruluşları vardır.<br />
+örgütleri vardır.<br />
 Onlara katılmaktan çekinmeyin!</p>
 
 <!--#include virtual="/server/fs-gang.tr.html" -->
@@ -608,9 +571,9 @@ ziyaret edebilirsiniz.</p>
 <p>Copyright &copy; 1996-2020 <a href="http://www.fsf.org">Free Software
 Foundation</a>, Inc.</p>
 
-<p>Bu sayfa <a rel="lisans"
-href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
-Attribution-NoDerivatives 4.0 Uluslararası Lisansı</a> altında
+<p>Bu sayfa <a rel="license"
+href="http://creativecommons.org/licenses/by-nd/4.0/deed.tr">Creative
+Commons Attribution-NoDerivatives 4.0 Uluslararası Lisansı</a> altında
 lisanslanmıştır.</p>
 
 <!--#include virtual="/server/bottom-notes.tr.html" -->
@@ -620,14 +583,14 @@ lisanslanmıştır.</p>
 <p><strong>Çeviriye katkıda bulunanlar:</strong></p>
 <ul>
 <li>The FLOSS Information <a
-href="mailto:theflossinformation@yandex.com">&lt;theflossinformation@yandex.com&gt;</a>,
-2019</li>
+href="mailto:theflossinformation@gmail.com">&lt;theflossinformation@gmail.com&gt;</a>,
+2019, 2020.</li>
 </ul></div>
 
 <p class="unprintable"><!-- timestamp start -->
 Son Güncelleme:
 
-$Date: 2020/01/19 10:31:56 $
+$Date: 2020/02/26 18:03:42 $
 
 <!-- timestamp end -->
 </p>

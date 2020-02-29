@@ -1,8 +1,8 @@
-<!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!--#include virtual="/server/html5-header.html" -->
+<!-- Parent-Version: 1.91 -->
    <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 --><!--#set var="DISTRO" value="$1"
---><!--#else --><!--#set var="DISTRO" value="pureos8"
+--><!--#else --><!--#set var="DISTRO" value="hyperbola"
 --><!--#endif -->
 <title>The GNU Operating System and the Free Software Movement</title>
 
@@ -12,9 +12,8 @@
 
 <style type="text/css" media="print,screen">
 <!--
-#content {
-   margin: 0;
-}
+blockquote.highlight-para { margin: 1.5em 0 0; }
+
 .first-column, .second-column {
    width: 46em; max-width: 100%;
    margin: auto;
@@ -60,7 +59,6 @@ h2.first {
    padding-bottom: .2em;
 }
 .thumbs td {
-   width: 33.3%;
    vertical-align: top;
    padding: .1em;
    border: 0;
@@ -77,6 +75,14 @@ h2.first {
    max-width: 100%;
    min-width: 8em;
 }
+p.btn-left a, p.btn-right a,
+ p.btn-left a:visited, p.btn-right a:visited {
+   font-size: 1.6em;
+   padding: .4em .6em;
+   color: #b02500;
+   border: .1em solid #b02500;
+   margin: .3em 0;
+}
 p.btn-left {
    float: left;
    margin: .7em 0;
@@ -84,13 +90,6 @@ p.btn-left {
 p.btn-right {
    float: right;
    margin: 0 0 .3em;
-}
-p.button a, p.button a:visited {
-   font-size: 1.6em;
-   padding: .4em .6em;
-   color: #b02500;
-   border: .1em solid #b02500;
-   margin: .3em 0;
 }
 p.button a:hover {
    color: #777;
@@ -146,20 +145,16 @@ h3 img {
    text-align: left;
 }
 
-.clear {
-   clear: both;
-   height: 2em;
-}
 .translators-notes {
    width: 44.4em; max-width: 100%;
    margin: 0 auto;
 }
-#mission-statement {
-   margin-bottom: 0;
-}
 #sisters {
    font-size: .9em;
-   margin: 0 3% 2em;
+   text-align: center;
+   background-color: white;
+   padding: 0 3% 2em;
+   margin: 0;
 }
 
 @media (min-width: 60em) {
@@ -189,6 +184,45 @@ is at stake?</p>
 <div id="home">
 <div class="first-column">
 
+<div style="max-width: 40em; margin: 2.3em auto 0">
+<video width="100%" controls="controls" crossorigin="anonymous"
+poster="https://static.fsf.org/nosvn/videos/fsf-shoetool/thumbnails/ShoeTool-Cover-1.jpg">
+
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.webm"
+type="video/webm" />
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.ogv"
+type="video/ogg" />
+<source
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.mp4"
+type="video/mp4" />
+
+<!-- GNUN: localize URL /server/banners/shoetoolfsf.vtt -->
+<track kind="subtitles" label="default" default="default"
+src="/server/banners/shoetoolfsf.vtt" />
+<track kind="subtitles" label="English" srclang="en"
+src="/server/banners/shoetoolfsf.en.vtt" />
+<track kind="subtitles" label="español" srclang="es"
+src="/server/banners/shoetoolfsf.es.vtt" />
+<track kind="subtitles" label="euskara" srclang="eu"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_eu.vtt" />
+<track kind="subtitles" label="français" srclang="fr"
+src="/server/banners/shoetoolfsf.fr.vtt" />
+<track kind="subtitles" label="Nederlands" srclang="nl"
+src="/server/banners/shoetoolfsf.nl.vtt" />
+<track kind="subtitles" label="română" srclang="ro"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ro.vtt" />
+<track kind="subtitles" label="தமிழ்" srclang="ta"
+src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ta.vtt" />
+<track kind="subtitles" label="українська" srclang="uk"
+src="/server/banners/shoetoolfsf.uk.vtt" />
+</video>
+</div>
+<p class="c">
+<a href="https://www.fsf.org/blogs/community/presenting-shoetool-happy-holidays-from-the-fsf">
+ShoeTool &mdash; HAPPY HOLIDAYS FROM THE FSF!</a></p>
+
 <h2 class="first">What is GNU?</h2>
 
 <p>GNU is an operating system that
@@ -208,25 +242,43 @@ below</a>.</p>
   <a href="/distros/free-distros.html">Try GNU/Linux</a></p>
 <div style="clear: left"></div>
 
-<div id="gnu-linux"><!--#if expr="$DISTRO = trisquel8" -->
+<div id="gnu-linux"><!--#if expr="$DISTRO = dragora" -->
 <div class="screenshot">
- <a href="/distros/screenshots/trisquel8-mate.jpg"><img
-   src="/distros/screenshots/trisquel8-mate-medium.jpg"
-   alt="&nbsp;[Screenshot of Trisquel&nbsp;8 with MATE desktop]&nbsp;" /></a>
+ <a href="/distros/screenshots/dragora-ice.png"><img
+   src="/distros/screenshots/dragora-ice.png"
+   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta1 with IceWM window manager]&nbsp;" /></a>
 </div>
-<p><small><a href="https://trisquel.info">Trisquel&nbsp;8</a> with <a
-href="https://mate-desktop.org/">MATE</a> desktop, Abrowser (web browser),
-and Inkscape (vector graphics editor)</small></p><!--#endif
+<p><small><a href="https://dragora.org/en/index.html">
+Dragora&nbsp;3.0-beta1</a> with customized <a href="https://ice-wm.org/">
+IceWM</a> window manager</small></p><!--#endif
 --><!--#if expr="$DISTRO = guix" -->
 <div class="screenshot">
  <a href="/distros/screenshots/guixSD-gnome3.jpg"><img
    src="/distros/screenshots/guixSD-gnome3-medium.jpg"
-   alt="&nbsp;[Screenshot of GuixSD&nbsp;0.15 with GNOME&nbsp;3 desktop]&nbsp;" /></a>
+   alt="&nbsp;[Screenshot of Guix&nbsp;0.15 with GNOME&nbsp;3 desktop]&nbsp;" /></a>
 </div>
-<p><small><a href="/software/guix/">GuixSD&nbsp;0.15</a> with <a
+<p><small><a href="/software/guix/">Guix&nbsp;0.15</a> with <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a> desktop, Epiphany web
 browser, Totem video player, and GNOME terminal emulator</small></p><!--#endif
---><!--#if expr="$DISTRO = pureos8" -->
+--><!--#if expr="$DISTRO = hyperbola" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/hyperbola-i3.png"><img
+   src="/distros/screenshots/hyperbola-i3.png"
+   alt="&nbsp;[Screenshot of Hyperbola with i3 window manager]&nbsp;" /></a>
+</div>
+<p><small><a href="https://www.hyperbola.info/">
+Hyperbola&nbsp;0.3</a> with <a href="https://i3wm.org/">i3 window manager</a>,
+cool-retro-term (terminal emulator), Gimp (image editor), and Iceweasel-UXP (web
+browser)</small></p><!--#endif
+--><!--#if expr="$DISTRO = parabola" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+   src="/distros/screenshots/parabola2020-lxde-medium.jpg"
+   alt="&nbsp;[Screenshot of Parabola with LXDE desktop]&nbsp;" /></a>
+</div>
+<p><small><a href="https://www.parabola.nu">Parabola&nbsp;2020</a> with <a
+href="https://lxde.org/">LXDE desktop</a></small></p><!--#endif
+--><!--#if expr="$DISTRO = pureos" -->
 <div class="screenshot">
  <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
    src="/distros/screenshots/gnome3-medium.jpg"
@@ -234,27 +286,48 @@ browser, Totem video player, and GNOME terminal emulator</small></p><!--#endif
 </div>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a> with <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a> desktop,
-PureBrowser (web browser), and Gimp (image editor)</small></p><!--#endif -->
+PureBrowser (web browser), and Gimp (image editor)</small></p><!--#endif
+--><!--#if expr="$DISTRO = trisquel" -->
+<div class="screenshot">
+ <a href="/distros/screenshots/trisquel8-mate.jpg"><img
+   src="/distros/screenshots/trisquel8-mate-medium.jpg"
+   alt="&nbsp;[Screenshot of Trisquel&nbsp;8 with MATE desktop]&nbsp;" /></a>
+</div>
+<p><small><a href="https://trisquel.info">Trisquel&nbsp;8</a> with <a
+href="https://mate-desktop.org/">MATE</a> desktop, Abrowser (web browser),
+and Inkscape (vector graphics editor)</small></p><!--#endif -->
+</div>
 
 <table class="thumbs">
  <tr class="image">
-  <td><a href="/home.html?distro=trisquel8#gnu-linux"><img
-   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
-   alt="&nbsp;[Screenshot of Trisquel&nbsp;8 with MATE desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=dragora#gnu-linux"><img
+   src="/distros/screenshots/dragora-ice-thumb.jpg"
+   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta1 with IceWM window manager]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[Screenshot of GuixSD&nbsp;0.15 with GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=pureos8#gnu-linux"><img
+   alt="&nbsp;[Screenshot of Guix&nbsp;0.15 with GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
+   src="/distros/screenshots/hyperbola-i3-thumb.jpg"
+   alt="&nbsp;[Screenshot of Hyperbola&nbsp;0.3 with i3 window manager]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=parabola#gnu-linux"><img
+   src="/distros/screenshots/parabola2020-lxde-thumb.jpg"
+   alt="&nbsp;[Screenshot of Parabola&nbsp;2020 with LXDE desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=pureos#gnu-linux"><img
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[Screenshot of PureOS&nbsp;8 with GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
+  <td><a href="/home.html?distro=trisquel#gnu-linux"><img
+   src="/distros/screenshots/trisquel8-mate-thumb.jpg"
+   alt="&nbsp;[Screenshot of Trisquel&nbsp;8 with MATE desktop]&nbsp;" /></a></td>
  </tr>
  <tr class="caption">
-  <td><small>Trisquel&nbsp;8 &amp; MATE</small></td>
-  <td><small>GuixSD &amp; GNOME&nbsp;3</small></td>
-  <td><small>PureOS&nbsp;8 &amp; GNOME&nbsp;3</small></td>
+  <td><small>Dragora / IceWM</small></td>
+  <td><small>Guix / GNOME3</small></td>
+  <td><small>Hyperbola / i3</small></td>
+  <td><small>Parabola / LXDE</small></td>
+  <td><small>PureOS / GNOME3</small></td>
+  <td><small>Trisquel / MATE</small></td>
  </tr>
 </table>
-</div>
 
 <p class="button btn-right">
   ... or <a
@@ -286,14 +359,16 @@ freedoms</a>:</p>
 
 <ul>
 <li>The freedom to run the program as you wish,
-     for any purpose (freedom 0).</li>
-<li>The freedom to study how the program works, and adapt it to your needs
-    (freedom 1).   Access to the source code is a precondition for this.</li>
-<li>The freedom to redistribute copies so you can help your neighbor
+    for any purpose (freedom 0).</li>
+<li>The freedom to study how the program works, and change it so it
+    does your computing as you wish (freedom 1). Access to the source
+    code is a precondition for this.</li>
+<li>The freedom to redistribute copies so you can help others
     (freedom 2).</li>
-<li>The freedom to improve the program, and release your improvements
-   to the public, so that the whole community benefits
-    (freedom 3).   Access to the source code is a precondition for this.</li>
+<li>The freedom to distribute copies of your modified versions
+    to others (freedom 3).  By doing this you can give the whole
+    community a chance to benefit from your changes.
+    Access to the source code is a precondition for this.</li>
 </ul>
 
 <p>Developments in technology and network use have made these freedoms
@@ -338,16 +413,20 @@ project.</p>
 
 <div class="second-column">
 
+<div class="emph-box beige">
+<p><strong>The GNU Project strongly urges the community to communicate in 
+ways that are friendly, welcoming and kind. See the 
+<a href="/philosophy/kind-communication.html">
+GNU Kind Communications Guidelines</a></strong>.</p>
+</div>
+
 <div id="Flashes" class="emph-box white">
-<h3><a href="http://planet.gnu.org/">Planet GNU</a>
-<a href="http://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>Planet GNU
+<a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS Feed" /></a></h3>
 <div class="ltr">
 <!--#include virtual="/planetfeeds.html" -->
 </div>
-<p>For more news, see <a href="http://planet.gnu.org/">Planet GNU</a>
-and the list of <a href="/software/recent-releases.html">recent GNU
-releases</a>.</p>
 </div>
 
 <div id="Action" class="emph-box beige">
@@ -355,15 +434,15 @@ releases</a>.</p>
 
 <ul>
 <li><strong>Support the efforts on net neutrality
-<a href="http://www.savetheinternet.com" title="Net
+<a href="https://www.freepress.net/issues/free-open-internet/net-neutrality" title="Net
 neutrality in the United States of America">in the USA</a></strong>,
 and in your home country.</li>
 
-<li>Defend <a href="http://www.laquadrature.net/en/Privacy">
+<li>Defend <a href="https://www.laquadrature.net/en/personnal-data/">
 privacy</a>, and support <a
-href="http://www.laquadrature.net/en/the-eu-commissions-outrageous-attempt-to-avoid-copyright-reform">
+href="https://www.laquadrature.net/en/?s=copyright">
 global copyright reform</a> with <a
-href="http://www.laquadrature.net/en/">LQDN</a>.</li>
+href="https://www.laquadrature.net/en/">LQDN</a>.</li>
 
 <li><strong><a href="http://www.fsf.org/campaigns">Support current FSF
 campaigns</a></strong>.</li>
@@ -430,15 +509,16 @@ packages</a></strong></p>
 
 </div><!-- /second-column -->
 </div><!-- /home -->
-<div class="clear"></div>
 
+<div style="clear:both"></div>
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
 
 <p id="sisters">The <a href="http://www.fsf.org/">FSF</a> also has sister
 organizations in <a href="http://www.fsfe.org">Europe</a>, <a
 href="http://www.fsfla.org/">Latin America</a> and <a
-href="http://gnu.org.in/">India</a>.</p>
+href="http://fsf.org.in/">India</a>.<br />
+Feel free to join them!</p>
 
 <!--#include virtual="/server/fs-gang.html" -->
 
@@ -487,7 +567,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 1996-2018 <a
+<p>Copyright &copy; 1996-2020 <a
 href="http://www.fsf.org">Free Software Foundation</a>, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -498,7 +578,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/01/18 15:59:15 $
+$Date: 2020/02/17 09:33:21 $
 <!-- timestamp end -->
 </p>
 </div>

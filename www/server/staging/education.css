@@ -1,177 +1,107 @@
-/* Stylesheet for the Education section of https://www.gnu.org,
+/* Stylesheet for the section menus of https://www.gnu.org,
 created November 27, 2019.
 This file is in the public domain. */
 
-/***********************************************/
-/*  Page navigation for CSS3-unaware browsers  */
-/***********************************************/
 
-/* Linear tables of contents */
+/*******************************/
+/*  For CSS3-unaware browsers  */
+/*******************************/
 
-.menu {
-    text-align: center;
-    padding: 0 3%;
-    margin: 1em auto;
+#content {
+   position: relative;
+   padding-bottom: 0;
+   padding-top: 1px;
+   margin-bottom: 0;
 }
-.menu a {
-    display: inline-block;
-    padding: .3em .5em;
-    border: .1em solid #ccc;
-    margin: .3em;
-}
-
-#TOC {
-    font-size: .9em;
-    text-align: center;
-    padding: .2em 3% 1.2em;
-    margin: 1em auto;
-}
-#TOC h3 {
-    display: none;
-}
-#TOC h4 {
-    font-size: 1em;
-    margin: 1em 0 .2em;
-}
-#TOC ul, #TOC li {
-    display: inline;
-    margin: 0;
-}
-#TOC li a {
-    display: inline-block;
-    padding: .1em .4em;
-    margin: .3em;
-    border: 1px solid #d9d8d3;
-}
-
-/* Section menu */
-
-#navlinks {
-    display: none;
+#main {
+   max-width: 50em;
+   padding-bottom: 2em;
+   margin: 0 auto;
 }
 #navlinks {
-    font-size: 1.0rem;
-    padding: 0 0 1em;
-    margin: 0;
+   display: block;
+   padding: 0 3.2% 1em;
+   margin: 0 -3.2%;
+   background: #fffdf5;
+   border-top: 3px solid #ddd;
 }
 #navlinks h3 {
-    font-size: 1.1em;
-    text-align: center;
-    padding: .3em 0;
-    margin: .5em 0;
+   width: 32em;
+   max-width: 100%;
+   font-size: 1em;
+   padding: 0 .45em 0;
+   margin: 1.2em auto 0;
 }
-#navlinks ul, #navlinks ul li {
-    line-height: 1.2em;
-    padding: 0;
-    margin: 0;
-    list-style: none;
+#navlinks dl, #navlinks > ul {
+   font-size: .94em;
+   line-height: 1.2em;
 }
-#navlinks a {
-    display: block;
-    line-height: 1.2em;
-    font-weight: bold;
-    padding: .3em .5em .3em 1em;
-    margin: .2em 0;
+#navlinks dl {
+   width: 35em;
+   max-width: 100%;
+   margin: .7em auto 0;
 }
-#navlinks li li a {
-    font-weight: normal;
-    padding-left: 2.5em;
+#navlinks ul {
+   margin: 0 0 0 1.5em;
+   border-left: 1px solid #999;
 }
-#navlinks li li li a {
-    padding-left: 4.0em;
+#navlinks dl dt, #navlinks dl dd, #navlinks li {
+   margin: .2em 0;
+}
+#navlinks li { list-style: none; }
+#navlinks ul.inline-list li { display: inline-block; }
+#navlinks dl a {
+   display: inline-block;
+   line-height: 1.2em;
+   padding: .25em .5em;
+}
+a#sect-menu-button {
+   float: right;
+   line-height: 1.7em;
+   height: 1.5em;
+   margin: .3em 0 0 1em;
+}
+#sect-menu-button img { height: 100%; }
+
+#back-to-main {
+   position: relative;
+   bottom: .5em;
 }
 
 
-/***************************************/
-/*  Media queries for page navigation  */
-/***************************************/
+/*******************/
+/*  Media queries  */
+/*******************/
 
 @media (min-width: 55em) {
-    #content { position: relative }
+   #main, #main ~ .translators-notes {
+      padding: 0 2rem 2rem 14.1rem;
+      max-width: 50rem;
+      margin: 0 auto;
+   }
+   #navlinks {
+      display: inline-block;
+      width: 12rem;
+      height: 100%;
+      position: absolute;
+      top: 0; left: 0;
+      overflow: auto;
+      padding: 0;
+      margin: 0;
+      border-top: none;
+      border-right: 1px solid #bbb;
+   }
+   #navlinks h3, #navlinks dl { width: auto; }
+   #navlinks h3 { margin: 1em 0 .45em .6em; }
+   #navlinks ul.inline-list li, #navlinks dl a { display: block; }
+   #back-to-main { display: none; }
+   #navlinks dt a { padding-left: 1.1em; }
 
-    #navlinks {
-        display: inline-block;
-        width: 14rem;
-        height: 100%;
-        position: absolute;
-        top: 0;
-        left: 0;
-        overflow: auto;
-        padding-bottom: 3em;
-    }
-    #main-text, #main-text ~ .translators-notes {
-        padding: 0 1em 0 15.1rem;
-    }
+   a#sect-menu-button { display: none; }
 }
-
-
-/***************************/
-/*  Page navigation style  */
-/***************************/
-
-#navlinks {
-    background: white; /* #f7f7f7; */
-    border-right: .1em solid #ddd;
-}
-
-.menu a, #TOC a, #navlinks a {
-    background: #f3f3f3;
-}
-.menu a[href], .menu a[href],:hover,
-#TOC a[href], #TOC a[href]:hover,
-#navlinks a[href], #navlinks a[href]:hover {
-    text-decoration: none;
-}
-#navlinks li.current > a {
-    background: #e6e6e6;
-    font-style: italic;
+@media (min-width: 60em) {
+   #navlinks { width: 14rem; }
+   #main, #main ~ .translators-notes { padding-left: 16.1rem; }
 }
 
-
-/*****************************/
-/*  For the Malware section  */
-/*****************************/
-
-#about-dir {
-    font-size: .9em;
-    color: #444;
-}
-#about-page {
-    font-style: italic;
-}
-#about-dir p, #about-page p {
-    margin: .5em 0;
-}
-
-
-/*******************************/
-/*  For the Education section  */
-/*******************************/
-
-.edu-breadcrumb {
-   line-height: 1.7em;
-   font-size: .9em;
-   padding: .6em 0 0;
-   margin: 0;
-}
-.edu-breadcrumb a[href]:link, .edu-breadcrumb a[href]:visited {
-   text-decoration: none;
-}
-.edu-breadcrumb a[href]:link:hover, .edu-breadcrumb a[href]:visited:hover {
-   text-decoration: underline #006400 dotted;
-}
-
-/* Subsections of /education "Case Studies" */
-.edu-cases {
-   width: 52em; max-width: 100%;
-   padding: 0 0 .8em;
-   margin: 2em auto;
-   border-top: 3px ridge #3465a4;
-   border-bottom: 3px ridge #3465a4;
-}
-.edu-cases ul, .edu-cases ol {
-   margin: 1em 4%;
-}
-.edu-cases h3 {
-   font-size: 1.3em;
-}
+/* Style: see layout.css. */

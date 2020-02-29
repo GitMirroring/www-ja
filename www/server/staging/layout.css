@@ -3,8 +3,7 @@ layout.css -- css stylesheet used on www.gnu.org
 (This version should be used with reset.css. A few basic parameters that used
 to be set in combo.css are now defined here.)
 
-Copyright (C) 2006, 2007, 2008, 2009, 2010, 2011,
-   2013, 2014, 2015, 2016, 2017, 2019 Free Software Foundation
+Copyright (C) 2006-2011, 2013-2017, 2019, 2020 Free Software Foundation
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -34,48 +33,192 @@ included in all copies or substantial portions of the Software.
 */
 
 
+/* CONTRAST
+
+   source: http://juicystudio.com/services/luminositycontrastratio.php
+
+   Color1       Color 2       Contrast      Passing
+                               ratio         level
+Black-gray
+   #000         white          21.30          AAA
+   #222         white          15.91          AAA
+   #333         white          12.63          AAA
+   #333         #eee           10.89          AAA
+
+
+Red
+   #a42e2b      white           6.99
+
+Blue (non-visited links)
+   #049         white           9.18          AAA
+                #eee            7.91          AAA
+                #ddd            6.76          AA
+                #333            1.38
+                #222            1.73
+                black           2.29
+
+Gray (visited links)
+   #595959      white           7.00          AAA
+                #222            2.27
+                black           3.00
+                #049            1.31
+*/
+
+
 /* PAGE STRUCTURE
 
 From top to bottom:
-   #toplinks (skiplink, #fssbox, #join-fsf)     [body-include-1.html]
-   #header (#switches, #gnu-banner,
-     #languages, #navigation)                   [body-include-2.html]
-   (#edu-navigation in a few pages)             [<page>.html]
-   #content                                     [<page>.html]
-   #fsf-links                                   [footer-text.html]
-   #mission-statement                           [footer-text.html]
-   #footer                                      [<page>.html]
+   skiplink, #fsf-frame (#, #fssbox)     [body-include-1.html]
+   #header (#switches, #gnu-banner, #navigation) [body-include-2.html]
+   (#edu-navigation / #navlinks in a few pages)  [<page>.html]
+   #content                                      [<page>.html]
+   #languages                                    [footer-text.html]
+   #fsf-links                                    [footer-text.html]
+   #mission-statement                            [footer-text.html]
+   #footer                                       [<page>.html]
 */
 
 
 /* TABLE OF CONTENTS
 
-   * Invariant (html, body, .inner, basic styles)
-   * Layout of building blocks (paragraphs, headers, lists, tables, separators,
-     forms, buttons & links, emphasized text, images)
-   * Layout of main divs
-     - Header & navigation for CSS3-unaware browsers
-     - CSS3 media queries for header & navigation (#navigation, #edu-navigation,
-       #fsf-links, #back-to-top)
+   * Transition from previous version
+
+   * PAGE STRUCTURE
+     - html, body, .inner
+     - header for CSS3-unaware browsers
+         #gnu-banner
+         searcher, language & menu icons
+     - navbars & back-to-top (layout, style)
+     - languages for CSS3-unaware browsers
+     - media queries for header, navbars & languages
+         #fsf-frame (57em)
      - #content
+         navigation (breadcrumb & edu-breadcrumb)
+         byline
+         text of the article (reduced-width, columns, infobox)
+         for translations (trans-disclaimer, #outdated, translators-notes)
+         for the Education section (edu-cases)
+         for the Malware section (about-dir, about-page)
      - #mission-statement
      - #footer
-   * Font family
-   * Color, background, border
+
+   * BUILDING BLOCKS
+     - simple text styling (small, strong, em, etc.)
+     - basic classes, mostly replacing inline elements like small or em
+     - blocks of text (p, blockquote, etc.)
+     - h* headers
+     - lists
+     - separators
+     - tables
+
+   * IMAGES & EMPHASIZED TEXT
+     - images
+     - text with no background or border
+     - text with background (layout, style)
+     - text with left border (layout, style)
+     - notes (layout, style)
+     - table of contents: toc, summary & toc-inline
+     - media queries for note & summary
+
+   * INTERACTIVE ELEMENTS
+     - links (special links, style)
+     - forms & buttons (layout, style)
+
+   * FONT FAMILY
 */
 
 
+/************************************/
+/* Transition from previous version */
+/************************************/
 
-/*============================================================================*/
-/*                                   INVARIANT                                */
-/*============================================================================*/
+#header #fsf-frame { display: none; }
+#navlinks { display: none; }
+
+/*** TOPLINKS ***/
+
+#toplinks {
+   float: left;
+   font-size: .9em;
+   padding: .5em 2em .3em;
+}
+@media (min-width: 0) {
+   #toplinks { padding: .6em 3% .3em; }
+}
+#toplinks a {
+   white-space: nowrap;
+   display: inline-block;
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans", 
+   sans-serif;
+   font-weight: bold;
+   margin-right: 1em;
+}
+#toplinks a[href]:link, #toplinks a[href]:link:visited {
+   color: #444;
+   text-decoration: none;
+}
+#toplinks a[href]:link:hover, #toplinks a[href]:link:visited:hover {
+   color: #006400;
+}
+
+/*** SEARCHER ***/
+
+div#searcher {
+   display: block;
+   font-size: .9em;
+   text-align: right;
+   padding: .2em 3%;
+   background-color: #eee;
+}
+
+/*** TRANSLATION LIST ***/
+
+.inner > #translations {
+   clear: both;
+   font-size: .9em;
+   text-align: left;
+   columns: 1;
+   border-bottom: .2em solid #ddd;
+}
+.inner > #translations p {
+   padding: 0 3%;
+   line-height: 1.2em;
+   margin: 0;
+}
+.inner > #translations span {
+   display: inline;
+   white-space: nowrap;
+   width: auto;
+   font-size: .9em;
+}
+.inner > #translations span a, #translations span a:visited {
+   padding: 0;
+   width: auto;
+   color: #222; text-decoration: none;
+}
+.inner > #translations span.original {
+   font-size: 1em; font-weight: bold;
+}
+
+/*** BANNER ***/
+
+div#gnu-banner { line-height: 1.2em; padding: .4em 0 .5em; }
+div#gnu-banner strong, div#gnu-banner img { vertical-align: bottom; } 
+
+
+
+/*====================================================================*/
+/*                   MAIN DIVS & CONSTANT FEATURES                    */
+/*====================================================================*/
 
 
 html, body {
-   font-size: 1em;
+   font-size: 1em;  /* 16px */
    text-align: left;
    text-decoration: none;
+   color: #222;
 }
+html { background: #e4e4e4; }
 
 /* This specifies the basic width of our web pages.  Don't change it
    without discussion on www-discuss.  The magic 74.92 is for
@@ -83,13 +226,587 @@ html, body {
 body {
    max-width: 74.92em;   /* About 1200px */
    margin: auto;
+   background: white;
+   border: .1em solid #bbb;
+   border-top: 3px solid #a42e2b;
+   -moz-box-shadow: 0 0 5px 5px #bbb;
+   -webkit-box-shadow: 0 0 5px 5px #bbb;
+   -icab-box-shadow: 0 0 5px 5px #bbb;
+   -o-box-shadow: 0 0 5px 5px #bbb;
+   box-shadow: 0 0 5px 5px #bbb;
 }
 .inner { overflow: hidden; }
 
 
-/*** BASIC STYLES ***/
+/**************************************/
+/*  HEADER FOR CSS3-UNAWARE BROWSERS  */
+/**************************************/
 
-small { font-size: .9em; }
+
+/*** TOP LINKS ***/
+
+.skip, #fsf-frame {
+   position: fixed;
+   top: -1000px;
+}
+
+/*** BANNER ***/
+
+#header {
+   padding: 0 3%;
+   text-align: center;
+}
+#gnu-banner {
+   display: inline-block;
+   font-size: 1.875em;  /* 30px */
+   line-height: 1em;
+   padding: .25em 0 .3em;
+   margin: 0;
+}
+#gnu-banner img {
+   display: inline-block;
+   vertical-align: middle;
+   height: 1.5em;
+   margin-right: .15em;
+}
+#gnu-banner strong { font-weight: normal; }
+
+#fsf-support { display: none; }
+
+/*** SEARCHER, LANGUAGES & MENU ICONS ***/
+
+#switches {
+   display: inline-block;
+   line-height: 2em;
+   padding: .3em 0;
+}
+.switch {
+   display: inline-block;
+   height: 1.5em;
+   margin-left: .4em;
+}
+.switch img {
+   display: inline-block;
+   vertical-align: top;
+   height: 1.5em;
+   width: auto;
+   padding: .1em;
+}
+#language-link {
+   display: inline-block;
+   vertical-align: middle;
+   margin: .2em 0;
+}
+#navbar-input,  #outdated-input, #language-input,
+#navbar-button, #outdated-button, #language-button {
+   display: none;
+}
+
+
+/***************************/
+/*  NAVBARS & BACK-TO-TOP  */
+/***************************/
+
+/** LAYOUT **/
+
+#navigation ul, #fsf-links ul { margin: 0; }
+ul#edu-navigation { margin: 0 -3.2%; }
+
+/* line-height is defined here for NetSurf 1.2.
+   No effect in NetSurf 2.9 or Firefox. */
+#navigation ul, #fsf-links ul, ul#edu-navigation {
+/*   font-size: .94em; */
+   line-height: 2em;
+/*   font-weight: bold; */
+   padding: 0 1.5%;
+}
+#navigation li, ul#edu-navigation li, #fsf-links li {
+   white-space: nowrap;
+   display: inline;
+   display: inline-block;
+   line-height: 2em;
+   padding: 1px;
+   margin: 0;
+   font-weight: bold;
+}
+
+/* For Firefox (can't set line-height when "a" is displayed inline) */
+#navigation a, ul#edu-navigation a, #fsf-links a {
+   display: inline-block;
+   line-height: 2em;
+   padding: 0 .4em;
+   margin: 0;
+}
+
+#more-links { float: right; padding: 0; }
+#more-links span { font-size: 1.1em; line-height: .8em; }
+#more-links sup { font-size: 1.2em; }
+
+#back-to-top { position: static; margin: .15em 3% 0 1em; }
+
+@media (min-width: 57em) {
+   #navigation ul, ul#edu-navigation, #fsf-links ul { text-align: center; }
+   li#more-links { float: none; margin-left: 2em; }
+}
+
+
+/** STYLE **/
+
+#navigation a, ul#edu-navigation a, #fsf-links a {
+   text-decoration: none;
+}
+#navigation       { background: #a42e2b; }
+ul#edu-navigation { background: #eee; }
+#fsf-links        { background: #d4d4d4; }
+
+#navigation a          { color: white; }
+ul#edu-navigation a,
+#fsf-links a           { color: #333; }
+#fsf-links .gnu a      { color: #850803; }
+
+#navigation       li a:hover { background: #8c0300; }
+ul#edu-navigation li a:hover { background: #fafafa; }
+#fsf-links        li a:hover { background: #eee; }
+
+#navigation       li.active a,
+ul#edu-navigation li.active,
+ul#edu-navigation li.current,
+#navlinks         li.current > a {
+   font-style: italic;
+   cursor: default;
+}
+#navigation li.active,
+#navigation li.active a:hover {
+   background: #800300;
+}
+ul#edu-navigation li.active,
+ul#edu-navigation li.active a:hover,
+ul#edu-navigation li.current {
+   background: white;
+}
+#navlinks li.current > a[href],
+#navlinks li.current > a[href]:hover {
+   color: #333;
+   background: none;
+}
+
+
+/*****************************************/
+/*  LANGUAGES FOR CSS3-UNAWARE BROWSERS  */
+/*****************************************/
+
+#languages {
+   font-size: .94em;  /* 15px */
+   line-height: 1.2em;
+   padding: .6em 3%;
+   margin: 0;
+   background: #f5f5f5;
+   border-top: 3px solid #ddd;
+}
+#set-language {
+   margin: .2em 0;
+}
+#set-language + p { 
+   display: inline-block;
+   font-size: 1em;  /* 15px */
+   margin: .45em 0 0;
+}
+
+/* Could apply to div#translations or p#translations. */
+#translations {
+   padding: .4em 0;
+   margin: 0;
+}
+#translations p { margin: 0; }
+#translations span {
+   display:  inline-block;
+   width: 14em;
+   line-height: 1.2em;
+   margin: .5em 0;
+}
+#translations span.original { font-weight: bold; }
+#translations span a {
+   white-space: normal;
+   line-height: 1.2em;
+   padding: .25em;
+}
+
+
+/***************************************************/
+/*  MEDIA QUERIES FOR HEADER, NAVBARS & LANGUAGES  */
+/***************************************************/
+
+
+@media (min-width: 0) {
+   body { font-size: .94em; }
+   .inner { position: relative; }
+   #header { display: block; }
+
+   #gnu-banner .hide { display: none; }
+   #gnu-banner {
+      font-size: 2em;  /* 30px */
+      padding-left: 0;
+      margin: 0;
+   }
+   #gnu-banner img { height: 1.3em; }
+   #gnu-banner strong {
+      display: inline-block;
+      vertical-align: middle;
+   }
+   #switches {
+      display: block;
+      padding: 0
+   }
+   .switch { margin: 0 3%; }
+
+   #navbar-button { display: inline-block; }
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+/* This will need to be commented out until all the translated includes are
+   regenerated. */
+   #navigation, #fsf-links { height: 3px; }
+   #navigation ul, #fsf-links ul { display: none; }
+   #back-to-top {
+      position: relative;
+      bottom: .5em;
+   }
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+   #navbar-input:checked ~ #navigation { height: auto; }
+   #navbar-input:checked ~ #navigation ul { display: block; }
+   #navbar-input:checked ~ #fsf-links { height: auto; }
+   #navbar-input:checked ~ #fsf-links ul { display: block; }
+   #navbar-input:checked ~ #back-to-top { position: static; }
+
+   #language-button { display: inline-block; }
+   #language-link, #languages { display: none; }
+   input#language-input:checked ~ #languages {
+      display: block;
+      position: absolute;
+      top: 6em; left: 0;
+      z-index: 10;
+      overflow: auto;
+      width: auto;
+      text-align: left;
+      padding: .5em 1em;
+      border: .2em solid #bbb;
+   }
+   #translations {
+      display: block;
+      column-width: 9.5em;
+      column-count: 4;
+   }
+   #translations p {
+      line-height: .1em;
+   }
+   #translations span {
+      display: block;
+      font-size: 0;
+   }
+   #translations span a {
+      display: inline-block;
+      font-size: .94rem;
+      width: 9em;
+      white-space: normal;
+   }
+
+   #outdated-button {
+      display: inline-block;
+      float: right;
+      margin-right: 0;
+   }
+   #outdated { display: none; }
+   #outdated-input:checked ~ #outdated { display: block; }
+
+   ul#edu-navigation { display: none; }
+}
+
+@media (min-width: 19.5em) {                         /* 312px */
+   #header {
+      display: table;
+      width: 94%;
+   }
+   p#gnu-banner, #switches {
+      display: table-cell;
+      vertical-align: middle;
+   }
+   p#gnu-banner { font-size: 2.2em; }
+   #switches { padding-top: .3em; padding-left: 1.5em; }
+}
+
+@media (min-width: 45em) {                           /* 720px */
+   body { font-size: 1em; }
+
+   p#gnu-banner { line-height: .7em; }
+   #gnu-banner .hide {
+      display: inline-block;
+      vertical-align: middle;
+   }
+   #fsf-support {
+      display: block;
+      font-size: .4em;  /* 14px */
+      margin: 0;
+   }
+   #fsf-support a { font-weight: bold; }
+
+   #translations {
+      column-width: 15em;
+      line-height: 1.2em;
+      margin: 1px 0;
+   }
+   #translations span {
+      display: inline-block;
+      font-size: .94rem;  /* 15px */
+      width: 14em;
+      line-height: 1.2em;
+      margin: .5em 0;
+   }
+   #translations span a {
+      display: inline;
+      width: auto;
+   }
+
+   #outdated-button { display: none; }
+   #outdated { display: block; }
+
+   #navbar-button { display: none; }
+   #navigation, #fsf-links { height: auto; }
+   #navigation ul, #fsf-links ul, ul#edu-navigation {
+      display: block;
+   }
+   #back-to-top { position: static; }
+}
+
+@media (min-width: 57em) {                           /* 912px */
+   #fsf-frame {
+      position: static;
+      font-size: .875em; /* 14px */
+      width: 94%;
+      padding: .3em 3%;;
+      background: #f1f1f1;
+   }
+   #fssbox { margin: 0; }
+   #fssbox a { font-weight: bold; }
+   #fssbox fieldset { margin: 0; }
+   #fssbox div {
+      display: inline;
+      white-space: nowrap;
+   }
+   #join-fsf a {
+      float: right;
+      margin: 0 0 0 2em;
+   }
+}
+
+
+/*************/
+/*  CONTENT  */
+/*************/
+
+#content {
+   padding: 0 3%;
+   margin-bottom: 3em;
+}
+
+
+/** Navigation; see also education.css **/
+
+.breadcrumb, .edu-breadcrumb {
+/*   font-size: .94em; */
+   line-height: 1.7em;
+   padding: .4em 0 0;
+   margin: 0 0 .5em;
+}
+.breadcrumb, .edu-breadcrumb a { line-height: 1.6em; }
+
+
+/** Author line after the main heading **/
+
+p.byline {
+   font-size: 1.06em;  /* 17px - assumes #content > p.byline */
+   margin-bottom: 1.5em;
+}
+
+
+/** Text of the article **/
+
+.article { font-size: 1.06em; }  /* 17px */
+
+/* Narrower paragraphs surrounded by full-width text or columns.
+   Useless next to a side menu: line width is already limited
+   to 50em; */
+.reduced-width {
+   width: 45em;
+   max-width: 100%;
+   margin: 1.5em auto;
+}
+
+/* Columns */
+.columns p.inline-block {
+   display: inline-block;
+   margin: 0;
+}
+
+@media (min-width: 55em) {
+   .columns {
+      -webkit-column-count: 2;
+      -webkit-column-gap: 1.5em;
+      -moz-column-count: 2;
+      -moz-column-gap: 1.5em;
+      column-count: 2;
+      column-gap: 1.5em;
+   }
+   .columns > *:first-child { margin-top: 0 }
+   .columns > *:last-child { margin-bottom: 0; }
+}
+
+
+/** Metadata or footnotes at the end of articles **/
+
+.infobox {
+    font-size: .94em;  /* 15px - assumes #content > .infobox */
+    line-height: 1.3em;
+    margin: 2.5em 0 0;  
+}
+.infobox h3 {
+    font-size: 1.27em;  /* 19px - assumes #content > .infobox */
+    margin-top: 1.2em;
+}
+.infobox p {
+    margin: .3em 0 0;
+}
+.infobox hr {
+    display: block;
+    width: 15em; max-width: 100%;
+    height: 1px;
+    border: none;
+    margin: 0 0 1em;
+}
+
+
+/** Translations **/
+
+/* For the note saying the page is a translation */
+.trans-disclaimer {
+/*   font-size: .94em; */  /* 15px */
+   text-align: center;
+   font-style: italic;
+   line-height: 1.7em;
+   margin: .5em 0 0;
+}
+.trans-disclaimer a {
+   display: inline-block;
+   line-height: 1.6em;
+}
+
+/* For outdated translations */
+#outdated {
+   font-size: .94em;  /* 15px */
+   text-align: center;
+   padding: .5em;
+   margin: .8em 0;
+   color: black;
+   border: .2em solid #fc7;
+}
+#outdated p { margin: 0; }
+
+/* For translators notes */
+.translators-notes {
+   clear: left;
+   line-height: 1.5em;
+   margin-top: 2em;
+}
+.translators-notes hr {
+   height: 1px;
+   margin: 1.7em 0 1.2em;
+   border: none;
+}
+.translators-notes h3 { font-size: 1.125em; }  /* 18px */
+
+.translators-notes p, .translators-notes ul, .translators-notes ol {
+   margin-bottom: 0;
+}
+.translators-notes ol li { margin: .5em 1.1em 0; }
+
+
+/** Subsections of /education "Case Studies" **/
+
+.edu-cases {
+   font-size: 1.06em;                        /* 17 px */
+   width: 50em; max-width: 100%;
+   padding: 0 0 .8em;
+   margin: 2em auto;
+   border-top: 3px ridge #3465a4;
+   border-bottom: 3px ridge #3465a4;
+}
+.edu-cases ul, .edu-cases ol { margin: 1em 4%; }
+.edu-cases h3 { font-size: 1.3em; }
+
+
+/** Introduction of malware pages **/
+
+.about-dir { color: #444; }
+.about-page { font-style: italic; }
+.about-dir p, .about-page p { margin: .5em 0; }
+
+
+/***********************/
+/*  MISSION STATEMENT  */
+/***********************/
+
+#mission-statement {
+   padding: 2em 3%;
+   background: white;
+}
+#mission-statement blockquote {
+   font-size: .94em;  /* 15px */
+   font-weight: bold;
+   font-style: italic;
+   margin: 0 3% .8em;
+}
+#mission-statement p { margin: 0; }
+#mission-statement img {
+   float: left;
+   height: 2em;
+   margin: .5em;
+}
+#support-the-fsf {
+   clear: both;
+   text-align: center;
+}
+
+
+/************/
+/*  FOOTER  */
+/************/
+
+#footer {
+   font-size: .875em;  /* 14px */
+   padding: 1.5em 3%;
+   color: #333;
+   background: #f5f5f5;
+   border-top: .1em solid #ddd;
+}
+#footer p, #bottom-notes {
+   line-height: 1.3em;
+   margin: 0;
+}
+.unprintable { margin-bottom: .7em; }
+
+.translators-credits { margin: .7em 0; }
+
+#footer p.unprintable, #generic p { margin-top: .7em; }
+
+
+
+/*====================================================================*/
+/*                          BUILDING BLOCKS                           */
+/*====================================================================*/
+
+
+/*************************/
+/*  SIMPLE TEXT STYLING  */
+/*************************/
+
+small { font-size: .875em; }  /* 16px -> 14px */
 strong { font-weight: bold; }
 em, cite { font-style: italic; }
 em i, em cite, cite i, cite em { font-style: normal; }
@@ -98,36 +815,40 @@ acronym, abbr {
    border-bottom: 1px dotted #000;
    cursor: help;
 }
-
-.italic { font-style: italic; }
-.italic em, .italic cite, .italic i { font-style: normal; }
-.center, .c { text-align: center; }
-.nocenter{ text-align: left; }
-.underline { text-decoration: underline; }
-.nounderline { text-decoration: none; }
-.small { font-size: .9em; }
-.big { font-size: 1.1em; }
-.inline-list li { display: inline }
-.no-bullet li { list-style: none; }
-.no-display { display: none; }
-
 /* Rarely used */
 del { text-decoration: line-through; }
-caption { margin-bottom: .5em; text-align: center; }
 sup { vertical-align: super; }
 sub { vertical-align: sub; }
 
 
+/*******************/
+/*  BASIC CLASSES  */
+/*******************/
 
-/*============================================================================*/
-/*                           LAYOUT OF BUILDING BLOCKS                        */
-/*============================================================================*/
+/* Please use .italic and .small for whole paragraphs, rather that <em>
+and <small>. Translators will thank you. */
+
+.italic { font-style: italic; }
+.italic em, .italic cite, .italic i { font-style: normal; }
+.center, .c { text-align: center; }
+.nocenter { text-align: left; }
+.underline { text-decoration: underline; }
+.nounderline { text-decoration: none; }
+.small { font-size: .875em; }  /* 16px -> 14px */
+.big   { font-size: 1.125em; } /* 16px -> 18px */
+.inline-list li { display: inline; }
+.no-bullet li { list-style: none; }
+.no-display { display: none; }
+.clear { clear: both; }
 
 
-/*** PARAGRAPHS ***/
+/********************/
+/*  BLOCKS OF TEXT  */
+/********************/
 
 p, pre { line-height: 1.5em; }
 address { line-height: 1.3em; }
+caption { margin-bottom: .5em; text-align: center; }
 blockquote {  margin: 1em 3%; }
 
 /* The top margin should be sufficient. The bottom margin is only useful
@@ -136,18 +857,34 @@ p, pre, address { margin: 1em 0; }
 pre { padding-bottom: .3em; overflow: auto; }
 
 
-/*** <h*> HEADERS ***/
+/****************/
+/*  H* HEADERS  */
+/****************/
+
+h1 { font-size: 2.375em; margin: .5em 0 .9em; padding: .2em 0; } /* 38px */
+h2 { font-size: 2.0em;   margin: .5em 0 .9em; padding: .2em 0; } /* 32px */
+h3 { font-size: 1.5em;   margin: 1.2em 0 .8em; }                 /* 24px */
+.article h3 { font-size: 1.41em; }                               /* 24px */
+h4 { font-size: 1.25em;  margin: 1.2em 0 .85em; }                /* 20px */
+.article h4 { font-size: 1.18em; }                               /* 20px */
+h5 { font-size: 1.125em; margin: 1em   0 .9em; }                 /* 18px */ 
+h6 { margin: 1em 0; }
 
 h1, h2, h3, h4, h5, h6 { font-weight: bold; }
 
-h1 { font-size: 2.4em; margin: 1em   0 1.1em; }
-h2 { font-size: 2.0em; margin: 1em   0 1.1em; }
-h3 { font-size: 1.5em; margin: 1.2em 0  .80em; }
-h4 { font-size: 1.2em; margin: 1.2em 0  .83em; }
-h5 { font-size: 1.1em; margin: 1em   0  .91em; }
-h6 { margin: 1em 0; }
+/* The default color is too dark for large text in bold font. */
+h3, h4, h5, h6, dt { color: #333; }
 
-/** Big section headers **/
+h2#main-heading {
+   padding: .2em 0 .2em .3em;
+   border-left: .7em solid #eee; /* default color */
+}
+h3.subheader {
+   padding-bottom: .2em;
+   border-bottom: 1px solid #bbb;
+}
+
+/** BIG SECTION HEADERS **/
 
 /* For browsers that don't support inline-block */
 .big-section {
@@ -156,18 +893,24 @@ h6 { margin: 1em 0; }
 }
 .big-section h3 {
    display: inline-block;
-   font-size: 1.7em;
+   font-size: 1.75em;  /* 28px */
    padding: .2em 0;
    margin: 1em .3em .5em 0;
+   color: black;
+   border-top: .12em solid #e74c3c;
+   border-bottom: .12em solid #e74c3c;
 }
-.big-subsection {
-   margin: 1.5em 0;
-}
+.article .big-section h3 { font-size: 1.647em; }  /* 28px */
+
+.big-subsection { margin: 1.5em 0; }
 .big-subsection h4 {
    display: inline;
-   font-size: 1.5em;
+   font-size: 1.5em;   /* 24px */
    margin-right: .3em;
+   color: black;
 }
+.article .big-subsection h4 { font-size: 1.41em; }    /* 24px */
+
 /* The next two statements adjust line spacing in Netsurf 1.2 */
 .big-subsection {
    line-height: 2.0em;
@@ -176,21 +919,28 @@ h6 { margin: 1em 0; }
    line-height: 1.2em;
 }
 
-/** Article headers **/
+/** HEADERS ON NARROW SCREENS **/
 
-.article h2 {
-    font-size: 1.7em;
-    margin: .8em 0;
-    padding: .2em .3em;
-    border-left: .7em solid #eee;
+@media (max-width: 30em) {    /* 480 px - 1em = 15px */
+   h2#main-heading { border-left: .4em solid #eee; }
+   h1 { font-size: 2em; }                              /* 30px */
+   h2 { font-size: 1.73em; }                           /* 26px */
+   h3 { font-size: 1.4em; }                            /* 21px */
+   .article h3 { font-size: 1.32em; }                  /* 21px */
+   h4 { font-size: 1.2em; }                            /* 18px */
+   .article h4 { font-size: 1.13em; }                  /* 18px */
+   h5 { font-size: 1.07em; }                           /* 16px */
+
+   .big-section h3    { font-size: 1.53em; }           /* 23px */
+   .article .big-section h3    { font-size: 1.44em; }  /* 23px */
+   .big-subsection h4 { font-size: 1.4em; }            /* 21px */
+   .article .big-subsection h4 { font-size: 1.32em; }  /* 21px */
 }
-.article h3 { font-size: 1.4em; }
-.article h4 { font-size: 1.15em; }
-.article .big-section h3 { font-size: 1.6em; }
-.article .big-subsection h4 { font-size: 1.4em; }
 
 
-/*** LISTS ***/
+/***********/
+/*  LISTS  */
+/***********/
 
 ol li { list-style: decimal outside; }
 ul li { list-style: square outside; }
@@ -214,12 +964,12 @@ ul.blurbs ul li, ul.blurbs ol li, ul.blurbs dl li {
 }
 
 /* Separate description lists from preceding text */
-dl { margin: 1.5em 0 0 0; }
+dl { margin: 1.5em 0 0; }
 /* separate the "term" from subsequent "description" */
 dt { font-weight: bold; margin: 1em 0; }
 /* separate the "description" from subsequent list item
    when the final <dd> child is an anonymous box */
-dl dd { margin: 1em 3% 1.5em 3%; }
+dl dd { margin: 1em 3% 1.5em; }
 
 dl.compact { margin: .5em 0; }
 dl.compact dt {
@@ -232,59 +982,15 @@ dl.compact dd p { margin: .3em 0 0; }
 dl.compact dd ul { margin: .3em 1.5% 0; }
 
 
-/*** TABLES ***/
-
-th, td {
-   border: 1px solid #bbb; /* default */
-   padding: .5em;
-}
-th { font-weight: bold; text-align: center; }
-table { margin: 1em 0; }
-
-.listing,
-.stx table {
-   /* The default table for document listings. Contains name, document types,
-   modification times etc in a file-browser-like fashion */
-   border-collapse: collapse;
-   margin: 1em 0;
-}
-.listing th,
-.stx table th {
-   font-weight: normal;
-   padding: .7em;
-}
-/* This doesn't work if the a element is within normal text. */
-.listing td a { display: block; }
-.listing .top {
-   text-align: right;
-   padding: 0 0 1em 0;
-}
-.listing .listingCheckbox {
-   text-align: center;
-}
-.listing td,
-.stx table td {
-   padding: 1em;
-   text-align: center;
-   line-height: 1.3em
-}
-.listing img {
-   vertical-align: middle;
-}
-.listing {
-   width: 100%;
-   display: block;
-   overflow: auto;
-   padding: .1em;
-   margin: auto;
-}
-
-
-/*** SEPARATORS ***/
+/****************/
+/*  SEPARATORS  */
+/****************/
 
 hr {
    display: block;
    margin: 1.2em 0;
+   color: #999;
+   background: #999;
 }
 
 /* For license-list.html, but could be used elsewhere. */
@@ -305,67 +1011,123 @@ hr.thin {
    margin: 2em auto;
    border: none;
    background: #bbb; /* default */
+   background-image: linear-gradient(to right, white, #bbb, white);
 }
 
 
-/*** FORMS ***/
+/************/
+/*  TABLES  */
+/************/
 
-fieldset { margin: 1em 0; }
-optgroup { font-weight: normal; }
-button, input[type="checkbox"], input[type="radio"],
- input[type="reset"], input[type="submit"] {
-   padding: 1px;
+th, td {
+   border: 1px solid #bbb; /* default */
+   padding: .5em;
 }
-form.header input {
-   line-height: 1.2em;
-}
-form.header input[type="text"] {
-   padding: .25em;
-}
-form.header input[type="submit"] {
-   font-weight: bold;
-   padding: .3em .3em .2em;
-}
+th { font-weight: bold; text-align: center; }
+table { margin: 1em 0; }
 
-
-/*** BUTTONS & LINKS ***/
-
-.button a, #join-fsf a {
-   display: block;
-   line-height: 1.2em;
-   text-align: center;
-   font-weight: bold;
-   padding: .3em .5em;
-   border: .1em solid #999; /* default */
+.listing,
+.stx table {
+   /* The default table for document listings. Contains name, document
+   types, modification times etc in a file-browser-like fashion */
+   border-collapse: collapse;
+   margin: 1em 0;
+   border: 1px solid #666;
 }
-
-/* Return link */
-.back {
-   line-height: 1.5em;
+.listing th,
+.stx table th {
+   font-weight: normal;
+   padding: .7em;
+   color: black;
+   background: #fff1c0;
+   border: 1px solid #666;
+}
+/* This doesn't work if the a element is within normal text. */
+.listing td a { display: block; }
+.listing .top {
    text-align: right;
-   font-weight: bold;
-   margin: 2em 2%;
+   padding: 0 0 1em 0;
+   border-top: 1px solid #666;
+}
+.listing .listingCheckbox {
+   text-align: center;
+}
+.listing td,
+.stx table td {
+   padding: 1em;
+   text-align: center;
+   line-height: 1.3em;
+   border: 1px solid #666;
+}
+.listing img {
+   vertical-align: middle;
+}
+.listing {
+   width: 100%;
+   display: block;
+   overflow: auto;
+   padding: .1em;
+   margin: auto;
+}
+.listing .odd {
+   /*every second line should be shaded */
+   background: transparent;
+}
+.listing .even {
+   background: #f5f5f5;
 }
 
-/* Anchor - This is used in pages of lists, such as gnu-linux.faq.html,
-   to give readers a hint that they can link directly to a given item.
-   We make it less obtrusive than the item heading it follows.  */
-.anchor-reference-id { font-weight: normal; font-size: .8em; }
+
+/*====================================================================*/
+/*                      IMAGES & EMPHASIZED TEXT                      */
+/*====================================================================*/
 
 
-/*** ROUNDED CORNERS ***/
+/************/
+/*  IMAGES  */
+/************/
 
-form.header input[type="text"], form.header input[type="submit"],
-.button a, #join-fsf a {
-   border-radius: .3em;
-   -moz-border-radius: .3em;
-   -khtml-border-radius: .3em;
-   -webkit-border-radius: .3em;
-   -opera-border-radius: .3em;
+img { vertical-align: top; }
+.imgright, .imgleft { max-width: 100%; }
+.imgright { float: right; margin: .3em 0 1em 2em; }
+.imgleft  { float: left;  margin: .3em 2em 1em 0; }
+
+/* For pictures with/without legend. */
+.narrow { width: 15em; }
+.medium { width: 20em; }
+.wide   { width: 27em; }
+.pict { max-width: 100%; margin: 1em auto; }
+.pict img { width: 100%; }
+.pict p {
+   text-align: center;
+   font-style: italic;
+   font-size: .875em;  /* 14px */
+   margin-top: .5em;
+}
+
+@media (min-width: 45em) {
+   .pict.narrow {
+       max-width: 45%;
+       float:right; margin: .3em 0 1em 2em;
+   }
+}
+@media (min-width: 50em) {
+   .pict.medium {
+       max-width: 45%;
+       float:right; margin: .3em 0 1em 2em;
+   }
+}
+@media (min-width: 57em) {
+   .pict.wide {
+       max-width: 45%;
+       float:right; margin: .3em 0 1em 2em;
+   }
 }
 
 
-/*** SPECIAL TEXT WITH NO BACKGROUND OR LEFT BORDER ***/
+/***************************************/
+/*  TEXT WITH NO BACKGROUND OR BORDER  */
+/***************************************/
 
 /* For comments within or at the beginning of an article. Can be used
    with .important or .big. */
@@ -378,40 +1140,26 @@ form.header input[type="text"], form.header input[type="submit"],
 /* Note about Free Software Free Society */
 blockquote#fsfs p { padding: .3em 0; }
 
-/* For the note saying the page is a translation. */
-.trans-disclaimer {
-   font-size: .9em;
-   text-align: center;
-   font-weight: bold;
-   font-style: italic;
-   margin-bottom: 0;
-   margin-top: 1.2em;
-}
 
-/* For outdated translations  */
-#outdated {
-   font-size: .9em;
-   text-align: center;
-   padding: .5em;
-   margin: .8em 0;
-}
-#outdated p { margin: 0; }
+/**************************/
+/*  TEXT WITH BACKGROUND  */
+/**************************/
 
+/** LAYOUT **/
 
-/*** TEXT WITH BACKGROUND ***/
-
-/* NetSurf collapses the bottom border of the last element with that of its
-   parent div, even when the div has a padding or border.
-   To fix this, strip the bottom margin of <p> and <pre>. If another element
-   comes last, it may need a special clause. */
+/* NetSurf collapses the bottom border of the last element with that of
+   its parent div, even when the div has a padding or border.
+   To fix this, strip the bottom margin of <p> and <pre>. If another
+   element comes last, it may need a special clause. */
 div.highlight-para p, div.highlight-para pre, div.highlight-para ul,
 div.emph-box p, div.emph-box  pre, div.emph-box  ul,
  .lyrics p { margin-bottom: 0; }
 
-/* .highlight doesn't have a border. It can be applied to in-line elements.
-   .highlight-para and .emph-box have borders. They are used for block elements.
-   highlight-para can be used next to .note or .summary without special
-   precaution because it only has top and bottom borders. */
+/* .highlight doesn't have a border. It can be applied to in-line
+   elements. .highlight-para and .emph-box have borders. They are used
+   for block elements. highlight-para can be used next to .note or
+   .summary without special precaution because it only has top and
+   bottom borders. */
 
 div.highlight-para, div.emph-box { padding: .2em 1.2em 1.2em; }
 
@@ -426,10 +1174,28 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 }
 
 
-/*** TEXT WITH LEFT BORDER ***/
+/** STYLE **/
+
+.highlight-para, .highlight { background: #fff5d4; }
+span.highlight { background: #fff1c0; }
+.highlight-para {
+   border-top: .1em solid #fc7;
+   border-bottom: .1em solid #fc7;
+}
+
+.emph-box, .lyrics {
+   background: #f5f5f5;
+   border: .1em solid #ddd;
+}
+
+
+/***************************/
+/*  TEXT WITH LEFT BORDER  */
+/***************************/
+
+/** LAYOUT **/
 
 .announcement, .important {
-   font-size: inherit;
    padding: .1em 1em .7em;
    margin: 1.5em 0;
    background: none;
@@ -439,12 +1205,25 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 .announcement ul, .important ul { margin: 0 1em; }
 .announcement ul li, .important ul li { margin-top: .5em; }
 .announcement h3, .important h3 {
-   font-size: 1.3em;
+   font-size: 1.25em;  /* 20px */
    margin: .4em 0;
 }
 
 
-/*** NOTES ***/
+/** STYLE **/
+
+/* For information that isn't part of the article. The border is
+   green. */
+.announcement { border-left: .3em solid #5c5; }
+/* For important information inside an article. The border is orange. */
+.important    { border-left: .3em solid #fc7; }
+
+
+/***********/
+/*  NOTES  */
+/***********/
+
+/** LAYOUT **/
 
 .note, .edu-note {
    text-align: center;
@@ -479,23 +1258,33 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
    .note { max-width: 44.7em; }
 }
 
+/** STYLE **/
 
-/*** TABLES OF CONTENTS ***/
+.note, .edu-note p { border: .15em solid #5c5; }
+
+
+/************************/
+/*  TABLES OF CONTENTS  */
+/************************/
+
+/** LAYOUT **/
 
 .summary, .toc {
+   font-size: 1rem;
    padding: 1em 3% 1.7em;
    margin: 2.5em auto 1.5em;
+   background: #f5f5f5;
 }
 .summary ul, .toc ul {
    margin: 0 1.5%;
 }
 .summary h3, .toc h3 {
-   font-size: 1.3em;
+   font-size: 1.25em;   /* 20px */
    margin-top: .5em;
    text-align: center;
 }
 .summary h4, .toc h4 {
-   font-size: 1.1em;
+   font-size: 1.125em;  /* 18px */
 }
 @media (min-width: 0) {
    .summary { width: 30em; }
@@ -503,8 +1292,37 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
    .summary, .toc { max-width: 94%; }
 }
 
+.toc-inline {
+   font-size: 1rem;
+   text-align: center;
+   padding: 0 3%;
+   margin: auto;
+}
+.toc-inline a {
+   display: inline-block;
+   padding: .1em .4em;
+   margin: .3em;
+   border: .1em solid #bbb;
+}
+.toc-inline h3 {
+   display: none;
+}
+.toc-inline h4 {
+   font-size: 1em;
+   margin: 1em 0 .2em;
+}
+.toc-inline h4 a {
+   border: none;
+}
+.toc-inline ul, .toc-inline li {
+   display: inline;
+   margin: 0;
+}
 
-/*** NOTE AND SUMMARY ON WIDE SCREENS (FLOAT) ***/
+
+/**************************************/
+/*  MEDIA QUERIES FOR NOTE & SUMMARY  */
+/**************************************/
 
 @media (min-width: 48em) {
    .note, .summary {
@@ -526,781 +1344,203 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 }
 
 
-/*** IMAGES ***/
 
-.imgright, imgleft { max-width: 100%; }
-.imgright { float: right; margin: .3em 0 1em 2em; }
-.imgleft  { float: left;  margin: .3em 2em 1em 0; }
-
-/* For pictures with/without legend. */
-.narrow { width: 15em; }
-.medium { width: 20em; }
-.wide   { width: 27em; }
-.pict { max-width: 100%; margin: 1em auto; }
-.pict img { width: 100%; }
-.pict p {
-   text-align: center;
-   font-style: italic;
-   font-size: .9em;
-   margin-top: .5em;
-}
-
-@media (min-width: 45em) {
-   .pict.narrow {
-       max-width: 45%;
-       float:right; margin: .3em 0 1em 2em;
-   }
-}
-@media (min-width: 50em) {
-   .pict.medium {
-       max-width: 45%;
-       float:right; margin: .3em 0 1em 2em;
-   }
-}
-@media (min-width: 57em) {
-   .pict.wide {
-       max-width: 45%;
-       float:right; margin: .3em 0 1em 2em;
-   }
-}
+/*====================================================================*/
+/*                        INTERACTIVE ELEMENTS                        */
+/*====================================================================*/
 
 
+/***********/
+/*  LINKS  */
+/***********/
 
-/*============================================================================*/
-/*                   LAYOUT OF MAIN DIVS & CONSTANT FEATURES                  */
-/*============================================================================*/
+/** SPECIAL LINKS **/
 
-
-/***************************************************/
-/*  HEADER & NAVIGATION FOR CSS3-UNAWARE BROWSERS  */
-/***************************************************/
-
-
-/*** FSF STUFF ***/
-
-#toplinks { display: none; }
-
-
-/*** GNU BANNER ***/
-
-#header {
-   text-align: center;
-   padding: 0;
-}
-#gnu-banner {
-   display: inline-block;
-   font-size: 2em;
-   text-align: center;
-   line-height: 1em;
-   margin: .1em 3%;
-}
-#gnu-banner strong {
-   font-weight: normal;
-}
-#gnu-banner img {
-   height: 1.7em;
-   vertical-align: bottom;
-   position: relative; top: .15em;
-   margin-right: .15em;
-}
-
-#fsf-support {
-   font-size: .45em;
-   font-style: italic;
-}
-#fsf-support a {
-   font-weight: bold;
-}
-
-
-/*** LANGUAGES ***/
-
-#languages {
-   font-size: .9em;
-   padding: .6em 3%;
-}
-#set-language {
-   float: right;
-   font-weight: bold;
-   padding: .2em 0;
-   margin: .4em 0 0 1em;
-}
-#languages h3 {
-   display: inline-block;
-   font-size: 1em;
-   margin: .5em 0 0;
-}
-
-/* Could apply to div#translations or p#translations. */
-#translations {
-   padding: .4em 0;
-   margin: 0;
-}
-#translations p {
-   margin: 0;
-}
-#translations span {
-   display:  inline-block;
-   vertical-align: middle;
-   width: 14.5em;
-   padding: 0;
-   margin: .1em 0;
-}
-#translations span a {
-   line-height: 1.1em;
-   padding: .1em .3em;
-}
-#translations span.original {
-   font-weight: bold;
-}
-
-
-/*** TOGGLE SWITCHES to display navbar and languages,
-   & SEARCHER BUTTON. ***/
-#switches {
-   display: inline-block;
-   clear: right;
-   float: right;
-   margin: .2em .7em .4em 0;
-}
-.switch {
-   display: inline-block;
-   vertical-align: middle;
-   height: 2em;
-   margin: .2em 0 .2em .7em;
-}
-.switch img {
-   display: inline-block;
-   vertical-align: middle;
-   height: 100%;
-}
-
-#navbar-input,  #outdated-input,
-#navbar-button, #outdated-button {
-   display: none;
-}
-
-
-/*** NAVIGATION BARS ***/
-
-#navigation ul, #fsf-links ul { margin: 0; }
-ul#edu-navigation { margin: 0 -3.2%; }
-
-/* line-height is defined here for NetSurf 1.2.
-   No effect in NetSurf 2.9 or Firefox. */
-#navigation ul, #fsf-links ul, ul#edu-navigation {
-   font-size: 0.9em;
-   line-height: 2em;
-   text-align: left;
-   font-weight: bold;
-   padding: 0 2.5%;
-}
-#navigation li, ul#edu-navigation li, #fsf-links li {
-   white-space: nowrap;
-   display: inline;
-   display: inline-block;
-   line-height: 2em;
-   padding: 1px;
-   margin: 0;
-}
-li#more-links {
-   float: right;
-   margin-left: 1.7em;
-}
-
- /* For Firefox (can't set line-height when "a" is displayed inline) */
-#navigation a, ul#edu-navigation a, #fsf-links a {
-   display: inline-block;
-   line-height: 2em;
-   padding: 0 .4em;
-   margin: 0;
-}
-
-
-/*** BACK-TO-TOP ***/
-
-#back-to-top {
-   float: right;
-/* For NetSurf 1.2, and maybe a few other browsers. */
-   margin: .25em 1em 0;
-}
-/* For standard browsers. */
-@media (min-width: 0) {
-   #back-to-top { margin-right: 3%; }
-}
-#back-to-top a {
-   display: inline-block;
-   line-height: 1.2em;
-   padding: 0 .5em .2em;
-}  
-#back-to-top a span { display: none; }
-
-
-/*******************************************/
-/*  MEDIA QUERIES FOR HEADER & NAVIGATION  */
-/*******************************************/
-
-@media (min-width: 0) {
-/* Reduce font size below 40em */
-   html { font-size: .9em; }
-
-   .hide { display: none; }
-   #gnu-banner { margin: .1em 0 .4em; }
-
-   #switches { max-width: 7em; }
-
-   #navbar-button {
-      display: inline-block;
-      height: 1.8em;
-      padding: .1em 0;
-   }
-   #navigation { height: 3px; }
-   #navigation ul { display: none; }
-   #navbar-input:checked ~ #navigation { height: auto; }
-   #navbar-input:checked ~ #navigation ul { display: block; }
-
-   ul#edu-navigation { display: none; }
-
-   #outdated-button {
-      display: inline-block;
-      float: right;
-   }
-
-   #outdated { display: none; }
-   #outdated-input:checked ~ #outdated { display: block; }
-}
-
-@media (min-width: 22em) {
-   #switches { max-width: none; }
-}
-
-@media (min-width: 28em) {
-   #navbar-button { display: none; }
-   #navigation { height: auto; }
-   #navigation ul, ul#edu-navigation {
-      display: block;
-      text-align: left;
-   }
-   #gnu-banner { margin: .2em 3% .5em; }
-}
-
-@media (min-width: 40em) {
-   html { font-size: 1em; }
-
-   .hide { display: inline; }
-   #gnu-banner { margin: .1em 3%; }
-   #gnu-banner img { top: .3em; }
-   #fsf-support {
-      font-size: .45em;
-      margin: .3em 0 0;
-   }
-
-   #switches { margin-right: 3%; }
-   #outdated-button { display: none; }
-   #outdated { display: block; }
-}
-
-@media (min-width: 55em) {
-   #toplinks {
-      display: block;
-      width: 94%;
-      font-size: .9em;
-      padding: .2em 3%;
-   }
-   #toplinks > a { display: none; }
-
-   #fssbox {
-      display: inline;
-      margin: 0 1.5em .5em 0;
-   }
-   #fssbox > p {
-      display: inline-block;
-      vertical-align: middle;
-      line-height: 1.1em;
-      margin: 0;
-   }
-   #fssbox a { font-weight: bold; }
-   #fssbox form {
-      display: inline-block;
-      margin: .1em 0;
-   }
-   #fssbox form p { margin: 0; }
-
-   #join-fsf {
-      float: right;
-      margin: .1em 0 .1em 2em;
-   }
-   #join-fsf a {
-      padding: .3em .4em .2em;
-   }
-}
-
-@media (min-width: 77em) {
-   body { margin-left: .5em; }
-   #navigation ul, ul#edu-navigation, #fsf-links ul { text-align: center; }
-   li#more-links { float: none; }
-}
-
-@media (min-width: 90em) {
-   .inner {
-      position: relative;
-      overflow: visible;
-   }
-   #gnu-banner { padding-left: 2.35em; }
-
-   #language-button { display: none; }
-   #languages {
-      display: block;
-      width: 13.6rem;
-      position: absolute;
-      top: 0; left: 76rem;
-      overflow: auto;
-      padding: 0 1em;
-      margin-top: .7em;
-   }
-   #translations span { padding: .2em 0; }
-   #translations span a { padding: .2em .3em; }
-   #set-language {
-      float: none;
-      text-align: left;
-      margin-left: 0;
-   }
-}
-
-
-/*************/
-/*  CONTENT  */
-/*************/
-
-#content {
-   padding: 0 3%;
-   margin-bottom: 3em;
-}
-
-#main-text, #main-text ~ .translators-notes {
-   max-width: 50rem;
-   margin: auto;
-}
-
-#breadcrumb, .edu-breadcrumb {
+.back {
    line-height: 1.7em;
-   font-size: .9em;
-   padding: .6em 0 0;
-   margin: 0;
-}
-
-/* Author line after the main heading */
-p.byline {
-   font-size: 1.1em; /* assumes #content > p.byline */
-   margin-bottom: 1.5em;
-}
-
-.article { font-size: 1.1em; }
-
-.reduced-width {
-   width: 45em;
-   max-width: 100%;
-   margin: 1.5em auto;
-}
-
-.columns p.inline-block {
-   display: inline-block;
-   margin: 0;
-}
-
-@media (min-width: 55em) {
-   .columns {
-      -webkit-column-count: 2;
-      -webkit-column-gap: 1.5em;
-      -moz-column-count: 2;
-      -moz-column-gap: 1.5em;
-      column-count: 2;
-      column-gap: 1.5em;
-   }
-   .columns > *:first-child { margin-top: 0 }
-   .columns > *:last-child { margin-bottom: 0; }
-}
-
-/* For metadata or footnotes at the end of articles. */
-.infobox {
-    font-size: .9em;
-    line-height: 1.3em;
-    margin: 2.5em 0 0;  
-}
-.infobox h3 {
-    font-size: 1.2em;
-    margin-top: 0;
-}
-.infobox p {
-    margin: .3em 0 0;
-}
-.infobox hr {
-    display: block;
-    width: 15em; max-width: 100%;
-    height: 1px;
-    background: #999;
-    border: none;
-    margin: 0 0 1em 0;
-}
-
-/* For translators notes */
-.translators-notes {
-   clear: left;
-   line-height: 1.5em;
-   margin-top: 2em;
-}
-.translators-notes hr {
-   height: 1px;
-   margin: 1.7em 0 1.2em;
-   border: none;
-}
-.translators-notes ol li { margin: .5em 1.1em; }
-
-div.translators-notes h3 { font-size: 1.2em; }
-
-
-/*******************************/
-/*  MISSION STATEMENT & FOOTER */
-/*******************************/
-
-#mission-statement {
-   clear: both;
-   padding: 1.8em 3% 2em;
-   background: white;
-}
-#mission-statement blockquote {
-   font-size: .9em;
+   text-align: right;
    font-weight: bold;
-   font-style: italic;
-   margin: 0 3% .8em;
+   margin: 2em 2%;
 }
-#mission-statement p {
-   margin: 0;
-}
-#mission-statement img {
-   float: left;
-   height: 2em;
-   margin: .5em;
-}
-#support-the-fsf {
-   clear: both;
-   text-align: center;
-}
-#support-the-fsf a {
-   display: inline-block;
-   padding: .55em .8em .45em;
-   margin: 1em 1.5em 0; 
-}
+.back a { display: inline-block; }
 
-#footer {
-   font-size: .9em;
-   padding: 1.5em 3%;
-}
-#footer p, #bottom-notes {
-   line-height: 1.3em;
-   margin: 0;
-}
-.unprintable { margin-bottom: .7em; }
-
-.translators-credits { margin: .7em 0; }
-
-#footer p.unprintable, #generic p { margin-top: .7em; }
+/* Anchor - This is used in pages of lists, such as gnu-linux.faq.html,
+   to give readers a hint that they can link directly to a given item.
+   We make it less obtrusive than the item heading it follows.  */
+.anchor-reference-id { font-weight: normal; font-size: .8125em; } /* 13px */
 
 
+/** STYLE **/
 
-/******************************************************************************/
-/*                                   FONT FAMILY                              */
-/******************************************************************************/
-
-
-a[href] { font-family: sans-serif; }
-
-#toplinks, #toplinks a, #header, #header a,
-#edu-navigation a, #fsf-links a, #languages, #languages a,
-#support-the-fsf a {
-   font-family: "FreeSans", "Liberation Sans", sans-serif;
-}
-
-h2, h3 { font-family: serif; }
-
-
-
-/******************************************************************************/
-/*                           COLOR, BACKGROUND, BORDER                        */
-/******************************************************************************/
-
-
-/*** Luminosity contrast ratio and color difference ***
-   source: http://juicystudio.com/services/luminositycontrastratio.php
-
-   Color1       Color 2       contrast       Color
-                               ratio      difference
-Black-gray
-   #000         white          21.3           765
-   #000         #ff3           19.6           561
-   #222         white          15.91          663
-   #333         white          12.63          612
-   #333         #eee           10.89          561
-   #404040      #d4d4d4         6.99          444
-   #555         white           7.46          510
-
-Red
-   #a42e2b      white           6.99          630
-   #850803      #d4d4d4         6.97
-
-Blue links
-   #004caa     white            8.03          443
-   #004caa     #e4ffcc          7.45          365
-   #004caa     #fff1c0          7.11          366
-   #004caa     #f3f3f3          7.24          407
-   #004caa     #ccffcc          7.17          341
-   #004caa     #777             1.79          137
-   #004caa     #333             1.57          169
-   #004caa     black            2.61          322
-*/
-
-
-/*** MAIN DIVS ***/
-
-html, body {
-   color: #222;
-}
-html { background: #e4e4e4; }
-
-body {
-   background: white;
-   border: .1em solid #bbb;
-   border-top: 3px solid #a42e2b;
-   -moz-box-shadow: 0 0 5px 5px #bbb;
-   -webkit-box-shadow: 0 0 5px 5px #bbb;
-   -icab-box-shadow: 0 0 5px 5px #bbb;
-   -o-box-shadow: 0 0 5px 5px #bbb;
-   box-shadow: 0 0 5px 5px #bbb;
-}
-
-#toplinks {
-   background: #eee;
-}
-#languages {
-   background: #f7f7f7;
-   border-top: .1em solid #ddd;
-}
-#languages h3, #translations { color: #a42e2b; }
-
-#footer {
-   color: #333;
-   background: #f7f7f7;
-   border-top: .1em solid #ddd;
-}
-
-
-/*** <h2> & <h3> HEADERS ***/
-
-/* The default color is too dark for large text in bold font. */
-h3, h4 { color: #333; }
-
-h3.subheader {
-   padding-bottom: .2em;
-   border-bottom: 1px solid #bbb;
-}
-
-.big-section h3 {
-   color: black;
-   border-top: .12em solid #e74c3c;
-   border-bottom: .12em solid #e74c3c;
-}
-.big-subsection h4 {
-   color: black;
-}
-
-
-/*** SEPARATORS ***/
-
-hr {
-   color: #999;
-   background: #999;
-}
-
-.column-limit {
-   background: #bbb;
-   background-image: linear-gradient(to right, white, #bbb, white);
-}
-
-
-/*** LISTINGS ***/
-
-.listing,
-.stx table {
-   border: 1px solid #666;
-}
-.listing th,
-.stx table th {
-   color: black;
-   background: #fff1c0;
-   border: 1px solid #666;
-}
-.listing .top {
-   border-top: 1px solid #666;
-}
-.listing .odd {
-   /*every second line should be shaded */
-   background: transparent;
-}
-.listing .even {
-   background: #f5f5f5;
-}
-.listing td,
-.stx table td {
-   border: 1px solid #666;
-}
-
-
-/*** EMPHASIZED TEXT, NOTES, etc. ***/
-
-.highlight-para, .highlight { background: #fff5d4; }
-span.highlight { background: #fff1c0; }
-.highlight-para {
-   border-top: .1em solid #fc7;
-   border-bottom: .1em solid #fc7;
-}
-
-.emph-box, .lyrics {
-   background: #f5f5f5;
-   border: .1em solid #ddd;
-}
-
-/* For information that isn't part of the article. The border is
-   green. */
-.announcement { border-left: .3em solid #5c5; }
-/* For important information inside an article. The border is orange. */
-.important    { border-left: .3em solid #fc7; }
-
-#outdated {
-   color: black;
-   border: .2em solid #fc7;
-}
-
-.note, .edu-note p { border: .15em solid #5c5; }
-
-.summary, .toc { background: #f5f5f5; }
-
-
-/*** LINKS ***/
+/* Inline links */
 
 a[href]:link {
-   color: #004caa;
-   text-decoration: underline #4899ff solid;
+   color: #049;
+   text-decoration-color: #5e93d5;
 }
 a[href]:visited {
-   color: #004caa;
-   text-decoration: underline #ccc solid;
-}
-a[href]:link:hover, a[href]:visited:hover {
-   color: #006400;
-   text-decoration: underline #006400 dotted;
+   color: #595959;
+   text-decoration-color: #aaa;
 }
 a[href]:active { text-decoration: none; }
 
-/* Variants */
+/* Navigation links */
 
-#gnu-banner   a[href]:link, #gnu-banner   a[href]:visited {
+#gnu-banner > a {
    color: #333;
    text-decoration: none;
 }
-/*
-#gnu-banner a[href]:link strong, #gnu-banner a[href]:visited strong {
+#gnu-banner > a strong {
    color: #a42e2b;
 }
-*/
-#fsf-support { color: #555; }
-#fsf-support      a[href]:link, #fsf-support      a[href]:visited,
-.trans-disclaimer a[href]:link, .trans-disclaimer a[href]:visited {
-   color: #555;
-   text-decoration: underline #ccc solid;
+#fsf-support,
+#fsf-support         a[href]:link,
+#fsf-support         a[href]:visited,
+#fssbox              a[href]:link,
+#fssbox              a[href]:visited,
+.back                a[href]:link,
+.back                a[href]:visited,
+.anchor-reference-id a[href]:link,
+.anchor-reference-id a[href]:visited {
+   color: #595959;
+   text-decoration-color: #bbb;
 }
-#fssbox              a[href]:link, #fssbox              a[href]:visited,
-.back                a[href]:link, .back                a[href]:visited,
-.anchor-reference-id a[href]:link, .anchor-reference-id a[href]:visited,
-#set-language        a[href]:link, #set-language        a[href]:visited,
-#translations        a[href]:link, #translations        a[href]:visited {
-   color: #333;
-   text-decoration: underline #ccc solid;
-}
-
-#set-language        a[href]:link:hover, #set-language        a[href]:visited:hover,
-#translations        a[href]:link:hover, #translations        a[href]:visited:hover,
-#fsf-support         a[href]:link:hover, #fsf-support         a[href]:visited:hover,
-.trans-disclaimer    a[href]:link:hover, .trans-disclaimer    a[href]:visited:hover,
-#fssbox              a[href]:link:hover, #fssbox              a[href]:visited:hover,
-.back                a[href]:link:hover, .back                a[href]:visited:hover,
-.anchor-reference-id a[href]:link:hover, .anchor-reference-id a[href]:visited:hover {
-   color: #006400;
-   text-decoration: underline #006400 dotted;
-}
-
-#breadcrumb a[href]:link, .breadcrumb a[href]:visited {
-   text-decoration: none;
-}
-#breadcrumb a[href]:link:hover, .breadcrumb a[href]:visited:hover {
-   text-decoration: underline #006400 dotted;
-}
-
-
-/*** BUTTONS ***/
-
-.button   a[href]:link,       .button   a[href]:visited,
-.button   a[href]:link:hover, .button   a[href]:visited:hover,
-#join-fsf a[href]:link,       #join-fsf a[href]:visited,
-#join-fsf a[href]:link:hover, #join-fsf a[href]:visited:hover {
+#languages           a[href]:link,
+#languages           a[href]:visited,
+#navlinks            a[href]:link,
+#navlinks            a[href]:visited,
+.breadcrumb          a[href]:link,
+.breadcrumb          a[href]:visited,
+.edu-breadcrumb      a[href]:link,
+.edu-breadcrumb      a[href]:visited,
+.trans-disclaimer    a[href]:link,
+.trans-disclaimer    a[href]:visited,
+#TOC                 a[href]:link,
+#TOC                 a[href]:visited,
+.toc                 a[href]:link,
+.toc                 a[href]:visited,
+.toc-inline          a[href]:link,
+.toc-inline          a[href]:visited,
+.summary             a[href]:link,
+.summary             a[href]:visited {
+   color: #049;
    text-decoration: none;
 }
 
-#join-fsf             a[href]:link, #join-fsf             a[href]:visited,
-#support-the-fsf a.join[href]:link, #support-the-fsf a.join[href]:visited {
-   color: #b02500;
+/* :hover */
+
+a[href]:hover {
+   background: #e7f2e2;
+   text-decoration: none;
+}
+#gnu-banner > a[href]:hover, .pict > a[href]:hover {
+   background: none
+}
+
+
+/*********************/
+/*  FORMS & BUTTONS  */
+/*********************/
+
+/** LAYOUT **/
+
+fieldset { margin: 1em 0; }
+optgroup { font-weight: normal; }
+button, input[type="checkbox"], input[type="radio"],
+input[type="reset"], input[type="submit"] {
+   padding: 1px;
+}
+form.header input, .button a {
+   line-height: 1.1em;
+   padding: .4em .5em;
+}
+form.header input[type="submit"], .button a {
+   font-weight: bold;
+   margin: 0;
+}
+.button a {
+   display: block;
+   display: inline-block;
+}
+#support-the-fsf a {
+   padding: .6em 1em;
+   margin: 1em 1.5em 0;
+}
+
+/* #back-to-top can be removed when all translations of footer-text.html
+   are regenerated. */
+.backtotop, #back-to-top {
+   float: right;
+   font-size: 1.1em;
+   line-height: 1.7em;
+   padding-right: .5em;
+   margin-left: 1em;
+}
+.backtotop a, #back-to-top a {
+   display: inline-block;
+   vertical-align: top;
+   line-height: 1.4em;
+   padding: 0 .5em .2em;
+}
+@media (min-width: 0) {
+   .backtotop span, #back-to-top span { display: none; }
+}
+
+/** STYLE **/
+
+.button a, .backtotop a, #back-to-top a {
+   text-decoration: none;
    background: white;
+}
+.button a {
+   color: #049;
+   border: .1em solid #bbb;
+}
+.backtotop a[href], #back-to-top a {
+   color: #008400;
+   border: 1px solid #008400;
+}
+.button a:hover, .backtotop a[href]:hover, #back-to-top a:hover {
+   background: #e7f2e2;
+   border-color: #006400;
+}
+#language-link a { color: #333; }
+
+#join-fsf a, #support-the-fsf a.join {
+   color: #b02500;
    border-color: #b02500;
 }
-#join-fsf             a[href]:link:hover, #join-fsf             a[href]:visited:hover,
-#support-the-fsf a.join[href]:link:hover, #support-the-fsf a.join[href]:visited:hover {
+#join-fsf a:hover, #support-the-fsf a.join:hover {
    color: #a42e2b;
    background: #f6e5e1;
    border-color: #a42e2b;
 }
-
-#support-the-fsf a.donate[href]:link, #support-the-fsf a.donate[href]:visited {
+#support-the-fsf a.donate {
    color: #005ccd;
-   background: white;
    border-color: #005ccd;
 }
-#support-the-fsf a.donate[href]:link:hover, #support-the-fsf a.donate[href]:visited:hover {
-   color: #004caa;
+#support-the-fsf a.donate:hover {
+   color: #049;
    background: #d9e8f7;
-   border-color: #004caa;
+   border-color: #049;
 }
-#support-the-fsf a.shop[href]:link, #support-the-fsf a.shop[href]:visited {
-   color:  #008400;
-   background: white;
+#support-the-fsf a.shop {
+   color: #008400;
    border-color: #008400;
 }
-#support-the-fsf a.shop[href]:link:hover, #support-the-fsf a.shop[href]:visited:hover {
+#support-the-fsf a.shop:hover {
    color: #006400;
-   border-color: #006400;
    background: #e7f2e2;
+   border-color: #006400;
 }
 
 .switch img:hover {
-   opacity: 0.5;
-   filter: alpha(opacity=50); /* For IE8 and earlier */
+   background: #e7f2e2;
    cursor: pointer;
 }
 
-
-/*** FORM INPUTS ***/
-
 form.header input {
-   font-family: inherit;
-   border: .1em solid #ccc;
+   border: .1em solid #bbb;
 }
 form.header input[type="text"], form.header input[type="submit"] {
    color: #555;
@@ -1314,8 +1554,8 @@ form.header input[type="text"]:focus {
    border-color: #006400;
 }
 form.header input[type="text"]:focus + input[type="submit"] {
-   color: #006400;
-   border-color: #006400;
+   color: #008400;
+   border-color: #008400;
 }
 form.header input[type="submit"]:hover {
    color: #006400;
@@ -1324,48 +1564,41 @@ form.header input[type="submit"]:hover {
 #fssbox input[type="submit"] {
    color: #008400;
    border-color: #008400;
-   background: white;
 }
 #fssbox input[type="submit"]:hover {
    color: #006400;
-   border-color: #006400;
    background: #e7f2e2;
+   border-color: #006400;
+}
+
+.rounded-corners, form.header input, .button a, .backtotop a {
+   border-radius: .3em;
+   -moz-border-radius: .3em;
+   -khtml-border-radius: .3em;
+   -webkit-border-radius: .3em;
+   -opera-border-radius: .3em;
 }
 
 
-/*** NAVIGATION BARS & BACK-TO-TOP ***/
 
-#navigation a, ul#edu-navigation a, #fsf-links a,
-#back-to-top a {
-   text-decoration: none;
+/*====================================================================*/
+/*                            FONT FAMILY                             */
+/*====================================================================*/
+
+
+a[href] { font-family: sans-serif; }
+ 
+#fsf-frame a[href], #fssbox label, form.header input, .button a[href],
+#header a[href], #fsf-support, #languages, #languages a[href],
+#navlinks, #navlinks a[href], .edu-breadcrumb, .edu-breadcrumb a[href],
+.breadcrumb, .breadcrumb a, .trans-disclaimer, .trans-disclaimer a[href] {
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
+                sans-serif;
 }
-#navigation       { background: #a42e2b; }
-ul#edu-navigation { background: #eee; }
-#fsf-links        { background: #d4d4d4; }
-
-#navigation a          { color: white; }
-ul#edu-navigation a,
-#fsf-links a           { color: #333; }
-#fsf-links .gnu a      { color: #850803; }
-
-#back-to-top a {
-   color: #444;
-   background: white;
-   border: .1em solid #bbb;
+#navigation a[href], ul#edu-navigation a[href], #fsf-links a[href] {
+   font-family: "Dosis", "Noto Sans Display", "Noto Sans", "Liberation Sans",
+                sans-serif;
 }
-#navigation li:hover       { background: #850803; }
-ul#edu-navigation li:hover { background: #ddd; }
-#fsf-links li:hover        { background: #ccc; }
-#back-to-top a:hover       { background: #eee; }
-
-#navigation li.active, #navigation li.active a:hover {
-   font-style: italic;
-   background: #bb5653;
-   cursor: default;
-}
-ul#edu-navigation li.active, ul#edu-navigation li.active a:hover,
-ul#edu-navigation li.current {
-   background: white;
-   font-style: italic;
-   cursor: default;
+#gnu-banner strong {
+   font-family: "Noto Sans", "Liberation Sans", sans-serif;
 }

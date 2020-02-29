@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
-<!--#include virtual="/server/html5-header.zh-tw.html" -->
-<!-- Parent-Version: 1.90 -->
+<!--#include virtual="/server/header.zh-tw.html" -->
+<!-- Parent-Version: 1.91 -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 -->
 <!--#set var="DISTRO" value="$1"
@@ -22,6 +22,8 @@ GNU 內核, GNU Hurd" />
 
 <style type="text/css" media="print,screen">
 <!--
+blockquote.highlight-para { margin: 1.5em 0 0; }
+
 .first-column, .second-column {
    width: 46em; max-width: 100%;
    margin: auto;
@@ -192,46 +194,6 @@ h3 img {
 <div id="home">
 <div class="first-column">
 
-<div style="max-width: 40em; margin: 2.3em auto 0">
-<video width="100%" controls="controls" crossorigin="anonymous"
-poster="https://static.fsf.org/nosvn/videos/fsf-shoetool/thumbnails/ShoeTool-Cover-1.jpg">
-
-<source
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.webm"
-type="video/webm" />
-<source
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.ogv"
-type="video/ogg" />
-<source
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/fsf-shoetool-720p.mp4"
-type="video/mp4" />
-
-<!-- GNUN: localize URL /server/banners/shoetoolfsf.vtt -->
-<track kind="subtitles" label="default" default="default"
-src="/server/banners/shoetoolfsf.vtt" />
-<track kind="subtitles" label="English" srclang="en"
-src="/server/banners/shoetoolfsf.en.vtt" />
-<track kind="subtitles" label="español" srclang="es"
-src="/server/banners/shoetoolfsf.es.vtt" />
-<track kind="subtitles" label="euskara" srclang="eu"
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_eu.vtt" />
-<track kind="subtitles" label="français" srclang="fr"
-src="/server/banners/shoetoolfsf.fr.vtt" />
-<track kind="subtitles" label="Nederlands" srclang="nl"
-src="/server/banners/shoetoolfsf.nl.vtt" />
-<track kind="subtitles" label="română" srclang="ro"
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ro.vtt" />
-<track kind="subtitles" label="தமிழ்" srclang="ta"
-src="https://static.fsf.org/nosvn/videos/fsf-shoetool/captions/shoetoolfsf_ta.vtt" />
-<track kind="subtitles" label="українська" srclang="uk"
-src="/server/banners/shoetoolfsf.uk.vtt" />
-</video>
-</div>
-<p class="c">
-<a
-href="https://www.fsf.org/blogs/community/presenting-shoetool-happy-holidays-from-the-fsf">
-ShoeTool &mdash; HAPPY HOLIDAYS FROM THE FSF!</a></p>
-
 <h2 class="first">GNU 是什麼？</h2>
 
 <p>GNU 是個<a href="/philosophy/free-sw.html">自由軟體</a>作業系統——也就是說，它尊重使用者的自由。GNU
@@ -249,43 +211,43 @@ GNU/Linux 散布版）。<a href="#More-GNU">以下有更多 GNU 相關資訊</a
 <div class="screenshot">
  <a href="/distros/screenshots/dragora-ice.png"><img
    src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta1 with IceWM window manager]&nbsp;" /></a>
+   alt="&nbsp;[Dragora&nbsp;3.0-beta1 搭配 IceWM 視窗管理員的畫面快照]&nbsp;" /></a>
 </div>
 <p><small><a href="https://dragora.org/en/index.html">
-Dragora&nbsp;3.0-beta1</a> with customized <a href="https://ice-wm.org/">
-IceWM</a> window manager</small></p>
+Dragora&nbsp;3.0-beta1</a> 搭配自訂的 <a href="https://ice-wm.org/"> IceWM</a>
+視窗管理員</small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = guix" -->
 <div class="screenshot">
  <a href="/distros/screenshots/guixSD-gnome3.jpg"><img
    src="/distros/screenshots/guixSD-gnome3-medium.jpg"
-   alt="&nbsp;[Screenshot of Guix&nbsp;0.15 with GNOME&nbsp;3 desktop]&nbsp;" /></a>
+   alt="&nbsp;[Guix&nbsp;0.15 搭配 GNOME&nbsp;3 桌面的畫面快照]&nbsp;" /></a>
 </div>
-<p><small><a href="/software/guix/">Guix&nbsp;0.15</a> with <a
-href="https://www.gnome.org/">GNOME&nbsp;3</a> desktop, Epiphany web
-browser, Totem video player, and GNOME terminal emulator</small></p>
+<p><small><a href="/software/guix/">Guix&nbsp;0.15</a> 搭配 <a
+href="https://www.gnome.org/">GNOME&nbsp;3</a> 桌面、Epiphany 網頁瀏覽器、Totem
+影片播放器、GNOME 終端模擬器</small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = hyperbola" -->
 <div class="screenshot">
  <a href="/distros/screenshots/hyperbola-i3.png"><img
    src="/distros/screenshots/hyperbola-i3.png"
-   alt="&nbsp;[Screenshot of Hyperbola with i3 window manager]&nbsp;" /></a>
+   alt="&nbsp;[Hyperbola 搭配 i3 視窗管理員的畫面快照]&nbsp;" /></a>
 </div>
-<p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> with <a
-href="https://i3wm.org/">i3 window manager</a>, cool-retro-term (terminal
-emulator), Gimp (image editor), and Iceweasel-UXP (web browser)</small></p>
+<p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> 搭配 <a
+href="https://i3wm.org/">i3 視窗管理員</a>、cool-retro-term (終端機模擬器)、Gimp
+(影像編輯器)、Iceweasel-UXP (網頁瀏覽器)</small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = parabola" -->
 <div class="screenshot">
  <a href="/distros/screenshots/parabola2020-lxde.jpg"><img
    src="/distros/screenshots/parabola2020-lxde-medium.jpg"
-   alt="&nbsp;[Screenshot of Parabola with LXDE desktop]&nbsp;" /></a>
+   alt="&nbsp;[Parabola 搭配 LXDE 桌面的畫面快照]&nbsp;" /></a>
 </div>
-<p><small><a href="https://www.parabola.nu">Parabola&nbsp;2020</a> with <a
-href="https://lxde.org/">LXDE desktop</a></small></p>
+<p><small><a href="https://www.parabola.nu">Parabola&nbsp;2020</a> 搭配 <a
+href="https://lxde.org/">LXDE 桌面</a></small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = pureos" -->
@@ -315,16 +277,16 @@ href="https://mate-desktop.org/">MATE</a>
  <tr class="image">
   <td><a href="/home.html?distro=dragora#gnu-linux"><img
    src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta1 with IceWM window manager]&nbsp;" /></a></td>
+   alt="&nbsp;[Dragora&nbsp;3.0-beta1 搭配 IceWM 視窗管理員的畫面快照]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[Screenshot of Guix&nbsp;0.15 with GNOME&nbsp;3 desktop]&nbsp;" /></a></td>
+   alt="&nbsp;[Guix&nbsp;0.15 搭配 GNOME&nbsp;3 桌面的畫面快照]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
    src="/distros/screenshots/hyperbola-i3-thumb.jpg"
-   alt="&nbsp;[Screenshot of Hyperbola&nbsp;0.3 with i3 window manager]&nbsp;" /></a></td>
+   alt="&nbsp;[Hyperbola&nbsp;0.3 搭配 i3 視窗管理員的畫面快照]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=parabola#gnu-linux"><img
    src="/distros/screenshots/parabola2020-lxde-thumb.jpg"
-   alt="&nbsp;[Screenshot of Parabola&nbsp;2020 with LXDE desktop]&nbsp;" /></a></td>
+   alt="&nbsp;[Parabola&nbsp;2020 搭配 LXDE 桌面的畫面快照]&nbsp;" /></a></td>
   <td><a href="/home.html?distro=pureos#gnu-linux"><img
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[PureOS&nbsp;8 搭配 GNOME&nbsp;3 桌面的畫面快照]&nbsp;" /></a></td>
@@ -364,14 +326,9 @@ beer」中的「免費」<a href="#trans1">[按1]</a>。</p>
 
 <ul>
 <li>依照你的想法執行該程式的自由，無論任何目的（自由之零）。</li>
-<li>The freedom to study how the program works, and change it so it does your
-computing as you wish (freedom 1). Access to the source code is a
-precondition for this.</li>
-<li>The freedom to redistribute copies so you can help others (freedom 2).</li>
-<li>The freedom to distribute copies of your modified versions to others
-(freedom 3).  By doing this you can give the whole community a chance to
-benefit from your changes.  Access to the source code is a precondition for
-this.</li>
+<li>研究該程式如何運作、並將之修改來讓電腦運算符合你所設想的自由（自由之壹）。能存取程式的源始碼 (source code) 是這項自由的先決條件。</li>
+<li>再次散佈程式副本的自由，如此你就能幫助他人（自由之貳）。</li>
+<li>將你所修改後的版本作成副本散布給他人的自由（自由之參）。如此一來你就讓社群整體有機會因為你的改動而受益。能存取源始碼是這項自由的先決條件。</li>
 </ul>
 
 <p>科技的發展與網路的普及，使得現在這些自由比起1983年之時<a
@@ -407,14 +364,13 @@ href="/gnu/gnu-linux-faq.html">誤將它稱為「Linux」</a>。</p>
 <div class="second-column">
 
 <div class="emph-box beige">
-<p><strong>The GNU Project strongly urges the community to communicate in ways
-that are friendly, welcoming and kind. See the <a
+<p><strong>GNU 專案強烈推薦社群以友善、溫暖、親切的方式溝通。請見 <a
 href="/philosophy/kind-communication.html"> GNU Kind Communications
-Guidelines</a></strong>.</p>
+Guidelines</a></strong>。</p>
 </div>
 
 <div id="Flashes" class="emph-box white">
-<h3>Planet GNU <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>GNU 星球 <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS 消息饋流" /></a></h3>
 <div class="ltr">
 
@@ -426,15 +382,14 @@ alt="RSS 消息饋流" /></a></h3>
 <h3>採取行動</h3>
 
 <ul>
-<li><strong>Support the efforts on net neutrality <a
+<li>支持<strong><a
 href="https://www.freepress.net/issues/free-open-internet/net-neutrality"
-title="Net neutrality in the United States of America">in the
-USA</a></strong>, and in your home country.</li>
+title="Net neutrality in the United States of
+America">美國</a></strong>、以及您所在地的網路中立運動。</li>
 
-<li>Defend <a href="https://www.laquadrature.net/en/personnal-data/">
-privacy</a>, and support <a
-href="https://www.laquadrature.net/en/?s=copyright"> global copyright
-reform</a> with <a href="https://www.laquadrature.net/en/">LQDN</a>.</li>
+<li>和 <a href="https://www.laquadrature.net/en/">LQDN</a> 一同捍衛<a
+href="https://www.laquadrature.net/en/personnal-data/"> 隱私</a>、並支持<a
+href="https://www.laquadrature.net/en/personnal-data/"> 全球著作權法改革</a>。</li>
 
 <li><strong><a href="http://www.fsf.org/campaigns">支持目前的 FSF 活動</a></strong>。</li>
 
@@ -461,11 +416,11 @@ href="//www.fsf.org/campaigns/priority-projects/">高優先領域</a>給予貢�
 軟體包</a>嗎？</strong></p>
 <ul>
 <li>
-  <a href="/software/cfengine/">cfengine</a>、<a
-href="/software/freetalk/">freetalk</a>、<a
-href="/software/halifax/">halifax</a>、<a
-href="/software/mcron/">mcron</a>、<a
-href="/software/quickthreads/">quickthreads</a> 等，全都在尋找維護者。</li>
+  <a href="/software/cfengine/">cfengine</a>, <a
+href="/software/freedink/">freedink</a>, <a
+href="/software/freetalk/">freetalk</a>, <a
+href="/software/halifax/">halifax</a>, <a href="/software/mcron/">mcron</a>,
+<a href="/software/quickthreads/">quickthreads</a> 等，全都在尋找維護者。</li>
 
 <li>此外，這些軟體包也在尋找共同維護者：
 
@@ -514,7 +469,7 @@ href="/software/xboard/">xboard</a> 等。</li>
 <p id="sisters"><a href="http://www.fsf.org/">FSF</a> 在 <a
 href="http://www.fsfe.org">歐洲</a>、<a href="http://www.fsfla.org/">拉丁美洲</a> 和
 <a href="http://fsf.org.in/">印度</a> 皆有姐妹組織。<br />
-Feel free to join them!</p>
+自由加入參與！</p>
 
 <!--#include virtual="/server/fs-gang.zh-tw.html" -->
 <div id="footer">
@@ -578,7 +533,7 @@ org">&lt;zerngjia (at) member (dot) fsf (dot) org&gt;</a>, 2017.</div>
 <p class="unprintable"><!-- timestamp start -->
 更新時間︰
 
-$Date: 2020/01/06 16:00:30 $
+$Date: 2020/02/25 10:31:12 $
 
 <!-- timestamp end -->
 </p>

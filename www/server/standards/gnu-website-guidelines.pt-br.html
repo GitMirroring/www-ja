@@ -273,6 +273,17 @@ enviar, se isso for suportado pelo cliente. Além disso, se os usuários
 salvarem uma cópia da página, eles terão uma cópia do endereço de e-mail que
 podem usar sem voltar ao navegador web. Se a pessoa não tiver uma página
 web, deixe o nome sem a âncora.</li>
+
+<li>Ao incorporar recursos estáticos, como vídeos que não estão no repositório
+CVS <code>www</code>, juntamente com o restante das páginas www.gnu.org, é
+importante que a URL usada para incorporar o ativo seja um subdomínio do
+gnu.org, para que o complemento Third-party Request Blocker enviado com o
+GNU IceCat não o considere um ativo de terceiros que impediria de ser
+carregado. Por exemplo, ao incorporar vídeos das campanhas da FSF em
+www.gnu.org, use <code>static.gnu.org</code> em vez de
+<code>static.fsf.org</code>. Ambos os endereços foram configurados para
+apontar para a mesma máquina, para que possam ser usados de forma
+intercambiável.</li>
 </ul>
 
 
@@ -1078,7 +1089,7 @@ href="mailto:rafaelff@gnome.org">&lt;rafaelff@gnome.org&gt;</a>, 2019-2020</div>
 <p class="unprintable"><!-- timestamp start -->
 Última atualização:
 
-$Date: 2020/01/25 00:30:09 $
+$Date: 2020/02/29 05:29:16 $
 <!-- timestamp end -->
 </p>
 </div>
