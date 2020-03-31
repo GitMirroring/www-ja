@@ -1,0 +1,31 @@
+
+
+<!--#if expr="!${ORIGINAL_FILE}"
+-->
+<!--#if expr="${DISABLE_TOP_ADDENDUM} != yes" -->
+<!--#set var='link_to_english_page' value='' -->
+<!--#if expr="${ENGLISH_PAGE}" -->
+<!--#set var='link_to_english_page' 
+         value='<a href="${ENGLISH_PAGE}">' -->
+<!--#endif -->
+<p class="trans-disclaimer">[ Traduction de
+
+
+<!--#echo encoding="none" var="link_to_english_page" -->
+<!-- TRANSLATORS: The text of the link; the next string is the last part
+              of the phrase (just a space in English). -->
+l'anglais<!--#if expr="${ENGLISH_PAGE}" -->
+</a>
+<!--#endif -->
+ 
+
+<!--#if expr="${OUTDATED_SINCE}" -->
+<!-- TRANSLATORS: The date will follow this string. -->
+–<span class="highlight"> non conforme depuis
+
+<!--#echo encoding="none" var="OUTDATED_SINCE" -->
+</span><!--#endif -->
+]</p>
+
+<!--#endif -->
+<!--#endif -->

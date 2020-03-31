@@ -20,7 +20,7 @@ This file is in the public domain. */
 }
 #navlinks {
    display: block;
-   padding: 0 3.2% 1em;
+   padding: .6em 3.2% 1em;
    margin: 0 -3.2%;
    background: #fffdf5;
    border-top: 3px solid #ddd;
@@ -30,7 +30,7 @@ This file is in the public domain. */
    max-width: 100%;
    font-size: 1em;
    padding: 0 .45em 0;
-   margin: 1.2em auto 0;
+   margin: .5em auto;
 }
 #navlinks dl, #navlinks > ul {
    font-size: .94em;
@@ -63,22 +63,19 @@ a#sect-menu-button {
 }
 #sect-menu-button img { height: 100%; }
 
-#back-to-main {
-   position: relative;
-   bottom: .4em;
-}
-
 
 /*******************/
 /*  Media queries  */
 /*******************/
 
 @media (min-width: 55em) {
-   #main, #main ~ .translators-notes {
-      padding: 0 2rem 2rem 14.1rem;
+   #main, .translators-notes {
       max-width: 50rem;
       margin: 0 auto;
    }
+   #main, .translators-notes { padding: 0 2rem 2rem 14.1rem; }
+   .trans-disclaimer { padding: .3em 2rem .3em 14.1rem; }
+
    #navlinks {
       display: inline-block;
       width: 12rem;
@@ -94,14 +91,16 @@ a#sect-menu-button {
    #navlinks h3, #navlinks dl { width: auto; }
    #navlinks h3 { margin: 1em 0 .45em .6em; }
    #navlinks ul.inline-list li, #navlinks dl a { display: block; }
-   #back-to-main { display: none; }
+   #navlinks .backtotop { display: none; }
    #navlinks dt a { padding-left: 1.1em; }
 
    a#sect-menu-button { display: none; }
 }
 @media (min-width: 60em) {
    #navlinks { width: 14rem; }
-   #main, #main ~ .translators-notes { padding-left: 16.1rem; }
+   .trans-disclaimer, #main, .translators-notes {
+      padding-left: 16.1rem;
+   }
 }
 
 /* Style: see layout.css. */

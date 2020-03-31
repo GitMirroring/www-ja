@@ -148,8 +148,8 @@ From top to bottom:
 #toplinks a {
    white-space: nowrap;
    display: inline-block;
-   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans", 
-   sans-serif;
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
+                sans-serif;
    font-weight: bold;
    margin-right: 1em;
 }
@@ -297,14 +297,13 @@ body {
    vertical-align: middle;
    margin: .2em 0;
 }
-#navbar-input,  #outdated-input, #language-input,
-#navbar-button, #outdated-button, #language-button {
-   display: none;
-}
+#language-input, #language-button, #language-close,
+/* #outdated-input, #outdated-button,*/
+#navbar-input, #navbar-button { display: none; }
 
 
 /***************************/
-/*  NAVBARS & BACK-TO-TOP  */
+/*  NAVBARS & BACK TO TOP  */
 /***************************/
 
 /** LAYOUT **/
@@ -345,7 +344,8 @@ ul#edu-navigation { margin: 0 -3.2%; }
    font-size: 1.5em;
    line-height: .6em;
 }
-#back-to-top { margin: .12em 3% 0 1em; }
+.backtotop { font-size: 1.1em; }
+#fsf-links .backtotop { margin: .15em 1.5em 0; }
 
 /** STYLE **/
 
@@ -366,11 +366,12 @@ ul#edu-navigation li a:hover { background: #fafafa; }
 #fsf-links        li a:hover { background: #eee; }
 
 #navigation       li.active a,
-ul#edu-navigation li.active,
+ul#edu-navigation li.active a,
 ul#edu-navigation li.current,
 #navlinks         li.current > a {
    font-style: italic;
    cursor: default;
+   pointer-events: none;
 }
 #navigation li.active,
 #navigation li.active a:hover {
@@ -392,16 +393,18 @@ ul#edu-navigation li.current {
 /*  LANGUAGES FOR CSS3-UNAWARE BROWSERS  */
 /*****************************************/
 
+
 #languages {
    font-size: .94em;  /* 15px */
    line-height: 1.2em;
+   text-align: left;
    padding: .6em 3%;
    margin: 0;
    background: #f5f5f5;
    border-top: 3px solid #ddd;
 }
 #set-language {
-   margin: .2em 0;
+   margin-bottom: .2em;
 }
 #set-language + p { 
    display: inline-block;
@@ -409,24 +412,20 @@ ul#edu-navigation li.current {
    margin: .45em 0 0;
 }
 
-/* Could apply to div#translations or p#translations. */
 #translations {
    padding: .4em 0;
-   margin: 0;
 }
 #translations p { margin: 0; }
 #translations span {
-   display:  inline-block;
-   width: 14em;
-   line-height: 1.2em;
-   margin: .5em 0;
+   display: inline-block;
+   width: 10.5em;
+   line-height: 2em;
+   margin: 0;
+}
+#translations span a {
+   line-height: 1.9em;
 }
 #translations span.original { font-weight: bold; }
-#translations span a {
-   white-space: normal;
-   line-height: 1.2em;
-   padding: .25em;
-}
 
 
 /***************************************************/
@@ -462,16 +461,13 @@ ul#edu-navigation li.current {
    regenerated. */
    #navigation, #fsf-links { height: 3px; }
    #navigation ul, #fsf-links ul { display: none; }
-   #back-to-top {
-      position: relative;
-      bottom: .5em;
-   }
+   #fsf-links .backtotop { margin: .5em 3% 0 1.5em; }
 /* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
    #navbar-input:checked ~ #navigation { height: auto; }
    #navbar-input:checked ~ #navigation ul { display: block; }
    #navbar-input:checked ~ #fsf-links { height: auto; }
    #navbar-input:checked ~ #fsf-links ul { display: block; }
-   #navbar-input:checked ~ #back-to-top { position: static; }
+   #navbar-input:checked ~ #fsf-links .backtotop { margin-top: .15em; }
 
    #language-button { display: inline-block; }
    #language-link, #languages { display: none; }
@@ -487,24 +483,29 @@ ul#edu-navigation li.current {
       border: .2em solid #bbb;
    }
    #translations {
-      display: block;
-      column-width: 9.5em;
-      column-count: 3;
-   }
-   #translations p {
-      line-height: .1em;
+      column-width: 10em;
+      column-count: 4;
+      column-gap: 0;
    }
    #translations span {
       display: block;
-      font-size: 0;
    }
    #translations span a {
       display: inline-block;
-      font-size: .94rem;
-      width: 9em;
-      white-space: normal;
    }
-
+   input#language-input:checked ~ #language-close {
+      display: inline-block;
+      font-size: 1.3em;
+      position: absolute;
+      top: .7em; right: 1em;
+      z-index: 20;
+      cursor: pointer;
+   }
+   input#language-input:checked ~ #content,
+   input#language-input:checked ~ #content #navlinks {
+       background: #ccc;
+   }
+/*
    #outdated-button {
       display: inline-block;
       float: right;
@@ -512,7 +513,7 @@ ul#edu-navigation li.current {
    }
    #outdated { display: none; }
    #outdated-input:checked ~ #outdated { display: block; }
-
+*/
    ul#edu-navigation { display: none; }
 }
 
@@ -544,22 +545,7 @@ ul#edu-navigation li.current {
    }
    #fsf-support a { font-weight: bold; }
 
-   #translations {
-      column-width: 15em;
-      line-height: 1.2em;
-      margin: 1px 0;
-   }
-   #translations span {
-      display: inline-block;
-      font-size: .94rem;  /* 15px */
-      width: 14em;
-      line-height: 1.2em;
-      margin: .5em 0;
-   }
-   #translations span a {
-      display: inline;
-      width: auto;
-   }
+   #languages { max-width: 48em; }
 
    #outdated-button { display: none; }
    #outdated { display: block; }
@@ -569,7 +555,7 @@ ul#edu-navigation li.current {
    #navigation ul, #fsf-links ul, ul#edu-navigation {
       display: block;
    }
-   #back-to-top { position: static; }
+   #fsf-links .backtotop { margin-top: .15em; }
 }
 
 @media (min-width: 57em) {                           /* 912px */
@@ -616,8 +602,8 @@ ul#edu-navigation li.current {
 .breadcrumb, .edu-breadcrumb {
 /*   font-size: .94em; */
    line-height: 1.7em;
-   padding: .4em 0 0;
-   margin: 0 0 .5em;
+   padding: .3em 0 0;
+   margin: 0 0 .3em 0;
 }
 .breadcrumb, .edu-breadcrumb a { line-height: 1.6em; }
 
@@ -694,7 +680,8 @@ p.byline {
    text-align: center;
    font-style: italic;
    line-height: 1.7em;
-   margin: .5em 0 0;
+   padding: .3em 3%;
+   margin: 0 -3.2%;
 }
 .trans-disclaimer a {
    display: inline-block;
@@ -775,6 +762,17 @@ p.byline {
 #support-the-fsf {
    clear: both;
    text-align: center;
+}
+
+@media (min-width: 0) {
+   #mission-statement {
+      padding-top: 1em;
+   }
+}
+@media (min-width: 45em) {
+   #mission-statement {
+      padding-top: 2em;
+   }
 }
 
 
@@ -1220,9 +1218,9 @@ span.highlight { background: #fff1c0; }
 
 /* For information that isn't part of the article. The border is
    green. */
-.announcement { border-left: .3em solid #5c5; }
+.announcement { border-left: .4em solid #5c5; }
 /* For important information inside an article. The border is orange. */
-.important    { border-left: .3em solid #fc7; }
+.important    { border-left: .4em solid #fc7; }
 
 
 /***********/
@@ -1239,16 +1237,8 @@ span.highlight { background: #fff1c0; }
 /* Single <p> */
 .edu-note p {
    font-style: italic;
-   padding: .8em 1em;
+   padding: .8em 3%;
    margin: 0;
-}
-/* Baby NetSurf (1.2) would hurt itself using these definitions.
-   Place them out of reach. Too bad for its older brother (2.9). */
-@media (min-width: 0) {
-   .edu-note {
-      width: 40em;
-      max-width: 100%;
-   }
 }
 
 /* Several <p>'s */
@@ -1257,11 +1247,8 @@ span.highlight { background: #fff1c0; }
    background: white;
 }
 .note p {
-   padding: .4em 0;
+   padding: .4em;
    margin: 0;
-}
-@media (min-width: 0) {
-   .note { max-width: 44.7em; }
 }
 
 /** STYLE **/
@@ -1291,11 +1278,6 @@ span.highlight { background: #fff1c0; }
 }
 .summary h4, .toc h4 {
    font-size: 1.125em;  /* 18px */
-}
-@media (min-width: 0) {
-   .summary { width: 30em; }
-   .toc { width: 45em; }
-   .summary, .toc { max-width: 94%; }
 }
 
 .toc-inline {
@@ -1330,20 +1312,25 @@ span.highlight { background: #fff1c0; }
 /*  MEDIA QUERIES FOR NOTE & SUMMARY  */
 /**************************************/
 
-@media (min-width: 48em) {
+/* Baby NetSurf (1.2) would hurt itself using these definitions.
+   Place them out of reach. Too bad for its older brother (2.9). */
+@media (min-width: 0) {
+   .note, .summary { width: 30rem; }
+   .toc { width: 45em; }
+   .note,.summary, .toc { max-width: 92%; }
+   .edu-note {
+      width: 40em;
+      max-width: 100%;
+   }
+}
+
+@media (min-width: 45em) {
    .note, .summary {
       clear: right;
       float: right;
-      width: 20em;
+      width: 20rem;
       max-width: 40%;
-      margin: .3em 0 1em 2em;
-/* This keeps an adjacent background (e.g. highlight-para)
-   from touching the note or summary. */
-      box-shadow: 0 0 0 1em white;
-     -moz-box-shadow: 0 0 0 1em white;
-     -webkit-box-shadow: 0 0 0 1em white;
-     -icab-box-shadow: 0 0 0 1em white;
-     -o-box-shadow: 0 0 0 1em white;
+      margin: .5em 0 1em 2em;
    }
    .summary { padding: 1em 1.2em 1.5em; }
    .note { padding: .4em 1.2em; }
@@ -1473,40 +1460,30 @@ form.header input[type="submit"], .button a {
    margin: 1em 1.5em 0;
 }
 
-/* #back-to-top can be removed when all translations of footer-text.html
-   are regenerated. */
-.backtotop, #back-to-top {
+.backtotop {
    float: right;
-   font-size: 1.1em;
-   line-height: 1.7em;
-   padding-right: .5em;
-   margin-left: 1em;
+   font-size: 1.2em;
+   font-size: 1.2rem;
 }
-.backtotop a, #back-to-top a {
+.backtotop a, #fsf-links .backtotop a {
    display: inline-block;
    vertical-align: top;
-   line-height: 1.4em;
-   padding: 0 .5em .2em;
+   line-height: 1.2em;
+   padding: 0 .3em .2em;
 }
-@media (min-width: 0) {
-   .backtotop span, #back-to-top span { display: none; }
-}
+.backtotop a span { display: none; }
 
 /** STYLE **/
 
-.button a, .backtotop a, #back-to-top a {
+.button a, .backtotop a {
    text-decoration: none;
    background: white;
 }
-.button a {
+.button a, .backtotop a, #fsf-links .backtotop a {
    color: #049;
-   border: .1em solid #bbb;
+   border: .1em solid #999;
 }
-.backtotop a[href], #back-to-top a {
-   color: #008400;
-   border: 1px solid #008400;
-}
-.button a:hover, .backtotop a[href]:hover, #back-to-top a:hover {
+.button a:hover, .backtotop a:hover, #fsf-links .backtotop a:hover {
    background: #e7f2e2;
    border-color: #006400;
 }
@@ -1597,7 +1574,8 @@ a[href] { font-family: sans-serif; }
 #fsf-frame a[href], #fssbox label, form.header input, .button a[href],
 #header a[href], #fsf-support, #languages, #languages a[href],
 #navlinks, #navlinks a[href], .edu-breadcrumb, .edu-breadcrumb a[href],
-.breadcrumb, .breadcrumb a, .trans-disclaimer, .trans-disclaimer a[href] {
+.breadcrumb, .breadcrumb a, .trans-disclaimer, .trans-disclaimer a[href],
+#outdated, #outdated a[href] {
    font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
                 sans-serif;
 }

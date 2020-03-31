@@ -82,6 +82,7 @@ ALL_DIRS :=	accessibility \
 		fun \
 		fun/jokes \
 		gnu \
+		gnu/old-gnu-structure \
 		graphics \
 		graphics/adrienne \
 		graphics/bahlon \
@@ -248,6 +249,7 @@ gnu :=		2020-announcement-1 \
 		gnu \
 		gnu-history \
 		gnu-linux-faq \
+                gnu-structure \
 		gnu-users-never-heard-of-gnu \
 		incorrect-quotation \
 		initial-announcement \
@@ -259,6 +261,8 @@ gnu :=		2020-announcement-1 \
 		why-gnu-linux \
 		why-programs-should-be-shared \
 		yes-give-it-away
+
+gnu/old-gnu-structure := old-gnu-structure
 
 graphics :=	3dbabygnutux \
 		3dgnuhead \
@@ -306,6 +310,7 @@ graphics :=	3dbabygnutux \
 		gnu-jacket \
 		gnu-linux-logos \
 		gnu-slash-linux \
+		gnu-smiling \
 		gnubanner \
 		gnuhornedlogo \
 		gnulove \
