@@ -1,43 +1,58 @@
 
-
 <!-- start of server/body-include-1.html -->
-<!--#set var="HTML_BODY" value="yes" -->
-<!--#set var="cb" value="$REQUEST_URI" -->
-<!--#if expr="$cb = /^([^?]*)[?]/" -->
-<!--#set var="cb" value="$1" -->
-<!--#endif -->
-<!--#set var="language_selector"
- value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
-<!--#set var="closing_anchor" value='</a>' -->
-<div id="toplinks">
- <a href="#content">Naar de tekst</a>
- 
- 
- <!--#echo encoding="none" var="language_selector" -->
-Taal instellen
- 
- 
-<!--#echo encoding="none" var="closing_anchor" -->
-</div> 
-
-<!-- /toplinks -->
-<div id="searcher">
- <form method="get" action="//www.gnu.org/cgi-bin/estseek.cgi" class="header">
-  <div>
-  <input name="phrase" id="phrase" type="text" size="18" accesskey="s"
-value="Waarom GNU/Linux?" onfocus="this.value=''" /> <input type="submit"
-value="Zoeken" />
-  </div>
- </form>
+<div>
+<a class="skip" href="#content"><b>Naar de tekst</b></a>
 </div>
 
-<!-- /searcher -->
-<!--#if expr="$TRANSLATION_LIST" -->
-<!--#echo encoding="none" var="TRANSLATION_LIST" -->
-<!--#elif expr="$INITIAL_TRANSLATIONS_LIST = included" -->
-<!-- if initial translation list isn't included before banner.html,
-     then the file may use an old boilerplate that contains
-     div#translations in its body, and we mustn't duplicate it here. -->
-<!--#include virtual="/server/gnun/initial-translations-list.html" -->
-<!--#endif -->
+<div id="fsf-frame">
+<div id="join-fsf" class="button"><a href="https://www.fsf.org/associate/support_freedom?referrer=4052">Sluit
+je aan bij de FSF!</a>
+</div>
+
+<form id="fssbox" action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
+      method="post" class="header">
+ <fieldset>
+  <input name="postURL" type="hidden" value="" /> <input type="hidden"
+name="group[25]" value="1" /> <input name="cancelURL" type="hidden"
+value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" /> <input
+name="_qf_default" type="hidden" value="Edit:cancel" />
+  <label for="frmEmail">
+  <a href="//www.fsf.org/fss">Vrije Software-nieuwsbrief</a>:
+  </label>
+  <div>
+   <input type="text" id="frmEmail" name="email-Primary" size="18"
+maxlength="80" value="e-mailadres" onfocus="this.value=''"/> <input
+type="submit" name="_qf_Edit_next" value="Abonneren" />
+  </div>
+ </fieldset>
+</form>
+<div style="clear: both"></div>
+</div>
+
+<div id="header">
+<p id="gnu-banner">
+ <a href="/">
+ <img src="/graphics/heckert_gnu.transp.small.png" height="48"
+      alt="&nbsp;[A GNU head]&nbsp;" /><span class="hide">Het&nbsp;</span><strong>GNU</strong> <span
+class="hide">Besturingssysteem</span></a><br />
+ <small id="fsf-support">Ondersteund door de <a
+href="#mission-statement">Free Software Foundation</a></small>
+</p>
+
+<div id="switches">
+ <a id="search-button" class="switch"
+href="//www.gnu.org/cgi-bin/estseek.cgi">
+  <img id="search-icon" height="32"
+       src="/graphics/icons/search.png"
+       alt="&nbsp;[Zoeken op www.gnu.org]&nbsp;" /><!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+</a> <a id="language-button" class="switch" href="#language-container">
+  <img id="language-icon" height="32"
+       src="/graphics/icons/translations.png"
+       alt="&nbsp;[Languages - Tale]&nbsp;" />
+ <!--#endif -->
+</a>
+
+</div>
+</div>
+
 <!-- end of server/body-include-1.html -->

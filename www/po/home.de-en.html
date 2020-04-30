@@ -24,7 +24,7 @@ h2 {
    margin: 1.2em 0 .9em;
 }
 h2.first {
-   margin-top: 1em;
+   margin-top: .9em;
 }
 
 #gnu-linux, .thumbs {
@@ -45,6 +45,9 @@ h2.first {
 .screenshot a, .thumbs .image td a {
    color: white;
 }
+.screenshot a[href]:hover, .thumbs .image td a[href]:hover {
+   background: #444;
+}
 .screenshot img {
    width: 100%;
 }
@@ -56,7 +59,7 @@ h2.first {
    width: 100%;
    display: block;
    overflow: auto;
-   padding-bottom: .2em;
+   padding-bottom: .8em;
 }
 .thumbs td {
    vertical-align: top;
@@ -75,26 +78,36 @@ h2.first {
    max-width: 100%;
    min-width: 8em;
 }
-p.btn-left a, p.btn-right a,
- p.btn-left a:visited, p.btn-right a:visited {
+
+.btn-left a[href], .btn-right a[href] {
+   display: inline-block;
+   text-align: center;
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans", sans-serif;
    font-size: 1.6em;
-   padding: .4em .6em;
+   font-weight: bold;
+   text-decoration: none;
+   padding: .4em .6em .5em;
    color: #b02500;
+   background: white;
    border: .1em solid #b02500;
-   margin: .3em 0;
+   border-radius: .3em;
 }
-p.btn-left {
+.btn-left a[href]:hover, .btn-right a[href]:hover {
+   text-decoration: none;
+   color: #a42e2b;
+   background: #f6e5e1;
+   border-color: #a42e2b;
+}
+.btn-left {
    float: left;
-   margin: .7em 0;
+   margin: 2em 0;
 }
-p.btn-right {
+.btn-right {
    float: right;
-   margin: 0 0 .3em;
+   margin: 2em 0 1.5em;
 }
-p.button a:hover {
-   color: #777;
-   border-color: #777;
-}
+.btn-right a { margin-left: .7em; }
+
 .first-column p.back {
    margin-bottom: 0;
 }
@@ -117,7 +130,8 @@ h3 {
 }
 h3 img {
    height: .8em;
-   margin-left: .5em;
+   padding: .2em .5em;
+   background: white;
 }
 #blurb h4 {
    text-align: left;
@@ -173,6 +187,26 @@ h3 img {
    }
 }
 -->
+<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--
+.thumbs td {
+   border-left: 0; border-right: .5em solid white;
+}
+.btn-left {
+   float: right;
+}
+.btn-right {
+   float: left;
+}
+@media (min-width: 60em) {
+   .first-column {
+      float: right;
+   }
+   .second-column {
+      float: left;
+   }
+}-->
+<!--#endif -->
 </style>
 <!--#include virtual="/server/fs-gang-definitions.html" -->
 <!--#include virtual="/po/home.translist" -->
@@ -199,9 +233,9 @@ versions of GNU</a> (more precisely, GNU/Linux distributions) which
 are entirely free software.  <a href="#More-GNU">More about GNU
 below</a>.</p>
 
-<p class="button btn-left">
-  <a href="/distros/free-distros.html">Try GNU/Linux</a></p>
-<div style="clear: left"></div>
+<div class="btn-left">
+  <a href="/distros/free-distros.html">Try GNU/Linux</a></div>
+<div style="clear:both"></div>
 
 <div id="gnu-linux"><!--#if expr="$DISTRO = dragora" -->
 <div class="screenshot">
@@ -290,11 +324,10 @@ and Inkscape (vector graphics editor)</small></p><!--#endif -->
  </tr>
 </table>
 
-<p class="button btn-right">
-  ... or <a
+<div class="btn-right">... or <a
 href="https://directory.fsf.org/wiki/Free_Software_Directory:Free_software_replacements">
-Try parts of GNU</a></p>
-<div style="clear: right"></div>
+Try parts of GNU</a></div>
+<div style="clear:both"></div>
 
 <h2>What is the Free Software Movement?</h2>
 
@@ -540,7 +573,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/03/06 06:59:01 $
+$Date: 2020/04/26 06:31:11 $
 <!-- timestamp end -->
 </p>
 </div>

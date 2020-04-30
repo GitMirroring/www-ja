@@ -36,7 +36,7 @@ h2 {
    margin: 1.2em 0 .9em;
 }
 h2.first {
-   margin-top: 1em;
+   margin-top: .9em;
 }
 
 #gnu-linux, .thumbs {
@@ -57,6 +57,9 @@ h2.first {
 .screenshot a, .thumbs .image td a {
    color: white;
 }
+.screenshot a[href]:hover, .thumbs .image td a[href]:hover {
+   background: #444;
+}
 .screenshot img {
    width: 100%;
 }
@@ -68,7 +71,7 @@ h2.first {
    width: 100%;
    display: block;
    overflow: auto;
-   padding-bottom: .2em;
+   padding-bottom: .8em;
 }
 .thumbs td {
    vertical-align: top;
@@ -87,26 +90,36 @@ h2.first {
    max-width: 100%;
    min-width: 8em;
 }
-p.btn-left a, p.btn-right a,
- p.btn-left a:visited, p.btn-right a:visited {
+
+.btn-left a[href], .btn-right a[href] {
+   display: inline-block;
+   text-align: center;
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans", sans-serif;
    font-size: 1.6em;
-   padding: .4em .6em;
+   font-weight: bold;
+   text-decoration: none;
+   padding: .4em .6em .5em;
    color: #b02500;
+   background: white;
    border: .1em solid #b02500;
-   margin: .3em 0;
+   border-radius: .3em;
 }
-p.btn-left {
+.btn-left a[href]:hover, .btn-right a[href]:hover {
+   text-decoration: none;
+   color: #a42e2b;
+   background: #f6e5e1;
+   border-color: #a42e2b;
+}
+.btn-left {
    float: left;
-   margin: .7em 0;
+   margin: 2em 0;
 }
-p.btn-right {
+.btn-right {
    float: right;
-   margin: 0 0 .3em;
+   margin: 2em 0 1.5em;
 }
-p.button a:hover {
-   color: #777;
-   border-color: #777;
-}
+.btn-right a { margin-left: .7em; }
+
 .first-column p.back {
    margin-bottom: 0;
 }
@@ -129,7 +142,8 @@ h3 {
 }
 h3 img {
    height: .8em;
-   margin-left: .5em;
+   padding: .2em .5em;
+   background: white;
 }
 #blurb h4 {
    text-align: left;
@@ -185,6 +199,29 @@ h3 img {
    }
 }
 -->
+<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--
+.thumbs td {
+   border-left: 0; border-right: .5em solid white;
+}
+.btn-left {
+   float: right;
+}
+.btn-right {
+   float: left;
+}
+@media (min-width: 60em) {
+   .first-column {
+      float: right;
+   }
+   .second-column {
+      float: left;
+   }
+}-->
+<!--#endif -->
+
+
+
 
 </style>
 
@@ -210,9 +247,9 @@ would trample your freedom.</p>
 установки</a> (точніше, дистрибутиви GNU/Linux), що повністю складаються з
 вільних програм. <a href="#More-GNU">Детальніше про GNU див. нижче</a>.</p>
 
-<p class="button btn-left">
-  <a href="/distros/free-distros.html">Try GNU/Linux</a></p>
-<div style="clear: left"></div>
+<div class="btn-left">
+  <a href="/distros/free-distros.html">Спробувати GNU/Linux</a></div>
+<div style="clear:both"></div>
 
 <div id="gnu-linux">
 <!--#if expr="$DISTRO = dragora" -->
@@ -312,11 +349,10 @@ and Inkscape (vector graphics editor)</small></p>
  </tr>
 </table>
 
-<p class="button btn-right">
-  ... or <a
+<div class="btn-right">... або <a
 href="https://directory.fsf.org/wiki/Free_Software_Directory:Free_software_replacements">
-Try parts of GNU</a></p>
-<div style="clear: right"></div>
+Спробуйте частини GNU</a></div>
+<div style="clear:both"></div>
 
 <h2>Що таке рух за вільні програми?</h2>
 
@@ -402,7 +438,7 @@ Guidelines</a></strong>.</p>
 </div>
 
 <div id="Flashes" class="emph-box white">
-<h3>Planet GNU <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>GNU на планеті <a href="http://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="Стрічка новин" /></a></h3>
 <div class="ltr">
 
@@ -414,15 +450,16 @@ alt="Стрічка новин" /></a></h3>
 <h3>Дійте!</h3>
 
 <ul>
-<li><strong>Support the efforts on net neutrality <a
+<li><strong>Підтримайте роботи з мережевої нейтральності <a
 href="https://www.freepress.net/issues/free-open-internet/net-neutrality"
-title="Net neutrality in the United States of America">in the
-USA</a></strong>, and in your home country.</li>
+title="Мережева нейтральність у Сполучених Штатах Америки"> у
+США</a></strong> та у себе вдома.</li>
 
-<li>Defend <a href="https://www.laquadrature.net/en/personnal-data/">
-privacy</a>, and support <a
-href="https://www.laquadrature.net/en/?s=copyright"> global copyright
-reform</a> with <a href="https://www.laquadrature.net/en/">LQDN</a>.</li>
+<li>Захищайте <a href="https://www.laquadrature.net/en/personnal-data/">
+конфіденційність</a>, підтримайте <a
+href="https://www.laquadrature.net/en/?s=copyright">світову реформу
+авторського права</a> разом із <a
+href="http://www.laquadrature.net/en/">LQDN</a>.</li>
 
 <li><strong><a href="http://www.fsf.org/campaigns">Підтримайте кампанії
 фонду</a></strong>.</li>
@@ -436,16 +473,16 @@ href="/server/takeaction.html#swpat">в Європі</a>.</li>
 </div>
 
 <div id="unmaint" class="emph-box beige">
-<p><strong>Can you contribute to any of these <a
-href="//www.fsf.org/campaigns/priority-projects/">High Priority
-Areas</a>?</strong></p>
+<p><strong>Могли б ви допомогти якому-небудь з цих <a
+href="http://www.fsf.org/campaigns/priority-projects/"> пріоритетних
+проектів</a>?</strong></p>
 <ul>
-  <li>Free phone operating system,</li>
-  <li>decentralization, federation and self-hosting,</li>
-  <li>free drivers, firmware and hardware designs,</li>
-  <li>real-time voice and video chat,</li>
-  <li>encourage contribution by people underrepresented in the community,</li>
-  <li>and more.</li>
+  <li>Вільна операційна система для телефонів,</li>
+  <li>доцентралізація, федерація і саморозміщення,</li>
+  <li>вільні драйвери, мікропрограми, апаратні конструкції,</li>
+  <li>голосовий та відеозв'язок у реальному часі,</li>
+  <li>заохочення участі груп, непредставлених у суспільстві</li>
+  <li>і інше.</li>
 </ul>
 
 <p><strong>Can you help <a href="/server/takeaction.html#unmaint">maintain a
@@ -456,9 +493,9 @@ GNU package</a>?</strong></p>
 href="/software/freedink/">freedink</a>, <a
 href="/software/freetalk/">freetalk</a>, <a
 href="/software/halifax/">halifax</a>, <a href="/software/mcron/">mcron</a>,
-<a href="/software/quickthreads/">quickthreads</a>, are all looking for maintainers.</li>
+<a href="/software/quickthreads/">quickthreads</a>&nbsp;&nbsp; усі вони потребуютьвідповідальних розробників.</li>
 
-<li>Also, these packages are looking for co-maintainers:
+<li>Крім того, наступні пакети потребуютьдодаткових відповідальних розробників:
 
   <a href="/software/aspell/">aspell</a>, <a
 href="/software/bison/">bison</a>, <a href="/software/gnuae/">gnuae</a>, <a
@@ -468,7 +505,7 @@ href="/software/powerguru/">powerguru</a>, <a
 href="/software/xboard/">xboard</a>.</li>
 </ul>
 
-<p>See the package web pages for more information.</p>
+<p>Подробиці на сторінках сайтів пакунків.</p>
 </div>
 
 <div id="blurb" class="emph-box white">
@@ -501,10 +538,10 @@ GNU</a></strong></p>
 
 <!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.uk.html" -->
-<p id="sisters">The <a href="http://www.fsf.org/">FSF</a> also has sister organizations in
-<a href="http://www.fsfe.org">Europe</a>, <a
-href="http://www.fsfla.org/">Latin America</a> and <a
-href="http://fsf.org.in/">India</a>.<br />
+<p id="sisters"><a href="http://www.fsf.org/">ФВПЗ</a> має також дочірні організації в <a
+href="http://www.fsfe.org">Європі</a>, <a
+href="http://www.fsfla.org/">Латинській Америці</a> та <a
+href="http://fsf.org.in/">Індії</a>.<br />
 Feel free to join them!</p>
 
 <!--#include virtual="/server/fs-gang.uk.html" -->
@@ -572,7 +609,7 @@ Creative Commons Attribution-NoDerivatives 4.0 International (<em>Із
 <p class="unprintable"><!-- timestamp start -->
 Оновлено:
 
-$Date: 2020/02/25 10:31:12 $
+$Date: 2020/04/26 13:58:44 $
 
 <!-- timestamp end -->
 </p>

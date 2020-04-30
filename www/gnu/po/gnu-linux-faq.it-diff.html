@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.90</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.91</em></ins></span> --&gt;
 &lt;title&gt;GNU/Linux FAQ
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/gnu/po/gnu-linux-faq.translist" --&gt;
@@ -83,7 +83,11 @@ Here are common questions, and our answers.&lt;/p&gt;
 &lt;li&gt;&lt;a href="#kernelmost"&gt;Isn't writing the kernel
     most of the work in an operating system?&lt;/a&gt;&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="#notinstallable"&gt;How can GNU be an
+&lt;li&gt;&lt;a <span class="inserted"><ins><em>href="#nokernel"&gt;An operating system requires a kernel.
+    Since the GNU Project didn't develop a kernel, how can
+    the system be GNU?&lt;/a&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;a</em></ins></span> href="#notinstallable"&gt;How can GNU be an
     operating system, if I can't get something called &ldquo;GNU&rdquo;
     and install it?&lt;/a&gt;&lt;/li&gt;
 
@@ -150,6 +154,9 @@ Here are common questions, and our answers.&lt;/p&gt;
 
 &lt;li&gt;&lt;a <span class="inserted"><ins><em>href="#pronounce"&gt;How is the name &ldquo;GNU/Linux&rdquo;
 pronounced?&lt;/a&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;a href="#whynoslash"&gt;Why do you write
+    &ldquo;GNU Emacs&rdquo; rather than &ldquo;GNU/Emacs&rdquo;?&lt;/a&gt;&lt;/li&gt;
 
 &lt;li&gt;&lt;a</em></ins></span> href="#whyorder"&gt;Why &ldquo;GNU/Linux&rdquo;
 rather than &ldquo;Linux/GNU&rdquo;?&lt;/a&gt;&lt;/li&gt;
@@ -597,7 +604,29 @@ operating system? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#kernelmo
 No, many components take a lot of work.
 &lt;/dd&gt;
 
-&lt;dt id="notinstallable"&gt;How can GNU be an
+&lt;dt <span class="inserted"><ins><em>id="nokernel"&gt;An operating system requires a kernel.
+    Since the GNU Project didn't develop a kernel, how can
+    the system be GNU?&lt;span class="anchor-reference-id"&gt;(&lt;a href="#nokernel"&gt;#nokernel&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
+&lt;dd&gt;
+The people who argue that way for calling the system
+&ldquo;Linux&rdquo; are using a double standard.  An operating system
+requires compilers, editors, window systems, libraries, and much more
+&mdash; hundreds of programs, even to match what BSD systems included
+in 1983.  Since Torvalds didn't develop any of those, how can the
+system be &ldquo;Linux&rdquo;?
+
+&lt;p&gt;
+That standard is too strict, not the right way to judge the
+contributions of any contributor.&lt;/p&gt;
+
+&lt;p&gt;
+Linus Torvalds made an important contribution to the operating system
+we use; the GNU Project started earlier and contributed much more.
+The name &ldquo;GNU/Linux&rdquo; gives credit to each.&lt;/p&gt;
+&lt;/dd&gt;
+
+&lt;dt</em></ins></span> id="notinstallable"&gt;How can GNU be an
     operating system, if I can't get something called &ldquo;GNU&rdquo;
     and install it? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#notinstallable"&gt;#notinstallable&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
@@ -809,7 +838,9 @@ It can't be fair to give all the credit to one secondary contribution
 &lt;dd&gt;
 Systemd is a fairly important component, but not as important as the
 kernel (Linux), nor as important as the basis of the system as a whole
-(GNU).
+(GNU).  However, if you want to emphasize the presence of Systemd
+by calling the system &ldquo;GNU/Systemd/Linux&rdquo;, there is nothing
+wrong with doing so.
 &lt;/dd&gt;
 
 &lt;dt</em></ins></span> id="others"&gt;Many other projects contributed to
@@ -907,6 +938,21 @@ Please pronounce it as &ldquo;GNU slash Linux.&rdquo;  If you don't pronounce
 the slash, people will think you are saying &ldquo;GNU Linux,&rdquo;
 which is &lt;a href="#whyslash"&gt;not a suitable name for the combination&lt;/a&gt;.
 &lt;/p&gt;
+&lt;/dd&gt;
+
+&lt;dt id="whynoslash"&gt;Why do you write &ldquo;GNU Emacs&rdquo;
+rather than &ldquo;GNU/Emacs&rdquo;? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#whynoslash"&gt;#whynoslash&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
+&lt;dd&gt;
+&lt;p&gt;
+Following the rules of English, in the construction &ldquo;GNU
+Emacs&rdquo; the word &ldquo;GNU&rdquo; modifies &ldquo;Emacs&rdquo;.
+That is the right way to describe a program called Emacs which is a
+GNU package.&lt;/p&gt;
+&lt;p&gt;
+&ldquo;GNU/Emacs&rdquo; would mean the combination of GNU, the
+operating system, and the program Emacs.  That doesn't fit this
+program, so &ldquo;GNU/Emacs&rdquo; is the wrong way to refer to it.&lt;/p&gt;
 &lt;/dd&gt;
 
 &lt;dt</em></ins></span> id="whyorder"&gt;Why &ldquo;GNU/Linux&rdquo; rather
@@ -1648,7 +1694,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/03/06 21:58:30 $
+$Date: 2020/04/09 17:31:30 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

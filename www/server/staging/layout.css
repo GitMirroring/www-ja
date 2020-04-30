@@ -501,9 +501,15 @@ ul#edu-navigation li.current {
       z-index: 20;
       cursor: pointer;
    }
-   input#language-input:checked ~ #content,
-   input#language-input:checked ~ #content #navlinks {
-       background: #ccc;
+   input#language-input:checked ~ #content:after {
+      display: block;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      position: fixed;
+      background-color: rgba(0,0,0,.6);
+      content: "";
    }
 /*
    #outdated-button {
@@ -878,8 +884,11 @@ h1, h2, h3, h4, h5, h6 { font-weight: bold; }
 h3, h4, h5, h6, dt { color: #333; }
 
 h2#main-heading {
+/*
    padding: .2em 0 .2em .3em;
-   border-left: .7em solid #eee; /* default color */
+   border-left: .7em solid #eee;
+*/
+   padding: .2em 0;
 }
 h3.subheader {
    padding-bottom: .2em;
@@ -924,7 +933,7 @@ h3.subheader {
 /** HEADERS ON NARROW SCREENS **/
 
 @media (max-width: 30em) {    /* 480 px - 1em = 15px */
-   h2#main-heading { border-left: .4em solid #eee; }
+/*   h2#main-heading { border-left: .4em solid #eee; } */
    h1 { font-size: 2em; }                              /* 30px */
    h2 { font-size: 1.73em; }                           /* 26px */
    h3 { font-size: 1.4em; }                            /* 21px */

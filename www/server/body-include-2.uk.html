@@ -1,52 +1,15 @@
 
+
 <!-- start of server/body-include-2 -->
-<div style="clear: both"></div>
-
-<div id="header">
-<div id="fsf-frame">
-<p id="join-fsf"><a
-href="https://www.fsf.org/associate/support_freedom?referrer=4052">Приєднуйтесь
-до ФВПЗ!</a></p>
-<div id="fssbox">
-<p><a href="//www.fsf.org/fss">Прихильник вільних програм</a></p>
-<form action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
- method="post" class="header">
- <div>
-  <input name="postURL" type="hidden" value="" /> <input type="hidden"
-name="group[25]" value="1" /> <input name="cancelURL" type="hidden"
-value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" /> <input
-name="_qf_default" type="hidden" value="Edit:cancel" />
- </div>
- <p>
-  <input type="text" id="frmEmail" name="email-Primary" size="18"
-maxlength="80" value="адреса електронної пошти" onfocus="this.value=''"/>
-<input type="submit" name="_qf_Edit_next" value="Підписка" />
- </p>
-</form>
-</div>
-<!-- /fssbox -->
-</div>
-
-<!-- /fsf-frame -->
-<div id="gnu-banner">
- <a href="/">
- <img src="/graphics/heckert_gnu.transp.small.png"
-      alt="[голова GNU]" />Операційна система <strong>GNU</strong></a>
-
-<p id="fsf-support">За підтримки <a href="#mission-statement">Фонду вільного програмного
-забезпечення</a></p>
-</div>
-<!-- /gnu-banner -->
-<div style="clear:both"></div>
-</div>
-
-<!-- /header -->
-<div id="navigation">
- <ul>
-
 <!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
 <!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
-<!--#if expr="$REQUEST_URI = /^\/gnu\//" -->
+<div style="clear: both"></div>
+<div id="navigation">
+ <a id="more-links" href="#navigation"></a> <a id="less-links"
+href="#tabAboutGNU"></a>
+ <ul>
+
+  <!--#if expr="$REQUEST_URI = /^\/gnu\//" -->
 <li id="tabAboutGNU" class="active">
     
     <!--#echo encoding="none" var="MARK_START" -->
@@ -120,14 +83,28 @@ maxlength="80" value="адреса електронної пошти" onfocus="t
 <li id="tabDoc" class="active">
     
     <!--#echo encoding="none" var="MARK_START" -->
-<a href="/doc/doc.html">DOCS</a>
+<a href="/doc/doc.html">ДОКУМЕНТАЦІЯ</a>
     
     
   <!--#echo encoding="none" var="MARK_END" -->
 </li>
 
   <!--#else -->
-<li id="tabDoc"><a href="/doc/doc.html">DOCS</a></li>
+<li id="tabDoc"><a href="/doc/doc.html">ДОКУМЕНТАЦІЯ</a></li>
+
+<!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/proprietary\//" -->
+<li id="tabMalware" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/proprietary/proprietary.html">MALWARE</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabMalware"><a href="/proprietary/proprietary.html">MALWARE</a></li>
 
 <!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/help\//" -->
@@ -143,11 +120,41 @@ maxlength="80" value="адреса електронної пошти" onfocus="t
   <!--#else -->
 <li id="tabHelp"><a href="/help/help.html">ДОПОМОГА&nbsp;GNU</a></li>
 
+<!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/graphics\//" -->
+<li id="tabArt" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/graphics/graphics.html">ЗОБРАЖЕННЯ&nbsp;GNU</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabArt"><a href="/graphics/graphics.html">ЗОБРАЖЕННЯ&nbsp;GNU</a></li>
+
+<!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/people\//" -->
+<li id="tabPeople" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/people/people.html">ХТО&nbsp;ТАКІ&nbsp;GNU?</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabPeople"><a href="/people/people.html">ХТО&nbsp;ТАКІ&nbsp;GNU?</a></li>
+
   <!--#endif -->
-<li id="more-links"><a href="#fsf-links">More &#9660;</a></li>
+<li><a href="/server/sitemap.html">МАПА&nbsp;САЙТУ</a></li>
+  <li><a href="//directory.fsf.org">КАТАЛОГ&nbsp;ВІЛЬНИХ&nbsp;ПРОГРАМ</a></li>
+  <li><a href="https://h-node.org/">ОБЛАДНАННЯ</a></li>
  </ul>
- <div style="clear:both"></div>
+ <div style="clear: both"></div>
 </div>
 
-<!--  /navigation -->
+<!-- /"navigation -->
 <!-- end of server/body-include-2 -->

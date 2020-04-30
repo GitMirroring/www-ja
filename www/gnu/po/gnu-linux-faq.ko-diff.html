@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.90</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.91</em></ins></span> --&gt;
 &lt;title&gt;GNU/Linux FAQ
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/gnu/po/gnu-linux-faq.translist" --&gt;
@@ -83,7 +83,11 @@ Here are common questions, and our answers.&lt;/p&gt;
 &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#kernelmost" id="TOCkernelmost"&gt;Isn't</strong></del></span> <span class="inserted"><ins><em>href="#kernelmost"&gt;Isn't</em></ins></span> writing the kernel
     most of the work in an operating system?&lt;/a&gt;&lt;/li&gt;
 
-&lt;li&gt;&lt;a <span class="removed"><del><strong>href="#notinstallable" id="TOCnotinstallable"&gt;How</strong></del></span> <span class="inserted"><ins><em>href="#notinstallable"&gt;How</em></ins></span> can GNU be an
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="#notinstallable" id="TOCnotinstallable"&gt;How</strong></del></span> <span class="inserted"><ins><em>href="#nokernel"&gt;An operating system requires a kernel.
+    Since the GNU Project didn't develop a kernel, how can
+    the system be GNU?&lt;/a&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;a href="#notinstallable"&gt;How</em></ins></span> can GNU be an
     operating system, if I can't get something called &ldquo;GNU&rdquo;
     and install it?&lt;/a&gt;&lt;/li&gt;
 
@@ -150,6 +154,9 @@ Here are common questions, and our answers.&lt;/p&gt;
 
 &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#whyorder" id="TOCwhyorder"&gt;Why</strong></del></span> <span class="inserted"><ins><em>href="#pronounce"&gt;How is the name &ldquo;GNU/Linux&rdquo;
 pronounced?&lt;/a&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;a href="#whynoslash"&gt;Why do you write
+    &ldquo;GNU Emacs&rdquo; rather than &ldquo;GNU/Emacs&rdquo;?&lt;/a&gt;&lt;/li&gt;
 
 &lt;li&gt;&lt;a href="#whyorder"&gt;Why</em></ins></span> &ldquo;GNU/Linux&rdquo;
 rather than &ldquo;Linux/GNU&rdquo;?&lt;/a&gt;&lt;/li&gt;
@@ -598,7 +605,29 @@ operating system? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#kernelmo
 No, many components take a lot of work.
 &lt;/dd&gt;
 
-&lt;dt id="notinstallable"&gt;How can GNU be an
+&lt;dt <span class="inserted"><ins><em>id="nokernel"&gt;An operating system requires a kernel.
+    Since the GNU Project didn't develop a kernel, how can
+    the system be GNU?&lt;span class="anchor-reference-id"&gt;(&lt;a href="#nokernel"&gt;#nokernel&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
+&lt;dd&gt;
+The people who argue that way for calling the system
+&ldquo;Linux&rdquo; are using a double standard.  An operating system
+requires compilers, editors, window systems, libraries, and much more
+&mdash; hundreds of programs, even to match what BSD systems included
+in 1983.  Since Torvalds didn't develop any of those, how can the
+system be &ldquo;Linux&rdquo;?
+
+&lt;p&gt;
+That standard is too strict, not the right way to judge the
+contributions of any contributor.&lt;/p&gt;
+
+&lt;p&gt;
+Linus Torvalds made an important contribution to the operating system
+we use; the GNU Project started earlier and contributed much more.
+The name &ldquo;GNU/Linux&rdquo; gives credit to each.&lt;/p&gt;
+&lt;/dd&gt;
+
+&lt;dt</em></ins></span> id="notinstallable"&gt;How can GNU be an
     operating system, if I can't get something called &ldquo;GNU&rdquo;
     and install it? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#notinstallable"&gt;#notinstallable&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
@@ -679,7 +708,7 @@ we call it &ldquo;GNU/Linux&rdquo; &lt;a href="#justgnu"&gt; for the reasons
 given below&lt;/a&gt;.&lt;/p&gt;
 &lt;/dd&gt;
 
-&lt;dt <span class="inserted"><ins><em>id="long1"&gt;How about calling the system
+&lt;dt <span class="removed"><del><strong>id="long2"&gt;The problem with &ldquo;GNU/Linux&rdquo; is that it is too</strong></del></span> <span class="inserted"><ins><em>id="long1"&gt;How about calling the system
     &ldquo;GliNUx&rdquo; (instead of &ldquo;GNU/Linux&rdquo;)?
    &lt;span class="anchor-reference-id"&gt;(&lt;a href="#long1"&gt;#long1&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
@@ -694,7 +723,7 @@ putting &ldquo;GNU/&rdquo; in print so small that most people could
 not read it.&lt;/p&gt;
 &lt;/dd&gt;
 
-&lt;dt</em></ins></span> id="long2"&gt;The problem with &ldquo;GNU/Linux&rdquo; is that it is too long.
+&lt;dt id="long2"&gt;The problem with &ldquo;GNU/Linux&rdquo; is that it is too</em></ins></span> long.
     Why should I go to the trouble of saying &ldquo;GNU/&rdquo;?
     &lt;span class="anchor-reference-id"&gt;(&lt;a href="#long2"&gt;#long2&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
@@ -803,20 +832,21 @@ It can't be fair to give all the credit to one secondary contribution
 (Linux) while omitting the principal contribution (GNU).&lt;/p&gt;
 &lt;/dd&gt;
 
-&lt;dt <span class="removed"><del><strong>id="others"&gt;Many other projects contributed to</strong></del></span> <span class="inserted"><ins><em>id="systemd"&gt;Systemd plays an important role in</em></ins></span> the <span class="inserted"><ins><em>GNU/Linux</em></ins></span>
-    system as it is <span class="removed"><del><strong>today, but they don't insist on calling it
-    XYZ/Linux.  Why should</strong></del></span> <span class="inserted"><ins><em>today; are</em></ins></span> we <span class="removed"><del><strong>treat</strong></del></span> <span class="inserted"><ins><em>obligated to call it
+&lt;dt <span class="inserted"><ins><em>id="systemd"&gt;Systemd plays an important role in the GNU/Linux
+    system as it is today; are we obligated to call it
     GNU/Systemd/Linux? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#others"&gt;#others&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
 &lt;dd&gt;
 Systemd is a fairly important component, but not as important as the
 kernel (Linux), nor as important as the basis of the system as a whole
-(GNU).
+(GNU).  However, if you want to emphasize the presence of Systemd
+by calling the system &ldquo;GNU/Systemd/Linux&rdquo;, there is nothing
+wrong with doing so.
 &lt;/dd&gt;
 
-&lt;dt id="others"&gt;Many other projects contributed to
+&lt;dt</em></ins></span> id="others"&gt;Many other projects contributed to
     the system as it is today, but they don't insist on calling it
-    XYZ/Linux.  Why should we treat</em></ins></span> GNU specially? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#others"&gt;#others&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+    XYZ/Linux.  Why should we treat GNU specially? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#others"&gt;#others&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
 &lt;dd&gt;
 Thousands of projects have developed programs commonly included in
@@ -909,6 +939,21 @@ Please pronounce it as &ldquo;GNU slash Linux.&rdquo;  If you don't pronounce
 the slash, people will think you are saying &ldquo;GNU Linux,&rdquo;
 which is &lt;a href="#whyslash"&gt;not a suitable name for the combination&lt;/a&gt;.
 &lt;/p&gt;
+&lt;/dd&gt;
+
+&lt;dt id="whynoslash"&gt;Why do you write &ldquo;GNU Emacs&rdquo;
+rather than &ldquo;GNU/Emacs&rdquo;? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#whynoslash"&gt;#whynoslash&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+
+&lt;dd&gt;
+&lt;p&gt;
+Following the rules of English, in the construction &ldquo;GNU
+Emacs&rdquo; the word &ldquo;GNU&rdquo; modifies &ldquo;Emacs&rdquo;.
+That is the right way to describe a program called Emacs which is a
+GNU package.&lt;/p&gt;
+&lt;p&gt;
+&ldquo;GNU/Emacs&rdquo; would mean the combination of GNU, the
+operating system, and the program Emacs.  That doesn't fit this
+program, so &ldquo;GNU/Emacs&rdquo; is the wrong way to refer to it.&lt;/p&gt;
 &lt;/dd&gt;
 
 &lt;dt</em></ins></span> id="whyorder"&gt;Why &ldquo;GNU/Linux&rdquo; rather
@@ -1245,22 +1290,18 @@ appliances run just Linux, to show how different those small platforms
 are from GNU/Linux.
 &lt;/dd&gt;
 
-&lt;dt <span class="removed"><del><strong>id="linuxsyswithoutgnu"&gt;Are there complete Linux systems [sic] without GNU?</strong></del></span> <span class="inserted"><ins><em>id="howmuch"&gt;How much of the GNU system is needed for the system
+&lt;dt <span class="inserted"><ins><em>id="howmuch"&gt;How much of the GNU system is needed for the system
 to be
-GNU/Linux?</em></ins></span> &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#linuxsyswithoutgnu"&gt;#linuxsyswithoutgnu&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>href="#howmuch"&gt;#howmuch&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;</em></ins></span>
+GNU/Linux? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#howmuch"&gt;#howmuch&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
 &lt;dd&gt;
-<span class="removed"><del><strong>There are complete systems that contain Linux and</strong></del></span>
-<span class="inserted"><ins><em>&ldquo;How much&rdquo; is</em></ins></span> not <span class="removed"><del><strong>GNU; Android</strong></del></span> <span class="inserted"><ins><em>a meaningful question because the GNU
+&ldquo;How much&rdquo; is not a meaningful question because the GNU
 system does not have precise boundaries.
 &lt;p&gt;
-GNU</em></ins></span> is an <span class="removed"><del><strong>example.  But it is</strong></del></span> <span class="inserted"><ins><em>operating system maintained by</em></ins></span> a <span class="removed"><del><strong>mistake to call them &ldquo;Linux&rdquo;
-systems,</strong></del></span> <span class="inserted"><ins><em>community.  It includes far
-more than</em></ins></span> just <span class="removed"><del><strong>as it is a mistake to call</strong></del></span> <span class="inserted"><ins><em>the</em></ins></span> GNU <span class="inserted"><ins><em>software packages (of which we have</em></ins></span> a <span class="removed"><del><strong>&ldquo;Linux&rdquo; system.
-&lt;p&gt;
-Android is very different from the GNU/Linux system&mdash;because</strong></del></span> <span class="inserted"><ins><em>specific
+GNU is an operating system maintained by a community.  It includes far
+more than just the GNU software packages (of which we have a specific
 list), and people add more packages constantly.  Despite these
-changes, it remains</em></ins></span> the <span class="removed"><del><strong>two have very</strong></del></span> <span class="inserted"><ins><em>GNU system, and adding Linux to that yields
+changes, it remains the GNU system, and adding Linux to that yields
 GNU/Linux.  If you use part of the GNU system and omit part, there is
 no meaningful way to say &ldquo;how much&rdquo; you used.&lt;/p&gt;
 &lt;p&gt;
@@ -1270,7 +1311,7 @@ enough to justify our request for equal mention.
 &lt;/p&gt;
 &lt;/dd&gt;
 
-&lt;dt id="linuxsyswithoutgnu"&gt;Are there complete Linux systems [sic] without GNU? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#linuxsyswithoutgnu"&gt;#linuxsyswithoutgnu&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
+&lt;dt</em></ins></span> id="linuxsyswithoutgnu"&gt;Are there complete Linux systems [sic] without GNU? &lt;span class="anchor-reference-id"&gt;(&lt;a href="#linuxsyswithoutgnu"&gt;#linuxsyswithoutgnu&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
 
 &lt;dd&gt;
 There are complete systems that contain Linux and not GNU; Android is
@@ -1278,7 +1319,7 @@ an example.  But it is a mistake to call them &ldquo;Linux&rdquo;
 systems, just as it is a mistake to call GNU a &ldquo;Linux&rdquo; system.
 &lt;p&gt;
 Android is very different from the GNU/Linux system&mdash;because
-the two have very</em></ins></span> little code in common.  In fact, the only thing they
+the two have very little code in common.  In fact, the only thing they
 have in common is Linux.&lt;/p&gt;
 &lt;p&gt;
 If you call the whole GNU/Linux system &ldquo;Linux&rdquo;,
@@ -1672,7 +1713,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/01/06 22:01:44 $
+$Date: 2020/04/09 17:31:30 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

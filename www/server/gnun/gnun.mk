@@ -571,6 +571,7 @@ philosophy := 	15-years-of-free-software \
 		phone-anonymous-payment \
 		pirate-party \
 		plan-nine \
+		posting-videos \
 		practical \
 		pragmatic \
 		privacyaction \

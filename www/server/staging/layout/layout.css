@@ -1,4 +1,4 @@
-/*!
+/*
 layout.css -- css stylesheet used on www.gnu.org
 (This version should be used with reset.css. A few basic parameters that used
 to be set in combo.css are now defined here.)
@@ -58,22 +58,23 @@ Blue (non-visited links)
                 black           2.29
 
 Gray (visited links)
-   #595959      white           7.00          AAA
-                #222            2.27
-                black           3.00
-                #049            1.31
+   #505050      white           8.06          AAA
+                #f3f3f3         7.27
+                #222            1.97
+                black           2.60
+                #049            1.14
 */
 
 
 /* PAGE STRUCTURE
 
 From top to bottom:
-   skiplink, #fsf-frame (#, #fssbox)     [body-include-1.html]
-   #header (#switches, #gnu-banner, #navigation) [body-include-2.html]
+   skiplink, #fsf-frame (#join-fsf, #fssbox),
+   #header (#gnu-banner, #switches)              [body-include-1.html]
+   #navigation                                   [body-include-2.html]
    (#edu-navigation / #navlinks in a few pages)  [<page>.html]
    #content                                      [<page>.html]
    #languages                                    [footer-text.html]
-   #fsf-links                                    [footer-text.html]
    #mission-statement                            [footer-text.html]
    #footer                                       [<page>.html]
 */
@@ -128,83 +129,6 @@ From top to bottom:
 */
 
 
-/************************************/
-/* Transition from previous version */
-/************************************/
-
-#header #fsf-frame { display: none; }
-#navlinks { display: none; }
-
-/*** TOPLINKS ***/
-
-#toplinks {
-   float: left;
-   font-size: .9em;
-   padding: .5em 2em .3em;
-}
-@media (min-width: 0) {
-   #toplinks { padding: .6em 3% .3em; }
-}
-#toplinks a {
-   white-space: nowrap;
-   display: inline-block;
-   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
-                sans-serif;
-   font-weight: bold;
-   margin-right: 1em;
-}
-#toplinks a[href]:link, #toplinks a[href]:link:visited {
-   color: #444;
-   text-decoration: none;
-}
-#toplinks a[href]:link:hover, #toplinks a[href]:link:visited:hover {
-   color: #006400;
-}
-
-/*** SEARCHER ***/
-
-div#searcher {
-   display: block;
-   font-size: .9em;
-   text-align: right;
-   padding: .2em 3%;
-   background-color: #eee;
-}
-
-/*** TRANSLATION LIST ***/
-
-.inner > #translations {
-   clear: both;
-   font-size: .9em;
-   text-align: left;
-   columns: 1;
-   border-bottom: .2em solid #ddd;
-}
-.inner > #translations p {
-   padding: 0 3%;
-   line-height: 1.2em;
-   margin: 0;
-}
-.inner > #translations span {
-   display: inline;
-   white-space: nowrap;
-   width: auto;
-   font-size: .9em;
-}
-.inner > #translations span a, #translations span a:visited {
-   padding: 0;
-   width: auto;
-   color: #222; text-decoration: none;
-}
-.inner > #translations span.original {
-   font-size: 1em; font-weight: bold;
-}
-
-/*** BANNER ***/
-
-div#gnu-banner { line-height: 1.2em; padding: .4em 0 .5em; }
-div#gnu-banner strong, div#gnu-banner img { vertical-align: bottom; } 
-
 
 
 /*====================================================================*/
@@ -242,7 +166,6 @@ body {
 /*  HEADER FOR CSS3-UNAWARE BROWSERS  */
 /**************************************/
 
-
 /*** TOP LINKS ***/
 
 .skip, #fsf-frame {
@@ -277,12 +200,12 @@ body {
 
 #switches {
    display: inline-block;
-   line-height: 2em;
+   line-height: 1.7em;
    padding: .3em 0;
 }
 .switch {
    display: inline-block;
-   height: 1.5em;
+   height: 1.7em;
    margin-left: .4em;
 }
 .switch img {
@@ -292,13 +215,6 @@ body {
    width: auto;
    padding: .1em;
 }
-#language-link {
-   display: inline-block;
-   vertical-align: middle;
-   margin: .2em 0;
-}
-/* #outdated-input, #outdated-button,*/
-#navbar-input, #navbar-button { display: none; }
 
 
 /***************************/
@@ -307,70 +223,54 @@ body {
 
 /** LAYOUT **/
 
-#navigation ul, #fsf-links ul { margin: 0; }
+#navigation, #edu-navigation {
+   font-size: .94em;
+   font-weight: bold;
+}
+#navigation ul { margin: 0; }
 ul#edu-navigation { margin: 0 -3.2%; }
 
 /* line-height is defined here for NetSurf 1.2.
    No effect in NetSurf 2.9 or Firefox. */
-#navigation ul, #fsf-links ul, ul#edu-navigation {
-/*   font-size: .94em; */
-   line-height: 2em;
-/*   font-weight: bold; */
-   padding: 0 1.5%;
+#navigation ul, ul#edu-navigation {
+   line-height: 1.8em;
+   padding: 0 2%;
 }
-#navigation li, ul#edu-navigation li, #fsf-links li {
+#navigation li, ul#edu-navigation li {
    white-space: nowrap;
    display: inline;
    display: inline-block;
    line-height: 1.8em;
-   padding: 1px;
-   margin: 0;
-   font-weight: bold;
+   padding: .1em 0;
+   margin: 0 .2em;
 }
 
 /* For Firefox (can't set line-height when "a" is displayed inline) */
-#navigation a, ul#edu-navigation a, #fsf-links a {
+#navigation a, ul#edu-navigation a {
    display: inline-block;
    line-height: 2em;
-   padding: 0 .4em;
-   margin: 0;
+   padding: 0 .6em;
 }
-#more-links {
-   float: right;
-   padding: 0;
-}
-#more-links sup {
-   font-size: 1.5em;
-   line-height: .6em;
-}
-.backtotop { font-size: 1.1em; }
-#fsf-links .backtotop { margin: .15em 1.5em 0; }
 
 /** STYLE **/
 
-#navigation a, ul#edu-navigation a, #fsf-links a {
+#navigation a, ul#edu-navigation a {
    text-decoration: none;
 }
 #navigation       { background: #a42e2b; }
 ul#edu-navigation { background: #eee; }
-#fsf-links        { background: #d4d4d4; }
 
-#navigation a          { color: white; }
-ul#edu-navigation a,
-#fsf-links a           { color: #333; }
-#fsf-links .gnu a      { color: #850803; }
+#navigation a       { color: white; }
+ul#edu-navigation a { color: #333; }
 
-#navigation       li a:hover { background: #8c0300; }
+#navigation li a:hover { background: #8c0300; }
 ul#edu-navigation li a:hover { background: #fafafa; }
-#fsf-links        li a:hover { background: #eee; }
 
 #navigation       li.active a,
 ul#edu-navigation li.active a,
 ul#edu-navigation li.current,
 #navlinks         li.current > a {
    font-style: italic;
-   cursor: default;
-   pointer-events: none;
 }
 #navigation li.active,
 #navigation li.active a:hover {
@@ -384,14 +284,12 @@ ul#edu-navigation li.current {
 #navlinks li.current > a[href],
 #navlinks li.current > a[href]:hover {
    color: #333;
-   background: none;
 }
 
 
 /*****************************************/
 /*  LANGUAGES FOR CSS3-UNAWARE BROWSERS  */
 /*****************************************/
-
 
 #languages {
    font-size: .94em;  /* 15px */
@@ -402,24 +300,19 @@ ul#edu-navigation li.current {
    background: #f5f5f5;
    border-top: 3px solid #ddd;
 }
-#set-language {
-   margin-bottom: .2em;
-}
+#set-language { margin-bottom: .2em; }
 #set-language + p { 
    display: inline-block;
    font-size: 1em;  /* 15px */
    margin: .45em 0 0;
 }
 
-#translations {
-   padding: .4em 0;
-}
+#translations { padding: .4em 0; }
 #translations p { margin: 0; }
 #translations span {
    display: inline-block;
    width: 10.5em;
    line-height: 2em;
-   margin: 0;
 }
 #translations span a {
    line-height: 1.9em;
@@ -431,11 +324,19 @@ ul#edu-navigation li.current {
 /*  MEDIA QUERIES FOR HEADER, NAVBARS & LANGUAGES  */
 /***************************************************/
 
-
 @media (min-width: 0) {
    body { font-size: .94em; }
-   .inner { position: relative; }
-   #header { display: block; }
+
+/* Header */
+
+   #header {
+      display: table;
+      width: 94%;
+   }
+   p#gnu-banner, #switches {
+      display: table-cell;
+      vertical-align: middle;
+   }
 
    #gnu-banner .hide { display: none; }
    #gnu-banner {
@@ -448,59 +349,87 @@ ul#edu-navigation li.current {
       display: inline-block;
       vertical-align: middle;
    }
-   #switches {
-      display: block;
-      padding: 0
-   }
+
+   #switches { padding-left: 1em; }
    .switch { margin: 0 3%; }
 
-   #navbar-button { display: inline-block; }
-/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
-/* This will need to be commented out until all the translated includes are
-   regenerated. */
-   #navigation, #fsf-links { height: 3px; }
-   #navigation ul, #fsf-links ul { display: none; }
-   #fsf-links .backtotop { margin: .5em 3% 0 1.5em; }
-/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
-   #navbar-input:checked ~ #navigation { height: auto; }
-   #navbar-input:checked ~ #navigation ul { display: block; }
-   #navbar-input:checked ~ #fsf-links { height: auto; }
-   #navbar-input:checked ~ #fsf-links ul { display: block; }
-   #navbar-input:checked ~ #fsf-links .backtotop { margin-top: .15em; }
+/* Display/hide language list */
 
+   #language-container { display: none; }
+   #languages .backtotop { display: none; }
+   #language-container:target { display: block; }
+
+   #language-container {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+   }
+   #language-container > .close {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+   }
+   #languages .close:after {
+      content: "\00274E";
+      font-size: 1.2em;
+      float: right;
+      margin-right: .5em;
+      cursor: pointer;
+   }
+   #language-container a.close:hover { background: 0; }
+
+   #languages {
+      overflow: auto;
+      max-width: 21em;
+      text-align: left;
+      padding: .5em 1em;
+      background: white;
+      border: .2em solid #bbb;
+      margin: 3px auto;
+      box-shadow: 0 0 5em 5em #9999;
+   }
    #translations {
       column-width: 10em;
+      column-count: 3;
       column-gap: 0;
    }
-   #translations span {
-      display: block;
+   #translations span { display: block; }
+   #translations span a { display: inline-block; }
+
+/* Expand/shrink navbar */
+
+   #navigation, #edu-navigation { font-size: 1em; }
+   #navigation {
+      height: 2.15em;
+      overflow: hidden;
    }
-   #translations span a {
-      display: inline-block;
-   }
-/*
-   #outdated-button {
-      display: inline-block;
+   #more-links, #less-links {
       float: right;
-      margin-right: 0;
+      background: #800300;
+      margin: 0 2%;
    }
-   #outdated { display: none; }
-   #outdated-input:checked ~ #outdated { display: block; }
-*/
-   ul#edu-navigation { display: none; }
+   #more-links:after, #less-links:after {
+      display: inline-block;
+      padding: .05em .4em;
+   }
+
+   a#less-links { display: none; }
+   a#more-links { display: block; }
+   #navigation:target { height: auto; }
+   #navigation:target a#more-links { display: none; }
+   #navigation:target a#less-links { display: block; }
 }
 
-@media (min-width: 19.5em) {                         /* 312px */
-   #header {
-      display: table;
-      width: 94%;
-   }
-   p#gnu-banner, #switches {
-      display: table-cell;
-      vertical-align: middle;
-   }
-   p#gnu-banner { font-size: 2.2em; }
-   #switches { padding-top: .3em; padding-left: 1.5em; }
+@media (min-width: 20em) {                         /* 312px */
+   #gnu-banner { font-size: 2.2em; }
+}
+
+@media (min-width: 34em) {
+   #languages { max-width: 36em; }
 }
 
 @media (min-width: 45em) {                           /* 720px */
@@ -518,15 +447,7 @@ ul#edu-navigation li.current {
    }
    #fsf-support a { font-weight: bold; }
 
-   #outdated-button { display: none; }
-   #outdated { display: block; }
-
-   #navbar-button { display: none; }
-   #navigation, #fsf-links { height: auto; }
-   #navigation ul, #fsf-links ul, ul#edu-navigation {
-      display: block;
-   }
-   #fsf-links .backtotop { margin-top: .15em; }
+   ul#edu-navigation { display: block; }
 }
 
 @media (min-width: 57em) {                           /* 912px */
@@ -548,13 +469,6 @@ ul#edu-navigation li.current {
       float: right;
       margin: 0 0 0 2em;
    }
-   #navigation ul, ul#edu-navigation, #fsf-links ul {
-      text-align: center;
-   }
-   li#more-links {
-      float: none;
-      margin-left: 2em;
-   }
 }
 
 
@@ -574,7 +488,7 @@ ul#edu-navigation li.current {
 /*   font-size: .94em; */
    line-height: 1.7em;
    padding: .3em 0 0;
-   margin: 0 0 .3em 0;
+   margin: 0 0 .3em;
 }
 .breadcrumb, .edu-breadcrumb a { line-height: 1.6em; }
 
@@ -623,12 +537,12 @@ p.byline {
 /** Metadata or footnotes at the end of articles **/
 
 .infobox {
-    font-size: .94em;  /* 15px - assumes #content > .infobox */
+    font-size: .875em;  /* 14px - assumes #content > .infobox */
     line-height: 1.3em;
     margin: 2.5em 0 0;  
 }
 .infobox h3 {
-    font-size: 1.27em;  /* 19px - assumes #content > .infobox */
+    font-size: 1.21em;  /* 17px - assumes #content > .infobox */
     margin-top: 1.2em;
 }
 .infobox p {
@@ -651,7 +565,7 @@ p.byline {
    text-align: center;
    font-style: italic;
    line-height: 1.7em;
-   padding: .3em 3%;
+   padding: .3em 3% 0;
    margin: 0 -3.2%;
 }
 .trans-disclaimer a {
@@ -715,14 +629,15 @@ p.byline {
 /***********************/
 
 #mission-statement {
-   padding: 2em 3%;
+   padding: .5em 3% 2em;
    background: white;
+   border-top: 3px solid #ddd;
 }
 #mission-statement blockquote {
    font-size: .94em;  /* 15px */
    font-weight: bold;
    font-style: italic;
-   margin: 0 3% .8em;
+   margin: 1.5em 3% .8em;
 }
 #mission-statement p { margin: 0; }
 #mission-statement img {
@@ -735,16 +650,6 @@ p.byline {
    text-align: center;
 }
 
-@media (min-width: 0) {
-   #mission-statement {
-      padding-top: 1em;
-   }
-}
-@media (min-width: 45em) {
-   #mission-statement {
-      padding-top: 2em;
-   }
-}
 
 /************/
 /*  FOOTER  */
@@ -755,7 +660,7 @@ p.byline {
    padding: 1.5em 3%;
    color: #333;
    background: #f5f5f5;
-   border-top: .1em solid #ddd;
+   border-top: 3px solid #ddd;
 }
 #footer p, #bottom-notes {
    line-height: 1.3em;
@@ -833,8 +738,8 @@ pre { padding-bottom: .3em; overflow: auto; }
 /*  H* HEADERS  */
 /****************/
 
-h1 { font-size: 2.375em; margin: .5em 0 .9em; padding: .2em 0; } /* 38px */
-h2 { font-size: 2.0em;   margin: .5em 0 .9em; padding: .2em 0; } /* 32px */
+h1 { font-size: 2.375em; margin: 1em   0 1.1em; }                /* 38px */
+h2 { font-size: 2.0em;   margin: 1em   0 1.1em; }                /* 32px */
 h3 { font-size: 1.5em;   margin: 1.2em 0 .8em; }                 /* 24px */
 .article h3 { font-size: 1.41em; }                               /* 24px */
 h4 { font-size: 1.25em;  margin: 1.2em 0 .85em; }                /* 20px */
@@ -845,11 +750,15 @@ h6 { margin: 1em 0; }
 h1, h2, h3, h4, h5, h6 { font-weight: bold; }
 
 /* The default color is too dark for large text in bold font. */
-h3, h4, h5, h6, dt { color: #333; }
+h3, h4, h5, h6 { color: #333; }
 
 h2#main-heading {
+/*
    padding: .2em 0 .2em .3em;
-   border-left: .7em solid #eee; /* default color */
+   border-left: .7em solid #eee;
+*/
+   padding: .2em 0;
+   margin-top: .6em;
 }
 h3.subheader {
    padding-bottom: .2em;
@@ -894,7 +803,7 @@ h3.subheader {
 /** HEADERS ON NARROW SCREENS **/
 
 @media (max-width: 30em) {    /* 480 px - 1em = 15px */
-   h2#main-heading { border-left: .4em solid #eee; }
+/*   h2#main-heading { border-left: .4em solid #eee; } */
    h1 { font-size: 2em; }                              /* 30px */
    h2 { font-size: 1.73em; }                           /* 26px */
    h3 { font-size: 1.4em; }                            /* 21px */
@@ -938,7 +847,11 @@ ul.blurbs ul li, ul.blurbs ol li, ul.blurbs dl li {
 /* Separate description lists from preceding text */
 dl { margin: 1.5em 0 0; }
 /* separate the "term" from subsequent "description" */
-dt { font-weight: bold; margin: 1em 0; }
+dt {
+   font-weight: bold; 
+   color: #333;
+   margin: 1em 0;
+}
 /* separate the "description" from subsequent list item
    when the final <dd> child is an anonymous box */
 dl dd { margin: 1em 3% 1.5em; }
@@ -1045,7 +958,7 @@ table { margin: 1em 0; }
    /*every second line should be shaded */
    background: transparent;
 }
-.listing .even {
+.listing .even, #content .listing .even a[href] img {
    background: #f5f5f5;
 }
 
@@ -1342,10 +1255,12 @@ a[href]:link {
    text-decoration-color: #5e93d5;
 }
 a[href]:visited {
-   color: #595959;
-   text-decoration-color: #aaa;
+   color: #505050;
+   text-decoration-color: #777;
 }
 a[href]:active { text-decoration: none; }
+
+#content a[href] img { background: white; }
 
 /* Navigation links */
 
@@ -1432,28 +1347,29 @@ form.header input[type="submit"], .button a {
 
 .backtotop {
    float: right;
-   font-size: 1.2em;
-   font-size: 1.2rem;
+   margin: 0 1em;
 }
-.backtotop a, #fsf-links .backtotop a {
+.backtotop a {
    display: inline-block;
    vertical-align: top;
+   font-size: 1.2em;
+   font-size: 1.2rem;
    line-height: 1.2em;
-   padding: 0 .3em .2em;
+   padding: .2em .5em;
 }
 .backtotop a span { display: none; }
 
 /** STYLE **/
 
-.button a, .backtotop a {
+.button a[href], .backtotop a[href] {
    text-decoration: none;
    background: white;
 }
-.button a, .backtotop a, #fsf-links .backtotop a {
+.button a[href], .backtotop a[href] {
    color: #049;
    border: .1em solid #999;
 }
-.button a:hover, .backtotop a:hover, #fsf-links .backtotop a:hover {
+.button a[href]:hover, .backtotop a[href]:hover {
    background: #e7f2e2;
    border-color: #006400;
 }
@@ -1548,10 +1464,127 @@ a[href] { font-family: sans-serif; }
    font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
                 sans-serif;
 }
-#navigation a[href], ul#edu-navigation a[href], #fsf-links a[href] {
+#navigation a[href], ul#edu-navigation a[href] {
    font-family: "Dosis", "Noto Sans Display", "Noto Sans", "Liberation Sans",
                 sans-serif;
 }
 #gnu-banner strong {
    font-family: "Noto Sans", "Liberation Sans", sans-serif;
 }
+
+
+/************************************/
+/* Transition from previous version */
+/************************************/
+
+#header #fsf-frame { display: none; }
+#navlinks { display: none; }
+
+/*** TOPLINKS ***/
+
+#toplinks {
+   float: left;
+   font-size: .9em;
+   padding: .5em 2em .3em;
+}
+@media (min-width: 0) {
+   #toplinks { padding: .6em 3% .3em; }
+}
+#toplinks a {
+   white-space: nowrap;
+   display: inline-block;
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
+                sans-serif;
+   font-weight: bold;
+   margin-right: 1em;
+}
+#toplinks a[href]:link, #toplinks a[href]:link:visited {
+   color: #444;
+   text-decoration: none;
+}
+#toplinks a[href]:link:hover, #toplinks a[href]:link:visited:hover {
+   color: #006400;
+}
+
+/*** SEARCHER ***/
+
+div#searcher {
+   display: block;
+   font-size: .9em;
+   text-align: right;
+   padding: .2em 3%;
+   background-color: #eee;
+}
+
+/*** TRANSLATION LIST ***/
+
+.inner > #translations {
+   clear: both;
+   font-size: .9em;
+   text-align: left;
+   columns: 1;
+   padding: 0;
+   border-bottom: .2em solid #ddd;
+}
+.inner > #translations p {
+   padding: 0 3%;
+   margin: 0;
+}
+.inner > #translations span {
+   display: inline;
+   white-space: nowrap;
+   width: auto;
+   font-size: .9em;
+}
+.inner > #translations span a, #translations span a:visited {
+   padding: 0;
+   width: auto;
+   color: #222; text-decoration: none;
+}
+.inner > #translations span.original {
+   font-size: 1em; font-weight: bold;
+}
+
+/*** BANNER ***/
+
+div#gnu-banner { line-height: 1.2em; padding: .4em 0 .5em; }
+div#gnu-banner strong, div#gnu-banner img { vertical-align: bottom; } 
+
+/*** NAVIGATION ***/
+
+#fsf-links { background: #d0d0d0; }
+#fsf-links ul {
+   line-height: 1.8em;
+   font-weight: bold;
+   padding: 0 2%;
+}
+#fsf-links li {
+   white-space: nowrap;
+   display: inline;
+   display: inline-block;
+   line-height: 1.8em;
+   padding: .1em 0;
+   margin: 0 .2em;
+}
+#more-links {
+   float: right;
+   margin-left: 1.5em;
+}
+#fsf-links a {
+   display: inline-block;
+   font-family: "Dosis", "Noto Sans Display", "Noto Sans", "Liberation Sans",
+                sans-serif;
+   padding: .1em .4em;
+   color: #333;
+   text-decoration: none;
+}
+#fsf-links li a:hover { background: #fafafa; }
+#back-to-top {
+   float: right;
+   padding: .3em .5em;
+   background: white;
+   margin: .15em 3% 0 1.5em;
+}
+#back-to-top span { display: none; }
+
+#fsf-links + #mission-statement { border-top: 0; }

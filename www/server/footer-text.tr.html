@@ -1,39 +1,61 @@
 
-<!-- begin server/footer-text.html -->
-<div style="clear:both"></div>
-<div id="back-to-top"><a href="#navigation"><span>YUKARIYA GİT</span> &#9650;</a></div>
 
-<hr class="no-display" />
-<div id="fsf-links">
- <ul>
-  <li class="gnu"><a href="/proprietary/proprietary.html">KÖTÜ AMAÇLI YAZILIM</a></li>
-  <li class="gnu"><a href="/graphics/graphics.html">GNU&nbsp;SANATI</a></li>
-  <li class="gnu"><a href="/people/people.html">GNU&nbsp;KİM?</a></li>
-  <li class="gnu"><a href="/server/sitemap.html">SİTE HARİTASI</a></li>
-  <li><a href="//directory.fsf.org">YAZILIM&nbsp;DİZİNİ</a></li>
-  <li><a href="https://h-node.org/">DONANIM</a></li>
- </ul>
+<!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<div style="clear:both"></div>
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-container">
+ <a href="#" class="close"></a>
+ <div id="languages" class="rounded-corners">
+  <div class="backtotop">
+   <hr class="no-display" />
+   <a href="#header"><span>BAŞA DÖN </span>&#11165;</a>
+  </div>
+  <a href="#" class="close"></a>
+  <div id="set-language" class="button">
+   
+   
+   <!--#echo encoding="none" var="language_selector" -->
+Dili ayarla
+   
+   
+  <!--#echo encoding="none" var="closing_anchor" -->
+</div>
+  <p>Bu sayfa şu dillerde mevcut:</p>
+  
+ <!--#echo encoding="none" var="TRANSLATION_LIST" -->
+</div>
 </div>
 
-<!-- /fsf-links -->
+<!--#endif -->
 <div id="mission-statement">
-
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#header"><span>BAŞA DÖN </span>&#11165;</a>
+ </div>
+<div style="clear: both"></div>
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt="[FSF logosu]"/></a><strong> &ldquo;Özgür Yazılım Vakfı (FSF [Free Software Foundation]),
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[FSF logosu]&nbsp;"/></a><strong> &ldquo;Özgür Yazılım Vakfı (FSF [Free Software Foundation]),
 bilgisayar kullanıcısı özgürlüğünü desteklemek için dünya çapında bir misyon
 ile kâr amacı gütmeyen bir kuruluştur. Tüm yazılım kullanıcılarının
 haklarını savunuyoruz.&rdquo;</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join"
+<div id="support-the-fsf" class="button">
+ <a class="join"
 href="//www.fsf.org/associate/support_freedom?referrer=4052">KATIL</a> <a
 class="donate" href="//donate.fsf.org/">BAĞIŞ YAP</a> <a class="shop"
 href="//shop.fsf.org/">MAĞAZA</a>
-</p>
-
+</div>
 </div>
 
-<!-- /mission-statement -->
 <!-- end server/footer-text.html -->

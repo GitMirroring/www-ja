@@ -46,6 +46,11 @@ table td {
     padding: 0 .5em;
     border: none;
 }
+/* Suppress arrows after thumbnails in German translation. */
+#content table tr td:first-child a[href^="http://"]:after,
+#content table tr td:first-child a[href^="https://"]:after {
+   content:"";
+}
 @media (min-width: 22em) {
     table {
         width: 20.5em;
@@ -1351,7 +1356,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/03/23 14:32:01 $
+$Date: 2020/04/26 06:31:11 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

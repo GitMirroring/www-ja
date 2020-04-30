@@ -1,38 +1,60 @@
 
-<!-- begin server/footer-text.html -->
-<div style="clear:both"></div>
-<div id="back-to-top"><a href="#navigation"><span>ATAS</span> &#9650;</a></div>
 
-<hr class="no-display" />
-<div id="fsf-links">
- <ul>
-  <li class="gnu"><a href="/proprietary/proprietary.html">PERISIAN HASAD</a></li>
-  <li class="gnu"><a href="/graphics/graphics.html">SENI&nbsp;GNU</a></li>
-  <li class="gnu"><a href="/people/people.html">ORANG&nbsp;GNU?</a></li>
-  <li class="gnu"><a href="/server/sitemap.html">PETA&nbsp;LAMAN&nbsp;SESAWANG</a></li>
-  <li><a href="//directory.fsf.org">DIREKTORI&nbsp;PERISIAN</a></li>
-  <li><a href="https://h-node.org/">PERKAKASAN</a></li>
- </ul>
+<!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<div style="clear:both"></div>
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-container">
+ <a href="#" class="close"></a>
+ <div id="languages" class="rounded-corners">
+  <div class="backtotop">
+   <hr class="no-display" />
+   <a href="#header"><span>ATAS </span>&#11165;</a>
+  </div>
+  <a href="#" class="close"></a>
+  <div id="set-language" class="button">
+   
+   
+   <!--#echo encoding="none" var="language_selector" -->
+Pilih bahasa
+   
+   
+  <!--#echo encoding="none" var="closing_anchor" -->
+</div>
+  <p>Available for this page:</p>
+  
+ <!--#echo encoding="none" var="TRANSLATION_LIST" -->
+</div>
 </div>
 
-<!-- /fsf-links -->
+<!--#endif -->
 <div id="mission-statement">
-
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#header"><span>ATAS </span>&#11165;</a>
+ </div>
+<div style="clear: both"></div>
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt="[Logo FSF]"/></a><strong> &ldquo;Free Software Foundation (FSF) merupakan satu pertubuhan
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[Logo FSF]&nbsp;"/></a><strong> &ldquo;Free Software Foundation (FSF) merupakan satu pertubuhan
 bukan untung dengan satu misi sejagat untuk mempromosikan kebebasan pengguna
 komputer. Kami melindungi hak-hak semua pengguna perisian.&rdquo;</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join"
+<div id="support-the-fsf" class="button">
+ <a class="join"
 href="//www.fsf.org/associate/support_freedom?referrer=4052">SERTAI</a> <a
 class="donate" href="//donate.fsf.org/">SUMBANGAN</a> <a class="shop"
 href="//shop.fsf.org/">KEDAI</a>
-</p>
-
+</div>
 </div>
 
-<!-- /mission-statement -->
 <!-- end server/footer-text.html -->

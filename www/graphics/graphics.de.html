@@ -42,16 +42,16 @@ table {
 tr {
     display: inline-block;
     width: 18.5em;
-    margin: .5em 0;
 }
 table td {
-    padding: 0;
+    padding: 0 .5em;
     border: none;
 }
-table img {
-    margin-right: 1em;
+/* Suppress arrows after thumbnails in German translation. */
+#content table tr td:first-child a[href^="http://"]:after,
+#content table tr td:first-child a[href^="https://"]:after {
+   content:"";
 }
-
 @media (min-width: 22em) {
     table {
         width: 20.5em;
@@ -71,8 +71,7 @@ table img {
         width: 61.5em;
     }
 }
--->
-</style>
+--></style>
 
 <!--#include virtual="/graphics/po/graphics.translist" -->
 <!--#include virtual="/server/banner.de.html" -->
@@ -1393,7 +1392,7 @@ href="//savannah.gnu.org/projects/www-de">&lt;www-de&gt;</a>, 2011-2018.</div>
 <p class="unprintable"><!-- timestamp start -->
 Letzte Änderung:
 
-$Date: 2019/06/23 18:29:11 $
+$Date: 2020/04/26 06:02:13 $
 
 <!-- timestamp end -->
 </p>

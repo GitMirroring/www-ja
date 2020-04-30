@@ -35,7 +35,7 @@ h2 {
    margin: 1.2em 0 .9em;
 }
 h2.first {
-   margin-top: 1em;
+   margin-top: .9em;
 }
 
 #gnu-linux, .thumbs {
@@ -56,6 +56,9 @@ h2.first {
 .screenshot a, .thumbs .image td a {
    color: white;
 }
+.screenshot a[href]:hover, .thumbs .image td a[href]:hover {
+   background: #444;
+}
 .screenshot img {
    width: 100%;
 }
@@ -67,7 +70,7 @@ h2.first {
    width: 100%;
    display: block;
    overflow: auto;
-   padding-bottom: .2em;
+   padding-bottom: .8em;
 }
 .thumbs td {
    vertical-align: top;
@@ -86,26 +89,36 @@ h2.first {
    max-width: 100%;
    min-width: 8em;
 }
-p.btn-left a, p.btn-right a,
- p.btn-left a:visited, p.btn-right a:visited {
+
+.btn-left a[href], .btn-right a[href] {
+   display: inline-block;
+   text-align: center;
+   font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans", sans-serif;
    font-size: 1.6em;
-   padding: .4em .6em;
+   font-weight: bold;
+   text-decoration: none;
+   padding: .4em .6em .5em;
    color: #b02500;
+   background: white;
    border: .1em solid #b02500;
-   margin: .3em 0;
+   border-radius: .3em;
 }
-p.btn-left {
+.btn-left a[href]:hover, .btn-right a[href]:hover {
+   text-decoration: none;
+   color: #a42e2b;
+   background: #f6e5e1;
+   border-color: #a42e2b;
+}
+.btn-left {
    float: left;
-   margin: .7em 0;
+   margin: 2em 0;
 }
-p.btn-right {
+.btn-right {
    float: right;
-   margin: 0 0 .3em;
+   margin: 2em 0 1.5em;
 }
-p.button a:hover {
-   color: #777;
-   border-color: #777;
-}
+.btn-right a { margin-left: .7em; }
+
 .first-column p.back {
    margin-bottom: 0;
 }
@@ -128,7 +141,8 @@ h3 {
 }
 h3 img {
    height: .8em;
-   margin-left: .5em;
+   padding: .2em .5em;
+   background: white;
 }
 #blurb h4 {
    text-align: left;
@@ -184,6 +198,29 @@ h3 img {
    }
 }
 -->
+<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--
+.thumbs td {
+   border-left: 0; border-right: .5em solid white;
+}
+.btn-left {
+   float: right;
+}
+.btn-right {
+   float: left;
+}
+@media (min-width: 60em) {
+   .first-column {
+      float: right;
+   }
+   .second-column {
+      float: left;
+   }
+}-->
+<!--#endif -->
+
+
+
 
 </style>
 
@@ -210,9 +247,9 @@ GNU</a> (per la precisione, distribuzioni GNU/Linux) che sono completamente
 software libero.  <a href="#More-GNU">Altre informazioni su GNU qui
 sotto</a>.</p>
 
-<p class="button btn-left">
-  <a href="/distros/free-distros.html">Try GNU/Linux</a></p>
-<div style="clear: left"></div>
+<div class="btn-left">
+  <a href="/distros/free-distros.html">Provate GNU/Linux!</a></div>
+<div style="clear:both"></div>
 
 <div id="gnu-linux">
 <!--#if expr="$DISTRO = dragora" -->
@@ -312,20 +349,20 @@ and Inkscape (vector graphics editor)</small></p>
  </tr>
 </table>
 
-<p class="button btn-right">
-  ... or <a
+<div class="btn-right">... o <a
 href="https://directory.fsf.org/wiki/Free_Software_Directory:Free_software_replacements">
-Try parts of GNU</a></p>
-<div style="clear: right"></div>
+Provate parti di GNU</a></div>
+<div style="clear:both"></div>
 
 <h2>Cos'è il movimento per il software libero?</h2>
 
-<p>The free software movement campaigns to win for the users of computing the
-freedom that comes from free software.  Free software puts its users in
-control of their own computing.  Nonfree software puts its users under the
-power of the software's developer.  See <a
-href="https://www.fsf.org/blogs/rms/20140407-geneva-tedx-talk-free-software-free-society">
-the video explanation</a>.</p>
+<p>Il movimento per il software libero si batte per dare agli utenti di sistemi
+informatici la libertà che deriva dal software libero. Il software libero dà
+a chi lo usa il controllo delle proprie elaborazioni informatiche, mentre il
+software non libero pone chi lo usa sotto il dominio dello
+sviluppatore. &Egrave; disponibile un <a
+href="https://www.fsf.org/blogs/rms/20140407-geneva-tedx-talk-free-software-free-society">video
+di spiegazione</a> (in inglese).</p>
 
 <h2>Cos'è il Software Libero?</h2>
 
@@ -405,7 +442,7 @@ Guidelines</a></strong>.</p>
 </div>
 
 <div id="Flashes" class="emph-box white">
-<h3>Planet GNU <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>Planet GNU <a href="http://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="Feed RSS" /></a></h3>
 <div class="ltr">
 
@@ -417,15 +454,16 @@ alt="Feed RSS" /></a></h3>
 <h3>Attivatevi</h3>
 
 <ul>
-<li><strong>Support the efforts on net neutrality <a
+<li><strong>Sostenete gli sforzi per preservare la neutralità della rete in
+Europa, <a
 href="https://www.freepress.net/issues/free-open-internet/net-neutrality"
-title="Net neutrality in the United States of America">in the
-USA</a></strong>, and in your home country.</li>
+title="Neutralità della rete negli USA">negli USA</a></strong> e nei vostri
+paesi.</li>
 
-<li>Defend <a href="https://www.laquadrature.net/en/personnal-data/">
-privacy</a>, and support <a
-href="https://www.laquadrature.net/en/?s=copyright"> global copyright
-reform</a> with <a href="https://www.laquadrature.net/en/">LQDN</a>.</li>
+<li>Difendete <a href="https://www.laquadrature.net/en/personnal-data/"> la
+privacy</a> e sostenete una <a
+href="https://www.laquadrature.net/en/?s=copyright"> riforma globale del
+copyright</a> con <a href="http://www.laquadrature.net/en/">LQDN</a>.</li>
 
 <li><strong><a href="http://www.fsf.org/campaigns">Sostenete le iniziative della
 FSF</a></strong>.</li>
@@ -439,16 +477,16 @@ href="/server/takeaction.html#swpat">europeo</a>.</li>
 </div>
 
 <div id="unmaint" class="emph-box beige">
-<p><strong>Can you contribute to any of these <a
-href="//www.fsf.org/campaigns/priority-projects/">High Priority
-Areas</a>?</strong></p>
+<p><strong>Potete aiutare in una di queste <a
+href="http://www.fsf.org/campaigns/priority-projects/">Aree
+prioritarie</a>?</strong></p>
 <ul>
-  <li>Free phone operating system,</li>
-  <li>decentralization, federation and self-hosting,</li>
-  <li>free drivers, firmware and hardware designs,</li>
-  <li>real-time voice and video chat,</li>
-  <li>encourage contribution by people underrepresented in the community,</li>
-  <li>and more.</li>
+  <li>Sistemi operativi liberi per cellulari,</li>
+  <li>decentralizzazione e hosting autonomo,</li>
+  <li>driver, firmare e progetti hardware liberi,</li>
+  <li>comunicazione audio e video in tempo reale,</li>
+  <li>incoraggiare i contributi da gruppi sottorappresentati nella comunità,</li>
+  <li> e altro.</li>
 </ul>
 
 <p><strong>Can you help <a href="/server/takeaction.html#unmaint">maintain a
@@ -459,9 +497,9 @@ GNU package</a>?</strong></p>
 href="/software/freedink/">freedink</a>, <a
 href="/software/freetalk/">freetalk</a>, <a
 href="/software/halifax/">halifax</a>, <a href="/software/mcron/">mcron</a>,
-<a href="/software/quickthreads/">quickthreads</a>, are all looking for maintainers.</li>
+<a href="/software/quickthreads/">quickthreads</a>, hanno bisogno di responsabili.</li>
 
-<li>Also, these packages are looking for co-maintainers:
+<li>E questi altri cercano aiuto:
 
   <a href="/software/aspell/">aspell</a>, <a
 href="/software/bison/">bison</a>, <a href="/software/gnuae/">gnuae</a>, <a
@@ -471,7 +509,7 @@ href="/software/powerguru/">powerguru</a>, <a
 href="/software/xboard/">xboard</a>.</li>
 </ul>
 
-<p>See the package web pages for more information.</p>
+<p>Per ulteriori informazioni vedere le pagine di ciascun pacchetto.</p>
 </div>
 
 <div id="blurb" class="emph-box white">
@@ -504,9 +542,9 @@ GNU</a></strong></p>
 
 <!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.it.html" -->
-<p id="sisters">The <a href="http://www.fsf.org/">FSF</a> also has sister organizations in
-<a href="http://www.fsfe.org">Europe</a>, <a
-href="http://www.fsfla.org/">Latin America</a> and <a
+<p id="sisters">La <a href="http://www.fsf.org/">FSF</a> ha organizzazioni omologhe in <a
+href="http://www.fsfe.org">Europa</a>, <a
+href="http://www.fsfla.org/">America Latina</a> e <a
 href="http://fsf.org.in/">India</a>.<br />
 Feel free to join them!</p>
 
@@ -580,7 +618,7 @@ successive di Francesco Potortì, Alessandro Rubini, Andrea Pescetti.</div>
 <p class="unprintable"><!-- timestamp start -->
 Ultima modifica:
 
-$Date: 2020/02/25 10:31:12 $
+$Date: 2020/04/27 16:28:52 $
 
 <!-- timestamp end -->
 </p>

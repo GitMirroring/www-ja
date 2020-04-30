@@ -1,37 +1,59 @@
 
-<!-- begin server/footer-text.html -->
-<div style="clear:both"></div>
-<div id="back-to-top"><a href="#navigation"><span>TOP</span> &#9650;</a></div>
 
-<hr class="no-display" />
-<div id="fsf-links">
- <ul>
-  <li class="gnu"><a href="/proprietary/proprietary.html">惡意軟體</a></li>
-  <li class="gnu"><a href="/graphics/graphics.html">GNU&nbsp;藝術</a></li>
-  <li class="gnu"><a href="/people/people.html">GNU&nbsp;有誰？</a></li>
-  <li class="gnu"><a href="/server/sitemap.html">網站地圖</a></li>
-  <li><a href="//directory.fsf.org">自由軟體目錄</a></li>
-  <li><a href="https://h-node.org/">硬體</a></li>
- </ul>
+<!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<div style="clear:both"></div>
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-container">
+ <a href="#" class="close"></a>
+ <div id="languages" class="rounded-corners">
+  <div class="backtotop">
+   <hr class="no-display" />
+   <a href="#header"><span>回頁首頂端 </span>&#11165;</a>
+  </div>
+  <a href="#" class="close"></a>
+  <div id="set-language" class="button">
+   
+   
+   <!--#echo encoding="none" var="language_selector" -->
+設定語言
+   
+   
+  <!--#echo encoding="none" var="closing_anchor" -->
+</div>
+  <p>Available for this page:</p>
+  
+ <!--#echo encoding="none" var="TRANSLATION_LIST" -->
+</div>
 </div>
 
-<!-- /fsf-links -->
+<!--#endif -->
 <div id="mission-statement">
-
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#header"><span>回頁首頂端 </span>&#11165;</a>
+ </div>
+<div style="clear: both"></div>
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt="[FSF 標誌]"/></a><strong>「自由軟體基金會 (FSF)
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[FSF 標誌]&nbsp;"/></a><strong>「自由軟體基金會 (FSF)
 是非營利組織，以提倡全世界電腦使用者的自由為使命。我們捍衛所有軟體使用者的權利。」</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join"
+<div id="support-the-fsf" class="button">
+ <a class="join"
 href="//www.fsf.org/associate/support_freedom?referrer=4052">加入</a> <a
 class="donate" href="//donate.fsf.org/">贊助</a> <a class="shop"
-href="//shop.fsf.org/">購物</a>
-</p>
-
+href="//shop.fsf.org/">購買使用手冊及物品</a>
+</div>
 </div>
 
-<!-- /mission-statement -->
 <!-- end server/footer-text.html -->

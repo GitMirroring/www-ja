@@ -47,9 +47,12 @@ table td {
     padding: <span class="removed"><del><strong>0;</strong></del></span> <span class="inserted"><ins><em>0 .5em;</em></ins></span>
     border: none;
 }
-<span class="removed"><del><strong>table img {
-    margin-right: 1em;
-}</strong></del></span>
+<span class="inserted"><ins><em>/* Suppress arrows after thumbnails in German translation. */
+#content</em></ins></span> table <span class="removed"><del><strong>img</strong></del></span> <span class="inserted"><ins><em>tr td:first-child a[href^="http://"]:after,
+#content table tr td:first-child a[href^="https://"]:after</em></ins></span> {
+    <span class="removed"><del><strong>margin-right: 1em;</strong></del></span>
+   <span class="inserted"><ins><em>content:"";</em></ins></span>
+}
 @media (min-width: 22em) {
     table {
         width: 20.5em;
@@ -1243,7 +1246,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/03/23 14:32:01 $
+$Date: 2020/04/26 06:31:11 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

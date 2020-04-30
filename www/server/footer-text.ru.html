@@ -1,39 +1,61 @@
 
-<!-- begin server/footer-text.html -->
-<div style="clear:both"></div>
-<div id="back-to-top"><a href="#navigation"><span>НАВЕРХ</span> &#9650;</a></div>
 
-<hr class="no-display" />
-<div id="fsf-links">
- <ul>
-  <li class="gnu"><a href="/proprietary/proprietary.html">ВРЕДИТЕЛИ</a></li>
-  <li class="gnu"><a href="/graphics/graphics.html">GNU&nbsp;В&nbsp;КАРТИНКАХ</a></li>
-  <li class="gnu"><a href="/people/people.html">КТО&nbsp;МЫ?</a></li>
-  <li class="gnu"><a href="/server/sitemap.html">КАРТА&nbsp;САЙТА</a></li>
-  <li><a href="//directory.fsf.org">КАТАЛОГ&nbsp;ПРОГРАММ</a></li>
-  <li><a href="https://h-node.org/">АППАРАТУРА</a></li>
- </ul>
+<!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<div style="clear:both"></div>
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-container">
+ <a href="#" class="close"></a>
+ <div id="languages" class="rounded-corners">
+  <div class="backtotop">
+   <hr class="no-display" />
+   <a href="#header"><span>НАВЕРХ </span>&#11165;</a>
+  </div>
+  <a href="#" class="close"></a>
+  <div id="set-language" class="button">
+   
+   
+   <!--#echo encoding="none" var="language_selector" -->
+Выбор языка
+   
+   
+  <!--#echo encoding="none" var="closing_anchor" -->
+</div>
+  <p>Переводы этой страницы:</p>
+  
+ <!--#echo encoding="none" var="TRANSLATION_LIST" -->
+</div>
 </div>
 
-<!-- /fsf-links -->
+<!--#endif -->
 <div id="mission-statement">
-
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#header"><span>НАВЕРХ </span>&#11165;</a>
+ </div>
+<div style="clear: both"></div>
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt="[Эмблема ФСПО]"/></a><strong>&ldquo;Фонд свободного программного обеспечения
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[Эмблема ФСПО]&nbsp;"/></a><strong>&ldquo;Фонд свободного программного обеспечения
 (ФСПО)&nbsp;&mdash; некоммерческая организация, задачей которой является
 содействие свободе пользователей компьютеров по всему миру. Мы защищаем
 права всех пользователей программ&rdquo;.</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join"
+<div id="support-the-fsf" class="button">
+ <a class="join"
 href="//www.fsf.org/associate/support_freedom?referrer=4052">ВСТУПИТЬ</a> <a
 class="donate" href="//donate.fsf.org/">ПОЖЕРТВОВАТЬ</a> <a class="shop"
 href="//shop.fsf.org/">МАГАЗИН</a>
-</p>
-
+</div>
 </div>
 
-<!-- /mission-statement -->
 <!-- end server/footer-text.html -->

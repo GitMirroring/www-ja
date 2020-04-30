@@ -1,40 +1,62 @@
 
-<!-- begin server/footer-text.html -->
-<div style="clear:both"></div>
-<div id="back-to-top"><a href="#navigation"><span>TOP</span> &#9650;</a></div>
 
-<hr class="no-display" />
-<div id="fsf-links">
- <ul>
-  <li class="gnu"><a href="/proprietary/proprietary.html">മാൽവെയർ</a></li>
-  <li class="gnu"><a href="/graphics/graphics.html">ഗ്നു&nbsp;കല</a></li>
-  <li class="gnu"><a href="/people/people.html">ഗ്നു&nbsp;ആരൊക്കെ?</a></li>
-  <li class="gnu"><a href="/server/sitemap.html">സൈറ്റ്&nbsp;ഭൂപടം</a></li>
-  <li><a href="//directory.fsf.org">സോഫ്റ്റ്‌വെയര്‍&nbsp;പട്ടിക</a></li>
-  <li><a href="https://h-node.org/">ഹാർഡ്‌വെയർ</a></li>
- </ul>
+<!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<div style="clear:both"></div>
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-container">
+ <a href="#" class="close"></a>
+ <div id="languages" class="rounded-corners">
+  <div class="backtotop">
+   <hr class="no-display" />
+   <a href="#header"><span>മുകളിലേയ്ക്കു്  </span>&#11165;</a>
+  </div>
+  <a href="#" class="close"></a>
+  <div id="set-language" class="button">
+   
+   
+   <!--#echo encoding="none" var="language_selector" -->
+ഭാഷ സജ്ജീകരിക്കുക
+   
+   
+  <!--#echo encoding="none" var="closing_anchor" -->
+</div>
+  <p>ഈ താളിന്റെ തര്‍ജ്ജമകള്‍:</p>
+  
+ <!--#echo encoding="none" var="TRANSLATION_LIST" -->
+</div>
 </div>
 
-<!-- /fsf-links -->
+<!--#endif -->
 <div id="mission-statement">
-
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#header"><span>മുകളിലേയ്ക്കു്  </span>&#11165;</a>
+ </div>
+<div style="clear: both"></div>
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt="[എഫ്.എസ്.എഫ് ലോഗോ]"/></a><strong>&ldquo;ലോകമെമ്പാടുമുള്ള കംപ്യൂട്ടർ ഉപയോക്താക്കളുടെ സ്വാതന്ത്ര്യം
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[എഫ്.എസ്.എഫ് ലോഗോ]&nbsp;"/></a><strong>&ldquo;ലോകമെമ്പാടുമുള്ള കംപ്യൂട്ടർ ഉപയോക്താക്കളുടെ സ്വാതന്ത്ര്യം
 എന്ന ദൗത്യത്തോടുകൂടി പ്രവർത്തിക്കുന്ന ലാഭരഹിത സംഘടനയാണ്
 സ്വതന്ത്രസോഫ്റ്റ്‌വെയര്‍ പ്രസ്ഥാനം (എഫ്.എസ്.എഫ്.). എല്ലാ സോഫ്റ്റ്‌വെയര്‍
 ഉപയോക്താക്കളുടെയും അവകാശങ്ങള്‍ക്കു വേണ്ടി ഞങ്ങള്‍
 പൊരുതുന്നു.&rdquo;</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join"
+<div id="support-the-fsf" class="button">
+ <a class="join"
 href="//www.fsf.org/associate/support_freedom?referrer=4052">ചേരുക</a> <a
 class="donate" href="//donate.fsf.org/">സംഭാവന ചെയ്യുക</a> <a class="shop"
 href="//shop.fsf.org/">വാങ്ങുക</a>
-</p>
-
+</div>
 </div>
 
-<!-- /mission-statement -->
 <!-- end server/footer-text.html -->

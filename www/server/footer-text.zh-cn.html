@@ -1,36 +1,58 @@
 
-<!-- begin server/footer-text.html -->
-<div style="clear:both"></div>
-<div id="back-to-top"><a href="#navigation"><span>最顶</span> &#9650;</a></div>
 
-<hr class="no-display" />
-<div id="fsf-links">
- <ul>
-  <li class="gnu"><a href="/proprietary/proprietary.html">恶意软件</a></li>
-  <li class="gnu"><a href="/graphics/graphics.html">GNU&nbsp;艺术</a></li>
-  <li class="gnu"><a href="/people/people.html">GNU&nbsp;人物</a></li>
-  <li class="gnu"><a href="/server/sitemap.html">网站地图</a></li>
-  <li><a href="//directory.fsf.org">自由软件目录</a></li>
-  <li><a href="https://h-node.org/">硬件</a></li>
- </ul>
+<!-- begin server/footer-text.html -->
+<!--#set var="HTML_BODY" value="yes" -->
+<!--#set var="cb" value="$REQUEST_URI" -->
+<!--#if expr="$cb = /^([^?]*)[?]/" -->
+<!--#set var="cb" value="$1" -->
+<!--#endif -->
+<!--#set var="language_selector"
+ value='<a href="/server/select-language.html?callback=$cb" rel="nofollow">' -->
+<!--#set var="closing_anchor" value='</a>' -->
+<div style="clear:both"></div>
+
+<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-container">
+ <a href="#" class="close"></a>
+ <div id="languages" class="rounded-corners">
+  <div class="backtotop">
+   <hr class="no-display" />
+   <a href="#header"><span>返回顶部</span>&#11165;</a>
+  </div>
+  <a href="#" class="close"></a>
+  <div id="set-language" class="button">
+   
+   
+   <!--#echo encoding="none" var="language_selector" -->
+设置语言
+   
+   
+  <!--#echo encoding="none" var="closing_anchor" -->
+</div>
+  <p>本页可选语言：</p>
+  
+ <!--#echo encoding="none" var="TRANSLATION_LIST" -->
+</div>
 </div>
 
-<!-- /fsf-links -->
+<!--#endif -->
 <div id="mission-statement">
-
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#header"><span>返回顶部</span>&#11165;</a>
+ </div>
+<div style="clear: both"></div>
 <blockquote>
 <p style="direction:ltr; text-align:left"><a href="//www.fsf.org"><img id="fsfbanner"
-src="/graphics/fsf-logo-notext-small.png" alt="[FSF 标志]"/></a><strong>&ldquo;自由软件基金会（FSF）是一个非盈利组织。我们的使命是在全球范围内促进计算机用户的自由。我们捍卫所有软件用户的权利。&rdquo;</strong></p>
+src="/graphics/fsf-logo-notext-small.png" alt="&nbsp;[FSF 标志]&nbsp;"/></a><strong>&ldquo;自由软件基金会（FSF）是一个非盈利组织。我们的使命是在全球范围内促进计算机用户的自由。我们捍卫所有软件用户的权利。&rdquo;</strong></p>
 </blockquote>
 
-<p id="support-the-fsf" class="button">
-  <a class="join"
+<div id="support-the-fsf" class="button">
+ <a class="join"
 href="//www.fsf.org/associate/support_freedom?referrer=4052">加入</a> <a
 class="donate" href="//donate.fsf.org/">捐助</a> <a class="shop"
 href="//shop.fsf.org/">购物</a>
-</p>
-
+</div>
 </div>
 
-<!-- /mission-statement -->
 <!-- end server/footer-text.html -->

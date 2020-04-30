@@ -42,6 +42,11 @@ table td {
     padding: 0 .5em;
     border: none;
 }
+/* Suppress arrows after thumbnails in German translation. */
+#content table tr td:first-child a[href^="http://"]:after,
+#content table tr td:first-child a[href^="https://"]:after {
+   content:"";
+}
 @media (min-width: 22em) {
     table {
         width: 20.5em;
@@ -1490,7 +1495,7 @@ Commons Attribution-NoDerivs 4.0 International License</a>の条件で許諾さ�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2020/03/31 14:30:34 $
+$Date: 2020/04/26 06:31:11 $
 
 <!-- timestamp end -->
 </p>
