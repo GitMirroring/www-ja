@@ -144,7 +144,7 @@ without any warranty.
 
  *RT*
 
-     Ticket numbers for this item.
+     Ticket numbers and other references for this item.
 
  *Target* (one or more)
 

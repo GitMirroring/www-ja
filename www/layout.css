@@ -359,19 +359,18 @@ ul#edu-navigation li.current {
    #languages .backtotop { display: none; }
    #language-container:target { display: block; }
 
+   body { position: relative; }
    #language-container {
-      position: fixed;
-      left: 0;
-      top: 0;
+      position: absolute;
+      top: -3px; left: 0;
       width: 100%;
       height: 100%;
-      content: "";
    }
    #language-container > .close {
       position: absolute;
       width: 100%;
       height: 100%;
-      z-index: -1;
+      background: transparent;
    }
    #languages .close:after {
       content: "\00274E";
@@ -383,14 +382,16 @@ ul#edu-navigation li.current {
    #language-container a.close:hover { background: 0; }
 
    #languages {
+      position: relative;
+      margin-top: 4em;
+      float: right;
       overflow: auto;
       max-width: 21em;
       text-align: left;
       padding: .5em 1em;
       background: white;
       border: .2em solid #bbb;
-      margin: 3px auto;
-      box-shadow: 0 0 5em 5em #9999;
+      box-shadow: 0 0 1em 1em #9999;
    }
    #translations {
       column-width: 10em;
@@ -447,6 +448,8 @@ ul#edu-navigation li.current {
    }
    #fsf-support a { font-weight: bold; }
 
+   #languages { margin-top: 5.5em; }
+
    ul#edu-navigation { display: block; }
 }
 
@@ -469,6 +472,8 @@ ul#edu-navigation li.current {
       float: right;
       margin: 0 0 0 2em;
    }
+
+   #languages { margin-top: 8em; }
 }
 
 
@@ -1012,22 +1017,6 @@ img { vertical-align: top; }
 }
 
 
-/***************************************/
-/*  TEXT WITH NO BACKGROUND OR BORDER  */
-/***************************************/
-
-/* For comments within or at the beginning of an article. Can be used
-   with .important or .big. */
-.comment { margin: 1.5em 6%; }
-
-@media (max-width: 30em) {
-   .comment { margin: 1.5em 3%; }
-}
-
-/* Note about Free Software Free Society */
-blockquote#fsfs p { padding: .3em 0; }
-
-
 /**************************/
 /*  TEXT WITH BACKGROUND  */
 /**************************/
@@ -1104,6 +1093,22 @@ span.highlight { background: #fff1c0; }
 .announcement { border-left: .4em solid #5c5; }
 /* For important information inside an article. The border is orange. */
 .important    { border-left: .4em solid #fc7; }
+
+
+/***************************************/
+/*  TEXT WITH NO BACKGROUND OR BORDER  */
+/***************************************/
+
+/* For comments within or at the beginning of an article. Can be used
+   with .important or .big. */
+.comment { margin: 1.5em 6%; }
+
+@media (max-width: 30em) {
+   .comment { margin: 1.5em 3%; }
+}
+
+/* Note about Free Software Free Society */
+blockquote#fsfs p { padding: .3em 0; }
 
 
 /***********/

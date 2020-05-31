@@ -593,6 +593,7 @@ philosophy := 	15-years-of-free-software \
 		rms-patents \
 		rtlinux-patent \
 		savingeurope \
+		saying-no-even-once \
 		second-sight \
 		self-interest \
 		selling \
