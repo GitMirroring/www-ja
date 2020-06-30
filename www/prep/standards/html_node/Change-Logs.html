@@ -1,11 +1,11 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated November 17, 2019.
+<!-- The GNU coding standards, last updated June 12, 2020.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
-2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software
-Foundation, Inc.
+2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 Free
+Software Foundation, Inc.
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -78,7 +78,69 @@ future will know about the changes that might have introduced the bug.
 Often a new bug can be found by looking at what was recently changed.
 More importantly, change logs can help you eliminate conceptual
 inconsistencies between different parts of a program, by giving you a
-history of how the conflicting concepts arose and who they came from.
+history of how the conflicting concepts arose, who they came from, and
+why the conflicting changes were made.
+</p>
+<a name="index-software-forensics_002c-and-change-logs"></a>
+<p>Therefore, change logs should be detailed enough and accurate enough
+to provide the information commonly required for such <em>software
+forensics</em>.  Specifically, change logs should make finding answers to
+the following questions easy:
+</p>
+<ul>
+<li> What changes affected a particular source file?
+
+</li><li> Was a particular source file renamed or moved, and if so, as part of
+what change?
+
+</li><li> What changes affected a given function or macro or definition of a
+data structure?
+
+</li><li> Was a function (or a macro or the definition of a data structure)
+renamed or moved from another file, and if so, as part of which
+change?
+
+</li><li> What changes deleted a function (or macro or data structure)?
+
+</li><li> What was the rationale for a given change, and what were its main
+ideas?
+
+</li><li> Is there any additional information regarding the change, and if so,
+where can it be found?
+</li></ul>
+
+<a name="index-VCS"></a>
+<a name="index-version-control-system_002c-for-keeping-change-logs"></a>
+<p>Historically, change logs were maintained on specially formatted
+files.  Nowadays, projects commonly keep their source files under a
+<em>version control system</em> (<acronym>VCS</acronym>), such as Git,
+Subversion, or Mercurial.  If the <acronym>VCS</acronym> repository is publicly
+accessible, and changes are committed to it separately (one commit for
+each logical changeset) and record the authors of each change, then
+the information recorded by the <acronym>VCS</acronym> can be used to produce
+the change logs out of <acronym>VCS</acronym> logs, and to answer the above
+questions by using the suitable <acronym>VCS</acronym> commands.  (However, the
+<acronym>VCS</acronym> log messages still need to provide some supporting
+information, as described below.)  Projects that maintain such
+<acronym>VCS</acronym> repositories can decide not to maintain separate change
+log files, and instead rely on the <acronym>VCS</acronym> to keep the change
+logs.
+</p>
+<p>If you decide not to maintain separate change log files, you should
+still consider providing them in the release tarballs, for the benefit
+of users who&rsquo;d like to review the change logs without accessing the
+project&rsquo;s <acronym>VCS</acronym> repository.  Scripts exist that can produce
+<samp>ChangeLog</samp> files from the <acronym>VCS</acronym> logs; for example, the
+<samp>gitlog-to-changelog</samp> script, which is part of Gnulib, can do
+that for Git repositories.  In Emacs, the command <kbd>C-x v a</kbd>
+(<code>vc-update-change-log</code>) does the job of incrementally updating a
+<samp>ChangeLog</samp> file from the <acronym>VCS</acronym> logs.
+</p>
+<p>If separate change log files <em>are</em> maintained, they are normally
+called <samp>ChangeLog</samp>, and each such file covers an entire
+directory.  Each directory can have its own change log file, or a
+directory can use the change log of its parent directory&mdash;it&rsquo;s up to
+you.
 </p>
 <table class="menu" border="0" cellspacing="0">
 <tr><td align="left" valign="top">&bull; <a href="Change-Log-Concepts.html#Change-Log-Concepts" accesskey="1">Change Log Concepts</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
@@ -93,6 +155,11 @@ history of how the conflicting concepts arose and who they came from.
 </td></tr>
 </table>
 
+<hr>
+<div class="header">
+<p>
+Next: <a href="Man-Pages.html#Man-Pages" accesskey="n" rel="next">Man Pages</a>, Previous: <a href="NEWS-File.html#NEWS-File" accesskey="p" rel="prev">NEWS File</a>, Up: <a href="Documentation.html#Documentation" accesskey="u" rel="up">Documentation</a> &nbsp; [<a href="index.html#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="Index.html#Index" title="Index" rel="index">Index</a>]</p>
+</div>
 
 
 

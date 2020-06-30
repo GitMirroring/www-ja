@@ -32,13 +32,8 @@ blockquote.highlight-para { margin: 1.5em 0 0; }
    margin: auto;
 }
 
-h2 {
-   color: #333;
-   margin: 1.2em 0 .9em;
-}
-h2.first {
-   margin-top: .9em;
-}
+h2 { margin: 1.2em 0 .8em; }
+h2.first { margin-top: .9em; }
 
 #gnu-linux, .thumbs {
    text-align: center;
@@ -50,16 +45,16 @@ h2.first {
    max-width: 100%;
    margin: .5em auto;
 }
-.screenshot, .thumbs .image td {
+.screenshot {
    line-height: .8em;
    background: #444;
    padding: .2em;
 }
-.screenshot a, .thumbs .image td a {
+.screenshot a {
    color: white;
 }
-.screenshot a[href]:hover, .thumbs .image td a[href]:hover {
-   background: #444;
+.screenshot a[href]:hover, .thumbs a[href]:hover {
+   background-color: transparent;
 }
 .screenshot img {
    width: 100%;
@@ -68,30 +63,24 @@ h2.first {
    line-height: 1.2em;
    margin: .2em 0 0;
 }
-.thumbs {
+div.thumbs {
+   display: inline-block;
    width: 100%;
-   display: block;
+   white-space: nowrap;
    overflow: auto;
    padding-bottom: .8em;
 }
-.thumbs td {
+div.thumbs div {
+   display: inline-block;
    vertical-align: top;
-   padding: .1em;
-   border: 0;
-   border-left: .5em solid white;
+   white-space: normal;
+   width: 8em;
+   margin: 0 2px;
 }
-.thumbs td:first-child {
-   border: 0;
+div.thumbs img {
+   width: 100%;
+   border: 1px solid #444;
 }
-.thumbs .caption td  {
-   line-height: 1em;
-}
-.thumbs img {
-   width: 10em;
-   max-width: 100%;
-   min-width: 8em;
-}
-
 .btn-left a[href], .btn-right a[href] {
    display: inline-block;
    text-align: center;
@@ -143,8 +132,12 @@ h3 {
 }
 h3 img {
    height: .8em;
-   padding: .2em .5em;
+   vertical-align: middle;
+   padding: 0 .5em .2em;
    background: white;
+}
+#Flashes h3 a {
+   background: none;
 }
 #blurb h4 {
    text-align: left;
@@ -202,9 +195,6 @@ h3 img {
 -->
 <!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
 <!--
-.thumbs td {
-   border-left: 0; border-right: .5em solid white;
-}
 .btn-left {
    float: right;
 }
@@ -295,7 +285,8 @@ Iceweasel-UXP</small></p>
    alt="&nbsp;[Экран Parabola с рабочим столом LXDE]&nbsp;" /></a>
 </div>
 <p><small><a href="https://www.parabola.nu">Parabola&nbsp;2020</a> с <a
-href="https://lxde.org/">рабочим столом LXDE</a></small></p>
+href="http://lxde.sourceforge.net/about.html">рабочим столом
+LXDE</a></small></p>
 <!--#endif
 -->
 <!--#if expr="$DISTRO = pureos" -->
@@ -321,36 +312,55 @@ IceCat и графическим редактором Gimp</small></p>
 <!--#endif -->
 </div>
 
-<table class="thumbs">
- <tr class="image">
-  <td><a href="/home.html?distro=dragora#gnu-linux"><img
+<div class="thumbs">
+ <div>
+  <a href="/home.html?distro=dragora#gnu-linux"><img
    src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[Экран Dragora&nbsp;3.0-beta1 с оконной системой IceWM]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=guix#gnu-linux"><img
+   alt="&nbsp;[Экран Dragora&nbsp;3.0-beta1 с оконной системой IceWM]&nbsp;" /></a>
+  
+  <small>Dragora / IceWM</small>
+ </div>
+
+ <div>
+  <a href="/home.html?distro=guix#gnu-linux"><img
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
-   alt="&nbsp;[Экран Guix&nbsp;0.15 с оконной системой GNOME&nbsp;3]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=hyperbola#gnu-linux"><img
+   alt="&nbsp;[Экран Guix&nbsp;0.15 с оконной системой GNOME&nbsp;3]&nbsp;" /></a>
+  
+  <small>Guix / GNOME3</small>
+ </div>
+
+ <div>
+  <a href="/home.html?distro=hyperbola#gnu-linux"><img
    src="/distros/screenshots/hyperbola-i3-thumb.jpg"
-   alt="&nbsp;[Экран Hyperbola&nbsp;0.3 с оконной системой i3]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=parabola#gnu-linux"><img
+   alt="&nbsp;[Экран Hyperbola&nbsp;0.3 с оконной системой i3]&nbsp;" /></a>
+  
+  <small>Hyperbola / i3</small>
+ </div>
+
+ <div>
+  <a href="/home.html?distro=parabola#gnu-linux"><img
    src="/distros/screenshots/parabola2020-lxde-thumb.jpg"
-   alt="&nbsp;[Экран Parabola&nbsp;2020 с рабочим столом LXDE]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=pureos#gnu-linux"><img
+   alt="&nbsp;[Экран Parabola&nbsp;2020 с рабочим столом LXDE]&nbsp;" /></a>
+  
+  <small>Parabola / LXDE</small>
+ </div>
+
+ <div>
+  <a href="/home.html?distro=pureos#gnu-linux"><img
    src="/distros/screenshots/gnome3-thumb.jpg"
-   alt="&nbsp;[Экран PureOS&nbsp;8 с оконной системой GNOME&nbsp;3]&nbsp;" /></a></td>
-  <td><a href="/home.html?distro=trisquel#gnu-linux"><img
+   alt="&nbsp;[Экран PureOS&nbsp;8 с оконной системой GNOME&nbsp;3]&nbsp;" /></a>
+  
+  <small>PureOS / GNOME3</small>
+ </div>
+
+ <div>
+  <a href="/home.html?distro=trisquel#gnu-linux"><img
    src="/distros/screenshots/trisquel8-mate-thumb.jpg"
-   alt="&nbsp;[Экран Trisquel&nbsp;8 с оконной системой MATE]&nbsp;" /></a></td>
- </tr>
- <tr class="caption">
-  <td><small>Dragora / IceWM</small></td>
-  <td><small>Guix / GNOME3</small></td>
-  <td><small>Hyperbola / i3</small></td>
-  <td><small>Parabola / LXDE</small></td>
-  <td><small>PureOS / GNOME3</small></td>
-  <td><small>Trisquel / MATE</small></td>
- </tr>
-</table>
+   alt="&nbsp;[Экран Trisquel&nbsp;8 с оконной системой MATE]&nbsp;" /></a>
+  
+  <small>Trisquel / MATE</small>
+ </div>
+</div>
 
 <div class="btn-right">... или <a
 href="https://directory.fsf.org/wiki/Free_Software_Directory:Free_software_replacements">
@@ -441,7 +451,7 @@ href="/philosophy/kind-communication.html"> Рекомендации GNU по о
 </div>
 
 <div id="Flashes" class="emph-box white">
-<h3>GNU на планете: <a href="http://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
+<h3>GNU на планете: <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="Лента новостей" /></a></h3>
 <div class="ltr">
 
@@ -458,11 +468,11 @@ href="https://www.freepress.net/issues/free-open-internet/net-neutrality"
 title="Сетевая нейтральность в Соединенных Штатах Америки">в
 США</a></strong> и у себя дома.</li>
 
-<li>Защищайте <a href="http://www.laquadrature.net/en/personnal-data/">
+<li>Защищайте <a href="https://www.laquadrature.net/en/personnal-data/">
 конфиденциальность</a>, поддержите <a
 href="https://www.laquadrature.net/en/?s=copyright"> мировую реформу
 авторского права</a> вместе с <a
-href="http://www.laquadrature.net/en/">LQDN</a>.</li>
+href="https://www.laquadrature.net/en/">LQDN</a>.</li>
 
 <li><strong><a href="http://www.fsf.org/campaigns">Поддержите кампании
 фонда</a></strong>.</li>
@@ -614,7 +624,7 @@ Creative Commons Attribution-NoDerivs (<em>Атрибуция&nbsp;&mdash; Бе�
 <p class="unprintable"><!-- timestamp start -->
 Обновлено:
 
-$Date: 2020/04/26 06:02:36 $
+$Date: 2020/06/28 18:30:42 $
 
 <!-- timestamp end -->
 </p>

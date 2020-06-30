@@ -1,18 +1,25 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.92 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
-
 <title>Essays and Articles
 - GNU Project - Free Software Foundation</title>
-
+<link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
 <!--#include virtual="/philosophy/po/essays-and-articles.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<div class="nav">
+<a id="side-menu-button" class="switch" href="#navlinks">
+ <img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" /></a>
 
-<div id="education-content">
-
-<!--#include virtual="/philosophy/philosophy-menu.html" -->
-
-</div> <!-- id="education-content" -->
+<p class="breadcrumb">
+ <a href="/"><img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/philosophy/philosophy.html">Philosophy</a>&nbsp;/
+</p>
+</div>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -20,49 +27,13 @@
 <!--#include virtual="/server/top-addendum.html" -->
 <!--#endif -->
 <!--#endif -->
+<div style="clear: both"></div>
+<div id="last-div" class="reduced-width">
 <h2>Essays and Articles</h2>
-
-<div class="summary">
-<h3 class="no-display">Table of Contents</h3>
-<ul>
-  <li><a href="#aboutfs">About Free Software</a></li>
-  <li><a href="#aboutgnu">About the GNU Operating System</a></li>
-  <li><a href="#LicensingFreeSoftware">Licensing Free Software</a></li>
-  <li><a href="#Laws">Laws and Issues</a>
-    <ul>
-      <li><a href="#patents">Patents</a></li>
-      <li><a href="#copyright">Copyright</a></li>
-      <li><a href="#drm">Digital Restrictions Management</a></li>
-      <li><a href="#noip">The propaganda term &ldquo;Intellectual Property&rdquo;</a></li>
-      <li><a href="#ns">Network Services</a></li>
-      <li><a href="#cultural">Cultural and Social Issues</a></li>
-      <li><a href="#misc">Misc</a></li>
-    </ul></li>
-  <li><a href="#terminology">Terminology and Definitions</a></li>
-  <li><a href="#upholding">Upholding Software Freedom</a></li>
-  <li><a href="#humor">Philosophical Humor</a></li>
-</ul>
-<hr class="no-display" />
-</div>
 
 <p>This page lists a series of articles describing the philosophy of the
 free software movement, which is the motivation for our development of
 the free software operating system GNU.</p>
-
-<p>A <a href="/philosophy/latest-articles.html">list of the latest 
-published articles</a> is also available.</p>
-
-<p>
-<!-- please leave both these ID attributes here. ... -->
-<a id="TOCFreedomOrganizations">We</a>
-<a id="FreedomOrganizations">also</a>
-<!-- ... we removed this as an H$ section as it was duplicating the  -->
-<!-- same information on links.html, but it's possible that some users -->
-<!-- have the URLs bookmarked or on their pages. -len -->
-keep a list of
-<a href="/links/links.html#FreedomOrganizations">Organizations
-that Work for Freedom in
-Computer Development and Electronic Communications</a>.</p>
 
 <h3 id="aboutfs">About Free Software</h3>
 <p>
@@ -122,29 +93,9 @@ software users should be able to make use of them.</p>
       Applying the Free Software Criteria</a></li>
 </ul>
 
-<h3 id="aboutgnu">About the GNU Operating System</h3>
-
-<ul>
-  <li><a href="/gnu/initial-announcement.html">Initial announcement of
-       the GNU Operating System</a></li>
-  <li><a href="/gnu/manifesto.html">The GNU Manifesto</a></li>
-  <li><a href="/gnu/gnu-history.html">Brief history of the GNU Project</a></li>
-  <li><a href="/gnu/thegnuproject.html">The GNU Project</a>,
-      a longer and more complete description of the project and its
-      history.</li>
-  <li><a href="/fsf/fsf.html">The official website of the Free Software Foundation</a></li>
-  <li><a href="/gnu/why-gnu-linux.html">Why GNU/Linux?</a></li>
-</ul>
-
 <h3 id="LicensingFreeSoftware">Licensing Free Software</h3>
 
 <ul>
-  <li><a href="/licenses/licenses.html">General information on licensing 
-      and copyleft</a></li>
-  <li><a href="/licenses/license-list.html">A list of free and nonfree
-      licenses, with comments</a>.</li>
-  <li><a href="/licenses/gpl-faq.html">Frequently Asked Questions About 
-      the GNU Licenses</a></li>
   <li><a href="/licenses/why-not-lgpl.html">Why You Shouldn't Use the 
       Lesser GPL for Your Next Library</a></li>
   <li><a href="/licenses/copyleft.html">Copyleft</a></li>
@@ -295,10 +246,8 @@ software users should be able to make use of them.</p>
   <li><a href="/philosophy/gif.html">Why there are no GIF files on GNU web 
   pages</a>. While this story is a historical illustration of the danger of 
   software patents, these particular patents are now no longer a concern. 
-  For details of our website 
-  <a href="/server/fsf-html-style-sheet.html#UseofGraphics">
-  policies regarding GIFs</a>, see our <a href="/server/standards/">
-  web guidelines</a>.</li> 
+  For details of our website policies regarding GIFs</a>, see our <a
+  href="/server/gnu-website-guidelines.hml#UseofGraphics">web guidelines</a>.</li> 
 </ul>
 
 <h4 id="copyright">Copyright</h4>
@@ -506,9 +455,7 @@ term <a href="/philosophy/words-to-avoid.html#IntellectualProperty">
 <h4 id="misc">Misc</h4>
 
 <ul>
-  <li><a href="/philosophy/proprietary.html">Clearly established 
-  cases of proprietary software that does nasty things to the
-  users</a>.</li>
+  <li><a href="/philosophy/posting-videos.html">Posting Videos</a></li>
 
   <li><a href="/philosophy/practical.html">The advantages of free 
   software</a>.</li>
@@ -592,6 +539,8 @@ term <a href="/philosophy/words-to-avoid.html#IntellectualProperty">
 <h3 id="upholding">Upholding Software Freedom</h3>
 
 <ul>
+  <li><a href="/philosophy/saying-no-even-once.html">Saying No to unjust
+      computing even once is help</a></li>
   <li><a href="/philosophy/install-fest-devil.html">Install Fests:
       What to Do about the Deal with the Devil</a></li>
   <li><a href="/philosophy/upgrade-windows.html">What Is the Right Way to
@@ -608,14 +557,8 @@ term <a href="/philosophy/words-to-avoid.html#IntellectualProperty">
       Free Software Is Even More Important Now</a></li>
 </ul>
 
-<h3 id="humor">Philosophical humor</h3>
-
-<ul>
-<li><a href="/fun/humor.html#Philosophy">Philosophy Humor</a>.
-    We don't have to be serious <i>all</i> the time.</li>
-</ul>
-
-</div><!-- for id="content", starts in the include above -->
+</div><!-- /#last-div -->
+<!--#include virtual="/server/staging/nav-bar/test9/philosophy-menu.html" -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer">
 <div class="unprintable">
@@ -635,13 +578,13 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations README</a> for
-information on coordinating and submitting translations of this article.</p>
+information on coordinating and contributing translations of this article.</p>
 </div>
 
 <p>Copyright &copy; 1996-2020 Free Software Foundation, Inc.</p>
@@ -654,7 +597,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/01/01 14:26:20 $
+$Date: 2020/06/28 08:15:23 $
 <!-- timestamp end -->
 </p>
 </div>

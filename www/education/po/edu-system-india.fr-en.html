@@ -1,17 +1,26 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.84 -->
+<!-- Parent-Version: 1.92 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
-
 <title>The Education System in India
 - GNU Project - Free Software Foundation</title>
-
+<link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
 <!--#include virtual="/education/po/edu-system-india.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<!--#include virtual="/education/education-menu.html" -->
-<p class="edu-breadcrumb">
-<a href="/education/education.html">Education</a> &rarr;
-<a href="/education/education.html#indepth">In Depth</a> &rarr;
-The Education System in India</p>
+<div class="nav">
+<a id="side-menu-button" class="switch" href="#navlinks">
+ <img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" />
+</a>
+
+<p class="breadcrumb">
+ <a href="/"><img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/education/education.html">Education</a>&nbsp;/
+ <a href="/education/education.html#indepth">In&nbsp;Depth</a>&nbsp;/</p>
+</div>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -19,10 +28,15 @@ The Education System in India</p>
 <!--#include virtual="/server/top-addendum.html" -->
 <!--#endif -->
 <!--#endif -->
+<div style="clear: both"></div>
+<div id="last-div" class="reduced-width">
 <h2>The Education System in India</h2>
 
-<p>by <strong>Dr. V. Sasi Kumar</strong><a href="#sasi"> (1)</a></p>
+<p class="byline">by Dr. V. Sasi Kumar 
+<a href="#sasi" id="sasi-rev"><sup>[1]</sup></a></p>
+<hr class="thin" />
 
+<div class="article">
 <h3>In the Beginning</h3>
 
 <p>In ancient times, India had the Gurukula system of education in which 
@@ -71,7 +85,7 @@ the government take such a step. The expenditure by the Government of
 India on school education in recent years comes to around 3% of the GDP, 
 which is recognized to be very low.</p> 
 
-<blockquote><p>&ldquo;In recent times, several major announcements were 
+<blockquote><p><em>&ldquo;In recent times, several major announcements were 
 made for developing the poor state of affairs in education sector in 
 India, the most notable ones being the National Common Minimum Programme 
 (NCMP) of the United Progressive Alliance (UPA) government. The 
@@ -83,9 +97,9 @@ government taxes. (c) To ensure that no one is denied of education due
 to economic backwardness and poverty. (d) To make right to education a 
 fundamental right for all children in the age group 6&ndash;14 years. (e) To 
 universalize education through its flagship programmes such as Sarva 
-Siksha Abhiyan and Mid Day Meal.&rdquo; 
-<a href="http://en.wikipedia.org/wiki/Education_in_india">Wikipedia: 
-Education in India</a>.</p></blockquote>
+Siksha Abhiyan and Mid Day Meal.&rdquo;</em>
+(<a href="http://en.wikipedia.org/wiki/Education_in_india">Wikipedia:
+Education in India</a>)</p></blockquote>
 
 <h3>The School System</h3>
 
@@ -312,20 +326,31 @@ Once a few of the larger states successfully migrate to Free Software,
 it is hoped that the entire country would follow suit in a relatively 
 short time. When that happens, India could have the largest user base of 
 GNU/Linux and Free Software in general.</p>
+</div>
 
-<h4>References</h4>
-
-<p>http://www.columbia.edu/itc/mealac/pritchett/00generallinks/macaulay/txt_minute_education_1835.html<br />
-http://varnam.org/blog/2007/08/the_story_behind_macaulays_edu<br />
-http://en.wikipedia.org/wiki/Central_Board_of_Secondary_Education</p>
-
+<div class="infobox">
 <hr />
-<a id="sasi"></a><a href="http://swatantryam.blogspot.com/">V. Sasi Kumar</a> is a doctor 
-in physics and a member of the FSF India Board of Directors. He advocates 
-for Free Software and freedom of knowledge.
+<h3>References</h3>
 
-</div><!-- for id="content", starts in the include above -->
+<ul>
+ <li><a href="http://www.columbia.edu/itc/mealac/pritchett/00generallinks/macaulay/txt_minute_education_1835.html">
+Minute by the Hon'ble T. B. Macaulay, dated the 2nd February 1835</a></li>
+ <li><a href="http://varnam.org/blog/2007/08/the_story_behind_macaulays_edu">
+The Story behind Macaulay's Education Policy: Part 1</a></li>
+ <li><a href="http://en.wikipedia.org/wiki/Central_Board_of_Secondary_Education">
+Wikipedia: Central Board of Secondary Education</a></li>
+</ul>
 
+<h3>Footnote</h3>
+
+<p><a href="#sasi-rev" id="sasi">[1]</a>
+<a href="http://swatantryam.blogspot.com/">V. Sasi Kumar</a>
+is a doctor in physics and a member of the FSF India Board of Directors.
+He advocates for Free Software and freedom of knowledge.</p>
+</div>
+
+</div>
+<!--#include virtual="/education/education-menu.html" -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer">
 <div class="unprintable">
@@ -345,13 +370,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -366,7 +391,7 @@ Commons Attribution-ShareAlike 3.0 United States License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/12/31 13:04:22 $
+$Date: 2020/06/26 15:29:52 $
 <!-- timestamp end -->
 </p>
 </div>

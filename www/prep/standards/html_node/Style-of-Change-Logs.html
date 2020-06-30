@@ -1,11 +1,11 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated November 17, 2019.
+<!-- The GNU coding standards, last updated June 12, 2020.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
-2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software
-Foundation, Inc.
+2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 Free
+Software Foundation, Inc.
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -75,30 +75,47 @@ Next: <a href="Simple-Changes.html#Simple-Changes" accesskey="n" rel="next">Simp
 <p>Here are some simple examples of change log entries, starting with the
 header line that says who made the change and when it was installed,
 followed by descriptions of specific changes.  (These examples are
-drawn from Emacs and GCC.)
+drawn from Emacs.)  Keep in mind that the line which shows the date of
+the change and the author&rsquo;s name and email address is needed only in a
+separate <samp>ChangeLog</samp> file, not when the change logs are kept in a
+<acronym>VCS</acronym>.
 </p>
 <div class="example">
-<pre class="example">1998-08-17  Richard Stallman  &lt;rms@gnu.org&gt;
+<pre class="example">2019-08-29  Noam Postavsky  &lt;npostavs@gmail.com&gt;
 
-* register.el (insert-register): Return nil.
-(jump-to-register): Likewise.
+	Handle completely undecoded input in term (Bug#29918)
 
-* sort.el (sort-subr): Return nil.
+	* lisp/term.el (term-emulate-terminal): Avoid errors if the whole
+	decoded string is eight-bit characters.  Don't attempt to save the
+	string for next iteration in that case.
+	* test/lisp/term-tests.el (term-decode-partial)
+	(term-undecodable-input): New tests.
 
-* tex-mode.el (tex-bibtex-file, tex-file, tex-region):
-Restart the tex shell if process is gone or stopped.
-(tex-shell-running): New function.
+2019-06-15  Paul Eggert  &lt;eggert@cs.ucla.edu&gt;
 
-* expr.c (store_one_arg): Round size up for move_block_to_reg.
-(expand_call): Round up when emitting USE insns.
-* stmt.c (assign_parms): Round size up for move_block_from_reg.
+	Port to platforms where tputs is in libtinfow
+
+	* configure.ac (tputs_library): Also try tinfow, ncursesw (Bug#33977).
+
+2019-02-08  Eli Zaretskii  &lt;eliz@gnu.org&gt;
+
+	Improve documentation of 'date-to-time' and 'parse-time-string'
+
+	* doc/lispref/os.texi (Time Parsing): Document
+	'parse-time-string', and refer to it for the description of
+	the argument of 'date-to-time'.
+
+	* lisp/calendar/time-date.el (date-to-time): Refer in the doc
+	string to 'parse-time-string' for more information about the
+	format of the DATE argument.  (Bug#34303)
 </pre></div>
 
-<p>It&rsquo;s important to name the changed function or variable in full.  Don&rsquo;t
-abbreviate function or variable names, and don&rsquo;t combine them.
-Subsequent maintainers will often search for a function name to find all
-the change log entries that pertain to it; if you abbreviate the name,
-they won&rsquo;t find it when they search.
+<p>If you mention the names of the modified functions or variables, it&rsquo;s
+important to name them in full.  Don&rsquo;t abbreviate function or variable
+names, and don&rsquo;t combine them.  Subsequent maintainers will often
+search for a function name to find all the change log entries that
+pertain to it; if you abbreviate the name, they won&rsquo;t find it when
+they search.
 </p>
 <p>For example, some people are tempted to abbreviate groups of function
 names by writing &lsquo;<samp>* register.el ({insert,jump-to}-register)</samp>&rsquo;;
@@ -112,13 +129,22 @@ the same file.
 </p>
 <p>Break long lists of function names by closing continued lines with
 &lsquo;<samp>)</samp>&rsquo;, rather than &lsquo;<samp>,</samp>&rsquo;, and opening the continuation with
-&lsquo;<samp>(</samp>&rsquo; as in this example:
+&lsquo;<samp>(</samp>&rsquo;.  This makes highlighting in Emacs work better.
+Here is an example:
 </p>
 <div class="example">
-<pre class="example">* keyboard.c (menu_bar_items, tool_bar_items)
+<pre class="example">* src/keyboard.c (menu_bar_items, tool_bar_items)
 (Fexecute_extended_command): Deal with 'keymap' property.
 </pre></div>
 
+<p>The easiest way to add an entry to <samp>ChangeLog</samp> is with the Emacs
+command <kbd>M-x add-change-log-entry</kbd>, or its variant <kbd>C-x 4 a</kbd>
+(<code>add-change-log-entry-other-window</code>).  This automatically
+collects the name of the changed file and the changed function or
+variable, and formats a change log entry according to the conventions
+described above, leaving it up to you to describe the changes you made
+to that function or variable.
+</p>
 <p>When you install someone else&rsquo;s changes, put the contributor&rsquo;s name in
 the change log entry rather than in the text of the entry.  In other
 words, write this:
@@ -137,7 +163,24 @@ words, write this:
         * sewing.c: Make it sew.  Patch by jdoe@gnu.org.
 </pre></div>
 
+<p>When committing someone else&rsquo;s changes into a <acronym>VCS</acronym>, use the
+<acronym>VCS</acronym> features to specify the author.  For example, with Git,
+use <kbd>git commit --author=<var>author</var></kbd>.
+</p>
 <p>As for the date, that should be the date you applied the change.
+(With a <acronym>VCS</acronym>, use the appropriate command-line switches,
+e.g., <kbd>git commit --date=<var>date</var></kbd>.)
+</p>
+<p>Modern <acronym>VCS</acronym> have commands to apply changes sent via email
+(e.g., Git has <kbd>git am</kbd>); in that case the author of the changeset
+and the date it was made will be automatically gleaned from the email
+message and recorded in the repository.  If the patches are prepared
+with suitable <acronym>VCS</acronym> commands, such as <kbd>git format-patch</kbd>,
+the email message body will also have the original author of the
+changeset, so resending or forwarding the message will not interfere
+with attributing the changes to their author.  Thus, we recommend that
+you request your contributors to use commands such as <kbd>git
+format-patch</kbd> to prepare the patches.
 </p>
 <hr>
 <div class="header">

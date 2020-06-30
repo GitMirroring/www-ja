@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.84</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -21,15 +21,24 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary Jails - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;</em></ins></span>
  &lt;!--#include virtual="/proprietary/po/proprietary-jails.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
-<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
-&lt;div class="article"&gt;
-&lt;p class="edu-breadcrumb"&gt;
-&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
-Jails&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/proprietary/proprietary.html"&gt;Malware&lt;/a&gt;&nbsp;/
+ By type&nbsp;/
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -37,12 +46,14 @@ Jails&lt;/p&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
-&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Jails&lt;/h2&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;Proprietary Jails&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;div id="about-dir"&gt;
-&lt;hr class="thin" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div class="infobox"&gt;
+&lt;hr class="full-width" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
@@ -53,10 +64,11 @@ that power to the detriment of the users they ought to serve.&lt;/p&gt;
 <span class="removed"><del><strong>&lt;p&gt;Here are examples</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;p&gt;This typically takes the form</em></ins></span> of <span class="removed"><del><strong>proprietary</strong></del></span> <span class="inserted"><ins><em>malicious functionalities.&lt;/p&gt;
-&lt;hr class="thin" /&gt;
+&lt;hr class="full-width" /&gt;
 &lt;/div&gt;
 
-&lt;div id="about-page"&gt;
+&lt;div class="article"&gt;
+&lt;div class="italic"&gt;
 &lt;p&gt;The &ldquo;jails&rdquo; are malicious operating</em></ins></span> systems that are
 <span class="removed"><del><strong>&lt;em&gt;jails&lt;/em&gt;: they do not allow</strong></del></span>
 <span class="inserted"><ins><em>designed to impose censorship of which applications</em></ins></span> the user <span class="removed"><del><strong>to freely install
@@ -97,7 +109,7 @@ government.
 to serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;div id="TOC"&gt;
+&lt;div id="TOC" class="toc-inline"&gt;
 &lt;ul&gt;
   &lt;li&gt;&nbsp;&lt;a href="#apple"&gt;Apple&lt;/a&gt;&nbsp;&lt;/li&gt;
   &lt;li&gt;&nbsp;&lt;a href="#microsoft"&gt;Microsoft&lt;/a&gt;&nbsp;&lt;/li&gt;
@@ -118,35 +130,22 @@ apps developed</strong></del></span> <span class="inserted"><ins><em>MacOS be ap
 &lt;/p&gt;
 
 &lt;p&gt;The root of these wrongs are in Apple.
-If</strong></del></span> Apple <span class="removed"><del><strong>had</strong></del></span> <span class="inserted"><ins><em>first&lt;/a&gt;.&lt;/p&gt;
+If Apple had not designed the iMonsters to let Apple censor
+applications,</strong></del></span> Apple <span class="inserted"><ins><em>first&lt;/a&gt;.&lt;/p&gt;
 
     &lt;p&gt;Offering a checking service as an option could be
-    useful and would</em></ins></span> not <span class="removed"><del><strong>designed the iMonsters</strong></del></span> <span class="inserted"><ins><em>be wrong.  Requiring users</em></ins></span> to <span class="removed"><del><strong>let Apple censor
-applications,</strong></del></span> <span class="inserted"><ins><em>get
-    Apple's approval is tyranny.</em></ins></span> Apple <span class="removed"><del><strong>would not have had</strong></del></span> <span class="inserted"><ins><em>says</em></ins></span> the <span class="removed"><del><strong>power</strong></del></span> <span class="inserted"><ins><em>check will
-    only look for malware (not counting the malware that is &lt;a
-    href="/proprietary/malware-apple.html#TOC"&gt;part of
-    the operating system&lt;/a&gt;), but Apple could change that policy step
-    by step.  Or perhaps Apple will define malware</em></ins></span> to <span class="removed"><del><strong>stop</strong></del></span> <span class="inserted"><ins><em>include any app
-    that China does not like.&lt;/p&gt;
+    useful and</em></ins></span> would not <span class="removed"><del><strong>have had the power to stop</strong></del></span> <span class="inserted"><ins><em>be wrong.  Requiring</em></ins></span> users <span class="removed"><del><strong>from installing
+whatever kind of apps.&lt;/p&gt;
+&lt;/li&gt;
 
-    &lt;p&gt;For free software, this means</em></ins></span> users <span class="removed"><del><strong>from installing
-whatever kind</strong></del></span> <span class="inserted"><ins><em>will need to get Apple's
-    approval after compilation.  This amounts to a system</em></ins></span> of <span class="removed"><del><strong>apps.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>surveilling
-    the use of free programs.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-
-  <span class="removed"><del><strong>&lt;li&gt;
-	&lt;p&gt;Windows 10 S ought to be called Windows 10 J, for &ldquo;Jail&rdquo;:
-	&lt;a href="https://www.theguardian.com/technology/2017/may/03/windows-10-s-microsoft-faster-pc-comparison"&gt;only programs from</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M200803070"&gt;
-    &lt;p&gt;&lt;a href="https://en.wikipedia.org/w/index.php?title=IOS_jailbreaking&amp;oldid=835861046"&gt;
-    iOS,</em></ins></span> the <span class="removed"><del><strong>Windows Store can be
+  &lt;li&gt;
+	&lt;p&gt;Windows 10 S ought</strong></del></span> to <span class="removed"><del><strong>be called Windows 10 J, for &ldquo;Jail&rdquo;:
+	&lt;a href="https://www.theguardian.com/technology/2017/may/03/windows-10-s-microsoft-faster-pc-comparison"&gt;only programs from</strong></del></span> <span class="inserted"><ins><em>get
+    Apple's approval is tyranny. Apple says</em></ins></span> the <span class="removed"><del><strong>Windows Store can be
 	downloaded and executed&lt;/a&gt;.&lt;/p&gt;
 
-	&lt;p&gt;If</strong></del></span> <span class="inserted"><ins><em>operating system of the Apple iThings, is</em></ins></span> the <span class="removed"><del><strong>history</strong></del></span> <span class="inserted"><ins><em>prototype</em></ins></span>
-    of <span class="removed"><del><strong>iOS as</strong></del></span> a <span class="removed"><del><strong>jail is any indication, Windows 10 J
+	&lt;p&gt;If</strong></del></span> <span class="inserted"><ins><em>check will
+    only look for malware (not counting</em></ins></span> the <span class="removed"><del><strong>history of iOS as a jail</strong></del></span> <span class="inserted"><ins><em>malware that</em></ins></span> is <span class="removed"><del><strong>any indication, Windows 10 J
 	will be no better.&lt;/p&gt;
 
 	&lt;/li&gt;
@@ -154,97 +153,53 @@ whatever kind</strong></del></span> <span class="inserted"><ins><em>will need to
   &lt;li&gt;&lt;p&gt;Google Chrome, running on Windows, &lt;a href="https://www.privateinternetaccess.com/blog/2015/06/google-chrome-listening-in-to-your-room-shows-the-importance-of-privacy-defense-in-depth/"&gt;is a jail&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
   
-&lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>jail&lt;/a&gt;.  It was</em></ins></span> Apple <span class="removed"><del><strong>used its</strong></del></span> <span class="inserted"><ins><em>that introduced the practice of
-    designing general purpose computers with</em></ins></span> censorship <span class="removed"><del><strong>system to enforce Russian
-surveillance &lt;a
-href="http://www.nytimes.com/2017/01/06/technology/linkedin-blocked-in-russia.html?partner=rss&amp;emc=rss&amp;_r=0"&gt;
-by blocking distribution</strong></del></span> of <span class="removed"><del><strong>the LinkedIn app in Russia&lt;/a&gt;.&lt;/p&gt;
+&lt;li&gt;&lt;p&gt;
+Apple used its censorship system to enforce Russian
+surveillance</strong></del></span> &lt;a
+<span class="removed"><del><strong>href="http://www.nytimes.com/2017/01/06/technology/linkedin-blocked-in-russia.html?partner=rss&amp;emc=rss&amp;_r=0"&gt;
+by blocking distribution</strong></del></span>
+    <span class="inserted"><ins><em>href="/proprietary/malware-apple.html#TOC"&gt;part</em></ins></span> of
+    the <span class="removed"><del><strong>LinkedIn app in Russia&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;This is ironic because LinkedIn is a surveillance system
 itself. While subjecting its users to its own surveillance, it tries
-to protect its users from Russian surveillance, and</strong></del></span> <span class="inserted"><ins><em>application
-    programs.&lt;/p&gt;
-
-    &lt;p&gt;Here</em></ins></span> is <span class="removed"><del><strong>therefore
+to protect its users from Russian surveillance, and is therefore
 subject to Russian censorship.&lt;/p&gt;
 
-&lt;p&gt;However,</strong></del></span> <span class="inserted"><ins><em>an article about</em></ins></span> the <span class="removed"><del><strong>point here is</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="http://weblog.rogueamoeba.com/2008/03/07/code-signing-and-you/"&gt;
-    code signing&lt;/a&gt; that</em></ins></span> the <span class="removed"><del><strong>wrong of Apple's censorship of
+&lt;p&gt;However, the point here is the wrong of Apple's censorship of
 apps.&lt;/p&gt;
 &lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>iThings use to lock up the user.&lt;/p&gt;
-
-    &lt;p&gt;Curiously,</em></ins></span> Apple <span class="removed"><del><strong>used its censorship system</strong></del></span> <span class="inserted"><ins><em>is beginning</em></ins></span> to <span class="removed"><del><strong>enforce
+  &lt;li&gt;&lt;p&gt;
+Apple used its censorship system to enforce
 China's censorship &lt;a href="https://www.theguardian.com/world/2017/jan/05/apple-removes-new-york-times-app-in-china"&gt;by
-blocking distribution</strong></del></span> <span class="inserted"><ins><em>allow limited passage through the
-    walls</em></ins></span> of the <span class="removed"><del><strong>New York Times app&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+blocking distribution of the New York Times app&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
 
   &lt;li&gt;&lt;p&gt;
 Apple censors
 games, &lt;a href="http://arstechnica.com/gaming/2016/05/apple-says-game-about-palestinian-child-isnt-a-game"&gt;banning
-some games</strong></del></span> <span class="inserted"><ins><em>iThing jail: users can now install apps built</em></ins></span> from
-    <span class="inserted"><ins><em>source code, provided</em></ins></span> the <span class="removed"><del><strong>cr&hellip;app store&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>source code is written in Swift.  Users
-    cannot do this freely</em></ins></span> because <span class="removed"><del><strong>of which political
-points</strong></del></span> they <span class="removed"><del><strong>suggest. Some political points</strong></del></span> are <span class="removed"><del><strong>apparently considered
+some games from the cr&hellip;app store&lt;/a&gt; because of which political
+points they suggest. Some political points are apparently considered
 acceptable.&lt;/p&gt;
 &lt;/li&gt;
 
 &lt;li&gt;&lt;p&gt;
-Apple</strong></del></span> <span class="inserted"><ins><em>required to identify
-    themselves.</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://ifixit.org/blog/7401/ifixit-app-pulled/"&gt;
-banned</strong></del></span> <span class="inserted"><ins><em>href="https://developer.apple.com/xcode/"&gt;Here
-    are details&lt;/a&gt;. While this is</em></ins></span> a <span class="removed"><del><strong>program from</strong></del></span> <span class="inserted"><ins><em>crack in</em></ins></span> the <span class="removed"><del><strong>App Store&lt;/a&gt; because its developers
-committed</strong></del></span> <span class="inserted"><ins><em>prison walls, it is not
-    big enough to mean that</em></ins></span> the <span class="removed"><del><strong>enormity</strong></del></span> <span class="inserted"><ins><em>iThings are no longer jails.&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h4 id="apple-censorship"&gt;Examples</em></ins></span> of <span class="removed"><del><strong>disassembling some iThings.
+Apple &lt;a href="http://ifixit.org/blog/7401/ifixit-app-pulled/"&gt;
+banned a program from the App Store&lt;/a&gt; because its developers
+committed the enormity of disassembling some iThings.
 &lt;/p&gt;&lt;/li&gt;
 
-&lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>censorship by</em></ins></span> Apple <span class="removed"><del><strong>rejected an</strong></del></span> <span class="inserted"><ins><em>jails&lt;/h4&gt;
-
-&lt;ul class="blurbs"&gt;
-  &lt;li id="M201910100"&gt;
-    &lt;p&gt;Apple has &lt;a
-    href="https://www.theguardian.com/world/2019/oct/10/hong-kong-protests-apple-pulls-tracking-app-after-china-criticism"&gt;
-    banned the</em></ins></span> app that <span class="removed"><del><strong>displayed</strong></del></span> <span class="inserted"><ins><em>Hong Kong protesters use to communicate&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Obeying</em></ins></span> the <span class="removed"><del><strong>locations</strong></del></span> <span class="inserted"><ins><em>&ldquo;local laws&rdquo; about what people can do with
-    software is no excuse for censoring what software people can use.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201910070"&gt;
-    &lt;p&gt;Apple &lt;a
-    href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html"&gt;
-    censors the Taiwan flag in iOS&lt;/a&gt; on behalf</em></ins></span> of <span class="removed"><del><strong>US drone
-assassinations, giving various excuses. Each time</strong></del></span> the <span class="removed"><del><strong>developers
+&lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>operating system&lt;/a&gt;), but</em></ins></span> Apple <span class="removed"><del><strong>rejected an app</strong></del></span> <span class="inserted"><ins><em>could change</em></ins></span> that <span class="removed"><del><strong>displayed the locations of US drone
+assassinations, giving various excuses. Each time the developers
 fixed one &ldquo;problem&rdquo;, Apple complained about another.
-After</strong></del></span> <span class="inserted"><ins><em>Chinese
-    government. When</em></ins></span> the <span class="removed"><del><strong>fifth rejection,</strong></del></span> <span class="inserted"><ins><em>region is set to Hong Kong, this flag is not
-    visible in the emoji selection widget but is still accessible. When the
-    region is set to mainland China, all attempts to display it will result
-    in the &ldquo;empty emoji&rdquo; icon as if the flag never existed.&lt;/p&gt;
-
-    &lt;p&gt;Thus, not only does</em></ins></span> Apple <span class="removed"><del><strong>&lt;a href="http://mashable.com/2014/02/07/apple-app-tracks-drone-strikes/"&gt;admitted</strong></del></span> <span class="inserted"><ins><em>use the App Store as an instrument
-    of censorship,</em></ins></span> it <span class="removed"><del><strong>was censoring</strong></del></span> <span class="inserted"><ins><em>also uses</em></ins></span> the <span class="removed"><del><strong>app based on</strong></del></span> <span class="inserted"><ins><em>iThing operating system for that
-    purpose.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201905150"&gt;
-    &lt;p&gt;Users caught in</em></ins></span> the <span class="removed"><del><strong>subject matter&lt;/a&gt;.
+After the fifth rejection,</strong></del></span> <span class="inserted"><ins><em>policy step
+    by step.  Or perhaps</em></ins></span> Apple <span class="removed"><del><strong>&lt;a href="http://mashable.com/2014/02/07/apple-app-tracks-drone-strikes/"&gt;admitted
+it was censoring the</strong></del></span> <span class="inserted"><ins><em>will define malware to include any</em></ins></span> app <span class="removed"><del><strong>based on the subject matter&lt;/a&gt;.
 &lt;/p&gt;&lt;/li&gt;
 
 &lt;li&gt;&lt;p&gt;
-As</strong></del></span> <span class="inserted"><ins><em>jail</em></ins></span> of <span class="removed"><del><strong>2015, Apple</strong></del></span> <span class="inserted"><ins><em>an iMonster are</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/commentisfree/2015/sep/23/apple-anti-choice-tendencies-showing-in-app-store-reproductive-rights"&gt;systematically bans</strong></del></span>
-    <span class="inserted"><ins><em>href="https://boingboing.net/2019/05/15/brittle-security.html"&gt; sitting
-    ducks for other attackers&lt;/a&gt;, and the app censorship prevents security
-    companies from figuring out how those attacks work.&lt;/p&gt;
-
-    &lt;p&gt;Apple's censorship of</em></ins></span> apps <span class="removed"><del><strong>that endorse abortion
-rights or</strong></del></span> <span class="inserted"><ins><em>is fundamentally unjust, and</em></ins></span> would <span class="removed"><del><strong>help women find abortions&lt;/a&gt;.&lt;/p&gt;
+As of 2015, Apple &lt;a href="http://www.theguardian.com/commentisfree/2015/sep/23/apple-anti-choice-tendencies-showing-in-app-store-reproductive-rights"&gt;systematically bans apps that endorse abortion
+rights or would help women find abortions&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;
 This particular political slant &lt;a href="http://www.theguardian.com/technology/2011/dec/01/siri-abortion-apple-unintenional-omissions"&gt;
@@ -255,81 +210,137 @@ affects other Apple services&lt;/a&gt;.
 &lt;a
 href="http://www.theguardian.com/media/2016/feb/03/google-pulls-ad-blocking-app-for-samsung-phones"&gt;Google
 censored installation of Samsung's ad-blocker,&lt;/a&gt; saying that
-blocking ads</strong></del></span> <span class="inserted"><ins><em>be
-    inexcusable even if it didn't lead to security threats as well.&lt;/p&gt;
+blocking ads is &ldquo;interference&rdquo; with the sites</strong></del></span>
+    that
+<span class="removed"><del><strong>advertise (and surveil users through ads).&lt;/p&gt;
+
+&lt;p&gt;The ad-blocker is proprietary</strong></del></span> <span class="inserted"><ins><em>China does not like.&lt;/p&gt;
+
+    &lt;p&gt;For free</em></ins></span> software, <span class="removed"><del><strong>just like the program (Google
+Play) that Google used</strong></del></span> <span class="inserted"><ins><em>this means users will need</em></ins></span> to <span class="removed"><del><strong>deny access</strong></del></span> <span class="inserted"><ins><em>get Apple's
+    approval after compilation.  This amounts</em></ins></span> to <span class="removed"><del><strong>install it. Using</strong></del></span> a <span class="removed"><del><strong>nonfree program
+gives</strong></del></span> <span class="inserted"><ins><em>system of surveilling</em></ins></span>
+    the <span class="removed"><del><strong>owner power over you, and Google has exercised that power.&lt;/p&gt;
+
+&lt;p&gt;Google's censorship, unlike that</strong></del></span> <span class="inserted"><ins><em>use</em></ins></span> of <span class="removed"><del><strong>Apple and Microsoft, is not total:
+Android allows users to install apps in other ways. You can install</strong></del></span> free <span class="removed"><del><strong>programs from f-droid.org.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>programs.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li id="M201710130"&gt;
-    &lt;p&gt;Apple</em></ins></span> is <span class="removed"><del><strong>&ldquo;interference&rdquo; with</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="https://www.eff.org/deeplinks/2017/10/iranian-hardliners-want-isolated-internet"&gt;
-    censoring apps for</em></ins></span> the <span class="removed"><del><strong>sites that
-advertise (and surveil users through ads).&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>US government too&lt;/a&gt;. Specifically, it is
-    deleting apps developed by Iranians.&lt;/p&gt;</em></ins></span>
+<span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
 
-    &lt;p&gt;The <span class="removed"><del><strong>ad-blocker</strong></del></span> <span class="inserted"><ins><em>root of these wrongs</em></ins></span> is <span class="removed"><del><strong>proprietary software, just like</strong></del></span> <span class="inserted"><ins><em>in Apple. If Apple had not designed</em></ins></span>
-    the <span class="removed"><del><strong>program (Google
-Play) that Google used to deny access</strong></del></span> <span class="inserted"><ins><em>iMonsters</em></ins></span> to <span class="removed"><del><strong>install it. Using a nonfree program
-gives the owner power over you, and Google has exercised that power.&lt;/p&gt;
+  <span class="inserted"><ins><em>&lt;li id="M200803070"&gt;</em></ins></span>
+    &lt;p&gt;&lt;a <span class="removed"><del><strong>href="http://boingboing.net/2010/04/02/why-i-wont-buy-an-ipad-and-think-yo.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://en.wikipedia.org/w/index.php?title=IOS_jailbreaking&amp;oldid=835861046"&gt;</em></ins></span>
+    iOS, the operating system of the Apple iThings, is the prototype
+    of a
+<span class="removed"><del><strong>jail.&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>jail&lt;/a&gt;.</em></ins></span>  It was Apple that introduced the practice of
+    designing general <span class="removed"><del><strong>purposes</strong></del></span> <span class="inserted"><ins><em>purpose</em></ins></span> computers with censorship of application
+    programs.&lt;/p&gt;
 
-&lt;p&gt;Google's censorship, unlike that of</strong></del></span> <span class="inserted"><ins><em>let</em></ins></span> Apple <span class="removed"><del><strong>and Microsoft, is</strong></del></span> <span class="inserted"><ins><em>censor applications, Apple would</em></ins></span> not <span class="removed"><del><strong>total:
-Android allows users</strong></del></span> <span class="inserted"><ins><em>have
-    had the power</em></ins></span> to <span class="removed"><del><strong>install apps in other ways. You can install
-free programs</strong></del></span> <span class="inserted"><ins><em>stop users</em></ins></span> from <span class="removed"><del><strong>f-droid.org.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>installing whatever kind of apps.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
+<span class="removed"><del><strong>&lt;p&gt;Apple used this censorship power in 2014
+to</strong></del></span>
 
-<span class="removed"><del><strong>&lt;li&gt;
-&lt;p&gt;&lt;a href="http://boingboing.net/2010/04/02/why-i-wont-buy-an-ipad-and-think-yo.html"&gt;
-iOS,</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201707290"&gt;
-    &lt;p&gt;Apple &lt;a
-    href="https://www.nytimes.com/2017/07/29/technology/china-apple-censorhip.html"&gt;
-    deleted several VPNs from its app store for China&lt;/a&gt;, thus using its
-    own censorship power to strengthen that of</em></ins></span> the <span class="removed"><del><strong>operating</strong></del></span> <span class="inserted"><ins><em>Chinese government.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201701064"&gt;
-    &lt;p&gt;Apple used its censorship</em></ins></span> system <span class="inserted"><ins><em>to enforce Russian surveillance &lt;a
-    href="http://www.nytimes.com/2017/01/06/technology/linkedin-blocked-in-russia.html?partner=rss&amp;emc=rss&amp;_r=0"&gt;
-    by blocking distribution</em></ins></span> of the <span class="removed"><del><strong>Apple iThings,</strong></del></span> <span class="inserted"><ins><em>LinkedIn app in Russia&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;This is ironic because LinkedIn</em></ins></span> is <span class="removed"><del><strong>the prototype of</strong></del></span> a
-<span class="removed"><del><strong>jail.&lt;/a&gt;  It was Apple that introduced</strong></del></span> <span class="inserted"><ins><em>surveillance system itself.
-    While subjecting its users to its own surveillance, it tries to
-    protect its users from Russian surveillance, and is therefore subject
-    to Russian censorship.&lt;/p&gt;
-
-    &lt;p&gt;However,</em></ins></span> the <span class="removed"><del><strong>practice</strong></del></span> <span class="inserted"><ins><em>point here is the wrong</em></ins></span> of <span class="removed"><del><strong>designing
-general purposes computers with</strong></del></span> <span class="inserted"><ins><em>Apple's</em></ins></span> censorship of <span class="removed"><del><strong>application
-programs.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>apps.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201701050"&gt;</em></ins></span>
-    &lt;p&gt;Apple used <span class="removed"><del><strong>this</strong></del></span> <span class="inserted"><ins><em>its</em></ins></span> censorship <span class="removed"><del><strong>power in 2014</strong></del></span> <span class="inserted"><ins><em>system</em></ins></span> to <span class="inserted"><ins><em>enforce China's censorship</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://boingboing.net/2014/02/07/apple-yanks-last-remaining-bit.html"&gt;
-ban all bitcoin apps&lt;/a&gt; for</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.theguardian.com/world/2017/jan/05/apple-removes-new-york-times-app-in-china"&gt;
-    by blocking distribution of</em></ins></span> the <span class="removed"><del><strong>iThings for a time.  It
-also</strong></del></span> <span class="inserted"><ins><em>New York Times app&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201605190"&gt;
-    &lt;p&gt;Apple censors games,</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.gamespot.com/articles/apple-removes-game-about-growing-marijuana-from-app-store/1100-6419864/"&gt;banned
-a game about growing marijuana&lt;/a&gt;, while permitting</strong></del></span>
-    <span class="inserted"><ins><em>href="http://arstechnica.com/gaming/2016/05/apple-says-game-about-palestinian-child-isnt-a-game"&gt;
-    banning some</em></ins></span> games <span class="removed"><del><strong>about other
+    <span class="inserted"><ins><em>&lt;p&gt;Here is an article about the</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://boingboing.net/2014/02/07/apple-yanks-last-remaining-bit.html"&gt;
+ban all bitcoin apps&lt;/a&gt; for the iThings for a time.  It
+also &lt;a href="http://www.gamespot.com/articles/apple-removes-game-about-growing-marijuana-from-app-store/1100-6419864/"&gt;banned
+a game about growing marijuana&lt;/a&gt;, while permitting games about other
 crimes such as killing people.  Perhaps Apple considers killing more
 acceptable than marijuana.&lt;/p&gt;
 
 &lt;p&gt;Here is an article about
 the &lt;a href="http://weblog.rogueamoeba.com/2008/03/07/code-signing-and-you/"&gt;code
-signing&lt;/a&gt; that the iThings use to lock up the user.&lt;/p&gt;
+signing&lt;/a&gt; that</strong></del></span>
+    <span class="inserted"><ins><em>href="http://weblog.rogueamoeba.com/2008/03/07/code-signing-and-you/"&gt;
+    code signing&lt;/a&gt; that</em></ins></span> the iThings use to lock up the user.&lt;/p&gt;
 
-&lt;p&gt;Curiously, Apple is beginning to allow limited passage through the
-walls of the the iThing jail: users can now install apps built</strong></del></span> from
-<span class="removed"><del><strong>source code, provided</strong></del></span> the <span class="removed"><del><strong>source code is written in Swift.  Users
-cannot do this freely</strong></del></span> <span class="inserted"><ins><em>cr&hellip;app store&lt;/a&gt;</em></ins></span> because <span class="inserted"><ins><em>of which
-    political points</em></ins></span> they <span class="inserted"><ins><em>suggest. Some political points</em></ins></span> are <span class="removed"><del><strong>required to identify themselves.</strong></del></span> <span class="inserted"><ins><em>apparently
+    &lt;p&gt;Curiously, Apple is beginning to allow limited passage through the
+    walls of the <span class="removed"><del><strong>the</strong></del></span> iThing jail: users can now install apps built from
+    source code, provided the source code is written in Swift.  Users
+    cannot do this freely because they are <span class="removed"><del><strong>required to identify themselves.</strong></del></span> <span class="inserted"><ins><em>required to identify
+    themselves. &lt;a href="https://developer.apple.com/xcode/"&gt;Here
+    are details&lt;/a&gt;. While this is a crack in the prison walls, it is not
+    big enough to mean that the iThings are no longer jails.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h4 id="apple-censorship"&gt;Examples of censorship by Apple jails&lt;/h4&gt;
+
+&lt;ul class="blurbs"&gt;
+  &lt;li id="M201910100"&gt;
+    &lt;p&gt;Apple has &lt;a
+    href="https://www.theguardian.com/world/2019/oct/10/hong-kong-protests-apple-pulls-tracking-app-after-china-criticism"&gt;
+    banned the app that Hong Kong protesters use to communicate&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Obeying the &ldquo;local laws&rdquo; about what people can do with
+    software is no excuse for censoring what software people can use.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201910070"&gt;
+    &lt;p&gt;Apple &lt;a
+    href="https://boingboing.net/2019/10/07/apple-ios-13-1-2-for-hong-kong.html"&gt;
+    censors the Taiwan flag in iOS&lt;/a&gt; on behalf of the Chinese
+    government. When the region is set to Hong Kong, this flag is not
+    visible in the emoji selection widget but is still accessible. When the
+    region is set to mainland China, all attempts to display it will result
+    in the &ldquo;empty emoji&rdquo; icon as if the flag never existed.&lt;/p&gt;
+
+    &lt;p&gt;Thus, not only does Apple use the App Store as an instrument
+    of censorship, it also uses the iThing operating system for that
+    purpose.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201905150"&gt;
+    &lt;p&gt;Users caught in the jail of an iMonster are &lt;a
+    href="https://boingboing.net/2019/05/15/brittle-security.html"&gt; sitting
+    ducks for other attackers&lt;/a&gt;, and the app censorship prevents security
+    companies from figuring out how those attacks work.&lt;/p&gt;
+
+    &lt;p&gt;Apple's censorship of apps is fundamentally unjust, and would be
+    inexcusable even if it didn't lead to security threats as well.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201710130"&gt;
+    &lt;p&gt;Apple is &lt;a
+    href="https://www.eff.org/deeplinks/2017/10/iranian-hardliners-want-isolated-internet"&gt;
+    censoring apps for the US government too&lt;/a&gt;. Specifically, it is
+    deleting apps developed by Iranians.&lt;/p&gt;
+
+    &lt;p&gt;The root of these wrongs is in Apple. If Apple had not designed
+    the iMonsters to let Apple censor applications, Apple would not have
+    had the power to stop users from installing whatever kind of apps.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201707290"&gt;
+    &lt;p&gt;Apple &lt;a
+    href="https://www.nytimes.com/2017/07/29/technology/china-apple-censorhip.html"&gt;
+    deleted several VPNs from its app store for China&lt;/a&gt;, thus using its
+    own censorship power to strengthen that of the Chinese government.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201701064"&gt;
+    &lt;p&gt;Apple used its censorship system to enforce Russian surveillance &lt;a
+    href="http://www.nytimes.com/2017/01/06/technology/linkedin-blocked-in-russia.html?partner=rss&amp;emc=rss&amp;_r=0"&gt;
+    by blocking distribution of the LinkedIn app in Russia&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;This is ironic because LinkedIn is a surveillance system itself.
+    While subjecting its users to its own surveillance, it tries to
+    protect its users from Russian surveillance, and is therefore subject
+    to Russian censorship.&lt;/p&gt;
+
+    &lt;p&gt;However, the point here is the wrong of Apple's censorship of
+    apps.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201701050"&gt;
+    &lt;p&gt;Apple used its censorship system to enforce China's censorship &lt;a
+    href="https://www.theguardian.com/world/2017/jan/05/apple-removes-new-york-times-app-in-china"&gt;
+    by blocking distribution of the New York Times app&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201605190"&gt;
+    &lt;p&gt;Apple censors games, &lt;a
+    href="http://arstechnica.com/gaming/2016/05/apple-says-game-about-palestinian-child-isnt-a-game"&gt;
+    banning some games from the cr&hellip;app store&lt;/a&gt; because of which
+    political points they suggest. Some political points are apparently
     considered acceptable.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -442,11 +453,13 @@ for this fact.  Please inform us if you know of <span class="removed"><del><stro
 &lt;/p&gt;
 &lt;/li&gt;
 
-&lt;/ul&gt;</strong></del></span> <span class="inserted"><ins><em>one.&lt;/p&gt;
+&lt;/ul&gt;
 
-&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;&lt;!-- for id="content", starts in the include above</strong></del></span> <span class="inserted"><ins><em>one.&lt;/p&gt;
+&lt;/div&gt;
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+&lt;/div&gt;
+&lt;!--#include virtual="/proprietary/proprietary-menu.html"</em></ins></span> --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -466,13 +479,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -493,7 +506,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, 2016, <span class="removed"><del><strong>2017</strong></del></span> <span class="inserted"><ins><em>2017, 2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2014, 2015, 2016, 2017</strong></del></span> <span class="inserted"><ins><em>2014-2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 <span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</strong></del></span>
@@ -504,7 +517,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/11/18 15:05:18 $
+$Date: 2020/06/24 05:37:12 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

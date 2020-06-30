@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -21,15 +21,24 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary Sabotage - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;</em></ins></span>
 &lt;!--#include virtual="/proprietary/po/proprietary-sabotage.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-<span class="removed"><del><strong>&lt;h2&gt;Proprietary Sabotage&lt;/h2&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
-&lt;div class="article"&gt;
-&lt;p class="edu-breadcrumb"&gt;</em></ins></span>
-&lt;a <span class="removed"><del><strong>href="/proprietary/proprietary.html"&gt;Other examples of proprietary</strong></del></span> <span class="inserted"><ins><em>href="/proprietary/proprietary.html"&gt;Proprietary</em></ins></span> malware&lt;/a&gt; <span class="inserted"><ins><em>&rarr;
-Sabotage&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/proprietary/proprietary.html"&gt;Malware&lt;/a&gt;&nbsp;/
+ By type&nbsp;/
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -37,23 +46,28 @@ Sabotage&lt;/p&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
-&lt;h2 id="main-heading"&gt;Proprietary Sabotage&lt;/h2&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;Proprietary Sabotage&lt;/h2&gt;
 
-&lt;div id="about-dir"&gt;
-&lt;hr class="thin" /&gt;</em></ins></span>
+<span class="removed"><del><strong>&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;div class="infobox"&gt;
+&lt;hr class="full-width" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
-href="/philosophy/free-software-even-more-important.html"&gt;that is the
-basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and manufacturers</em></ins></span> often exercise
-that power to the
-<span class="removed"><del><strong>detriment of</strong></del></span> <span class="inserted"><ins><em>detriment of the users they ought to serve.&lt;/p&gt;
+<span class="removed"><del><strong>href="/philosophy/free-software-even-more-important.html"&gt;that is</strong></del></span>
+<span class="inserted"><ins><em>href="/philosophy/free-software-even-more-important.html"&gt;that is the
+basic injustice&lt;/a&gt;. The developers and manufacturers often exercise
+that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
 &lt;p&gt;This typically takes the form of malicious functionalities.&lt;/p&gt;
-&lt;hr class="thin" /&gt;
+&lt;hr class="full-width" /&gt;
 &lt;/div&gt;
 
-&lt;div id="about-page"&gt;
+&lt;div class="article"&gt;
+&lt;div class="italic"&gt;
 &lt;p&gt;Some malicious functionalities mediate sabotage, i.e. abusive
 interference of the developer into the use of the software, with harmful
 consequences for the users. Examples of such situations are listed below.&lt;/p&gt;
@@ -332,8 +346,10 @@ to serve as specific substantiation.&lt;/p&gt;
     brick it if an &ldquo;unauthorized&rdquo; repair shop fixes it&lt;/a&gt;.
     &ldquo;Unauthorized&rdquo; essentially means anyone besides Apple.&lt;/p&gt;
 
-    &lt;p&gt;&lt;small&gt;(The article uses the term &ldquo;lock&rdquo;
-    to describe</em></ins></span> the <span class="removed"><del><strong>users they ought</strong></del></span> <span class="inserted"><ins><em>DRM, but we prefer</em></ins></span> to <span class="removed"><del><strong>serve.&lt;/p&gt;
+    &lt;p&gt;&lt;small&gt;(The article uses</em></ins></span> the
+<span class="removed"><del><strong>basic injustice&lt;/a&gt;. The developers often exercise that power</strong></del></span> <span class="inserted"><ins><em>term &ldquo;lock&rdquo;</em></ins></span>
+    to <span class="inserted"><ins><em>describe</em></ins></span> the
+<span class="removed"><del><strong>detriment of the users they ought</strong></del></span> <span class="inserted"><ins><em>DRM, but we prefer</em></ins></span> to <span class="removed"><del><strong>serve.&lt;/p&gt;
 
 &lt;p&gt;Here are examples of proprietary software that has something
 worse than a back door.&lt;/p&gt;
@@ -598,7 +614,10 @@ alternative compatible chips&lt;/a&gt; so that they no longer work. Microsoft is
     &lt;p&gt;A person or company has the right to cease to work on a particular
     program; the wrong here is Microsoft does this after having made the
     users dependent on Microsoft, because they are not free to ask anyone
-    else to <span class="removed"><del><strong>work</strong></del></span> <span class="inserted"><ins><em>work on the program for them.&lt;/p&gt;
+    else to work on the program for <span class="removed"><del><strong>them.
+&lt;/p&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>them.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201503210"&gt;
@@ -630,10 +649,7 @@ alternative compatible chips&lt;/a&gt; so that they no longer work. Microsoft is
     href="http://www.techdirt.com/articles/20140511/17430627199/lg-will-take-smart-out-your-smart-tv-if-you-dont-agree-to-share-your-viewing-search-data-with-third-parties.shtml"&gt;
     disabled network features&lt;/a&gt; on &lt;em&gt;previously purchased&lt;/em&gt;
     &ldquo;smart&rdquo; TVs, unless the purchasers agreed to let LG begin
-    to snoop</em></ins></span> on <span class="removed"><del><strong>the program for them.
-&lt;/p&gt;&lt;/li&gt;
-
-&lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>them and distribute their personal data.&lt;/p&gt;
+    to snoop on them and distribute their personal data.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201401190"&gt;
@@ -729,10 +745,13 @@ begin to snoop on them and distribute their personal data.
     &lt;p&gt;In 2014, &lt;a
 <span class="removed"><del><strong>href="http://www.computerworld.com/article/2494794/malware-vulnerabilities/oracle-will-continue-to-bundle--crapware--with-java.html"&gt;Oracle</strong></del></span>
     <span class="inserted"><ins><em>href="https://www.computerworld.com/article/2494794/oracle-will-continue-to-bundle--crapware--with-java.html"&gt;
-    Oracle</em></ins></span> insisted on continuing this <span class="removed"><del><strong>practice.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>practice&lt;/a&gt;.&lt;/p&gt;
+    Oracle</em></ins></span> insisted on continuing this <span class="removed"><del><strong>practice.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>practice&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
+<span class="removed"><del><strong>&lt;/ul&gt;
 
-  &lt;li id="M201003300"&gt;
+&lt;/div&gt;&lt;!--</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201003300"&gt;
     &lt;p&gt;Sony &lt;a
     href="https://www.eff.org/deeplinks/2010/03/sony-steals-feature-from-your-playstation-3"&gt;sabotaged
     the Playstation 3&lt;/a&gt; with a firmware downgrade that removed the
@@ -744,7 +763,7 @@ begin to snoop on them and distribute their personal data.
 
     &lt;p&gt;In a court settlement Sony is &lt;a
     href="http://arstechnica.com/tech-policy/2016/06/if-you-used-to-run-linux-on-your-ps3-you-could-get-55-from-sony/"&gt;
-    now paying for the sabotage&lt;/a&gt;.&lt;/p&gt;
+    now paying</em></ins></span> for <span class="removed"><del><strong>id="content", starts in</strong></del></span> the <span class="removed"><del><strong>include above</strong></del></span> <span class="inserted"><ins><em>sabotage&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M200709270"&gt;
@@ -753,13 +772,13 @@ begin to snoop on them and distribute their personal data.
     An Apple firmware &ldquo;upgrade&rdquo; bricked iPhones that had been
     unlocked&lt;/a&gt;.  The &ldquo;upgrade&rdquo; also deactivated applications
     not approved by &lt;a href="/proprietary/proprietary-jails.html"&gt;Apple
-    censorship&lt;/a&gt;.  All this was apparently intentional.&lt;/p&gt;</em></ins></span>
+    censorship&lt;/a&gt;.  All this was apparently intentional.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
+&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
-
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+&lt;/div&gt;
+&lt;!--#include virtual="/proprietary/proprietary-menu.html"</em></ins></span> --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -779,13 +798,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -806,7 +825,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2013, 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2016, 2017, 2018, 2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2013, <span class="removed"><del><strong>2015, 2016</strong></del></span> <span class="inserted"><ins><em>2015-2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 <span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</strong></del></span>
@@ -817,7 +836,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/02/15 15:02:46 $
+$Date: 2020/06/24 05:37:12 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

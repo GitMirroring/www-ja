@@ -47,7 +47,7 @@ GNU Coding Standards
   6.6 Printed Manuals
   6.7 The NEWS File
   6.8 Change Logs
-    6.8.1 Change Log Concepts
+    6.8.1 Change Log Concepts and Conventions
     6.8.2 Style of Change Logs
     6.8.3 Simple Changes
     6.8.4 Conditional Changes
@@ -71,11 +71,12 @@ Index
 GNU Coding Standards
 ********************
 
-The GNU coding standards, last updated November 17, 2019.
+The GNU coding standards, last updated June 12, 2020.
 
    Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000,
 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012,
-2013, 2014, 2015, 2016, 2017, 2018, 2019 Free Software Foundation, Inc.
+2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 Free Software Foundation,
+Inc.
 
    Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -136,8 +137,8 @@ maintainable by others.
 coding standards for a trivial program.
 <https://www.gnu.org/software/hello/hello.html>.
 
-   This release of the GNU Coding Standards was last updated November
-17, 2019.
+   This release of the GNU Coding Standards was last updated June 12,
+2020.
 
 2 Keeping Free Software Free
 ****************************
@@ -261,7 +262,7 @@ when designing your program.
 ==========================
 
 When you want to use a language that gets compiled and runs at high
-speed, the best language to use is C. C++ is ok too, but please don't
+speed, the best language to use is C.  C++ is ok too, but please don't
 make heavy use of templates.  So is Java, if you compile it.
 
    When highest efficiency is not required, other languages commonly
@@ -274,7 +275,7 @@ the more users are able to extend and combine them (*note (guile)The
 Emacs Thesis::).
 
    Many programs are designed to be extensible: they include an
-interpreter for a language that is higher level than C. Often much of
+interpreter for a language that is higher level than C.  Often much of
 the program is written in that language, too.  The Emacs editor
 pioneered this technique.
 
@@ -762,7 +763,7 @@ name in the directories in 'PATH', interpreting '.' as the working
 directory that was current when the program started.
 
    If this procedure finds the executable, we call the directory it was
-found in the "iinvocation directory".  The program should check for the
+found in the "invocation directory".  The program should check for the
 presence in that directory of the associated files it needs.
 
    If the program's executable is normally built in a subdirectory of
@@ -816,7 +817,7 @@ separate program which invokes the command-line program.)  This is so
 that the same jobs can be done from scripts.
 
    Please also consider providing a D-bus interface for use from other
-running programs, such as within GNOME. (GNOME used to use CORBA for
+running programs, such as within GNOME.  (GNOME used to use CORBA for
 this, but that is being phased out.)  In addition, consider providing a
 library interface (for use from C), and perhaps a keyboard-driven
 console interface (for use by users from console mode).  Once you are
@@ -2642,7 +2643,7 @@ versions.  For a GNU program, this kind of portability is desirable, but
 not paramount.
 
    The primary purpose of GNU software is to run on top of the GNU
-kernel, compiled with the GNU C compiler, on various types of CPU. So
+kernel, compiled with the GNU C compiler, on various types of CPU.  So
 the kinds of portability that are absolutely necessary are quite
 limited.  But it is important to support Linux-based GNU systems, since
 they are the form of GNU that is popular.
@@ -2663,7 +2664,7 @@ written.
    Avoid using the format of semi-internal data bases (e.g.,
 directories) when there is a higher-level alternative ('readdir').
 
-   As for systems that are not like Unix, such as MSDOS, Windows, VMS,
+   As for systems that are not like Unix, such as MS-DOS, Windows, VMS,
 MVS, and older Macintosh systems, supporting them is often a lot of
 work.  When that is the case, it is better to spend your time adding
 features that will be useful on GNU and GNU/Linux, rather than on
@@ -3187,7 +3188,7 @@ non-copyleft license, to avoid taking up space with a long license.
 explanation of how to employ the GFDL.
 
    Note that it is not obligatory to include a copy of the GNU GPL or
-GNU LGPL in a manual whose license is neither the GPL nor the LGPL. It
+GNU LGPL in a manual whose license is neither the GPL nor the LGPL.  It
 can be a good idea to include the program's license in a large manual;
 in a short manual, whose size would be increased considerably by
 including the program's license, it is probably better not to include
@@ -3237,10 +3238,63 @@ future will know about the changes that might have introduced the bug.
 Often a new bug can be found by looking at what was recently changed.
 More importantly, change logs can help you eliminate conceptual
 inconsistencies between different parts of a program, by giving you a
-history of how the conflicting concepts arose and who they came from.
+history of how the conflicting concepts arose, who they came from, and
+why the conflicting changes were made.
 
-6.8.1 Change Log Concepts
--------------------------
+   Therefore, change logs should be detailed enough and accurate enough
+to provide the information commonly required for such "software
+forensics".  Specifically, change logs should make finding answers to
+the following questions easy:
+
+   * What changes affected a particular source file?
+
+   * Was a particular source file renamed or moved, and if so, as part
+     of what change?
+
+   * What changes affected a given function or macro or definition of a
+     data structure?
+
+   * Was a function (or a macro or the definition of a data structure)
+     renamed or moved from another file, and if so, as part of which
+     change?
+
+   * What changes deleted a function (or macro or data structure)?
+
+   * What was the rationale for a given change, and what were its main
+     ideas?
+
+   * Is there any additional information regarding the change, and if
+     so, where can it be found?
+
+   Historically, change logs were maintained on specially formatted
+files.  Nowadays, projects commonly keep their source files under a
+"version control system" (VCS), such as Git, Subversion, or Mercurial.
+If the VCS repository is publicly accessible, and changes are committed
+to it separately (one commit for each logical changeset) and record the
+authors of each change, then the information recorded by the VCS can be
+used to produce the change logs out of VCS logs, and to answer the above
+questions by using the suitable VCS commands.  (However, the VCS log
+messages still need to provide some supporting information, as described
+below.)  Projects that maintain such VCS repositories can decide not to
+maintain separate change log files, and instead rely on the VCS to keep
+the change logs.
+
+   If you decide not to maintain separate change log files, you should
+still consider providing them in the release tarballs, for the benefit
+of users who'd like to review the change logs without accessing the
+project's VCS repository.  Scripts exist that can produce 'ChangeLog'
+files from the VCS logs; for example, the 'gitlog-to-changelog' script,
+which is part of Gnulib, can do that for Git repositories.  In Emacs,
+the command 'C-x v a' ('vc-update-change-log') does the job of
+incrementally updating a 'ChangeLog' file from the VCS logs.
+
+   If separate change log files _are_ maintained, they are normally
+called 'ChangeLog', and each such file covers an entire directory.  Each
+directory can have its own change log file, or a directory can use the
+change log of its parent directory--it's up to you.
+
+6.8.1 Change Log Concepts and Conventions
+-----------------------------------------
 
 You can think of the change log as a conceptual "undo list" which states
 how earlier versions were different from the current version.  People
@@ -3248,26 +3302,27 @@ can see the current version; they don't need the change log to tell them
 what is in it.  What they want from a change log is a clear explanation
 of how the earlier version differed.  Each "entry" in a change log
 describes either an individual change or the smallest batch of changes
-that belong together, also known as a "change set".
+that belong together, also known as a "changeset".
 
-   It is a good idea to start the change log entry with a description of
-the overall change.  This should be as long as needed to give a clear
-description.
+   It is a good idea to start the change log entry with a "header line":
+a single line that is a complete sentence which summarizes the
+changeset.  If you keep the change log in a VCS, this should be a
+requirement, as VCS commands that show the change log in abbreviated
+form, such as 'git log --oneline', treat the header line specially.  (In
+a 'ChangeLog' file, the header line follows a line that says who was the
+author of the change and when it was installed.)
 
-   Then give a list of names of the entities or definitions that you
-changed, according to the files they are in, and what was changed in
-each one.  *Note Style of Change Logs::.
-
-   The change log file is normally called 'ChangeLog' and covers an
-entire directory.  Each directory can have its own change log, or a
-directory can use the change log of its parent directory--it's up to
-you.
-
-   Instead of using a file named 'ChangeLog', you can record the change
-log information as log entries in a version control system such as RCS
-or CVS. This can be converted automatically to a 'ChangeLog' file using
-'rcs2log'; in Emacs, the command 'C-x v a' ('vc-update-change-log') does
-the job.
+   Follow the change log entry's header line with a description of the
+overall change.  This should be as long as needed to give a clear
+description.  Pay special attention to aspects of the changeset not
+easily gleaned from the diffs or from the names of modified files and
+functions: the overall idea of the change and the need for it, and the
+relations, if any, between changes made to different files/functions.
+If the change or its reasons were discussed on some public forum, such
+as the project's issue tracker or mailing list, it is a good idea to
+summarize the main points of that discussion in the change's
+description, and include a pointer to that discussion or the issue ID
+for those who'd like to read it in full.
 
    The best place to explain how parts of the new code work with other
 code is in comments in the code, not in the change log.
@@ -3281,13 +3336,70 @@ iterative, but that failed when MUMBLE was a tree."  (Though such a
 simple reason would not need this kind of explanation.)
 
    The best place for other kinds of explanation of the change is in the
-change log entry.
+change log entry.  In particular, comments usually will not say why some
+code was deleted or moved to another place--that belongs to the
+description of the change which did that.
 
-   The easiest way to add an entry to 'ChangeLog' is with the Emacs
-command 'M-x add-change-log-entry'.  An individual change should have an
-asterisk, the name of the changed file, and then in parentheses the name
-of the changed functions, variables or whatever, followed by a colon.
-Then describe the changes you made to that function or variable.
+   Following the free-text description of the change, it is a good idea
+to give a list of names of the entities or definitions that you changed,
+according to the files they are in, and what was changed in each one.
+*Note Style of Change Logs::.  If a project uses a modern VCS to keep
+the change log information, as described in *note Change Logs::,
+explicitly listing the files and functions that were changed is not
+strictly necessary, and in some cases (like identical mechanical changes
+in many places) even tedious.  It is up to you to decide whether to
+allow your project's developers to omit the list of changed files and
+functions from the log entries, and whether to allow such omissions
+under some specific conditions.  However, while making this decision,
+please consider the following benefits of providing the list of changed
+entities with each change:
+
+   * Generation of useful 'ChangeLog' files from VCS logs becomes more
+     difficult if the change log entries don't list the modified
+     functions/macros, because VCS commands cannot reliably reproduce
+     their names from the commit information alone.  For example, when
+     there is a change in the header part of a function definition, the
+     heading of the diff hunk as shown in the VCS log commands will name
+     the wrong function as being modified (usually, the function defined
+     before the one being modified), so using those diffs to glean the
+     names of the modified functions will produce inaccurate results.
+     You will need to use specialized scripts, such as gnulib's
+     'vcs-to-changelog.py', mentioned below, to solve these
+     difficulties, and make sure it supports the source languages used
+     by your project.
+
+   * While modern VCS commands, such as Git's 'git log -L' and 'git log
+     -G', provide powerful means for finding changes that affected a
+     certain function or macro or data structure (and thus might make
+     'ChangeLog' files unnecessary if you have the repository
+     available), they can sometimes fail.  For example, 'git log -L'
+     doesn't support syntax of some programming languages out of the
+     box.  Mentioning the modified functions/macros explicitly allows
+     finding the related changes simply and reliably.
+
+   * Some VCS commands have difficulties or limitations when tracking
+     changes across file moves or renames.  Again, if the entities are
+     mentioned explicitly, those difficulties can be overcome.
+
+   * Users that review changes using the generated 'ChangeLog' files may
+     not have the repository and the VCS commands available to them.
+     Naming the modified entities alleviates that problem.
+
+For these reasons, providing lists of modified files and functions with
+each change makes the change logs more useful, and we therefore
+recommend to include them whenever possible and practical.
+
+   It is also possible to generate the lists naming the modified
+entities by running a script.  One such script is 'mklog.py' (written in
+Python 3); it is used by the 'GCC' project.  Gnulib provides another
+variant of such a script, called 'vcs-to-changelog.py', part of the
+'vcs-to-changelog' module.  Note that these scripts currently support
+fewer programming languages than the manual commands provided by Emacs
+(*note Style of Change Logs::).  Therefore, the above mentioned method
+of generating the 'ChangeLog' file from the VCS commit history, for
+instance via the 'gitlog-to-changelog' script, usually gives better
+results--provided that the contributors stick to providing good commit
+messages.
 
 6.8.2 Style of Change Logs
 --------------------------
@@ -3295,28 +3407,43 @@ Then describe the changes you made to that function or variable.
 Here are some simple examples of change log entries, starting with the
 header line that says who made the change and when it was installed,
 followed by descriptions of specific changes.  (These examples are drawn
-from Emacs and GCC.)
+from Emacs.)  Keep in mind that the line which shows the date of the
+change and the author's name and email address is needed only in a
+separate 'ChangeLog' file, not when the change logs are kept in a VCS.
 
-     1998-08-17  Richard Stallman  <rms@gnu.org>
+     2019-08-29  Noam Postavsky  <npostavs@gmail.com>
 
-     * register.el (insert-register): Return nil.
-     (jump-to-register): Likewise.
+     	Handle completely undecoded input in term (Bug#29918)
 
-     * sort.el (sort-subr): Return nil.
+     	* lisp/term.el (term-emulate-terminal): Avoid errors if the whole
+     	decoded string is eight-bit characters.  Don't attempt to save the
+     	string for next iteration in that case.
+     	* test/lisp/term-tests.el (term-decode-partial)
+     	(term-undecodable-input): New tests.
 
-     * tex-mode.el (tex-bibtex-file, tex-file, tex-region):
-     Restart the tex shell if process is gone or stopped.
-     (tex-shell-running): New function.
+     2019-06-15  Paul Eggert  <eggert@cs.ucla.edu>
 
-     * expr.c (store_one_arg): Round size up for move_block_to_reg.
-     (expand_call): Round up when emitting USE insns.
-     * stmt.c (assign_parms): Round size up for move_block_from_reg.
+     	Port to platforms where tputs is in libtinfow
 
-   It's important to name the changed function or variable in full.
-Don't abbreviate function or variable names, and don't combine them.
-Subsequent maintainers will often search for a function name to find all
-the change log entries that pertain to it; if you abbreviate the name,
-they won't find it when they search.
+     	* configure.ac (tputs_library): Also try tinfow, ncursesw (Bug#33977).
+
+     2019-02-08  Eli Zaretskii  <eliz@gnu.org>
+
+     	Improve documentation of 'date-to-time' and 'parse-time-string'
+
+     	* doc/lispref/os.texi (Time Parsing): Document
+     	'parse-time-string', and refer to it for the description of
+     	the argument of 'date-to-time'.
+
+     	* lisp/calendar/time-date.el (date-to-time): Refer in the doc
+     	string to 'parse-time-string' for more information about the
+     	format of the DATE argument.  (Bug#34303)
+
+   If you mention the names of the modified functions or variables, it's
+important to name them in full.  Don't abbreviate function or variable
+names, and don't combine them.  Subsequent maintainers will often search
+for a function name to find all the change log entries that pertain to
+it; if you abbreviate the name, they won't find it when they search.
 
    For example, some people are tempted to abbreviate groups of function
 names by writing '* register.el ({insert,jump-to}-register)'; this is
@@ -3329,11 +3456,19 @@ file name and the asterisk when successive individual changes are in the
 same file.
 
    Break long lists of function names by closing continued lines with
-')', rather than ',', and opening the continuation with '(' as in this
-example:
+')', rather than ',', and opening the continuation with '('.  This makes
+highlighting in Emacs work better.  Here is an example:
 
-     * keyboard.c (menu_bar_items, tool_bar_items)
+     * src/keyboard.c (menu_bar_items, tool_bar_items)
      (Fexecute_extended_command): Deal with 'keymap' property.
+
+   The easiest way to add an entry to 'ChangeLog' is with the Emacs
+command 'M-x add-change-log-entry', or its variant 'C-x 4 a'
+('add-change-log-entry-other-window').  This automatically collects the
+name of the changed file and the changed function or variable, and
+formats a change log entry according to the conventions described above,
+leaving it up to you to describe the changes you made to that function
+or variable.
 
    When you install someone else's changes, put the contributor's name
 in the change log entry rather than in the text of the entry.  In other
@@ -3349,13 +3484,36 @@ rather than this:
 
              * sewing.c: Make it sew.  Patch by jdoe@gnu.org.
 
+   When committing someone else's changes into a VCS, use the VCS
+features to specify the author.  For example, with Git, use 'git commit
+--author=AUTHOR'.
+
    As for the date, that should be the date you applied the change.
+(With a VCS, use the appropriate command-line switches, e.g., 'git
+commit --date=DATE'.)
+
+   Modern VCS have commands to apply changes sent via email (e.g., Git
+has 'git am'); in that case the author of the changeset and the date it
+was made will be automatically gleaned from the email message and
+recorded in the repository.  If the patches are prepared with suitable
+VCS commands, such as 'git format-patch', the email message body will
+also have the original author of the changeset, so resending or
+forwarding the message will not interfere with attributing the changes
+to their author.  Thus, we recommend that you request your contributors
+to use commands such as 'git format-patch' to prepare the patches.
 
 6.8.3 Simple Changes
 --------------------
 
 Certain simple kinds of changes don't need much detail in the change
 log.
+
+   If the description of the change is short enough, it can serve as its
+own header line:
+
+     2019-08-29  Eli Zaretskii  <eliz@gnu.org>
+
+     	* lisp/simple.el (kill-do-not-save-duplicates): Doc fix.  (Bug#36827)
 
    When you change the calling sequence of a function in a simple
 fashion, and you change all the callers of the function to use the new
@@ -3370,6 +3528,20 @@ being called, "All callers changed"--like this:
 an entry for the file, without mentioning the functions.  Just "Doc
 fixes" is enough for the change log.
 
+   When you make changes in many files that follow mechanically from one
+underlying change, it is enough to describe the underlying change.
+Here's an example of a change that affects all of the files in the
+repository:
+
+     2019-01-07  Paul Eggert  <eggert@cs.ucla.edu>
+
+     	Update copyright year to 2019
+
+     	Run 'TZ=UTC0 admin/update-copyright $(git ls-files)'.
+
+   Test suite files are part of the software, so we recommend treating
+them as code for change-log purposes.
+
    There's no technical need to make change log entries for non-software
 files (manuals, help files, media files, etc.).  This is because they
 are not susceptible to bugs that are hard to understand.  To correct an
@@ -3378,7 +3550,8 @@ enough to compare what the file says with the actual facts.
 
    However, you should keep change logs for non-software files when the
 project gets copyright assignments from its contributors, so as to make
-the records of authorship more accurate.
+the records of authorship more accurate.  For that reason, we recommend
+to keep change logs for Texinfo sources of your project's manuals.
 
 6.8.4 Conditional Changes
 -------------------------
@@ -3505,7 +3678,7 @@ with the FSF about the individual case.
 *********************
 
 Making a release is more than just bundling up your source files in a
-tar file and putting it up for FTP. You should set up your software so
+tar file and putting it up for FTP.  You should set up your software so
 that it can be configured to run on a variety of systems.  Your Makefile
 should conform to the GNU standards described below, and your directory
 layout should also conform to the standards discussed below.  Doing so
@@ -4122,7 +4295,7 @@ or 'lispdir'.
 
      Most compilers other than GCC do not look for header files in
      directory '/usr/local/include'.  So installing the header files
-     this way is only useful with GCC. Sometimes this is not a problem
+     this way is only useful with GCC.  Sometimes this is not a problem
      because some libraries are only really intended to work with GCC.
      But some libraries are intended to work with other compilers.  They
      should install their header files in two places, one specified by
@@ -4130,7 +4303,7 @@ or 'lispdir'.
 
 'oldincludedir'
      The directory for installing '#include' header files for use with
-     compilers other than GCC. This should normally be '/usr/include'.
+     compilers other than GCC.  This should normally be '/usr/include'.
      (If you are using Autoconf, you can write it as '@oldincludedir@'.)
 
      The Makefile commands should check whether the value of
@@ -4756,7 +4929,7 @@ systems that don't support symbolic links.  Also, don't use multiple
 names for one file in different directories, because certain file
 systems cannot handle this and that prevents unpacking the distribution.
 
-   Try to make sure that all the file names will be unique on MS-DOS. A
+   Try to make sure that all the file names will be unique on MS-DOS.  A
 name on MS-DOS consists of up to 8 characters, optionally followed by a
 period and up to three characters.  MS-DOS will truncate extra
 characters both before and after the period.  Thus, 'foobarhacker.c' and
@@ -5391,235 +5564,241 @@ Index
 
 * Menu:
 
-* #endif, commenting:                    Comments.           (line 2450)
-* --help output:                         --help.             (line 1018)
-* --version output:                      --version.          (line  867)
+* #endif, commenting:                    Comments.           (line 2451)
+* --help output:                         --help.             (line 1019)
+* --version output:                      --version.          (line  868)
 * -Wall compiler option:                 Syntactic Conventions.
-                                                             (line 2483)
-* accepting contributions:               Contributions.      (line  184)
-* address for bug reports:               --help.             (line 1023)
-* ANSI C standard:                       Standard C.         (line  354)
-* arbitrary limits on data:              Semantics.          (line  513)
-* ASCII characters:                      Character Set.      (line 2905)
-* autoconf:                              System Portability. (line 2656)
+                                                             (line 2484)
+* accepting contributions:               Contributions.      (line  185)
+* address for bug reports:               --help.             (line 1024)
+* ANSI C standard:                       Standard C.         (line  355)
+* arbitrary limits on data:              Semantics.          (line  514)
+* ASCII characters:                      Character Set.      (line 2906)
+* autoconf:                              System Portability. (line 2657)
 * avoiding proprietary code:             Reading Non-Free Code.
-                                                             (line  150)
-* batch of changes:                      Change Log Concepts.
-                                                             (line 3244)
-* behavior, dependent on program's name: User Interfaces.    (line  698)
+                                                             (line  151)
+* batch of changes, in a change log:     Change Log Concepts.
+                                                             (line 3298)
+* behavior, dependent on program's name: User Interfaces.    (line  699)
 * binary packages:                       Install Command Categories.
-                                                             (line 4666)
+                                                             (line 4839)
 * bindir:                                Directory Variables.
-                                                             (line 4000)
-* braces, in C source:                   Formatting.         (line 2266)
-* bug reports:                           --help.             (line 1023)
-* bug-standards@gnu.org email address:   Preface.            (line  113)
-* C compatibility:                       Compatibility.      (line  291)
-* C library functions, and portability:  System Functions.   (line 2754)
-* canonical name of a program:           --version.          (line  873)
-* casting pointers to integers:          CPU Portability.    (line 2742)
+                                                             (line 4173)
+* braces, in C source:                   Formatting.         (line 2267)
+* bug reports:                           --help.             (line 1024)
+* bug-standards@gnu.org email address:   Preface.            (line  114)
+* C compatibility:                       Compatibility.      (line  292)
+* C library functions, and portability:  System Functions.   (line 2755)
+* canonical name of a program:           --version.          (line  874)
+* casting pointers to integers:          CPU Portability.    (line 2743)
 * CGI programs, standard options for:    Command-Line Interfaces.
-                                                             (line  858)
-* change logs:                           Change Logs.        (line 3233)
+                                                             (line  859)
+* change logs:                           Change Logs.        (line 3234)
 * change logs, conditional changes:      Conditional Changes.
-                                                             (line 3385)
+                                                             (line 3558)
 * change logs, style:                    Style of Change Logs.
-                                                             (line 3294)
-* change set:                            Change Log Concepts.
-                                                             (line 3244)
-* character set:                         Character Set.      (line 2905)
+                                                             (line 3406)
+* changeset, in a change log:            Change Log Concepts.
+                                                             (line 3298)
+* character set:                         Character Set.      (line 2906)
 * clang:                                 Syntactic Conventions.
-                                                             (line 2490)
-* command-line arguments, decoding:      Semantics.          (line  544)
+                                                             (line 2491)
+* command-line arguments, decoding:      Semantics.          (line  545)
 * command-line interface:                Command-Line Interfaces.
-                                                             (line  833)
-* commenting:                            Comments.           (line 2396)
-* compatibility with C and POSIX standards: Compatibility.   (line  291)
+                                                             (line  834)
+* commenting:                            Comments.           (line 2397)
+* compatibility with C and POSIX standards: Compatibility.   (line  292)
 * compiler warnings:                     Syntactic Conventions.
-                                                             (line 2483)
+                                                             (line 2484)
 * conditional changes, and change logs:  Conditional Changes.
-                                                             (line 3385)
-* conditionals, comments for:            Comments.           (line 2450)
-* configure:                             Configuration.      (line 3517)
-* control-L:                             Formatting.         (line 2388)
+                                                             (line 3558)
+* conditionals, comments for:            Comments.           (line 2451)
+* configure:                             Configuration.      (line 3690)
+* control-L:                             Formatting.         (line 2389)
 * conventions for makefiles:             Makefile Conventions.
-                                                             (line 3695)
+                                                             (line 3868)
 * CORBA:                                 Graphical Interfaces.
-                                                             (line  817)
-* credits for manuals:                   Manual Credits.     (line 3198)
+                                                             (line  818)
+* credits for manuals:                   Manual Credits.     (line 3199)
 * D-bus:                                 Graphical Interfaces.
-                                                             (line  817)
-* data structures, in Gnulib:            System Functions.   (line 2792)
-* data types, and portability:           CPU Portability.    (line 2695)
+                                                             (line  818)
+* data structures, in Gnulib:            System Functions.   (line 2793)
+* data types, and portability:           CPU Portability.    (line 2696)
 * description, change log entry:         Change Log Concepts.
-                                                             (line 3252)
-* DESTDIR:                               DESTDIR.            (line 3905)
+                                                             (line 3314)
+* DESTDIR:                               DESTDIR.            (line 4078)
 * directories, creating installation:    Directory Variables.
-                                                             (line 3963)
-* documentation:                         Documentation.      (line 2970)
-* doschk:                                Names.              (line 2625)
-* double quote:                          Quote Characters.   (line 2921)
-* downloading this manual:               Preface.            (line   97)
+                                                             (line 4136)
+* documentation:                         Documentation.      (line 2971)
+* doschk:                                Names.              (line 2626)
+* double quote:                          Quote Characters.   (line 2922)
+* downloading this manual:               Preface.            (line   98)
 * dynamic plug-ins:                      Dynamic Plug-In Interfaces.
-                                                             (line 1037)
-* encodings:                             Character Set.      (line 2905)
-* enum types, formatting:                Formatting.         (line 2305)
-* error messages:                        Semantics.          (line  523)
-* error messages, formatting:            Errors.             (line  633)
-* error messages, in Gnulib:             System Functions.   (line 2792)
+                                                             (line 1038)
+* encodings:                             Character Set.      (line 2906)
+* enum types, formatting:                Formatting.         (line 2306)
+* error messages:                        Semantics.          (line  524)
+* error messages, formatting:            Errors.             (line  634)
+* error messages, in Gnulib:             System Functions.   (line 2793)
 * exec_prefix:                           Directory Variables.
-                                                             (line 3982)
-* expressions, splitting:                Formatting.         (line 2351)
+                                                             (line 4155)
+* expressions, splitting:                Formatting.         (line 2352)
 * FDL, GNU Free Documentation License:   GNU Free Documentation License.
-                                                             (line 4912)
-* file usage:                            File Usage.         (line 2241)
-* file-name limitations:                 Names.              (line 2625)
-* formatting error messages:             Errors.             (line  633)
-* formatting source code:                Formatting.         (line 2263)
-* formfeed:                              Formatting.         (line 2388)
+                                                             (line 5085)
+* file usage:                            File Usage.         (line 2242)
+* file-name limitations:                 Names.              (line 2626)
+* formatting error messages:             Errors.             (line  634)
+* formatting source code:                Formatting.         (line 2264)
+* formfeed:                              Formatting.         (line 2389)
 * function argument, declaring:          Syntactic Conventions.
-                                                             (line 2479)
-* function definitions, formatting:      Formatting.         (line 2266)
-* function prototypes:                   Standard C.         (line  370)
+                                                             (line 2480)
+* function definitions, formatting:      Formatting.         (line 2267)
+* function prototypes:                   Standard C.         (line  371)
 * getopt:                                Command-Line Interfaces.
-                                                             (line  833)
+                                                             (line  834)
 * gettext:                               Internationalization.
-                                                             (line 2810)
+                                                             (line 2811)
 * GNOME:                                 Graphical Interfaces.
-                                                             (line  817)
-* GNOME and Guile:                       Source Language.    (line  280)
-* Gnulib:                                System Functions.   (line 2785)
-* gnustandards project repository:       Preface.            (line  113)
-* gnustandards-commit@gnu.org mailing list: Preface.         (line  107)
+                                                             (line  818)
+* GNOME and Guile:                       Source Language.    (line  281)
+* Gnulib:                                System Functions.   (line 2786)
+* gnustandards project repository:       Preface.            (line  114)
+* gnustandards-commit@gnu.org mailing list: Preface.         (line  108)
 * GNUstep:                               Graphical Interfaces.
-                                                             (line  806)
+                                                             (line  807)
 * graphical user interface:              Graphical Interfaces.
-                                                             (line  806)
-* grave accent:                          Quote Characters.   (line 2921)
+                                                             (line  807)
+* grave accent:                          Quote Characters.   (line 2922)
 * GTK+:                                  Graphical Interfaces.
-                                                             (line  806)
-* Guile:                                 Source Language.    (line  280)
+                                                             (line  807)
+* Guile:                                 Source Language.    (line  281)
+* header line, change log entry:         Change Log Concepts.
+                                                             (line 3306)
 * implicit int:                          Syntactic Conventions.
-                                                             (line 2479)
-* impossible conditions:                 Semantics.          (line  570)
+                                                             (line 2480)
+* impossible conditions:                 Semantics.          (line  571)
 * installation directories, creating:    Directory Variables.
-                                                             (line 3963)
-* installations, staged:                 DESTDIR.            (line 3905)
+                                                             (line 4136)
+* installations, staged:                 DESTDIR.            (line 4078)
 * interface styles:                      Graphical Interfaces.
-                                                             (line  806)
+                                                             (line  807)
 * internationalization:                  Internationalization.
-                                                             (line 2810)
+                                                             (line 2811)
 * keyboard interface:                    Graphical Interfaces.
-                                                             (line  817)
-* LDAP:                                  OID Allocations.    (line 2157)
-* left quote:                            Quote Characters.   (line 2921)
-* legal aspects:                         Legal Issues.       (line  144)
-* legal papers:                          Contributions.      (line  184)
-* length of source lines:                Formatting.         (line 2263)
+                                                             (line  818)
+* LDAP:                                  OID Allocations.    (line 2158)
+* left quote:                            Quote Characters.   (line 2922)
+* legal aspects:                         Legal Issues.       (line  145)
+* legal papers:                          Contributions.      (line  185)
+* length of source lines:                Formatting.         (line 2264)
 * libexecdir:                            Directory Variables.
-                                                             (line 4013)
-* libiconv:                              Semantics.          (line  518)
-* libraries:                             Libraries.          (line  605)
-* library functions, and portability:    System Functions.   (line 2754)
+                                                             (line 4186)
+* libiconv:                              Semantics.          (line  519)
+* libraries:                             Libraries.          (line  606)
+* library functions, and portability:    System Functions.   (line 2755)
 * library interface:                     Graphical Interfaces.
-                                                             (line  817)
+                                                             (line  818)
 * license for manuals:                   License for Manuals.
-                                                             (line 3179)
-* line length:                           Formatting.         (line 2263)
+                                                             (line 3180)
+* line length:                           Formatting.         (line 2264)
 * lint:                                  Syntactic Conventions.
-                                                             (line 2490)
-* locale-specific quote characters:      Quote Characters.   (line 2921)
-* long option names:                     Option Table.       (line 1069)
+                                                             (line 2491)
+* locale-specific quote characters:      Quote Characters.   (line 2922)
+* long option names:                     Option Table.       (line 1070)
 * long-named options:                    Command-Line Interfaces.
-                                                             (line  839)
+                                                             (line  840)
 * makefile, conventions for:             Makefile Conventions.
-                                                             (line 3695)
-* malloc return value:                   Semantics.          (line  529)
-* man pages:                             Man Pages.          (line 3447)
+                                                             (line 3868)
+* malloc return value:                   Semantics.          (line  530)
+* man pages:                             Man Pages.          (line 3620)
 * manual structure:                      Manual Structure Details.
-                                                             (line 3152)
-* memory allocation failure:             Semantics.          (line  529)
-* memory leak:                           Memory Usage.       (line 2233)
-* memory usage:                          Memory Usage.       (line 2216)
+                                                             (line 3153)
+* memory allocation failure:             Semantics.          (line  530)
+* memory leak:                           Memory Usage.       (line 2234)
+* memory usage:                          Memory Usage.       (line 2217)
 * message text, and internationalization: Internationalization.
-                                                             (line 2833)
-* mmap:                                  Mmap.               (line 2953)
+                                                             (line 2834)
+* mmap:                                  Mmap.               (line 2954)
 * multiple variables in a line:          Syntactic Conventions.
-                                                             (line 2516)
-* names of variables, functions, and files: Names.           (line 2593)
-* NEWS file:                             NEWS File.          (line 3219)
-* non-ASCII characters:                  Character Set.      (line 2905)
-* non-POSIX systems, and portability:    System Portability. (line 2665)
-* non-standard extensions:               Using Extensions.   (line  323)
-* NUL characters:                        Semantics.          (line  518)
-* OID allocations for GNU:               OID Allocations.    (line 2157)
-* open brace:                            Formatting.         (line 2266)
-* opening quote:                         Quote Characters.   (line 2921)
-* optional features, configure-time:     Configuration.      (line 3609)
-* options for compatibility:             Compatibility.      (line  299)
+                                                             (line 2517)
+* names of variables, functions, and files: Names.           (line 2594)
+* NEWS file:                             NEWS File.          (line 3220)
+* non-ASCII characters:                  Character Set.      (line 2906)
+* non-POSIX systems, and portability:    System Portability. (line 2666)
+* non-standard extensions:               Using Extensions.   (line  324)
+* NUL characters:                        Semantics.          (line  519)
+* OID allocations for GNU:               OID Allocations.    (line 2158)
+* open brace:                            Formatting.         (line 2267)
+* opening quote:                         Quote Characters.   (line 2922)
+* optional features, configure-time:     Configuration.      (line 3782)
+* options for compatibility:             Compatibility.      (line  300)
 * options, standard command-line:        Command-Line Interfaces.
-                                                             (line  858)
-* output device and program's behavior:  User Interfaces.    (line  709)
-* packaging:                             Releases.           (line 4693)
+                                                             (line  859)
+* output device and program's behavior:  User Interfaces.    (line  710)
+* packaging:                             Releases.           (line 4866)
 * PATH_INFO, specifying standard options as: Command-Line Interfaces.
-                                                             (line  858)
+                                                             (line  859)
 * plug-ins:                              Dynamic Plug-In Interfaces.
-                                                             (line 1037)
+                                                             (line 1038)
 * plugin_is_GPL_compatible:              Dynamic Plug-In Interfaces.
-                                                             (line 1048)
-* portability, and data types:           CPU Portability.    (line 2695)
-* portability, and library functions:    System Functions.   (line 2754)
-* portability, between system types:     System Portability. (line 2639)
-* POSIX compatibility:                   Compatibility.      (line  291)
-* POSIX functions, and portability:      System Functions.   (line 2754)
-* POSIXLY_CORRECT, environment variable: Compatibility.      (line  306)
+                                                             (line 1049)
+* portability, and data types:           CPU Portability.    (line 2696)
+* portability, and library functions:    System Functions.   (line 2755)
+* portability, between system types:     System Portability. (line 2640)
+* POSIX compatibility:                   Compatibility.      (line  292)
+* POSIX functions, and portability:      System Functions.   (line 2755)
+* POSIXLY_CORRECT, environment variable: Compatibility.      (line  307)
 * post-installation commands:            Install Command Categories.
-                                                             (line 4592)
+                                                             (line 4765)
 * pre-installation commands:             Install Command Categories.
-                                                             (line 4592)
+                                                             (line 4765)
 * prefix:                                Directory Variables.
-                                                             (line 3972)
-* program configuration:                 Configuration.      (line 3517)
-* program design:                        Design Advice.      (line  256)
-* program name and its behavior:         User Interfaces.    (line  698)
-* program's canonical name:              --version.          (line  873)
-* programming languages:                 Source Language.    (line  262)
+                                                             (line 4145)
+* program configuration:                 Configuration.      (line 3690)
+* program design:                        Design Advice.      (line  257)
+* program name and its behavior:         User Interfaces.    (line  699)
+* program's canonical name:              --version.          (line  874)
+* programming languages:                 Source Language.    (line  263)
 * proprietary programs:                  Reading Non-Free Code.
-                                                             (line  150)
-* quote characters:                      Quote Characters.   (line 2921)
-* README file:                           Releases.           (line 4708)
-* references to non-free material:       References.         (line 4777)
-* releasing:                             Managing Releases.  (line 3506)
-* right quote:                           Quote Characters.   (line 2921)
-* Savannah repository for gnustandards:  Preface.            (line  113)
+                                                             (line  151)
+* quote characters:                      Quote Characters.   (line 2922)
+* README file:                           Releases.           (line 4881)
+* references to non-free material:       References.         (line 4950)
+* releasing:                             Managing Releases.  (line 3679)
+* right quote:                           Quote Characters.   (line 2922)
+* Savannah repository for gnustandards:  Preface.            (line  114)
 * sbindir:                               Directory Variables.
-                                                             (line 4006)
-* signal handling:                       Semantics.          (line  559)
-* single quote:                          Quote Characters.   (line 2921)
-* SNMP:                                  OID Allocations.    (line 2157)
-* spaces before open-paren:              Formatting.         (line 2345)
-* staged installs:                       DESTDIR.            (line 3905)
+                                                             (line 4179)
+* signal handling:                       Semantics.          (line  560)
+* single quote:                          Quote Characters.   (line 2922)
+* SNMP:                                  OID Allocations.    (line 2158)
+* software forensics, and change logs:   Change Logs.        (line 3243)
+* spaces before open-paren:              Formatting.         (line 2346)
+* staged installs:                       DESTDIR.            (line 4078)
 * standard command-line options:         Command-Line Interfaces.
-                                                             (line  858)
+                                                             (line  859)
 * standards for makefiles:               Makefile Conventions.
-                                                             (line 3695)
-* struct types, formatting:              Formatting.         (line 2305)
+                                                             (line 3868)
+* struct types, formatting:              Formatting.         (line 2306)
 * syntactic conventions:                 Syntactic Conventions.
-                                                             (line 2479)
-* table of long options:                 Option Table.       (line 1069)
-* temporary files:                       Semantics.          (line  584)
+                                                             (line 2480)
+* table of long options:                 Option Table.       (line 1070)
+* temporary files:                       Semantics.          (line  585)
 * temporary variables:                   Syntactic Conventions.
-                                                             (line 2504)
-* texinfo.tex, in a distribution:        Releases.           (line 4765)
+                                                             (line 2505)
+* texinfo.tex, in a distribution:        Releases.           (line 4938)
 * title, change log entry:               Change Log Concepts.
-                                                             (line 3252)
-* TMPDIR environment variable:           Semantics.          (line  584)
-* trademarks:                            Trademarks.         (line  228)
+                                                             (line 3306)
+* TMPDIR environment variable:           Semantics.          (line  585)
+* trademarks:                            Trademarks.         (line  229)
 * user interface styles:                 Graphical Interfaces.
-                                                             (line  806)
-* valgrind:                              Memory Usage.       (line 2233)
-* version numbers, for releases:         Releases.           (line 4693)
-* where to obtain standards.texi:        Preface.            (line   97)
-* X.509:                                 OID Allocations.    (line 2157)
-* xmalloc, in Gnulib:                    System Functions.   (line 2792)
+                                                             (line  807)
+* valgrind:                              Memory Usage.       (line 2234)
+* VCS:                                   Change Logs.        (line 3268)
+* version control system, for keeping change logs: Change Logs.
+                                                             (line 3268)
+* version numbers, for releases:         Releases.           (line 4866)
+* where to obtain standards.texi:        Preface.            (line   98)
+* X.509:                                 OID Allocations.    (line 2158)
+* xmalloc, in Gnulib:                    System Functions.   (line 2793)
 

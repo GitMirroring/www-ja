@@ -1,93 +1,278 @@
-<div id="education-content">		
-<ul id="edu-navigation">
-
-  <!--#if expr="$REQUEST_URI = /^\/education\/edu-contents/" -->
-<li class="active">
+<div id="navlinks">
+ <div class="backtotop">
+  <hr class="no-display" />
+  <a href="#content"><span>NATRAG NA VRH </span>&#11165;</a>
+ </div>
+<div class="reduced-width">
+ <h3>Obrazovanje</h3>
+ <dl>
+  <!--#if expr="$REQUEST_URI = /^\/education\/educ/" -->
+<dt class="current">
     
     <!--#echo encoding="none" var="MARK_START" -->
-<a href="/education/edu-contents.html">SADRŽAJ</a>
-    
-    
-  <!--#echo encoding="none" var="MARK_END" -->
-</li>
-
-   <!--#else -->
-<li><a href="/education/edu-contents.html">SADRŽAJ</a></li>
-
-<!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\/edu-cases/" -->
-<li class="active">
+<a href="/education/education.html#content">Početna stranica</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+</dt><!--#else -->
+<dt>
+    <a href="/education/education.html#content">Početna stranica</a></dt>
+  <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-cases[^-]/" -->
+<dt class="current">
     
     <!--#echo encoding="none" var="MARK_START" -->
-<a href="/education/edu-cases.html">PRIMJERI</a>
-    
-    
-  <!--#echo encoding="none" var="MARK_END" -->
-</li>
-
-   <!--#else -->
-<li><a href="/education/edu-cases.html">PRIMJERI</a></li>
-
-<!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\/edu-resources/" -->
-<li class="active">
+<a href="/education/edu-cases.html#content">Primjeri</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+</dt><!--#else -->
+<dt>
+    <a href="/education/edu-cases.html#content">Primjeri</a></dt>
+  <!--#endif -->
+<dd>
+    <ul>
+      <!--#if expr="$REQUEST_URI = /^\/education\/edu-cases-argentina[^-]/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-cases-argentina.html#content">Argentina</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+<!--#else -->
+<li>
+        <a href="/education/edu-cases-argentina.html#content">Argentina</a>
+        <!--#endif -->
+<ul class="inline-list">
+          <!--#if expr="$REQUEST_URI = /^\/education\/edu-cases-argentina-ecen/" -->
+<li class="current">
+            
+            <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-cases-argentina-ecen.html#content">ECE Neuquén</a>
+            <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+            <a href="/education/edu-cases-argentina-ecen.html#content">ECE Neuquén</a></li>
+        <!--#endif -->
+</ul>
+      </li>
+      <!--#if expr="$REQUEST_URI = /^\/education\/edu-cases-india[^-]/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-cases-india.html#content">Indija</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+<!--#else -->
+<li>
+        <a href="/education/edu-cases-india.html#content">Indija</a>
+        <!--#endif -->
+<ul class="inline-list">
+          <!--#if expr="$REQUEST_URI = /^\/education\/edu-cases-india-ambedkar/" -->
+<li class="current">
+            
+            <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-cases-india-ambedkar.html">Računalni centar
+zajednice Ambedkar</a>
+            <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+            <a href="/education/edu-cases-india-ambedkar.html">Računalni centar
+zajednice Ambedkar</a></li>
+          <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-cases-india-irimpanam/" -->
+<li class="current">
+            
+            <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-cases-india-irimpanam.html#content">VHSS
+Irimpanam</a>
+            <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+            <a href="/education/edu-cases-india-irimpanam.html#content">VHSS
+Irimpanam</a></li>
+        <!--#endif -->
+</ul>
+      </li>
+    </ul>
+  </dd>
+  <!--#if expr="$REQUEST_URI = /^\/education\/edu-resources/" -->
+<dt class="current">
     
     <!--#echo encoding="none" var="MARK_START" -->
-<a href="/education/edu-resources.html">RESURSI</a>
-    
-    
-  <!--#echo encoding="none" var="MARK_END" -->
-</li>
-
-   <!--#else -->
-<li><a href="/education/edu-resources.html">RESURSI</a></li>
-
-<!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\/edu-software/" -->
-<li class="active">
-    
-    <!--#echo encoding="none" var="MARK_START" -->
-<a href="/education/edu-cases.html">OBRAZOVNI&nbsp;SOFTVER</a>
-    
-    
-  <!--#echo encoding="none" var="MARK_END" -->
-</li>
-
-   <!--#else -->
-<li><a href="/education/edu-cases.html">OBRAZOVNI&nbsp;SOFTVER</a></li>
-
-<!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\/edu-faq/" -->
-<li class="active">
+<a href="/education/edu-resources.html#content">Resursi</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+<!--#else -->
+<dt>
+    <a href="/education/edu-resources.html#content">Resursi</a><!--#endif -->
+</dt>
+  <dd>
+    <ul>
+      <!--#if expr="$REQUEST_URI = /edu-software[^-]/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-software.html#content">Obrazovni softver</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+<!--#else -->
+<li>
+        <a href="/education/edu-software.html#content">Obrazovni softver</a>
+        <!--#endif -->
+<ul class="inline-list">
+          <!--#if expr="$REQUEST_URI = /^\/education\/edu-software-gcompris/" -->
+<li class="current">
+            
+            <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-software-gcompris.html#content">Gcompris</a>
+            <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+            <a href="/education/edu-software-gcompris.html#content">Gcompris</a></li>
+          <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-software-gimp/" -->
+<li class="current">
+            
+            <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-software-gimp.html#content">Gimp</a>
+            <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+            <a href="/education/edu-software-gimp.html#content">Gimp</a></li>
+          <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-software-tuxpaint/" -->
+<li class="current">
+            
+            <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-software-tuxpaint.html#content">Tux Paint</a>
+            <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+            <a href="/education/edu-software-tuxpaint.html#content">Tux Paint</a></li>
+        <!--#endif -->
+</ul>
+      </li>
+      <!--#if expr="$REQUEST_URI = /^\/education\/edu-projects/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-projects.html#content">Grupe i projekti</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+        <a href="/education/edu-projects.html#content">Grupe i projekti</a></li>
+      <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-free-learning-resources/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-free-learning-resources.html#content">Slobodni
+resursi za učenje</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+        <a href="/education/edu-free-learning-resources.html#content">Slobodni
+resursi za učenje</a></li>
+    <!--#endif -->
+</ul>
+  </dd>
+  <!--#if expr="$REQUEST_URI = /^\/education\/resisting-proprietary-software/" -->
+<dt class="current">
     
     <!--#echo encoding="none" var="MARK_START" -->
 <a
-href="/education/edu-faq.html">ČESTO&nbsp;POSTAVLJANA&nbsp;PITANJA&nbsp;(FAQ)</a>
-    
-    
-  <!--#echo encoding="none" var="MARK_END" -->
-</li>
-
-   <!--#else -->
-<li><a
-href="/education/edu-faq.html">ČESTO&nbsp;POSTAVLJANA&nbsp;PITANJA&nbsp;(FAQ)</a></li>
-
-<!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\/edu-team/" -->
-<li class="active">
+href="/education/resisting-proprietary-software.html#content">Resistance</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+</dt><!--#else -->
+<dt>
+    <a
+href="/education/resisting-proprietary-software.html#content">Resistance</a></dt>
+  <!--#endif -->
+<dd>
+    <ul>
+      <!--#if expr="$TAGS = /resist/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a
+href="/education/successful-resistance-against-nonfree-software.html#content">Successful
+resistance</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+        <a
+href="/education/successful-resistance-against-nonfree-software.html#content">Successful
+resistance</a></li>
+     <!--#endif -->
+</ul>
+  </dd>
+  <!--#if expr="$REQUEST_URI = /^\/education\/edu-faq/" -->
+<dt class="current">
     
     <!--#echo encoding="none" var="MARK_START" -->
-<a href="/education/edu-team.html">OBRAZOVNI&nbsp;TIM</a>
+<a href="/education/edu-faq.html#content">Često postavljana pitanja</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+</dt><!--#else -->
+<dt>
+    <a href="/education/edu-faq.html#content">Često postavljana pitanja</a></dt>
+  <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-team/" -->
+<dt class="current">
     
-    
-  <!--#echo encoding="none" var="MARK_END" -->
-</li>
-
-   <!--#else -->
-<li><a href="/education/edu-team.html">OBRAZOVNI&nbsp;TIM</a></li>
-
-<!--#endif -->
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-team.html#content">Obrazovni tim</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+</dt><!--#else -->
+<dt>
+    <a href="/education/edu-team.html#content">Obrazovni tim</a></dt>
+  <!--#endif -->
+<dt class="nolink">Detalji</dt>
+  <dd>
+    <ul>
+      <!--#if expr="$REQUEST_URI = /^\/education\/edu-why/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-why.html#content">Razlozi zašto bi obrazovne
+ustanove trebale koristiti i poučavati isključivo slobodan softver</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+        <a href="/education/edu-why.html#content">Razlozi zašto bi obrazovne
+ustanove trebale koristiti i poučavati isključivo slobodan softver</a></li>
+      <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-schools/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-schools.html#content">Zašto bi škole trebale
+koristiti isključivo slobodan softver</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+        <a href="/education/edu-schools.html#content">Zašto bi škole trebale
+koristiti isključivo slobodan softver</a></li>
+      <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/education\/edu-system-india/" -->
+<li class="current">
+        
+        <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/edu-system-india.html#content">Obrazovni sustav u
+Indiji</a>
+        <!--#echo encoding="none" var="MARK_END" -->
+</li><!--#else -->
+<li>
+        <a href="/education/edu-system-india.html#content">Obrazovni sustav u
+Indiji</a></li>
+    <!--#endif -->
 </ul>
-</div> 
+  </dd>
+  <!--#if expr="$REQUEST_URI = /^\/education\/edu-faq/" -->
+<dt class="current">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/education/misc/edu-misc.html#content">Razni materijali</a>
+    <!--#echo encoding="none" var="MARK_END" -->
+</dt><!--#else -->
+<dt>
+    <a href="/education/misc/edu-misc.html#content">Razni materijali</a></dt>
+ <!--#endif -->
+</dl>
+</div>
+</div>
 
-<!-- id="education-content" -->
+</div>
+<!-- for id="content", starts in the include above -->

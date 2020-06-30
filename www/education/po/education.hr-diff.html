@@ -11,29 +11,15 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/html5-header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.79</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
-
 &lt;title&gt;Free Software and Education 
 - GNU Project - Free Software Foundation&lt;/title&gt;
-
-&lt;!--#include virtual="/education/po/education.translist" --&gt;
-<span class="removed"><del><strong>&lt;!--#include virtual="/server/banner.html" --&gt;
-
-&lt;div id="education-content"&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;style type="text/css" media="screen"&gt;</em></ins></span>
-&lt;!-- <span class="removed"><del><strong>begin edu navigation bar --&gt;
-&lt;ul id="edu-navigation"&gt;
-  &lt;li&gt;&lt;a href="/education/edu-contents.html"&gt;Education Contents&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-cases.html"&gt;Case Studies&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-resources.html"&gt;Educational Resources&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-projects.html"&gt;Education Projects&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-faq.html"&gt;FAQ&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-team.html"&gt;The Education Team&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;!-- end edu navigation bar</strong></del></span>
-<span class="inserted"><ins><em>#video-container {
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" /&gt;
+&lt;style type="text/css" media="screen"&gt;
+&lt;!--
+#video-container {
    width: 40em; max-width: 100%;
    margin: 1.5em auto;
 }
@@ -46,21 +32,42 @@ span.inserted { background-color: #2f2; color: #000; }
       margin: 3.2em 0 2.5em 1.5em;
    }
 }--&gt;
-&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/"</em></ins></span> --&gt;
-
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
-&lt;!-- <span class="removed"><del><strong>id="education-content"</strong></del></span>
-<span class="inserted"><ins><em>@media (min-width: 48em) {
+&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" --&gt;
+&lt;!--
+@media (min-width: 48em) {
    #content .edu-note {
       float: left;
       margin: 3.4em 1.5em 2.5em 0;
    }
 }--&gt;
 &lt;!--#endif --&gt;
-&lt;/style&gt;
+&lt;/style&gt;</em></ins></span>
+&lt;!--#include virtual="/education/po/education.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;div <span class="removed"><del><strong>id="education-content"&gt;		
 
-&lt;!--#include virtual="/education/education-menu.html"</em></ins></span> --&gt;
+&lt;!-- begin edu navigation bar --&gt;
+&lt;ul id="edu-navigation"&gt;
+  &lt;li&gt;&lt;a href="/education/edu-contents.html"&gt;Education Contents&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/education/edu-cases.html"&gt;Case Studies&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/education/edu-resources.html"&gt;Educational Resources&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/education/edu-projects.html"&gt;Education Projects&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/education/edu-faq.html"&gt;FAQ&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="/education/edu-team.html"&gt;The Education Team&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;!-- end edu navigation bar --&gt;</strong></del></span> <span class="inserted"><ins><em>class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+&lt;/p&gt;</em></ins></span>
+&lt;/div&gt; <span class="removed"><del><strong>&lt;!-- id="education-content" --&gt;</strong></del></span>
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -68,22 +75,18 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
-
-<span class="removed"><del><strong>&lt;div style="text-align: center; margin-top: 0.5em; margin-bottom: 0.5em; 
+&lt;div <span class="removed"><del><strong>style="text-align: center; margin-top: 0.5em; margin-bottom: 0.5em; 
 background-color: #fcc76f; color: #000000; padding: 0.5em;"&gt;We are 
 looking for free educational games, or free games that can be used for 
 educational purposes. Contact &lt;a 
-href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;&lt;/div&gt;
-
-&lt;div class="center"&gt;
-
-&lt;h2&gt;Free</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h2 class="c"&gt;Free</em></ins></span> Software and Education&lt;/h2&gt;
+href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;&lt;/div&gt;</strong></del></span> <span class="inserted"><ins><em>style="clear: both"&gt;&lt;/div&gt;</em></ins></span>
+&lt;div <span class="removed"><del><strong>class="center"&gt;</strong></del></span> <span class="inserted"><ins><em>id="last-div" class="reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;Free Software and Education&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;h3&gt;What</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;h3&gt;How</em></ins></span> Does Free Software <span class="removed"><del><strong>Have To Do With</strong></del></span> <span class="inserted"><ins><em>Relate to</em></ins></span> Education?&lt;/h3&gt;
+<span class="inserted"><ins><em>&lt;div class=" article"&gt;
+&lt;h3&gt;How</em></ins></span> Does Free Software <span class="removed"><del><strong>Have To Do With</strong></del></span> <span class="inserted"><ins><em>Relate to</em></ins></span> Education?&lt;/h3&gt;
 
 <span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
 
@@ -123,9 +126,9 @@ operating system. As a result, today it is possible for anyone to use a
 computer in freedom.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;In this six-minutes video 
-&lt;a href="http://www.fsf.org/about/leadership/#rms"&gt;Richard Stallman&lt;/a&gt; 
-explains briefly and to the point the principles of Free Software and 
-how they connect to education.&lt;/p&gt;
+<span class="removed"><del><strong>&lt;a href="http://www.fsf.org/about/leadership/#rms"&gt;Richard Stallman&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>Richard Stallman</em></ins></span> explains briefly and to 
+the point the principles of Free Software and how they connect to 
+education.&lt;/p&gt;
 
 <span class="removed"><del><strong>&lt;p&gt;</strong></del></span>
 
@@ -133,7 +136,7 @@ how they connect to education.&lt;/p&gt;
 &lt;!-- GNUN: localize URL /education/rms-education-es.ogv --&gt;
 &lt;video  id="rms-movie" controls="controls"&gt;
   &lt;source
-    src="http://www.gnu.org/education/rms-education-es.ogv"
+    src="/education/rms-education-es.ogv"
     type='video/ogg; codecs="theora, vorbis"' /&gt;
 &lt;/video&gt;
 
@@ -142,7 +145,7 @@ how they connect to education.&lt;/p&gt;
      English with a link to the video with subtitles in your language, 
      if it exists. --&gt; 
 &lt;a 
-href="http://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"&gt;
+href="https://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"&gt;
 Download and watch the video&lt;/a&gt; at a higher definition in the Ogg Theora 
 (ogv) free format.&lt;span class="gnun-split"&gt;&lt;/span&gt;</em></ins></span>
 
@@ -168,21 +171,22 @@ SubRip subtitle files are also available for download in
 &lt;a href="/education/misc/rms-education-es-sub.es.srt"&gt;Spanish&lt;/a&gt;, and
 &lt;a href="/education/misc/edu-misc.html#subtitles-rms-education"&gt;other 
    languages&lt;/a&gt;. 
-<span class="removed"><del><strong>&lt;/p&gt;</strong></del></span> 
-<span class="inserted"><ins><em>&lt;/p&gt;&lt;/div&gt;</em></ins></span> &lt;!-- <span class="removed"><del><strong>GNUN: localize URL /education/rms-education-es.ogv</strong></del></span> <span class="inserted"><ins><em>/.emph-box</em></ins></span> --&gt;
+<span class="removed"><del><strong>&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;video id="rms-movie" width="512" height="288" controls="controls"&gt;
+&lt;!-- GNUN: localize URL /education/rms-education-es.ogv --&gt;
+
+&lt;video id="rms-movie" width="512" height="288" controls="controls"&gt;
   &lt;source
     src="/education/rms-education-es.ogv"
     type='video/ogg; codecs="theora, vorbis"' /&gt;
 &lt;/video&gt;
 
-&lt;p&gt;
-&lt;!-- TRANSLATORS: Please replace the link to the video with subtitles in
+&lt;p&gt;</strong></del></span> 
+<span class="inserted"><ins><em>&lt;/p&gt;&lt;/div&gt;</em></ins></span> &lt;!-- <span class="removed"><del><strong>TRANSLATORS: Please replace the link to the video with subtitles in
      English with a link to the video with subtitles in your language, 
-     if it exists. --&gt; 
+     if it exists.</strong></del></span> <span class="inserted"><ins><em>/.emph-box</em></ins></span> --&gt; 
 
-&lt;a 
+<span class="removed"><del><strong>&lt;a 
 href="http://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"&gt;
 Download and watch the video&lt;/a&gt; at a higher definition in the Ogg Theora 
 (ogv) free format.&lt;/p&gt;
@@ -215,16 +219,17 @@ educational institutions should use and teach exclusively Free <span class="remo
 &lt;a href="/education/edu-schools.html"&gt;Why Schools Should Exclusively Use 
 Free <span class="removed"><del><strong>Software&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;An</strong></del></span> <span class="inserted"><ins><em>Software&lt;/a&gt;&lt;/li&gt;
+&lt;p&gt;An</strong></del></span> <span class="inserted"><ins><em>Software&lt;/a&gt;.&lt;/li&gt;
 
 &lt;li&gt;An</em></ins></span> article by Dr. V. Sasi Kumar on the
 &lt;a href="/education/edu-system-india.html"&gt;education system in <span class="removed"><del><strong>India.&lt;/a&gt;&lt;/p&gt;
 
-&lt;/div&gt;
-&lt;/div&gt;</strong></del></span> <span class="inserted"><ins><em>India.&lt;/a&gt;&lt;/li&gt;
+&lt;/div&gt;</strong></del></span> <span class="inserted"><ins><em>India&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</em></ins></span>
-&lt;/div&gt; &lt;!-- for id="content", starts in the include above --&gt;
+&lt;/div&gt;
 
+&lt;/div&gt; <span class="removed"><del><strong>&lt;!-- for id="content", starts in the include above</strong></del></span>
+<span class="inserted"><ins><em>&lt;!--#include virtual="/education/education-menu.html"</em></ins></span> --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -244,17 +249,18 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2011, <span class="removed"><del><strong>2012</strong></del></span> <span class="inserted"><ins><em>2012, 2014, 2016</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2011, <span class="removed"><del><strong>2012</strong></del></span> <span class="inserted"><ins><em>2012, 2014, 2016, 2020</em></ins></span> Free Software Foundation,
+Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 <span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
@@ -267,7 +273,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United State
 
 <span class="inserted"><ins><em>&lt;p</em></ins></span> class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/07/09 06:58:43 $
+$Date: 2020/06/29 11:32:41 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

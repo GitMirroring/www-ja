@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>Revision: 1.84</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>Revision: 1.84</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes"</em></ins></span> --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -22,15 +22,24 @@ span.inserted { background-color: #2f2; color: #000; }
 --&gt;
 &lt;title&gt;Proprietary Coverups
 - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;</em></ins></span>
  &lt;!--#include virtual="/proprietary/po/proprietary-coverups.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
-<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
-&lt;div class="article"&gt;
-&lt;p class="edu-breadcrumb"&gt;
-&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
-Coverups&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/proprietary/proprietary.html"&gt;Malware&lt;/a&gt;&nbsp;/
+ By type&nbsp;/
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -38,12 +47,14 @@ Coverups&lt;/p&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
-&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Coverups&lt;/h2&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;Proprietary Coverups&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span>
 
-&lt;div <span class="removed"><del><strong>class="comment"&gt;</strong></del></span> <span class="inserted"><ins><em>id="about-dir"&gt;
-&lt;hr class="thin" /&gt;</em></ins></span>
+&lt;div <span class="removed"><del><strong>class="comment"&gt;</strong></del></span> <span class="inserted"><ins><em>class="infobox"&gt;
+&lt;hr class="full-width" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
@@ -52,10 +63,11 @@ basic injustice&lt;/a&gt;. The developers <span class="inserted"><ins><em>and ma
 that power to the detriment of the users they ought to serve.&lt;/p&gt;
 
 &lt;p&gt;This <span class="inserted"><ins><em>typically takes the form of malicious functionalities.&lt;/p&gt;
-&lt;hr class="thin" /&gt;
+&lt;hr class="full-width" /&gt;
 &lt;/div&gt;
 
-&lt;div id="about-page"&gt;
+&lt;div class="article"&gt;
+&lt;div class="italic"&gt;
 &lt;p&gt;This</em></ins></span> page lists instances where proprietary software had a bug,
 and the developers converted it into a malicious functionality by
 trying to cover up the existence of the bug.&lt;/p&gt;
@@ -82,9 +94,12 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+<span class="removed"><del><strong>&lt;/div&gt;&lt;!-- for id="content", starts in the include above</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;!--#include virtual="/proprietary/proprietary-menu.html"</em></ins></span> --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -104,13 +119,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -131,7 +146,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2017, 2018</strong></del></span> <span class="inserted"><ins><em>2017-2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by/4.0/"&gt;Creative
@@ -141,7 +156,7 @@ Commons Attribution 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/03/25 11:31:50 $
+$Date: 2020/06/24 05:37:11 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

@@ -341,7 +341,6 @@ ul#edu-navigation li.current {
    #gnu-banner .hide { display: none; }
    #gnu-banner {
       font-size: 2em;  /* 30px */
-      padding-left: 0;
       margin: 0;
    }
    #gnu-banner img { height: 1.3em; }
@@ -463,7 +462,6 @@ ul#edu-navigation li.current {
    }
    #fssbox { margin: 0; }
    #fssbox a { font-weight: bold; }
-   #fssbox fieldset { margin: 0; }
    #fssbox div {
       display: inline;
       white-space: nowrap;
@@ -482,26 +480,32 @@ ul#edu-navigation li.current {
 /*************/
 
 #content {
-   padding: 0 3%;
+   padding: 1px 3% 0;
    margin-bottom: 3em;
 }
 
 
-/** Navigation; see also education.css **/
+/** Navigation **/
+
+.nav { margin: .5em 1.5em 0 0; }
 
 .breadcrumb, .edu-breadcrumb {
-/*   font-size: .94em; */
-   line-height: 1.7em;
-   padding: .3em 0 0;
-   margin: 0 0 .3em;
+   display: inline-block;
+   line-height: 1.6em;
+   margin: 0;
 }
-.breadcrumb, .edu-breadcrumb a { line-height: 1.6em; }
+#content .breadcrumb a[href] img {
+   height: 1.3em;
+   padding: 0;
+   background: none;
+}
 
 
 /** Author line after the main heading **/
 
 p.byline {
-   font-size: 1.06em;  /* 17px - assumes #content > p.byline */
+   font-size: 1.06em;
+   font-size: 1.06rem;  /* 17px */
    margin-bottom: 1.5em;
 }
 
@@ -510,16 +514,12 @@ p.byline {
 
 .article { font-size: 1.06em; }  /* 17px */
 
-/* Narrower paragraphs surrounded by full-width text or columns.
-   Useless next to a side menu: line width is already limited
-   to 50em; */
 .reduced-width {
-   width: 45em;
+   width: 47em;
    max-width: 100%;
    margin: 1.5em auto;
 }
 
-/* Columns */
 .columns p.inline-block {
    display: inline-block;
    margin: 0;
@@ -539,26 +539,32 @@ p.byline {
 }
 
 
-/** Metadata or footnotes at the end of articles **/
+/** Metadata, notes, etc. **/
 
 .infobox {
-    font-size: .875em;  /* 14px - assumes #content > .infobox */
-    line-height: 1.3em;
-    margin: 2.5em 0 0;  
+   font-size: .94em;
+   font-size: .94rem;  /* 15px */
+   line-height: 1.3em;
+   color: #444;
+   margin: 2.5em 0 0;  
 }
 .infobox h3 {
-    font-size: 1.21em;  /* 17px - assumes #content > .infobox */
-    margin-top: 1.2em;
+   font-size: 1.2em;   /* 18px */
+   margin-top: 1.2em;
 }
 .infobox p {
-    margin: .3em 0 0;
+   margin: .4em 0 0;
 }
 .infobox hr {
-    display: block;
-    width: 15em; max-width: 100%;
-    height: 1px;
-    border: none;
-    margin: 0 0 1em;
+   display: block;
+   width: 15em; max-width: 100%;
+   height: 1px;
+   border: none;
+   margin: 0 0 1em;
+}
+.infobox hr.full-width {
+   width: 100%;
+   margin: 1.5em 0;
 }
 
 
@@ -566,31 +572,45 @@ p.byline {
 
 /* For the note saying the page is a translation */
 .trans-disclaimer {
-/*   font-size: .94em; */  /* 15px */
+   clear: both;
    text-align: center;
    font-style: italic;
-   line-height: 1.7em;
-   padding: .3em 3% 0;
-   margin: 0 -3.2%;
+   position: relative;
+   top: .4em;
+   margin: .2em 0 0;
 }
-.trans-disclaimer a {
-   display: inline-block;
-   line-height: 1.6em;
+@media (max-width: 34em) {
+   .nav ~ .trans-disclaimer {
+      float: right;
+      text-align: right;
+   }
 }
 
 /* For outdated translations */
 #outdated {
-   font-size: .94em;  /* 15px */
+   clear: both;
+   width: 46.6em;
+   max-width: 100%;
    text-align: center;
-   padding: .5em;
-   margin: .8em 0;
-   color: black;
-   border: .2em solid #fc7;
+   margin: .8em auto;
 }
-#outdated p { margin: 0; }
+#outdated p {
+   font-size: .94em;  /* 15px */
+   padding: .5em;
+   border: .2em solid #fc7;
+   margin: 0;
+   color: black;
+}
+
+#outdated span.hide { display: none; }
+@media (min-width: 45em) {
+   #outdated span.hide { display: inline; }
+}
+
 
 /* For translators notes */
 .translators-notes {
+   font-size: 1rem;
    clear: left;
    line-height: 1.5em;
    margin-top: 2em;
@@ -600,8 +620,9 @@ p.byline {
    margin: 1.7em 0 1.2em;
    border: none;
 }
-.translators-notes h3 { font-size: 1.125em; }  /* 18px */
-
+.translators-notes h3, .translators-notes > b {
+   font-size: 1.125em;  /* 18px */
+}
 .translators-notes p, .translators-notes ul, .translators-notes ol {
    margin-bottom: 0;
 }
@@ -612,14 +633,11 @@ p.byline {
 
 .edu-cases {
    font-size: 1.06em;                        /* 17 px */
-   width: 50em; max-width: 100%;
-   padding: 0 0 .8em;
+   width: 44.3em; max-width: 100%;
    margin: 2em auto;
-   border-top: 3px ridge #3465a4;
-   border-bottom: 3px ridge #3465a4;
 }
 .edu-cases ul, .edu-cases ol { margin: 1em 4%; }
-.edu-cases h3 { font-size: 1.3em; }
+.edu-cases h3 { font-size: 1.3em; }          /* 22 px */
 
 
 /** Introduction of malware pages **/
@@ -714,6 +732,7 @@ and <small>. Translators will thank you. */
 .italic em, .italic cite, .italic i { font-style: normal; }
 .center, .c { text-align: center; }
 .nocenter { text-align: left; }
+.right-align { text-align: right; margin: 2em 0 2em 10%; }
 .underline { text-decoration: underline; }
 .nounderline { text-decoration: none; }
 .small { font-size: .875em; }  /* 16px -> 14px */
@@ -743,31 +762,28 @@ pre { padding-bottom: .3em; overflow: auto; }
 /*  H* HEADERS  */
 /****************/
 
-h1 { font-size: 2.375em; margin: 1em   0 1.1em; }                /* 38px */
-h2 { font-size: 2.0em;   margin: 1em   0 1.1em; }                /* 32px */
-h3 { font-size: 1.5em;   margin: 1.2em 0 .8em; }                 /* 24px */
+h1 { font-size: 2.375em; margin: 1.0em 0; }                      /* 38px */
+h2 { font-size: 2.0em;   margin:  .9em 0 1.0em; }                /* 32px */
+h3 { font-size: 1.5em;   margin: 1.2em 0  .8em; }                /* 24px */
 .article h3 { font-size: 1.41em; }                               /* 24px */
-h4 { font-size: 1.25em;  margin: 1.2em 0 .85em; }                /* 20px */
+h4 { font-size: 1.25em;  margin: 1.2em 0  .85em; }               /* 20px */
 .article h4 { font-size: 1.18em; }                               /* 20px */
-h5 { font-size: 1.125em; margin: 1em   0 .9em; }                 /* 18px */ 
+h5 { font-size: 1.125em; margin: 1em   0  .9em; }                /* 18px */ 
 h6 { margin: 1em 0; }
+
+h2 { clear: both; }
 
 h1, h2, h3, h4, h5, h6 { font-weight: bold; }
 
-/* The default color is too dark for large text in bold font. */
 h3, h4, h5, h6 { color: #333; }
 
-h2#main-heading {
-/*
-   padding: .2em 0 .2em .3em;
-   border-left: .7em solid #eee;
-*/
-   padding: .2em 0;
-   margin-top: .6em;
-}
 h3.subheader {
    padding-bottom: .2em;
    border-bottom: 1px solid #bbb;
+}
+h3.footnote {
+   font-size: 1.125em;
+   font-size: 1.125rem;  /* 18px */
 }
 
 /** BIG SECTION HEADERS **/
@@ -786,7 +802,7 @@ h3.subheader {
    border-top: .12em solid #e74c3c;
    border-bottom: .12em solid #e74c3c;
 }
-.article .big-section h3 { font-size: 1.647em; }  /* 28px */
+.article .big-section h3 { font-size: 1.65em; }   /* 28px */
 
 .big-subsection { margin: 1.5em 0; }
 .big-subsection h4 {
@@ -808,7 +824,6 @@ h3.subheader {
 /** HEADERS ON NARROW SCREENS **/
 
 @media (max-width: 30em) {    /* 480 px - 1em = 15px */
-/*   h2#main-heading { border-left: .4em solid #eee; } */
    h1 { font-size: 2em; }                              /* 30px */
    h2 { font-size: 1.73em; }                           /* 26px */
    h3 { font-size: 1.4em; }                            /* 21px */
@@ -897,7 +912,7 @@ hr.thin {
 /* Can be applied to div or hr. */
 .column-limit {
    height: .4em;
-   width: 10%;
+   width: 10%; min-width: 5em;
    margin: 2em auto;
    border: none;
    background: #bbb; /* default */
@@ -1072,17 +1087,23 @@ span.highlight { background: #fff1c0; }
 /** LAYOUT **/
 
 .announcement, .important {
-   padding: .1em 1em .7em;
+   padding: .4em 1.5em;
    margin: 1.5em 0;
-   background: none;
 }
 .announcement blockquote { margin: 0; }
-.announcement p, .important p { margin: .5em 0 0; }
+.announcement p, .important p {
+   padding: .4em 0 .5em;
+   margin: 0;
+}
 .announcement ul, .important ul { margin: 0 1em; }
-.announcement ul li, .important ul li { margin-top: .5em; }
+.announcement ul li, .important ul li {
+   padding: .3em;
+   margin: 0 3%;
+}
 .announcement h3, .important h3 {
-   font-size: 1.25em;  /* 20px */
-   margin: .4em 0;
+   font-size: 1.25em;
+   font-size: 1.25rem;  /* 20px */
+   margin: .1em 0 .6em;
 }
 
 
@@ -1281,6 +1302,10 @@ a[href]:active { text-decoration: none; }
 #fsf-support         a[href]:visited,
 #fssbox              a[href]:link,
 #fssbox              a[href]:visited,
+.breadcrumb          a[href]:link,
+.breadcrumb          a[href]:visited,
+.edu-breadcrumb      a[href]:link,
+.edu-breadcrumb      a[href]:visited,
 .back                a[href]:link,
 .back                a[href]:visited,
 .anchor-reference-id a[href]:link,
@@ -1292,14 +1317,10 @@ a[href]:active { text-decoration: none; }
 #languages           a[href]:visited,
 #navlinks            a[href]:link,
 #navlinks            a[href]:visited,
-.breadcrumb          a[href]:link,
-.breadcrumb          a[href]:visited,
-.edu-breadcrumb      a[href]:link,
-.edu-breadcrumb      a[href]:visited,
-.trans-disclaimer    a[href]:link,
-.trans-disclaimer    a[href]:visited,
 #TOC                 a[href]:link,
 #TOC                 a[href]:visited,
+.trans-disclaimer    a[href]:link,
+.trans-disclaimer    a[href]:visited,
 .toc                 a[href]:link,
 .toc                 a[href]:visited,
 .toc-inline          a[href]:link,

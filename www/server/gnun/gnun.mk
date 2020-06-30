@@ -159,7 +159,6 @@ education :=	edu-cases-argentina-ecen \
 		edu-cases-india-irimpanam \
 		edu-cases-india \
 		edu-cases \
-		edu-contents \
 		edu-faq \
 		edu-free-learning-resources \
 		edu-projects \
@@ -172,7 +171,11 @@ education :=	edu-cases-argentina-ecen \
 		edu-system-india \
 		edu-team \
 		edu-why \
-		education
+		education \
+                remote-education-children-freedom-privacy-at-stake \
+                resisting-proprietary-software \
+                successful-resistance-against-nonfree-software \
+                teaching-my-mit-classes-with-only-free-libre-software
 
 education/misc :=    edu-misc
 
@@ -374,7 +377,8 @@ help :=		evaluation \
 		gnu-bucks-recipients \
 		help \
 		help-hardware \
-		linking-gnu
+		linking-gnu \
+		priority-projects
 
 licenses :=	200104_seminar \
 		210104_seminar \

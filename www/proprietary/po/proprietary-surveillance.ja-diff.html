@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.86 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -21,7 +21,7 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary Surveillance - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;</em></ins></span>
 &lt;style type="text/css" <span class="removed"><del><strong>media="print,screen"&gt;&lt;!--
 .announcement</strong></del></span> <span class="inserted"><ins><em>media="screen,print"&gt;&lt;!--
 .pict</em></ins></span> { 
@@ -52,13 +52,21 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!-- GNUN: localize URL /graphics/dog.small.jpg --&gt;
 &lt;!--#include virtual="/proprietary/po/proprietary-surveillance.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+<span class="inserted"><ins><em>&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" /&gt;
+&lt;/a&gt;
 
-<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
-<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
-&lt;div class="article"&gt;
-&lt;p class="edu-breadcrumb"&gt;
-&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
-Surveillance&lt;/p&gt;
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/proprietary/proprietary.html"&gt;Malware&lt;/a&gt;&nbsp;/
+ By type&nbsp;/
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -66,10 +74,12 @@ Surveillance&lt;/p&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
-&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Surveillance&lt;/h2&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;Proprietary Surveillance&lt;/h2&gt;
 
-<span class="inserted"><ins><em>&lt;div id="about-dir"&gt;
-&lt;hr class="thin" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div class="infobox"&gt;
+&lt;hr class="full-width" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
@@ -85,7 +95,7 @@ spies on or tracks users&lt;/strong&gt;.&lt;/p&gt;
 
 &lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;
    Other examples</strong></del></span> <span class="inserted"><ins><em>typically takes the form</em></ins></span> of <span class="removed"><del><strong>proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>malicious functionalities.&lt;/p&gt;
-&lt;hr class="thin" /&gt;</em></ins></span>
+&lt;hr class="full-width" /&gt;</em></ins></span>
 &lt;/div&gt;
 
 &lt;div <span class="removed"><del><strong>id="surveillance"&gt;
@@ -96,7 +106,8 @@ spies on or tracks users&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;&ldquo;How did they find out I'm a dog?&rdquo;&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;div <span class="removed"><del><strong>class="toc"&gt;</strong></del></span> <span class="inserted"><ins><em>id="about-page"&gt;
+&lt;div <span class="removed"><del><strong>class="toc"&gt;</strong></del></span> <span class="inserted"><ins><em>class="article"&gt;
+&lt;div class="italic"&gt;
 &lt;p&gt;A common malicious functionality is to snoop on the user.  This page
 records &lt;strong&gt;clearly established cases of proprietary software that
 spies on or tracks users&lt;/strong&gt;.  Manufacturers even refuse
@@ -118,7 +129,7 @@ to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;div id="TOC"&gt;</em></ins></span>
+&lt;div id="TOC" class="toc-inline"&gt;</em></ins></span>
     &lt;h3 id="TableOfContents"&gt;Table of Contents&lt;/h3&gt;
   <span class="removed"><del><strong>&lt;ul&gt;
     &lt;li&gt;&lt;a href="#Introduction"&gt;Introduction&lt;/a&gt;&lt;/li&gt;
@@ -181,15 +192,15 @@ to serve as specific substantiation.&lt;/p&gt;
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareEverywhere"&gt;Spyware Everywhere&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInJavaScript"&gt;JavaScript&lt;/a&gt;&lt;/li&gt;</em></ins></span>
       &lt;li&gt;&lt;a <span class="removed"><del><strong>href="#SpywareInVR"&gt;Spyware In VR&lt;/a&gt;&lt;/li&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInFlash"&gt;Flash&lt;/a&gt;&lt;/li&gt;</em></ins></span>
     &lt;/ul&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
     <span class="inserted"><ins><em>&lt;h4&gt;&lt;a href="#SpywareInNetworks"&gt;Spyware in Networks&lt;/a&gt;&lt;/h4&gt;</em></ins></span>
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;/div&gt;
-&lt;div style="clear: left;"&gt;&lt;/div&gt;
+&lt;div <span class="removed"><del><strong>style="clear: left;"&gt;&lt;/div&gt;
 
-&lt;!-- #Introduction --&gt;</strong></del></span>
+&lt;!-- #Introduction --&gt;
 
-&lt;div class="big-section"&gt;
+&lt;div</strong></del></span> class="big-section"&gt;
   &lt;h3 id="Introduction"&gt;Introduction&lt;/h3&gt;
 &lt;/div&gt;
 &lt;div style="clear: left;"&gt;&lt;/div&gt;
@@ -460,28 +471,25 @@ Malware section.&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 <span class="removed"><del><strong>&lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;&lt;a href="http://www.washingtonpost.com/blogs/the-switch/wp/2014/10/30/how-one-mans-private-files-ended-up-on-apples-icloud-without-his-consent/"&gt;</strong></del></span>
+  &lt;li&gt;&lt;p&gt;&lt;a href="http://www.washingtonpost.com/blogs/the-switch/wp/2014/10/30/how-one-mans-private-files-ended-up-on-apples-icloud-without-his-consent/"&gt;
+      MacOS automatically sends to Apple servers unsaved documents being
+      edited&lt;/a&gt;. The</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
   &lt;li id="M201809070"&gt;
-    &lt;p&gt;Adware Doctor, an ad blocker for MacOS, &lt;a
-    href="https://motherboard.vice.com/en_us/article/wjye8x/mac-anti-adware-doctor-app-steals-browsing-history"&gt;reports
-    the user's browsing history&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;Adware Doctor, an ad blocker for MacOS,</em></ins></span> &lt;a
+      <span class="removed"><del><strong>href="https://www.schneier.com/blog/archives/2014/10/apple_copies_yo.html?utm_source=twitterfeed&amp;utm_medium=twitter/"&gt;
+      things you have not decided to save are even more sensitive than</strong></del></span>
+    <span class="inserted"><ins><em>href="https://motherboard.vice.com/en_us/article/wjye8x/mac-anti-adware-doctor-app-steals-browsing-history"&gt;reports</em></ins></span>
+    the <span class="removed"><del><strong>things you have stored in files&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>user's browsing history&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li id="M201411040"&gt;
-    &lt;p&gt;Apple has made various &lt;a
-    href="http://www.theguardian.com/technology/2014/nov/04/apple-data-privacy-icloud"&gt;</em></ins></span>
-    MacOS <span class="removed"><del><strong>automatically sends to Apple servers unsaved documents being
-      edited&lt;/a&gt;. The &lt;a
-      href="https://www.schneier.com/blog/archives/2014/10/apple_copies_yo.html?utm_source=twitterfeed&amp;utm_medium=twitter/"&gt;
-      things you have not decided to save are even more sensitive than
-      the things you have stored in files&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Apple</strong></del></span>
 
-  &lt;li&gt;&lt;p&gt;Apple has made various
-      &lt;a href="http://www.theguardian.com/technology/2014/nov/04/apple-data-privacy-icloud"&gt;
-      MacOS programs send files</strong></del></span> <span class="inserted"><ins><em>programs send files</em></ins></span> to Apple servers without asking
+  <span class="inserted"><ins><em>&lt;li id="M201411040"&gt;
+    &lt;p&gt;Apple</em></ins></span> has made various &lt;a
+    href="http://www.theguardian.com/technology/2014/nov/04/apple-data-privacy-icloud"&gt;
+    MacOS programs send files to Apple servers without asking
     permission&lt;/a&gt;.  This exposes the files to Big Brother and perhaps
     to other snoops.&lt;/p&gt;
 
@@ -542,23 +550,29 @@ Malware section.&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 <span class="removed"><del><strong>&lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;More than 73% of</strong></del></span>
+  &lt;li&gt;&lt;p&gt;More than 73% of the most popular Android apps
+  &lt;a href="http://jots.pub/a/2015103001/index.php"&gt;share personal,
+  behavioral</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
   &lt;li id="M201509220"&gt;
     &lt;p&gt;&lt;a
     href="https://www.computerworld.com/article/2984889/lenovo-collects-usage-data-on-thinkpad-thinkcentre-and-thinkstation-pcs.html"&gt;
-    Lenovo stealthily installed crapware and spyware via
-    BIOS&lt;/a&gt; on Windows installs.  Note that</em></ins></span> the <span class="removed"><del><strong>most popular Android apps</strong></del></span> <span class="inserted"><ins><em>specific
-    sabotage method Lenovo used did not affect GNU/Linux; also, a
-    &ldquo;clean&rdquo; Windows install is not really clean since</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://jots.pub/a/2015103001/index.php"&gt;share personal,
-  behavioral and location information&lt;/a&gt; of their users with third parties.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="/proprietary/malware-microsoft.html"&gt;Microsoft puts in its
-    own malware&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+    Lenovo stealthily installed crapware</em></ins></span> and <span class="removed"><del><strong>location information&lt;/a&gt; of their users with third parties.&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;&ldquo;Cryptic communication,&rdquo; unrelated</strong></del></span>
-<span class="inserted"><ins><em>&lt;/ul&gt;
+  &lt;li&gt;&lt;p&gt;&ldquo;Cryptic communication,&rdquo; unrelated to</strong></del></span> <span class="inserted"><ins><em>spyware via
+    BIOS&lt;/a&gt; on Windows installs.  Note that</em></ins></span> the <span class="removed"><del><strong>app's functionality,
+  was</strong></del></span> <span class="inserted"><ins><em>specific
+    sabotage method Lenovo used did not affect GNU/Linux; also, a
+    &ldquo;clean&rdquo; Windows install is not really clean since</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://news.mit.edu/2015/data-transferred-android-apps-hiding-1119"&gt;
+  found</strong></del></span>
+    <span class="inserted"><ins><em>href="/proprietary/malware-microsoft.html"&gt;Microsoft puts</em></ins></span> in <span class="removed"><del><strong>the 500 most popular gratis Android apps&lt;/a&gt;.&lt;/p&gt;
+
+  &lt;p&gt;The article should not have described these</strong></del></span> <span class="inserted"><ins><em>its
+    own malware&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
 
 
 
@@ -574,67 +588,73 @@ Malware section.&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 &lt;ul class="blurbs"&gt;
-  &lt;li id="M201601110"&gt;
+  &lt;li id="M202006260"&gt;
+    &lt;p&gt;Most</em></ins></span> apps <span class="removed"><del><strong>as
+  &ldquo;free&rdquo;&mdash;they</strong></del></span> are <span class="removed"><del><strong>not free software.  The clear way to say
+  &ldquo;zero price&rdquo;</strong></del></span> <span class="inserted"><ins><em>malware, but
+    Trump's campaign app, like Modi's campaign app,</em></ins></span> is <span class="removed"><del><strong>&ldquo;gratis.&rdquo;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://www.technologyreview.com/2020/06/21/1004228/trumps-data-hungry-invasive-app-is-a-voter-surveillance-tool-of-extraordinary-scope/
+    "&gt;especially nasty malware, helping companies snoop on users as well
+    as snooping on them itself&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+
+    &lt;p&gt;The article <span class="removed"><del><strong>takes for granted</strong></del></span> <span class="inserted"><ins><em>says</em></ins></span> that <span class="removed"><del><strong>the usual analytics tools are
+  legitimate,</strong></del></span> <span class="inserted"><ins><em>Biden's app has a less manipulative overall
+    approach,</em></ins></span> but <span class="removed"><del><strong>is that valid?  Software developers have no right to
+  analyze what users are doing or how.  &ldquo;Analytics&rdquo; tools</strong></del></span> that <span class="removed"><del><strong>snoop are
+  just as wrong as any other snooping.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;p&gt;Gratis Android apps (but</strong></del></span> <span class="inserted"><ins><em>does</em></ins></span> not <span class="removed"><del><strong>&lt;a href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;)
+      connect to 100
+      &lt;a href="http://www.theguardian.com/technology/2015/may/06/free-android-apps-connect-tracking-advertising-websites"&gt;tracking and advertising&lt;/a&gt; URLs,
+      on</strong></del></span> <span class="inserted"><ins><em>tell us whether it has functionalities we
+    consider malicious, such as sending data</em></ins></span> the <span class="removed"><del><strong>average.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>user has not explicitly
+    asked to send.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Spyware</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201601110"&gt;
     &lt;p&gt;The natural extension of monitoring
-    people through &ldquo;their&rdquo; phones is &lt;a
+    people through &ldquo;their&rdquo; phones</em></ins></span> is <span class="removed"><del><strong>present in some Android devices when</strong></del></span> <span class="inserted"><ins><em>&lt;a
     href="http://www.northwestern.edu/newscenter/stories/2016/01/fool-activity-tracker.html"&gt;
-    proprietary software</em></ins></span> to <span class="inserted"><ins><em>make sure they can't &ldquo;fool&rdquo;</em></ins></span>
-    the <span class="removed"><del><strong>app's functionality,
-  was</strong></del></span> <span class="inserted"><ins><em>monitoring&lt;/a&gt;.&lt;/p&gt;
+    proprietary software to make sure</em></ins></span> they <span class="removed"><del><strong>are sold.
+      Some Motorola phones modify Android</strong></del></span> <span class="inserted"><ins><em>can't &ldquo;fool&rdquo;
+    the monitoring&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201510050"&gt;
-    &lt;p&gt;According to Edward Snowden,</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://news.mit.edu/2015/data-transferred-android-apps-hiding-1119"&gt;
-  found in</strong></del></span>
+    &lt;p&gt;According</em></ins></span> to <span class="inserted"><ins><em>Edward Snowden,</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.beneaththewaves.net/Projects/Motorola_Is_Listening.html"&gt;
+      send personal</strong></del></span>
     <span class="inserted"><ins><em>href="http://www.bbc.com/news/uk-34444233"&gt;agencies can take over
     smartphones&lt;/a&gt; by sending hidden text messages which enable
-    them to turn</em></ins></span> the <span class="removed"><del><strong>500 most popular gratis Android apps&lt;/a&gt;.&lt;/p&gt;
-
-  &lt;p&gt;The article should not have described these apps as
-  &ldquo;free&rdquo;&mdash;they are not free software.  The clear way</strong></del></span> <span class="inserted"><ins><em>phones on and off, listen</em></ins></span> to <span class="removed"><del><strong>say
-  &ldquo;zero price&rdquo; is &ldquo;gratis.&rdquo;&lt;/p&gt;
-
-  &lt;p&gt;The article takes for granted that</strong></del></span> the <span class="removed"><del><strong>usual analytics tools are
-  legitimate, but</strong></del></span> <span class="inserted"><ins><em>microphone,
-    retrieve geo-location data from the GPS, take photographs, read
+    them to turn the phones on and off, listen to the microphone,
+    retrieve geo-location</em></ins></span> data <span class="inserted"><ins><em>from the GPS, take photographs, read
     text messages, read call, location and web browsing history, and
-    read the contact list. This malware</em></ins></span> is <span class="removed"><del><strong>that valid?  Software developers have no right</strong></del></span> <span class="inserted"><ins><em>designed</em></ins></span> to
-  <span class="removed"><del><strong>analyze what users are doing or how.  &ldquo;Analytics&rdquo; tools that snoop are
-  just as wrong as any other snooping.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>disguise itself
+    read the contact list. This malware is designed</em></ins></span> to <span class="removed"><del><strong>Motorola&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>disguise itself
     from investigation.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Gratis Android apps (but</strong></del></span>
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Some manufacturers add a</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201311120"&gt;
     &lt;p&gt;&lt;a
     href="https://web.archive.org/web/20180816030205/http://www.spiegel.de/international/world/privacy-scandal-nsa-can-spy-on-smart-phone-data-a-920971.html"&gt;
     The NSA can tap data in smart phones, including iPhones,
-    Android, and BlackBerry&lt;/a&gt;.  While there is</em></ins></span> not <span class="inserted"><ins><em>much
+    Android, and BlackBerry&lt;/a&gt;.  While there is not much
     detail here, it seems that this does not operate via
     the universal back door that we know nearly all portable
-    phones have. It may involve exploiting various bugs.  There are</em></ins></span> &lt;a <span class="removed"><del><strong>href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;)
-      connect to 100
-      &lt;a href="http://www.theguardian.com/technology/2015/may/06/free-android-apps-connect-tracking-advertising-websites"&gt;tracking and advertising&lt;/a&gt; URLs,
-      on</strong></del></span>
+    phones have. It may involve exploiting various bugs.  There are</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://androidsecuritytest.com/features/logs-and-services/loggers/carrieriq/"&gt;
+      hidden general surveillance package such as Carrier IQ.&lt;/a&gt;&lt;/p&gt;</strong></del></span>
     <span class="inserted"><ins><em>href="http://www.osnews.com/story/27416/The_second_operating_system_hiding_in_every_mobile_phone"&gt;
-    lots of bugs in</em></ins></span> the <span class="removed"><del><strong>average.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>phones' radio software&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+    lots of bugs in the phones' radio software&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Spyware is present in some Android devices when they are sold.
-      Some Motorola</strong></del></span>
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;&lt;a href="/proprietary/proprietary-back-doors.html#samsung"&gt;
+      Samsung's back door&lt;/a&gt; provides access to any file</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201307000"&gt;
-    &lt;p&gt;Portable</em></ins></span> phones <span class="removed"><del><strong>modify Android to</strong></del></span> <span class="inserted"><ins><em>with GPS</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.beneaththewaves.net/Projects/Motorola_Is_Listening.html"&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="http://www.aclu.org/government-location-tracking-cell-phones-gps-devices-and-license-plate-readers"&gt;
-    will</em></ins></span> send <span class="removed"><del><strong>personal data to Motorola&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Some manufacturers add a
-      &lt;a href="http://androidsecuritytest.com/features/logs-and-services/loggers/carrieriq/"&gt;
-      hidden general surveillance package such as Carrier IQ.&lt;/a&gt;&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;&lt;a href="/proprietary/proprietary-back-doors.html#samsung"&gt;
-      Samsung's back door&lt;/a&gt; provides access to any file</strong></del></span> <span class="inserted"><ins><em>their GPS location</em></ins></span> on <span class="removed"><del><strong>the system.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>remote command, and users cannot stop
+    &lt;p&gt;Portable phones with GPS &lt;a
+    href="http://www.aclu.org/government-location-tracking-cell-phones-gps-devices-and-license-plate-readers"&gt;
+    will send their GPS location</em></ins></span> on <span class="removed"><del><strong>the system.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>remote command, and users cannot stop
     them&lt;/a&gt;. (The US says it will eventually require all new portable phones
     to have GPS.)&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
@@ -670,12 +690,12 @@ Malware section.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   &lt;li&gt;&lt;p&gt;The iMessage app on iThings &lt;a href="https://theintercept.com/2016/09/28/apple-logs-your-imessage-contacts-and-may-share-them-with-police/"&gt;tells
-        a server every phone number</strong></del></span> <span class="inserted"><ins><em>Apple devices in China to the Tencent Safe
-    Browsing service&lt;/a&gt;, to check URLs</em></ins></span> that <span class="inserted"><ins><em>possibly correspond to
+        a server every phone number that the user types into it&lt;/a&gt;;</strong></del></span> <span class="inserted"><ins><em>Apple devices in China to</em></ins></span> the <span class="removed"><del><strong>server records these numbers for at least 30
+        days.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>Tencent Safe
+    Browsing service&lt;/a&gt;, to check URLs that possibly correspond to
     &ldquo;fraudulent&rdquo; websites. Since Tencent collaborates
-    with</em></ins></span> the <span class="removed"><del><strong>user types into it&lt;/a&gt;;</strong></del></span> <span class="inserted"><ins><em>Chinese government, its Safe Browsing black list most certainly
-    contains</em></ins></span> the <span class="removed"><del><strong>server records these numbers for at least 30
-        days.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>websites of political opponents. By linking the requests
+    with the Chinese government, its Safe Browsing black list most certainly
+    contains the websites of political opponents. By linking the requests
     originating from single IP addresses, the government can identify
     dissenters in China and Hong Kong, thus endangering their lives.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
@@ -771,446 +791,622 @@ Malware section.&lt;/p&gt;</em></ins></span>
 
   &lt;li&gt;&lt;p&gt;Spyware in iThings:
       the &lt;a href="http://finance.yahoo.com/blogs/the-exchange/privacy-advocates-worry-over-new-apple-iphone-tracking-feature-161836223.html"&gt;
-      iBeacon&lt;/a&gt; lets stores determine exactly where the iThing is,
-      and get other info too.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="/philosophy/surveillance-vs-democracy.html#digitalcash"&gt;PRISM&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+      iBeacon&lt;/a&gt; lets stores determine exactly where the iThing is,</strong></del></span>
+    <span class="inserted"><ins><em>href="/philosophy/surveillance-vs-democracy.html#digitalcash"&gt;PRISM&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;There is also a feature for web sites to track users, which is
-      &lt;a href="http://nakedsecurity.sophos.com/2012/10/17/how-to-disable-apple-ios-user-tracking-ios-6/"&gt;
-      enabled by default&lt;/a&gt;.  (That article talks about iOS 6, but it
-      is still true in iOS 7.)&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;The iThing also
-      &lt;a
-href="https://web.archive.org/web/20160313215042/http://www.theregister.co.uk/2013/08/08/ios7_tracking_now_its_a_favourite_feature/"&gt;
-      tells Apple its geolocation&lt;/a&gt; by default, though that can be
-      turned off.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Apple can, and regularly does,</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201409220"&gt;
-    &lt;p&gt;Apple can, and regularly does,</em></ins></span> &lt;a
+  &lt;li id="M201409220"&gt;
+    &lt;p&gt;Apple can,</em></ins></span> and <span class="removed"><del><strong>get</strong></del></span> <span class="inserted"><ins><em>regularly does, &lt;a
     href="http://arstechnica.com/apple/2014/05/new-guidelines-outline-what-iphone-data-apple-can-give-to-police/"&gt;
     remotely extract some data from iPhones for the state&lt;/a&gt;.&lt;/p&gt;
-  <span class="removed"><del><strong>&lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;&lt;a href="http://www.zerohedge.com/news/2013-12-30/how-nsa-hacks-your-iphone-presenting-dropout-jeep"&gt;
-      Either</strong></del></span>
-
-    <span class="inserted"><ins><em>&lt;p&gt;This may have improved with &lt;a
+    &lt;p&gt;This may have improved with &lt;a
     href="https://www.denverpost.com/2014/09/17/apple-will-no-longer-unlock-most-iphones-ipads-for-police/"&gt;
     iOS 8 security improvements&lt;/a&gt;; but &lt;a
     href="https://firstlook.org/theintercept/2014/09/22/apple-data/"&gt;
-    not as much as</em></ins></span> Apple <span class="removed"><del><strong>helps the NSA snoop on all the data in an iThing,
-      or it is totally incompetent.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>claims&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+    not as much as Apple claims&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;&lt;a</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201407230"&gt;
-    &lt;p&gt;&lt;a</em></ins></span>
+  &lt;li id="M201407230"&gt;
+    &lt;p&gt;&lt;a
     href="http://www.theguardian.com/technology/2014/jul/23/iphone-backdoors-surveillance-forensic-services"&gt;
     Several &ldquo;features&rdquo; of iOS seem to exist
     for no possible purpose other than surveillance&lt;/a&gt;.  Here is the &lt;a
     href="http://www.zdziarski.com/blog/wp-content/uploads/2014/07/iOS_Backdoors_Attack_Points_Surveillance_Mechanisms_Moved.pdf"&gt;
     Technical presentation&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
-<span class="removed"><del><strong>&lt;/ul&gt;
 
-
-&lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInTelephones"&gt;Spyware in Telephones&lt;/h4&gt;
-  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInTelephones"&gt;#SpywareInTelephones&lt;/a&gt;)&lt;/span&gt;
-&lt;/div&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;According to Edward Snowden,</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201401100"&gt;
-    &lt;p&gt;The</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.bbc.com/news/uk-34444233"&gt;agencies can take over smartphones&lt;/a&gt;
-      by sending hidden text messages which enable them to turn</strong></del></span> <span class="inserted"><ins><em>class="not-a-duplicate"
+  &lt;li id="M201401100"&gt;
+    &lt;p&gt;The &lt;a class="not-a-duplicate"
     href="http://finance.yahoo.com/blogs/the-exchange/privacy-advocates-worry-over-new-apple-iphone-tracking-feature-161836223.html"&gt;
-    iBeacon&lt;/a&gt; lets stores determine exactly where</em></ins></span> the <span class="removed"><del><strong>phones
-      on</strong></del></span> <span class="inserted"><ins><em>iThing is,</em></ins></span> and <span class="removed"><del><strong>off, listen to the microphone, retrieve geo-location data from</strong></del></span>
-    <span class="inserted"><ins><em>get other info too.&lt;/p&gt;
+    iBeacon&lt;/a&gt; lets stores determine exactly where the iThing is, and
+    get</em></ins></span> other info too.&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li id="M201312300"&gt;
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;There</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201312300"&gt;
     &lt;p&gt;&lt;a
     href="http://www.zerohedge.com/news/2013-12-30/how-nsa-hacks-your-iphone-presenting-dropout-jeep"&gt;
-    Either Apple helps</em></ins></span> the
-      <span class="removed"><del><strong>GPS, take photographs, read text messages, read call, location and web
-      browsing history, and read</strong></del></span> <span class="inserted"><ins><em>NSA snoop on all</em></ins></span> the <span class="removed"><del><strong>contact list. This malware</strong></del></span> <span class="inserted"><ins><em>data in an iThing, or it</em></ins></span>
-    is <span class="removed"><del><strong>designed to
-      disguise itself from investigation.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>totally incompetent&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+    Either Apple helps the NSA snoop on all the data in an iThing, or it
+    is totally incompetent&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Samsung phones come with</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201308080"&gt;
-    &lt;p&gt;The iThing also</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://arstechnica.com/gadgets/2015/07/samsung-sued-for-loading-devices-with-unremovable-crapware-in-china/"&gt;apps that users can't delete&lt;/a&gt;,
-      and they send so much data</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.theregister.co.uk/2013/08/08/ios7_tracking_now_its_a_favourite_feature/"&gt;
-    tells Apple its geolocation&lt;/a&gt; by default, though</em></ins></span> that <span class="removed"><del><strong>their transmission</strong></del></span> <span class="inserted"><ins><em>can be
+  &lt;li id="M201308080"&gt;
+    &lt;p&gt;The iThing also &lt;a
+    href="https://www.theregister.co.uk/2013/08/08/ios7_tracking_now_its_a_favourite_feature/"&gt;
+    tells Apple its geolocation&lt;/a&gt; by default, though that can be
     turned off.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201210170"&gt;
-    &lt;p&gt;There</em></ins></span> is <span class="inserted"><ins><em>also</em></ins></span> a
-      <span class="removed"><del><strong>substantial expense</strong></del></span> <span class="inserted"><ins><em>feature</em></ins></span> for <span class="removed"><del><strong>users.  Said transmission, not wanted or
-      requested by the user, clearly must constitute spying of some
-      kind.&lt;/p&gt;&lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;A Motorola phone</strong></del></span> <span class="inserted"><ins><em>web sites to track users, which is</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.itproportal.com/2013/07/25/motorolas-new-x8-arm-chip-underpinning-the-always-on-future-of-android/"&gt;
-      listens for voice all the time&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;There</em></ins></span> is also a feature for web sites to track users, which is &lt;a
+    href="http://nakedsecurity.sophos.com/2012/10/17/how-to-disable-apple-ios-user-tracking-ios-6/"&gt;
+    enabled by default&lt;/a&gt;.  (That article talks about iOS 6, but it is
+    still true in iOS 7.)&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;Spyware in Android phones (and Windows? laptops): The Wall
-      Street Journal (in an article blocked from us</strong></del></span>
-    <span class="inserted"><ins><em>href="http://nakedsecurity.sophos.com/2012/10/17/how-to-disable-apple-ios-user-tracking-ios-6/"&gt;
-    enabled</em></ins></span> by <span class="removed"><del><strong>a paywall)
-      reports that
-      &lt;a href="http://www.theverge.com/2013/8/1/4580718/fbi-can-remotely-activate-android-and-laptop-microphones-reports-wsj"&gt;
-      the FBI can remotely activate the GPS and microphone in Android
-      phones and laptops&lt;/a&gt;.
-      (I suspect this means Windows laptops.)  Here</strong></del></span> <span class="inserted"><ins><em>default&lt;/a&gt;.  (That article talks about iOS 6, but it</em></ins></span> is
-      <span class="removed"><del><strong>&lt;a href="http://cryptome.org/2013/08/fbi-hackers.htm"&gt;more info&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>still true in iOS 7.)&lt;/p&gt;</em></ins></span>
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The iThing also
+      &lt;a
+href="https://web.archive.org/web/20160313215042/http://www.theregister.co.uk/2013/08/08/ios7_tracking_now_its_a_favourite_feature/"&gt;
+      tells</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201204280"&gt;
+    &lt;p&gt;Users cannot make an</em></ins></span> Apple <span class="removed"><del><strong>its geolocation&lt;/a&gt; by default, though that can be
+      turned off.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;Apple can,</strong></del></span> <span class="inserted"><ins><em>ID (&lt;a
+    href="https://apple.stackexchange.com/questions/49951/how-can-i-download-free-apps-without-registering-an-apple-id"&gt;necessary
+    to install even gratis apps&lt;/a&gt;) without giving a valid
+    email address</em></ins></span> and <span class="removed"><del><strong>regularly does,
+      &lt;a href="http://arstechnica.com/apple/2014/05/new-guidelines-outline-what-iphone-data-apple-can-give-to-police/"&gt;
+      remotely extract some data from iPhones for</strong></del></span> <span class="inserted"><ins><em>receiving</em></ins></span> the <span class="removed"><del><strong>state&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;&lt;a href="http://www.zerohedge.com/news/2013-12-30/how-nsa-hacks-your-iphone-presenting-dropout-jeep"&gt;
+      Either</strong></del></span> <span class="inserted"><ins><em>verification code</em></ins></span> Apple <span class="removed"><del><strong>helps the NSA snoop on all the data in an iThing,
+      or it is totally incompetent.&lt;/a&gt;&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;&lt;a href="http://www.theguardian.com/technology/2014/jul/23/iphone-backdoors-surveillance-forensic-services"&gt;
+      Several &ldquo;features&rdquo; of iOS seem</strong></del></span> <span class="inserted"><ins><em>sends</em></ins></span>
+    to <span class="removed"><del><strong>exist for no
+      possible purpose other than surveillance&lt;/a&gt;.  Here is the
+      &lt;a href="http://www.zdziarski.com/blog/wp-content/uploads/2014/07/iOS_Backdoors_Attack_Points_Surveillance_Mechanisms_Moved.pdf"&gt;
+      Technical presentation&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>it.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+
+&lt;div class="big-subsection"&gt;
+  &lt;h4 <span class="removed"><del><strong>id="SpywareInTelephones"&gt;Spyware in</strong></del></span> <span class="inserted"><ins><em>id="SpywareInAndroid"&gt;Android</em></ins></span> Telephones&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareInTelephones"&gt;#SpywareInTelephones&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInAndroid"&gt;#SpywareInAndroid&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
+&lt;/div&gt;
+
+<span class="removed"><del><strong>&lt;ul&gt;
+  &lt;li&gt;&lt;p&gt;According to Edward Snowden,</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
+  &lt;li id="M202004300"&gt;
+    &lt;p&gt;Xiaomi phones</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.bbc.com/news/uk-34444233"&gt;agencies can take over smartphones&lt;/a&gt;
+      by sending hidden text messages which enable them to turn</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.forbes.com/sites/thomasbrewster/2020/04/30/exclusive-warning-over-chinese-mobile-giant-xiaomi-recording-millions-of-peoples-private-web-and-phone-use/"&gt;report
+    many actions</em></ins></span> the <span class="removed"><del><strong>phones
+      on</strong></del></span> <span class="inserted"><ins><em>user takes&lt;/a&gt;: starting an app, looking at a folder,
+    visiting a website, listening to a song.  They send device identifying
+    information too.&lt;/p&gt;
+
+    &lt;p&gt;Other nonfree programs snoop too. For instance, Spotify</em></ins></span> and <span class="removed"><del><strong>off, listen</strong></del></span>
+    <span class="inserted"><ins><em>other streaming dis-services make a dossier about each user, and &lt;a
+    href="/malware/proprietary-surveillance.html#M201508210"&gt; they make
+    users identify themselves</em></ins></span> to <span class="inserted"><ins><em>pay&lt;/a&gt;.  Out, out, damned Spotify!&lt;/p&gt;
+
+    &lt;p&gt;Forbes exonerates</em></ins></span> the <span class="removed"><del><strong>microphone, retrieve geo-location data</strong></del></span> <span class="inserted"><ins><em>same wrongs when the culprits are not Chinese,
+    but we condemn this no matter who does it.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201812060"&gt;
+    &lt;p&gt;Facebook's app got &ldquo;consent&rdquo; to &lt;a
+    href="https://www.theguardian.com/technology/2018/dec/06/facebook-emails-reveal-discussions-over-call-log-consent"&gt;
+    upload call logs automatically</em></ins></span> from <span class="inserted"><ins><em>Android phones&lt;/a&gt; while disguising
+    what</em></ins></span> the
+      <span class="removed"><del><strong>GPS, take photographs, read text messages, read call,</strong></del></span> <span class="inserted"><ins><em>&ldquo;consent&rdquo; was for.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201811230"&gt;
+    &lt;p&gt;An Android phone was observed to track</em></ins></span> location <span class="inserted"><ins><em>even while
+    in airplane mode. It didn't send the location data while in
+    airplane mode.  Instead, &lt;a
+    href="https://www.thesun.co.uk/tech/7811918/google-is-tracking-you-even-with-airplane-mode-turned-on/"&gt;
+    it saved up the data,</em></ins></span> and <span class="removed"><del><strong>web
+      browsing history,</strong></del></span> <span class="inserted"><ins><em>sent them all later&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201711210"&gt;
+    &lt;p&gt;Android tracks location for Google &lt;a
+    href="https://www.techdirt.com/articles/20171121/09030238658/investigation-finds-google-collected-location-data-even-with-location-services-turned-off.shtml"&gt;
+    even when &ldquo;location services&rdquo; are turned off, even when
+    the phone has no SIM card&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201611150"&gt;
+    &lt;p&gt;Some portable phones &lt;a
+    href="http://www.prnewswire.com/news-releases/kryptowire-discovered-mobile-phone-firmware-that-transmitted-personally-identifiable-information-pii-without-user-consent-or-disclosure-300362844.html"&gt;are
+    sold with spyware sending lots of data to China&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201609140"&gt;
+    &lt;p&gt;Google Play (a component of Android) &lt;a
+    href="https://www.extremetech.com/mobile/235594-yes-google-play-is-tracking-you-and-thats-just-the-tip-of-a-very-large-iceberg"&gt;
+    tracks the users' movements without their permission&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Even if you disable Google Maps</em></ins></span> and <span class="removed"><del><strong>read</strong></del></span> <span class="inserted"><ins><em>location tracking, you must
+    disable Google Play itself to completely stop</em></ins></span> the <span class="removed"><del><strong>contact list.</strong></del></span> <span class="inserted"><ins><em>tracking.</em></ins></span>  This <span class="removed"><del><strong>malware</strong></del></span> is <span class="removed"><del><strong>designed</strong></del></span>
+    <span class="inserted"><ins><em>yet another example of nonfree software pretending</em></ins></span> to
+      <span class="removed"><del><strong>disguise itself from investigation.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>obey the user,
+    when it's actually doing something else.  Such a thing would be almost
+    unthinkable with free software.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Samsung</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201507030"&gt;
+    &lt;p&gt;Samsung</em></ins></span> phones come with &lt;a
+    href="http://arstechnica.com/gadgets/2015/07/samsung-sued-for-loading-devices-with-unremovable-crapware-in-china/"&gt;apps
+    that users can't delete&lt;/a&gt;, and they send so much data that their
+    transmission is a substantial expense for users.  Said transmission,
+    not wanted or requested by the user, clearly must constitute spying
+    of some
+      <span class="removed"><del><strong>kind.&lt;/p&gt;&lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;A Motorola phone
+      &lt;a href="http://www.itproportal.com/2013/07/25/motorolas-new-x8-arm-chip-underpinning-the-always-on-future-of-android/"&gt;
+      listens for voice all</strong></del></span> <span class="inserted"><ins><em>kind.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201403120"&gt;
+    &lt;p&gt;&lt;a href="/proprietary/proprietary-back-doors.html#samsung"&gt;
+    Samsung's back door&lt;/a&gt; provides access to any file on</em></ins></span> the <span class="removed"><del><strong>time&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>system.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Spyware</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201308010"&gt;
+    &lt;p&gt;Spyware</em></ins></span> in Android phones (and Windows? laptops): The Wall Street
+    Journal (in an article blocked from us by a paywall) reports that &lt;a
+    href="http://www.theverge.com/2013/8/1/4580718/fbi-can-remotely-activate-android-and-laptop-microphones-reports-wsj"&gt;
+    the FBI can remotely activate the GPS and microphone in Android phones
+    and <span class="removed"><del><strong>laptops&lt;/a&gt;.
+      (I suspect this means</strong></del></span> <span class="inserted"><ins><em>laptops&lt;/a&gt; (presumably</em></ins></span> Windows <span class="removed"><del><strong>laptops.)</strong></del></span> <span class="inserted"><ins><em>laptops).</em></ins></span>  Here is &lt;a
+    href="http://cryptome.org/2013/08/fbi-hackers.htm"&gt;more info&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Portable phones with GPS will send their GPS location on
-      remote command and users</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201204280"&gt;
-    &lt;p&gt;Users</em></ins></span> cannot <span class="removed"><del><strong>stop them:
+      remote command and users cannot stop them:
       &lt;a href="http://www.aclu.org/government-location-tracking-cell-phones-gps-devices-and-license-plate-readers"&gt;
       http://www.aclu.org/government-location-tracking-cell-phones-gps-devices-and-license-plate-readers&lt;/a&gt;.
       (The US says it will eventually require all new portable phones
       to have GPS.)&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;The nonfree Snapchat app's principal purpose is</strong></del></span> <span class="inserted"><ins><em>make an Apple ID (&lt;a
-    href="https://apple.stackexchange.com/questions/49951/how-can-i-download-free-apps-without-registering-an-apple-id"&gt;necessary</em></ins></span>
-    to <span class="removed"><del><strong>restrict
-      the use of data on</strong></del></span> <span class="inserted"><ins><em>install even gratis apps&lt;/a&gt;) without giving a valid
-    email address and receiving</em></ins></span> the <span class="removed"><del><strong>user's computer, but it does surveillance
-      too: &lt;a href="http://www.theguardian.com/media/2013/dec/27/snapchat-may-be-exposed-hackers"&gt;
-      it tries</strong></del></span> <span class="inserted"><ins><em>verification code Apple sends</em></ins></span>
-    to <span class="removed"><del><strong>get the user's list of other people's phone
-      numbers.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>it.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-&lt;/ul&gt;
-
-
-&lt;div class="big-subsection"&gt;
-  &lt;h4 <span class="removed"><del><strong>id="SpywareInMobileApps"&gt;Spyware in Mobile Applications&lt;/h4&gt;</strong></del></span> <span class="inserted"><ins><em>id="SpywareInAndroid"&gt;Android Telephones&lt;/h4&gt;</em></ins></span>
-  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareInMobileApps"&gt;#SpywareInMobileApps&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInAndroid"&gt;#SpywareInAndroid&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
-&lt;/div&gt;
-
-<span class="removed"><del><strong>&lt;ul&gt;
-
-  &lt;li&gt;&lt;p&gt;The Uber app tracks</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
-  &lt;li id="M202004300"&gt;
-    &lt;p&gt;Xiaomi phones</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://techcrunch.com/2016/11/28/uber-background-location-data-collection/"&gt;clients'
-        movements before</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.forbes.com/sites/thomasbrewster/2020/04/30/exclusive-warning-over-chinese-mobile-giant-xiaomi-recording-millions-of-peoples-private-web-and-phone-use/"&gt;report
-    many actions the user takes&lt;/a&gt;: starting an app, looking at a folder,
-    visiting a website, listening to a song.  They send device identifying
-    information too.&lt;/p&gt;
-
-    &lt;p&gt;Other nonfree programs snoop too. For instance, Spotify</em></ins></span> and <span class="removed"><del><strong>after</strong></del></span>
-    <span class="inserted"><ins><em>other streaming dis-services make a dossier about each user, and &lt;a
-    href="/malware/proprietary-surveillance.html#M201508210"&gt; they make
-    users identify themselves to pay&lt;/a&gt;.  Out, out, damned Spotify!&lt;/p&gt;
-
-    &lt;p&gt;Forbes exonerates</em></ins></span> the <span class="removed"><del><strong>ride&lt;/a&gt;.&lt;/p&gt;
-
-        &lt;p&gt;This example illustrates how &ldquo;getting</strong></del></span> <span class="inserted"><ins><em>same wrongs when</em></ins></span> the <span class="removed"><del><strong>user's consent&rdquo;
-        for surveillance is inadequate as a protection against massive
-        surveillance.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>culprits are not Chinese,
-    but we condemn this no matter who does it.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Google's new voice messaging</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201812060"&gt;
-    &lt;p&gt;Facebook's</em></ins></span> app <span class="inserted"><ins><em>got &ldquo;consent&rdquo; to</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.theverge.com/2016/9/21/12994362/allo-privacy-message-logs-google"&gt;logs
-      all conversations&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.theguardian.com/technology/2018/dec/06/facebook-emails-reveal-discussions-over-call-log-consent"&gt;
-    upload call logs automatically from Android phones&lt;/a&gt; while disguising
-    what the &ldquo;consent&rdquo; was for.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Apps that include</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201811230"&gt;
-    &lt;p&gt;An Android phone was observed to track location even while
-    in airplane mode. It didn't send the location data while in
-    airplane mode.  Instead,</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://techaeris.com/2016/01/13/symphony-advanced-media-software-tracks-your-digital-life-through-your-smartphone-mic/"&gt;
-      Symphony surveillance software snoop on what radio</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.thesun.co.uk/tech/7811918/google-is-tracking-you-even-with-airplane-mode-turned-on/"&gt;
-    it saved up the data,</em></ins></span> and <span class="removed"><del><strong>TV programs</strong></del></span> <span class="inserted"><ins><em>sent them all later&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201711210"&gt;
-    &lt;p&gt;Android tracks location for Google &lt;a
-    href="https://www.techdirt.com/articles/20171121/09030238658/investigation-finds-google-collected-location-data-even-with-location-services-turned-off.shtml"&gt;
-    even when &ldquo;location services&rdquo;</em></ins></span> are <span class="removed"><del><strong>playing nearby&lt;/a&gt;.  Also on what users post on various sites 
-      such as Facebook, Google+ and Twitter.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>turned off, even when
-    the phone has no SIM card&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Facebook's new Magic Photo app</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201611150"&gt;
-    &lt;p&gt;Some portable phones</em></ins></span> &lt;a
-<span class="removed"><del><strong>href="https://web.archive.org/web/20160605165148/http://www.theregister.co.uk/2015/11/10/facebook_scans_camera_for_your_friends/"&gt;
-scans your mobile phone's photo collections for known faces&lt;/a&gt;,
-      and suggests you to share the picture you take according to who
-      is in the frame.&lt;/p&gt;
-
-      &lt;p&gt;This</strong></del></span>
-    <span class="inserted"><ins><em>href="http://www.prnewswire.com/news-releases/kryptowire-discovered-mobile-phone-firmware-that-transmitted-personally-identifiable-information-pii-without-user-consent-or-disclosure-300362844.html"&gt;are
-    sold with</em></ins></span> spyware <span class="removed"><del><strong>feature seems to require online access to some
-      known-faces database, which means the pictures are likely to be
-      sent across the wire</strong></del></span> <span class="inserted"><ins><em>sending lots of data</em></ins></span> to <span class="removed"><del><strong>Facebook's servers and face-recognition
-      algorithms.&lt;/p&gt;
-
-      &lt;p&gt;If so, none</strong></del></span> <span class="inserted"><ins><em>China&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201609140"&gt;
-    &lt;p&gt;Google Play (a component</em></ins></span> of <span class="removed"><del><strong>Facebook</strong></del></span> <span class="inserted"><ins><em>Android) &lt;a
-    href="https://www.extremetech.com/mobile/235594-yes-google-play-is-tracking-you-and-thats-just-the-tip-of-a-very-large-iceberg"&gt;
-    tracks the</em></ins></span> users' <span class="removed"><del><strong>pictures are private
-      anymore, even</strong></del></span> <span class="inserted"><ins><em>movements without their permission&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Even</em></ins></span> if <span class="removed"><del><strong>the user didn't &ldquo;upload&rdquo; them</strong></del></span> <span class="inserted"><ins><em>you disable Google Maps and location tracking, you must
-    disable Google Play itself</em></ins></span> to <span class="inserted"><ins><em>completely stop</em></ins></span> the <span class="removed"><del><strong>service.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Like most &ldquo;music screaming&rdquo; disservices, Spotify</strong></del></span> <span class="inserted"><ins><em>tracking.  This</em></ins></span> is <span class="removed"><del><strong>based on proprietary malware (DRM and snooping). In August
-      2015 it &lt;a
-href="http://www.theguardian.com/technology/2015/aug/21/spotify-faces-user-backlash-over-new-privacy-policy"&gt;
-      demanded users submit to increased snooping&lt;/a&gt;, and some
-      are starting</strong></del></span>
-    <span class="inserted"><ins><em>yet another example of nonfree software pretending</em></ins></span> to <span class="removed"><del><strong>realize that it is nasty.&lt;/p&gt;
-
-      &lt;p&gt;This article shows</strong></del></span> <span class="inserted"><ins><em>obey</em></ins></span> the <span class="inserted"><ins><em>user,
-    when it's actually doing something else.  Such a thing would be almost
-    unthinkable with free software.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201507030"&gt;
-    &lt;p&gt;Samsung phones come with</em></ins></span> &lt;a
-<span class="removed"><del><strong>href="https://web.archive.org/web/20160313214751/http://www.theregister.co.uk/2015/08/21/spotify_worse_than_the_nsa/"&gt;
-      twisted ways</strong></del></span>
-    <span class="inserted"><ins><em>href="http://arstechnica.com/gadgets/2015/07/samsung-sued-for-loading-devices-with-unremovable-crapware-in-china/"&gt;apps</em></ins></span>
-    that <span class="removed"><del><strong>they present snooping as a way
-      to &ldquo;serve&rdquo;</strong></del></span> users <span class="removed"><del><strong>better&lt;/a&gt;&mdash;never mind
-      whether</strong></del></span> <span class="inserted"><ins><em>can't delete&lt;/a&gt;, and</em></ins></span> they <span class="removed"><del><strong>want that. This</strong></del></span> <span class="inserted"><ins><em>send so much data that their
-    transmission</em></ins></span> is a <span class="removed"><del><strong>typical example of</strong></del></span> <span class="inserted"><ins><em>substantial expense for users.  Said transmission,
-    not wanted or requested by</em></ins></span> the <span class="removed"><del><strong>attitude</strong></del></span> <span class="inserted"><ins><em>user, clearly must constitute spying</em></ins></span>
-    of <span class="removed"><del><strong>the proprietary software industry towards
-      those they have subjugated.&lt;/p&gt;
-
-      &lt;p&gt;Out, out, damned Spotify!&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>some kind.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Many proprietary apps for mobile devices report which other
-    apps</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201403120"&gt;
-    &lt;p&gt;&lt;a href="/proprietary/proprietary-back-doors.html#samsung"&gt;
-    Samsung's back door&lt;/a&gt; provides access to any file on</em></ins></span> the <span class="removed"><del><strong>user has
-    installed.  &lt;a href="http://techcrunch.com/2014/11/26/twitter-app-graph/"&gt;Twitter
-    is doing this</strong></del></span> <span class="inserted"><ins><em>system.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201308010"&gt;
-    &lt;p&gt;Spyware</em></ins></span> in <span class="inserted"><ins><em>Android phones (and Windows? laptops): The Wall Street
-    Journal (in an article blocked from us by</em></ins></span> a <span class="removed"><del><strong>way</strong></del></span> <span class="inserted"><ins><em>paywall) reports</em></ins></span> that <span class="removed"><del><strong>at least is visible and
-    optional&lt;/a&gt;. Not as bad as what the others do.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;FTC says most mobile apps for children don't respect privacy:
-      &lt;a href="http://arstechnica.com/information-technology/2012/12/ftc-disclosures-severely-lacking-in-kids-mobile-appsand-its-getting-worse/"&gt;
-      http://arstechnica.com/information-technology/2012/12/ftc-disclosures-severely-lacking-in-kids-mobile-appsand-its-getting-worse/&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Widely used</strong></del></span> &lt;a <span class="removed"><del><strong>href="https://freedom-to-tinker.com/blog/kollarssmith/scan-this-or-scan-me-user-privacy-barcode-scanning-applications/"&gt;proprietary
-      QR-code scanner apps snoop on the user&lt;/a&gt;. This is in addition to</strong></del></span>
-    <span class="inserted"><ins><em>href="http://www.theverge.com/2013/8/1/4580718/fbi-can-remotely-activate-android-and-laptop-microphones-reports-wsj"&gt;</em></ins></span>
-    the <span class="removed"><del><strong>snooping done by</strong></del></span> <span class="inserted"><ins><em>FBI can remotely activate</em></ins></span> the <span class="removed"><del><strong>phone company,</strong></del></span> <span class="inserted"><ins><em>GPS</em></ins></span> and <span class="removed"><del><strong>perhaps by the OS</strong></del></span> <span class="inserted"><ins><em>microphone</em></ins></span> in <span class="removed"><del><strong>the
-      phone.&lt;/p&gt;
-
-      &lt;p&gt;Don't be distracted by the question of whether the app developers get
-      users to say &ldquo;I agree&rdquo;. That</strong></del></span> <span class="inserted"><ins><em>Android phones
-    and laptops&lt;/a&gt; (presumably Windows laptops).  Here</em></ins></span> is <span class="removed"><del><strong>no excuse for malware.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="http://cryptome.org/2013/08/fbi-hackers.htm"&gt;more info&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The Brightest Flashlight app</strong></del></span>
+  &lt;li&gt;&lt;p&gt;The nonfree Snapchat app's principal purpose</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201307280"&gt;
-    &lt;p&gt;Spyware is present in some Android devices when they are
+    &lt;p&gt;Spyware</em></ins></span> is <span class="removed"><del><strong>to restrict
+      the</strong></del></span> <span class="inserted"><ins><em>present in some Android devices when they are
     sold.  Some Motorola phones, made when this company was owned
-    by Google, use a modified version of Android that</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/technology/2013/dec/06/android-app-50m-downloads-sent-data-advertisers"&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="http://www.beneaththewaves.net/Projects/Motorola_Is_Listening.html"&gt;</em></ins></span>
-    sends <span class="removed"><del><strong>user data, including geolocation, for use by companies.&lt;/a&gt;&lt;/p&gt;
-
-      &lt;p&gt;The FTC criticized this app because it asked the user to
-      approve sending</strong></del></span> personal data to <span class="inserted"><ins><em>Motorola&lt;/a&gt;.&lt;/p&gt;
+    by Google,</em></ins></span> use <span class="inserted"><ins><em>a modified version</em></ins></span> of <span class="inserted"><ins><em>Android that &lt;a
+    href="http://www.beneaththewaves.net/Projects/Motorola_Is_Listening.html"&gt;
+    sends personal</em></ins></span> data <span class="removed"><del><strong>on</strong></del></span> <span class="inserted"><ins><em>to Motorola&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201307250"&gt;
     &lt;p&gt;A Motorola phone &lt;a
     href="https://web.archive.org/web/20170629175629/http://www.itproportal.com/2013/07/25/motorolas-new-x8-arm-chip-underpinning-the-always-on-future-of-android/"&gt;
-    listens for voice all</em></ins></span> the <span class="inserted"><ins><em>time&lt;/a&gt;.&lt;/p&gt;
+    listens for voice all</em></ins></span> the <span class="removed"><del><strong>user's computer, but it does surveillance
+      too:</strong></del></span> <span class="inserted"><ins><em>time&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201302150"&gt;
-    &lt;p&gt;Google Play intentionally sends</em></ins></span> app <span class="removed"><del><strong>developer but did not
-      ask about sending it to other companies.  This shows</strong></del></span> <span class="inserted"><ins><em>developers &lt;a
-    href="http://gadgets.ndtv.com/apps/news/google-play-store-policy-raises-privacy-concerns-331116"&gt;</em></ins></span>
-    the
-      <span class="removed"><del><strong>weakness</strong></del></span> <span class="inserted"><ins><em>personal details</em></ins></span> of <span class="inserted"><ins><em>users that install</em></ins></span> the <span class="removed"><del><strong>reject-it-if-you-dislike-snooping
-      &ldquo;solution&rdquo;</strong></del></span> <span class="inserted"><ins><em>app&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;Google Play intentionally sends app developers</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/media/2013/dec/27/snapchat-may-be-exposed-hackers"&gt;
+      it tries to get</strong></del></span>
+    <span class="inserted"><ins><em>href="http://gadgets.ndtv.com/apps/news/google-play-store-policy-raises-privacy-concerns-331116"&gt;</em></ins></span>
+    the <span class="removed"><del><strong>user's list</strong></del></span> <span class="inserted"><ins><em>personal details</em></ins></span> of <span class="removed"><del><strong>other people's phone
+      numbers.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>users that install the app&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;Merely asking the &ldquo;consent&rdquo; of users is not enough</em></ins></span> to <span class="removed"><del><strong>surveillance: why</strong></del></span>
-    <span class="inserted"><ins><em>legitimize actions like this.  At this point, most users have stopped
+    &lt;p&gt;Merely asking the &ldquo;consent&rdquo; of users is not enough to
+    legitimize actions like this.  At this point, most users have stopped
     reading the &ldquo;Terms and Conditions&rdquo; that spell out what
-    they are &ldquo;consenting&rdquo; to.  Google</em></ins></span> should <span class="removed"><del><strong>a flashlight
-      app send any</strong></del></span> <span class="inserted"><ins><em>clearly and
-    honestly identify the</em></ins></span> information <span class="removed"><del><strong>to anyone?  A free software flashlight
-      app would not.&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
+    they are &ldquo;consenting&rdquo; to.  Google should clearly and
+    honestly identify the information it collects on users, instead of
+    hiding it in an obscurely worded EULA.&lt;/p&gt;
 
-
-&lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInGames"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>it collects on users, instead of
-    hiding it</em></ins></span> in <span class="removed"><del><strong>Games&lt;/h4&gt;
-  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInGames"&gt;#SpywareInGames&lt;/a&gt;)&lt;/span&gt;
-&lt;/div&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;nVidia's proprietary GeForce Experience &lt;a href="http://www.gamersnexus.net/industry/2672-geforce-experience-data-transfer-analysis"&gt;makes
-      users identify themselves and then sends personal data about them</strong></del></span> <span class="inserted"><ins><em>an obscurely worded EULA.&lt;/p&gt;
-
-    &lt;p&gt;However,</em></ins></span> to
-      <span class="removed"><del><strong>nVidia servers&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Angry Birds
-      &lt;a href="http://www.nytimes.com/2014/01/28/world/spy-agencies-scour-phone-apps-for-personal-data.html"&gt;
-      spies for companies,</strong></del></span> <span class="inserted"><ins><em>truly protect people's privacy, we must prevent Google</em></ins></span>
-    and <span class="removed"><del><strong>the NSA takes advantage to spy through it too&lt;/a&gt;.
-      Here's</strong></del></span> <span class="inserted"><ins><em>other companies from getting this personal</em></ins></span> information <span class="removed"><del><strong>on</strong></del></span> <span class="inserted"><ins><em>in the
+    &lt;p&gt;However, to truly protect people's privacy, we must prevent Google
+    and other companies from getting this personal information in the
     first place!&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201111170"&gt;
-    &lt;p&gt;Some manufacturers add a</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://confabulator.blogspot.com/2012/11/analysis-of-what-information-angry.html"&gt;
-      more spyware apps&lt;/a&gt;.&lt;/p&gt;
-      &lt;p&gt;&lt;a href="http://www.propublica.org/article/spy-agencies-probe-angry-birds-and-other-apps-for-personal-data"&gt;
-      More about NSA app spying&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="http://androidsecuritytest.com/features/logs-and-services/loggers/carrieriq/"&gt;
+    &lt;p&gt;Some manufacturers add a &lt;a
+    href="http://androidsecuritytest.com/features/logs-and-services/loggers/carrieriq/"&gt;
     hidden general surveillance package such as Carrier IQ&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 &lt;/ul&gt;
 
 
 &lt;div class="big-subsection"&gt;
-  &lt;h4 <span class="removed"><del><strong>id="SpywareInToys"&gt;Spyware in Toys&lt;/h4&gt;</strong></del></span> <span class="inserted"><ins><em>id="SpywareInElectronicReaders"&gt;E-Readers&lt;/h4&gt;</em></ins></span>
-  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareInToys"&gt;#SpywareInToys&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInElectronicReaders"&gt;#SpywareInElectronicReaders&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
+  &lt;h4 <span class="removed"><del><strong>id="SpywareInMobileApps"&gt;Spyware in Mobile Applications&lt;/h4&gt;</strong></del></span> <span class="inserted"><ins><em>id="SpywareInElectronicReaders"&gt;E-Readers&lt;/h4&gt;</em></ins></span>
+  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareInMobileApps"&gt;#SpywareInMobileApps&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInElectronicReaders"&gt;#SpywareInElectronicReaders&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
 &lt;/div&gt;
 
 <span class="removed"><del><strong>&lt;ul&gt;
 
-   &lt;li&gt;&lt;p&gt;A company that makes internet-controlled vibrators &lt;a href="https://www.theguardian.com/us-news/2016/sep/14/wevibe-sex-toy-data-collection-chicago-lawsuit"&gt;is
-    being sued for collecting lots of personal information about how
-    people use it&lt;/a&gt;.&lt;/p&gt;
-
-       &lt;p&gt;The company's statement that it anonymizes the data may be
-        true, but it doesn't really matter. If it sells the data to a
-        data broker, the data broker</strong></del></span>
+  &lt;li&gt;&lt;p&gt;The Uber app tracks &lt;a href="https://techcrunch.com/2016/11/28/uber-background-location-data-collection/"&gt;clients'
+        movements before</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
   &lt;li id="M201603080"&gt;
-    &lt;p&gt;E-books</em></ins></span> can <span class="removed"><del><strong>figure out who the user is.&lt;/p&gt;
+    &lt;p&gt;E-books can contain JavaScript code,</em></ins></span> and <span class="removed"><del><strong>after the ride&lt;/a&gt;.&lt;/p&gt;
+
+        &lt;p&gt;This example illustrates how &ldquo;getting the user's consent&rdquo;
+        for surveillance is inadequate as a protection against massive
+        surveillance.&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;A computerized
-        vibrator</strong></del></span> <span class="inserted"><ins><em>contain JavaScript code, and</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://www.theguardian.com/technology/2016/aug/10/vibrator-phone-app-we-vibe-4-plus-bluetooth-hack"&gt;snoops</strong></del></span>
+  &lt;li&gt;&lt;p&gt;Google's new voice messaging app &lt;a href="http://www.theverge.com/2016/9/21/12994362/allo-privacy-message-logs-google"&gt;logs
+      all conversations&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;Apps that include</strong></del></span> &lt;a <span class="removed"><del><strong>href="http://techaeris.com/2016/01/13/symphony-advanced-media-software-tracks-your-digital-life-through-your-smartphone-mic/"&gt;
+      Symphony surveillance software snoop on what radio and TV programs 
+      are playing nearby&lt;/a&gt;.  Also on what users post</strong></del></span>
     <span class="inserted"><ins><em>href="http://www.theguardian.com/books/2016/mar/08/men-make-up-their-minds-about-books-faster-than-women-study-finds"&gt;
-    sometimes this code snoops</em></ins></span> on <span class="removed"><del><strong>its users through the proprietary control app&lt;/a&gt;.&lt;/p&gt;
-
-      &lt;p&gt;The app reports the temperature of</strong></del></span> <span class="inserted"><ins><em>readers&lt;/a&gt;.&lt;/p&gt;
+    sometimes this code snoops</em></ins></span> on <span class="removed"><del><strong>various sites 
+      such as Facebook, Google+ and Twitter.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>readers&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li id="M201410080"&gt;
-    &lt;p&gt;Adobe made &ldquo;Digital Editions,&rdquo;</em></ins></span>
-    the <span class="removed"><del><strong>vibrator minute by
-      minute (thus, indirectly, whether it is surrounded</strong></del></span> <span class="inserted"><ins><em>e-reader used</em></ins></span> by <span class="removed"><del><strong>a person's
-      body), and the vibration frequency.&lt;/p&gt;
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Facebook's new Magic Photo app</strong></del></span>
 
-      &lt;p&gt;Note the totally inadequate proposed response: a labeling
-      standard with which manufacturers would make statements about
-      their products, rather than free software which users can</strong></del></span> <span class="inserted"><ins><em>most US libraries, &lt;a
-    href="https://web.archive.org/web/20141220181015/http://www.computerworlduk.com/blogs/open-enterprise/drm-strikes-again-3575860/"&gt;
-    send lots of data to Adobe&lt;/a&gt;.  Adobe's &ldquo;excuse&rdquo;: it's
-    needed to</em></ins></span> check
-      <span class="removed"><del><strong>and change.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>DRM!&lt;/p&gt;</em></ins></span>
+  <span class="inserted"><ins><em>&lt;li id="M201410080"&gt;
+    &lt;p&gt;Adobe made &ldquo;Digital Editions,&rdquo;
+    the e-reader used by most US libraries,</em></ins></span> &lt;a
+<span class="removed"><del><strong>href="https://web.archive.org/web/20160605165148/http://www.theregister.co.uk/2015/11/10/facebook_scans_camera_for_your_friends/"&gt;
+scans your mobile phone's photo collections for known faces&lt;/a&gt;,
+      and suggests you</strong></del></span>
+    <span class="inserted"><ins><em>href="https://web.archive.org/web/20141220181015/http://www.computerworlduk.com/blogs/open-enterprise/drm-strikes-again-3575860/"&gt;
+    send lots of data</em></ins></span> to <span class="removed"><del><strong>share the picture you take according</strong></del></span> <span class="inserted"><ins><em>Adobe&lt;/a&gt;.  Adobe's &ldquo;excuse&rdquo;: it's
+    needed</em></ins></span> to <span class="removed"><del><strong>who
+      is</strong></del></span> <span class="inserted"><ins><em>check DRM!&lt;/p&gt;
   &lt;/li&gt;
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Barbie</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201212030"&gt;
-    &lt;p&gt;Spyware in many e-readers&mdash;not only the Kindle:</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.mirror.co.uk/news/technology-science/technology/wi-fi-spy-barbie-records-childrens-5177673"&gt;is going to spy on children and adults.&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.eff.org/pages/reader-privacy-chart-2012"&gt; they
-    report even which page the user reads at what time&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+  &lt;li id="M201212030"&gt;
+    &lt;p&gt;Spyware</em></ins></span> in <span class="inserted"><ins><em>many e-readers&mdash;not only</em></ins></span> the <span class="removed"><del><strong>frame.&lt;/p&gt;
+
+      &lt;p&gt;This spyware feature seems to require online access to some
+      known-faces database, which means the pictures are likely to be
+      sent across the wire to Facebook's servers and face-recognition
+      algorithms.&lt;/p&gt;
+
+      &lt;p&gt;If so, none of Facebook users' pictures are private
+      anymore,</strong></del></span> <span class="inserted"><ins><em>Kindle: &lt;a
+    href="https://www.eff.org/pages/reader-privacy-chart-2012"&gt; they
+    report</em></ins></span> even <span class="removed"><del><strong>if</strong></del></span> <span class="inserted"><ins><em>which page</em></ins></span> the user <span class="removed"><del><strong>didn't &ldquo;upload&rdquo; them to the service.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>reads at what time&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
-&lt;/ul&gt;
 
-
-<span class="removed"><del><strong>&lt;!-- #SpywareAtLowLevel --&gt;
-&lt;!-- WEBMASTERS: make sure to place new items on top under each subsection --&gt;</strong></del></span>
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Like most &ldquo;music screaming&rdquo; disservices, Spotify
+      is based on proprietary malware (DRM</strong></del></span>
+<span class="inserted"><ins><em>&lt;/ul&gt;
 
 
 
 &lt;div class="big-section"&gt;
-  &lt;h3 <span class="removed"><del><strong>id="SpywareAtLowLevel"&gt;Spyware at Low Level&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>id="SpywareInApplications"&gt;Spyware in Applications&lt;/h3&gt;</em></ins></span>
-  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareAtLowLevel"&gt;#SpywareAtLowLevel&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInApplications"&gt;#SpywareInApplications&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
+  &lt;h3 id="SpywareInApplications"&gt;Spyware in Applications&lt;/h3&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInApplications"&gt;#SpywareInApplications&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 &lt;div style="clear: left;"&gt;&lt;/div&gt;
 
 &lt;div class="big-subsection"&gt;
-  &lt;h4 <span class="removed"><del><strong>id="SpywareInBIOS"&gt;Spyware in BIOS&lt;/h4&gt;</strong></del></span> <span class="inserted"><ins><em>id="SpywareInDesktopApps"&gt;Desktop Apps&lt;/h4&gt;</em></ins></span>
-  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareInBIOS"&gt;#SpywareInBIOS&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInDesktopApps"&gt;#SpywareInDesktopApps&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
+  &lt;h4 id="SpywareInDesktopApps"&gt;Desktop Apps&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInDesktopApps"&gt;#SpywareInDesktopApps&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;ul&gt;
-&lt;li&gt;&lt;p&gt;
-&lt;a href="http://www.computerworld.com/article/2984889/windows-pcs/lenovo-collects-usage-data-on-thinkpad-thinkcentre-and-thinkstation-pcs.html"&gt;
-Lenovo stealthily installed crapware</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
+&lt;ul class="blurbs"&gt;
   &lt;li id="M201912190"&gt;
-    &lt;p&gt;Some Avast</em></ins></span> and <span class="removed"><del><strong>spyware via BIOS&lt;/a&gt; on Windows installs.
+    &lt;p&gt;Some Avast</em></ins></span> and <span class="removed"><del><strong>snooping). In August
+      2015 it &lt;a
+href="http://www.theguardian.com/technology/2015/aug/21/spotify-faces-user-backlash-over-new-privacy-policy"&gt;
+      demanded users submit</strong></del></span> <span class="inserted"><ins><em>AVG extensions
+    for Firefox and Chrome were found</em></ins></span> to <span class="removed"><del><strong>increased snooping&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://www.itpro.co.uk/security/internet-security/354417/avast-and-avg-extensions-pulled-from-chrome"&gt;
+    snoop on users' detailed browsing habits&lt;/a&gt;. Mozilla</em></ins></span> and <span class="removed"><del><strong>some</strong></del></span> <span class="inserted"><ins><em>Google
+    removed the problematic extensions from their stores, but this shows
+    once more how unsafe nonfree software can be. Tools that</em></ins></span> are <span class="removed"><del><strong>starting</strong></del></span> <span class="inserted"><ins><em>supposed</em></ins></span>
+    to <span class="removed"><del><strong>realize that</strong></del></span> <span class="inserted"><ins><em>protect a proprietary system are, instead, infecting</em></ins></span> it <span class="removed"><del><strong>is nasty.&lt;/p&gt;
+
+      &lt;p&gt;This article shows</strong></del></span> <span class="inserted"><ins><em>with
+    additional malware (the system itself being</em></ins></span> the <span class="inserted"><ins><em>original malware).&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201811020"&gt;
+    &lt;p&gt;Foundry's graphics software</em></ins></span> &lt;a
+<span class="removed"><del><strong>href="https://web.archive.org/web/20160313214751/http://www.theregister.co.uk/2015/08/21/spotify_worse_than_the_nsa/"&gt;
+      twisted ways that they present snooping as a way</strong></del></span>
+    <span class="inserted"><ins><em>href="https://torrentfreak.com/software-company-fines-pirates-after-monitoring-their-computers-181102/"&gt;
+    reports information</em></ins></span> to <span class="removed"><del><strong>&ldquo;serve&rdquo; users better&lt;/a&gt;&mdash;never mind
+      whether they want that. This</strong></del></span> <span class="inserted"><ins><em>identify who is running it&lt;/a&gt;. The result</em></ins></span> is
+    <span class="inserted"><ins><em>often</em></ins></span> a <span class="removed"><del><strong>typical example</strong></del></span> <span class="inserted"><ins><em>legal threat demanding a lot of money.&lt;/p&gt;
+
+    &lt;p&gt;The fact that this is used for repression of forbidden sharing
+    makes it even more vicious.&lt;/p&gt;
+
+    &lt;p&gt;This illustrates that making unauthorized copies</em></ins></span> of <span class="inserted"><ins><em>nonfree software
+    is not a cure for</em></ins></span> the <span class="removed"><del><strong>attitude</strong></del></span> <span class="inserted"><ins><em>injustice</em></ins></span> of <span class="inserted"><ins><em>nonfree software. It may avoid
+    paying for</em></ins></span> the <span class="removed"><del><strong>proprietary software industry towards
+      those they have subjugated.&lt;/p&gt;
+
+      &lt;p&gt;Out, out, damned Spotify!&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>nasty thing, but cannot make it less nasty.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Many proprietary apps for mobile devices report which other
+    apps</strong></del></span>
+<span class="inserted"><ins><em>&lt;/ul&gt;
+
+&lt;div class="big-subsection"&gt;
+  &lt;h4 id="SpywareInMobileApps"&gt;Mobile Apps&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInMobileApps"&gt;#SpywareInMobileApps&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;ul class="blurbs"&gt;
+  &lt;li id="M202003010"&gt;
+    &lt;p&gt;The Alipay Health Code app
+    estimates whether</em></ins></span> the user has
+    <span class="removed"><del><strong>installed.  &lt;a href="http://techcrunch.com/2014/11/26/twitter-app-graph/"&gt;Twitter
+    is doing this in a way that at least is visible</strong></del></span> <span class="inserted"><ins><em>Covid-19</em></ins></span> and
+    <span class="removed"><del><strong>optional&lt;/a&gt;. Not as bad as what</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://www.nytimes.com/2020/03/01/business/china-coronavirus-surveillance.html"&gt;
+    tells</em></ins></span> the <span class="removed"><del><strong>others do.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>cops directly&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;FTC says most mobile apps for children don't respect privacy:</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M202001290"&gt;
+    &lt;p&gt;The Amazon Ring app does</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://arstechnica.com/information-technology/2012/12/ftc-disclosures-severely-lacking-in-kids-mobile-appsand-its-getting-worse/"&gt;
+      http://arstechnica.com/information-technology/2012/12/ftc-disclosures-severely-lacking-in-kids-mobile-appsand-its-getting-worse/&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.theguardian.com/technology/2020/jan/29/ring-smart-doorbell-company-surveillance-eff-report"&gt;
+    surveillance for other companies as well as for Amazon&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Widely used</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201912220"&gt;
+    &lt;p&gt;The ToToc messaging app seems to be a</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://freedom-to-tinker.com/blog/kollarssmith/scan-this-or-scan-me-user-privacy-barcode-scanning-applications/"&gt;proprietary
+      QR-code scanner apps snoop on</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.nytimes.com/2019/12/22/us/politics/totok-app-uae.html"&gt;
+    spying tool for</em></ins></span> the <span class="removed"><del><strong>user&lt;/a&gt;. This</strong></del></span> <span class="inserted"><ins><em>government of the United Arab Emirates&lt;/a&gt;.
+    Any nonfree program could be doing this, and that</em></ins></span> is <span class="removed"><del><strong>in addition</strong></del></span> <span class="inserted"><ins><em>a good
+    reason</em></ins></span> to <span class="inserted"><ins><em>use free software instead.&lt;/p&gt;
+
+    &lt;p&gt;&lt;small&gt;Note: this article uses</em></ins></span> the <span class="removed"><del><strong>snooping done by the phone company, and perhaps by the OS</strong></del></span> <span class="inserted"><ins><em>word &ldquo;free&rdquo;</em></ins></span> in
+    the
+      <span class="removed"><del><strong>phone.&lt;/p&gt;
+
+      &lt;p&gt;Don't be distracted by the question</strong></del></span> <span class="inserted"><ins><em>sense</em></ins></span> of <span class="removed"><del><strong>whether</strong></del></span> <span class="inserted"><ins><em>&ldquo;gratis.&rdquo;&lt;/small&gt;&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201912090"&gt;
+    &lt;p&gt;iMonsters and Android phones,
+    when used for work, give employers powerful &lt;a
+    href="https://www.fastcompany.com/90440073/if-you-use-your-personal-phone-for-work-say-goodbye-to-your-privacy"&gt;
+    snooping and sabotage capabilities&lt;/a&gt; if they install their own
+    software on</em></ins></span> the <span class="removed"><del><strong>app developers get
+      users</strong></del></span> <span class="inserted"><ins><em>device.  Many employers demand</em></ins></span> to <span class="removed"><del><strong>say &ldquo;I agree&rdquo;. That</strong></del></span> <span class="inserted"><ins><em>do this.  For the
+    employee, this</em></ins></span> is <span class="removed"><del><strong>no excuse for malware.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>simply nonfree software, as fundamentally unjust
+    and as dangerous as any other nonfree software.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The Brightest Flashlight app
+      &lt;a href="http://www.theguardian.com/technology/2013/dec/06/android-app-50m-downloads-sent-data-advertisers"&gt;
+      sends user data, including geolocation, for use by companies.&lt;/a&gt;&lt;/p&gt;</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201910130"&gt;</em></ins></span>
+    &lt;p&gt;The <span class="removed"><del><strong>FTC criticized this</strong></del></span> <span class="inserted"><ins><em>Chinese Communist Party's &ldquo;Study
+    the Great Nation&rdquo;</em></ins></span> app <span class="removed"><del><strong>because</strong></del></span> <span class="inserted"><ins><em>requires users to grant</em></ins></span> it <span class="removed"><del><strong>asked</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962"&gt;
+    access to</em></ins></span> the <span class="removed"><del><strong>user</strong></del></span> <span class="inserted"><ins><em>phone's microphone, photos, text messages, contacts, and
+    internet history&lt;/a&gt;, and the Android version was found</em></ins></span> to
+      <span class="removed"><del><strong>approve sending personal data</strong></del></span> <span class="inserted"><ins><em>contain a
+    back-door allowing developers</em></ins></span> to <span class="inserted"><ins><em>run any code they wish in</em></ins></span> the <span class="inserted"><ins><em>users'
+    phone, as &ldquo;superusers.&rdquo; Downloading and using this</em></ins></span>
+    app <span class="removed"><del><strong>developer</strong></del></span> <span class="inserted"><ins><em>is mandatory at some workplaces.&lt;/p&gt;
+
+    &lt;p&gt;Note: The &lt;a
+    href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html"&gt;
+    Washington Post version of the article&lt;/a&gt; (partly obfuscated,</em></ins></span> but <span class="removed"><del><strong>did not
+      ask about sending it to other companies.  This shows</strong></del></span>
+    <span class="inserted"><ins><em>readable after copy-pasting in a text editor) includes a clarification
+    saying that</em></ins></span> the
+      <span class="removed"><del><strong>weakness</strong></del></span> <span class="inserted"><ins><em>tests were only performed on the Android version</em></ins></span>
+    of the <span class="removed"><del><strong>reject-it-if-you-dislike-snooping
+      &ldquo;solution&rdquo; to surveillance: why should a flashlight
+      app send any information</strong></del></span> <span class="inserted"><ins><em>app, and that, according</em></ins></span> to <span class="removed"><del><strong>anyone?  A free software flashlight
+      app would not.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>Apple, &ldquo;this kind of
+    &lsquo;superuser&rsquo; surveillance could not be conducted on
+    Apple's operating system.&rdquo;&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+<span class="removed"><del><strong>&lt;/ul&gt;
+
+
+&lt;div class="big-subsection"&gt;
+  &lt;h4 id="SpywareInGames"&gt;Spyware in Games&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInGames"&gt;#SpywareInGames&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;p&gt;nVidia's proprietary GeForce Experience</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201909091"&gt;
+    &lt;p&gt;The Facebook app</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.gamersnexus.net/industry/2672-geforce-experience-data-transfer-analysis"&gt;makes</strong></del></span>
+    <span class="inserted"><ins><em>href="https://eu.usatoday.com/story/tech/talkingtech/2019/09/09/facebook-app-social-network-tracking-your-every-move/2270305001/"&gt;
+    tracks</em></ins></span> users <span class="removed"><del><strong>identify themselves and then sends personal data about</strong></del></span> <span class="inserted"><ins><em>even when it is turned off&lt;/a&gt;, after tricking</em></ins></span> them
+    <span class="inserted"><ins><em>into giving the app broad permissions in order</em></ins></span> to
+      <span class="removed"><del><strong>nVidia servers&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>use one of its
+    functionalities.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Angry Birds
+      &lt;a href="http://www.nytimes.com/2014/01/28/world/spy-agencies-scour-phone-apps-for-personal-data.html"&gt;
+      spies for companies,</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201909090"&gt;
+    &lt;p&gt;Some nonfree period-tracking apps including MIA Fem</em></ins></span> and <span class="removed"><del><strong>the NSA takes advantage to spy through it too&lt;/a&gt;.
+      Here's information on</strong></del></span> <span class="inserted"><ins><em>Maya</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://confabulator.blogspot.com/2012/11/analysis-of-what-information-angry.html"&gt;
+      more spyware apps&lt;/a&gt;.&lt;/p&gt;
+      &lt;p&gt;&lt;a href="http://www.propublica.org/article/spy-agencies-probe-angry-birds-and-other-apps-for-personal-data"&gt;
+      More about NSA app spying&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem"&gt;
+    send intimate details of users' lives to Facebook&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+<span class="removed"><del><strong>&lt;/ul&gt;
+
+
+&lt;div class="big-subsection"&gt;
+  &lt;h4 id="SpywareInToys"&gt;Spyware in Toys&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInToys"&gt;#SpywareInToys&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;ul&gt;
+
+   &lt;li&gt;&lt;p&gt;A company that makes internet-controlled vibrators &lt;a href="https://www.theguardian.com/us-news/2016/sep/14/wevibe-sex-toy-data-collection-chicago-lawsuit"&gt;is
+    being sued</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201909060"&gt;
+    &lt;p&gt;Keeping track of who downloads a proprietary
+    program is a form of surveillance.  There is a
+    proprietary program</em></ins></span> for <span class="removed"><del><strong>collecting lots</strong></del></span> <span class="inserted"><ins><em>adjusting a certain telescopic rifle sight. &lt;a
+    href="https://www.forbes.com/sites/thomasbrewster/2019/09/06/exclusive-feds-demand-apple-and-google-hand-over-names-of-10000-users-of-a-gun-scope-app/"&gt;
+    A US prosecutor has demanded the list</em></ins></span> of <span class="removed"><del><strong>personal information about how</strong></del></span> <span class="inserted"><ins><em>all the 10,000 or more</em></ins></span> people <span class="removed"><del><strong>use</strong></del></span>
+    <span class="inserted"><ins><em>who have installed</em></ins></span> it&lt;/a&gt;.&lt;/p&gt;
+
+       <span class="removed"><del><strong>&lt;p&gt;The company's statement that it anonymizes the data may</strong></del></span>
+
+    <span class="inserted"><ins><em>&lt;p&gt;With a free program there would not</em></ins></span> be
+        <span class="removed"><del><strong>true, but it doesn't really matter. If it sells</strong></del></span> <span class="inserted"><ins><em>a list of who has installed
+    it.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201907081"&gt;
+    &lt;p&gt;Many unscrupulous mobile-app developers keep finding ways to &lt;a
+    href="https://www.cnet.com/news/more-than-1000-android-apps-harvest-your-data-even-after-you-deny-permissions/"&gt;
+    bypass user's settings&lt;/a&gt;, regulations, and privacy-enhancing features
+    of</em></ins></span> the <span class="removed"><del><strong>data</strong></del></span> <span class="inserted"><ins><em>operating system, in order</em></ins></span> to <span class="removed"><del><strong>a</strong></del></span> <span class="inserted"><ins><em>gather as much private</em></ins></span> data <span class="removed"><del><strong>broker,</strong></del></span> <span class="inserted"><ins><em>as
+    they possibly can.&lt;/p&gt;
+
+    &lt;p&gt;Thus, we can't trust rules against spying.  What we can trust is
+    having control over</em></ins></span> the <span class="removed"><del><strong>data broker</strong></del></span> <span class="inserted"><ins><em>software we run.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201907080"&gt;
+    &lt;p&gt;Many Android apps</em></ins></span> can <span class="removed"><del><strong>figure out who</strong></del></span> <span class="inserted"><ins><em>track
+    users' movements even when</em></ins></span> the user <span class="removed"><del><strong>is.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>says &lt;a
+    href="https://www.theverge.com/2019/7/8/20686514/android-covert-channel-permissions-data-collection-imei-ssid-location"&gt;
+    not to allow them access to locations&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;This involves an apparently unintentional weakness in Android,
+    exploited intentionally by malicious apps.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;A computerized
+        vibrator</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201905300"&gt;
+    &lt;p&gt;The Femm &ldquo;fertility&rdquo; app is secretly a</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://www.theguardian.com/technology/2016/aug/10/vibrator-phone-app-we-vibe-4-plus-bluetooth-hack"&gt;snoops</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.theguardian.com/world/2019/may/30/revealed-womens-fertility-app-is-funded-by-anti-abortion-campaigners"&gt;
+    tool for propaganda&lt;/a&gt; by natalist Christians.  It spreads distrust
+    for contraception.&lt;/p&gt;
+
+    &lt;p&gt;It snoops</em></ins></span> on <span class="removed"><del><strong>its users through the</strong></del></span> <span class="inserted"><ins><em>users, too, as you must expect from nonfree
+    programs.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201905060"&gt;
+    &lt;p&gt;BlizzCon 2019 imposed a &lt;a
+    href="https://arstechnica.com/gaming/2019/05/blizzcon-2019-tickets-revolve-around-invasive-poorly-reviewed-smartphone-app/"&gt;
+    requirement to run a</em></ins></span> proprietary <span class="removed"><del><strong>control app&lt;/a&gt;.&lt;/p&gt;
+
+      &lt;p&gt;The app reports</strong></del></span> <span class="inserted"><ins><em>phone app&lt;/a&gt; to be allowed into</em></ins></span>
+    the <span class="removed"><del><strong>temperature</strong></del></span> <span class="inserted"><ins><em>event.&lt;/p&gt;
+
+    &lt;p&gt;This app is a spyware that can snoop on a lot</em></ins></span> of
+    <span class="inserted"><ins><em>sensitive data, including user's location and contact list, and has &lt;a
+    href="https://old.reddit.com/r/wow/comments/bkd5ew/you_need_to_have_a_phone_to_attend_blizzcon_this/emg38xv/"&gt;
+    near-complete control&lt;/a&gt; over</em></ins></span> the <span class="removed"><del><strong>vibrator minute</strong></del></span> <span class="inserted"><ins><em>phone.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201904131"&gt;
+    &lt;p&gt;Data collected</em></ins></span> by
+      <span class="removed"><del><strong>minute (thus, indirectly, whether it</strong></del></span> <span class="inserted"><ins><em>menstrual and pregnancy monitoring apps</em></ins></span> is <span class="removed"><del><strong>surrounded by a person's
+      body),</strong></del></span> <span class="inserted"><ins><em>often &lt;a
+    href="https://www.theguardian.com/world/2019/apr/13/theres-a-dark-side-to-womens-health-apps-menstrual-surveillance"&gt;
+    available to employers</em></ins></span> and <span class="inserted"><ins><em>insurance companies&lt;/a&gt;. Even though</em></ins></span> the <span class="removed"><del><strong>vibration frequency.&lt;/p&gt;
+
+      &lt;p&gt;Note</strong></del></span>
+    <span class="inserted"><ins><em>data is &ldquo;anonymized and aggregated,&rdquo; it can easily be
+    traced back to</em></ins></span> the <span class="removed"><del><strong>totally inadequate proposed response: a labeling
+      standard with which manufacturers would make statements about
+      their products, rather than free software which users can check
+      and change.&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;p&gt;Barbie
+      &lt;a href="http://www.mirror.co.uk/news/technology-science/technology/wi-fi-spy-barbie-records-childrens-5177673"&gt;is going</strong></del></span> <span class="inserted"><ins><em>woman who uses the app.&lt;/p&gt;
+
+    &lt;p&gt;This has harmful implications for women's rights</em></ins></span> to <span class="removed"><del><strong>spy on children</strong></del></span> <span class="inserted"><ins><em>equal employment</em></ins></span>
+    and <span class="removed"><del><strong>adults.&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+
+&lt;!-- #SpywareAtLowLevel --&gt;
+&lt;!-- WEBMASTERS:</strong></del></span> <span class="inserted"><ins><em>freedom to</em></ins></span> make <span class="removed"><del><strong>sure</strong></del></span> <span class="inserted"><ins><em>their own pregnancy choices. Don't use
+    these apps, even if someone offers you a reward</em></ins></span> to <span class="removed"><del><strong>place new items</strong></del></span> <span class="inserted"><ins><em>do so. A
+    free-software app that does more or less the same thing without
+    spying</em></ins></span> on <span class="removed"><del><strong>top under each subsection --&gt;
+
+&lt;div class="big-section"&gt;
+  &lt;h3 id="SpywareAtLowLevel"&gt;Spyware at Low Level&lt;/h3&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareAtLowLevel"&gt;#SpywareAtLowLevel&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+&lt;div style="clear: left;"&gt;&lt;/div&gt;
+
+
+&lt;div class="big-subsection"&gt;
+  &lt;h4 id="SpywareInBIOS"&gt;Spyware in BIOS&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInBIOS"&gt;#SpywareInBIOS&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>you is available from</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.computerworld.com/article/2984889/windows-pcs/lenovo-collects-usage-data-on-thinkpad-thinkcentre-and-thinkstation-pcs.html"&gt;
+Lenovo stealthily installed crapware</strong></del></span>
+    <span class="inserted"><ins><em>href="https://search.f-droid.org/?q=menstr"&gt;F-Droid&lt;/a&gt;,</em></ins></span> and <span class="removed"><del><strong>spyware via BIOS&lt;/a&gt; on Windows installs.
 Note that the specific sabotage method Lenovo used did not affect
-GNU/Linux; also, a &ldquo;clean&rdquo; Windows install is not really
-clean since &lt;a href="/proprietary/malware-microsoft.html"&gt;Microsoft
-puts in its own malware&lt;/a&gt;.
+GNU/Linux; also,</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://www.bloomberg.com/news/audio/2019-04-10/building-a-better-period-tracking-app-podcast"&gt;</em></ins></span>
+    a <span class="removed"><del><strong>&ldquo;clean&rdquo; Windows install</strong></del></span> <span class="inserted"><ins><em>new one</em></ins></span> is <span class="removed"><del><strong>not really
+clean since</strong></del></span> <span class="inserted"><ins><em>being developed&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201904130"&gt;
+    &lt;p&gt;Google tracks the movements of Android phones and iPhones
+    running Google apps, and sometimes</em></ins></span> &lt;a <span class="removed"><del><strong>href="/proprietary/malware-microsoft.html"&gt;Microsoft
+puts</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.nytimes.com/interactive/2019/04/13/us/google-location-tracking-police.html"&gt;
+    saves the data for years&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Nonfree software</em></ins></span> in <span class="removed"><del><strong>its own malware&lt;/a&gt;.
 &lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;!-- #SpywareAtWork --&gt;
-&lt;!-- WEBMASTERS: make sure</strong></del></span> <span class="inserted"><ins><em>AVG extensions
-    for Firefox and Chrome were found</em></ins></span> to <span class="removed"><del><strong>place new items on top under each subsection --&gt;
+&lt;!-- WEBMASTERS: make sure</strong></del></span> <span class="inserted"><ins><em>the phone has</em></ins></span> to <span class="removed"><del><strong>place new items on top under each subsection --&gt;
 
 &lt;div class="big-section"&gt;
   &lt;h3 id="SpywareAtWork"&gt;Spyware at Work&lt;/h3&gt;
@@ -1220,21 +1416,27 @@ puts in its own malware&lt;/a&gt;.
 
 &lt;ul&gt;
   &lt;li&gt;&lt;p&gt;Investigation
-        Shows</strong></del></span> &lt;a <span class="removed"><del><strong>href="https://www.techdirt.com/articles/20160602/17210734610/investigation-shows-gchq-using-us-companies-nsa-to-route-around-domestic-surveillance-restrictions.shtml"&gt;GCHQ
+        Shows &lt;a href="https://www.techdirt.com/articles/20160602/17210734610/investigation-shows-gchq-using-us-companies-nsa-to-route-around-domestic-surveillance-restrictions.shtml"&gt;GCHQ
         Using US Companies, NSA To Route Around Domestic Surveillance
         Restrictions&lt;/a&gt;.&lt;/p&gt;
 
-      &lt;p&gt;Specifically, it can collect</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.itpro.co.uk/security/internet-security/354417/avast-and-avg-extensions-pulled-from-chrome"&gt;
-    snoop on users' detailed browsing habits&lt;/a&gt;. Mozilla and Google
-    removed</em></ins></span> the <span class="removed"><del><strong>emails of members of Parliament</strong></del></span> <span class="inserted"><ins><em>problematic extensions from their stores, but</em></ins></span> this <span class="removed"><del><strong>way, because they pass</strong></del></span> <span class="inserted"><ins><em>shows
-    once more how unsafe nonfree software can be. Tools that are supposed
-    to protect a proprietary system are, instead, infecting</em></ins></span> it <span class="removed"><del><strong>through Microsoft.&lt;/p&gt;&lt;/li&gt;
+      &lt;p&gt;Specifically, it can collect</strong></del></span> <span class="inserted"><ins><em>be responsible for sending</em></ins></span>
+    the <span class="removed"><del><strong>emails of members</strong></del></span> <span class="inserted"><ins><em>location data to Google.&lt;/p&gt;
+  &lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;Spyware in Cisco TNP IP phones:
+  &lt;li id="M201903251"&gt;
+    &lt;p&gt;Many Android phones come with a huge number</em></ins></span> of <span class="removed"><del><strong>Parliament
+  this way, because they</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://elpais.com/elpais/2019/03/22/inenglish/1553244778_819882.html"&gt;
+    preinstalled nonfree apps that have access to sensitive data without
+    users' knowledge&lt;/a&gt;. These hidden apps may either call home with
+    the data, or</em></ins></span> pass it <span class="removed"><del><strong>through Microsoft.&lt;/p&gt;&lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>on to user-installed apps that have access to
+    the network but no direct access to the data. This results</em></ins></span> in <span class="removed"><del><strong>Cisco TNP IP phones:
       &lt;a href="http://boingboing.net/2012/12/29/your-cisco-phone-is-listening.html"&gt;
-      http://boingboing.net/2012/12/29/your-cisco-phone-is-listening.html&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>with
-    additional malware (the system itself being the original malware).&lt;/p&gt;</em></ins></span>
+      http://boingboing.net/2012/12/29/your-cisco-phone-is-listening.html&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>massive
+    surveillance on which the user has absolutely no control.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 <span class="removed"><del><strong>&lt;/ul&gt;
 
@@ -1250,8 +1452,8 @@ puts in its own malware&lt;/a&gt;.
       http://www.forbes.com/sites/petercohan/2013/06/20/project-chess-how-u-s-snoops-on-your-skype/&lt;/a&gt;.
       Microsoft changed Skype</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201811020"&gt;
-    &lt;p&gt;Foundry's graphics software</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.guardian.co.uk/world/2013/jul/11/microsoft-nsa-collaboration-user-data"&gt;
+  <span class="inserted"><ins><em>&lt;li id="M201903201"&gt;
+    &lt;p&gt;A study of 24 &ldquo;health&rdquo; apps found that 19 of them</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.guardian.co.uk/world/2013/jul/11/microsoft-nsa-collaboration-user-data"&gt;
       specifically for spying&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
@@ -1260,182 +1462,202 @@ puts in its own malware&lt;/a&gt;.
 
 &lt;!-- #SpywareOnTheRoad --&gt;
 &lt;!-- WEBMASTERS: make sure</strong></del></span>
-    <span class="inserted"><ins><em>href="https://torrentfreak.com/software-company-fines-pirates-after-monitoring-their-computers-181102/"&gt;
-    reports information</em></ins></span> to <span class="removed"><del><strong>place new items on top under each subsection --&gt;
+    <span class="inserted"><ins><em>href="https://motherboard.vice.com/en_us/article/pan9e8/health-apps-can-share-your-data-everywhere-new-study-shows"&gt;
+    send sensitive personal data</em></ins></span> to <span class="removed"><del><strong>place new items on top under each subsection --&gt;
 
 &lt;div class="big-section"&gt;
-  &lt;h3 id="SpywareOnTheRoad"&gt;Spyware on</strong></del></span> <span class="inserted"><ins><em>identify who is running it&lt;/a&gt;.</em></ins></span> The <span class="removed"><del><strong>Road&lt;/h3&gt;
+  &lt;h3 id="SpywareOnTheRoad"&gt;Spyware on The Road&lt;/h3&gt;
   &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareOnTheRoad"&gt;#SpywareOnTheRoad&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 &lt;div style="clear: left;"&gt;&lt;/div&gt;
 
 &lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInCameras"&gt;Spyware in Cameras&lt;/h4&gt;
+  &lt;h4 id="SpywareInCameras"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>third parties&lt;/a&gt;, which can use it
+    for invasive advertising or discriminating against people</em></ins></span> in <span class="removed"><del><strong>Cameras&lt;/h4&gt;
   &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInCameras"&gt;#SpywareInCameras&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 
 &lt;ul&gt;
-  &lt;li&gt;</strong></del></span> <span class="inserted"><ins><em>result is
-    often a legal threat demanding a lot of money.&lt;/p&gt;</em></ins></span>
+  &lt;li&gt;
+    &lt;p&gt;The Nest Cam &ldquo;smart&rdquo; camera</strong></del></span> <span class="inserted"><ins><em>poor
+    medical condition.&lt;/p&gt;
 
-    &lt;p&gt;The <span class="removed"><del><strong>Nest Cam &ldquo;smart&rdquo; camera</strong></del></span> <span class="inserted"><ins><em>fact that this</em></ins></span> is <span class="removed"><del><strong>&lt;a
+    &lt;p&gt;Whenever user &ldquo;consent&rdquo;</em></ins></span> is <span class="removed"><del><strong>&lt;a
       href="http://www.bbc.com/news/technology-34922712"&gt;always
-        watching&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>used for repression of forbidden sharing
-    makes it</em></ins></span> even <span class="removed"><del><strong>when</strong></del></span> <span class="inserted"><ins><em>more vicious.&lt;/p&gt;
+        watching&lt;/a&gt;, even when the &ldquo;owner&rdquo; switches</strong></del></span> <span class="inserted"><ins><em>sought,</em></ins></span> it <span class="removed"><del><strong>&ldquo;off.&rdquo;&lt;/p&gt;
+    &lt;p&gt;A &ldquo;smart&rdquo; device means the manufacturer</strong></del></span> is <span class="removed"><del><strong>using it</strong></del></span> <span class="inserted"><ins><em>buried in
+    lengthy terms of service that are difficult</em></ins></span> to <span class="removed"><del><strong>outsmart
+      you.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>understand. In any case,
+    &ldquo;consent&rdquo; is not sufficient to legitimize snooping.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+<span class="removed"><del><strong>&lt;/ul&gt;
 
-    &lt;p&gt;This illustrates that making unauthorized copies of nonfree software
-    is not a cure for</em></ins></span> the <span class="removed"><del><strong>&ldquo;owner&rdquo; switches it &ldquo;off.&rdquo;&lt;/p&gt;
-    &lt;p&gt;A &ldquo;smart&rdquo; device means</strong></del></span> <span class="inserted"><ins><em>injustice of nonfree software. It may avoid
-    paying for</em></ins></span> the <span class="removed"><del><strong>manufacturer is using</strong></del></span> <span class="inserted"><ins><em>nasty thing, but cannot make</em></ins></span> it <span class="removed"><del><strong>to outsmart
-      you.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>less nasty.&lt;/p&gt;</em></ins></span>
+&lt;div class="big-subsection"&gt;
+  &lt;h4 id="SpywareInElectronicReaders"&gt;Spyware in e-Readers&lt;/h4&gt;
+  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInElectronicReaders"&gt;#SpywareInElectronicReaders&lt;/a&gt;)&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;p&gt;E-books can contain Javascript code,
+    and</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201902230"&gt;
+    &lt;p&gt;Facebook offered a convenient proprietary
+    library for building mobile apps, which also</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/books/2016/mar/08/men-make-up-their-minds-about-books-faster-than-women-study-finds"&gt;sometimes
+    this code snoops on readers&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;&lt;p&gt;Spyware in many e-readers&mdash;not only</strong></del></span>
+    <span class="inserted"><ins><em>href="https://boingboing.net/2019/02/23/surveillance-zucksterism.html"&gt;
+    sent personal data to Facebook&lt;/a&gt;. Lots of companies built apps that
+    way and released them, apparently not realizing that all</em></ins></span> the
+      <span class="removed"><del><strong>Kindle: &lt;a href="https://www.eff.org/pages/reader-privacy-chart-2012"&gt;</strong></del></span> <span class="inserted"><ins><em>personal
+    data</em></ins></span> they <span class="removed"><del><strong>report</strong></del></span> <span class="inserted"><ins><em>collected would go to Facebook as well.&lt;/p&gt;
+
+    &lt;p&gt;It shows that no one can trust a nonfree program, not</em></ins></span> even <span class="removed"><del><strong>which page</strong></del></span> the <span class="removed"><del><strong>user reads at what time&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
+    <span class="inserted"><ins><em>developers of other nonfree programs.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Adobe made &ldquo;Digital Editions,&rdquo; the e-reader used
+      by most US libraries,</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201902140"&gt;
+    &lt;p&gt;The AppCensus database gives information on</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.computerworlduk.com/blogs/open-enterprise/drm-strikes-again-3575860/"&gt;
+      send lots</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.appcensus.mobi"&gt; how Android apps use and
+    misuse users' personal data&lt;/a&gt;. As</em></ins></span> of <span class="removed"><del><strong>data</strong></del></span> <span class="inserted"><ins><em>March 2019, nearly
+    78,000 have been analyzed, of which 24,000 (31%) transmit the &lt;a
+    href="/proprietary/proprietary-surveillance.html#M201812290"&gt;
+    Advertising ID&lt;/a&gt;</em></ins></span> to <span class="removed"><del><strong>Adobe&lt;/a&gt;.  Adobe's &ldquo;excuse&rdquo;: it's
+      needed</strong></del></span> <span class="inserted"><ins><em>other companies, and &lt;a
+    href="https://blog.appcensus.mobi/2019/02/14/ad-ids-behaving-badly/"&gt;
+    18,000 (23% of the total) link this ID</em></ins></span> to <span class="removed"><del><strong>check DRM!&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;div class="big-subsection"&gt;
-  &lt;h4 <span class="removed"><del><strong>id="SpywareInElectronicReaders"&gt;Spyware in e-Readers&lt;/h4&gt;</strong></del></span> <span class="inserted"><ins><em>id="SpywareInMobileApps"&gt;Mobile Apps&lt;/h4&gt;</em></ins></span>
-  &lt;span class="anchor-reference-id"&gt;(&lt;a <span class="removed"><del><strong>href="#SpywareInElectronicReaders"&gt;#SpywareInElectronicReaders&lt;/a&gt;)&lt;/span&gt;</strong></del></span> <span class="inserted"><ins><em>href="#SpywareInMobileApps"&gt;#SpywareInMobileApps&lt;/a&gt;)&lt;/span&gt;</em></ins></span>
-&lt;/div&gt;
+  &lt;h4 id="SpywareInVehicles"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>hardware identifiers&lt;/a&gt;,
+    so that users cannot escape tracking by resetting it.&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;E-books can contain Javascript code,</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;ul class="blurbs"&gt;
-  &lt;li id="M202003010"&gt;
-    &lt;p&gt;The Alipay Health Code app
-    estimates whether the user has Covid-19</em></ins></span> and &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/books/2016/mar/08/men-make-up-their-minds-about-books-faster-than-women-study-finds"&gt;sometimes
-    this code snoops on readers&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Spyware in many e-readers&mdash;not only the
-      Kindle: &lt;a href="https://www.eff.org/pages/reader-privacy-chart-2012"&gt;
-      they report even which page the user reads at what time&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li&gt;&lt;p&gt;Adobe made &ldquo;Digital Editions,&rdquo;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.nytimes.com/2020/03/01/business/china-coronavirus-surveillance.html"&gt;
-    tells</em></ins></span> the <span class="removed"><del><strong>e-reader used
-      by most US libraries,
-      &lt;a href="http://www.computerworlduk.com/blogs/open-enterprise/drm-strikes-again-3575860/"&gt;
-      send lots of data to Adobe&lt;/a&gt;.  Adobe's &ldquo;excuse&rdquo;: it's
-      needed to check DRM!&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>cops directly&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-<span class="removed"><del><strong>&lt;/ul&gt;
-
-&lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInVehicles"&gt;Spyware in Vehicles&lt;/h4&gt;
+    &lt;p&gt;Collecting hardware identifiers is</em></ins></span> in <span class="removed"><del><strong>Vehicles&lt;/h4&gt;
   &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInVehicles"&gt;#SpywareInVehicles&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 
 &lt;ul&gt;
-&lt;li&gt;&lt;p&gt;Computerized cars with nonfree software are</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M202001290"&gt;
-    &lt;p&gt;The Amazon Ring app does</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.bloomberg.com/news/articles/2016-07-12/your-car-s-been-studying-you-closely-and-everyone-wants-the-data"&gt;
-  snooping devices&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.theguardian.com/technology/2020/jan/29/ring-smart-doorbell-company-surveillance-eff-report"&gt;
-    surveillance for other companies as well as for Amazon&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+&lt;li&gt;&lt;p&gt;Computerized cars with nonfree software are
+  &lt;a href="http://www.bloomberg.com/news/articles/2016-07-12/your-car-s-been-studying-you-closely-and-everyone-wants-the-data"&gt;
+  snooping devices&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>apparent violation of
+    Google's policies. But it seems that Google wasn't aware of it,
+    and, once informed, was in no hurry to take action. This proves
+    that the policies of a development platform are ineffective at
+    preventing nonfree software developers from including malware in
+    their programs.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The Nissan Leaf has</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201912220"&gt;
-    &lt;p&gt;The ToToc messaging app seems to be</em></ins></span> a <span class="removed"><del><strong>built-in cell phone modem which allows
+  <span class="inserted"><ins><em>&lt;li id="M201902060"&gt;
+    &lt;p&gt;Many nonfree apps have</em></ins></span> a <span class="removed"><del><strong>built-in cell phone modem which allows
   effectively
-  anyone</strong></del></span> &lt;a <span class="removed"><del><strong>href="https://www.troyhunt.com/controlling-vehicle-features-of-nissan/"&gt;to
-  access its computers remotely and make changes in various
+  anyone</strong></del></span> <span class="inserted"><ins><em>surveillance feature for</em></ins></span> &lt;a <span class="removed"><del><strong>href="https://www.troyhunt.com/controlling-vehicle-features-of-nissan/"&gt;to
+  access its computers remotely</strong></del></span>
+    <span class="inserted"><ins><em>href="https://techcrunch.com/2019/02/06/iphone-session-replay-screenshots/"&gt;
+    recording all the users' actions&lt;/a&gt; in interacting with the app.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201902041.1"&gt;
+    &lt;p&gt;Twenty nine &ldquo;beauty camera&rdquo; apps that used to
+    be on Google Play had one or more malicious functionalities, such as &lt;a
+    href="http://web-old.archive.org/web/20190917162150/https://www.teleanalysis.com/news/national/these-29-beauty-camera-apps-steal-private-photo-29923"&gt;
+    stealing users' photos&lt;/a&gt; instead of &ldquo;beautifying&rdquo; them,
+    pushing unwanted and often malicious ads on users,</em></ins></span> and <span class="inserted"><ins><em>redirecting
+    them to phishing sites that stole their credentials. Furthermore,
+    the user interface of most of them was designed to</em></ins></span> make <span class="removed"><del><strong>changes</strong></del></span> <span class="inserted"><ins><em>uninstallation
+    difficult.&lt;/p&gt;
+
+    &lt;p&gt;Users should of course uninstall these dangerous apps if they
+    haven't yet, but they should also stay away from nonfree apps</em></ins></span> in <span class="removed"><del><strong>various
   settings&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;That's easy to do because</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.nytimes.com/2019/12/22/us/politics/totok-app-uae.html"&gt;
-    spying tool for</em></ins></span> the <span class="removed"><del><strong>system has no authentication when
-    accessed through</strong></del></span> <span class="inserted"><ins><em>government of</em></ins></span> the <span class="removed"><del><strong>modem.  However, even if it asked for
-    authentication, you couldn't</strong></del></span> <span class="inserted"><ins><em>United Arab Emirates&lt;/a&gt;.
-    Any nonfree program could</em></ins></span> be <span class="removed"><del><strong>confident</strong></del></span> <span class="inserted"><ins><em>doing this, and</em></ins></span> that <span class="removed"><del><strong>Nissan has no
-    access.  The</strong></del></span> <span class="inserted"><ins><em>is a good
-    reason to use free</em></ins></span> software <span class="inserted"><ins><em>instead.&lt;/p&gt;
-
-    &lt;p&gt;&lt;small&gt;Note: this article uses the word &ldquo;free&rdquo;</em></ins></span> in
-    the <span class="removed"><del><strong>car is
-    proprietary,</strong></del></span> <span class="inserted"><ins><em>sense of &ldquo;gratis.&rdquo;&lt;/small&gt;&lt;/p&gt;
+    &lt;p&gt;That's easy to do</strong></del></span>
+    <span class="inserted"><ins><em>general. &lt;em&gt;All&lt;/em&gt; nonfree apps carry a potential risk</em></ins></span> because <span class="removed"><del><strong>the system has</strong></del></span>
+    <span class="inserted"><ins><em>there is</em></ins></span> no <span class="removed"><del><strong>authentication when
+    accessed through</strong></del></span> <span class="inserted"><ins><em>easy way of knowing what they really do.&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li id="M201912090"&gt;
-    &lt;p&gt;iMonsters and Android phones,
-    when used for work, give employers powerful</em></ins></span> &lt;a <span class="removed"><del><strong>href="/philosophy/free-software-even-more-important.html"&gt;which
+  &lt;li id="M201902010"&gt;
+    &lt;p&gt;An investigation of</em></ins></span> the <span class="removed"><del><strong>modem.  However, even if it asked</strong></del></span> <span class="inserted"><ins><em>150 most popular
+    gratis VPN apps in Google Play found that &lt;a
+    href="https://www.top10vpn.com/free-vpn-android-app-risk-index/"&gt;
+    25% fail to protect their users’ privacy&lt;/a&gt; due to DNS leaks. In
+    addition, 85% feature intrusive permissions or functions in their
+    source code&mdash;often used</em></ins></span> for
+    <span class="removed"><del><strong>authentication, you couldn't</strong></del></span> <span class="inserted"><ins><em>invasive advertising&mdash;that could
+    potentially also</em></ins></span> be <span class="removed"><del><strong>confident</strong></del></span> <span class="inserted"><ins><em>used to spy on users. Other technical flaws were
+    found as well.&lt;/p&gt;
+
+    &lt;p&gt;Moreover, a previous investigation had found</em></ins></span> that <span class="removed"><del><strong>Nissan has no
+    access.  The software in</strong></del></span> <span class="inserted"><ins><em>&lt;a
+    href="https://www.top10vpn.com/free-vpn-app-investigation/"&gt;half of</em></ins></span>
+    the <span class="removed"><del><strong>car</strong></del></span> <span class="inserted"><ins><em>top 10 gratis VPN apps have lousy privacy policies&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;&lt;small&gt;(It</em></ins></span> is
+    <span class="removed"><del><strong>proprietary,</strong></del></span> <span class="inserted"><ins><em>unfortunate that these articles talk about &ldquo;free
+    apps.&rdquo; These apps are gratis, but they are &lt;em&gt;not&lt;/em&gt;</em></ins></span> &lt;a <span class="removed"><del><strong>href="/philosophy/free-software-even-more-important.html"&gt;which
     means it demands blind faith from its users&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;Even</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.fastcompany.com/90440073/if-you-use-your-personal-phone-for-work-say-goodbye-to-your-privacy"&gt;
-    snooping and sabotage capabilities&lt;/a&gt;</em></ins></span> if <span class="removed"><del><strong>no one connects to the car remotely, the cell phone
-    modem enables</strong></del></span> <span class="inserted"><ins><em>they install their own
-    software on</em></ins></span> the <span class="removed"><del><strong>phone company</strong></del></span> <span class="inserted"><ins><em>device.  Many employers demand</em></ins></span> to <span class="removed"><del><strong>track the car's movements all</strong></del></span> <span class="inserted"><ins><em>do this.  For</em></ins></span> the <span class="removed"><del><strong>time; it</strong></del></span>
-    <span class="inserted"><ins><em>employee, this</em></ins></span> is <span class="removed"><del><strong>possible to physically remove the cell phone modem
-    though.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>simply nonfree software, as fundamentally unjust
-    and as dangerous as any other nonfree software.&lt;/p&gt;</em></ins></span>
+    &lt;p&gt;Even if no one connects</strong></del></span>
+    <span class="inserted"><ins><em>href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Proprietary software in cars</strong></del></span>
+  &lt;li id="M201901050"&gt;
+    &lt;p&gt;The Weather Channel app &lt;a
+    href="https://www.theguardian.com/technology/2019/jan/04/weather-channel-app-lawsuit-location-data-selling"&gt;
+    stored users' locations</em></ins></span> to the <span class="removed"><del><strong>car remotely, the cell phone
+    modem enables the phone</strong></del></span> <span class="inserted"><ins><em>company's server&lt;/a&gt;. The</em></ins></span> company <span class="removed"><del><strong>to track the car's movements all
+    the time; it</strong></del></span> is <span class="removed"><del><strong>possible to physically remove</strong></del></span>
+    <span class="inserted"><ins><em>being sued, demanding that it notify</em></ins></span> the <span class="removed"><del><strong>cell phone modem
+    though.&lt;/p&gt;
+  &lt;/li&gt;
 
-  <span class="inserted"><ins><em>&lt;li id="M201910130"&gt;
-    &lt;p&gt;The Chinese Communist Party's &ldquo;Study
-    the Great Nation&rdquo; app requires users to grant it</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.usatoday.com/story/money/cars/2013/03/24/car-spying-edr-data-privacy/1991751/"&gt;records information about drivers' movements&lt;/a&gt;,
-      which is made available</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962"&gt;
-    access</em></ins></span> to <span class="removed"><del><strong>car manufacturers, insurance companies,</strong></del></span> <span class="inserted"><ins><em>the phone's microphone, photos, text messages, contacts,</em></ins></span> and
-      <span class="removed"><del><strong>others.&lt;/p&gt;
+  &lt;li&gt;&lt;p&gt;Proprietary software in cars
+      &lt;a href="http://www.usatoday.com/story/money/cars/2013/03/24/car-spying-edr-data-privacy/1991751/"&gt;records information about drivers' movements&lt;/a&gt;,
+      which is made available to car manufacturers, insurance companies, and
+      others.&lt;/p&gt;
 
-      &lt;p&gt;The case of toll-collection systems, mentioned</strong></del></span>
-    <span class="inserted"><ins><em>internet history&lt;/a&gt;, and the Android version was found to contain a
-    back-door allowing developers to run any code they wish</em></ins></span> in <span class="inserted"><ins><em>the users'
-    phone, as &ldquo;superusers.&rdquo; Downloading and using</em></ins></span> this <span class="removed"><del><strong>article,</strong></del></span>
-    <span class="inserted"><ins><em>app</em></ins></span> is <span class="removed"><del><strong>not
-      really a matter of proprietary surveillance. These systems are an
-      intolerable invasion</strong></del></span> <span class="inserted"><ins><em>mandatory at some workplaces.&lt;/p&gt;
+      &lt;p&gt;The case</strong></del></span> <span class="inserted"><ins><em>users</em></ins></span> of <span class="removed"><del><strong>toll-collection systems, mentioned in this article,</strong></del></span> <span class="inserted"><ins><em>what it will do
+    with the data.&lt;/p&gt;
 
-    &lt;p&gt;Note: The &lt;a
-    href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html"&gt;
-    Washington Post version</em></ins></span> of <span class="removed"><del><strong>privacy, and should be replaced with anonymous
-      payment systems, but</strong></del></span> the <span class="removed"><del><strong>invasion isn't done by malware. The other
-      cases mentioned are done by proprietary malware</strong></del></span> <span class="inserted"><ins><em>article&lt;/a&gt; (partly obfuscated, but
-    readable after copy-pasting</em></ins></span> in <span class="inserted"><ins><em>a text editor) includes a clarification
-    saying that</em></ins></span> the <span class="removed"><del><strong>car.&lt;/p&gt;&lt;/li&gt;
+    &lt;p&gt;We think that lawsuit</em></ins></span> is <span class="removed"><del><strong>not
+      really</strong></del></span> <span class="inserted"><ins><em>about</em></ins></span> a <span class="removed"><del><strong>matter of proprietary surveillance. These systems are an
+      intolerable invasion of privacy, and should be replaced</strong></del></span> <span class="inserted"><ins><em>side issue. What the company does</em></ins></span>
+    with <span class="removed"><del><strong>anonymous
+      payment systems, but</strong></del></span> the <span class="removed"><del><strong>invasion isn't done by malware.</strong></del></span> <span class="inserted"><ins><em>data is a secondary issue.</em></ins></span> The <span class="removed"><del><strong>other
+      cases mentioned are done by proprietary malware in the car.&lt;/p&gt;&lt;/li&gt;
 
-  &lt;li&gt;&lt;p&gt;Tesla cars allow</strong></del></span> <span class="inserted"><ins><em>tests were only performed on</em></ins></span> the <span class="removed"><del><strong>company to extract data remotely and
-      determine</strong></del></span> <span class="inserted"><ins><em>Android version
-    of</em></ins></span> the <span class="removed"><del><strong>car's location at any time. (See
+  &lt;li&gt;&lt;p&gt;Tesla cars allow</strong></del></span> <span class="inserted"><ins><em>principal wrong here is that</em></ins></span>
+    the company <span class="removed"><del><strong>to extract</strong></del></span> <span class="inserted"><ins><em>gets that</em></ins></span> data <span class="removed"><del><strong>remotely and
+      determine the car's location</strong></del></span> at <span class="removed"><del><strong>any time. (See
       &lt;a href="http://www.teslamotors.com/sites/default/files/pdfs/tmi_privacy_statement_external_6-14-2013_v2.pdf"&gt;
-      Section 2, paragraphs b</strong></del></span> <span class="inserted"><ins><em>app,</em></ins></span> and <span class="removed"><del><strong>c.&lt;/a&gt;). The company says</strong></del></span> <span class="inserted"><ins><em>that, according to Apple, &ldquo;this kind of
-    &lsquo;superuser&rsquo; surveillance could not be conducted on
-    Apple's operating system.&rdquo;&lt;/p&gt;
+      Section 2, paragraphs b</strong></del></span> <span class="inserted"><ins><em>all.&lt;/p&gt;
+
+    &lt;p&gt;&lt;a
+    href="https://motherboard.vice.com/en_us/article/gy77wy/stop-using-third-party-weather-apps"&gt;
+    Other weather apps&lt;/a&gt;, including Accuweather</em></ins></span> and <span class="removed"><del><strong>c.&lt;/a&gt;). The company says it doesn't
+      store this information, but if</strong></del></span> <span class="inserted"><ins><em>WeatherBug, are
+    tracking people's locations.&lt;/p&gt; 
   &lt;/li&gt;
 
-  &lt;li id="M201909091"&gt;
-    &lt;p&gt;The Facebook app &lt;a
-    href="https://eu.usatoday.com/story/tech/talkingtech/2019/09/09/facebook-app-social-network-tracking-your-every-move/2270305001/"&gt;
-    tracks users even when</em></ins></span> it <span class="removed"><del><strong>doesn't
-      store this information, but if</strong></del></span> <span class="inserted"><ins><em>is turned off&lt;/a&gt;, after tricking them
-    into giving</em></ins></span> the <span class="removed"><del><strong>state orders it</strong></del></span> <span class="inserted"><ins><em>app broad permissions in order</em></ins></span> to <span class="removed"><del><strong>get the data</strong></del></span> <span class="inserted"><ins><em>use one of its
-    functionalities.&lt;/p&gt;
-  &lt;/li&gt;
+  &lt;li id="M201812290"&gt;
+    &lt;p&gt;Around 40% of gratis Android apps &lt;a
+    href="https://privacyinternational.org/report/2647/how-apps-android-share-data-facebook-report"&gt;
+    report on</em></ins></span> the <span class="removed"><del><strong>state orders it</strong></del></span> <span class="inserted"><ins><em>user's actions</em></ins></span> to <span class="removed"><del><strong>get</strong></del></span> <span class="inserted"><ins><em>Facebook&lt;/a&gt;.&lt;/p&gt;
 
-  &lt;li id="M201909090"&gt;
-    &lt;p&gt;Some nonfree period-tracking apps including MIA Fem</em></ins></span> and <span class="removed"><del><strong>hand it over,</strong></del></span> <span class="inserted"><ins><em>Maya &lt;a
-    href="https://www.buzzfeednews.com/article/meghara/period-tracker-apps-facebook-maya-mia-fem"&gt;
-    send intimate details of users' lives to Facebook&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;Often they send the machine's &ldquo;advertising ID,&rdquo; so that
+    Facebook can correlate</em></ins></span> the data
+      <span class="removed"><del><strong>and hand</strong></del></span> it <span class="removed"><del><strong>over,</strong></del></span> <span class="inserted"><ins><em>obtains from</em></ins></span> the <span class="removed"><del><strong>state can store it.&lt;/p&gt;
   &lt;/li&gt;
-
-  &lt;li id="M201909060"&gt;
-    &lt;p&gt;Keeping track of who downloads a proprietary
-    program is a form of surveillance.  There is a
-    proprietary program for adjusting a certain telescopic rifle sight. &lt;a
-    href="https://www.forbes.com/sites/thomasbrewster/2019/09/06/exclusive-feds-demand-apple-and-google-hand-over-names-of-10000-users-of-a-gun-scope-app/"&gt;
-    A US prosecutor has demanded</em></ins></span> the <span class="removed"><del><strong>state can store</strong></del></span> <span class="inserted"><ins><em>list of all the 10,000 or more people
-    who have installed it&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;With a free program there would not be a list of who has installed</em></ins></span>
-    it.&lt;/p&gt;
-  &lt;/li&gt;
-<span class="removed"><del><strong>&lt;/ul&gt;
+&lt;/ul&gt;
 
 
 &lt;!-- #SpywareAtHome --&gt;
@@ -1449,177 +1671,169 @@ puts in its own malware&lt;/a&gt;.
 
 &lt;ul&gt;
   &lt;li&gt;&lt;p&gt;&lt;a href="http://consumerman.com/Rent-to-own%20giant%20accused%20of%20spying%20on%20its%20customers.htm"&gt;
-      Rent-to-own computers were programmed</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201907081"&gt;
-    &lt;p&gt;Many unscrupulous mobile-app developers keep finding ways</em></ins></span> to <span class="removed"><del><strong>spy on their renters&lt;/a&gt;.&lt;/p&gt;
+      Rent-to-own computers were programmed to spy on their renters&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
 
 &lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInTVSets"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="https://www.cnet.com/news/more-than-1000-android-apps-harvest-your-data-even-after-you-deny-permissions/"&gt;
-    bypass user's settings&lt;/a&gt;, regulations, and privacy-enhancing features
-    of the operating system,</em></ins></span> in <span class="removed"><del><strong>TV Sets&lt;/h4&gt;
+  &lt;h4 id="SpywareInTVSets"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>same machine via
+    various apps. Some of them send Facebook detailed information about
+    the user's activities</em></ins></span> in <span class="removed"><del><strong>TV Sets&lt;/h4&gt;
   &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInTVSets"&gt;#SpywareInTVSets&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Emo Phillips made a joke: The other day a woman came up</strong></del></span> <span class="inserted"><ins><em>order</em></ins></span> to <span class="removed"><del><strong>me and
+&lt;p&gt;Emo Phillips made a joke: The other day a woman came up to me and
 said, &ldquo;Didn't I see you on television?&rdquo; I said, &ldquo;I
-don't know. You</strong></del></span> <span class="inserted"><ins><em>gather as much private data as
-    they possibly can.&lt;/p&gt;
-
-    &lt;p&gt;Thus, we</em></ins></span> can't <span class="removed"><del><strong>see out</strong></del></span> <span class="inserted"><ins><em>trust rules against spying.  What we can trust is
-    having control over</em></ins></span> the <span class="removed"><del><strong>other way.&rdquo; Evidently that was
+don't know. You can't see out</strong></del></span> the <span class="removed"><del><strong>other way.&rdquo; Evidently</strong></del></span> <span class="inserted"><ins><em>app; others only say</em></ins></span> that <span class="removed"><del><strong>was
 before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 
 &lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;More or less all &ldquo;smart&rdquo; TVs</strong></del></span> <span class="inserted"><ins><em>software we run.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201907080"&gt;
-    &lt;p&gt;Many Android apps can track
-    users' movements even when the user says</em></ins></span> &lt;a <span class="removed"><del><strong>href="
+  &lt;li&gt;&lt;p&gt;More or less all &ldquo;smart&rdquo; TVs &lt;a href="
   http://www.myce.com/news/reseachers-all-smart-tvs-spy-on-you-sony-monitors-all-channel-switches-72851/"&gt;spy
-  on their users&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.theverge.com/2019/7/8/20686514/android-covert-channel-permissions-data-collection-imei-ssid-location"&gt;
-    not to allow them access to locations&lt;/a&gt;.&lt;/p&gt;
+  on their users&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;This involves an apparently unintentional weakness in Android,
-    exploited intentionally by malicious apps.&lt;/p&gt;
-  &lt;/li&gt;
+    &lt;p&gt;The report was as of 2014,</strong></del></span> <span class="inserted"><ins><em>the user is
+    using that app,</em></ins></span> but <span class="removed"><del><strong>we don't expect this has got better.&lt;/p&gt;
 
-  &lt;li id="M201905300"&gt;</em></ins></span>
-    &lt;p&gt;The <span class="removed"><del><strong>report was</strong></del></span> <span class="inserted"><ins><em>Femm &ldquo;fertility&rdquo; app is secretly a &lt;a
-    href="https://www.theguardian.com/world/2019/may/30/revealed-womens-fertility-app-is-funded-by-anti-abortion-campaigners"&gt;
-    tool for propaganda&lt;/a&gt; by natalist Christians.  It spreads distrust
-    for contraception.&lt;/p&gt;
-
-    &lt;p&gt;It snoops on users, too,</em></ins></span> as <span class="removed"><del><strong>of 2014, but we don't</strong></del></span> <span class="inserted"><ins><em>you must</em></ins></span> expect <span class="removed"><del><strong>this has got better.&lt;/p&gt;
-
-    &lt;p&gt;This shows that laws requiring products</strong></del></span> <span class="inserted"><ins><em>from nonfree
-    programs.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201905060"&gt;
-    &lt;p&gt;BlizzCon 2019 imposed a &lt;a
-    href="https://arstechnica.com/gaming/2019/05/blizzcon-2019-tickets-revolve-around-invasive-poorly-reviewed-smartphone-app/"&gt;
-    requirement</em></ins></span> to <span class="removed"><del><strong>get users' formal
+    &lt;p&gt;This shows</strong></del></span> that <span class="removed"><del><strong>laws requiring products to get users' formal
       consent before collecting personal data are totally inadequate.
-      And what happens if</strong></del></span> <span class="inserted"><ins><em>run</em></ins></span> a <span class="removed"><del><strong>user declines consent?  Probably the TV
-      will say, &ldquo;Without your consent</strong></del></span> <span class="inserted"><ins><em>proprietary phone app&lt;/a&gt;</em></ins></span> to <span class="removed"><del><strong>tracking, the TV will
+      And what happens if a user declines consent?  Probably</strong></del></span> <span class="inserted"><ins><em>alone is often quite informative.&lt;/p&gt;
+
+    &lt;p&gt;This spying occurs regardless of whether</em></ins></span> the <span class="removed"><del><strong>TV
+      will say, &ldquo;Without your consent to tracking,</strong></del></span> <span class="inserted"><ins><em>user has a Facebook
+    account.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201810244"&gt;
+    &lt;p&gt;Some Android apps &lt;a
+    href="https://www.androidauthority.com/apps-uninstall-trackers-917539/amp/"&gt;
+    track</em></ins></span> the <span class="removed"><del><strong>TV will
       not work.&rdquo;&lt;/p&gt;
 
-    &lt;p&gt;Proper laws would say that TVs are not</strong></del></span> <span class="inserted"><ins><em>be</em></ins></span> allowed <span class="removed"><del><strong>to report what</strong></del></span> <span class="inserted"><ins><em>into</em></ins></span>
-    the <span class="removed"><del><strong>user watches &mdash; no exceptions!&lt;/p&gt;
+    &lt;p&gt;Proper laws would say</strong></del></span> <span class="inserted"><ins><em>phones of users</em></ins></span> that <span class="removed"><del><strong>TVs</strong></del></span> <span class="inserted"><ins><em>have deleted them&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
-  &lt;li&gt;&lt;p&gt;Vizio goes</strong></del></span> <span class="inserted"><ins><em>event.&lt;/p&gt;
 
-    &lt;p&gt;This app is</em></ins></span> a <span class="removed"><del><strong>step further than other TV manufacturers in spying</strong></del></span> <span class="inserted"><ins><em>spyware that can snoop</em></ins></span> on 
-      <span class="removed"><del><strong>their users: their</strong></del></span> <span class="inserted"><ins><em>a lot of
-    sensitive data, including user's location and contact list, and has</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you"&gt;
+  &lt;li id="M201808030"&gt;
+    &lt;p&gt;Some Google apps on Android &lt;a
+    href="https://www.theguardian.com/technology/2018/aug/13/google-location-tracking-android-iphone-mobile"&gt;
+    record the user's location even when users disable &ldquo;location
+    tracking&rdquo;&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;There</em></ins></span> are <span class="removed"><del><strong>not allowed</strong></del></span> <span class="inserted"><ins><em>other ways</em></ins></span> to <span class="removed"><del><strong>report what</strong></del></span> <span class="inserted"><ins><em>turn off</em></ins></span> the <span class="removed"><del><strong>user watches &mdash; no exceptions!&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;p&gt;Vizio goes a step further than</strong></del></span> other <span class="removed"><del><strong>TV manufacturers in spying on 
+      their users: their</strong></del></span> <span class="inserted"><ins><em>kinds of location
+    tracking, but most users will be tricked by the misleading control.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201806110"&gt;
+    &lt;p&gt;The Spanish football streaming app</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you"&gt;
       &ldquo;smart&rdquo; TVs analyze your viewing habits in detail</strong></del></span>
-    <span class="inserted"><ins><em>href="https://old.reddit.com/r/wow/comments/bkd5ew/you_need_to_have_a_phone_to_attend_blizzcon_this/emg38xv/"&gt;
-    near-complete control&lt;/a&gt; over the phone.&lt;/p&gt;
-  &lt;/li&gt;
+    <span class="inserted"><ins><em>href="https://boingboing.net/2018/06/11/spanish-football-app-turns-use.html"&gt;tracks
+    the user's movements</em></ins></span> and 
+      <span class="removed"><del><strong>link</strong></del></span> <span class="inserted"><ins><em>listens through the microphone&lt;/a&gt;.&lt;/p&gt;
 
-  &lt;li id="M201904131"&gt;
-    &lt;p&gt;Data collected by menstrual</em></ins></span> and 
-      <span class="removed"><del><strong>link them your IP address&lt;/a&gt; so that advertisers can track you 
+    &lt;p&gt;This makes</em></ins></span> them <span class="removed"><del><strong>your IP address&lt;/a&gt; so that advertisers can track you 
       across devices.&lt;/p&gt;
  
-      &lt;p&gt;It</strong></del></span> <span class="inserted"><ins><em>pregnancy monitoring apps</em></ins></span> is <span class="removed"><del><strong>possible</strong></del></span> <span class="inserted"><ins><em>often &lt;a
-    href="https://www.theguardian.com/world/2019/apr/13/theres-a-dark-side-to-womens-health-apps-menstrual-surveillance"&gt;
-    available</em></ins></span> to <span class="removed"><del><strong>turn this off, but having it enabled by default</strong></del></span> <span class="inserted"><ins><em>employers and insurance companies&lt;/a&gt;. Even though the
-    data</em></ins></span> is <span class="removed"><del><strong>an injustice already.&lt;/p&gt;
+      &lt;p&gt;It is possible to turn this off, but having</strong></del></span> <span class="inserted"><ins><em>act as spies for licensing enforcement.&lt;/p&gt;
+
+    &lt;p&gt;We expect</em></ins></span> it <span class="removed"><del><strong>enabled by default</strong></del></span> <span class="inserted"><ins><em>implements DRM, too&mdash;that there</em></ins></span> is <span class="removed"><del><strong>an injustice already.&lt;/p&gt;
   &lt;/li&gt;
   
-  &lt;li&gt;&lt;p&gt;Tivo's alliance with Viacom adds 2.3 million households</strong></del></span> <span class="inserted"><ins><em>&ldquo;anonymized and aggregated,&rdquo; it can easily be
-    traced back</em></ins></span> to the <span class="removed"><del><strong>600 millions social media profiles</strong></del></span> <span class="inserted"><ins><em>woman who uses</em></ins></span> the <span class="removed"><del><strong>company already
-      monitors. Tivo customers are unaware they're being watched by
-      advertisers. By combining TV viewing information with online
+  &lt;li&gt;&lt;p&gt;Tivo's alliance with Viacom adds 2.3 million households</strong></del></span> <span class="inserted"><ins><em>no way</em></ins></span> to <span class="inserted"><ins><em>save
+    a recording. But we can't be sure from</em></ins></span> the <span class="removed"><del><strong>600 millions social media profiles</strong></del></span> <span class="inserted"><ins><em>article.&lt;/p&gt;
+
+    &lt;p&gt;If you learn to care much less about sports, you will benefit in
+    many ways. This is one more.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201804160"&gt;
+    &lt;p&gt;More than &lt;a
+    href="https://www.theguardian.com/technology/2018/apr/16/child-apps-games-android-us-google-play-store-data-sharing-law-privacy"&gt;50%
+    of</em></ins></span> the <span class="removed"><del><strong>company already
+      monitors. Tivo customers are unaware they're being watched</strong></del></span> <span class="inserted"><ins><em>5,855 Android apps studied</em></ins></span> by
+      <span class="removed"><del><strong>advertisers. By combining TV viewing</strong></del></span> <span class="inserted"><ins><em>researchers were found to snoop
+    and collect</em></ins></span> information <span class="removed"><del><strong>with online
       social media participation, Tivo can now &lt;a href="http://www.reuters.com/article/viacom-tivo-idUSL1N12U1VV20151102"&gt;correlate TV
-      advertisement with online purchases&lt;/a&gt;, exposing all users</strong></del></span> <span class="inserted"><ins><em>app.&lt;/p&gt;
+      advertisement with online purchases&lt;/a&gt;, exposing all users to
+      new combined surveillance by default.&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;p&gt;Some web and TV advertisements play inaudible sounds</strong></del></span> <span class="inserted"><ins><em>about its users&lt;/a&gt;.  40% of the apps were
+    found</em></ins></span> to <span class="removed"><del><strong>be
+      picked up by proprietary malware running</strong></del></span> <span class="inserted"><ins><em>insecurely snitch</em></ins></span> on <span class="inserted"><ins><em>its users.  Furthermore, they could
+    detect only some methods of snooping, in these proprietary apps whose
+    source code they cannot look at.  The</em></ins></span> other <span class="removed"><del><strong>devices</strong></del></span> <span class="inserted"><ins><em>apps might be snooping</em></ins></span>
+    in
+      <span class="removed"><del><strong>range so as to determine</strong></del></span> <span class="inserted"><ins><em>other ways.&lt;/p&gt;
 
-    &lt;p&gt;This has harmful implications for women's rights</em></ins></span> to
-      <span class="removed"><del><strong>new combined surveillance by default.&lt;/p&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;p&gt;Some web</strong></del></span> <span class="inserted"><ins><em>equal employment</em></ins></span>
-    and <span class="removed"><del><strong>TV advertisements play inaudible sounds</strong></del></span> <span class="inserted"><ins><em>freedom</em></ins></span> to <span class="removed"><del><strong>be
-      picked up by proprietary malware running on other devices in
-      range so as</strong></del></span> <span class="inserted"><ins><em>make their own pregnancy choices. Don't use
-    these apps, even if someone offers you a reward</em></ins></span> to <span class="removed"><del><strong>determine</strong></del></span> <span class="inserted"><ins><em>do so. A
-    free-software app</em></ins></span> that <span class="removed"><del><strong>they are nearby.  Once your
+    &lt;p&gt;This is evidence</em></ins></span> that <span class="removed"><del><strong>they are nearby.  Once your
       Internet devices are paired with your TV, advertisers can
-      correlate ads with Web activity, and
-      other</strong></del></span> <span class="inserted"><ins><em>does more or less the same thing without
-    spying on you is available from</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://arstechnica.com/tech-policy/2015/11/beware-of-ads-that-use-inaudible-sound-to-link-your-phone-tv-tablet-and-pc/"&gt;cross-device tracking&lt;/a&gt;.&lt;/p&gt;
+      correlate ads with Web activity,</strong></del></span> <span class="inserted"><ins><em>proprietary apps generally work against
+    their users.  To protect their privacy</em></ins></span> and
+      <span class="removed"><del><strong>other</strong></del></span> <span class="inserted"><ins><em>freedom, Android users
+    need to get rid of the proprietary software&mdash;both proprietary
+    Android by</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://arstechnica.com/tech-policy/2015/11/beware-of-ads-that-use-inaudible-sound-to-link-your-phone-tv-tablet-and-pc/"&gt;cross-device tracking&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
-  &lt;li&gt;&lt;p&gt;Vizio &ldquo;smart&rdquo; TVs recognize</strong></del></span>
-    <span class="inserted"><ins><em>href="https://search.f-droid.org/?q=menstr"&gt;F-Droid&lt;/a&gt;,</em></ins></span> and &lt;a <span class="removed"><del><strong>href="http://www.engadget.com/2015/07/24/vizio-ipo-inscape-acr/"&gt;track what people are watching&lt;/a&gt;,
-      even if it isn't</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.bloomberg.com/news/audio/2019-04-10/building-a-better-period-tracking-app-podcast"&gt;</em></ins></span>
-    a <span class="removed"><del><strong>TV channel.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>new one is being developed&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+  &lt;li&gt;&lt;p&gt;Vizio &ldquo;smart&rdquo; TVs recognize</strong></del></span> <span class="inserted"><ins><em>href="https://replicant.us"&gt;switching to Replicant&lt;/a&gt;,</em></ins></span>
+    and <span class="inserted"><ins><em>the proprietary apps by getting apps from the free software
+    only</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.engadget.com/2015/07/24/vizio-ipo-inscape-acr/"&gt;track what people are watching&lt;/a&gt;,
+      even if it isn't a TV channel.&lt;/p&gt;
   &lt;/li&gt;
-  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The Amazon &ldquo;Smart&rdquo; TV
-      &lt;a href="http://www.theguardian.com/technology/shortcuts/2014/nov/09/amazon-echo-smart-tv-watching-listening-surveillance"&gt;is
-      watching</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201904130"&gt;
-    &lt;p&gt;Google tracks the movements of Android phones</em></ins></span> and <span class="removed"><del><strong>listening all</strong></del></span> <span class="inserted"><ins><em>iPhones
-    running Google apps, and sometimes &lt;a
-    href="https://www.nytimes.com/interactive/2019/04/13/us/google-location-tracking-police.html"&gt;
-    saves</em></ins></span> the <span class="removed"><del><strong>time&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>data for years&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Nonfree software in the phone has to be responsible for sending
-    the location data to Google.&lt;/p&gt;</em></ins></span>
+  &lt;li&gt;&lt;p&gt;The Amazon &ldquo;Smart&rdquo; TV</strong></del></span> <span class="inserted"><ins><em>href="https://f-droid.org/"&gt;F-Droid store&lt;/a&gt; that</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/technology/shortcuts/2014/nov/09/amazon-echo-smart-tv-watching-listening-surveillance"&gt;is
+      watching and listening all</strong></del></span>
+    <span class="inserted"><ins><em>href="https://f-droid.org/wiki/page/Antifeatures"&gt; prominently warns</em></ins></span>
+    the <span class="removed"><del><strong>time&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>user if an app contains anti-features&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;The Samsung &ldquo;Smart&rdquo; TV</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201903251"&gt;
-    &lt;p&gt;Many Android phones come with a huge number of</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.consumerreports.org/cro/news/2015/02/who-s-the-third-party-that-samsung-and-lg-smart-tvs-are-sharing-your-voice-data-with/index.htm"&gt;transmits</strong></del></span>
-    <span class="inserted"><ins><em>href="https://elpais.com/elpais/2019/03/22/inenglish/1553244778_819882.html"&gt;
-    preinstalled nonfree apps that have access to sensitive data without</em></ins></span>
-    users' <span class="removed"><del><strong>voice on</strong></del></span> <span class="inserted"><ins><em>knowledge&lt;/a&gt;. These hidden apps may either call home with</em></ins></span>
-    the <span class="removed"><del><strong>internet to another
-    company, Nuance&lt;/a&gt;.  Nuance can save</strong></del></span> <span class="inserted"><ins><em>data, or pass</em></ins></span> it <span class="removed"><del><strong>and would then</strong></del></span> <span class="inserted"><ins><em>on to user-installed apps that</em></ins></span> have <span class="inserted"><ins><em>access</em></ins></span> to
-      <span class="removed"><del><strong>give it</strong></del></span>
-    <span class="inserted"><ins><em>the network but no direct access</em></ins></span> to the <span class="removed"><del><strong>US or some other government.&lt;/p&gt;
-      &lt;p&gt;Speech recognition is not to be trusted unless it is done
-    by free software in your own computer.&lt;/p&gt;
+  <span class="inserted"><ins><em>&lt;li id="M201804020"&gt;
+    &lt;p&gt;Grindr collects information about</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.consumerreports.org/cro/news/2015/02/who-s-the-third-party-that-samsung-and-lg-smart-tvs-are-sharing-your-voice-data-with/index.htm"&gt;transmits users' voice on</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.commondreams.org/news/2018/04/02/egregious-breach-privacy-popular-app-grindr-supplies-third-parties-users-hiv-status"&gt;
+    which users are HIV-positive, then provides</em></ins></span> the <span class="removed"><del><strong>internet</strong></del></span> <span class="inserted"><ins><em>information</em></ins></span> to <span class="removed"><del><strong>another
+    company, Nuance&lt;/a&gt;.  Nuance can save it and would then</strong></del></span>
+    <span class="inserted"><ins><em>companies&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Grindr should not</em></ins></span> have <span class="inserted"><ins><em>so much information about its users.
+    It could be designed so that users communicate such info</em></ins></span> to
+      <span class="removed"><del><strong>give it to the US or some</strong></del></span> <span class="inserted"><ins><em>each</em></ins></span>
+    other <span class="removed"><del><strong>government.&lt;/p&gt;
+      &lt;p&gt;Speech recognition is</strong></del></span> <span class="inserted"><ins><em>but</em></ins></span> not to <span class="removed"><del><strong>be trusted unless it is done
+    by free software in your own computer.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>the server's database.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
-  &lt;li&gt;&lt;p&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>data. This results</em></ins></span> in
-      <span class="removed"><del><strong>&lt;a href="http://doctorbeet.blogspot.co.uk/2013/11/lg-smart-tvs-logging-usb-filenames-and.html"&gt;
-      LG &ldquo;smart&rdquo; TVs&lt;/a&gt; reports what</strong></del></span> <span class="inserted"><ins><em>massive
-    surveillance on which</em></ins></span> the user <span class="removed"><del><strong>watches, and
-      the switch to turn this off</strong></del></span> has <span class="inserted"><ins><em>absolutely</em></ins></span> no <span class="removed"><del><strong>effect.  (The fact that the
-      transmission reports a 404 error really means nothing; the server
-      could save</strong></del></span> <span class="inserted"><ins><em>control.&lt;/p&gt;
+  <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Spyware in</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201803050"&gt;
+    &lt;p&gt;The moviepass app and dis-service
+    spy on users even more than users expected. It</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://doctorbeet.blogspot.co.uk/2013/11/lg-smart-tvs-logging-usb-filenames-and.html"&gt;
+      LG &ldquo;smart&rdquo; TVs&lt;/a&gt; reports what the user watches,</strong></del></span>
+    <span class="inserted"><ins><em>href="https://techcrunch.com/2018/03/05/moviepass-ceo-proudly-says-the-app-tracks-your-location-before-and-after-movies/"&gt;records
+    where they travel before</em></ins></span> and
+      <span class="removed"><del><strong>the switch</strong></del></span> <span class="inserted"><ins><em>after going</em></ins></span> to <span class="removed"><del><strong>turn this off has no effect.  (The fact that the
+      transmission reports</strong></del></span> a <span class="removed"><del><strong>404 error really means nothing; the server
+      could save that data anyway.)&lt;/p&gt;
+
+      &lt;p&gt;Even worse, it</strong></del></span> <span class="inserted"><ins><em>movie&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Don't be tracked&mdash;pay cash!&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li id="M201903201"&gt;
-    &lt;p&gt;A study of 24 &ldquo;health&rdquo; apps found</em></ins></span> that <span class="inserted"><ins><em>19 of them &lt;a
-    href="https://motherboard.vice.com/en_us/article/pan9e8/health-apps-can-share-your-data-everywhere-new-study-shows"&gt;
-    send sensitive personal</em></ins></span> data <span class="removed"><del><strong>anyway.)&lt;/p&gt;
+  &lt;li id="M201711240"&gt;
+    &lt;p&gt;Tracking software in popular Android apps
+    is pervasive and sometimes very clever. Some trackers can</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://rambles.renney.me/2013/11/lg-tv-logging-filenames-from-network-folders/"&gt;
+      snoops on other devices on the</strong></del></span>
+    <span class="inserted"><ins><em>href="https://theintercept.com/2017/11/24/staggering-variety-of-clandestine-trackers-found-in-popular-android-apps/"&gt;
+    follow a</em></ins></span> user's <span class="removed"><del><strong>local network.&lt;/a&gt;&lt;/p&gt;
 
-      &lt;p&gt;Even worse,</strong></del></span> <span class="inserted"><ins><em>to third parties&lt;/a&gt;, which can use</em></ins></span> it
-      <span class="removed"><del><strong>&lt;a href="http://rambles.renney.me/2013/11/lg-tv-logging-filenames-from-network-folders/"&gt;
-      snoops on other devices on the user's local network.&lt;/a&gt;&lt;/p&gt;
-
-      &lt;p&gt;LG later said</strong></del></span>
-    <span class="inserted"><ins><em>for invasive advertising or discriminating against people in poor
-    medical condition.&lt;/p&gt;
-
-    &lt;p&gt;Whenever user &ldquo;consent&rdquo; is sought,</em></ins></span> it <span class="removed"><del><strong>had installed a patch</strong></del></span> <span class="inserted"><ins><em>is buried in
-    lengthy terms of service that are difficult</em></ins></span> to <span class="removed"><del><strong>stop this, but</strong></del></span> <span class="inserted"><ins><em>understand. In</em></ins></span> any <span class="removed"><del><strong>product
+      &lt;p&gt;LG later said it had installed</strong></del></span> <span class="inserted"><ins><em>movements around</em></ins></span> a <span class="removed"><del><strong>patch to stop this, but any product
       could spy this way.&lt;/p&gt;
 
       &lt;p&gt;Meanwhile, LG TVs
       &lt;a href="http://www.techdirt.com/articles/20140511/17430627199/lg-will-take-smart-out-your-smart-tv-if-you-dont-agree-to-share-your-viewing-search-data-with-third-parties.shtml"&gt; do lots of spying anyway&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
   &lt;li&gt;
-      &lt;p&gt;&lt;a href="http://arstechnica.com/business/2015/05/verizon-fios-reps-know-what-tv-channels-you-watch/"&gt;Verizon cable TV snoops on what programs people watch, and even what they wanted</strong></del></span> <span class="inserted"><ins><em>case,
-    &ldquo;consent&rdquo; is not sufficient</em></ins></span> to <span class="removed"><del><strong>record.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>legitimize snooping.&lt;/p&gt;</em></ins></span>
+      &lt;p&gt;&lt;a href="http://arstechnica.com/business/2015/05/verizon-fios-reps-know-what-tv-channels-you-watch/"&gt;Verizon cable TV snoops on what programs people watch, and even what they wanted to record.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>physical store by noticing WiFi
+    networks&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 <span class="removed"><del><strong>&lt;/ul&gt;
 
@@ -1633,227 +1847,45 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 &lt;ul&gt;
   &lt;li&gt;&lt;p&gt;Many</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201902230"&gt;
-    &lt;p&gt;Facebook offered a convenient proprietary
-    library for building mobile apps, which also</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.thestar.com/news/canada/2015/12/29/how-much-data-are-video-games-collecting-about-you.html/"&gt;
-      video game consoles snoop on their users and report</strong></del></span>
-    <span class="inserted"><ins><em>href="https://boingboing.net/2019/02/23/surveillance-zucksterism.html"&gt;
-    sent personal data</em></ins></span> to <span class="removed"><del><strong>the 
-      internet&lt;/a&gt;&mdash; even what their users weigh.&lt;/p&gt;
+  <span class="inserted"><ins><em>&lt;li id="M201708270"&gt;
+    &lt;p&gt;The Sarahah app</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.thestar.com/news/canada/2015/12/29/how-much-data-are-video-games-collecting-about-you.html/"&gt;
+      video game consoles snoop on their users</strong></del></span>
+    <span class="inserted"><ins><em>href="https://theintercept.com/2017/08/27/hit-app-sarahah-quietly-uploads-your-address-book/"&gt;
+    uploads all phone numbers</em></ins></span> and <span class="removed"><del><strong>report</strong></del></span> <span class="inserted"><ins><em>email addresses&lt;/a&gt; in user's address
+    book</em></ins></span> to <span class="inserted"><ins><em>developer's server.&lt;/p&gt;
 
-      &lt;p&gt;A game console is a computer,</strong></del></span> <span class="inserted"><ins><em>Facebook&lt;/a&gt;. Lots of companies built apps that
-    way</em></ins></span> and <span class="removed"><del><strong>you can't</strong></del></span> <span class="inserted"><ins><em>released them, apparently not realizing that all the personal
-    data they collected would go to Facebook as well.&lt;/p&gt;
+    &lt;p&gt;&lt;small&gt;(Note that this article misuses</em></ins></span> the 
+      <span class="removed"><del><strong>internet&lt;/a&gt;&mdash; even what their users weigh.&lt;/p&gt;
 
-    &lt;p&gt;It shows that no one can</em></ins></span> trust a <span class="removed"><del><strong>computer with 
-      a</strong></del></span> nonfree <span class="removed"><del><strong>operating system.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>program, not even the
-    developers of other nonfree programs.&lt;/p&gt;</em></ins></span>
+      &lt;p&gt;A game console is a computer, and you can't trust a computer with 
+      a nonfree operating system.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>words
+    &ldquo;&lt;a href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;&rdquo;
+    referring to zero price.)&lt;/small&gt;&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;Modern gratis game cr&hellip;apps</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201902140"&gt;
-    &lt;p&gt;The AppCensus database gives information on</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://toucharcade.com/2015/09/16/we-own-you-confessions-of-a-free-to-play-producer/"&gt;
+  <span class="inserted"><ins><em>&lt;li id="M201707270"&gt;
+    &lt;p&gt;20 dishonest Android apps recorded</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://toucharcade.com/2015/09/16/we-own-you-confessions-of-a-free-to-play-producer/"&gt;
       collect a wide range of data about their users</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.appcensus.mobi"&gt; how Android apps use</em></ins></span> and <span class="removed"><del><strong>their</strong></del></span>
-    <span class="inserted"><ins><em>misuse</em></ins></span> users' 
-      <span class="removed"><del><strong>friends and associates&lt;/a&gt;.&lt;/p&gt;
+    <span class="inserted"><ins><em>href="https://arstechnica.com/information-technology/2017/07/stealthy-google-play-apps-recorded-calls-and-stole-e-mails-and-texts"&gt;phone
+    calls</em></ins></span> and <span class="removed"><del><strong>their users' 
+      friends</strong></del></span> <span class="inserted"><ins><em>sent them</em></ins></span> and <span class="removed"><del><strong>associates&lt;/a&gt;.&lt;/p&gt;
 
-      &lt;p&gt;Even nastier, they do it through ad networks that merge</strong></del></span> <span class="inserted"><ins><em>personal data&lt;/a&gt;. As of March 2019, nearly
-    78,000 have been analyzed, of which 24,000 (31%) transmit</em></ins></span> the <span class="removed"><del><strong>data
-      collected by various cr&hellip;apps</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="/proprietary/proprietary-surveillance.html#M201812290"&gt;
-    Advertising ID&lt;/a&gt; to other companies,</em></ins></span> and <span class="removed"><del><strong>sites made by different 
+      &lt;p&gt;Even nastier, they do it through ad networks that merge the data
+      collected by various cr&hellip;apps</strong></del></span> <span class="inserted"><ins><em>text messages</em></ins></span> and <span class="removed"><del><strong>sites made by different 
       companies.&lt;/p&gt;
 
-      &lt;p&gt;They use</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="https://blog.appcensus.mobi/2019/02/14/ad-ids-behaving-badly/"&gt;
-    18,000 (23% of the total) link</em></ins></span> this <span class="removed"><del><strong>data</strong></del></span> <span class="inserted"><ins><em>ID</em></ins></span> to <span class="removed"><del><strong>manipulate people</strong></del></span> <span class="inserted"><ins><em>hardware identifiers&lt;/a&gt;,
-    so that users cannot escape tracking by resetting it.&lt;/p&gt;
+      &lt;p&gt;They use this data</strong></del></span> <span class="inserted"><ins><em>emails</em></ins></span> to <span class="removed"><del><strong>manipulate people</strong></del></span> <span class="inserted"><ins><em>snoopers&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;Collecting hardware identifiers is in apparent violation of
-    Google's policies. But it seems that Google wasn't aware of it,
-    and, once informed, was in no hurry</em></ins></span> to <span class="removed"><del><strong>buy things, and hunt</strong></del></span> <span class="inserted"><ins><em>take action. This proves
-    that the policies of a development platform are ineffective at
-    preventing nonfree software developers from including malware in
-    their programs.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201902060"&gt;
-    &lt;p&gt;Many nonfree apps have a surveillance feature</em></ins></span> for <span class="removed"><del><strong>&ldquo;whales&rdquo; who can</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="https://techcrunch.com/2019/02/06/iphone-session-replay-screenshots/"&gt;
-    recording all the users' actions&lt;/a&gt; in interacting with the app.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201902041.1"&gt;
-    &lt;p&gt;Twenty nine &ldquo;beauty camera&rdquo; apps that used to</em></ins></span>
-    be <span class="removed"><del><strong>led</strong></del></span> <span class="inserted"><ins><em>on Google Play had one or more malicious functionalities, such as &lt;a
-    href="https://www.teleanalysis.com/news/national/these-29-beauty-camera-apps-steal-private-photo-29923"&gt;
-    stealing users' photos&lt;/a&gt; instead of &ldquo;beautifying&rdquo; them,
-    pushing unwanted and often malicious ads on users, and redirecting
-    them</em></ins></span> to <span class="removed"><del><strong>spend</strong></del></span> <span class="inserted"><ins><em>phishing sites that stole their credentials. Furthermore,
-    the user interface of most of them was designed to make uninstallation
-    difficult.&lt;/p&gt;
-
-    &lt;p&gt;Users should of course uninstall these dangerous apps if they
-    haven't yet, but they should also stay away from nonfree apps in
-    general. &lt;em&gt;All&lt;/em&gt; nonfree apps carry</em></ins></span> a <span class="removed"><del><strong>lot</strong></del></span> <span class="inserted"><ins><em>potential risk because
-    there is no easy way</em></ins></span> of <span class="removed"><del><strong>money. They</strong></del></span> <span class="inserted"><ins><em>knowing what they really do.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201902010"&gt;
-    &lt;p&gt;An investigation of the 150 most popular
-    gratis VPN apps in Google Play found that &lt;a
-    href="https://www.top10vpn.com/free-vpn-android-app-risk-index/"&gt;
-    25% fail to protect their users’ privacy&lt;/a&gt; due to DNS leaks. In
-    addition, 85% feature intrusive permissions or functions in their
-    source code&mdash;often used for invasive advertising&mdash;that could
-    potentially</em></ins></span> also <span class="removed"><del><strong>use</strong></del></span> <span class="inserted"><ins><em>be used to spy on users. Other technical flaws were
-    found as well.&lt;/p&gt;
-
-    &lt;p&gt;Moreover,</em></ins></span> a <span class="removed"><del><strong>back door</strong></del></span> <span class="inserted"><ins><em>previous investigation had found that &lt;a
-    href="https://www.top10vpn.com/free-vpn-app-investigation/"&gt;half of
-    the top 10 gratis VPN apps have lousy privacy policies&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;&lt;small&gt;(It is unfortunate that these articles talk about &ldquo;free
-    apps.&rdquo; These apps are gratis, but they are &lt;em&gt;not&lt;/em&gt; &lt;a
-    href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;.)&lt;/small&gt;&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201901050"&gt;
-    &lt;p&gt;The Weather Channel app &lt;a
-    href="https://www.theguardian.com/technology/2019/jan/04/weather-channel-app-lawsuit-location-data-selling"&gt;
-    stored users' locations</em></ins></span> to <span class="removed"><del><strong>manipulate</strong></del></span> the <span class="removed"><del><strong>game play</strong></del></span> <span class="inserted"><ins><em>company's server&lt;/a&gt;. The company is
-    being sued, demanding that it notify the users of what it will do
-    with the data.&lt;/p&gt;
-
-    &lt;p&gt;We think that lawsuit is about a side issue. What the company does
-    with the data is a secondary issue. The principal wrong here is that
-    the company gets that data at all.&lt;/p&gt;
-
-    &lt;p&gt;&lt;a
-    href="https://motherboard.vice.com/en_us/article/gy77wy/stop-using-third-party-weather-apps"&gt;
-    Other weather apps&lt;/a&gt;, including Accuweather and WeatherBug, are
-    tracking people's locations.&lt;/p&gt; 
-  &lt;/li&gt;
-
-  &lt;li id="M201812290"&gt;
-    &lt;p&gt;Around 40% of gratis Android apps &lt;a
-    href="https://privacyinternational.org/report/2647/how-apps-android-share-data-facebook-report"&gt;
-    report on the user's actions to Facebook&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Often they send the machine's &ldquo;advertising ID,&rdquo; so that
-    Facebook can correlate the data it obtains from the same machine via
-    various apps. Some of them send Facebook detailed information about
-    the user's activities in the app; others only say that the user is
-    using that app, but that alone is often quite informative.&lt;/p&gt;
-
-    &lt;p&gt;This spying occurs regardless of whether the user has a Facebook
-    account.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201810244"&gt;
-    &lt;p&gt;Some Android apps &lt;a
-    href="https://www.androidauthority.com/apps-uninstall-trackers-917539/amp/"&gt;
-    track the phones of users that have deleted them&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201808030"&gt;
-    &lt;p&gt;Some Google apps on Android &lt;a
-    href="https://www.theguardian.com/technology/2018/aug/13/google-location-tracking-android-iphone-mobile"&gt;
-    record the user's location even when users disable &ldquo;location
-    tracking&rdquo;&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;There are other ways to turn off the other kinds of location
-    tracking, but most users will be tricked by the misleading control.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201806110"&gt;
-    &lt;p&gt;The Spanish football streaming app &lt;a
-    href="https://boingboing.net/2018/06/11/spanish-football-app-turns-use.html"&gt;tracks
-    the user's movements and listens through the microphone&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;This makes them act as spies for licensing enforcement.&lt;/p&gt;
-
-    &lt;p&gt;We expect it implements DRM, too&mdash;that there is no way to save
-    a recording. But we can't be sure from the article.&lt;/p&gt;
-
-    &lt;p&gt;If you learn to care much less about sports, you will benefit in
-    many ways. This is one more.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201804160"&gt;
-    &lt;p&gt;More than &lt;a
-    href="https://www.theguardian.com/technology/2018/apr/16/child-apps-games-android-us-google-play-store-data-sharing-law-privacy"&gt;50%
-    of the 5,855 Android apps studied by researchers were found to snoop
-    and collect information about its users&lt;/a&gt;.  40% of the apps were
-    found to insecurely snitch on its users.  Furthermore, they could
-    detect only some methods of snooping, in these proprietary apps whose
-    source code they cannot look at.  The other apps might be snooping
-    in other ways.&lt;/p&gt;
-
-    &lt;p&gt;This is evidence that proprietary apps generally work against
-    their users.  To protect their privacy and freedom, Android users
-    need to get rid of the proprietary software&mdash;both proprietary
-    Android by &lt;a href="https://replicant.us"&gt;switching to Replicant&lt;/a&gt;,
-    and the proprietary apps by getting apps from the free software
-    only &lt;a href="https://f-droid.org/"&gt;F-Droid store&lt;/a&gt; that &lt;a
-    href="https://f-droid.org/wiki/page/Antifeatures"&gt; prominently warns
-    the user if an app contains anti-features&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201804020"&gt;
-    &lt;p&gt;Grindr collects information about &lt;a
-    href="https://www.commondreams.org/news/2018/04/02/egregious-breach-privacy-popular-app-grindr-supplies-third-parties-users-hiv-status"&gt;
-    which users are HIV-positive, then provides the information to
-    companies&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Grindr should not have so much information about its users.
-    It could be designed so that users communicate such info to each
-    other but not to the server's database.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201803050"&gt;
-    &lt;p&gt;The moviepass app and dis-service
-    spy on users even more than users expected. It &lt;a
-    href="https://techcrunch.com/2018/03/05/moviepass-ceo-proudly-says-the-app-tracks-your-location-before-and-after-movies/"&gt;records
-    where they travel before and after going to a movie&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Don't be tracked&mdash;pay cash!&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201711240"&gt;
-    &lt;p&gt;Tracking software in popular Android apps
-    is pervasive and sometimes very clever. Some trackers can &lt;a
-    href="https://theintercept.com/2017/11/24/staggering-variety-of-clandestine-trackers-found-in-popular-android-apps/"&gt;
-    follow a user's movements around a physical store by noticing WiFi
-    networks&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201708270"&gt;
-    &lt;p&gt;The Sarahah app &lt;a
-    href="https://theintercept.com/2017/08/27/hit-app-sarahah-quietly-uploads-your-address-book/"&gt;
-    uploads all phone numbers and email addresses&lt;/a&gt; in user's address
-    book to developer's server.&lt;/p&gt;
-
-    &lt;p&gt;&lt;small&gt;(Note that this article misuses the words
-    &ldquo;&lt;a href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;&rdquo;
-    referring to zero price.)&lt;/small&gt;&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M201707270"&gt;
-    &lt;p&gt;20 dishonest Android apps recorded &lt;a
-    href="https://arstechnica.com/information-technology/2017/07/stealthy-google-play-apps-recorded-calls-and-stole-e-mails-and-texts"&gt;phone
-    calls and sent them and text messages and emails to snoopers&lt;/a&gt;.&lt;/p&gt;
-
-    &lt;p&gt;Google did not intend to make these apps spy; on the contrary, it
-    worked in various ways to prevent that, and deleted these apps after
-    discovering what they did. So we cannot blame Google specifically
-    for the snooping of these apps.&lt;/p&gt;
+    &lt;p&gt;Google did not intend</em></ins></span> to <span class="removed"><del><strong>buy things,</strong></del></span> <span class="inserted"><ins><em>make these apps spy; on the contrary, it
+    worked in various ways to prevent that,</em></ins></span> and <span class="removed"><del><strong>hunt</strong></del></span> <span class="inserted"><ins><em>deleted these apps after
+    discovering what they did. So we cannot blame Google specifically</em></ins></span>
+    for <span class="removed"><del><strong>&ldquo;whales&rdquo; who can be led to spend a lot</strong></del></span> <span class="inserted"><ins><em>the snooping</em></ins></span> of <span class="removed"><del><strong>money. They</strong></del></span> <span class="inserted"><ins><em>these apps.&lt;/p&gt;
 
     &lt;p&gt;On the other hand, Google redistributes nonfree Android apps, and
     therefore shares in the responsibility for the injustice of their being
-    nonfree. It also distributes its own nonfree apps, such as Google Play,
+    nonfree. It</em></ins></span> also <span class="removed"><del><strong>use a back door to</strong></del></span> <span class="inserted"><ins><em>distributes its own nonfree apps, such as Google Play,
     &lt;a href="/philosophy/free-software-even-more-important.html"&gt;which
     are malicious&lt;/a&gt;.&lt;/p&gt;
 
@@ -2238,7 +2270,7 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 
     &lt;p&gt;They use this data to manipulate people to buy things, and hunt for
     &ldquo;whales&rdquo; who can be led to spend a lot of money. They also
-    use a back door to manipulate the game play for specific players.&lt;/p&gt;
+    use a back door to</em></ins></span> manipulate the <span class="removed"><del><strong>game play</strong></del></span> <span class="inserted"><ins><em>game play for specific players.&lt;/p&gt;
 
     &lt;p&gt;While the article describes gratis games, games that cost money
     can use the same tactics.&lt;/p&gt;
@@ -2300,6 +2332,14 @@ don't know. You can't see out the other way.&rdquo; Evidently that was
 before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 
 &lt;ul class="blurbs"&gt;
+  &lt;li id="M202006250"&gt;
+    &lt;p&gt;TV manufacturers are able to &lt;a
+    href="https://www.zdnet.com/article/fbi-warns-about-snoopy-smart-tvs-spying-on-you/"&gt;snoop
+    every second of what the user is watching&lt;/a&gt;. This is illegal due to
+    the Video Privacy Protection Act of 1988, but they're circumventing
+    it through EULAs.&lt;/p&gt;
+  &lt;/li&gt;
+
   &lt;li id="M201901070"&gt;
     &lt;p&gt;Vizio TVs &lt;a
     href="https://www.theverge.com/2019/1/7/18172397/airplay-2-homekit-vizio-tv-bill-baxter-interview-vergecast-ces-2019"&gt;
@@ -3037,19 +3077,21 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
   &lt;/li&gt;
 
   <span class="removed"><del><strong>&lt;li&gt;&lt;p&gt;&lt;a href="http://www.itproportal.com/2014/05/14/microsoft-openly-offered-cloud-data-fbi-and-nsa/"&gt;
-      Microsoft SkyDrive allows</strong></del></span>
+      Microsoft SkyDrive allows the NSA</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201110040"&gt;
     &lt;p&gt;Pages that contain &ldquo;Like&rdquo; buttons &lt;a
     href="https://www.smh.com.au/technology/facebooks-privacy-lie-aussie-exposes-tracking-as-new-patent-uncovered-20111004-1l61i.html"&gt;
-    enable Facebook to track visitors to those pages&lt;/a&gt;&mdash;even users
-    that don't have Facebook accounts.&lt;/p&gt;
+    enable Facebook</em></ins></span> to <span class="removed"><del><strong>directly examine users' data&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>track visitors to those pages&lt;/a&gt;&mdash;even users
+    that don't have Facebook accounts.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 &lt;/ul&gt;
 
+<span class="removed"><del><strong>&lt;!-- WEBMASTERS: make sure to place new items on top under each subsection --&gt;</strong></del></span>
+
 
 &lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInJavaScript"&gt;JavaScript&lt;/h4&gt;
+  &lt;h4 <span class="removed"><del><strong>id="SpywareInChrome"&gt;Spyware</strong></del></span> <span class="inserted"><ins><em>id="SpywareInJavaScript"&gt;JavaScript&lt;/h4&gt;
   &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInJavaScript"&gt;#SpywareInJavaScript&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 
@@ -3058,32 +3100,27 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
     &lt;p&gt;Many web sites use JavaScript code &lt;a
     href="http://gizmodo.com/before-you-hit-submit-this-company-has-already-logge-1795906081"&gt;
     to snoop on information that users have typed into a
-    form but not sent&lt;/a&gt;, in order to learn their identity. Some are &lt;a
-    href="https://www.manatt.com/Insights/Newsletters/Advertising-Law/Sites-Illegally-Tracked-Consumers-New-Suits-Allege"&gt;
-    getting sued&lt;/a&gt; for this.&lt;/p&gt;
-
-    &lt;p&gt;The chat facilities of some customer services use</em></ins></span> the <span class="removed"><del><strong>NSA</strong></del></span> <span class="inserted"><ins><em>same sort of
-    malware</em></ins></span> to <span class="removed"><del><strong>directly examine users' data&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;a
-    href="https://gizmodo.com/be-warned-customer-service-agents-can-see-what-youre-t-1830688119"&gt;
-    read what the user is typing before it is posted&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
-<span class="removed"><del><strong>&lt;/ul&gt;
-
-&lt;!-- WEBMASTERS: make sure to place new items</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201807190"&gt;
-    &lt;p&gt;British Airways used &lt;a
-    href="https://www.theverge.com/2018/7/19/17591732/british-airways-gdpr-compliance-twitter-personal-data-security"&gt;nonfree
-    JavaScript</em></ins></span> on <span class="removed"><del><strong>top under each subsection --&gt;
-&lt;div class="big-subsection"&gt;
-  &lt;h4 id="SpywareInChrome"&gt;Spyware in Chrome&lt;/h4&gt;
+    form but not sent&lt;/a&gt;,</em></ins></span> in <span class="removed"><del><strong>Chrome&lt;/h4&gt;
   &lt;span class="anchor-reference-id"&gt;(&lt;a href="#SpywareInChrome"&gt;#SpywareInChrome&lt;/a&gt;)&lt;/span&gt;
 &lt;/div&gt;
 
 &lt;ul&gt;
-  &lt;li&gt;&lt;p&gt;Google Chrome makes it easy for an extension</strong></del></span> <span class="inserted"><ins><em>its web site</em></ins></span> to <span class="removed"><del><strong>do &lt;a
-    href="https://labs.detectify.com/2015/07/28/how-i-disabled-your-chrome-security-extensions/"&gt;total
-    snooping</strong></del></span> <span class="inserted"><ins><em>give other companies personal data</em></ins></span> on
+  &lt;li&gt;&lt;p&gt;Google Chrome makes it easy</strong></del></span> <span class="inserted"><ins><em>order to learn their identity. Some are &lt;a
+    href="https://www.manatt.com/Insights/Newsletters/Advertising-Law/Sites-Illegally-Tracked-Consumers-New-Suits-Allege"&gt;
+    getting sued&lt;/a&gt;</em></ins></span> for <span class="removed"><del><strong>an extension</strong></del></span> <span class="inserted"><ins><em>this.&lt;/p&gt;
+
+    &lt;p&gt;The chat facilities of some customer services use the same sort of
+    malware</em></ins></span> to <span class="removed"><del><strong>do</strong></del></span> &lt;a
+    <span class="removed"><del><strong>href="https://labs.detectify.com/2015/07/28/how-i-disabled-your-chrome-security-extensions/"&gt;total
+    snooping</strong></del></span>
+    <span class="inserted"><ins><em>href="https://gizmodo.com/be-warned-customer-service-agents-can-see-what-youre-t-1830688119"&gt;
+    read what the user is typing before it is posted&lt;/a&gt;.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M201807190"&gt;
+    &lt;p&gt;British Airways used &lt;a
+    href="https://www.theverge.com/2018/7/19/17591732/british-airways-gdpr-compliance-twitter-personal-data-security"&gt;nonfree
+    JavaScript on its web site to give other companies personal data</em></ins></span> on
     <span class="inserted"><ins><em>its customers&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -3178,17 +3215,17 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
 
     &lt;p&gt;But complaining is not sufficient. Parents, students and teachers
     should realize that the software Google uses to spy on students is
-    nonfree, so they can't verify what it really does. The only remedy</em></ins></span> is
-    <span class="inserted"><ins><em>to persuade school officials to</em></ins></span> &lt;a 
-      <span class="removed"><del><strong>href="http://www.northwestern.edu/newscenter/stories/2016/01/fool-activity-tracker.html"&gt;
-      proprietary software</strong></del></span> <span class="inserted"><ins><em>href="/education/edu-schools.html"&gt;
+    nonfree, so they can't verify what it really does. The only remedy is
+    to persuade school officials to &lt;a href="/education/edu-schools.html"&gt;
     exclusively use free software&lt;/a&gt; for both education and school
     administration. If the school is run locally, parents and teachers
-    can mandate their representatives at the School Board</em></ins></span> to <span class="removed"><del><strong>make sure</strong></del></span> <span class="inserted"><ins><em>refuse the
+    can mandate their representatives at the School Board to refuse the
     budget unless the school initiates a switch to free software. If
-    education is run nation-wide,</em></ins></span> they <span class="removed"><del><strong>can't &ldquo;fool&rdquo;</strong></del></span> <span class="inserted"><ins><em>need to persuade legislators
-    (e.g., through free software organizations, political parties,
-    etc.) to migrate</em></ins></span> the 
+    education</em></ins></span> is <span class="removed"><del><strong>&lt;a 
+      href="http://www.northwestern.edu/newscenter/stories/2016/01/fool-activity-tracker.html"&gt;
+      proprietary</strong></del></span> <span class="inserted"><ins><em>run nation-wide, they need to persuade legislators
+    (e.g., through free</em></ins></span> software <span class="inserted"><ins><em>organizations, political parties,
+    etc.)</em></ins></span> to <span class="removed"><del><strong>make sure they can't &ldquo;fool&rdquo;</strong></del></span> <span class="inserted"><ins><em>migrate</em></ins></span> the 
       <span class="removed"><del><strong>monitoring&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -3273,9 +3310,12 @@ before Amazon &ldquo;smart&rdquo; TVs.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+<span class="removed"><del><strong>&lt;/div&gt;&lt;!-- for id="content", starts in the include above</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;!--#include virtual="/proprietary/proprietary-menu.html"</em></ins></span> --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -3295,13 +3335,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -3322,7 +3362,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2015, 2016, <span class="removed"><del><strong>2017</strong></del></span> <span class="inserted"><ins><em>2017, 2018, 2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2015, 2016, 2017</strong></del></span> <span class="inserted"><ins><em>2015-2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 <span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</strong></del></span>
@@ -3333,7 +3373,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/05/03 08:32:24 $
+$Date: 2020/06/26 23:31:13 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

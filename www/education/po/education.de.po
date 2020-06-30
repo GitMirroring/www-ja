@@ -3,12 +3,14 @@
 # This file is distributed under the same license as the original article.
 # Wesley Kohne <wesko@online.de>, 2011.
 # Jоегg Kоhпе <joeko (AT) online [PUNKT] de>, 2011, 2012, 2014, 2016.
+# May 2020: update to new layout; mock-translate unimportant strings (TODO)
+# to avoid making the translation outdated (T. Godefroy).
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: education.html\n"
 "Report-Msgid-Bugs-To: Webmasters <webmasters@gnu.org>\n"
-"POT-Creation-Date: 2016-09-13 15:56+0000\n"
+"POT-Creation-Date: 2020-06-29 11:26+0000\n"
 "PO-Revision-Date: 2016-09-13 22:00+0200\n"
 "Last-Translator: Jоегg Kоhпе <joeko (AT) online [PUNKT] de>\n"
 "Language-Team: German <www-de-translators@gnu.org>\n"
@@ -16,20 +18,51 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Outdated-Since: 2020-06-29 11:26+0000\n"
 
 #. type: Content of: <title>
 msgid "Free Software and Education - GNU Project - Free Software Foundation"
 msgstr "Freie Software und Bildung - GNU-Projekt - Free Software Foundation"
 
-#. type: Content of: <h2>
+#. type: Content of: <div><a>
+msgid "<a id=\"side-menu-button\" class=\"switch\" href=\"#navlinks\">"
+msgstr "<a id=\"side-menu-button\" class=\"switch\" href=\"#navlinks\">"
+
+# TODO: needs reviewing.
+#. type: Attribute 'title' of: <div><a><img>
+msgid "Education Contents"
+msgstr "Bildung - Inhalt"
+
+# TODO: needs reviewing.
+#. type: Attribute 'alt' of: <div><a><img>
+msgid "&nbsp;[Education Contents]&nbsp;"
+msgstr "&nbsp;[Bildung - Inhalt]&nbsp;"
+
+#. type: Content of: <div>
+msgid "</a>"
+msgstr "</a>"
+
+#. type: Content of: <div><p><a>
+msgid "<a href=\"/\">"
+msgstr "<a href=\"/\">"
+
+#. type: Attribute 'title' of: <div><p><a><img>
+msgid "GNU Home"
+msgstr "GNU-Startseite"
+
+#. type: Content of: <div><p>
+msgid "</a>&nbsp;/"
+msgstr "</a>&nbsp;/"
+
+#. type: Content of: <div><h2>
 msgid "Free Software and Education"
 msgstr "Freie Software und Bildung"
 
-#. type: Content of: <h3>
+#. type: Content of: <div><div><h3>
 msgid "How Does Free Software Relate to Education?"
 msgstr "Wie bezieht sich Freie Software auf Bildung?"
 
-#. type: Content of: <p>
+#. type: Content of: <div><div><p>
 msgid ""
 "Software freedom plays a fundamental role in education.  Educational "
 "institutions of all levels should use and teach Free Software because it is "
@@ -52,7 +85,7 @@ msgstr ""
 "Bildungseinrichtungen ist. Freie Software fördert Bildung, proprietäre "
 "Software verbietet Bildung."
 
-#. type: Content of: <p>
+#. type: Content of: <div><div><p>
 msgid ""
 "Free Software is not just a technical question; it is an ethical, social, "
 "and political question. It is a question of the human rights that the users "
@@ -67,7 +100,7 @@ msgstr ""
 "Prinzip des Teilens, da gemeinsame Nutzung gut und nützlich für den "
 "menschlichen Fortschritt ist."
 
-#. type: Content of: <p>
+#. type: Content of: <div><div><p>
 msgid ""
 "To learn more, see the <a href=\"/philosophy/free-sw.html\">Free Software "
 "definition</a> and our article on <a href=\"/philosophy/shouldbefree.html"
@@ -77,11 +110,11 @@ msgstr ""
 "Software. Was ist das?</a></cite> und <cite><a href=\"/philosophy/"
 "shouldbefree\">Warum Software frei sein sollte</a></cite>."
 
-#. type: Content of: <h3>
+#. type: Content of: <div><div><h3>
 msgid "The Basics"
 msgstr "Grundlagen"
 
-#. type: Content of: <p>
+#. type: Content of: <div><div><p>
 msgid ""
 "The GNU Project was <a href=\"/gnu/initial-announcement.html\">launched</a> "
 "in 1983 by Richard Stallman to develop a Free Libre operating system: the "
@@ -93,11 +126,19 @@ msgstr ""
 "zu entwickeln: das GNU-Betriebssystem. Dadurch ist es heute für jedermann "
 "möglich, einen Rechner in Freiheit zu benutzen."
 
-#. type: Content of: <p>
+#. type: Content of: <div><div><p>
+# | In this six-minutes video [-<a
+# | href=\"http://www.fsf.org/about/leadership/#rms\">Richard Stallman</a>-]
+# | {+Richard Stallman+} explains briefly and to the point the principles of
+# | Free Software and how they connect to education.
+#, fuzzy
+#| msgid ""
+#| "In this six-minutes video <a href=\"http://www.fsf.org/about/leadership/"
+#| "#rms\">Richard Stallman</a> explains briefly and to the point the "
+#| "principles of Free Software and how they connect to education."
 msgid ""
-"In this six-minutes video <a href=\"http://www.fsf.org/about/leadership/#rms"
-"\">Richard Stallman</a> explains briefly and to the point the principles of "
-"Free Software and how they connect to education."
+"In this six-minutes video Richard Stallman explains briefly and to the point "
+"the principles of Free Software and how they connect to education."
 msgstr ""
 "In diesem 6-minütigen Video erklärt <a href=\"https://www.fsf.org/about/"
 "staff-and-board#rmsleadership/#rms\">Richard Stallman</a> kurz und bündig "
@@ -108,9 +149,18 @@ msgstr ""
 #.  TRANSLATORS: Please replace the link to the video with subtitles in
 #.      English with a link to the video with subtitles in your language, 
 #.      if it exists. 
-#. type: Content of: <div><div><p>
+#. type: Content of: <div><div><div><div><p>
+# | <a
+# | href=\"http{+s+}://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv\">
+# | Download and watch the video</a> at a higher definition in the Ogg Theora
+# | (ogv) free format.
+#, fuzzy
+#| msgid ""
+#| "<a href=\"http://audio-video.gnu.org/video/rms-education-es-high-sub.en."
+#| "ogv\"> Download and watch the video</a> at a higher definition in the Ogg "
+#| "Theora (ogv) free format."
 msgid ""
-"<a href=\"http://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"
+"<a href=\"https://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"
 "\"> Download and watch the video</a> at a higher definition in the Ogg "
 "Theora (ogv) free format."
 msgstr ""
@@ -119,7 +169,7 @@ msgstr ""
 
 #.  TRANSLATORS: please add the link to your language here in the first 
 #.      place, followed by a comma. 
-#. type: Content of: <div><div><p>
+#. type: Content of: <div><div><div><div><p>
 msgid ""
 "Transcriptions of this video are available in <a href=\"/education/misc/rms-"
 "education-es-translation-to-en.txt\">English</a>, <a href=\"/education/misc/"
@@ -135,7 +185,7 @@ msgstr ""
 
 #.  TRANSLATORS: please add the link to your language here in the first 
 #.      place, followed by a comma. 
-#. type: Content of: <div><div><p>
+#. type: Content of: <div><div><div><div><p>
 msgid ""
 "SubRip subtitle files are also available for download in <a href=\"/"
 "education/misc/rms-education-es-sub.en.srt\">English</a>, <a href=\"/"
@@ -148,7 +198,7 @@ msgstr ""
 "education-es-sub.es.srt\">Spanisch</a> und <a href=\"/education/misc/edu-"
 "misc.html#subtitles\">weiteren Sprachen</a> abrufbar."
 
-#. type: Content of: <div><p>
+#. type: Content of: <div><div><div><p>
 msgid ""
 "We are looking for free educational games, or information about free games "
 "that can be used for educational purposes. Contact <a href=\"mailto:"
@@ -158,11 +208,11 @@ msgstr ""
 "Bildungsbereich eingesetzt werden können. Kontakt unter <a href=\"mailto:"
 "education@gnu.org\">&lt;education@gnu.org&gt;</a>."
 
-#. type: Content of: <h3>
+#. type: Content of: <div><div><h3>
 msgid "In Depth"
 msgstr "Weiterführende Referenzen"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><div><ul><li>
 msgid ""
 "Learn about the <a href=\"/education/edu-why.html\">Reasons Why</a> "
 "educational institutions should use and teach exclusively Free Software."
@@ -171,25 +221,25 @@ msgstr ""
 "Bildungseinrichtungen ausschließlich Freie Software nutzen und lehren "
 "sollten</a></cite>, unter: GNU.org 2011."
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><div><ul><li>
 msgid ""
 "An article by Richard Stallman: <a href=\"/education/edu-schools.html\">Why "
-"Schools Should Exclusively Use Free Software</a>"
+"Schools Should Exclusively Use Free Software</a>."
 msgstr ""
 "Richard Stallman (2014), <cite><a href=\"/education/edu-schools\">Warum "
 "Schulen ausschließlich Freie Software nutzen sollten</a></cite>, unter: GNU."
 "org 2003."
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><div><ul><li>
 msgid ""
 "An article by Dr. V. Sasi Kumar on the <a href=\"/education/edu-system-india."
-"html\">education system in India.</a>"
+"html\">education system in India</a>."
 msgstr ""
 "Dr. V. Sasi Kumar (2011): <a href=\"/education/edu-system-india"
 "\">Bildungssystem in Indien</a>, unter: GNU.org 2011."
 
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.
-#. type: Content of: <div>
+#. type: Content of: <div><div>
 msgid "*GNUN-SLOT: TRANSLATOR'S NOTES*"
 msgstr " "
 
@@ -215,14 +265,14 @@ msgstr ""
 #.         Please send your comments and general suggestions in this regard
 #.         to <a href="mailto:web-translators@gnu.org">
 #.         &lt;web-translators@gnu.org&gt;</a>.</p>
-#.         <p>For information on coordinating and submitting translations of
+#.         <p>For information on coordinating and contributing translations of
 #.         our web pages, see <a
 #.         href="/server/standards/README.translations.html">Translations
 #.         README</a>. 
 #. type: Content of: <div><div><p>
 msgid ""
 "Please see the <a href=\"/server/standards/README.translations.html"
-"\">Translations README</a> for information on coordinating and submitting "
+"\">Translations README</a> for information on coordinating and contributing "
 "translations of this article."
 msgstr ""
 "Bei der Übersetzung dieses Werkes wurde mit größter Sorgfalt vorgegangen. "
@@ -236,8 +286,10 @@ msgstr ""
 "standards/README.translations\">LIESMICH für Übersetzungen</a>."
 
 #. type: Content of: <div><p>
-msgid "Copyright &copy; 2011, 2012, 2014, 2016 Free Software Foundation, Inc."
-msgstr "Copyright &copy; 2011, 2012, 2014, 2016 Free Software Foundation, Inc."
+msgid ""
+"Copyright &copy; 2011, 2012, 2014, 2016, 2020 Free Software Foundation, Inc."
+msgstr ""
+"Copyright &copy; 2011, 2012, 2014, 2016, 2020 Free Software Foundation, Inc."
 
 #. type: Content of: <div><p>
 msgid ""
@@ -261,9 +313,6 @@ msgstr ""
 #. type: Content of: <div><p>
 msgid "Updated:"
 msgstr "Letzte Änderung:"
-
-#~ msgid "Copyright &copy; 2011, 2012, 2014 Free Software Foundation, Inc."
-#~ msgstr "Copyright &copy; 2011, 2012, 2014 Free Software Foundation, Inc."
 
 #~ msgid ""
 #~ "This page is licensed under a <a rel=\"license\" href=\"http://"

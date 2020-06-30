@@ -1,13 +1,23 @@
 <div id="navlinks">
  <div class="backtotop">
   <hr class="no-display" />
-  <a href="#main-heading"><span>MAIN HEADING </span>&#11165;</a>
+  <a href="#content"><span>BACK TO TOP </span>&#11165;</a>
  </div>
- <h3>Philosophy menu</h3>
+ <h3>Philosophy</h3>
  <dl>
+  <!--#if expr="$REQUEST_URI = /\/philosophy[.]/" --><dt class="current">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/philosophy/philosophy.html#content">Introduction</a><span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" --></dt><!--#else --><dt>
+    <a href="/philosophy/philosophy.html#content">Introduction</a></dt><!--#endif -->
+  <!--#if expr="$REQUEST_URI = /\/latest-articles[.]/" --><dt class="current">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/philosophy/latest-articles.html#content">Latest articles</a><span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" --></dt><!--#else --><dt>
+    <a href="/philosophy/latest-articles.html#content">Latest articles</a></dt><!--#endif -->
   <!--#if expr="$REQUEST_URI = /\/essays-and-articles/" --><dt class="current">
     <!--#echo encoding="none" var="MARK_START" -->
-    <a  href="/philosophy/essays-and-articles.html#content">Essays &amp; articles</a><span class="gnun-split"></span>
+    <a href="/philosophy/essays-and-articles.html#content">Essays &amp; articles</a><span class="gnun-split"></span>
     <!--#echo encoding="none" var="MARK_END" --></dt><!--#else --><dt>
     <a href="/philosophy/essays-and-articles.html#content">Essays &amp; articles</a></dt><!--#endif -->
   <dd>
@@ -17,11 +27,6 @@
         <a href="/philosophy/essays-and-articles.html#aboutfs">About free software</a><span class="gnun-split"></span>
         <!--#echo encoding="none" var="MARK_END" --></li><!--#else --><li>
         <a href="/philosophy/essays-and-articles.html#aboutfs">About free software</a></li><!--#endif -->
-      <!--#if expr="$TAGS = /aboutgnu/" --><li class="current">
-        <!--#echo encoding="none" var="MARK_START" -->
-        <a href="/philosophy/essays-and-articles.html#aboutgnu">About GNU operating system</a><span class="gnun-split"></span>
-        <!--#echo encoding="none" var="MARK_END" --></li><!--#else --><li>
-        <a href="/philosophy/essays-and-articles.html#aboutgnu">About GNU operating system</a></li><!--#endif -->
       <!--#if expr="$TAGS = /LicensingFreeSoftware/" --><li class="current">
         <!--#echo encoding="none" var="MARK_START" -->
         <a href="/philosophy/essays-and-articles.html#LicensingFreeSoftware">Licensing free software</a><span class="gnun-split"></span>
@@ -50,9 +55,9 @@
             <a href="/philosophy/essays-and-articles.html#drm">Digital restrictions management</a></li><!--#endif -->
           <!--#if expr="$TAGS = /noip/" --><li class="current">
             <!--#echo encoding="none" var="MARK_START" -->
-            <a href="/philosophy/essays-and-articles.html#noip">&ldquo;Intellectual property&rdquo;</a><span class="gnun-split"></span>
+            <a href="/philosophy/essays-and-articles.html#noip">The propaganda term &ldquo;Intellectual property&rdquo;</a><span class="gnun-split"></span>
             <!--#echo encoding="none" var="MARK_END" --></li><!--#else --><li>
-            <a href="/philosophy/essays-and-articles.html#noip">&ldquo;Intellectual property&rdquo;</a></li><!--#endif -->
+            <a href="/philosophy/essays-and-articles.html#noip">The propaganda term &ldquo;Intellectual property&rdquo;</a></li><!--#endif -->
           <!--#if expr="$TAGS = /ns/" --><li class="current">
             <!--#echo encoding="none" var="MARK_START" -->
             <a href="/philosophy/essays-and-articles.html#ns">Network services</a><span class="gnun-split"></span>
@@ -80,11 +85,6 @@
         <a href="/philosophy/essays-and-articles.html#upholding">Upholding software freedom</a><span class="gnun-split"></span>
         <!--#echo encoding="none" var="MARK_END" --></li><!--#else --><li>
         <a href="/philosophy/essays-and-articles.html#upholding">Upholding software freedom</a></li><!--#endif -->
-      <!--#if expr="$TAGS = /humor/" --><li class="current">
-        <!--#echo encoding="none" var="MARK_START" -->
-        <a href="/philosophy/essays-and-articles.html#humor">Philosophical humor</a><span class="gnun-split"></span>
-        <!--#echo encoding="none" var="MARK_END" --></li><!--#else --><li>
-        <a href="/philosophy/essays-and-articles.html#humor">Philosophical humor</a></li><!--#endif -->
     </ul>
   </dd>
   <!--#if expr="$REQUEST_URI = /\/speeches-and-interview/" --><dt class="current">
@@ -97,10 +97,18 @@
     <a href="/philosophy/third-party-ideas.html#content">Third party ideas</a><span class="gnun-split"></span>
     <!--#echo encoding="none" var="MARK_END" --></dt><!--#else --><dt>
     <a href="/philosophy/third-party-ideas.html#content">Third party ideas</a></dt><!--#endif -->
-  <dt>
-    <a href="/server/sitemap.html#directory-philosophy">All articles</a></dt>
-  <dt>
-    <a href="http://audio-video.gnu.org/">Audio &amp; video</a></dt>
+  <dt><a href="/server/sitemap.html#directory-philosophy">All philosophy articles</a></dt>
+  <dt><a href="http://audio-video.gnu.org/">Audio &amp; video</a></dt>
+
+  <dt class="nolink" style="margin-top: 2em">Related</dt>
+  <dd>
+    <ul>
+      <li><a href="/gnu/gnu.html#content">About the GNU operating system</a></li>
+      <li><a href="/licenses/licenses.html#content">General information on licensing and copyleft</a></li>
+      <li><a href="/proprietary/proprietary.html#content">Proprietary software is often malware</a></li>
+      <li><a href="/fun/humor.html#Philosophy">Philosophy Humor</a></li>
+    </ul>
+  </dd>
  </dl>
 </div>
 

@@ -15,25 +15,9 @@ conditions:
 The above copyright notice and this permission notice shall be
 included in all copies or substantial portions of the Software.  */
 
-/*~~~~~~~~~~~~~~~~~~~~*/
-#toplinks {
-   float: right;
-}
-#toplinks a {
-   margin-left: 1em;
-}
-div#searcher {
-   text-align: left;
-}
-.inner > #translations span {
-   margin-left: .5em;
-}
-/*~~~~~~~~~~~~~~~~~~~~*/
-
 html, body, .nocenter {
    text-align: right;
 }
-
 #gnu-banner img {
    margin: 0 0 0 .15em;
 }
@@ -44,9 +28,24 @@ html, body, .nocenter {
    direction: ltr;
    text-align: left;
 }
-
 #more-links, #less-links, .backtotop { float: left; }
 
+.nav { margin-right: 0; margin-left: 1.5em }
+}
+@media (max-width: 34em) {
+   .nav ~ .trans-disclaimer {
+      float: left;
+      text-align: left;
+   }
+}
+a#side-menu-button {
+   margin: 0 -.1em .3em 1em;
+}
+#content #navlinks ul {
+   margin: 0 1.5em 0 0;
+   border-left: none;
+   border-right: 1px solid #999;
+}
 .translators-notes {
    clear: right;
 }
@@ -54,10 +53,6 @@ html, body, .nocenter {
    float: right;
 }
 
-h2#main-heading {
-   padding: .2em .3em .2em 0;
-   border: none; border-right: .7em solid #eee;
-}
 .big-section {
    clear: right;
    float: right;
@@ -78,47 +73,7 @@ ul li, ul ol li { margin: .5em 1em 0 0; }
 .imgleft  { float: right; margin: .3em 0 1em 2em; }
 .announcement { border: none; border-right: .4em solid #5c5; }
 .important    { border: none; border-right: .4em solid #fc7; }
-
-
-/* From navlinks.css */
-
-/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
-/* Until the navlinks are translated... */
-#navlinks {
-   direction: ltr;
-   text-align: left;
-}
-/*
-#navlinks ul {
-   margin: 0 1.5em 0 0;
-   border: none;
-   border-right: 1px solid #999;
-}
-a#sect-menu-button {
-   float: left;
-   margin: .3em 1em 0 0;
-}
-
-@media (min-width: 55em) {
-   #main, #main ~ .translators-notes {
-      padding: 0 14.1rem 2rem 2rem;
-   }
-   #navlinks {
-      right: 0;
-      border-right: none;
-      border-left: .1em solid #ccc;
-   }
-   #navlinks h3 { margin: 1em .7em 0 0; }
-   #navlinks dt a {
-      padding: left;
-      padding-right: 1.1em;
-   }
-}
-@media (min-width: 60em) {
-   #main, #main ~ .translators-notes { padding-right: 16.1rem; }
-}
-*/
-/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+.right-align { text-align: left; margin: 2em 10% 2em 0; }
 
 @media (min-width: 0) { 
    #languages { float: left; }
@@ -149,5 +104,11 @@ a#sect-menu-button {
    .pict.wide {
       float:left;
       margin: .3em 2em 1em 0;
+   }
+   #navlinks dt a {
+      padding-left: 0; padding-right: 1.1rem;
+   }
+   #navlinks dl dt.nolink {
+      padding-left: 0; padding-right: 1.2rem;
    }
 }

@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.85</strong></del></span> <span class="inserted"><ins><em>1.87 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.85</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -21,23 +21,24 @@ span.inserted { background-color: #2f2; color: #000; }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</em></ins></span>
 --&gt;
 &lt;title&gt;Proprietary Back Doors - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;style type="text/css" media="print,screen"&gt;
-&lt;!--
-#TOC ul li {
-    display: block;
-    list-style: none;
-}
---&gt;
-&lt;/style&gt;
-&lt;link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;</em></ins></span>
  &lt;!--#include virtual="/proprietary/po/proprietary-back-doors.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-<span class="removed"><del><strong>&lt;h2&gt;Proprietary</strong></del></span>
-<span class="inserted"><ins><em>&lt;!--#include virtual="/proprietary/proprietary-menu.html" --&gt;
-&lt;div class="article"&gt;
-&lt;p class="edu-breadcrumb"&gt;
-&lt;a href="/proprietary/proprietary.html"&gt;Proprietary malware&lt;/a&gt; &rarr;
-Back doors&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/proprietary/proprietary.html"&gt;Malware&lt;/a&gt;&nbsp;/
+ By type&nbsp;/
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -45,12 +46,14 @@ Back doors&lt;/p&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
-&lt;h2 id="main-heading"&gt;Proprietary</em></ins></span> Back Doors&lt;/h2&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;Proprietary Back Doors&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;p&gt;&lt;a href="/proprietary/proprietary.html"&gt;Other examples of proprietary malware&lt;/a&gt;&lt;/p&gt;</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;div id="about-dir"&gt;
-&lt;hr class="thin" /&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div class="infobox"&gt;
+&lt;hr class="full-width" /&gt;</em></ins></span>
 &lt;p&gt;Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; &lt;a
@@ -61,10 +64,11 @@ that power to the detriment of the users they ought to serve.&lt;/p&gt;
 <span class="removed"><del><strong>&lt;p&gt;Here</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;p&gt;This typically takes the form of malicious functionalities.&lt;/p&gt;
-&lt;hr class="thin" /&gt;
+&lt;hr class="full-width" /&gt;
 &lt;/div&gt;
 
-&lt;div id="about-page"&gt;
+&lt;div class="article"&gt;
+&lt;div class="italic"&gt;
 &lt;p&gt;Some malicious functionalities are mediated by &lt;a
 href="/proprietary/proprietary.html#f1"&gt;back doors&lt;/a&gt;.  Here</em></ins></span> are
 examples of <span class="removed"><del><strong>demonstrated back doors in proprietary software.
@@ -95,7 +99,7 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
 &lt;h3 id="spy"&gt;Spying&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>serve as specific substantiation.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;div id="TOC"&gt;
+&lt;div id="TOC" class="toc-inline"&gt;
 &lt;h3&gt;Back-door functionalities&lt;/h3&gt;</em></ins></span>
 &lt;ul&gt;
   <span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
@@ -362,7 +366,7 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
   <span class="inserted"><ins><em>&lt;li id="M201907100"&gt;
     &lt;p&gt;Apple appears to say that &lt;a
     href="https://techcrunch.com/2019/07/10/apple-silent-update-zoom-app/"&gt;
-    there is</em></ins></span> a back door <span class="removed"><del><strong>that &lt;a</strong></del></span> <span class="inserted"><ins><em>in MacOS&lt;/a&gt; for automatically updating some
+    there is</em></ins></span> a back door <span class="removed"><del><strong>that</strong></del></span> <span class="inserted"><ins><em>in MacOS&lt;/a&gt; for automatically updating some
     (all?) apps.&lt;/p&gt;
 
     &lt;p&gt;The specific change described in the article was not
@@ -421,7 +425,7 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201511090"&gt;
-    &lt;p&gt;Baidu's proprietary Android library, Moplus, has a back door that &lt;a</em></ins></span>
+    &lt;p&gt;Baidu's proprietary Android library, Moplus, has a back door that</em></ins></span> &lt;a
     href="https://www.eff.org/deeplinks/2015/11/millions-android-devices-vulnerable-remote-hijacking-baidu-wrote-code-google-made"&gt;
     can &ldquo;upload files&rdquo; as well as forcibly install
     apps&lt;/a&gt;.&lt;/p&gt;
@@ -449,12 +453,7 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
       <span class="removed"><del><strong>href="http://www.computerworld.com/article/2506557/security0/google-throws--kill-switch--on-android-phones.html"&gt;</strong></del></span>
     <span class="inserted"><ins><em>href="https://www.computerworld.com/article/2506557/google-throws--kill-switch--on-android-phones.html"&gt;</em></ins></span>
     Google has a back door to remotely delete <span class="removed"><del><strong>apps.&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>apps&lt;/a&gt;.</em></ins></span> (It was in a
-    program <span class="removed"><del><strong>called GTalkService, which seems since then to have been
-      merged into Google Play.)&lt;/p&gt;
-    &lt;p&gt;Google can also &lt;a
-      href="https://jon.oberheide.org/blog/2010/06/25/remote-kill-and-install-on-google-android/"&gt;
-      forcibly and remotely install apps&lt;/a&gt; through GTalkService.
-      This</strong></del></span> <span class="inserted"><ins><em>called GTalkService, which seems since then to have been
+    program called GTalkService, which seems since then to have been
     merged into Google Play.)&lt;/p&gt;
 
     &lt;p&gt;Google can also &lt;a
@@ -467,17 +466,29 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
     malicious so far, the point is that nobody should have such power,
     which could also be used maliciously.  You might well decide to
     let a security service remotely &lt;em&gt;deactivate&lt;/em&gt; programs that
-    it considers malicious.  But there is no excuse for allowing it to
-    &lt;em&gt;delete&lt;/em&gt; the programs, and you should have the right to decide
-    who (if anyone) to trust in this way.&lt;/p&gt;
+    it considers malicious.  But there is no excuse for <span class="removed"><del><strong>allowing it
+      to &lt;em&gt;delete&lt;/em&gt; the programs, and you should have the right to
+      decide who (if anyone) to trust in this way.&lt;/p&gt;
   &lt;/li&gt;
 
-  &lt;li id="M200808110"&gt;
+  &lt;li&gt;
+    &lt;p&gt;&lt;a href="http://www.computerworld.com/article/2500036/desktop-apps/microsoft--we-can-remotely-delete-windows-8-apps.html"&gt;
+      Windows 8 also has a back door for remotely deleting apps&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;You might well decide to let a security service that you trust
+      remotely &lt;em&gt;deactivate&lt;/em&gt; programs that it considers malicious.
+      But there is no excuse for &lt;em&gt;deleting&lt;/em&gt;</strong></del></span> <span class="inserted"><ins><em>allowing it to
+    &lt;em&gt;delete&lt;/em&gt;</em></ins></span> the programs, and you should have the right to decide <span class="removed"><del><strong>whom</strong></del></span>
+    <span class="inserted"><ins><em>who</em></ins></span> (if anyone) to trust in this way.&lt;/p&gt;
+  &lt;/li&gt;
+
+  <span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M200808110"&gt;</em></ins></span>
     &lt;p&gt;The iPhone has a back door &lt;a
     href="http://www.telegraph.co.uk/technology/3358134/Apples-Jobs-confirms-iPhone-kill-switch.html"&gt;
     that allows Apple to remotely delete apps&lt;/a&gt; which Apple considers
     &ldquo;inappropriate&rdquo;.  Jobs said it's OK for Apple to have
-    this power because of course we can trust Apple.&lt;/p&gt;
+    this power because of <span class="removed"><del><strong>course we can trust Apple.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>course we can trust Apple.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
@@ -505,15 +516,12 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
 
     &lt;p&gt;The adware is in a modified version of an
     essential system configuration app. The back door is a
-    surreptitious addition to a program whose stated purpose</em></ins></span> is <span class="removed"><del><strong>not equivalent</strong></del></span> to <span class="inserted"><ins><em>be</em></ins></span> a <span class="inserted"><ins><em>&lt;a
-    href="https://www.zdnet.com/article/unremovable-malware-found-preinstalled-on-low-end-smartphone-sold-in-the-us/"&gt;</em></ins></span>
-    universal back <span class="removed"><del><strong>door, but permits various
-      dirty tricks.&lt;/p&gt;
-    &lt;p&gt;Although Google's &lt;em&gt;exercise&lt;/em&gt; of this power</strong></del></span> <span class="inserted"><ins><em>door for firmware&lt;/a&gt;.&lt;/p&gt;
+    surreptitious addition to a program whose stated purpose is to be a &lt;a
+    href="https://www.zdnet.com/article/unremovable-malware-found-preinstalled-on-low-end-smartphone-sold-in-the-us/"&gt;
+    universal back door for firmware&lt;/a&gt;.&lt;/p&gt;
 
-    &lt;p&gt;In other words, a program whose raison d'être is malicious</em></ins></span> has <span class="removed"><del><strong>not been</strong></del></span>
-    <span class="inserted"><ins><em>a secret secondary</em></ins></span> malicious <span class="removed"><del><strong>so far, the point</strong></del></span> <span class="inserted"><ins><em>purpose. All this</em></ins></span> is <span class="removed"><del><strong>that nobody should have such power,
-      which could also be used maliciously.  You might well decide</strong></del></span> <span class="inserted"><ins><em>in addition</em></ins></span> to <span class="removed"><del><strong>let</strong></del></span> <span class="inserted"><ins><em>the
+    &lt;p&gt;In other words, a program whose raison d'être is malicious has
+    a secret secondary malicious purpose. All this is in addition to the
     malware of Android itself.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -521,36 +529,26 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
     &lt;p&gt;The Chinese Communist Party's &lt;a
     href="/proprietary/proprietary-surveillance.html#M201910130"&gt;
     &ldquo;Study the Great Nation&rdquo; app&lt;/a&gt; was found to contain &lt;a
-    href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962"&gt;</em></ins></span>
-    a
-      <span class="removed"><del><strong>security service remotely &lt;em&gt;deactivate&lt;/em&gt; programs that it
-      considers malicious.  But there is no excuse for</strong></del></span> <span class="inserted"><ins><em>back-door</em></ins></span> allowing <span class="removed"><del><strong>it</strong></del></span> <span class="inserted"><ins><em>developers</em></ins></span> to <span class="removed"><del><strong>&lt;em&gt;delete&lt;/em&gt;</strong></del></span> <span class="inserted"><ins><em>run any code they wish&lt;/a&gt; in</em></ins></span> the <span class="removed"><del><strong>programs, and you should have</strong></del></span>
-    <span class="inserted"><ins><em>users' phone, as &ldquo;superusers.&rdquo;&lt;/p&gt;
+    href="https://www.ndtv.com/world-news/chinese-app-allows-officials-access-to-100-million-users-phone-report-2115962"&gt;
+    a back-door allowing developers to run any code they wish&lt;/a&gt; in the
+    users' phone, as &ldquo;superusers.&rdquo;&lt;/p&gt;
 
     &lt;p&gt;Note: The &lt;a
     href="http://web-old.archive.org/web/20191015005153/https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html"&gt;
-    Washington Post version of</em></ins></span> the <span class="removed"><del><strong>right to
-      decide who (if anyone) to trust</strong></del></span> <span class="inserted"><ins><em>article&lt;/a&gt; (partly obfuscated, but
-    readable after copy-pasting</em></ins></span> in <span class="removed"><del><strong>this way.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>a text editor) includes a clarification
+    Washington Post version of the article&lt;/a&gt; (partly obfuscated, but
+    readable after copy-pasting in a text editor) includes a clarification
     saying that the tests were only performed on the Android version
     of the app, and that, according to Apple, &ldquo;this kind of
     &lsquo;superuser&rsquo; surveillance could not be conducted on
-    Apple's operating system.&rdquo;&lt;/p&gt;</em></ins></span>
+    Apple's operating system.&rdquo;&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;
-    &lt;p&gt;&lt;a href="http://www.computerworld.com/article/2500036/desktop-apps/microsoft--we-can-remotely-delete-windows-8-apps.html"&gt;
-      Windows 8 also</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201908220"&gt;
+  &lt;li id="M201908220"&gt;
     &lt;p&gt;ChromeBooks are programmed for obsolescence:
-    ChromeOS</em></ins></span> has a <span class="inserted"><ins><em>universal</em></ins></span> back door <span class="inserted"><ins><em>that is used</em></ins></span> for <span class="removed"><del><strong>remotely deleting apps&lt;/a&gt;.&lt;/p&gt;
-    &lt;p&gt;You might well decide</strong></del></span> <span class="inserted"><ins><em>updates and &lt;a
+    ChromeOS has a universal back door that is used for updates and &lt;a
     href="https://www.theregister.co.uk/2019/08/22/buying_a_chromebook_dont_forget_to_check_when_it_expires/"&gt;
-    ceases</em></ins></span> to <span class="removed"><del><strong>let</strong></del></span> <span class="inserted"><ins><em>operate at</em></ins></span> a <span class="removed"><del><strong>security service that you trust
-      remotely &lt;em&gt;deactivate&lt;/em&gt; programs that it considers malicious.
-      But</strong></del></span> <span class="inserted"><ins><em>predefined date&lt;/a&gt;. From then on,</em></ins></span> there <span class="removed"><del><strong>is</strong></del></span>
-    <span class="inserted"><ins><em>appears to be</em></ins></span> no <span class="removed"><del><strong>excuse</strong></del></span> <span class="inserted"><ins><em>support whatsoever</em></ins></span> for <span class="removed"><del><strong>&lt;em&gt;deleting&lt;/em&gt;</strong></del></span> the <span class="removed"><del><strong>programs,</strong></del></span> <span class="inserted"><ins><em>computer.&lt;/p&gt;
+    ceases to operate at a predefined date&lt;/a&gt;. From then on, there
+    appears to be no support whatsoever for the computer.&lt;/p&gt;
 
     &lt;p&gt;In other words, when you stop getting screwed by the back door,
     you start getting screwed by the obsolescence.&lt;/p&gt;
@@ -562,35 +560,25 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
     near-complete access to the internal car network&lt;/a&gt;. It is constantly
     connected to the cellular phone network and sends Ford a lot of data,
     including car location. This feature operates even when the ignition
-    key is removed,</em></ins></span> and <span class="inserted"><ins><em>users report that they can't disable it.&lt;/p&gt;
+    key is removed, and users report that they can't disable it.&lt;/p&gt;
 
-    &lt;p&gt;If</em></ins></span> you
-      <span class="removed"><del><strong>should</strong></del></span> <span class="inserted"><ins><em>own one of these cars,</em></ins></span> have <span class="inserted"><ins><em>you succeeded in breaking</em></ins></span> the <span class="removed"><del><strong>right to decide whom (if anyone) to trust</strong></del></span>
-    <span class="inserted"><ins><em>connectivity by disconnecting the cellular modem, or wrapping the
-    antenna</em></ins></span> in <span class="removed"><del><strong>this
-      way.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>aluminum foil?&lt;/p&gt;</em></ins></span>
+    &lt;p&gt;If you own one of these cars, have you succeeded in breaking the
+    connectivity by disconnecting the cellular modem, or wrapping the
+    antenna in aluminum foil?&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
-
-  <span class="removed"><del><strong>&lt;li&gt;
-    &lt;p&gt;The iPhone has a back door</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201812300"&gt;
-    &lt;p&gt;New GM cars</em></ins></span> &lt;a
-      <span class="removed"><del><strong>href="http://www.telegraph.co.uk/technology/3358134/Apples-Jobs-confirms-iPhone-kill-switch.html"&gt;
-      that allows Apple to remotely delete apps&lt;/a&gt; which Apple considers
-      &ldquo;inappropriate&rdquo;.  Jobs said it's OK for Apple to have this
-      power because</strong></del></span>
-    <span class="inserted"><ins><em>href="https://media.gm.com/media/us/en/gmc/vehicles/canyon/2019.html"&gt;
-    offer the feature</em></ins></span> of <span class="removed"><del><strong>course we can trust Apple.&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
+<span class="removed"><del><strong>&lt;/ul&gt;
 
 
 &lt;h3 id="universal"&gt;Full control&lt;/h3&gt;
 
 &lt;ul&gt;
   &lt;li&gt;
-    &lt;p&gt;ChromeOS has</strong></del></span> a universal back <span class="removed"><del><strong>door. At least, Google says
+    &lt;p&gt;ChromeOS has</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201812300"&gt;
+    &lt;p&gt;New GM cars &lt;a
+    href="https://media.gm.com/media/us/en/gmc/vehicles/canyon/2019.html"&gt;
+    offer the feature of</em></ins></span> a universal back <span class="removed"><del><strong>door. At least, Google says
       it does&mdash;in &lt;a
       href="https://www.google.com/intl/en/chromebook/termsofservice.html"&gt;
       section 4 of</strong></del></span> <span class="inserted"><ins><em>door&lt;/a&gt;.&lt;/p&gt;
@@ -712,13 +700,15 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
     to introduce another? Because this one is controlled by Coolpad.&lt;/p&gt;
   &lt;/li&gt;
 
-  <span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
+  <span class="removed"><del><strong>&lt;li&gt;
+    &lt;p&gt;&lt;a href="http://www.techienews.co.uk/973462/bitcoin-miners-bundled-pups-legitimate-applications-backed-eula/"&gt;
+      Some applications come with MyFreeProxy, which is</strong></del></span>
 
-  <span class="inserted"><ins><em>&lt;li id="M201311300"&gt;</em></ins></span>
+  <span class="inserted"><ins><em>&lt;li id="M201311300"&gt;
     &lt;p&gt;&lt;a
     href="http://www.techienews.co.uk/973462/bitcoin-miners-bundled-pups-legitimate-applications-backed-eula/"&gt;
-    Some applications come with MyFreeProxy, which is a universal back <span class="removed"><del><strong>door</strong></del></span>
-    <span class="inserted"><ins><em>door&lt;/a&gt;</em></ins></span> that can download programs and run <span class="removed"><del><strong>them.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>them.&lt;/p&gt;
+    Some applications come with MyFreeProxy, which is a universal back
+    door&lt;/a&gt; that can download programs and run them.&lt;/p&gt;
   &lt;/li&gt;
 
   &lt;li id="M201202280"&gt;
@@ -730,9 +720,10 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
 
   &lt;li id="M200700000.1"&gt;
     &lt;p&gt;In addition to its &lt;a href="#swindle-eraser"&gt;book
-    eraser&lt;/a&gt;, the Kindle-Swindle has a &lt;a
-    href="http://www.amazon.com/gp/help/customer/display.html?nodeId=200774090"&gt;
-    universal back door&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+    eraser&lt;/a&gt;, the Kindle-Swindle has</em></ins></span> a <span class="inserted"><ins><em>&lt;a
+    href="http://www.amazon.com/gp/help/customer/display.html?nodeId=200774090"&gt;</em></ins></span>
+    universal back <span class="removed"><del><strong>door
+      that can download programs and run them.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>door&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
   <span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
@@ -894,9 +885,12 @@ to <span class="removed"><del><strong>present the specifics.&lt;/p&gt;
 href="https://www.eff.org/deeplinks/2015/02/who-really-owns-your-drones"&gt;
 use of back doors&lt;/a&gt;.&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+<span class="removed"><del><strong>&lt;/div&gt;&lt;!-- for id="content", starts in the include above</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;!--#include virtual="/proprietary/proprietary-menu.html"</em></ins></span> --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -916,13 +910,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -936,7 +930,7 @@ Commons Attribution 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/04/14 08:00:20 $
+$Date: 2020/06/24 05:37:10 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

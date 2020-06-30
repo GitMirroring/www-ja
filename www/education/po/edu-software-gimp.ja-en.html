@@ -1,12 +1,9 @@
 <!--#include virtual="/server/html5-header.html" -->
-<!-- Parent-Version: 1.86 -->
-
+<!-- Parent-Version: 1.92 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
-
 <title>GIMP - GNU Project - Free Software Foundation</title>
-
-<!--#include virtual="/education/po/edu-software-gimp.translist" -->
-
+<link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
 <style type="text/css" media="screen"><!--
 #mani-movie {
    width: 40em; max-width: 100%;
@@ -16,15 +13,23 @@
 #mani-movie p { margin: .5em 0 0; text-align: justify; }
 #mani-movie .emph-box { padding: .7em 1.2em 1.2em; }
 --></style>
-
+<!--#include virtual="/education/po/edu-software-gimp.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<!--#include virtual="/education/education-menu.html" -->
-<!-- begin of breadcrumbs -->
-<p class="edu-breadcrumb"><a href="/education/education.html">Education</a> &rarr; 
-<a href="/education/edu-resources.html">Educational Resources</a> &rarr; 
-<a href="/education/edu-software.html">Educational Free Software</a> &rarr;
-GIMP</p>
-<!-- end of breadcrumbs -->
+<div class="nav">
+<a id="side-menu-button" class="switch" href="#navlinks">
+ <img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" />
+</a>
+
+<p class="breadcrumb">
+ <a href="/"><img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/education/education.html">Education</a>&nbsp;/
+ <a href="/education/edu-resources.html">Resources</a>&nbsp;/
+ <a href="/education/edu-software.html">Educational&nbsp;software</a>&nbsp;/</p>
+</div>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -32,8 +37,11 @@ GIMP</p>
 <!--#include virtual="/server/top-addendum.html" -->
 <!--#endif -->
 <!--#endif -->
-<h2 class="c">GIMP</h2>
+<div style="clear: both"></div>
+<div id="last-div" class="reduced-width">
+<h2>GIMP</h2>
 
+<div class="article">
 <h3>Description</h3>
 
 <p>GIMP stands for &ldquo;GNU Image Manipulation Program&rdquo;, 
@@ -67,11 +75,11 @@ the school's Web site or bulletin and similar projects.</p>
 <a href="https://web.archive.org/web/20080516101605/http://www.saij-copyleft2.net/fragments1.html">her 
 work</a>:</p>
 
-<blockquote>
+<blockquote class="italic">
 <p>&ldquo;It's a program I use for different works: photo manipulation
-(mixing images together), drawings (my 'digital fragments' in relation 
-to my 'real fragments' made on paper), teaching to teenagers, preparing 
-images for video, etc.). In other words, one of my favorite programs.&rdquo;</p>
+(mixing images together), drawings (my &lsquo;digital fragments&rsquo; in relation 
+to my &lsquo;real fragments&rsquo; made on paper), teaching to teenagers, preparing 
+images for video, etc.) In other words, one of my favorite programs.&rdquo;</p>
 </blockquote>
 
 <p>There are many interesting examples of how this program is put to use 
@@ -101,7 +109,7 @@ endeavor to learn Free Software.</p>
 <div id="mani-movie">
 <video controls="controls">
   <source
-    src="http://audio-video.gnu.org/video/we_use_gnu-linux_low.ogv" 
+    src="https://audio-video.gnu.org/video/we_use_gnu-linux_low.ogv" 
     type='video/ogg; codecs="theora, vorbis"' />
 </video>
 
@@ -126,7 +134,7 @@ description of the video</a> is available.</p>
 <p>At the time of writing (March 2012) Mani is a student of Computer 
 Science in Bangalore. He says:</p>
 
-<blockquote>
+<blockquote class="italic">
 <p> &ldquo;First I need to say thanks to the Free Software movement, it 
 allowed me to start learning GIMP. It was my first achievement in life, 
 and I sold many paintings at a Free Software conference. Later I started 
@@ -142,10 +150,9 @@ running three computer centers in other slums in the area.&rdquo; </p>
 
 <p>Richard Stallman's comment on this case:</p>
 
-<blockquote>
-<p class="center"><strong>&ldquo;I am more proud that GNU has 
-been adopted by Indian Dalits than of its use by famous 
-corporations.&rdquo;</strong></p>
+<blockquote class="italic">
+<p>&ldquo;I am more proud that GNU has been adopted by Indian Dalits than
+of its use by famous corporations.&rdquo;</p>
 </blockquote>
 
 <h3>Why</h3>
@@ -193,7 +200,7 @@ operating system.</p>
 <p>Isabel Saij explains why she decided to break free from the trap by 
 adopting Free Software:</p>
 
-<blockquote>
+<blockquote class="italic">
 <p> &ldquo;With proprietary programs the artist is at the mercy of the 
 software development company. Early in 2003 I used LiveMotion to design 
 my digital 2D and 3D works with interactive pieces. Later that year the 
@@ -245,9 +252,10 @@ of the application.</p>
 <p>As a free program under the GNU GPL version 3 or later, no arbitrary 
 decision by developers can ever stop the advancement of GIMP nor can
 the program be made proprietary.</p>
+</div>
 
-</div><!-- for id="content", starts in the include above -->
-
+</div>
+<!--#include virtual="/education/education-menu.html" -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer">
 <div class="unprintable">
@@ -267,17 +275,17 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
-<p>Copyright &copy; 2012, 2016, 2018 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2012, 2016, 2018, 2020 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -287,7 +295,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/06/07 13:03:48 $
+$Date: 2020/06/29 11:32:41 $
 <!-- timestamp end -->
 </p>
 </div>

@@ -30,7 +30,7 @@ use LWP::Simple;
 # Provides argument handling.
 use Getopt::Long;
 
-my $Version = "1.20";
+my $Version = "1.21";
 my $default_lines = 3;
 my $default_length = 200;
 # We couldn't make this script extract passages that would be suitable
@@ -144,7 +144,8 @@ if ($version)
   {
     print "PlanetRSS ".$Version."
 Copyright (C) 2011 Shailesh Ghadge
-Copyright (C) 2013, 2014, 2015, 2017 Free Software Foundation, Inc.
+Copyright (C) 2013, 2014, 2015, 2017, 2018, 2019,
+              2020 Free Software Foundation, Inc.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -203,6 +204,7 @@ for (my $i = 0; $i - $skipped < $FeedLines; $i++)
     $desc = strip_tag ($desc, "figure");
     $desc = strip_tag ($desc, "article");
     $desc = strip_tag ($desc, "blockquote");
+    $desc = strip_tag ($desc, "figcaption");
     $desc = strip_tag ($desc, "a") unless $a == 1;
     $desc = strip_tag ($desc, "b") unless $b == 1;
     $desc = strip_tag ($desc, "code") unless $code == 1;

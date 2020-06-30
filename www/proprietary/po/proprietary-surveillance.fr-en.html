@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.92 -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -9,7 +9,7 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -->
 <title>Proprietary Surveillance - GNU Project - Free Software Foundation</title>
-<link rel="stylesheet" type="text/css" href="/proprietary/proprietary.css" media="screen,print" />
+<link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" />
 <style type="text/css" media="screen,print"><!--
 .pict {
     width: 18em;
@@ -29,11 +29,21 @@
 <!-- GNUN: localize URL /graphics/dog.small.jpg -->
 <!--#include virtual="/proprietary/po/proprietary-surveillance.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<!--#include virtual="/proprietary/proprietary-menu.html" -->
-<div class="article">
-<p class="edu-breadcrumb">
-<a href="/proprietary/proprietary.html">Proprietary malware</a> &rarr;
-Surveillance</p>
+<div class="nav">
+<a id="side-menu-button" class="switch" href="#navlinks">
+ <img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Section contents"
+      alt="&nbsp;[Section contents]&nbsp;" />
+</a>
+
+<p class="breadcrumb">
+ <a href="/"><img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/proprietary/proprietary.html">Malware</a>&nbsp;/
+ By type&nbsp;/
+</p>
+</div>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#if expr="$OUTDATED_SINCE" --><!--#else -->
 <!--#if expr="$LANGUAGE_SUFFIX" -->
@@ -41,10 +51,12 @@ Surveillance</p>
 <!--#include virtual="/server/top-addendum.html" -->
 <!--#endif -->
 <!--#endif -->
-<h2 id="main-heading">Proprietary Surveillance</h2>
+<div style="clear: both"></div>
+<div id="last-div" class="reduced-width">
+<h2>Proprietary Surveillance</h2>
 
-<div id="about-dir">
-<hr class="thin" />
+<div class="infobox">
+<hr class="full-width" />
 <p>Nonfree (proprietary) software is very often malware (designed to
 mistreat the user). Nonfree software is controlled by its developers,
 which puts them in a position of power over the users; <a
@@ -53,7 +65,7 @@ basic injustice</a>. The developers and manufacturers often exercise
 that power to the detriment of the users they ought to serve.</p>
 
 <p>This typically takes the form of malicious functionalities.</p>
-<hr class="thin" />
+<hr class="full-width" />
 </div>
 
 <div id="surveillance" class="pict">
@@ -62,7 +74,8 @@ that power to the detriment of the users they ought to serve.</p>
 <p>&ldquo;How did they find out I'm a dog?&rdquo;</p>
 </div>
 
-<div id="about-page">
+<div class="article">
+<div class="italic">
 <p>A common malicious functionality is to snoop on the user.  This page
 records <strong>clearly established cases of proprietary software that
 spies on or tracks users</strong>.  Manufacturers even refuse
@@ -84,7 +97,7 @@ to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
 </div>
 
-<div id="TOC">
+<div id="TOC" class="toc-inline">
     <h3 id="TableOfContents">Table of Contents</h3>
     <h4><a href="#Introduction">Introduction</a></h4>
     <h4><a href="#OSSpyware">Spyware in Laptops and Desktops</a></h4>
@@ -447,6 +460,19 @@ Malware section.</p>
 </div>
 
 <ul class="blurbs">
+  <li id="M202006260">
+    <p>Most apps are malware, but
+    Trump's campaign app, like Modi's campaign app, is <a
+    href="https://www.technologyreview.com/2020/06/21/1004228/trumps-data-hungry-invasive-app-is-a-voter-surveillance-tool-of-extraordinary-scope/
+    ">especially nasty malware, helping companies snoop on users as well
+    as snooping on them itself</a>.</p>
+
+    <p>The article says that Biden's app has a less manipulative overall
+    approach, but that does not tell us whether it has functionalities we
+    consider malicious, such as sending data the user has not explicitly
+    asked to send.</p>
+  </li>
+
   <li id="M201601110">
     <p>The natural extension of monitoring
     people through &ldquo;their&rdquo; phones is <a
@@ -1055,7 +1081,7 @@ Malware section.</p>
   <li id="M201902041.1">
     <p>Twenty nine &ldquo;beauty camera&rdquo; apps that used to
     be on Google Play had one or more malicious functionalities, such as <a
-    href="https://www.teleanalysis.com/news/national/these-29-beauty-camera-apps-steal-private-photo-29923">
+    href="http://web-old.archive.org/web/20190917162150/https://www.teleanalysis.com/news/national/these-29-beauty-camera-apps-steal-private-photo-29923">
     stealing users' photos</a> instead of &ldquo;beautifying&rdquo; them,
     pushing unwanted and often malicious ads on users, and redirecting
     them to phishing sites that stole their credentials. Furthermore,
@@ -1667,6 +1693,14 @@ don't know. You can't see out the other way.&rdquo; Evidently that was
 before Amazon &ldquo;smart&rdquo; TVs.</p>
 
 <ul class="blurbs">
+  <li id="M202006250">
+    <p>TV manufacturers are able to <a
+    href="https://www.zdnet.com/article/fbi-warns-about-snoopy-smart-tvs-spying-on-you/">snoop
+    every second of what the user is watching</a>. This is illegal due to
+    the Video Privacy Protection Act of 1988, but they're circumventing
+    it through EULAs.</p>
+  </li>
+
   <li id="M201901070">
     <p>Vizio TVs <a
     href="https://www.theverge.com/2019/1/7/18172397/airplay-2-homekit-vizio-tv-bill-baxter-interview-vergecast-ces-2019">
@@ -2560,10 +2594,10 @@ before Amazon &ldquo;smart&rdquo; TVs.</p>
     spying devices</a>.</p>
   </li>
 </ul>
-
 </div>
 
-</div><!-- for id="content", starts in the include above -->
+</div>
+<!--#include virtual="/proprietary/proprietary-menu.html" -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer">
 <div class="unprintable">
@@ -2583,13 +2617,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -2610,7 +2644,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2015, 2016, 2017, 2018, 2019, 2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2015-2020 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by/4.0/">Creative
@@ -2620,7 +2654,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/05/03 09:59:58 $
+$Date: 2020/06/27 06:30:50 $
 <!-- timestamp end -->
 </p>
 </div>
