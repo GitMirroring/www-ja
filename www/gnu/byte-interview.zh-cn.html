@@ -19,9 +19,9 @@ Stallman目前从事着可能是最雄心勃勃的自由软件开发工程，GNU
 Dobb's杂志的1985年3月刊。在此宣言中，Stallman这样描述GNU工程：&ldquo;我将编写一个完整的、兼容Unix的软件系统，这样我就可以把它自由地分发给要使用它的人&hellip;GNU完成后，每个人都将能够自由地获得一个优秀的软件系统，就像获得空气一样。&rdquo;（GNU是GNU's
 Not Unix的缩写；其中的&ldquo;G&rdquo;要发音。）</p>
 
-<p>众所周知，Stallman是EMACS的作者，它是Stallman在<abbr title="Massachusetts Institute of
-Technology，麻省理工学院">MIT</abbr>人工智能实验室时开发的一个功能强大的文本编辑器。所以，毫不意外，GNU工程的第一部分软件就是一个新的EMACS。GNU
-EMACS声名卓著，是目前你可以找到的最好的EMACS之一。</p>
+<p>众所周知，Stallman 是 EMACS 的作者，它是 Stallman 在 <abbr title="Massachusetts Institute
+of Technology，麻省理工学院">MIT</abbr> 人工智能实验室时开发的一个功能强大的文本编辑器。所以，毫不意外，GNU
+工程的第一部分软件就是一个新的 EMACS。GNU EMACS 声名卓著，是目前你可以找到的最好的 EMACS 之一。</p>
 
 <p><strong>BYTE</strong>：我们看了你在Dr.
 Dobb's杂志1985年3月刊上的GNU宣言。从那以后，发生了些什么?那就是GNU真正的开始吗？你在那之后是怎么推进的？</p>
@@ -37,11 +37,19 @@ EMACS更完善和运行在更多的计算机平台上，我还基本上完成了
 
 <p><strong>BYTE</strong>：那么内核怎么样？</p>
 
-<p><strong>Stallman</strong>：我目前计划从<abbr>MIT</abbr>写的内核开始，该内核最近公开发布，其中包含有我要使用的一些想法。这个内核叫TRIX；它基于远程过程调用。我仍然需要添加许多该内核目前还缺少但和Unix兼容所需要的功能。我还没有开始这项工作。我将在完成编译器之后着手内核的工作。我还要重写文件系统。我计划使之按照合理的顺序写入数据块，以保持磁盘结构总是一致的，只需这样做就可以使文件系统在出错时安全。然后我会添加版本号。我会使用一套复杂的体系来调和人们通常在Unix系统上使用版本号的方法。你应当能够不用版本号就可以定义文件名，但是你也可以明确地使用版本号来定义文件名；这两个方法都不应该影响那些现存的、并未针对此功能做修改的常规Unix程序的使用。我认为我有一个体系可以实现这个功能，只需试一试就可以知道是否真的可以。</p>
+<p><strong>Stallman</strong>：我目前计划从 MIT 写的内核开始，该内核最近公开发布，其中包含有我要使用的一些想法。这个内核叫
+TRIX；它基于远程过程调用。我仍然需要添加许多该内核目前还缺少但和 Unix
+兼容所需要的功能。我还没有开始这项工作。我将在完成编译器之后着手内核的工作。我还要重写文件系统。我计划使之按照合理的顺序写入数据块，以保持磁盘结构总是一致的，只需这样做就可以使文件系统在出错时安全。然后我会添加版本号。我会使用一套复杂的体系来调和人们通常在
+Unix
+系统上使用版本号的方法。你应当能够不用版本号就可以定义文件名，但是你也可以明确地使用版本号来定义文件名；这两个方法都不应该影响那些现存的、并未针对此功能做修改的常规
+Unix 程序的使用。我认为我有一个体系可以实现这个功能，只需试一试就可以知道是否真的可以。</p>
 
 <p><strong>BYTE</strong>：你有没有一个简单的说明来告诉我们GNU系统怎么就比其他系统更优秀？但是从你刚才所说来看，至少在文件系统方面你将超越Unix做得更好。</p>
 
-<p><strong>Stallman</strong>：C编译器也将输出更好的代码而且运行更快。调试器也更好。对于每个部件，我可能找到改进的方法，也可能找不到。但是你的问题没有单一的回答。在某种程度上说，我通过重新实现获益，因为这使许多系统都变得好得多。从另一方面说，这也因为我在此领域工作多年而且经历过许多其他系统。因此，我可以引入很多想法。该系统更好的一个例子是该系统会支持任意大小的文件、任意长的文件行以及任意的文件字符。Unix系统在这方面较差。就软件工程的原则来说，你本不应该有随意的限制，这并不新鲜。但是在编写Unix时，加入限制一直是实际的标准，可能只是因为他们在为很小的系统编写Unix。GNU系统只有系统内存耗尽才是极限，因为此时它有太多的数据而没有地方存储。</p>
+<p><strong>Stallman</strong>：C
+编译器也将输出更好的代码而且运行更快。调试器也更好。对于每个部件，我可能找到改进的方法，也可能找不到。但是你的问题没有单一的回答。在某种程度上说，我通过重新实现获益，因为这使许多系统都变得好得多。从另一方面说，这也因为我在此领域工作多年而且经历过许多其他系统。因此，我可以引入很多想法。该系统更好的一个例子是该系统会支持任意大小的文件、任意长的文件行以及任意的文件字符。Unix
+系统在这方面较差。就软件工程的原则来说，你本不应该有随意的限制，这并不新鲜。但是在编写 Unix
+时，加入限制一直是实际的标准，可能只是因为他们在为很小的系统编写 Unix。GNU 系统只有系统内存耗尽才是极限，因为此时它有太多的数据而没有地方存储。</p>
 
 <p><strong>BYTE</strong>：而如果你有虚拟内存，将不太可能达到系统极限。你可能只是要永远等着结果的输出。</p>
 
@@ -154,9 +162,9 @@ EMACS，不过现在这些钱都归于我创立的自由软件基金会。基金
 
 <p><strong>BYTE</strong>：目前GNU官方发布的磁带里都有什么内容？</p>
 
-<p><strong>Stallman</strong>：现在，磁带里有GNU EMACS（一个适用于所有电脑的版本）； Bison，一个替代<acronym
-title="Yet Another Compiler
-Compiler">YACC</acronym>的程序；<abbr>MIT</abbr>Scheme，是Sussman教授的超精简LISP语言分支；以及Hack，一个类似Rogue的地牢探险游戏。</p>
+<p><strong>Stallman</strong>：现在，磁带里有 GNU EMACS（一个适用于所有电脑的版本）； Bison，一个替代 <abbr
+title="Yet Another Compiler Compiler">YACC</abbr> 的程序；MIT Scheme，是 Sussman
+教授的超精简 LISP 语言分支；以及 Hack，一个类似 Rogue 的地牢探险游戏。</p>
 
 <p><strong>BYTE</strong>：打印手册和磁带一起发行吗？</p>
 
@@ -218,7 +226,7 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>。</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -232,25 +240,24 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>。</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1999, 2000, 2001, 2002, 2007, 2013, 2014 Free Software
-Foundation, Inc.</p>
+<p>Copyright &copy; 1999, 2000, 2001, 2002, 2007, 2013, 2014, 2020 Free
+Software Foundation, Inc.</p>
 
-<p>本页面使用<a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative Commons
-Attribution-NoDerivs 3.0 United States License</a>授权。
-</p>
+<p>本页面使用 <a rel="license"
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
+Attribution-NoDerivatives 4.0 International License</a> 授权。</p>
 
 <!--#include virtual="/server/bottom-notes.zh-cn.html" -->
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
 <b>翻译团队</b>：<a rel="team"
-href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2018。</div>
+href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2018，2020。</div>
 
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2018/07/01 12:31:18 $
+$Date: 2020/07/15 04:29:55 $
 
 <!-- timestamp end -->
 </p>

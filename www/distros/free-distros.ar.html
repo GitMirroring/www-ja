@@ -14,24 +14,17 @@
       href="http://www.gnu.org/distros/distros.rss"
       type="application/rss+xml" />
 <style type="text/css" media="screen"><!--
-h2 { margin-bottom: 1.5em; }
-h3 { margin: 1.8em 0 1.3em; }
 .summary {
    padding-top: .7em; padding-bottom: 1.2em;
-   margin-top: 0;
-   border: .15em dotted #ccc;
+   border: .15em solid #ccc;
 }
-.note { margin-top: .8em; margin-bottom: 1em; }
-p.highlight {
-   border: .1em solid #ccc;
-   margin-bottom: 0;
-}
+#fsf-licensing { margin-bottom: 0; border-bottom: 0; }
+#fsf-disclaimer { padding-top: 0; margin-top: 0; border-top: 0; }
+.column-limit { margin: 0 auto .1em; }
 table.listing { margin-bottom: 3em; }
-td.icon { width: 20%; }
-td.icon img { max-width: 100%; max-height: 4em; }
-@media (max-width: 48em) {
-   .note, .summary { width: 30em; max-width: 93%; }
-}
+table.listing td.icon { width: 20%; }
+table.listing td.icon img { max-width: 100%; max-height: 4em; }
+table.listing td a { display: inline; }
 -->
 </style>
 
@@ -39,11 +32,16 @@ td.icon img { max-width: 100%; max-height: 4em; }
 <!--#include virtual="/server/banner.ar.html" -->
 <!--#include virtual="/server/outdated.ar.html" -->
 <h2>توزيعات غنو/لينكس حرّة</h2>
+<hr class="thin" />
 
 <!--#include virtual="/licenses/fsf-licensing.ar.html" -->
-<p><em class="highlight"><a href="http://www.fsf.org/">مؤسسة البرمجيات الحرّة</a> غير مسؤولة عن
+<div id="fsf-disclaimer" class="note">
+<div class="column-limit"></div>
+<p><em><a href="http://www.fsf.org/">مؤسسة البرمجيات الحرّة</a> غير مسؤولة عن
 محتوى مواقع الوب الأخرى، ولا عن طريقة تحديث محتوى تلك المواقع.</em></p> 
+</div>
 
+<span id="intro"> </span>
 <p>هذه·توزيعات <a href="/gnu/linux-and-gnu.html">غنو/لينكس</a>·نعلم أن لديها
 سياسة صارمة وهي تضمين البرمجيات الحرّة فقط. ترفض هذه التوزيعات البرمجيات غير
 الحرّة ومنصات البرمجة غير الحرّة والتعريفات غير الحرّة والبرامج الثابتة غير
@@ -57,6 +55,7 @@ href="/philosophy/free-system-distribution-guidelines.html">إرشاداتنا �
 تأييدنا على لبعض التوزيعات الشائعة</a>. هنا، سوف تجد قائمة الأسباب التي تجعل
 عددًا من التوزيعات المعروفة لا تتبع إرشاداتنا.</p>
 
+<div style="clear: both; margin-top:2.5em"></div>
 <p>جميع هذه التوزيعات تتيح تنصيبها على القرص الصلب للحاسوب وأغلبها يمكن تشغيلها
 مباشرة من القرص، وهي مدرجة دون ترتيب معين.</p>
 
@@ -88,7 +87,7 @@ href="/philosophy/free-system-distribution-guidelines.html">إرشاداتنا �
    <td>Guix System </td></tr>
 
  <tr class="even">
-   <td class="icon"><a href="https://www.hyperbola.info/?gnu-free-stros-page">
+   <td class="icon"><a href="https://www.hyperbola.info/">
        <img src="/graphics/distro-hyperbola.png" alt="Hyperbola" /></a></td>
    <td>
    Hyperbola GNU/Linux-libre،·توزيعة مبنية على Arch GNU/Linux.
@@ -99,7 +98,7 @@ href="/philosophy/free-system-distribution-guidelines.html">إرشاداتنا �
    <td class="icon"><a href="https://www.parabola.nu">
        <img src="/graphics/distros-parabola.png"
             alt="Parabola GNU/Linux-libre" /></a></td>
-   <td>Parabola GNU/Linux-libre،·توزيعة مبنية على Arch</td></tr>
+   <td>Parabola GNU/Linux-libre،·توزيعة مبنية على Arch.</td></tr>
 
  <tr class="even">
    <td class="icon"><a href="https://pureos.net/">
@@ -213,7 +212,7 @@ href="http://creativecommons.org/licenses/by-nd/4.0/deed.ar">رخصة المشا
 <p class="unprintable"><!-- timestamp start -->
 حُدّثت:
 
-$Date: 2019/10/25 17:54:43 $
+$Date: 2020/07/20 15:03:50 $
 
 <!-- timestamp end -->
 </p>

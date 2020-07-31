@@ -2,8 +2,9 @@
 <!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
 <!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
 <div style="clear: both"></div>
-<input type="checkbox" id="navbar-input" tabindex="-1" />
 <div id="navigation">
+ <a id="more-links" href="#navigation"></a>
+ <a id="less-links" href="#tabAboutGNU"></a>
  <ul>
 <!--#if expr="$REQUEST_URI = /^\/gnu\//" -->
   <li id="tabAboutGNU" class="active">
@@ -14,6 +15,16 @@
   </li>
 <!--#else -->
    <li id="tabAboutGNU"><a href="/gnu/gnu.html">ABOUT&nbsp;GNU</a></li>
+<!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/help\//" -->
+  <li id="tabHelp" class="active" style="float:right">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/help/help.html">HELP&nbsp;GNU</a>
+    <span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" -->
+  </li>
+<!--#else -->
+  <li id="tabHelp" style="float:right"><a href="/help/help.html">HELP&nbsp;GNU</a></li>
 <!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/philosophy\//" -->
   <li id="tabPhilosophy" class="active">
@@ -65,21 +76,40 @@
 <!--#else -->
   <li id="tabDoc"><a href="/doc/doc.html">DOCS</a></li>
 <!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/help\//" -->
-  <li id="tabHelp" class="active">
+<!--#if expr="$REQUEST_URI = /^\/proprietary\//" -->
+  <li id="tabMalware" class="active">
     <!--#echo encoding="none" var="MARK_START" -->
-    <a href="/help/help.html">HELP&nbsp;GNU</a>
+    <a href="/proprietary/proprietary.html">MALWARE</a>
     <span class="gnun-split"></span>
     <!--#echo encoding="none" var="MARK_END" -->
   </li>
 <!--#else -->
-  <li id="tabHelp"><a href="/help/help.html">HELP&nbsp;GNU</a></li>
+  <li id="tabMalware"><a href="/proprietary/proprietary.html">MALWARE</a></li>
 <!--#endif -->
-  <li id="more-links"><a href="#fsf-links"><sup>...</sup>&nbsp;&#9660;</a></li>
+<!--#if expr="$REQUEST_URI = /^\/graphics\//" -->
+  <li id="tabArt" class="active">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/graphics/graphics.html">GNU&nbsp;ART</a>
+    <span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" -->
+  </li>
+<!--#else -->
+  <li id="tabArt"><a href="/graphics/graphics.html">GNU&nbsp;ART</a></li>
+<!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/people\//" -->
+  <li id="tabPeople" class="active">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/people/people.html">GNU'S&nbsp;WHO?</a>
+    <span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" -->
+  </li>
+<!--#else -->
+  <li id="tabPeople"><a href="/people/people.html">GNU'S&nbsp;WHO?</a></li>
+<!--#endif -->
+  <li><a href="/server/sitemap.html">SITEMAP</a></li>
+  <li><a href="//directory.fsf.org">SOFTWARE&nbsp;DIRECTORY</a></li>
+  <li><a href="https://h-node.org/">HARDWARE</a></li>
  </ul>
  <div style="clear: both"></div>
 </div><!-- /"navigation -->
-<!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
-<input type="checkbox" id="language-input" />
-<!--#endif -->
 <!-- end of server/body-include-2 -->

@@ -38,7 +38,10 @@ href="http://savannah.gnu.org/register/">注册你的GNU软件包</a>。之后�
 <p>当GNU软件包在<a href="http://savannah.gnu.org/">Savannah</a>注册时,
 会有一个网络界面允许开发者建立和管理该软件包专用的邮件列表。 </p>
 
-<p>对于每个GNU软件，倘若其名为<em>name</em>，那么至少得有个叫做<code>bug-<em>name</em>@gnu.org</code>的邮件列表，用来汇报bug，还可以给这列表起几个别名。使用Savannah，你可以为自己项目创建符合规范的列表。有些软件包共享列表bug-gnu-utils@gnu.org用来汇报bug，但是我们现在强烈建议每个软件包建立各自独立的列表。</p>
+<p>对于每个 GNU 软件，倘若其名为 <em>name</em>，那么至少得有个叫做
+<code>bug-<var>pkgname</var>@gnu.org</code> 的邮件列表，用来汇报 bug，还可以给这列表起几个别名。使用
+Savannah，你可以为自己项目创建符合规范的列表。有些软件包共享列表 bug-gnu-utils@gnu.org 用来汇报
+bug，但是我们现在强烈建议每个软件包建立各自独立的列表。</p>
 
 <p>软件包可以拥有用于公告、寻求帮助、放入相关的源代码、用户间讨论以及其他软件包的维护者认为有用的邮件列表。</p>
 
@@ -50,8 +53,8 @@ href="https://lists.gnu.org/archive/mbox/">HTTPS</a>获取），也可以通过�
 
 <h3 id="WebServer">网页服务</h3>
 
-<p>GNU的主站点位于<a
-href="http://www.gnu.org/">http://www.gnu.org/</a>。我们强烈建议GNU软件包使用<tt>http://www.gnu.org/software/</tt><i>package</i>作为它们的官方首页。</p>
+<p>GNU 的主站点位于 <a href="http://www.gnu.org/">http://www.gnu.org/</a>。我们强烈建议 GNU
+软件包使用 <code>http://www.gnu.org/software/</code><i>package</i> 作为它们的官方首页。</p>
 
 <p>使用Savannah，开发人员可以使用上述url，通过CVS的&ldquo;网页仓库&rdquo;来创建和维护他们的项目主页。这个仓库和软件包的主仓库（它可以使用其他受支持的版本管理程序）是分开的。请参看<a
 href="/prep/maintain/maintain.html#Web-Pages">关于GNU网页维护的更多信息。</a></p>
@@ -75,9 +78,9 @@ href="/prep/maintain/maintain.html#Automated-FTP-Uploads">GNU维护人员手册<
 <p>倘若GNU软件开发人员需要shell登录，我们可以为他们提供此服务，让他们登录到GNU的机器上。不过需要注意，使用这样的登录账户既拥有权利，也同时肩负着责任。这些账号必须只能用来做和GNU工程相关的工作。详情参考<a
 href="README.accounts.html">如何获得登录账号</a>。</p>
 
-<p>在所登陆的计算机上，<a
-href="/software/gsrc/">gsrc</a>的开发者们维护着一个当前GNU软件包的资料库。这些软件均直接编译自各个软件的源代码。若要使用，请输入命令source
-<tt>/gd/gnu/gnusys/live/setup</tt>。</p>
+<p>在所登陆的计算机上，<a href="/software/gsrc/">gsrc</a> 的开发者们维护着一个当前 GNU
+软件包的资料库。这些软件均直接编译自各个软件的源代码。若要使用，请输入命令 source
+<code>/gd/gnu/gnusys/live/setup</code>。</p>
 
 <p>您也可以<a
 href="http://www.fsf.org/about/systems/sending-mail-via-fencepost">使用一个GNU账号来发邮件</a>。</p>
@@ -93,7 +96,12 @@ href="http://nixos.org/nix/">Nix</a>的自由的持续构建工具。<a
 href="http://hydra.nixos.org/">代尔夫特理工大学Hydra项目组</a>的管理员们慷慨地为<a
 href="http://hydra.nixos.org/project/gnu">GNU项目提供了一片空间</a>。Hydra管理的项目会对每次<em>提交</em>或依赖关系更改（依赖关系<em>包括</em>标准构建环境，就是指GCC更新、GNU&nbsp;make更新等等）进行重新集成。</p>
 
-<p>目前，Hydra支持在GNU/Linux（<tt>i686</tt>和<tt>x86_64</tt>）、FreeBSD、Darwin、Solaris以及Cygwin下构建软件，同时也支持交叉编译其他体系结构或MinGW上的GNU/Hurd、GNU/Linux系统。它提供利用LCOV生成的代码覆盖报表。除了源代码压缩包和Nix包以外，它还可以为基于<code>deb</code>-或<code>RPM</code>软件包的发行版打包。软件包可以基于最新的依赖库来构建。比如，GnuTLS需要用到GNU&nbsp;libtasn1和GNU&nbsp;libcrypt，那么就可以基于这两个库的最新版本来构建它。</p>
+<p>目前，Hydra 支持在
+GNU/Linux（<code>i686</code>和<code>x86_64</code>）、FreeBSD、Darwin、Solaris 以及
+Cygwin 下构建软件，同时也支持交叉编译其他体系结构或 MinGW 上的 GNU/Hurd、GNU/Linux 系统。它提供利用 LCOV
+生成的代码覆盖报表。除了源代码压缩包和 Nix 包以外，它还可以为基于 <code>deb</code>- 或 <code>RPM</code>
+软件包的发行版打包。软件包可以基于最新的依赖库来构建。比如，GnuTLS 需要用到 GNU&nbsp;libtasn1 和
+GNU&nbsp;libcrypt，那么就可以基于这两个库的最新版本来构建它。</p>
 
 <p>除了<a
 href="http://hydra.nixos.org/project/gnu">网络界面</a>以外，Hydra可以在项目构建状态发生改变的时候，通过电子邮件来提醒管理人员&mdash;比如，从<code>SUCCEEDED</code>状态变为了<code>FAILED</code>）。当构建失败时，日志和构建树可以通过网络界面获取；后者允许审查已创建的文件（比如，<code>config.log</code>或<code>testsuite.log</code>），这样就可以获得处理故障的信息。</p>
@@ -191,7 +199,7 @@ href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017，201
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2020/06/28 01:28:43 $
+$Date: 2020/07/15 03:00:17 $
 
 <!-- timestamp end -->
 </p>

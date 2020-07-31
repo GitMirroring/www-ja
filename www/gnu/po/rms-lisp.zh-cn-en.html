@@ -57,10 +57,10 @@ nature of the way we lived at the AI Lab that led to Emacs and made it
 what it was.</p>
 
 <p>The original Emacs did not have Lisp in it. The lower level
-language, the non-interpreted language &mdash; was <abbr>PDP</abbr>-10
+language, the non-interpreted language &mdash; was PDP-10
 Assembler. The interpreter we wrote in that actually wasn't written
-for Emacs, it was written for <acronym title="Text Editor and
-COrrector">TECO</acronym>. It was our text editor, and was an
+for Emacs, it was written for <abbr title="Text Editor and
+COrrector">TECO</abbr>. It was our text editor, and was an
 extremely ugly programming language, as ugly as could possibly be. The
 reason was that it wasn't designed to be a programming language, it
 was designed to be an editor and command language. There were commands
@@ -81,12 +81,12 @@ could only have single letters as their names. That was hard to
 program big programs with, so we added code so they could have longer
 names. Actually, there were some rather sophisticated facilities; I
 think that Lisp got its unwind-protect facility
-from <acronym>TECO</acronym>.</p>
+from TECO.</p>
 
 <p>We started putting in rather sophisticated facilities, all with the
 ugliest syntax you could ever think of, and it worked &mdash; people were
 able to write large programs in it anyway. The obvious lesson was that
-a language like <acronym>TECO</acronym>, which wasn't designed to be a
+a language like TECO, which wasn't designed to be a
 programming language, was the wrong way to go. The language that you
 build your extensions on shouldn't be thought of as a programming
 language in afterthought; it should be designed as a programming
@@ -128,13 +128,13 @@ parts of the editor were built-in Lisp facilities. Those would be
 whatever parts we felt we had to optimize. This was a technique that
 we had already consciously practiced in the original Emacs, because
 there were certain fairly high level features which we re-implemented
-in machine language, making them into <acronym>TECO</acronym>
-primitives. For instance, there was a <acronym>TECO</acronym>
+in machine language, making them into TECO
+primitives. For instance, there was a TECO
 primitive to fill a paragraph (actually, to do most of the work of
 filling a paragraph, because some of the less time-consuming parts of
-the job would be done at the higher level by a <acronym>TECO</acronym>
+the job would be done at the higher level by a TECO
 program). You could do the whole job by writing
-a <acronym>TECO</acronym> program, but that was too slow, so we
+a TECO program, but that was too slow, so we
 optimized it by putting part of it in machine language. We used the
 same idea here (in the hybrid technique), that most of the editor
 would be written in Lisp, but certain parts of it that had to run
@@ -154,9 +154,9 @@ Unix. The first was written by James Gosling, and was referred to as
 GosMacs. A strange thing happened with him. In the beginning, he
 seemed to be influenced by the same spirit of sharing and cooperation
 of the original Emacs. I first released the original Emacs to people
-at <abbr>MIT</abbr>. Someone wanted to port it to run on Twenex &mdash; it
+at MIT. Someone wanted to port it to run on Twenex &mdash; it
 originally only ran on the Incompatible Timesharing System we used
-at <abbr>MIT</abbr>. They ported it to Twenex, which meant that there
+at MIT. They ported it to Twenex, which meant that there
 were a few hundred installations around the world that could
 potentially use it. We started distributing it to them, with the rule
 that &ldquo;you had to send back all of your improvements&rdquo; so we
@@ -202,10 +202,10 @@ quite a convenient thing.</p>
 modern sense of the term &mdash; it was part of an explicit political
 campaign to make software free. The essence of this campaign was that
 everybody should be free to do the things we did in the old days
-at <abbr>MIT</abbr>, working together on software and working with
+at MIT, working together on software and working with
 whomever wanted to work with us.  That is the basis for the free
 software movement &mdash; the experience I had, the life that I've lived at
-the <abbr>MIT</abbr> AI lab &mdash; to be working on human knowledge, and
+the MIT AI lab &mdash; to be working on human knowledge, and
 not be standing in the way of anybody's further using and further
 disseminating human knowledge.</p>
 
@@ -215,7 +215,7 @@ would run Lisp much faster than they would, and with full type checking
 in every operation as well. Ordinary computers typically forced you to
 choose between execution speed and good typechecking.  So yes, you could
 have a Lisp compiler and run your programs fast, but when they tried to
-take <tt>car</tt> of a number, it got nonsensical results and eventually
+take <code>car</code> of a number, it got nonsensical results and eventually
 crashed at some point.</p>
 
 <p>The Lisp machine was able to execute instructions about as fast as
@@ -274,29 +274,29 @@ destroy it.</p>
 in our lab.  The abandonment happened when Symbolics hired away all
 the hackers, except me and the few who worked at LMI part-time. Then
 they invoked a rule and eliminated people who worked part-time
-for <abbr>MIT</abbr>, so they had to leave entirely, which left only
-me. The AI lab was now helpless.  And <abbr>MIT</abbr> had made a very
+for MIT, so they had to leave entirely, which left only
+me. The AI lab was now helpless.  And MIT had made a very
 foolish arrangement with these two companies.  It was a three-way
 contract where both companies licensed the use of Lisp machine system
-sources. These companies were required to let <abbr>MIT</abbr> use
-their changes. But it didn't say in the contract that <abbr>MIT</abbr>
-was entitled to put them into the <abbr>MIT</abbr> Lisp machine
+sources. These companies were required to let MIT use
+their changes. But it didn't say in the contract that MIT
+was entitled to put them into the MIT Lisp machine
 systems that both companies had licensed. Nobody had envisioned that
 the AI lab's hacker group would be wiped out, but it was.</p>
 
 <p> So Symbolics came up with a plan <a href="#foot-4">(4)</a>.  They
 said to the lab, &ldquo;We will continue making our changes to the
 system available for you to use, but you can't put it into
-the <abbr>MIT</abbr> Lisp machine system. Instead, we'll give you
+the MIT Lisp machine system. Instead, we'll give you
 access to Symbolics' Lisp machine system, and you can run it, but
 that's all you can do.&rdquo;</p>
 
 <p>This, in effect, meant that they demanded that we had to choose a
-side, and use either the <abbr>MIT</abbr> version of the system or the
+side, and use either the MIT version of the system or the
 Symbolics version.  Whichever choice we made determined which system
 our improvements went to. If we worked on and improved the Symbolics
 version, we would be supporting Symbolics alone. If we used and
-improved the <abbr>MIT</abbr> version of the system, we would be doing
+improved the MIT version of the system, we would be doing
 work available to both companies, but Symbolics saw that we would be
 supporting LMI because we would be helping them continue to exist. So
 we were not allowed to be neutral anymore.</p>
@@ -326,9 +326,9 @@ building a new community to replace the one that their actions and
 others had wiped out.</p>
 
 <p>The Lisp community in the 70s was not limited to
-the <abbr>MIT</abbr> AI Lab, and the hackers were not all
-at <abbr>MIT</abbr>. The war that Symbolics started was what wiped
-out <abbr>MIT</abbr>, but there were other events going on then. There
+the MIT AI Lab, and the hackers were not all
+at MIT. The war that Symbolics started was what wiped
+out MIT, but there were other events going on then. There
 were people giving up on cooperation, and together this wiped out the
 community and there wasn't much left.</p>
 
@@ -388,18 +388,18 @@ project. It was clear that for the programs on the desktop, we wanted
 a programming language to write a lot of it in to make it easily
 extensible, like the editor. The question was what it should be.</p>
 
-<p>At the time, <acronym title="Tool Command Language">TCL</acronym>
+<p>At the time, <abbr title="Tool Command Language">TCL</abbr>
 was being pushed heavily for this purpose. I had a very low opinion
-of <acronym>TCL</acronym>, basically because it wasn't Lisp. It looks
+of TCL, basically because it wasn't Lisp. It looks
 a tiny bit like Lisp, but semantically it isn't, and it's not as
 clean.  Then someone showed me an ad where Sun was trying to hire
-somebody to work on <acronym>TCL</acronym> to make it the
+somebody to work on TCL to make it the
 &ldquo;de-facto standard extension language&rdquo; of the world. And I
 thought, &ldquo;We've got to stop that from happening.&rdquo; So we
 started to make Scheme the standard extensibility language for
 GNU. Not Common Lisp, because it was too large. The idea was that we
 would have a Scheme interpreter designed to be linked into
-applications in the same way <acronym>TCL</acronym> was linked into
+applications in the same way TCL was linked into
 applications. We would then recommend that as the preferred
 extensibility package for all GNU programs.</p>
 
@@ -407,12 +407,12 @@ extensibility package for all GNU programs.</p>
 powerful language as a version of Lisp as your primary extensibility
 language.  You can implement other languages by translating them into
 your primary language. If your primary language
-is <acronym>TCL</acronym>, you can't very easily implement Lisp by
-translating it into <acronym>TCL</acronym>. But if your primary
+is TCL, you can't very easily implement Lisp by
+translating it into TCL. But if your primary
 language is Lisp, it's not that hard to implement other things by
 translating them. Our idea was that if each extensible application
 supported Scheme, you could write an implementation
-of <acronym>TCL</acronym> or Python or Perl in Scheme that translates
+of TCL or Python or Perl in Scheme that translates
 that program into Scheme. Then you could load that into any
 application and customize it in your favorite language and it would
 work with other customizations as well.</p>
@@ -558,7 +558,7 @@ of this article.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -573,17 +573,17 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2003, 2007, 2013, 2014 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2003, 2007, 2013, 2014, 2020 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2018/07/30 07:32:29 $
+$Date: 2020/07/26 09:31:02 $
 <!-- timestamp end -->
 </p>
 </div>

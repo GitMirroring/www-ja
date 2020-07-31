@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: devel.html\n"
 "Report-Msgid-Bugs-To: Webmasters <webmasters@gnu.org>\n"
-"POT-Creation-Date: 2020-06-27 06:55+0000\n"
+"POT-Creation-Date: 2020-07-08 16:56+0000\n"
 "PO-Revision-Date: 2014-12-29 22:00+0100\n"
 "Last-Translator: Jоегg Kоhпе <joeko (AT) online [PUNKT] de>\n"
 "Language-Team: www-de <www-de-translations@gnu.org>\n"
@@ -127,11 +127,25 @@ msgstr ""
 "Ihrem Paket zu erstellen und zu pflegen."
 
 #. type: Content of: <p>
+# | Each GNU package <em>name</em> ought to have at least a bug-reporting list
+# | with the canonical name [-<code>bug-<em>name</em>@gnu.org</code>,-]
+# | {+<code>bug-<var>pkgname</var>@gnu.org</code>,+} plus any aliases that may
+# | be useful. Using Savannah, you can create lists for your package with
+# | names like this.  Some packages share the list bug-gnu-utils@gnu.org but
+# | we now encourage packages to set up their own individual lists.
+#, fuzzy
+#| msgid ""
+#| "Each GNU package <em>name</em> ought to have at least a bug-reporting "
+#| "list with the canonical name <code>bug-<em>name</em>@gnu.org</code>, plus "
+#| "any aliases that may be useful. Using Savannah, you can create lists for "
+#| "your package with names like this.  Some packages share the list bug-gnu-"
+#| "utils@gnu.org but we now encourage packages to set up their own "
+#| "individual lists."
 msgid ""
 "Each GNU package <em>name</em> ought to have at least a bug-reporting list "
-"with the canonical name <code>bug-<em>name</em>@gnu.org</code>, plus any "
-"aliases that may be useful. Using Savannah, you can create lists for your "
-"package with names like this.  Some packages share the list bug-gnu-"
+"with the canonical name <code>bug-<var>pkgname</var>@gnu.org</code>, plus "
+"any aliases that may be useful. Using Savannah, you can create lists for "
+"your package with names like this.  Some packages share the list bug-gnu-"
 "utils@gnu.org but we now encourage packages to set up their own individual "
 "lists."
 msgstr ""
@@ -198,10 +212,23 @@ msgid "Web pages"
 msgstr "Webseiten"
 
 #. type: Content of: <p>
+# | The master GNU web server is <a
+# | [-href=\"http://www.gnu.org/\">http://www.gnu.org/</a>.-]
+# | {+href=\"/home.html\">http://www.gnu.org/</a>.+}  We very strongly
+# | recommend that GNU packages use
+# | [-<tt>http://www.gnu.org/software/</tt><i>package</i>-]
+# | {+<code>http://www.gnu.org/software/<var>pkgname</var></code>+} as their
+# | primary home page.
+#, fuzzy
+#| msgid ""
+#| "The master GNU web server is <a href=\"http://www.gnu.org/\">http://www."
+#| "gnu.org/</a>.  We very strongly recommend that GNU packages use "
+#| "<tt>http://www.gnu.org/software/</tt><i>package</i> as their primary home "
+#| "page."
 msgid ""
-"The master GNU web server is <a href=\"http://www.gnu.org/\">http://www.gnu."
-"org/</a>.  We very strongly recommend that GNU packages use <tt>http://www."
-"gnu.org/software/</tt><i>package</i> as their primary home page."
+"The master GNU web server is <a href=\"/home.html\">http://www.gnu.org/</"
+"a>.  We very strongly recommend that GNU packages use <code>http://www.gnu."
+"org/software/<var>pkgname</var></code> as their primary home page."
 msgstr ""
 "Der GNU-Master-Webserver ist <a href=\"/\" class=\"teletype\">http://www.gnu."
 "org/</a>. Wir empfehlen dringend, dass GNU-Pakete als primäre Startseite "
@@ -282,11 +309,23 @@ msgstr ""
 "beschrieben."
 
 #. type: Content of: <p>
+# | On the general login machine, the <a href=\"/software/gsrc/\">gsrc</a>
+# | package developers maintain a hierarchy of the current GNU package
+# | releases [-(<tt>/gd/gnu/gnusys/live</tt>),-]
+# | {+(<code>/gd/gnu/gnusys/live</code>),+} compiled from the original
+# | sources.  To use it, source [-<tt>/gd/gnu/gnusys/live/setup</tt>.-]
+# | {+<code>/gd/gnu/gnusys/live/setup</code>.+}
+#, fuzzy
+#| msgid ""
+#| "On the general login machine, the <a href=\"/software/gsrc/\">gsrc</a> "
+#| "package developers maintain a hierarchy of the current GNU package "
+#| "releases (<tt>/gd/gnu/gnusys/live</tt>), compiled from the original "
+#| "sources.  To use it, source <tt>/gd/gnu/gnusys/live/setup</tt>."
 msgid ""
 "On the general login machine, the <a href=\"/software/gsrc/\">gsrc</a> "
 "package developers maintain a hierarchy of the current GNU package releases "
-"(<tt>/gd/gnu/gnusys/live</tt>), compiled from the original sources.  To use "
-"it, source <tt>/gd/gnu/gnusys/live/setup</tt>."
+"(<code>/gd/gnu/gnusys/live</code>), compiled from the original sources.  To "
+"use it, source <code>/gd/gnu/gnusys/live/setup</code>."
 msgstr ""
 "Auf dem allgemeinen Anmelderechner betreuen die <a href=\"/software/gsrc/\" "
 "hreflang=\"en\" title=\"GNU Source Release Collection\">GNU SRC</a>-"
@@ -343,16 +382,37 @@ msgstr ""
 "enthält)."
 
 #. type: Content of: <p>
+# | Currently it can build software on GNU/Linux [-(<tt>i686</tt>-]
+# | {+(<code>i686</code>+} and [-<tt>x86_64</tt>)-] {+<code>x86_64</code>)+}
+# | as well as FreeBSD, Darwin, Solaris, and Cygwin, and can cross-build for
+# | GNU/Hurd, GNU/Linux on other architectures, and MinGW.  It can provide
+# | code coverage reports produced using LCOV.  In addition to source tarballs
+# | and Nix packages, it can build packages for <code>deb</code>- and
+# | <code>RPM</code>-based distributions.  Packages can be built against the
+# | latest versions of their dependencies; for instance, GnuTLS is built using
+# | GNU&nbsp;libtasn1 and GNU&nbsp;libgcrypt builds corresponding to their
+# | latest revision.
+#, fuzzy
+#| msgid ""
+#| "Currently it can build software on GNU/Linux (<tt>i686</tt> and "
+#| "<tt>x86_64</tt>) as well as FreeBSD, Darwin, Solaris, and Cygwin, and can "
+#| "cross-build for GNU/Hurd, GNU/Linux on other architectures, and MinGW.  "
+#| "It can provide code coverage reports produced using LCOV.  In addition to "
+#| "source tarballs and Nix packages, it can build packages for <code>deb</"
+#| "code>- and <code>RPM</code>-based distributions.  Packages can be built "
+#| "against the latest versions of their dependencies; for instance, GnuTLS "
+#| "is built using GNU&nbsp;libtasn1 and GNU&nbsp;libgcrypt builds "
+#| "corresponding to their latest revision."
 msgid ""
-"Currently it can build software on GNU/Linux (<tt>i686</tt> and <tt>x86_64</"
-"tt>) as well as FreeBSD, Darwin, Solaris, and Cygwin, and can cross-build "
-"for GNU/Hurd, GNU/Linux on other architectures, and MinGW.  It can provide "
-"code coverage reports produced using LCOV.  In addition to source tarballs "
-"and Nix packages, it can build packages for <code>deb</code>- and <code>RPM</"
-"code>-based distributions.  Packages can be built against the latest "
-"versions of their dependencies; for instance, GnuTLS is built using GNU&nbsp;"
-"libtasn1 and GNU&nbsp;libgcrypt builds corresponding to their latest "
-"revision."
+"Currently it can build software on GNU/Linux (<code>i686</code> and "
+"<code>x86_64</code>) as well as FreeBSD, Darwin, Solaris, and Cygwin, and "
+"can cross-build for GNU/Hurd, GNU/Linux on other architectures, and MinGW.  "
+"It can provide code coverage reports produced using LCOV.  In addition to "
+"source tarballs and Nix packages, it can build packages for <code>deb</"
+"code>- and <code>RPM</code>-based distributions.  Packages can be built "
+"against the latest versions of their dependencies; for instance, GnuTLS is "
+"built using GNU&nbsp;libtasn1 and GNU&nbsp;libgcrypt builds corresponding to "
+"their latest revision."
 msgstr ""
 "Derzeit können Software-Builds auf GNU/Linux (i686 und x86_64) als auch "
 "FreeBSD, Darwin, Solaris, Cygwin, Cross-Builds für GNU/Hurd und GNU/Linux "

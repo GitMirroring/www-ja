@@ -39,8 +39,8 @@ link_count=$(sed "s/href[ \t]*=[ \t]*['\"]http/\n&/g;" mal.rec \
   }' | sort -u | wc -l)
 # The page says, "more than $l references", so
 # when e.g. link_count is exactly 350, l should be 300.
-l=$(((link_count - 1)/50))
-l=$((l*50))
+l=$(((link_count - 1)/10))
+l=$((l*10))
 
 # Check if the numbers to put in proprietary.html and
 # free-software-even-more-important.html changed, update the files

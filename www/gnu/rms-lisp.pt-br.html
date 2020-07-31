@@ -62,7 +62,7 @@ entre eles, talvez uma conexão inconsciente. Eu acho que é a natureza do
 jeito que vivemos no AI Lab que levou ao Emacs e fez dele o que se tornou.</p>
 
 <p>O Emacs original não tinha Lisp nele. A linguagem de baixo nível, a
-linguagem não interpretada &ndash; era o Assembler de <abbr>PDP</abbr>-10. O
+linguagem não interpretada &ndash; era o Assembler de PDP-10. O
 interpretador que escrevemos na verdade não foi escrito para o Emacs, foi
 escrito para o <abbr title="Text Editor and COrrector">TECO</abbr>. Era o
 nosso editor de texto, e era uma linguagem de programação extremamente feia,
@@ -85,14 +85,14 @@ as sub-rotinas só podiam ter letras únicas como seus nomes. Foi difícil
 desenvolver programas grandes, então adicionamos código para que eles
 pudessem ter nomes mais longos. Na verdade, havia algumas instalações
 bastante sofisticadas; eu acho que o Lisp obteve seu mecanismo de
-<i>unwind-protect</i> do <abbr>TECO</abbr>.</p>
+<i>unwind-protect</i> do TECO.</p>
 
 <p>Começamos a colocar instalações bastante sofisticadas, todas com a sintaxe
 mais feia que você poderia imaginar, e funcionou &ndash; as pessoas eram
 capazes de escrever programas grandes de qualquer maneira. A lição óbvia foi
-que uma linguagem como <abbr>TECO</abbr>, que não foi projetada para ser uma
-linguagem de programação, era o caminho errado a seguir. A linguagem na qual
-você constrói suas extensões não deve ser pensada como uma linguagem de
+que uma linguagem como TECO, que não foi projetada para ser uma linguagem de
+programação, era o caminho errado a seguir. A linguagem na qual você
+constrói suas extensões não deve ser pensada como uma linguagem de
 programação na reflexão posterior; deve ser projetada como uma linguagem de
 programação. De fato, descobrimos que a melhor linguagem de programação para
 esse propósito era Lisp.</p>
@@ -131,16 +131,16 @@ de modo que partes do editor fossem recursos Lisp embutidos. Essas seriam as
 partes que sentimos que precisávamos otimizar. Esta foi uma técnica que já
 tínhamos praticado conscientemente no Emacs original, porque havia certos
 recursos de alto nível que reimplementamos em linguagem de máquina,
-transformando-os em primitivas do <abbr>TECO</abbr>. Por exemplo, havia uma
-primitiva do <abbr>TECO</abbr> para preencher um parágrafo (na verdade, para
-fazer a maior parte do trabalho de preencher um parágrafo, porque algumas
-das partes menos demoradas do trabalho seriam feitas em um nível mais alto
-por um programa do <abbr>TECO</abbr>). Você poderia fazer o trabalho inteiro
-escrevendo um programa do <abbr>TECO</abbr>, mas isso era muito lento, então
-otimizamos isso colocando parte dele em linguagem de máquina. Usamos a mesma
-ideia aqui (na técnica híbrida), que a maior parte do editor seria escrita
-em Lisp, mas certas partes dele que tinham que rodar particularmente rápido
-seriam escritas em um nível mais baixo.</p>
+transformando-os em primitivas do TECO. Por exemplo, havia uma primitiva do
+TECO para preencher um parágrafo (na verdade, para fazer a maior parte do
+trabalho de preencher um parágrafo, porque algumas das partes menos
+demoradas do trabalho seriam feitas em um nível mais alto por um programa do
+TECO). Você poderia fazer o trabalho inteiro escrevendo um programa do TECO,
+mas isso era muito lento, então otimizamos isso colocando parte dele em
+linguagem de máquina. Usamos a mesma ideia aqui (na técnica híbrida), que a
+maior parte do editor seria escrita em Lisp, mas certas partes dele que
+tinham que rodar particularmente rápido seriam escritas em um nível mais
+baixo.</p>
 
 <p>Portanto, quando escrevi minha segunda implementação do Emacs, segui o mesmo
 tipo de design. A linguagem de baixo nível não era mais linguagem de
@@ -155,16 +155,15 @@ tela, gerenciamento de janelas do editor.</p>
 primeiro foi escrito por James Gosling e foi referido como GosMacs. Uma
 coisa estranha aconteceu com ele. No começo, ele parecia influenciado pelo
 mesmo espírito de compartilhamento e cooperação do Emacs original. Eu lancei
-pela primeira vez o Emacs original ao público no <abbr>MIT</abbr>. Alguém
-queria portá-lo para rodar no Twenex &ndash; originalmente rodava apenas no
-Sistema de Compartilhamento de Tempo Incompatível (<abbr title="Incompatible
-Timesharing System">ITS</abbr>) que usávamos no <abbr>MIT</abbr>. Eles o
-levaram para o Twenex, o que significava que havia algumas centenas de
-instalações em todo o mundo que poderiam usá-lo. Nós começamos a
-distribuí-lo para eles, com a regra de que “você tinha que mandar de volta
-todos os seus aprimoramentos” para que todos pudéssemos nos
-beneficiar. Ninguém nunca tentou impor isso, mas até onde eu sei, as pessoas
-cooperaram.</p>
+pela primeira vez o Emacs original ao público no MIT. Alguém queria portá-lo
+para rodar no Twenex &ndash; originalmente rodava apenas no Sistema de
+Compartilhamento de Tempo Incompatível (<abbr title="Incompatible
+Timesharing System">ITS</abbr>) que usávamos no MIT. Eles o levaram para o
+Twenex, o que significava que havia algumas centenas de instalações em todo
+o mundo que poderiam usá-lo. Nós começamos a distribuí-lo para eles, com a
+regra de que “você tinha que mandar de volta todos os seus aprimoramentos”
+para que todos pudéssemos nos beneficiar. Ninguém nunca tentou impor isso,
+mas até onde eu sei, as pessoas cooperaram.</p>
 
 <p>Gosling, a princípio, pareceu participar desse espírito. Ele escreveu em um
 manual que ele chamou o programa Emacs, esperando que outros na comunidade o
@@ -203,12 +202,12 @@ reexibição. É uma coisa bastante conveniente.</p>
 <p>Este segundo programa Emacs era “software livre” no sentido moderno do termo
 &ndash; foi parte de uma campanha política explícita para desenvolver
 software livre. A essência dessa campanha era que todos deveriam ser livres
-para fazer as coisas que fazíamos antigamente no <abbr>MIT</abbr>,
-trabalhando juntos em software e trabalhando com quem quisesse trabalhar
-conosco. Essa é a base para o movimento do software livre &ndash; a
-experiência que tive, a vida que vivi no AI Lab do <abbr>MIT</abbr> de estar
-trabalhando no conhecimento humano, e não estar no caminho impedindo as
-pessoas de usar e disseminar ainda mais o conhecimento humano.</p>
+para fazer as coisas que fazíamos antigamente no MIT, trabalhando juntos em
+software e trabalhando com quem quisesse trabalhar conosco. Essa é a base
+para o movimento do software livre &ndash; a experiência que tive, a vida
+que vivi no AI Lab do MIT de estar trabalhando no conhecimento humano, e não
+estar no caminho impedindo as pessoas de usar e disseminar ainda mais o
+conhecimento humano.</p>
 
 <p>Na época, você poderia construir um computador com a mesma faixa de preço de
 outros computadores que não fossem feitos para rodar Lisp, exceto que ele
@@ -216,8 +215,8 @@ executaria o Lisp muito mais rápido do que os outros, e com a verificação de
 tipo completa em todas as operações também. Computadores comuns normalmente
 o forçavam a optar pela velocidade de execução e boa verificação da
 digitação. Então, sim, você poderia ter um compilador Lisp e rodar seus
-programas rapidamente, mas quando eles tentavam pegar o <tt>car</tt> de um
-número, ele obtinha resultados absurdos e eventualmente falhava em algum
+programas rapidamente, mas quando eles tentavam pegar o <code>car</code> de
+um número, ele obtinha resultados absurdos e eventualmente falhava em algum
 ponto.</p>
 
 <p>A máquina Lisp era capaz de executar instruções tão rápido quanto as outras
@@ -274,32 +273,30 @@ de cara no chão, eles começaram a procurar maneiras de destruí-la.</p>
 laboratório. O abandono aconteceu quando a Symbolics contratou todos os
 hackers, exceto eu e os poucos que trabalhavam na LMI em meio período. Então
 eles invocaram uma regra e eliminaram pessoas que trabalhavam em meio
-período para o <abbr>MIT</abbr>, então tiveram que sair completamente,
-restando apenas eu. O AI Lab estava agora indefeso. E o <abbr>MIT</abbr> fez
-um acordo muito tolo com essas duas empresas. Foi um contrato de três vias
-em que ambas as empresas licenciaram o uso de fontes do sistema de máquinas
-Lisp. Essas empresas foram obrigadas a deixar o <abbr>MIT</abbr> usar suas
-mudanças. Mas não disse no contrato que o <abbr>MIT</abbr> tinha o direito
-de colocá-los nos sistemas de máquinas <abbr>MIT</abbr> Lisp que ambas as
-empresas tinham licenciado. Ninguém previra que o grupo de hackers do AI Lab
-seria aniquilado, mas foi.</p>
+período para o MIT, então tiveram que sair completamente, restando apenas
+eu. O AI Lab estava agora indefeso. E o MIT fez um acordo muito tolo com
+essas duas empresas. Foi um contrato de três vias em que ambas as empresas
+licenciaram o uso de fontes do sistema de máquinas Lisp. Essas empresas
+foram obrigadas a deixar o MIT usar suas mudanças. Mas não disse no contrato
+que o MIT tinha o direito de colocá-los nos sistemas de máquinas MIT Lisp
+que ambas as empresas tinham licenciado. Ninguém previra que o grupo de
+hackers do AI Lab seria aniquilado, mas foi.</p>
 
 <p> Então, a Symbolics criou um plano <a href="#foot-4">(4)</a>. Eles disseram
 para o laboratório, “Continuaremos a disponibilizar nossas alterações no
 sistema para você usar, mas você não pode colocá-las no sistema da máquina
-Lisp do <abbr>MIT</abbr>. Em vez disso, daremos acesso ao sistema de máquina
-Lisp da Symbolics e você poderá executá-lo, mas isso é tudo que você pode
-fazer.”</p>
+Lisp do MIT. Em vez disso, daremos acesso ao sistema de máquina Lisp da
+Symbolics e você poderá executá-lo, mas isso é tudo que você pode fazer.”</p>
 
 <p>Isso, na verdade, significava que eles precisavam escolher um lado e, ou
-usar a versão <abbr>MIT</abbr> do sistema ou a versão da Symbolics. A
-depender da escolha que fizéssemos, seria determinado para qual sistema
-nossas melhorias iriam. Se trabalhássemos e melhorássemos a versão da
-Symbolics, estaríamos apoiando a Symbolics sozinha. Se usássemos e
-melhorássemos a versão do sistema do <abbr>MIT</abbr>, estaríamos
-disponibilizando o trabalho para ambas as empresas, mas a Symbolics viu que
-estaríamos apoiando a LMI porque estaríamos ajudando-a a continuar
-existindo. Então não nos permitiram mais ser neutros.</p>
+usar a versão MIT do sistema ou a versão da Symbolics. A depender da escolha
+que fizéssemos, seria determinado para qual sistema nossas melhorias
+iriam. Se trabalhássemos e melhorássemos a versão da Symbolics, estaríamos
+apoiando a Symbolics sozinha. Se usássemos e melhorássemos a versão do
+sistema do MIT, estaríamos disponibilizando o trabalho para ambas as
+empresas, mas a Symbolics viu que estaríamos apoiando a LMI porque
+estaríamos ajudando-a a continuar existindo. Então não nos permitiram mais
+ser neutros.</p>
 
 <p>Até aquele momento, eu não havia tomado o lado de nenhuma das duas empresas,
 embora isso me fizesse sentir infeliz ao ver o que havia acontecido com
@@ -323,11 +320,11 @@ acabava e não ia desaparecer <a href="#foot-7">(7)</a>. Enquanto isso, era
 hora de começar a construir uma nova comunidade para substituir aquela que
 as ações da Symbolics e outros haviam eliminado.</p>
 
-<p>A comunidade Lisp nos anos 70 não se limitou ao AI Lab do <abbr>MIT</abbr>,
-e os hackers não estavam todos no <abbr>MIT</abbr>. A guerra que a Symbolics
-iniciou foi o que acabou com o <abbr>MIT</abbr>, mas havia outros eventos
-acontecendo na época. Havia pessoas desistindo da cooperação, e juntos eles
-acabaram com a comunidade e não sobrou muito.</p>
+<p>A comunidade Lisp nos anos 70 não se limitou ao AI Lab do MIT, e os hackers
+não estavam todos no MIT. A guerra que a Symbolics iniciou foi o que acabou
+com o MIT, mas havia outros eventos acontecendo na época. Havia pessoas
+desistindo da cooperação, e juntos eles acabaram com a comunidade e não
+sobrou muito.</p>
 
 <p>Quando parei de punir a Symbolics, tive que descobrir o que fazer em
 seguida. Eu tinha que fazer um sistema operacional livre, isso estava claro
@@ -384,30 +381,28 @@ facilmente extensível, como o editor. A questão era o que deveria ser.</p>
 
 <p>Na época, a <abbr title="Tool Command Language">TCL</abbr> estava sendo
 intensamente utilizada para essa finalidade. Eu tinha uma opinião muito ruim
-sobre a <abbr>TCL</abbr>, basicamente porque não era Lisp. Se parece um
-pouco com Lisp, mas semanticamente não é, e não é tão limpa. Então, alguém
-me mostrou um anúncio em que a Sun estava tentando contratar alguém para
-trabalhar em <abbr>TCL</abbr> para torná-la a “linguagem de extensão padrão
-de fato” do mundo. E eu pensei: “Temos que impedir que isso aconteça”. Então
-começamos a fazer do Scheme a linguagem de extensibilidade padrão do
-GNU. Não Common Lisp, porque era muito grande. A ideia era que teríamos um
-interpretador Scheme projetado para ser vinculado a aplicativos da mesma
-forma que a <abbr>TCL</abbr> estava vinculada a aplicativos. Recomendaríamos
-então que ela fosse o pacote de extensibilidade preferido para todos os
-programas GNU.</p>
+sobre a TCL, basicamente porque não era Lisp. Se parece um pouco com Lisp,
+mas semanticamente não é, e não é tão limpa. Então, alguém me mostrou um
+anúncio em que a Sun estava tentando contratar alguém para trabalhar em TCL
+para torná-la a “linguagem de extensão padrão de fato” do mundo. E eu
+pensei: “Temos que impedir que isso aconteça”. Então começamos a fazer do
+Scheme a linguagem de extensibilidade padrão do GNU. Não Common Lisp, porque
+era muito grande. A ideia era que teríamos um interpretador Scheme projetado
+para ser vinculado a aplicativos da mesma forma que a TCL estava vinculada a
+aplicativos. Recomendaríamos então que ela fosse o pacote de extensibilidade
+preferido para todos os programas GNU.</p>
 
 <p>Há um benefício interessante que você pode obter usando uma linguagem tão
 poderosa quanto uma versão do Lisp como sua principal linguagem de
 extensibilidade. Você pode implementar outras linguagens traduzindo-as em
-sua linguagem principal. Se a sua linguagem principal é a <abbr>TCL</abbr>,
-você não pode implementar facilmente o Lisp traduzindo-o para o
-<abbr>TCL</abbr>. Mas se a sua linguagem principal é o Lisp, não é tão
-difícil implementar outras coisas traduzindo-as. Nossa ideia era que, se
-cada aplicativo extensível suportasse o Scheme, você poderia escrever uma
-implementação da <abbr>TCL</abbr> ou Python ou Perl no Scheme que traduz
-esse programa em Scheme. Em seguida, você poderia carregá-lo em qualquer
-aplicativo e personalizá-lo em seu idioma favorito e também funcionaria com
-outras personalizações.</p>
+sua linguagem principal. Se a sua linguagem principal é a TCL, você não pode
+implementar facilmente o Lisp traduzindo-o para o TCL. Mas se a sua
+linguagem principal é o Lisp, não é tão difícil implementar outras coisas
+traduzindo-as. Nossa ideia era que, se cada aplicativo extensível suportasse
+o Scheme, você poderia escrever uma implementação da TCL ou Python ou Perl
+no Scheme que traduz esse programa em Scheme. Em seguida, você poderia
+carregá-lo em qualquer aplicativo e personalizá-lo em seu idioma favorito e
+também funcionaria com outras personalizações.</p>
 
 <p>Enquanto as linguagens de extensibilidade forem fracas, os usuários terão
 que usar apenas a linguagem que você forneceu. O que significa que as
@@ -559,7 +554,7 @@ traduções das páginas deste site.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -573,25 +568,27 @@ traduções das páginas deste site.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2003, 2007, 2013, 2014 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2003, 2007, 2013, 2014, 2020 Free Software Foundation, Inc.</p>
 
 <p>Esta página está licenciada sob uma licença <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/deed.pt_BR">Creative
-Commons Atribuição-SemDerivações 3.0 Estados Unidos</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/deed.pt_BR">Creative
+Commons Atribuição-SemDerivações 4.0 Internacional</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.pt-br.html" -->
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
-Traduzido por: Rafael Fontenelle <a
+Traduzido por:
+Rafael Fontenelle <a
 href="mailto:rafaelff@gnome.org">&lt;rafaelff@gnome.org&gt;</a>,
-2018.Revisão: Cassiano Reinert Novais dos Santos <a
+2018-2020<br />
+Revisado por: Cassiano Reinert Novais dos Santos <a
 href="mailto:caco@member.fsf.org">&lt;caco@member.fsf.org&gt;</a>, 2019.</div>
 
 <p class="unprintable"><!-- timestamp start -->
 Última atualização:
 
-$Date: 2020/05/22 22:05:08 $
+$Date: 2020/07/25 20:00:28 $
 
 <!-- timestamp end -->
 </p>

@@ -67,18 +67,17 @@ naturaleza de la forma de vida que llevábamos en el Laboratorio de
 Inteligencia Artificial lo que condujo a Emacs e hizo de él lo que fue.</p>
 
 <p>El Emacs original no incluía Lisp. Su lenguaje, de más bajo nivel y no
-interpretado, era Ensamblador del <abbr>PDP</abbr>-10. El intérprete que
-escribimos nosotros en realidad no fue escrito para Emacs, sino para
-<acronym title="Text Editor and COrrector"
-lang="en">TECO</acronym>. <acronym>TECO</acronym> era nuestro editor de
-textos y era un lenguaje de programación extremadamente feo, no podía haber
-sido más feo. La razón era que no fue diseñado para ser un lenguaje de
-programación, sino como un lenguaje de órdenes y un editor de textos. Había
-órdenes como «5l», que significaba «mover cinco líneas», o «i» seguido de
-una cadena de caracteres y después ESC para insertar esa cadena de
-caracteres. Podría escribir una cadena de caracteres que fuera una secuencia
-de órdenes, lo que se llamaba una cadena de órdenes, terminada con ESC ESC,
-y sería ejecutada.</p>
+interpretado, era Ensamblador del PDP-10. El intérprete que escribimos
+nosotros en realidad no fue escrito para Emacs, sino para <abbr title="Text
+Editor and COrrector" lang="en">TECO</abbr>. <abbr>TECO</abbr> era nuestro
+editor de textos y era un lenguaje de programación extremadamente feo, no
+podía haber sido más feo. La razón era que no fue diseñado para ser un
+lenguaje de programación, sino como un lenguaje de órdenes y un editor de
+textos. Había órdenes como «5l», que significaba «mover cinco líneas», o «i»
+seguido de una cadena de caracteres y después ESC para insertar esa cadena
+de caracteres. Podría escribir una cadena de caracteres que fuera una
+secuencia de órdenes, lo que se llamaba una cadena de órdenes, terminada con
+ESC ESC, y sería ejecutada.</p>
 
 <p>Bien. La gente quería extender este lenguaje con elementos útiles para la
 programación, así que añadió algunos. Por ejemplo, uno de los primeros fue
@@ -92,17 +91,17 @@ limitación era difícil escribir programas grandes, así que añadimos código
 que permitió que pudieran tener nombres más largos. De hecho, había algunos
 mecanismos bastante sofisticados; creo que Lisp tomó su mecanismo <span
 style="font-style:italic;">unwind-protect</span>, llamémosle,
-«de-aplicación-abierta», de <acronym>TECO</acronym>.</p>
+«de-aplicación-abierta», de TECO.</p>
 
 <p>Empezamos a añadir otros mecanismos sofisticados, todos ellos con la
 sintaxis más horrible que puedan imaginar, y funcionó, por lo menos la gente
 fue capaz de escribir programas extensos con él. La lección obvia fue que
-utilizar un lenguaje como <acronym>TECO</acronym>, que no había sido
-diseñado como lenguaje de programación, fue una opción equivocada. El
-lenguaje sobre el que construye sus extensiones no debería ser considerado
-como un lenguaje de programación a posteriori, sino que debería ser diseñado
-como un lenguaje de programación desde un principio. De hecho, descubrimos
-que el mejor lenguaje de programación para ese propósito era Lisp.</p>
+utilizar un lenguaje como TECO, que no había sido diseñado como lenguaje de
+programación, fue una opción equivocada. El lenguaje sobre el que construye
+sus extensiones no debería ser considerado como un lenguaje de programación
+a posteriori, sino que debería ser diseñado como un lenguaje de programación
+desde un principio. De hecho, descubrimos que el mejor lenguaje de
+programación para ese propósito era Lisp.</p>
 
 <p>Fue Bernie Greenberg quien descubrió que lo era <a href="#foot-2">(2)</a>
 . Escribió una versión de Emacs en Multics MacLisp, y programó sus órdenes
@@ -140,13 +139,12 @@ intérprete de Lisp. Estos fragmentos serían todas aquellas partes que
 consideráramos que teníamos que optimizar. Ya habíamos utilizado esta
 técnica en el Emacs original, cuando reescribimos en lenguaje máquina
 algunas funciones de nivel relativamente alto, transformándolas en
-primitivas <acronym>TECO</acronym>. Por ejemplo, había una primitiva
-<acronym>TECO</acronym> para rellenar un párrafo (en realidad, para hacer
-casi todo el trabajo necesario para rellenar un párrafo, porque algunas de
-las tareas que menos tiempo consumían eran realizadas en un nivel superior
-por un programa <acronym>TECO</acronym>). Se podría haber hecho todo el
-trabajo con un programa <acronym>TECO</acronym>, pero habría resultado
-demasiado lento, por eso lo optimizamos escribiendo parte de él en lenguaje
+primitivas TECO. Por ejemplo, había una primitiva TECO para rellenar un
+párrafo (en realidad, para hacer casi todo el trabajo necesario para
+rellenar un párrafo, porque algunas de las tareas que menos tiempo consumían
+eran realizadas en un nivel superior por un programa TECO). Se podría haber
+hecho todo el trabajo con un programa TECO, pero habría resultado demasiado
+lento, por eso lo optimizamos escribiendo parte de él en lenguaje
 máquina. Esa misma idea es la que usamos aquí (en la técnica híbrida):
 escribimos la mayoría del editor en Lisp, pero escribimos en un nivel
 inferior algunas partes que tenían que ejecutarse particularmente rápido.</p>
@@ -165,14 +163,14 @@ ventanas del editor.</p>
 Unix. El primero lo escribió James Gosling, y era conocido como GosMacs. Con
 James ocurrió algo extraño. Al principio parecía estar influido por el mismo
 espíritu de participación y cooperación del Emacs original. En primer lugar
-liberé el Emacs original para personal del <abbr>MIT</abbr>. Alguien quería
-adaptarlo para su ejecución en Twenex, inicialmente sólo se podía ejecutar
-sobre el <span style="font-style:italic;">Incompatible Timesharing
-System</span> [sistema de tiempo compartido incompatible] que usábamos en el
-<abbr>MIT</abbr>. Lo adaptaron a Twenex, lo cual significaba que había unos
-pocos cientos de instalaciones alrededor del mundo que podían,
-potencialmente, usarlo. Empezamos a distribuírselo junto con la norma de que
-«usted debía enviarnos todas sus mejoras» para que así todos nos pudiéramos
+liberé el Emacs original para personal del MIT. Alguien quería adaptarlo
+para su ejecución en Twenex, inicialmente sólo se podía ejecutar sobre el
+<span style="font-style:italic;">Incompatible Timesharing System</span>
+[sistema de tiempo compartido incompatible] que usábamos en el MIT. Lo
+adaptaron a Twenex, lo cual significaba que había unos pocos cientos de
+instalaciones alrededor del mundo que podían, potencialmente,
+usarlo. Empezamos a distribuírselo junto con la norma de que «usted debía
+enviarnos todas sus mejoras» para que así todos nos pudiéramos
 beneficiar. Nadie intentó nunca hacer cumplir esta norma pero, hasta donde
 yo sé, la gente cooperaba.</p>
 
@@ -217,12 +215,12 @@ style="font-style:italic;">redisplay</span>. Es algo muy práctico.</p>
 <p>Este segundo Emacs era «software libre» en el sentido moderno del término:
 formaba parte de una campaña política explícita para la elaboración de
 software libre. La esencia de la campaña era que todo el mundo debería tener
-la libertad de hacer lo que nosotros hacíamos en el <abbr>MIT</abbr> en los
-viejos tiempos: trabajar conjuntamente en el software y colaborar con todo
-el que quisiera trabajar con nosotros. Esta es la base del movimiento por el
+la libertad de hacer lo que nosotros hacíamos en el MIT en los viejos
+tiempos: trabajar conjuntamente en el software y colaborar con todo el que
+quisiera trabajar con nosotros. Esta es la base del movimiento por el
 software libre, la experiencia que tuve, la vida que viví en el Laboratorio
-de Inteligencia Artificial del <abbr>MIT</abbr>: trabajar para el
-conocimiento, y no obstaculizar su uso ni su expansión.</p>
+de Inteligencia Artificial del MIT: trabajar para el conocimiento, y no
+obstaculizar su uso ni su expansión.</p>
 
 <p>En esa época, podía construir un ordenador por un precio similar al de otros
 ordenadores que no estaban pensados para usar Lisp, en el cual Lisp se
@@ -230,8 +228,8 @@ ejecutaría mucho más rápido y que incluiría validación de tipos en cada
 operación. Los ordenadores normales típicamente le forzaban a elegir entre
 velocidad de ejecución y buena validación de tipos. O sea que sí, podía
 tener un compilador de Lisp y ejecutar sus programas con velocidad, pero
-cuando sus programas intentaban tomar <tt>car</tt> de un número, obtenían
-resultados absurdos y terminaban por fallar o bloquearse.</p>
+cuando sus programas intentaban tomar <code>car</code> de un número,
+obtenían resultados absurdos y terminaban por fallar o bloquearse.</p>
 
 <p>La máquina Lisp podía ejecutar instrucciones aproximadamente a la misma
 velocidad que esas otras máquinas, pero cada instrucción validaría los tipos
@@ -288,34 +286,31 @@ destruirla.</p>
 nuestro laboratorio. El abandono tuvo lugar cuando Symbolics se llevó a
 todos los hackers, excepto a los pocos que trabajaban a tiempo parcial en
 LMI y a mí mismo. Luego apelaron a una norma y eliminaron a la gente que
-trabajaba a tiempo parcial para el <abbr>MIT</abbr>, que tuvo que marcharse,
-lo cual me dejo sólo a mí. En ese momento el Laboratorio de Inteligencia
-Artificial estaba indefenso. Y, además, el <abbr>MIT</abbr> había llegado a
-un acuerdo muy poco sensato con esas dos empresas. Era un contrato a tres
-bandas por el que ambas empresas autorizaban el uso de las fuentes del
-sistema de la máquina Lisp. Estas empresas debían permitir al
-<abbr>MIT</abbr> usar sus modificaciones. Pero el contrato no decía que el
-<abbr>MIT</abbr> tuviera derecho a instalarlas en las máquinas Lisp para
-cuyo uso le habían otorgado licencia ambas empresas. Nadie había previsto
-que el grupo de hackers del Laboratorio de Inteligencia Artificial sería
-aniquilado, pero lo fue.</p>
+trabajaba a tiempo parcial para el MIT, que tuvo que marcharse, lo cual me
+dejo sólo a mí. En ese momento el Laboratorio de Inteligencia Artificial
+estaba indefenso. Y, además, el MIT había llegado a un acuerdo muy poco
+sensato con esas dos empresas. Era un contrato a tres bandas por el que
+ambas empresas autorizaban el uso de las fuentes del sistema de la máquina
+Lisp. Estas empresas debían permitir al MIT usar sus modificaciones. Pero el
+contrato no decía que el MIT tuviera derecho a instalarlas en las máquinas
+Lisp para cuyo uso le habían otorgado licencia ambas empresas. Nadie había
+previsto que el grupo de hackers del Laboratorio de Inteligencia Artificial
+sería aniquilado, pero lo fue.</p>
 
 <p> A Symbolics se le ocurrió un plan <a href="#foot-4">(4)</a>. Dijeron al
 laboratorio: «seguiremos permitiéndoles que usen nuestras modificaciones al
-sistema, pero no podrán instalarlas en la máquina Lisp del
-<abbr>MIT</abbr>. En su lugar, les daremos acceso al sistema de la máquina
-Lisp de Symbolics, y podrán ejecutarlo, pero eso será todo lo que podrán
-hacer».</p>
+sistema, pero no podrán instalarlas en la máquina Lisp del MIT. En su lugar,
+les daremos acceso al sistema de la máquina Lisp de Symbolics, y podrán
+ejecutarlo, pero eso será todo lo que podrán hacer».</p>
 
 <p>Esto, en la práctica, significaba que nos exigían posicionarnos en un bando
-y utilizar, o bien la versión del <abbr>MIT</abbr> del sistema, o bien la
-versión de Symbolics. Nuestra decisión determinaría a qué sistema irían
-nuestras mejoras. Si mejorábamos la versión de Symbolics, estaríamos
-apoyando a Symbolics exclusivamente. Si utilizábamos y mejorábamos la
-versión del sistema del <abbr>MIT</abbr>, ambas empresas tendrían acceso a
-nuestro trabajo. Pero Symbolics vio que estaríamos dando apoyo a LMI porque
-estaríamos ayudando a que siguiera existiendo. Así, no se nos permitió
-seguir siendo neutrales.</p>
+y utilizar, o bien la versión del MIT del sistema, o bien la versión de
+Symbolics. Nuestra decisión determinaría a qué sistema irían nuestras
+mejoras. Si mejorábamos la versión de Symbolics, estaríamos apoyando a
+Symbolics exclusivamente. Si utilizábamos y mejorábamos la versión del
+sistema del MIT, ambas empresas tendrían acceso a nuestro trabajo. Pero
+Symbolics vio que estaríamos dando apoyo a LMI porque estaríamos ayudando a
+que siguiera existiendo. Así, no se nos permitió seguir siendo neutrales.</p>
 
 <p>Hasta ese momento yo no había tomado partido por ninguna de las dos
 empresas, aunque me entristecía ver lo que le había ocurrido a nuestra
@@ -342,10 +337,10 @@ una nueva comunidad que reemplazara a la que las acciones suyas y de otros
 exterminaron.</p>
 
 <p>La comunidad Lisp en los setenta no estaba limitada al Laboratorio de
-Inteligencia Artificial del <abbr>MIT</abbr>, y no todos los hackers estaban
-en el <abbr>MIT</abbr>. La guerra iniciada por Symbolics fue lo que aniquiló
-el <abbr>MIT</abbr>, pero había otras actividades en marcha. Había gente que
-abandonó la cooperación, y esto también contribuyó a extinguir la comunidad.</p>
+Inteligencia Artificial del MIT, y no todos los hackers estaban en el
+MIT. La guerra iniciada por Symbolics fue lo que aniquiló el MIT, pero había
+otras actividades en marcha. Había gente que abandonó la cooperación, y esto
+también contribuyó a extinguir la comunidad.</p>
 
 <p>Una vez que dejé de castigar a Symbolics, tuve que pensar qué hacer a
 continuación. Tenía que hacer un sistema operativo libre, eso estaba
@@ -404,32 +399,31 @@ escritorio gráfico. Teníamos claro que queríamos un lenguaje de programación
 que hiciera fácilmente extensibles, como el editor, los programas accesibles
 desde el escritorio. La cuestión era cuál.</p>
 
-<p>En aquel momento, <acronym title="Tool Command Language"
-lang="en">TCL</acronym> estaba recibiendo un fuerte impulso como lenguaje a
-utilizar para este propósito. Yo tenía una opinión muy negativa de
-<acronym>TCL</acronym>, básicamente porque no era Lisp. Tiene un ligerísimo
-parecido con Lisp, pero no semánticamente, y no es tan limpio. Después, me
-mostraron un anuncio en el que Sun ofrecía un puesto de trabajo para
-trabajar con <acronym>TCL</acronym> y hacer de él el «lenguaje de extensión
-estándar, de facto» en el mundo. Y pensé: «Tenemos que evitar que eso llegue
-a ocurrir.». Así que empezamos a hacer de Scheme el lenguaje para
+<p>En aquel momento, <abbr title="Tool Command Language" lang="en">TCL</abbr>
+estaba recibiendo un fuerte impulso como lenguaje a utilizar para este
+propósito. Yo tenía una opinión muy negativa de TCL, básicamente porque no
+era Lisp. Tiene un ligerísimo parecido con Lisp, pero no semánticamente, y
+no es tan limpio. Después, me mostraron un anuncio en el que Sun ofrecía un
+puesto de trabajo para trabajar con TCL y hacer de él el «lenguaje de
+extensión estándar, de facto» en el mundo. Y pensé: «Tenemos que evitar que
+eso llegue a ocurrir.». Así que empezamos a hacer de Scheme el lenguaje para
 extensiones estándar para GNU. No Common Lisp, porque era demasiado
 voluminoso. La idea era tener un intérprete Scheme diseñado para ser
 enlazado en las aplicaciones de la misma manera que se enlazaba
-<acronym>TCL</acronym>. Entonces lo recomendaríamos como el paquete para
-extensiones prefererido para todos los programas GNU.</p>
+TCL. Entonces lo recomendaríamos como el paquete para extensiones
+prefererido para todos los programas GNU.</p>
 
 <p>Usted puede obtener un beneficio interesante del uso de un lenguaje tan
 potente como un dialecto de Lisp como su lenguaje primario de extensión:
 puede implementar otros lenguajes traduciéndolos a su lenguaje primario. Si
-su lenguaje primario es <acronym>TCL</acronym>, usted no podrá implementar
-Lisp fácilmente mediante su traducción a <acronym>TCL</acronym>. Pero si su
-lenguaje primario es Lisp, no es tan difícil implementar otros lenguajes
-traduciéndolos. Nuestra idea era que si cada aplicación extensible admitía
-Scheme, usted podría escribir una implementación de <acronym>TCL</acronym> o
-Python o Perl en Scheme que tradujera los programas en esos lenguajes a
-Scheme. Entonces, usted podría cargar su traductor en cualquier aplicación y
-extender dicha aplicación usando su lenguaje favorito.</p>
+su lenguaje primario es TCL, usted no podrá implementar Lisp fácilmente
+mediante su traducción a TCL. Pero si su lenguaje primario es Lisp, no es
+tan difícil implementar otros lenguajes traduciéndolos. Nuestra idea era que
+si cada aplicación extensible admitía Scheme, usted podría escribir una
+implementación de TCL o Python o Perl en Scheme que tradujera los programas
+en esos lenguajes a Scheme. Entonces, usted podría cargar su traductor en
+cualquier aplicación y extender dicha aplicación usando su lenguaje
+favorito.</p>
 
 <p>Mientras los lenguajes de extensión sean débiles, los usuarios sólo pueden
 usar los lenguajes proporcionados por el programador. Lo que significa que a
@@ -596,7 +590,7 @@ el envío de traducciones de las páginas de este sitio web.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -610,11 +604,11 @@ el envío de traducciones de las páginas de este sitio web.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2003, 2007, 2013, 2014 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2003, 2007, 2013, 2014, 2020 Free Software Foundation, Inc.</p>
 
 <p>Esta página está bajo licencia <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/deed.es_ES">Creative
-Commons Reconocimiento-SinObraDerivada 3.0 Estados Unidos de América</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/deed.es_ES">Creative
+Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.es.html" -->
 <div class="translators-credits">
@@ -625,7 +619,7 @@ Commons Reconocimiento-SinObraDerivada 3.0 Estados Unidos de América</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2020/05/03 09:59:57 $
+$Date: 2020/07/07 17:59:36 $
 
 <!-- timestamp end -->
 </p>

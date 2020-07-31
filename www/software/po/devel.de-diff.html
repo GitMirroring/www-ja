@@ -67,7 +67,7 @@ developers to create and manage mailing lists dedicated to their
 package.&lt;/p&gt;
 
 &lt;p&gt;Each GNU package &lt;em&gt;name&lt;/em&gt; ought to have at least a bug-reporting
-list with the canonical name &lt;code&gt;bug-&lt;em&gt;name&lt;/em&gt;@gnu.org&lt;/code&gt;,
+list with the canonical name <span class="removed"><del><strong>&lt;code&gt;bug-&lt;em&gt;name&lt;/em&gt;@gnu.org&lt;/code&gt;,</strong></del></span> <span class="inserted"><ins><em>&lt;code&gt;bug-&lt;var&gt;pkgname&lt;/var&gt;@gnu.org&lt;/code&gt;,</em></ins></span>
 plus any aliases that may be useful. Using Savannah, you can create
 lists for your package with names like this.  Some packages share the
 list bug-gnu-utils@gnu.org but we now encourage packages to set up their
@@ -95,9 +95,11 @@ list.&lt;/p&gt;
 &lt;h3 id="WebServer"&gt;Web pages&lt;/h3&gt;
 
 &lt;p&gt;The master GNU web server is &lt;a
-href="http://www.gnu.org/"&gt;http://www.gnu.org/&lt;/a&gt;.  We very strongly
+<span class="removed"><del><strong>href="http://www.gnu.org/"&gt;http://www.gnu.org/&lt;/a&gt;.</strong></del></span>
+<span class="inserted"><ins><em>href="/home.html"&gt;http://www.gnu.org/&lt;/a&gt;.</em></ins></span>  We very strongly
 recommend that GNU packages use
-&lt;tt&gt;http://www.gnu.org/software/&lt;/tt&gt;&lt;i&gt;package&lt;/i&gt; as their primary
+<span class="removed"><del><strong>&lt;tt&gt;http://www.gnu.org/software/&lt;/tt&gt;&lt;i&gt;package&lt;/i&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;code&gt;http://www.gnu.org/software/&lt;var&gt;pkgname&lt;/var&gt;&lt;/code&gt;</em></ins></span> as their primary
 home page.&lt;/p&gt;
 
 &lt;p&gt;Using Savannah, developers can create and maintain their own pages at
@@ -135,8 +137,8 @@ machines&lt;/a&gt; are written separately.&lt;/p&gt;
 
 &lt;p&gt;On the general login machine, the &lt;a href="/software/gsrc/"&gt;gsrc&lt;/a&gt;
 package developers maintain a hierarchy of the current GNU package
-releases (&lt;tt&gt;/gd/gnu/gnusys/live&lt;/tt&gt;), compiled from the original
-sources.  To use it, source &lt;tt&gt;/gd/gnu/gnusys/live/setup&lt;/tt&gt;.&lt;/p&gt;
+releases <span class="removed"><del><strong>(&lt;tt&gt;/gd/gnu/gnusys/live&lt;/tt&gt;),</strong></del></span> <span class="inserted"><ins><em>(&lt;code&gt;/gd/gnu/gnusys/live&lt;/code&gt;),</em></ins></span> compiled from the original
+sources.  To use it, source <span class="removed"><del><strong>&lt;tt&gt;/gd/gnu/gnusys/live/setup&lt;/tt&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;code&gt;/gd/gnu/gnusys/live/setup&lt;/code&gt;.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;You can also &lt;a
 href="http://www.fsf.org/about/systems/sending-mail-via-fencepost"&gt;use a
@@ -161,8 +163,9 @@ or change in their dependencies, whichever comes first (dependencies
 itself contains recent released versions of GCC, GNU&nbsp;make,
 etc.)&lt;/p&gt;
 
-&lt;p&gt;Currently it can build software on GNU/Linux (&lt;tt&gt;i686&lt;/tt&gt; and
-&lt;tt&gt;x86_64&lt;/tt&gt;) as well as FreeBSD, Darwin, Solaris, and Cygwin, and
+&lt;p&gt;Currently it can build software on GNU/Linux <span class="removed"><del><strong>(&lt;tt&gt;i686&lt;/tt&gt;</strong></del></span> <span class="inserted"><ins><em>(&lt;code&gt;i686&lt;/code&gt;</em></ins></span> and
+<span class="removed"><del><strong>&lt;tt&gt;x86_64&lt;/tt&gt;)</strong></del></span>
+<span class="inserted"><ins><em>&lt;code&gt;x86_64&lt;/code&gt;)</em></ins></span> as well as FreeBSD, Darwin, Solaris, and Cygwin, and
 can cross-build for GNU/Hurd, GNU/Linux on other architectures, and
 MinGW.  It can provide code coverage reports produced using LCOV.  In
 addition to source tarballs and Nix packages, it can build packages for
@@ -286,7 +289,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United State
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/06/27 07:00:02 $
+$Date: 2020/07/08 17:01:37 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

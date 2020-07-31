@@ -514,7 +514,7 @@ p.byline {
 
 .article { font-size: 1.06em; }  /* 17px */
 
-.reduced-width {
+.reduced-width, .reduced-width + .translators-notes {
    width: 47em;
    max-width: 100%;
    margin: 1.5em auto;
@@ -548,8 +548,9 @@ p.byline {
    color: #444;
    margin: 2.5em 0 0;  
 }
-.infobox h3 {
-   font-size: 1.2em;   /* 18px */
+.infobox h3, h3.footnote {
+   font-size: 1.2em;
+   font-size: 1.125rem;  /* 18px */
    margin-top: 1.2em;
 }
 .infobox p {
@@ -708,13 +709,19 @@ p.byline {
 
 small { font-size: .875em; }  /* 16px -> 14px */
 strong { font-weight: bold; }
-em, cite { font-style: italic; }
+em, cite, var { font-style: italic; }
 em i, em cite, cite i, cite em { font-style: normal; }
 acronym, abbr {
    text-decoration: none;
    border-bottom: 1px dotted #000;
    cursor: help;
 }
+code, samp, kbd {
+   font-family: monospace;
+   padding: 0 .2em;
+}
+kbd { background: #f0f0f0; }
+
 /* Rarely used */
 del { text-decoration: line-through; }
 sup { vertical-align: super; }
@@ -736,7 +743,8 @@ and <small>. Translators will thank you. */
 .underline { text-decoration: underline; }
 .nounderline { text-decoration: none; }
 .small { font-size: .875em; }  /* 16px -> 14px */
-.big   { font-size: 1.125em; } /* 16px -> 18px */
+.big   { font-size: 1.2em; } /* 16px -> 19px - replaces deprecated <big> */
+.tt { font-family: monospace; }             /* replaces deprecated <tt>  */
 .inline-list li { display: inline; }
 .no-bullet li { list-style: none; }
 .no-display { display: none; }

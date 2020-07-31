@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/philosophy/po/compromise.uk.po">
- https://www.gnu.org/philosophy/po/compromise.uk.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/philosophy/compromise.html"
- --><!--#set var="DIFF_FILE" value="/philosophy/po/compromise.uk-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2019-04-11" --><!--#set var="ENGLISH_PAGE" value="/philosophy/compromise.en.html" -->
+<!--#set var="ENGLISH_PAGE" value="/philosophy/compromise.en.html" -->
 
 <!--#include virtual="/server/header.uk.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -25,17 +20,41 @@
     -opera-border-radius: 1em;
   }
  .quote.imgright { margin: .3em 1em 1em 1em; }
- .quote b { font-style: normal; }
+ .quote {
+    font-style: italic;
+  }
+ .quote b {
+    font-style: normal;
+    font-weight: normal;
+  }
+ .imgleft {
+    width: 18em;
+    max-width: 100%;
+ }
+
+@media (max-width:50em) {
+ .imgleft, .imgright {
+     float: none;
+     display: block;
+     margin: auto;
+  }
+ .quote {
+     max-width: none; width: auto;
+     margin: 1em 10%;
+  }  
+}
+@media (min-width:50em) {
+  .quote { max-width: 40%; }
+}
 -->
 
 </style>
 
 <!--#include virtual="/philosophy/po/compromise.translist" -->
 <!--#include virtual="/server/banner.uk.html" -->
-<!--#include virtual="/server/outdated.uk.html" -->
 <h2>Уникання руйнівних компромісів</h2>
 
-<p><strong>Річард Столмен</strong></p>
+<p class="byline">Річард Столмен</p>
 
 <blockquote class="quote imgright"><p><em>&ldquo;Двадцять п'ять років тому, <a
 href="/gnu/initial-announcement.html"> 27 вересня 1983 року, я оголосив про
@@ -84,11 +103,11 @@ GPL),щоб великі компанії допомагали розвиват�
 
 <p>Але ми відмовляємося від певних компромісів, навіть якщо багато хто в нашій
 громаді хоче піти на них. Наприклад, ми <a
-href="/philosophy/free-system-distribution-guidelines.html"> приймаємо
-тільки ті дистрибутиви GNU/Linux</a>, у яких є політика не включати невільні
+href="/distros/free-system-distribution-guidelines.html"> приймаємо тільки
+ті дистрибутиви GNU/Linux</a>, у яких є політика не включати невільні
 програми і не спонукати користувачів встановлювати їх. Схвалювати невільні
-дистрибутиви було б <acronym title="руйнівний, -а, -е; Виробляє руйнування,
-згубний.">руйнівним</acronym> компромісом.</p>
+дистрибутиви було б <abbr title="руйнівний, -а, -е; Виробляє руйнування,
+згубний.">руйнівним</abbr> компромісом.</p>
 
 <p>Компроміс руйнівний, якщо він в кінцевому підсумку працює проти
 нашихцілей. Це може статися як на рівні ідей, так і на рівні дій.</p>
@@ -203,7 +222,7 @@ href="http://directory.fsf.org/"> тисячі пакунків вільних �
 туди. Компроміс важливий для досягнення великої мети, але остерігайтеся
 компромісів, які від мети відводять.</p>
 
-<hr />
+<hr class="column-limit"/>
 
 <p>
 Подібний аспект в іншій сфері  життя описаний у статті <a
@@ -252,7 +271,7 @@ href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
 перекладу&rdquo;</a>.</p>
 </div>
 
-<p>Copyright &copy; 2008, 2009, 2014, 2015, 2017, 2018 <a
+<p>Copyright &copy; 2008, 2009, 2014, 2015, 2017, 2018, 2019, 2020 <a
 href="http://www.stallman.org/">Річард Столмен</a>.</p>
 
 <p>Ця сторінка доступна на умовах <a rel="license"
@@ -270,7 +289,7 @@ Creative Commons Attribution-NoDerivatives (<em>Із зазначенням
 <p class="unprintable"><!-- timestamp start -->
 Оновлено:
 
-$Date: 2019/06/10 13:00:12 $
+$Date: 2020/07/05 14:01:37 $
 
 <!-- timestamp end -->
 </p>
