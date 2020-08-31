@@ -1,10 +1,66 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.92 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <title>GNU Manuals Online
 - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+#content * { box-sizing: border-box; }
+#list-container { margin: 2.5em 0; }
+#categories {
+  line-height: 1.3em;
+  padding: .6em 1em .9em;
+  margin: 0 0 2em;
+  background: #f5f5f5;
+  border: 2px solid #ddd;
+  border-radius: .5em;
+}
+#categories a {
+  display: inline-block;
+  padding: .3em .5em;
+  margin: .1em;
+}
+#categories a[href]:link, h3 a[href]:link,
+#categories a[href]:visited, h3 a[href]:visited {
+  color: #049;
+  text-decoration: none;
+}
+.cat {
+  margin: 1em 0;
+  border: 2px solid #ddd;
+  border-radius: .5em;
+}
+h3 {
+  text-align: center;
+  font-size: 1.31em;
+  padding: .2em 0;
+  background: #eee;
+  margin: 0;
+}
+h3 span {
+  line-height: 1em;
+  vertical-align: middle;
+}
+dl { padding: 0 3% 1.5em; margin: 0; }
+dl dt { padding: 1em 0 0; margin: 0; }
+dl dd { margin: .6em 3% 0; }
+dt { font-size: 1.125em; }
+dt span { font-weight: normal; }
+
+@media (min-width: 57em) {
+  .cat { margin-right: 16em; }
+  #categories {
+    width: 15em;
+    float: right;
+    margin: 0;
+  }
+  #categories a { display: block; }
+}
+--></style>
 <!--#include virtual="/manual/po/manual.translist" -->
 <!--#include virtual="/server/banner.html" -->
+
 <h2>GNU Manuals Online</h2>
+<hr class="thin" />
 
 <p id="topinfo">This table lists <a
 href="/software/software.html">official GNU packages</a> with links to
@@ -25,12 +81,15 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
 <p><a href="/doc/doc.html">More GNU Project documentation</a>.</p>
 
+<div id="list-container">
 <!-- regenerate this when official list changes, via
        gm generate manuals html
      in the /prep/gnumaint/ directory.  -->    
 <!--#include virtual="/manual/allgnupkgs.html" -->
+</div>
 
 <p>See <a href="#topinfo">info about this list at top</a>.</p>
+
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer">
@@ -51,13 +110,13 @@ the FSF.  Broken links and other corrections or suggestions can be sent to
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -88,7 +147,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/07/26 20:29:28 $
+$Date: 2020/08/30 07:59:24 $
 <!-- timestamp end -->
 </p>
 </div>

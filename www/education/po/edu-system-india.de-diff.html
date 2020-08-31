@@ -11,19 +11,28 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.79 --&gt;
+&lt;!-- Parent-Version: 1.92 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
-
 &lt;title&gt;The Education System in India
 - GNU Project - Free Software Foundation&lt;/title&gt;
-
+&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" /&gt;
 &lt;!--#include virtual="/education/po/edu-system-india.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;!--#include virtual="/education/education-menu.html" --&gt;
-&lt;p class="edu-breadcrumb"&gt;
-&lt;a href="/education/education.html"&gt;Education&lt;/a&gt; &rarr;
-&lt;a href="/education/education.html#indepth"&gt;In Depth&lt;/a&gt; &rarr;
-The Education System in India&lt;/p&gt;
+&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/education/education.html"&gt;Education&lt;/a&gt;&nbsp;/
+ &lt;a href="/education/education.html#indepth"&gt;In&nbsp;Depth&lt;/a&gt;&nbsp;/&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -31,10 +40,17 @@ The Education System in India&lt;/p&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;
 &lt;h2&gt;The Education System in India&lt;/h2&gt;
 
-&lt;p&gt;by &lt;strong&gt;Dr. V. Sasi Kumar&lt;/strong&gt;&lt;a href="#sasi"&gt; (1)&lt;/a&gt;&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;by</strong></del></span>
 
+<span class="inserted"><ins><em>&lt;p class="byline"&gt;by</em></ins></span> Dr. V. Sasi Kumar 
+&lt;a <span class="removed"><del><strong>href="#sasi"&gt;(1)&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>href="#sasi" id="sasi-rev"&gt;&lt;sup&gt;[1]&lt;/sup&gt;&lt;/a&gt;&lt;/p&gt;</em></ins></span>
+&lt;hr class="thin" /&gt;
+
+&lt;div class="article"&gt;
 &lt;h3&gt;In the Beginning&lt;/h3&gt;
 
 &lt;p&gt;In ancient times, India had the Gurukula system of education in which 
@@ -83,7 +99,7 @@ the government take such a step. The expenditure by the Government of
 India on school education in recent years comes to around 3% of the GDP, 
 which is recognized to be very low.&lt;/p&gt; 
 
-&lt;blockquote&gt;&lt;p&gt;&ldquo;In recent times, several major announcements were 
+&lt;blockquote&gt;&lt;p&gt;&lt;em&gt;&ldquo;In recent times, several major announcements were 
 made for developing the poor state of affairs in education sector in 
 India, the most notable ones being the National Common Minimum Programme 
 (NCMP) of the United Progressive Alliance (UPA) government. The 
@@ -95,9 +111,9 @@ government taxes. (c) To ensure that no one is denied of education due
 to economic backwardness and poverty. (d) To make right to education a 
 fundamental right for all children in the age group 6&ndash;14 years. (e) To 
 universalize education through its flagship programmes such as Sarva 
-Siksha Abhiyan and Mid Day Meal.&rdquo; 
-&lt;a href="http://en.wikipedia.org/wiki/Education_in_india"&gt;Wikipedia: 
-Education in India&lt;/a&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+Siksha Abhiyan and Mid Day Meal.&rdquo;&lt;/em&gt;
+(&lt;a href="http://en.wikipedia.org/wiki/Education_in_india"&gt;Wikipedia:
+Education in India&lt;/a&gt;)&lt;/p&gt;&lt;/blockquote&gt;
 
 &lt;h3&gt;The School System&lt;/h3&gt;
 
@@ -310,7 +326,7 @@ Dr. Geo&lt;/a&gt;, &lt;a href="http://en.wikipedia.org/wiki/GeoGebra"&gt;
 GeoGebra&lt;/a&gt;, and &lt;a href="http://en.wikipedia.org/wiki/KTechLab"&gt;
 KtechLab&lt;/a&gt; for studying geometry and electronics. Applications like 
 &lt;a href="http://directory.fsf.org/project/sunclock/"&gt;
-Sunclock&lt;/a&gt;, &lt;a <span class="removed"><del><strong>href="http://en.wikipedia.org/wiki/Kalzium"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://edu.kde.org/kalzium/"&gt;</em></ins></span>
+Sunclock&lt;/a&gt;, &lt;a href="https://edu.kde.org/kalzium/"&gt;
 Kalzium&lt;/a&gt; and &lt;a href="http://directory.fsf.org/project/ghemical/"&gt;
 Ghemical&lt;/a&gt; are also popular among teachers and students.&lt;/p&gt;
 
@@ -324,20 +340,34 @@ Once a few of the larger states successfully migrate to Free Software,
 it is hoped that the entire country would follow suit in a relatively 
 short time. When that happens, India could have the largest user base of 
 GNU/Linux and Free Software in general.&lt;/p&gt;
+&lt;/div&gt;
 
-&lt;h4&gt;References&lt;/h4&gt;
-
-&lt;p&gt;http://www.columbia.edu/itc/mealac/pritchett/00generallinks/macaulay/txt_minute_education_1835.html&lt;br /&gt;
-http://varnam.org/blog/2007/08/the_story_behind_macaulays_edu&lt;br /&gt;
-http://en.wikipedia.org/wiki/Central_Board_of_Secondary_Education&lt;/p&gt;
-
+&lt;div class="infobox"&gt;
 &lt;hr /&gt;
-&lt;a id="sasi"&gt;&lt;/a&gt;&lt;a href="http://swatantryam.blogspot.com/"&gt;V. Sasi Kumar&lt;/a&gt; is a doctor 
-in physics and a member of the FSF India Board of Directors. He advocates 
-for Free Software and freedom of knowledge.
+&lt;h3&gt;References&lt;/h3&gt;
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+&lt;ul&gt;
+ &lt;li&gt;&lt;a href="http://www.columbia.edu/itc/mealac/pritchett/00generallinks/macaulay/txt_minute_education_1835.html"&gt;
+Minute by the Hon'ble T. B. Macaulay, dated the 2nd February 1835&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="http://varnam.org/blog/2007/08/the_story_behind_macaulays_edu"&gt;
+The Story behind Macaulay's Education Policy: Part 1&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="http://en.wikipedia.org/wiki/Central_Board_of_Secondary_Education"&gt;
+Wikipedia: Central Board of Secondary Education&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
 
+&lt;h3&gt;Footnote&lt;/h3&gt;
+<span class="removed"><del><strong>&lt;ol&gt;
+ &lt;li id="sasi"&gt;&lt;a</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;p&gt;&lt;a href="#sasi-rev" id="sasi"&gt;[1]&lt;/a&gt;
+&lt;a</em></ins></span> href="http://swatantryam.blogspot.com/"&gt;V. Sasi Kumar&lt;/a&gt;
+is a doctor in physics and a member of the FSF India Board of Directors.
+He advocates for Free Software and freedom of <span class="removed"><del><strong>knowledge.&lt;/li&gt;
+&lt;/ol&gt;</strong></del></span> <span class="inserted"><ins><em>knowledge.&lt;/p&gt;</em></ins></span>
+&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;!--#include virtual="/education/education-menu.html" --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -357,13 +387,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -378,11 +408,12 @@ Commons Attribution-ShareAlike 3.0 United States License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2017/10/06 15:28:23 $
+$Date: 2020/08/24 10:01:15 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/body&gt;
 &lt;/html&gt;
+
 </pre></body></html>

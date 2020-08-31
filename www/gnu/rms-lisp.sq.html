@@ -59,12 +59,12 @@ Emacs-it, jam i bindur që pat një lidhje mes tyre, ndoshta një lidhje jo të
 vetëdijshme. Mendoj se është natyra e mënyrës se si jetonim në AI Lab ajo që
 shpuri te Emacs dhe e bëri atë që është.</p>
 
-<p>Emacs-i origjinal nuk përmbante Lisp. Gjuha e nivelit të ulët, gjuha e
-painterpretueshme &mdash; qe <abbr>PDP</abbr>-10 Assembler. Interpretuesi që
-shkruam, në fakt nuk u shkrua për Emacs, u shkrua për <acronym title="Text
-Editor and COrrector">TECO</acronym>. Ky qe përpunuesi ynë i teksteve, dhe
-qe një gjuhë programimi tejet e shpifur, e shpifur sa më s’bëhej. Arsyeja qe
-se nuk qe hartuar për të qenë gjuhë programimi, qe hartuar për të qenë gjuhë
+<p>Emacs-i origjinal s’përmbante Lisp. Gjuha e nivelit të ulët, gjuha e
+painterpretueshme &mdash; qe PDP-10 Assembler. Interpretuesi që shkruam, në
+fakt s’u shkrua për Emacs, u shkrua për <abbr title="Text Editor and
+COrrector">TECO</abbr>. Ky qe përpunuesi ynë i teksteve, dhe qe një gjuhë
+programimi tejet e shpifur, e shpifur sa më s’bëhej. Arsyeja qe se nuk qe
+hartuar për të qenë gjuhë programimi, qe hartuar për të qenë gjuhë
 përpunuesi dhe urdhrash. Kish urdhra të tilla si &lsquo;5l&rsquo;, për
 &lsquo;zhvendosu pesë rreshta&rsquo;, ose &lsquo;i&rsquo; dhe mandej një
 varg dhe mandej një ESC për ta futur atë varg diku. Mund të shkruanit një
@@ -75,22 +75,22 @@ përfundonit me ESC ESC, dhe kështu mund të ekzekutohej.</p>
 shtuan ca syresh. Për shembull, nga të parat qe një mekanizëm përsëritjeje,
 që qe &lt; &gt;. Mund t’i vinit këto rreth një gjëje dhe kjo gjë do të
 përsëritej. Kish edhe të tjerë urdhra të mistershëm që mund të përdoreshin
-për të dalë nga përsëritja sipas një kushti.  Për të krijuar Emacs-in, na <a
-href="#foot-1">(1)</a> u desh të shtonim aftësinë për të pasur nënrutina të
+për të dalë nga përsëritja sipas një kushti.  Për të krijuar Emacs-in, <a
+href="#foot-1">(1)</a> shtuam aftësinë për të pasur nënrutina të
 emërtuara. Para kësaj, qe pak a shumë si Basic, dhe nënrutinat mund të
 kishin vetëm një shkronjë si emër. Me to, qe e vështirë të programoheshin
 programe të mëdha, ndaj shtuam kod që të mund të kiheshin emra të gjatë. Në
-fakt, kish edhe disa aftësi të tjera të sofistikuara; kam përshtypjen se
-Lisp-i, aftësinë për "unwind-protect", e mori nga <acronym>TECO</acronym>.</p>
+fakt, kish edhe disa aftësi të tjera paksa të sofistikuara; kam përshtypjen
+se Lisp-i, aftësinë për "unwind-protect", e mori nga TECO.</p>
 
 <p>Filluam duke shtuar aftësi pak a shumë të sofistikuara, krejt me sintaksën
 më të shpifur që mund të mendoni, dhe funksionoi &mdash; njerëzit
 prapëseprapë qenë të zotët të shkruanin programe të mëdhenj me të. Mësimi i
-qartë qe që një gjuhë si <acronym>TECO</acronym>, e cila nuk qe hartuar për
-të qenë gjuhë programimi, ishte rruga e gabuar. Gjuha në të cilën ju do të
-krijonit zgjerimet tuaja, nuk do të duhej konceptuar si gjuhë programimi pas
-të vjelës; do të duhej konceptuar si gjuhë programimi. Në fakt, zbuluam që
-gjuha më e mirë e programimit për këtë qëllim qe Lisp-i.</p>
+qartë qe që një gjuhë si TECO, e cila s’qe hartuar për të qenë gjuhë
+programimi, ishte rruga e gabuar. Gjuha në të cilën ju do të krijonit
+zgjerimet tuaja, s’do të duhej konceptuar si gjuhë programimi pas të vjelës;
+do të duhej konceptuar si gjuhë programimi. Në fakt, zbuluam që gjuha më e
+mirë e programimit për këtë qëllim qe Lisp-i.</p>
 
 <p>Ai që e zbuloi këtë <a href="#foot-2">(2)</a>, qe Bernie Greenberg.  Ky
 shkroi një version të Emacs-it në Multics MacLisp, dhe i shkroi urdhrat e
@@ -117,8 +117,8 @@ derisa arrijnë në pikën që janë programues.</p>
 edhe në një platformë tek e cila nuk kishin sendërtim të plotë funksional të
 Lisp-it. Multics MacLisp kish një përpilues dhe një interpretues &mdash; qe
 sistem Lisp i kompletuar &mdash; por njerëzit donin të sendërtonin diçka të
-tillë në sisteme të tjera ku nuk kishin shkruar akoma ndonjë përpilues
-Lisp. Pra, po të mos kishit përpiluesin Lisp, nuk shkruanit dot plotësisht
+tillë në sisteme të tjera, ku s’kishin shkruar ende ndonjë përpilues
+Lisp. Pra, po të mos kishit përpiluesin Lisp, s’shkruanit dot plotësisht
 përpunuesin në Lisp &mdash; do të ishte shumë i ngadaltë, veçanërisht
 riparaqitja, po qe se bëhej fjalë të xhirohej Lisp i interpretuar.  Ndaj
 zhvilluam një teknikë hibride. Ideja qe të shkruanim në një të vetëm një
@@ -127,12 +127,11 @@ përpunuesit të qenë pjesë të brendshme të Lisp-it. Këto do të ishin çfa
 pjesësh që ne mendonim se duheshin përsosur. Kjo qe një teknikë që e kishim
 praktikuar tashmë me vetëdije në Emacs-in origjinal, ngaqë kish disa veçori
 deri diku të nivelit të lartë, të cilat i risendërtuam në gjuhën e makinës,
-duke i shndërruar në primitivë <acronym>TECO</acronym>. për shembull, kish
-një primitiv <acronym>TECO</acronym> për mbushjen e një paragrafi (në fakt,
-për kryerjen e shumicës së punës për mbushjen e një paragrafi, ngaqë disa
-nga pjesët më pak të lodhshme të punës i binte të kryheshin në një nivel më
-të lartë, nga një program <acronym>TECO</acronym>). Mund ta bënit krejt
-punën duke shkruar një program <acronym>TECO</acronym>, por kjo qe shumë e
+duke i shndërruar në primitivë TECO. Për shembull, kish një primitiv TECO
+për mbushjen e një paragrafi (në fakt, për kryerjen e shumicës së punës për
+mbushjen e një paragrafi, ngaqë disa nga pjesët më pak të lodhshme të punës
+i binte të kryheshin në një nivel më të lartë, nga një program TECO). Mund
+ta bënit krejt punën duke shkruar një program TECO, por kjo qe shumë e
 ngadaltë, ndaj e përsosëm duke hedhur pjesë të tij në gjuhën e
 makinës. Përdorëm këtu të njëjtën ide (atë te teknika hibride), që pjesa
 dërrmuese e përpunuesit të shkruhej në Lisp, por disa pjesë të tij, të cilat
@@ -147,25 +146,25 @@ drejt e në C &mdash; përdorim shtytëzash përpunuesi, futjeje teksti
 drejtues, lexim dhe shkrim kartelash, rishfaqje në ekran të përmbajtjes së
 një shtytëze, administrim dritaresh përpunuesi.</p>
 
-<p>Tani, ky nuk qe Emacs-i i parë i shkruar në C dhe që xhironte nën Unix. I
-pari qe shkruar nga James Gosling, dhe i referoheshin si GosMacs. I ndodhi
-diçka e çuditshme. Në fillim, ngjante se ndikohej nga e njëjta frymë e
-shkëmbimit dhe bashkëpunimit me Emacs-in origjinal. Emacs-in e parë
-origjinal e pata hedhur në qarkullim për personat në
-<abbr>MIT</abbr>. Dikush dëshironte ta bënte të xhironte në Twenex &mdash;
-në fillim xhironte vetëm në <i>Incompatible Timesharing System</i> që
-përdornim në <abbr>MIT</abbr>. E kaluan në Twenex, që do të thoshte se kish
-ndoca qindra instalime nëpër botë që mundej ta përdornin. Zumë tua dërgonim
-atyre, me kusht që &ldquo;duhet të na dërgoni krejt përmirësimet që i
-bëni&rdquo; që të përfitonim të gjithë. Askush nuk u përpoq ta bënte këtë të
-detyrueshme, por me aq sa di pati bashkëpunim.</p>
+<p>Tani, ky s’qe Emacs-i i parë i shkruar në C dhe që xhironte nën Unix. I pari
+qe shkruar nga James Gosling, dhe i referoheshin si GosMacs. I ndodhi diçka
+e çuditshme. Në fillim, ngjante se ndikohej nga e njëjta frymë e shkëmbimit
+dhe bashkëpunimit me Emacs-in origjinal. Emacs-in e parë origjinal e pata
+hedhur në qarkullim për personat në MIT. Dikush dëshironte ta bënte të
+xhironte në Twenex &mdash; në fillim xhironte vetëm në Incompatible
+Timesharing System që përdornim në MIT. E kaluan në Twenex, që do të thoshte
+se kish ndoca qindra instalime nëpër botë që mundeshin ta përdornin. Zumë
+tua dërgonim atyre, me kusht që &ldquo;duhet të na dërgoni krejt
+përmirësimet që i bëni&rdquo; që të përfitonim të gjithë. Askush s’u përpoq
+ndonjëherë ta bënte këtë të detyrueshme, por, me aq sa di, njerëzit
+bashkëpunuan.</p>
 
-<p>Gosling dukej, në fillim, se do të bashkëpunonte në këtë frymë. Shkrojti në
+<p>Gosling dukej, në fillim, se do të bashkëpunonte në këtë frymë. Shkroi në
 një doracak se programin po e quante Emacs, duke shpresuar që edhe të tjerë
 nga bashkësia do ta përmirësonin, derisa t’ia vlente atë emër. Ky qe
-trajtimi i duhur karshi një bashkësie &mdash; t’u kërkohej të merrnin pjesë
-e ta bënin programin më të mirë. Por pas kësaj dukej se ndërroi mendje, dhe
-ia shiti një shoqërie.</p>
+trajtimi i duhur kundrejt një bashkësie &mdash; t’u kërkohej të merrnin
+pjesë e ta bënin programin më të mirë. Por pas kësaj dukej se ndërroi
+mendje, dhe ia shiti një shoqërie.</p>
 
 <p>Në atë kohë po punoja për sistemin GNU (një sistem operativ
 <em>software</em> i lirë, i ngjashëm me Unix, që mjaft vetë gabimisht e
@@ -198,12 +197,11 @@ e mundur të xhirohet kod Lisp gjatë rishfaqjes. Çka vjen jo pak ndoresh.</p>
 <p>Ky program i dytë Emacs qe &lsquo;<em>software</em> i lirë&rsquo; në
 kuptimin modern të fjalës &mdash; qe pjesë e një fushate të deklaruar
 politike për krijim software-i të lirë. Thelbi i kësaj fushate qe që kushdo
-duhet të jetë i lirë të bëjë gjërat që bënim ne dikur në <abbr>MIT</abbr>,
-të punohej tok mbi software dhe të punohej me këdo që donte të punonte me
-ne.  Kjo është baza e lëvizjes për <em>software</em> të lirë &mdash; përvoja
-që pata, jeta që bëja në <abbr>MIT</abbr> AI lab &mdash; të punohej për
-dijen njerëzore, dhe jo t’i zihej rruga cilitdo që përdorte dhe përhapte më
-tej dijen njerëzore.</p>
+duhet të jetë i lirë të bëjë gjërat që bënim ne dikur në MIT, të punohej tok
+mbi software-in dhe të punohej me këdo që donte të punonte me ne.  Kjo është
+baza e lëvizjes për <em>software</em> të lirë &mdash; përvoja që pata, jeta
+që bëja në MIT AI lab &mdash; të punohej për dijen njerëzore, dhe jo t’i
+zihej rruga cilitdo që përdorte dhe përhapte më tej dijen njerëzore.</p>
 
 <p>Në atë kohë, mund të krijonit një kompjuter që hynte në po atë segment
 çmimesh si kompjuterat e tjerë që nuk qenë menduar për Lisp, vetëm se ky
@@ -211,9 +209,8 @@ mund të xhironte Lisp-in shumë më shpejt se ata, dhe, po ashtu, me kontroll
 të plotë të llojit të të dhënave në çdo veprim. Kompjuterat e zakonshëm ju
 shtrëngonin të zgjidhnit ose shpejtësinë e ekzekutimit, ose kontroll të mirë
 të llojit të të dhënave.  Pra, mund të kihej një përpilues Lisp dhe të
-xhiroheshin programet më shpejt, por kur provohej të merrej
-<tt>automjeti</tt> i një targe, arrihej në përfundime pa kuptim dhe tek e
-fundit në vithisje.</p>
+xhiroheshin programet më shpejt, por kur provohej të merrej <code>car</code>
+i një targe, arrihej në përfundime pa kuptim dhe tek e fundit në vithisje.</p>
 
 <p>Makina Lisp qe e zonja të përmbushte udhëzimet gati po aq shpejt sa makinat
 e tjera, por çdo udhëzim &mdash; udhëzimi "automjet" do të shkaktonte
@@ -226,11 +223,11 @@ të thoshte se mund të fillonin një biznes.</p>
 
 <p>Kish dy ide të ndryshme rreth se si mund të ishte shoqëria.  Greenblatt-i
 donte të fillonte atë çka e quante shoqëri &ldquo;hacker&rdquo;-ësh. Kjo
-donte të thoshte një shoqëri e administruar nga <i>hackers</i> dhe do të
-funksiononte në një mënyrë nxitëse për <i>hackers</i>-ët. Një synim tjetër
-që të vazhdohej kultura e laboratorit AI Lab <a href="#foot-3">(3)</a>.  Për
-fat të keq, Greenblatt-i nuk kish ndonjë përvojë në punë biznesi, ndaj të
-tjerë persona në grupin e makinave Lisp thanë se dyshonin se mund t’ia dilte
+donte të thoshte një shoqëri e administruar nga hacker-a dhe do të
+funksiononte në një mënyrë nxitëse për hacker-at. Një synim tjetër që të
+vazhdohej kultura e laboratorit AI Lab <a href="#foot-3">(3)</a>.  Për fat
+të keq, Greenblatt-i nuk kish ndonjë përvojë në punë biznesi, ndaj të tjerë
+persona në grupin e makinave Lisp thanë se dyshonin se mund t’ia dilte
 mbanë. Qenë të mendimit që plani i tij për të shmangur investime nga jashtë
 grupit nuk kish për të funksionuar.</p>
 
@@ -265,36 +262,34 @@ shoqëri konkurruese makinash Lisp. Kur Symbolics pa që LMI nuk do të
 shkërmoqej, filluan të kërkonin për mënyra se si ta shkatërronin.</p>
 
 <p>Kështu që, në laboratorin tonë, braktisja u pasua nga &ldquo;lufta&rdquo;.
-Braktisja erdhi kur Symbolics punësoi krejt <i>hacker</i>-ët, hiq mua dhe
-ndoca që punonin me kohë të pjesshme te LMI. Mandej nxorën nga pluhuri një
-rregullore dhe hoqën qafe personat që punonin me kohë të pjesshme për
-<abbr>MIT</abbr>-in, kështu që iu desh të iknin plotësisht, dhe prej kësaj
-mbeta vetëm unë. Laboratori AI tani qe i pashpresë.  Dhe <abbr>MIT</abbr>
-kish bërë një ujdi shumë të marrë me këto dy shoqëritë.  Qe një kontratë
-trikahëshe ku secila shoqëri lejonte përdorimin e kodit burim të sistemit të
-makinave Lisp. Këto shoqëri qenë të detyruara të lejonin <abbr>MIT</abbr>-in
-të përdorte ndryshime e bëra prej tyre. Por nuk thuhej në kontratë që
-<abbr>MIT</abbr>-i gëzonte të drejtën t’i hidhte ato në sistemet e makinave
-Lisp të <abbr>MIT</abbr>-it që qenë lejuar nga të dyja shoqëritë. Askush nuk
-pati çuar në mendje që grupi i <i>hacker</i>-ëve të laboratorit AI do të
-avullonte, por ja që ndodhi.</p>
+Braktisja erdhi kur Symbolics punësoi krejt hacker-at, hiq mua dhe ndoca që
+punonin me kohë të pjesshme te LMI. Mandej nxorën nga pluhuri një rregullore
+dhe hoqën qafe personat që punonin me kohë të pjesshme për MIT-in, kështu që
+iu desh të iknin plotësisht, dhe prej kësaj mbeta vetëm unë. Laboratori AI
+tani qe i pashpresë.  Dhe MIT-i kish bërë një ujdi shumë të marrë me këto dy
+shoqëritë.  Qe një kontratë trikahëshe ku secila shoqëri lejonte përdorimin
+e kodit burim të sistemit të makinave Lisp. Këto shoqëri qenë të detyruara
+të lejonin MIT-in të përdorte ndryshimet e bëra prej tyre. Por në kontratë
+nuk thuhej se MIT-i gëzonte të drejtën t’i hidhte ato në sistemet e makinave
+Lisp të MIT-it që qenë licencuar nga të dyja shoqëritë. Askush nuk pati çuar
+në mendje që grupi i hacker-ave të laboratorit AI do të avullonte, por ja që
+ndodhi.</p>
 
 <p> Kështu që Symbolics hartoi një plan <a href="#foot-4">(4)</a>.  I thanë
 laboratorit, &ldquo;Do të vazhdojmë t’ju lejojmë përdorimin e ndryshimeve
-tona, por nuk mund t’i hidhni në sistemin <abbr>MIT</abbr> të makinave
-Lisp. Në vend të kësaj, do t’ju lejojmë hyrje në sistemin e makinave Lisp të
-Symbolics-it, dhe mund ta xhironi, por kjo është e gjitha çka mund të
-bëni.&rdquo;</p>
+tona, por nuk mund t’i hidhni në sistemin MIT të makinave Lisp. Në vend të
+kësaj, do t’ju lejojmë hyrje në sistemin e makinave Lisp të Symbolics-it,
+dhe mund ta xhironi, por kjo është e gjitha çka mund të bëni.&rdquo;</p>
 
 <p>Kjo, praktikisht, do të thoshte që na kërkuan të zgjidhnim me kë palë do të
-ishim, dhe të përdornim ose versionin <abbr>MIT</abbr> të sistemit, ose
-versionin Symbolics.  Cilëndo zgjedhje të bënim, do të përcaktonte se te
-cili sistem do të shkonin përmirësimet tona. Po të punonin me dhe të
-përmirësonin versionin e Symbolics-it, do të mbështesnim vetëm
-Symbolics-in. Po të përdornim dhe përmirësonim versionin <abbr>MIT</abbr> të
-sistemit, i binte ta jepnim punën te të dyja shoqëritë, por Symbolics pa që
-do të mbështesnim LMI-në, ngaqë do ta ndihmonim të ekzistonte. Kështu që nuk
-na u lejua të qëndronim ende asnjanës.</p>
+ishim, dhe të përdornim ose versionin MIT të sistemit, ose versionin
+Symbolics.  Cilëndo zgjedhje të bënim, do të përcaktonte se te cili sistem
+do të shkonin përmirësimet tona. Po të punonin me dhe të përmirësonin
+versionin e Symbolics-it, do të përkrahnim vetëm Symbolics-in. Po të
+përdornim dhe përmirësonim versionin MIT të sistemit, i binte ta jepnim
+punën te të dyja shoqëritë, por Symbolics pa që do të mbështesnim LMI-në,
+ngaqë do ta ndihmonim të ekzistonte. Kështu që s’na u lejua më të qëndronim
+asnjanës.</p>
 
 <p>Deri në atë pikë, nuk kisha mbajtur anën e asnjërës shoqëri, edhe pse
 ndihesha keq kur shihja se ç’i ndodhi bashkësisë sonë dhe software-it.  Por
@@ -319,11 +314,11 @@ href="#foot-7">(7)</a>. Ndërkohë, kish ardhur koha të fillohej ndërtimi i
 një bashkësie të re, për të zëvendësuar atë që e zhdukën veprimet e tyre dhe
 të tjera.</p>
 
-<p>Bashkësia Lisp në vitet ’70 nuk kufizohej te <abbr>MIT</abbr> AI Lab, dhe
-<i>hacker</i>-ët nuk qenë vetëm në <abbr>MIT</abbr>. Lufta e nisur nga
-Symbolics qe ajo që asgjësoi <abbr>MIT</abbr>, por ndodhën dhe ngjarje të
-tjera. Pati persona që hoqën dorë nga bashkëpunimi, dhe kjo i vuri shkelmin
-bashkësisë dhe kështu nuk mbeti kushedi çë.</p>
+<p>Bashkësia Lisp në vitet ’70 nuk kufizohej te MIT AI Lab, dhe hacker-at
+s’qenë vetëm në MIT. Lufta e nisur nga Symbolics qe ajo që asgjësoi MIT-in,
+por ndodhën dhe ngjarje të tjera. Pati persona që hoqën dorë nga
+bashkëpunimi, dhe kjo i vuri shkelmin bashkësisë dhe kështu nuk mbeti
+kushedi çë.</p>
 
 <p>Pasi reshta së ndëshkuari Symbolics-in, m’u desh të gjeja se ç’të bëja më
 tej. Duhej të bëja një sistem operativ të lirë, që të qe i kthjellët &mdash;
@@ -379,29 +374,27 @@ desktop grafik. Qe e qartë që, për programet në desktop, donim një gjuhë
 programimi me të cilën të shkruanim shumë dhe të qe lehtësisht e
 zgjerueshme, njësoj si përpunuesi. Çështja qe se cila duhej zgjedhur.</p>
 
-<p>Në atë kohë, <acronym title="Tool Command Language">TCL</acronym> po
-reklamohej rëndshëm për këtë qëllim. Kisha vlerësim shumë të ulët për
-<acronym>TCL</acronym>-në, pikësëpari ngaqë nuk qe Lisp. Ngjante pakëz me
-Lisp-in, por semantikisht nuk qe e tillë, dhe nuk është aq e qëruar.  Mandej
-dikush më tregoi një lajmërim me të cilin Sun po përpiqej të punësonte dikë
-për t’u marrë me <acronym>TCL</acronym> për ta bërë &ldquo;standardin
-de-facto për gjuhë zgjerimesh&rdquo; në botë. Dhe mendova, &ldquo;Duhet ta
-ndalim përmbushjen e kësaj.&rdquo; Kështu filluam të ndërtojmë Scheme-n,
-gjuha standard e zgjerimeve për GNU-në. Jo Common Lisp, ngaqë ky qe shumë i
-madh. Ideja qe që të kishim një interpretues Scheme të hartuar për t’u
-lidhur te aplikacionet në të njëjtën mënyrë si lidhej
-<acronym>TCL</acronym>-ja te aplikacionet. Mandej këtë ta këshillonim si
-paketën e parapëlqyer për zgjerime për krejt programet GNU.</p>
+<p>Në atë kohë, <abbr title="Tool Command Language">TCL</abbr> po reklamohej
+rëndshëm për këtë qëllim. Kisha vlerësim shumë të ulët për TCL-në,
+pikësëpari ngaqë s’qe Lisp. Ngjante pakëz me Lisp-in, por semantikisht s’qe
+e tillë, dhe nuk është aq e qëruar.  Mandej dikush më tregoi një lajmërim me
+të cilin Sun-i po përpiqej të punësonte dikë për t’u marrë me TCL-në për ta
+bërë &ldquo;de-facto gjuhën standard për zgjerime&rdquo; në botë. Dhe
+mendova, &ldquo;Duhet ta ndalim përmbushjen e kësaj.&rdquo; Kështu filluam
+të ndërtojmë Scheme-n, gjuha standard e zgjerimeve për GNU-në. Jo Common
+Lisp, ngaqë ky qe shumë i madh. Ideja qe të kishim një interpretues Scheme
+të hartuar për t’u lidhur te aplikacionet në të njëjtën mënyrë si lidhej
+TCL-ja te aplikacionet. Mandej këtë ta këshillonim si paketën e parapëlqyer
+për zgjerime për krejt programet GNU.</p>
 
 <p>Ka një përfitim interesant që ju vjen nga përdorimi si gjuhë tuajën parësore
 për zgjerime i një gjuhe kaq të fuqishme siç do të ishte një version
 Lisp-i.  Mund të sendërtoni gjuhë të tjera, përmes përkthimit të tyre në
-gjuhën tuaj parësore. Nëse gjuha juaj parësore është <acronym>TCL</acronym>,
-nuk sendërtoni dot lehtë Lisp-in duke e përkthyer në
-<acronym>TCL</acronym>. Por nëse gjuha juaj parësore është Lisp-i, nuk është
-aq e zorshme të sendërtohen gjëra të tjera duke i përkthyer ato. Ideja jonë
-qe që, nëse çdo aplikacion i zgjerueshëm mbulonte Scheme-n, mund të
-shkruanit në Scheme një sendërtim të <acronym>TCL</acronym>-së, ose
+gjuhën tuaj parësore. Nëse gjuha juaj parësore është TCL-ja, nuk sendërtoni
+dot lehtë Lisp-in duke e përkthyer në TCL. Por nëse gjuha juaj parësore
+është Lisp-i, s’është aq e zorshme të sendërtohen gjëra të tjera duke i
+përkthyer ato. Ideja jonë qe që, nëse çdo aplikacion i zgjerueshëm mbulonte
+Scheme-n, mund të shkruanit në Scheme një sendërtim të TCL-së, ose
 Python-it, ose Perl-it, i cili ta përkthente atë program në Scheme. Mandej
 mund ta ngarkonit këtë në çfarëdo aplikacioni dhe ta përshtatnit në gjuhën
 tuaj të parapëlqyer dhe do të funksiononte edhe me përshtatje të tjera.</p>
@@ -484,13 +477,13 @@ AI Lab.  Në vend të kësaj, Symbolics i punësoi me kohë të plotë, kështu 
 këta reshtën së punuari në MIT.</li>
 
 <li id="foot-4">Rrethanat e këtij plani, të cilat nuk i deklarova shprehimisht gjatë fjalës
-sime, qenë që gjatë një periudhe fillestare <i>hacker</i>-ët e
-ish-AI-Lab-it, ata në Symbolics ose ata në LMI, vazhduan t’i jepnin
-ndryshimet e tyre te sistemi MIT Lisp Machine &mdash; edhe pse kontrata nuk
-e detyronte këtë hap.  Plani i Symbolics-it qe ta thyente në mënyrë të
-njëanshme këtë bashkëpunim.</li>
+sime, qenë që gjatë një periudhe fillestare hacker-at e ish-AI-Lab-it, ata
+në Symbolics ose ata në LMI, vazhduan t’i jepnin ndryshimet e tyre te
+sistemi MIT Lisp Machine &mdash; edhe pse kontrata nuk e detyronte këtë
+hap.  Plani i Symbolics-it qe ta thyente në mënyrë të njëanshme këtë
+bashkëpunim.</li>
 
-<li id="foot-5">Jo se më dhimbsej veçanërisht fati i LMI-ë, më tepër ngaqë nuk doja që të
+<li id="foot-5">Jo se më dhimbsej veçanërisht fati i LMI-ë, më tepër ngaqë s’doja që të
 lejohej Symbolics të përfitonte në kurriz të AI Lab-it me agresionin e vet.</li>
 
 <li id="foot-6">Ky pohim është keqkuptuar sikur thotë që unë kurrë nuk kam parë te kodi i
@@ -557,7 +550,7 @@ përkthimet</a>.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -571,12 +564,12 @@ përkthimet</a>.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Të drejta kopjimi &copy; 2003, 2007, 2013, 2014 Free Software Foundation,
-Inc.</p>
+<p>Të drejta kopjimi &copy; 2003, 2007, 2013, 2014, 2020 Free Software
+Foundation, Inc.</p>
 
 <p>Kjo faqe mund të përdoret sipas një licence <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative Commons
-Attribution-NoDerivs 3.0 United States License</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
+Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.sq.html" -->
 <div class="translators-credits">
@@ -587,7 +580,7 @@ Attribution-NoDerivs 3.0 United States License</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 U përditësua më:
 
-$Date: 2015/02/13 16:57:38 $
+$Date: 2020/08/08 17:00:00 $
 
 <!-- timestamp end -->
 </p>

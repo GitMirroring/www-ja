@@ -1,7 +1,7 @@
-# $Id: gm-generate.pl,v 1.23 2019/04/10 01:00:44 mikegerwitz Exp $
+# $Id: gm-generate.pl,v 1.24 2020/08/28 09:14:36 th_g Exp $
 # The generate actions for the gm script (see --help message).
 # 
-# Copyright 2007, 2008, 2009, 2010, 2012, 2013, 2014
+# Copyright 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2020
 # Free Software Foundation Inc.
 # 
 # This program is free software: you can redistribute it and/or modify
@@ -15,19 +15,19 @@
 # General Public License for more details.
 #
 # You should have received a copy of the GNU General Public License
-# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
 #
 # Originally written by Karl Berry.
 
 
 
-# Return doc links for all packages.  The result is included in
-# http://www.gnu.org/manual/manual.html via SSI.
+# Return links to home page and logo, for packages that have a logo.
+# The result is included in
+# https://www.gnu.org/graphics/package-logos.html via SSI.
 # 
 sub generate_logos_html {
   my $autostamp = &generated_by_us ();
-  my @ret = ("<!-- File $autostamp -->");
-  push (@ret, "<table>");
+  my @ret = ("<!-- File $autostamp -->\n<dl>\n");
   
   my %pkgs = &read_gnupackages ();
   for my $pkgname (sort keys %pkgs) {
@@ -35,12 +35,13 @@ sub generate_logos_html {
     my $logo = $pkgs{$pkgname}->{"logo"};
     next unless $logo;
     
-    push (@ret, qq!<tr><td><a href="/software/$pkgname/">$pkgname</a></td>!);
-    push (@ret, qq!    <td><img alt="$pkgname" src="/graphics/pkg-logos-250x100/$pkgname.250x100.png" /></td></tr>\n!);
+    push (@ret, qq!<dt><a href="/software/$pkgname/">$pkgname</a></dt>!);
+    push (@ret, qq!<dd><img alt="$pkgname" !
+                . qq!src="/graphics/pkg-logos-250x100/$pkgname.250x100.png" />!
+                . qq!\n</dd>\n!);
   }
 
-  push (@ret, "</table>");
-  push (@ret, "<!-- End file $autostamp -->");
+  push (@ret, "</dl>\n<!-- End file $autostamp -->");
 
   return @ret;
 }  
@@ -109,10 +110,6 @@ sub generate_manual_html {
   # show list of all categories at top
   push (@ret, &output_category_list (%cat));
   
-  push (@ret, "<table>");
-  push (@ret, qq!<col width="24%" />!); # <td width=...> disallowed in XHTML.
-  push (@ret, qq!<col width="74%" />!); 
-  
   # Sort first by full category name, since the abbreviations sometimes
   # start with a completely different string (Libraries -> Software
   # libraries).  Then, for each category, sort list of packages and output.
@@ -153,63 +150,62 @@ sub generate_manual_html {
       # Add an id for each package for easy linking;
       # but XHTML, as usual, introduces gratuitious problems.
       my $xhtml_id = &xhtml_id ($pkgname);
-      my $str = qq!\n<tr id="$xhtml_id"><td>* !;
+      my $str = qq!<dt id="$xhtml_id">!;
       
       # the main package identifier and its doc url.  If we have a
       # mundane name, use it.  Otherwise, prettify the pkg identifier.
       my $human_label = $p{"human_label"};
-      $str .= qq!<a href="$doc_urls{$pkgname}">$human_label</a>!;
+      my $url = $doc_urls{$pkgname};
+      $url =~ s,^http(s?)://www.gnu.org/,/,;
+      $str .= qq!<a href="$url">$human_label</a>!;
       
       # followed by other manual identifiers if present.
       my @more_manuals = ();
       for my $manual (keys %doc_urls) {
         next if $manual eq $pkgname; # already took care of that
+        $url = $doc_urls{$manual};
+        $url =~ s,^http(s?)://www.gnu.org/,/,;
         push (@more_manuals,
-              sprintf (qq!<a href="%s">$manual</a>!, $doc_urls{$manual}));
+              sprintf (qq!<a href="%s">$manual</a>!, $url));
       }
       if (@more_manuals) {
-        $str .= "\n<small>(";
-        $str .= join ("\n  ", sort @more_manuals);
-        $str .= ")</small>\n";
+        $str .= "\n&nbsp;<span>(";
+        $str .= join ("\n&nbsp;", sort @more_manuals);
+        $str .= ")</span>\n";
       }
-      $str .= "</td>\n";
 
       # Second column is the package synopsis, any shop url's, and
       # the package home page.
       my $summary = "$doc_summary."; # yep, add period
       my $shop = &find_shop_urls (%p);
-      my $home = qq!\n       [<a href="$home_url">$pkgname&nbsp;home</a>]!;
+      my $home = qq!\n    [<a href="$home_url">$pkgname&nbsp;home</a>]!;
 
-      $str .= qq!    <td>$summary$shop$home!;
-      $str .= "</td></tr>";  
+      $str .= qq!</dt>\n<dd>$summary$shop$home!;
+      $str .= qq!</dd>!;
       
       push (@ret, $str);
     }
+    push (@ret, "</dl>\n</div>");
   }
-  push (@ret, "</table>");
-
   # show list of categories again at the end:
-  push (@ret, &output_category_list (%cat));
-
+#  push (@ret, "\n" . &output_category_list (%cat));
   push (@ret, "<!-- End file $autostamp -->");
 
   return @ret;
 
 
   # HTML output for the beginning of each doc category --
-  # the table row with the text, a header, a link.  The padding-top
-  # leaves a bit of extra space above the header, and padding-left moves
-  # the header right to straddle the columns.
+  # the <h3> section with the text, a header, a link.
   # 
   sub output_cat {
     my ($short_cat,$full_cat,$cat_url) = @_;
-    my $css = qq!style="padding-top:.8em; padding-left:16%;"!;
-    my $ret = "\n\n<tr>\n";
-    $ret .= qq!<td id="$short_cat" colspan="2" $css>!;
+    my $ret = qq!\n<div class='cat'>\n<h3 id="$short_cat">!;
+    $cat_url =~ s,^http(s?)://,//,;
     $ret .= qq!<a href="$cat_url">! if $cat_url;
-    $ret .= "<big><b>$full_cat</b></big>";
+    $ret .= "$full_cat";
     $ret .= "</a>" if $cat_url;
-    $ret .= "</td></tr>";
+    $ret .= "\n<span class=\"gnun-split\"></span>\n&nbsp;<span><a class='up' \
+    title='Back to categories' href='#categories'>&#11165;</a></span></h3>\n<dl>";
     return $ret;    
   }
 
@@ -229,15 +225,15 @@ sub generate_manual_html {
   # return string with all categories as links, as a sort of toc.
   sub output_category_list {
     my (%cat) = @_;
-    my $ret = "<p>\n";  
- 
+    my $ret = "<div id='categories'>\n";
+
     for my $short_cat (sort by_full_cat keys %cat) {
       my ($full_cat,$cat_url) = &full_category ($short_cat);
-      $full_cat =~ s/ /\&nbsp;/g;  # no spaces in the category name here
-      $ret .= qq!<a href="#$short_cat">$full_cat</a> -\n!;
+      $ret .= qq!<a href="#$short_cat">$full_cat</a><span class="no-display"> -</span>\n!;
     }
+    $ret =~ s,<span class="no-display"> -</span>\n$,\n,;
     
-    $ret .= "</p>\n";
+    $ret .= "</div>";
     return $ret;
   }
   
@@ -315,7 +311,7 @@ sub generate_manual_html {
 
 
 # Return all packages as relative HTML links to directories by the
-# package name.  We carefully maintain http://www.gnu.org/software/
+# package name.  We carefully maintain https://www.gnu.org/software/
 # so this works.  Use the simple pkgname/ directory, since nothing else
 # (neither /index.html nor /pkgname.html) always works.
 # 
@@ -335,7 +331,7 @@ sub generate_packages_html {
 
 
 # Return HTML-formatted blurbs about the packages for the featured
-# package on http://www.gnu.org.
+# package on https://www.gnu.org.
 #
 sub generate_blurbs_html {
   my $autostamp = &generated_by_us ();
@@ -412,8 +408,9 @@ sub generate_blurbs_html {
       $blurb =~ s/</\&lt;/g;
       $blurb =~ s/>/\&gt;/g;
 
-      # "..." typically is best rendered in typewriter.
-      $blurb =~ s,"(.*?)",<tt>$1</tt>,g;
+      # `...' is for commands, options, functions, etc.
+      $blurb =~ s,`(.*?)',<code>$1</code>,g;
+      $blurb =~ s,"(.*?)",\&ldquo;$1\&rdquo;,g;
       $blurb =~ s/"/\&quot;/g;  # quote any stray "
 
       $blurb =~ s/'/\&#39;/g;  # be sure we can quote text for shell
