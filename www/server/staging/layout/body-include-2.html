@@ -3,8 +3,8 @@
 <!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
 <div style="clear: both"></div>
 <div id="navigation">
- <a id="more-links" href="#navigation"></a>
- <a id="less-links" href="#tabAboutGNU"></a>
+ <a id="more-links" href="#navigation"><span>Site navigation</span></a>
+ <a id="less-links" href="#content"><b>Skip</b></a>
  <ul>
 <!--#if expr="$REQUEST_URI = /^\/gnu\//" -->
   <li id="tabAboutGNU" class="active">
@@ -36,7 +36,7 @@
 <!--#else -->
   <li id="tabLicenses"><a href="/licenses/licenses.html">LICENSES</a></li>
 <!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/education\//" -->
+<!--#if expr="$REQUEST_URI = /edu-/" -->
   <li id="tabEducation" class="active">
     <!--#echo encoding="none" var="MARK_START" -->
     <a href="/education/education.html">EDUCATION</a>

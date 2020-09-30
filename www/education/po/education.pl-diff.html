@@ -11,66 +11,52 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/html5-header.html" --&gt;
-&lt;!-- Parent-Version: 1.77 --&gt;
+&lt;!-- Parent-Version: 1.92 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
-
 &lt;title&gt;Free Software and Education 
 - GNU Project - Free Software Foundation&lt;/title&gt;
-
-&lt;!--#include virtual="/education/po/education.translist" --&gt;
-
+&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" /&gt;
 &lt;style type="text/css" media="screen"&gt;
 &lt;!--
-<span class="removed"><del><strong>#rms-movie</strong></del></span>
-<span class="inserted"><ins><em>#video-container</em></ins></span> { <span class="removed"><del><strong>min-width: 60%;</strong></del></span>
-   <span class="inserted"><ins><em>width: 40em;</em></ins></span> max-width: 100%;
-   <span class="inserted"><ins><em>margin: 1.5em auto;</em></ins></span>
+#video-container {
+   width: 40em; max-width: 100%;
+   margin: 1.5em auto;
 }
-
-<span class="removed"><del><strong>#content #indepth</strong></del></span>
-<span class="inserted"><ins><em>#video-container p</em></ins></span> { text-align: <span class="removed"><del><strong>left;
-   margin-top: 0;</strong></del></span> <span class="inserted"><ins><em>justify;</em></ins></span> }
-<span class="removed"><del><strong>#content #indepth ul</strong></del></span>
-<span class="inserted"><ins><em>#rms-movie</em></ins></span> {
-   <span class="removed"><del><strong>padding: 0 1em;
-   margin-top: 0;</strong></del></span> <span class="inserted"><ins><em>width: 100%;</em></ins></span> }
-<span class="removed"><del><strong>#content #indepth li</strong></del></span>
-<span class="inserted"><ins><em>@media (min-width: 48em)</em></ins></span> { <span class="removed"><del><strong>padding-bottom: 1em; }</strong></del></span>
-   #content <span class="removed"><del><strong>#indepth h3</strong></del></span> <span class="inserted"><ins><em>.edu-note</em></ins></span> { <span class="removed"><del><strong>padding: 1em;</strong></del></span>
-      <span class="inserted"><ins><em>float: right;
-      max-width: 40%;</em></ins></span>
-      margin: <span class="removed"><del><strong>0;</strong></del></span> <span class="inserted"><ins><em>3.2em 0 2.5em 1.5em;
-   }</em></ins></span>
-}--&gt;
-&lt;!--#if expr="$LANGUAGE_SUFFIX = <span class="removed"><del><strong>/\.(ar|fa|he)/"</strong></del></span> <span class="inserted"><ins><em>/[.](ar|fa|he)/"</em></ins></span> --&gt;
-&lt;!--
-<span class="inserted"><ins><em>@media (min-width: 48em) {</em></ins></span>
-   #content <span class="removed"><del><strong>#indepth</strong></del></span> <span class="inserted"><ins><em>.edu-note</em></ins></span> { <span class="removed"><del><strong>text-align: right;</strong></del></span>
-      <span class="inserted"><ins><em>float: left;
-      margin: 3.4em 1.5em 2.5em 0;</em></ins></span>
+#video-container p { text-align: justify; }
+#rms-movie { width: 100%; }
+@media (min-width: 48em) {
+   #content .edu-note {
+      float: right;
+      max-width: 40%;
+      margin: 3.2em 0 2.5em 1.5em;
    }
-<span class="removed"><del><strong>--&gt;</strong></del></span>
-<span class="inserted"><ins><em>}--&gt;</em></ins></span>
+}--&gt;
+&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" --&gt;
+&lt;!--
+@media (min-width: 48em) {
+   #content .edu-note {
+      float: left;
+      margin: 3.4em 1.5em 2.5em 0;
+   }
+}--&gt;
 &lt;!--#endif --&gt;
 &lt;/style&gt;
+&lt;!--#include virtual="/education/po/education.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" /&gt;
+&lt;/a&gt;
 
-<span class="removed"><del><strong>&lt;div id="education-content"&gt;		
-
-&lt;!-- begin edu navigation bar --&gt;
-&lt;ul id="edu-navigation"&gt;
-  &lt;li&gt;&lt;a href="/education/edu-contents.html"&gt;Education Contents&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-cases.html"&gt;Case Studies&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-resources.html"&gt;Educational Resources&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-projects.html"&gt;Education Projects&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-faq.html"&gt;FAQ&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="/education/edu-team.html"&gt;The Education Team&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;!-- end edu navigation bar --&gt;
-
-&lt;/div&gt; &lt;!-- id="education-content"</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;!--#include virtual="/education/education-menu.html"</em></ins></span> --&gt;
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
@@ -78,20 +64,22 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
 &lt;!--#endif --&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;
 
-<span class="removed"><del><strong>&lt;div class="center"&gt;
-&lt;h2&gt;Free</strong></del></span>
+<span class="inserted"><ins><em>&lt;div class="important"&gt;
+&lt;p&gt;The GNU Education Team welcomes the Free Software Foundation's 
+petition to call on school administrators around the world to stop 
+requiring students to run nonfree software. &lt;a
+href="https://my.fsf.org/give-students-userfreedom"&gt;Sign the petition
+for freedom in the classroom&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;</em></ins></span>
 
-<span class="inserted"><ins><em>&lt;h2 class="c"&gt;Free</em></ins></span> Software and Education&lt;/h2&gt;
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
 
+&lt;h2&gt;Free Software and Education&lt;/h2&gt;
+
+&lt;div class=" article"&gt;
 &lt;h3&gt;How Does Free Software Relate to Education?&lt;/h3&gt;
-
-<span class="removed"><del><strong>&lt;blockquote class="note"&gt;&lt;p&gt;
-We are looking for free educational games, or information about free games 
-that can be used for educational purposes. Contact 
-&lt;a href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;.
-&lt;/p&gt;&lt;/blockquote&gt;</strong></del></span>
 
 &lt;p&gt;Software freedom plays a fundamental role in education. 
 Educational institutions of all levels should use and teach Free 
@@ -123,47 +111,26 @@ Richard Stallman to develop a Free Libre operating system: the GNU
 operating system. As a result, today it is possible for anyone to use a 
 computer in freedom.&lt;/p&gt;
 
-&lt;p&gt;In this six-minutes video 
-&lt;a href="http://www.fsf.org/about/leadership/#rms"&gt;Richard Stallman&lt;/a&gt; 
-explains briefly and to the point the principles of Free Software and 
-how they connect to education.&lt;/p&gt;
+&lt;p&gt;In this six-minutes video Richard Stallman explains briefly and to 
+the point the principles of Free Software and how they connect to 
+education.&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;blockquote class="note" id="indepth"&gt;
-&lt;h3&gt;In Depth&lt;/h3&gt;
-
-&lt;ul&gt;
-&lt;li&gt;Learn about the &lt;a href="/education/edu-why.html"&gt;Reasons Why&lt;/a&gt; 
-educational institutions should use and teach exclusively Free Software.&lt;/li&gt;
-
-&lt;li&gt;An article by Richard Stallman:
-&lt;a href="/education/edu-schools.html"&gt;Why Schools Should Exclusively Use 
-Free Software&lt;/a&gt;&lt;/li&gt;
-
-&lt;li&gt;An article by Dr. V. Sasi Kumar on the
-&lt;a href="/education/edu-system-india.html"&gt;education system in India.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;div id="video-container"&gt;</em></ins></span>
+&lt;div id="video-container"&gt;
 &lt;!-- GNUN: localize URL /education/rms-education-es.ogv --&gt;
 &lt;video  id="rms-movie" controls="controls"&gt;
   &lt;source
-    src="http://www.gnu.org/education/rms-education-es.ogv"
+    src="/education/rms-education-es.ogv"
     type='video/ogg; codecs="theora, vorbis"' /&gt;
 &lt;/video&gt;
 
-<span class="removed"><del><strong>&lt;p&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;div class="emph-box"&gt;&lt;p&gt;</em></ins></span>
+&lt;div class="emph-box"&gt;&lt;p&gt;
 &lt;!-- TRANSLATORS: Please replace the link to the video with subtitles in
      English with a link to the video with subtitles in your language, 
      if it exists. --&gt; 
 &lt;a 
-href="http://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"&gt;
+href="https://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"&gt;
 Download and watch the video&lt;/a&gt; at a higher definition in the Ogg Theora 
-(ogv) free <span class="removed"><del><strong>format.&lt;/p&gt;
-
-&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>format.&lt;span class="gnun-split"&gt;&lt;/span&gt;</em></ins></span>
+(ogv) free format.&lt;span class="gnun-split"&gt;&lt;/span&gt;
 
 &lt;!-- TRANSLATORS: please add the link to your language here in the first 
      place, followed by a comma. --&gt;
@@ -174,10 +141,7 @@ Transcriptions of this video are available in
 &lt;a href="/education/misc/rms-education-es-transcription.txt"&gt;Spanish&lt;/a&gt;, and 
 &lt;a href="/education/misc/edu-misc.html#transcription-rms-education"&gt;
    other languages&lt;/a&gt;. 
-<span class="removed"><del><strong>&lt;/p&gt;
-
-&lt;p&gt;</strong></del></span> 
-<span class="inserted"><ins><em>&lt;span class="gnun-split"&gt;&lt;/span&gt;</em></ins></span>
+&lt;span class="gnun-split"&gt;&lt;/span&gt;
 
 &lt;!-- TRANSLATORS: please add the link to your language here in the first 
      place, followed by a comma. --&gt; 
@@ -187,8 +151,7 @@ SubRip subtitle files are also available for download in
 &lt;a href="/education/misc/rms-education-es-sub.es.srt"&gt;Spanish&lt;/a&gt;, and
 &lt;a href="/education/misc/edu-misc.html#subtitles-rms-education"&gt;other 
    languages&lt;/a&gt;. 
-<span class="removed"><del><strong>&lt;/p&gt;</strong></del></span> 
-<span class="inserted"><ins><em>&lt;/p&gt;&lt;/div&gt; &lt;!-- /.emph-box --&gt;
+&lt;/p&gt;&lt;/div&gt; &lt;!-- /.emph-box --&gt;
 &lt;/div&gt;
 
 &lt;div class="edu-note"&gt;&lt;p&gt;
@@ -204,13 +167,15 @@ educational institutions should use and teach exclusively Free Software.&lt;/li&
 
 &lt;li&gt;An article by Richard Stallman:
 &lt;a href="/education/edu-schools.html"&gt;Why Schools Should Exclusively Use 
-Free Software&lt;/a&gt;&lt;/li&gt;
+Free Software&lt;/a&gt;.&lt;/li&gt;
 
 &lt;li&gt;An article by Dr. V. Sasi Kumar on the
-&lt;a href="/education/edu-system-india.html"&gt;education system in India.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</em></ins></span>
-&lt;/div&gt; &lt;!-- for id="content", starts in the include above --&gt;
+&lt;a href="/education/edu-system-india.html"&gt;education system in India&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
 
+&lt;/div&gt;
+&lt;!--#include virtual="/education/education-menu.html" --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -230,28 +195,28 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2011, 2012, <span class="removed"><del><strong>2014</strong></del></span> <span class="inserted"><ins><em>2014, 2016</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2011, 2012, 2014, 2016, 2020 Free Software Foundation,
+Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
-<span class="inserted"><ins><em>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
-Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
+href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2016/10/05 09:28:34 $
+$Date: 2020/09/29 08:01:05 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

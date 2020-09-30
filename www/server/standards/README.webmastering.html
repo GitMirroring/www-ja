@@ -718,9 +718,10 @@ action.</p>
 <p>After confirming the mirror meets our criteria for listing, do this:</p>
 
 <ol>
-  <li>Edit the file <code>/prep/FTP</code> (in CVS); it's plain text, not HTML.</li>
-  <li>Run <code>make</code> in the <code>/prep</code> subdirectory.</li>
-  <li><code>cvs commit</code> both files <code>FTP</code> and
+  <li>Edit the file <code>/prep/FTP</code> (in CVS); it's plain text, not HTML.
+  (Don't list ftp URLs: this protocol is being phased out.)</li>
+  <li>Run <kbd>make</kbd> in the <code>/prep</code> subdirectory.</li>
+  <li><kbd>cvs commit</kbd> both files <code>FTP</code> and
   <code>ftp.html</code>. In the commit log message,
   include the name of the mirror and its location, and the RT number if
   there is one.</li>
@@ -731,15 +732,17 @@ action.</p>
 
 <h5>Checking the status of mirrors</h5>
 
-<p>Mirrors are useful as long as they are kept up-to-date.  Outdated mirrors
+<p>Mirrors are useful as long as they are kept up to date.  Outdated mirrors
 can even be harmful, since downloading old versions of software may involve
 security risks for users.  Checking the status of mirrors is therefore an
 essential part of the process of adding/modifying mirrors.</p>
 
 <p>A <a href="//download.savannah.gnu.org/mirmon/allgnu/">Mirmon page</a>
-tracker (maintained by Savannah) shows how up-to-date each mirror is.  When
-a mirror has gotten more than a few days out of date, it is necessary to
-contact its maintainers and let them know about the problem so that they
+tracker (maintained by Savannah) shows how long ago each mirror was updated.
+When Mirmon reports a mirror as out of date or unreachable for a few days,
+test it yourself to make sure this is the case (Mirmon may have configuration
+issues, or the mirror may have been updated since the last probe).  Then
+contact its maintainers and let them know about the problem, so that they
 can fix it.  For examples on how to do this, search the RT system for
 tickets with subjects containing &ldquo;[Mirror Status]&rdquo;.</p>
 
@@ -798,6 +801,10 @@ errors, or problems in HTML formatting&mdash;are not documented here.</p>
   script sending out the messages has bugs. The occasional case of a
   person donating the same amount twice is handled by FSF staff.</li>
 
+  <li>If for any reason you must use a different name for the entry
+  than the one originally requested, state it clearly in the ticket
+  comment: "Using 'x' instead of 'y' because 'z'".</li>
+
   <li>Finally, move the ticket to the <em>campaigns</em> queue.</li>
 </ul>
 
@@ -811,7 +818,18 @@ errors, or problems in HTML formatting&mdash;are not documented here.</p>
     are automatically generated.</li>
 
   <li>Do not post a ThankGNU for Google Matching Gifts.</li>
+
+  <li>If you need to make a change to an existing entry on the site,
+  be sure to let the FSF campaigns staff know about it by writing to
+  &lt;campaigns@fsf.org&gt;, so they can make the appropriate changes
+  elsewhere as well if needed.</li>
 </ul>
+
+<p>If you have any questions or if you suspect there may be an issue
+with a donation (e.g., an improper name), please mention it in a
+comment and move the ticket to the <em>campaigns</em> queue.  The FSF
+campaigns team may then be able to help you by writing a comment and
+moving the ticket back to the <em>webmasters</em> queue.</p>
 
 
 <h4 id="image">Requests for permission to use an image</h4>
@@ -998,7 +1016,7 @@ of other www.gnu.org pages.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2015, 2017, 2018, 2019 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2015, 2017, 2018, 2019, 2020 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -1008,7 +1026,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/09/24 19:47:23 $
+$Date: 2020/09/23 09:08:26 $
 <!-- timestamp end -->
 </p>
 </div>

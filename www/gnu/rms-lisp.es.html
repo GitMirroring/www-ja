@@ -232,13 +232,14 @@ cuando sus programas intentaban tomar <code>car</code> de un número,
 obtenían resultados absurdos y terminaban por fallar o bloquearse.</p>
 
 <p>La máquina Lisp podía ejecutar instrucciones aproximadamente a la misma
-velocidad que esas otras máquinas, pero cada instrucción validaría los tipos
-de los datos, así cuando usted intentara obtener el <tt>car</tt> de un
-número en un programa compilado, obtendría un error inmediato. Construimos
-la máquina y un sistema operativo Lisp para ella. Estaba escrito en Lisp
-casi en su totalidad, con las únicas excepciones de algunos fragmentos
-escritos en microcódigo. Hubo quien se interesó en fabricarla, lo que
-significaba fundar una empresa.</p>
+velocidad que esas otras máquinas, pero para cada instrucción una
+instrucción <code>car</code> validaría los tipos de los datos, de modo que
+cuando se intentara obtener el <code>car</code> de un número en un programa
+compilado, devolvería un error inmediato. Construimos la máquina y un
+sistema operativo Lisp para ella. Estaba escrito en Lisp casi en su
+totalidad, con las únicas excepciones de algunos fragmentos escritos en
+microcódigo. Hubo quien se interesó en fabricarla, lo que significaba fundar
+una empresa.</p>
 
 <p>Había dos visiones diferentes sobre cómo debería ser esa empresa. Greenblatt
 quería fundar lo que él llamaba una empresa «hacker». Esto quería decir que
@@ -378,11 +379,11 @@ posible.</p>
 implementada de forma extremadamente simple. No había ningún mecanismo para
 interrumpir la ejecución de la sentencia «while» y transferir el control a
 la instrucción siguiente a dicha sentencia, usted tenía que ejecutar un
-<tt>catch</tt> y un <tt>throw</tt>, o monitorizar una variable para salir
-del bucle. Esto muestra hasta dónde estaba llevando las cosas para mantener
-los programas pequeños. No teníamos «caar», «cadr», etc. Había que sacarle
-el mayor jugo posible, ese fue el espíritu de Emacs de GNU, el espíritu de
-Emacs Lisp desde el principio.</p>
+<code>catch</code> y un <code>throw</code>, o monitorizar una variable para
+salir del bucle. Esto muestra hasta dónde estaba llevando las cosas para
+mantener los programas pequeños. No teníamos «caar», «cadr», etc. Había que
+sacarle el mayor jugo posible, ese fue el espíritu de Emacs de GNU, el
+espíritu de Emacs Lisp desde el principio.</p>
 
 <p>Evidentemente, las máquinas actuales tienen mayor capacidad, y ya no hacemos
 las cosas así. Ahora incluimos «caar», «cadr», etc. Y podríamos añadir otra
@@ -619,7 +620,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2020/07/07 17:59:36 $
+$Date: 2020/09/23 10:32:19 $
 
 <!-- timestamp end -->
 </p>

@@ -1,87 +1,102 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: $Revision: 1.92 $ -->
+<!-- Parent-Version: $Revision: 1.94 $ -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
-<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-<!--             INSTRUCTIONS FOR ADAPTING THIS BOILERPLATE
-                to a new software project or gnu.org article            -->
+                 INSTRUCTIONS FOR ADAPTING THIS BOILERPLATE
+                to a new software project or gnu.org article
 
-<!-- 1. In the line above starting "Parent-Version:", remove the
-        "$Revision...$" from around the boilerplate revision number,
-        leaving just Parent-Version: and the revision number. -->
+  1. In the line above starting with "Parent-Version:", remove the
+     "$Revision...$" from around the boilerplate revision number,
+     leaving just "Parent-Version:" and the revision number.
 
-<!-- 2. [Software] Replace "Baz" with the name of your program.
-        [Article]  Replace "Baz" in <title> and <h2> with the name of the
-           article. -->
+  2. [Software] Replace "Baz" with the name of the program, and "Bar
+       Baz" with the maintainer's name.
+     [Article]  Replace "Baz" in <title> and <h2> with the title of the
+       article.
 
-<!-- 3. [Software] Replace "baz" with the name of your package.
-        [Article]  Replace "bug-baz@gnu.org" in the footer with
-           "webmasters@gnu.org". -->
+  3. [Software] Replace "baz" with the name of the package.
+     [Article]  Replace "bug-baz@gnu.org" in the footer with
+       "webmasters@gnu.org".
 
-<!-- 4. Check the license and replace it as needed. For instance, pages
-        in the proprietary/ directory should be under CC BY 4.0. -->
+  4. Check the license and replace it as needed. For instance, pages
+     in the proprietary/ directory should be under CC BY 4.0.
 
-<!-- 5. [Software] Update the actual information according to your project,
-           such as mailing lists, project locations, and maintainer's name.
-        [Article]  Replace everything between </h2> and
-           </div>... for id="content"
-           with the text of the article, making
-           sure it follows the stylesheet guidelines:
-           https://www.gnu.org/server/standards/gnu-website-guidelines.html -->
+  5. [Software] Delete the comment that starts with "TRANSLATORS:"
 
-<!-- 6. Check that the text you added is XHTML-1.0 compliant (<br /> rather
-        than <br>, <p> rather than <P>, "&amp;" rather than "&", etc.)
-        In doubt, please refer to the W3C recommendations:
-        https://www.w3.org/TR/xhtml1 -->
+  6. [Software] Update the text with the actual information that applies
+       to the project, such as project location, mailing lists, etc.
+       Remove irrelevant sections, and feel free to adapt the wording.
+     [Article]  Replace everything between </h2> and
+       </div>... for id="content"
+       with the text of the article, making
+       sure it follows the stylesheet guidelines:
+       https://www.gnu.org/server/standards/gnu-website-guidelines.html
 
-<!-- 7. If you'd like to use HTML5-specific features such as <video>,
-        replace /server/header.html on the top line with
-        /server/html5-header.html -->
+  7. Check that the text you added is XHTML-compliant (<br /> rather
+     than <br>, <p> rather than <P>, "&amp;" rather than "&", etc.)
+     In doubt, please refer to the W3C recommendations:
+     https://www.w3.org/TR/xhtml1
 
-<!-- 8. Delete the present instructions. -->
+  8. If you'd like to use HTML5-specific features such as <video>,
+     replace /server/header.html on the top line with 
+     /server/html5-header.html
 
-<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  9. Delete the present instructions.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <title>Baz
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/server/gnun/initial-translations-list.html" -->
 <!--#include virtual="/server/banner.html" -->
 <h2>GNU Baz</h2>
 
-<p>GNU Baz is ...</p>
+<p>Baz is... <!-- A *brief* overview of the purpose and main features
+                  of the program. -->
+</p>
 
 
-<h3 id="download">Downloading
-  Baz</h3>
+<!-- (OPTIONAL) Table of contents if the page is unusually long. -->
+<div class="summary">
+<hr class="no-display" />
+<h3 class="no-display">Table of contents</h3>
+<ul>
+ <li><a href="#download">Download</a></li>
+ <li><a href="#documentation">Documentation</a></li>
+ <li><a href="#mail">Mailing lists</a></li>
+ <li><a href="#contribute">Getting involved</a></li>
+ <li><a href="#license">Licensing</a></li>
+</ul>
+<hr class="no-display" />
+</div>
+<!-- End table of contents -->
 
-<p>Baz
-can be found on the main GNU ftp server:
-<a href="http://ftp.gnu.org/gnu/baz/">http://ftp.gnu.org/gnu/baz/</a>
-(via HTTP) and
-<a href="ftp://ftp.gnu.org/gnu/baz/">ftp://ftp.gnu.org/gnu/baz/</a>
-(via FTP).  It can also be found
-on the <a href="/prep/ftp.html">GNU mirrors</a>;
-please
-<a href="http://ftpmirror.gnu.org/baz/">use
-a mirror</a> if possible.</p>
+
+<h3 id="download">Download</h3>
+
+<p>Baz can be
+can be found on the main GNU ftp server
+(<a href="https://ftp.gnu.org/gnu/baz/">download Baz via HTTPS</a>,&nbsp;
+<a href="http://ftp.gnu.org/gnu/baz/"><span
+   class="no-display">download Baz via </span>HTTP</a>,&nbsp;
+<a href="ftp://ftp.gnu.org/gnu/baz/"><span
+   class="no-display">download Baz via </span>FTP</a>) or its
+<a href="/prep/ftp.html">mirrors</a>; please
+<a href="https://ftpmirror.gnu.org/baz/">use a mirror</a>
+if possible.</p>
 
 
 <h3 id="documentation">Documentation</h3>
 
 <p><a href="manual/">Documentation for
 Baz</a>
-is available online, as
-is <a href="/manual/">documentation for most GNU software</a>.  You may
-also find more information about
-Baz
-by running
-<em>info&nbsp;baz</em>
-or
-<em>man&nbsp;baz</em>,
-or by looking at
-<em>/usr/share/doc/baz/</em>,
-<em>/usr/local/doc/baz/</em>,
-or similar directories on your system.  A brief summary is available by
-running <em>baz&nbsp;--help</em>.</p>
+is online, as is <a href="/manual/manual.html">documentation for most
+GNU software</a>.  It can also be accessed by running
+<kbd>info&nbsp;baz</kbd> or
+<kbd>man&nbsp;baz</kbd>, or by looking at
+<code>/usr/share/doc/baz/</code>,
+or similar directories on your system. A brief summary is available by
+running <kbd>baz&nbsp;--help</kbd>.</p>
 
 
 <h3 id="mail">Mailing lists</h3>
@@ -90,26 +105,28 @@ running <em>baz&nbsp;--help</em>.</p>
 has the following mailing lists:</p>
 
 <ul>
-<li><a href="https://lists.gnu.org/mailman/listinfo/bug-baz">bug-baz</a>
-is used to discuss most aspects of
-Baz,
-including development and enhancement requests, as well as bug reports.</li>
-<li><a
-href="https://lists.gnu.org/mailman/listinfo/help-baz">help-baz</a> is
-for general user help and discussion.</li>
+ <li><a href="https://lists.gnu.org/mailman/listinfo/bug-baz">bug-baz</a>
+  for discussing most aspects of
+  Baz,
+  including development and enhancement requests, as well as bug reports.</li>
+ <li><a
+  href="https://lists.gnu.org/mailman/listinfo/help-baz">help-baz</a>
+  for general user help and discussion.</li>
 </ul>
 
 <p>Announcements about
 Baz
-and most other GNU software are made on
-<a href="http://lists.gnu.org/mailman/listinfo/info-gnu">info-gnu</a>
-(<a href="http://lists.gnu.org/archive/html/info-gnu/">archive</a>).</p>
+and most other GNU software are made on the
+<a href="https://lists.gnu.org/mailman/listinfo/info-gnu">info-gnu</a>
+mailing list
+(<a href="https://lists.gnu.org/archive/html/info-gnu/">archives</a>).</p>
 
 <p>Security reports that should not be made immediately public can be
 sent directly to the maintainer.  If there is no response to an urgent
 issue, you can escalate to the general
-<a href="http://lists.gnu.org/mailman/listinfo/security">security</a>
+<a href="https://lists.gnu.org/mailman/listinfo/security">security</a>
 mailing list for advice.</p>
+
 
 <h3 id="contribute">Getting involved</h3>
 
@@ -120,55 +137,44 @@ information, please read <a href="/help/">How to help GNU</a>.  If you'd
 like to get involved, it's a good idea to join the discussion mailing
 list (see above).</p>
 
-
 <dl>
-<dt>Test releases</dt>
-
-<dd>Trying the latest test release (when available) is always
-appreciated.  Test releases of
-Baz
-can be found at
-<a href="http://alpha.gnu.org/gnu/baz/">http://alpha.gnu.org/gnu/baz/</a>
-(via HTTP) and
-<a href="ftp://alpha.gnu.org/gnu/baz/">ftp://alpha.gnu.org/gnu/baz/</a>
-(via FTP).</dd>
-
-
-<dt>Development</dt>
+<dt>Development tools</dt>
 
 <dd>For development sources, issue trackers, and other
 information, please see the
-<a href="http://savannah.gnu.org/projects/baz/">Baz
+<a href="https://savannah.gnu.org/projects/baz/">Baz
 project page</a>
-at <a href="http://savannah.gnu.org">savannah.gnu.org</a>.</dd>
+at <a href="https://savannah.gnu.org">savannah.gnu.org</a>.</dd>
 
+<dt>Testing</dt>
 
-<dt>Translating
-  Baz</dt>
+<dd>Trying the latest test release (when available) is always
+appreciated. Test releases can be found on the GNU &ldquo;alpha&rdquo;
+server
+(<a href="https://alpha.gnu.org/gnu/baz/">HTTPS</a>,&nbsp;
+<a href="http://alpha.gnu.org/gnu/baz/">HTTP</a>,&nbsp;
+<a href="ftp://alpha.gnu.org/gnu/baz/">FTP</a>) and its
+<a href="/prep/ftp.html">mirrors</a>.</dd>
 
-<dd>To translate
-Baz's
-messages into other languages, please see the <a
-href="http://translationproject.org/domain/baz.html">Translation Project
-page for
+<dt>Translating</dt>
+
+<dd>To translate the program messages into other languages, please refer
+to the <a href="https://translationproject.org/domain/baz.html">
+Translation Project page for
 Baz</a>.
-If you have a new translation of the message strings,
-or updates to the existing strings, please have the changes made in this
-repository.  Only translations from this site will be incorporated into
-Baz.
-For more information, see the <a
-href="http://translationproject.org/html/welcome.html">Translation
-Project</a>.</dd>
-
+New translations or updates to the existing strings will not be
+incorporated into
+Baz
+if they are sent elsewhere. For more information, see the <a
+href="https://translationproject.org/html/welcome.html">Translation
+Project home page</a>.</dd>
 
 <dt>Maintainer</dt>
 
 <dd>Baz
-is currently being maintained by
+is currently maintained by
 Bar Baz.
 Please use the mailing lists for contact.</dd>
-
-
 </dl>
 
 
@@ -176,10 +182,9 @@ Please use the mailing lists for contact.</dd>
 
 <p>Baz
 is free software; you can redistribute it and/or modify it under the
-terms of the <a href="http://www.gnu.org/licenses/gpl.html"
-rel="license">GNU General Public License</a> as published by the Free
-Software Foundation; either version&nbsp;3 of the License, or (at your
-option) any later version.</p>
+terms of the <a href="/licenses/gpl.html" rel="license">GNU General
+Public License</a> as published by the Free Software Foundation; either
+version&nbsp;3 of the License, or (at your option) any later version.</p>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -238,7 +243,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/05/04 08:11:27 $
+$Date: 2020/09/29 10:56:43 $
 <!-- timestamp end -->
 </p>
 </div>

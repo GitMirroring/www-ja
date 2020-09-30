@@ -11,7 +11,8 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.87</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
 
 &lt;title&gt;What's Wrong with YouTube
 - GNU Project - Free Software Foundation&lt;/title&gt;
@@ -19,39 +20,46 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;What's Wrong with YouTube&lt;/h2&gt;
 
-&lt;p&gt;Please
-<span class="removed"><del><strong>cite &lt;a href="http://audio-video.gnu.org/"&gt;audio-video.gnu.org&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>don't use YouTube</em></ins></span> as the <span class="removed"><del><strong>site for</strong></del></span> <span class="inserted"><ins><em>place to post</em></ins></span> videos of my <span class="removed"><del><strong>speeches &mdash;</strong></del></span> <span class="inserted"><ins><em>talks,
-and please don't cite YouTube for that purpose.  If the talk is
-available
-in &lt;a href="http://audio-video.gnu.org/"&gt;audio-video.gnu.org&lt;/a&gt;,
-please cite that site.&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;Please
+cite &lt;a href="http://audio-video.gnu.org/"&gt;audio-video.gnu.org&lt;/a&gt; as</strong></del></span>
 
-&lt;p&gt;As of 2019 there is free software that permits access to YouTube
-from some browsers.  It is an add-on which is preinstalled in the GNU
-browser, IceCat, and can be loaded into Firefox.  The free program
-youtube-dl is also available; it gets data out of the site's
-Javascript code but doesn't run that code.&lt;/p&gt;
-
-&lt;p&gt;As a result, posting videos on YouTube does</em></ins></span> not <span class="removed"><del><strong>YouTube.&lt;/p&gt;
-
-&lt;p&gt;There are two problems</strong></del></span> <span class="inserted"><ins><em>currently put them
-entirely off limits to the free world.
-&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;p&gt;
+YouTube is a peculiar case.  As of September 2020, it is possible to
+watch YouTube videos without running any nonfree software, even coming
+in via Tor, via some of the &ldquo;Invidious&rdquo; intermediary sites.&lt;/p&gt;
 
 &lt;p&gt;
-However, we cannot count on this to keep working.  The add-on already
-broke once in 2019.  This time, a corrected add-on was released
-after a few weeks.  Next time, who knows?  Thus, posting on YouTube is
-a fragile solution.&lt;/p&gt;
+We recommend using LibreJS with them.  The Invidious sites are not
+all alike: some won't let you in without nonfree Javascript code.
+Also, while most of</em></ins></span> the <span class="removed"><del><strong>site</strong></del></span> <span class="inserted"><ins><em>JavaScript code on those sites carries a free
+license, there is one file, handlers.js, which does not.  LibreJS will
+prevent its execution, and watching videos still works.&lt;/p&gt;
 
 &lt;p&gt;
-In addition, most people will watch YouTube by running the nonfree
-software that Google sends to users.  Let's not encourage people to do
-that.&lt;/p&gt;
+There is also a free add-on</em></ins></span> for <span class="inserted"><ins><em>Firefox, called ViewTube, that permits
+direct access to watch</em></ins></span> videos <span class="inserted"><ins><em>on YouTube.  It is preinstalled in the
+GNU browser, IceCat, and you can load it into Firefox.  The free
+program youtube-dl is also available; it gets data out</em></ins></span> of <span class="removed"><del><strong>my speeches &mdash;</strong></del></span> <span class="inserted"><ins><em>the site's
+JavaScript code but doesn't run that code.  But youtube.com is likely
+to block these means of access if you come via Tor.&lt;/p&gt;
 
 &lt;p&gt;
-As of mid-July, 2019, the add-on works for vimeo.com also, but not for most
-other sites.&lt;/p&gt;
+As a result of these access methods, posting videos on YouTube does</em></ins></span>
+not <span class="removed"><del><strong>YouTube.&lt;/p&gt;
+
+&lt;p&gt;There are two problems</strong></del></span> <span class="inserted"><ins><em>currently put them off limits to the free world.  That is good,
+and we hope it lasts, but we cannot count on them to keep working.
+The add-on broke once in 2019 because of some change in YouTube.  That
+time, a corrected add-on was released after a few weeks.  Next time,
+who knows?  Thus, posting on YouTube is a fragile solution
+unless/until Google commits to supporting libre access.&lt;/p&gt;
+
+&lt;p&gt;
+Please don't use the host name youtube.com (or its aliases) to refer
+to a video on YouTube.  Instead, refer to one of the Invidious
+intermediary sites that accepts visits via Tor (test it!).  That is
+fail-safe: if anything breaks, your link will fail, rather than lead
+people to run nonfree software.&lt;/p&gt;
 
 &lt;h2&gt;What else &lt;em&gt;Was&lt;/em&gt; Wrong</em></ins></span> with <span class="inserted"><ins><em>YouTube&lt;/h2&gt;
 
@@ -146,9 +154,9 @@ If you are concerned there will be a lot of download traffic, you
 can seed a torrent and suggest people download through that.&lt;/p&gt;
 
 &lt;p&gt;Another way to publish videos on the web using free software is
-&lt;a href="http://mediagoblin.org/"&gt;GNU MediaGoblin&lt;/a&gt;.  Ideally
+&lt;a <span class="removed"><del><strong>href="http://mediagoblin.org/"&gt;GNU</strong></del></span> <span class="inserted"><ins><em>href="https://mediagoblin.org/"&gt;GNU</em></ins></span> MediaGoblin&lt;/a&gt;.  Ideally
 you will set up
-&lt;a href="http://docs.mediagoblin.org/"&gt;your own server&lt;/a&gt;, or run
+&lt;a <span class="removed"><del><strong>href="http://docs.mediagoblin.org/"&gt;your</strong></del></span> <span class="inserted"><ins><em>href="https://docs.mediagoblin.org/"&gt;your</em></ins></span> own server&lt;/a&gt;, or run
 one for your family and friends, but you can also post on
 &lt;a href="https://wiki.mediagoblin.org/Live_instances"&gt;public
 servers&lt;/a&gt;.&lt;/p&gt;
@@ -197,7 +205,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/01/07 14:00:49 $
+$Date: 2020/09/20 18:29:08 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

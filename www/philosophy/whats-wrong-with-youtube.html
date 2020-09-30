@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.87 -->
+<!-- Parent-Version: 1.92 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 
 <title>What's Wrong with YouTube
 - GNU Project - Free Software Foundation</title>
@@ -7,36 +8,41 @@
 <!--#include virtual="/server/banner.html" -->
 <h2>What's Wrong with YouTube</h2>
 
-<p>Please don't use YouTube as the place to post videos of my talks,
-and please don't cite YouTube for that purpose.  If the talk is
-available
-in <a href="http://audio-video.gnu.org/">audio-video.gnu.org</a>,
-please cite that site.</p>
-
-<p>As of 2019 there is free software that permits access to YouTube
-from some browsers.  It is an add-on which is preinstalled in the GNU
-browser, IceCat, and can be loaded into Firefox.  The free program
-youtube-dl is also available; it gets data out of the site's
-Javascript code but doesn't run that code.</p>
-
-<p>As a result, posting videos on YouTube does not currently put them
-entirely off limits to the free world.
-</p>
+<p>
+YouTube is a peculiar case.  As of September 2020, it is possible to
+watch YouTube videos without running any nonfree software, even coming
+in via Tor, via some of the &ldquo;Invidious&rdquo; intermediary sites.</p>
 
 <p>
-However, we cannot count on this to keep working.  The add-on already
-broke once in 2019.  This time, a corrected add-on was released
-after a few weeks.  Next time, who knows?  Thus, posting on YouTube is
-a fragile solution.</p>
+We recommend using LibreJS with them.  The Invidious sites are not
+all alike: some won't let you in without nonfree Javascript code.
+Also, while most of the JavaScript code on those sites carries a free
+license, there is one file, handlers.js, which does not.  LibreJS will
+prevent its execution, and watching videos still works.</p>
 
 <p>
-In addition, most people will watch YouTube by running the nonfree
-software that Google sends to users.  Let's not encourage people to do
-that.</p>
+There is also a free add-on for Firefox, called ViewTube, that permits
+direct access to watch videos on YouTube.  It is preinstalled in the
+GNU browser, IceCat, and you can load it into Firefox.  The free
+program youtube-dl is also available; it gets data out of the site's
+JavaScript code but doesn't run that code.  But youtube.com is likely
+to block these means of access if you come via Tor.</p>
 
 <p>
-As of mid-July, 2019, the add-on works for vimeo.com also, but not for most
-other sites.</p>
+As a result of these access methods, posting videos on YouTube does
+not currently put them off limits to the free world.  That is good,
+and we hope it lasts, but we cannot count on them to keep working.
+The add-on broke once in 2019 because of some change in YouTube.  That
+time, a corrected add-on was released after a few weeks.  Next time,
+who knows?  Thus, posting on YouTube is a fragile solution
+unless/until Google commits to supporting libre access.</p>
+
+<p>
+Please don't use the host name youtube.com (or its aliases) to refer
+to a video on YouTube.  Instead, refer to one of the Invidious
+intermediary sites that accepts visits via Tor (test it!).  That is
+fail-safe: if anything breaks, your link will fail, rather than lead
+people to run nonfree software.</p>
 
 <h2>What else <em>Was</em> Wrong with YouTube</h2>
 
@@ -108,9 +114,9 @@ If you are concerned there will be a lot of download traffic, you
 can seed a torrent and suggest people download through that.</p>
 
 <p>Another way to publish videos on the web using free software is
-<a href="http://mediagoblin.org/">GNU MediaGoblin</a>.  Ideally
+<a href="https://mediagoblin.org/">GNU MediaGoblin</a>.  Ideally
 you will set up
-<a href="http://docs.mediagoblin.org/">your own server</a>, or run
+<a href="https://docs.mediagoblin.org/">your own server</a>, or run
 one for your family and friends, but you can also post on
 <a href="https://wiki.mediagoblin.org/Live_instances">public
 servers</a>.</p>
@@ -159,7 +165,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/01/07 13:42:37 $
+$Date: 2020/09/20 18:18:56 $
 <!-- timestamp end -->
 </p>
 </div>
