@@ -503,7 +503,7 @@ ul#edu-navigation li.current {
 
 /** Author line after the main heading **/
 
-p.byline {
+address.byline {
    font-size: 1.06em;
    font-size: 1.06rem;  /* 17px */
    margin-bottom: 1.5em;
@@ -732,8 +732,7 @@ sub { vertical-align: sub; }
 /*  BASIC CLASSES  */
 /*******************/
 
-/* Please use .italic and .small for whole paragraphs, rather that <em>
-and <small>. Translators will thank you. */
+/* Please use .italic, rather that <em>. Translators will thank you. */
 
 .italic { font-style: italic; }
 .italic em, .italic cite, .italic i { font-style: normal; }
@@ -742,9 +741,6 @@ and <small>. Translators will thank you. */
 .right-align { text-align: right; margin: 2em 0 2em 10%; }
 .underline { text-decoration: underline; }
 .nounderline { text-decoration: none; }
-.small { font-size: .875em; }  /* 16px -> 14px */
-.big   { font-size: 1.2em; } /* 16px -> 19px - replaces deprecated <big> */
-.tt { font-family: monospace; }             /* replaces deprecated <tt>  */
 .inline-list li { display: inline; }
 .no-bullet li { list-style: none; }
 .no-display { display: none; }
@@ -1137,7 +1133,10 @@ span.highlight { background: #fff1c0; }
 }
 
 /* Note about Free Software Free Society */
-blockquote#fsfs p { padding: .3em 0; }
+blockquote#fsfs p {
+  padding: .3em 0;
+  font-size: 1.2em;
+}
 
 
 /***********/

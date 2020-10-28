@@ -121,12 +121,28 @@ sort_recfile
 update_targets
 
 echo "x$input" | sed '1s,.,,' | while read f; do
-  out="../$f"
+ out="../$f"
+ if [ "$f" != 'proprietary-menu.html' ]; then
   echo "Regenerating '$f'"
   # List all possible targets.
   targets=$(awk 'BEGIN { RS = ""; FS="\nTargets: " }'"
                  /^Page: ${f//./[.]}\n/"'{$1=""; print $0}' targets.rec)
 
+  # Check that mal.rec only lists real targets.
+  wrong_targets=$(grep "Target:[ \t]*${f//./[.]}" mal.rec | 
+    sed -e 's,[ \t]*$,,' -e 's,^.*html[ \t]*,,' | sort | uniq |
+    while read t; do
+    if ! echo " $targets " | grep -q " $t " ; then
+      echo "    * $f $t"
+    fi
+  done)
+  if [ -n "$wrong_targets" ]; then
+    echo 1>&2 "!!! Incomplete regeneration - These targets don't exist:
+$wrong_targets
+    If one of these is a new target, add an empty blurb list with
+    proper id to the relevant page, then run malgen again."
+    exit 1
+  fi
   for t in $targets; do
     if [ "$f" != 'proprietary.html' ]; then
 
@@ -162,6 +178,7 @@ echo "x$input" | sed '1s,.,,' | while read f; do
       insert_list
     fi
   done # for t in $targets
+ fi
 done # for f in $input
 
 ./update-item-count

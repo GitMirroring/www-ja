@@ -505,6 +505,7 @@ philosophy := 	15-years-of-free-software \
 		free-software-even-more-important \
 		free-software-for-freedom \
 		free-software-intro \
+		free-software-rocket \
 		free-sw \
 		free-world \
 		free-world-notes \

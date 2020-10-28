@@ -1,2 +1,294 @@
-<meta http-equiv="refresh" content="0;
-      url=http://directory.fsf.org/project/superopt/">
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.92 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<title>Superopt
+- GNU Project - Free Software Foundation</title>
+<!--#include virtual="/server/gnun/initial-translations-list.html" -->
+<!--#include virtual="/server/banner.html" -->
+<div class="reduced-width" style="width: 55em">
+
+<h2 style="border-bottom: 1px solid #999">GNU superoptimizer</h2>
+
+<p>GNU superoptimizer (superopt) finds the shortest instruction
+sequence for a given function. It was written between 1991 and 1995.</p>
+
+<h3 id="download">Download</h3>
+
+<p>The superopt package is available from the main GNU server
+(<a href="https://ftp.gnu.org/gnu/superopt/">via HTTPS</a>,&nbsp;
+<a href="http://ftp.gnu.org/gnu/superopt/">via HTTP</a>,&nbsp;
+<a href="ftp://ftp.gnu.org/gnu/superopt/">via FTP</a>), and from its
+<a href="/prep/ftp.html">mirrors</a>; please
+<a href="https://ftpmirror.gnu.org/superopt/">use a mirror</a>
+if possible.</p>
+
+
+<h3 id="documentation">Documentation</h3>
+
+<p style="margin-bottom: 2.5em">
+Here is an exact copy of the README file that comes with superopt:</p>
+
+<blockquote>
+<pre>
+
+			GNU SUPEROPTIMIZER
+
+The superoptimizer is a function sequence generator that uses an exhaustive
+generate-and-test approach to finding the shortest instruction sequence for
+a given function.  You have to tell the superoptimizer which function and
+which CPU you want to generate code for, and how many instructions you can
+accept.
+
+The superoptimizer can't generate very long sequences, unless you have a
+very fast computer or very much spare time.  The time complexity of the used
+algorithm is approximately
+
+	     2n
+	O(m n  )
+
+where m is the number of available instructions on the architecture and n is
+the shortest sequence for the goal function.  The practical sequence length
+limit depends on the target architecture and goal function arity; In most
+cases it is about 5, but for a rich instruction set as the HPPA it is just
+4.  The longest sequence ever generated was for the MC68020 and 7
+instructions long.  It took several weeks to generate it...
+
+The superoptimizer can't guarantee that it finds the best possible
+instruction sequences for all possible goal functions.  For example, it
+doesn't even try to include immediate constants (other that -1, 0, +1, and
+the smallest negative and biggest positive numbers) in the sequences.
+
+Other reasons why not optimal sequences might be found is that not all
+instructions are included, not even in their register-only form.  Also, some
+instructions included might not be correctly simulated.  If you encounter
+any of these problems, please report them to the address below.
+
+WARNING!  The generated sequences might be incorrect with a very small
+probability.  Always make sure a sequence is correct before using it.  So
+far, I have never encountered any incorrect sequences.  If you find one,
+please let me know about it!
+
+Having said this, note that the superoptimizer practically always finds
+optimal and correct sequences for functions that depend on registers only.
+
+
+			USAGE INSTRUCTIONS
+
+The superoptimizer supports these CPUs: SPARC v7, Motorola 68000, 68020, and
+88000, IBM POWER and PowerPC, AMD 29000, Intel x86 and 960 1.0 and 1.1,
+Pyramid, DEC Alpha, HP PA-RISC, and Hitachi SH.  SGI Mips is not supported,
+since it doesn't have instructions whose use in non-obvious.  Some new
+instructions, like the Intel P6 and Sparc v9 conditional moves are not
+supported.
+
+You need an ANSI C compiler, for example GCC, to compile the superoptimizer.
+Type
+
+	make CPU=-D&lt;cpuname&gt; superopt
+
+where &lt;cpuname&gt; is one of SPARC, MC68000, MC68020, M88000, POWER, POWERPC,
+AM29K, I386, I960 (for i960 1.0), I960B (for I960B 1.1), PYR, ALPHA, HPPA,
+or SH.  The compilation might take a long time and use up a lot of memory,
+especially for HPPA.
+
+You can also build all superoptimizers by typing:
+
+	make all
+
+This will create superopt-sparc, superopt-power, etc.
+
+There are also install targets, use `make install' to install a single
+superoptimizer and `make install-all' to install all of them.
+
+To run the superoptimizer, type
+
+	superopt -f&lt;goal-function&gt; | -all  [-assembly] [-max-cost n]
+	   [-shifts] [-extracts] [-no-carry-insns] [-extra-cost n]
+
+and wait until the found instructions sequences are printed.  For example,
+
+	superopt -flts0 -as
+
+will print all sequences computing the statement
+
+	{ r = (signed_word) v0 &lt; 0; }.
+
+See below for some examples of possible goal functions.
+
+By default, the superoptimizer doesn't try all immediate shift counts.  To
+enable all shift counts, pass -shifts as a command line option.  To enable
+all bit field extracts, use -extracts.
+
+			OPTIONS
+
+The `-f' option has always to be defined to tell the superoptimizer for
+which function it should try to to find an instruction sequence.  See below
+for possible function names.
+
+Option names may be abbreviated.
+
+-assembly
+	Output assembly suitable to feed the assembler instead of pseudo-
+	code suitable for humans.
+
+-max-cost n
+	Limit the `cost' of the instruction sequence to n.  May be used to
+	stop the search if no instruction sequence of that length or
+	shorter is found.  By default this is 4.
+
+-extra-cost n
+	Search for sequences n more expensive than the cheapest found
+	sequence.  Default is 0 meaning that only the cheapest sequence(s)
+	are printed.
+
+-no-carry-insns
+	Don't use instructions that use the carry flag.  This might be
+	desirable on RISCs to simplify instruction scheduling.
+
+-shifts
+	Include all shift counts supported by the target architecture in
+	the search.  This slows down the search considerably.
+
+-extracts
+	Include all bit field extracts supported by the target architecture
+	in the search.  This slows down the search considerably.
+
+-f&lt;goal-function-name&gt;
+	
+	where &lt;goal-function-name&gt; is one of eq, ne, les, ges, lts, gts,
+	leu, geu, ltu, gtu, eq0, ne0, les0, ges0, lts0, gts0, neq, nne,
+	nles, nges, nlts, ngts, nleu, ngeu, nltu, ngtu, neq0, nne0, nles0,
+	nges0, nlts0, ngts0, maxs, mins, maxu, minu, sgn, abs, nabs, gray,
+	or gray2, etc, etc.
+
+	eq, ne, les, etc, computes the C expression "a == b", "a != b", "a
+	&lt;= b", etc, where the operation codes ending in `s' indicates
+	signed comparison; `u` indicates unsigned comparison.
+
+	eq0,... computes "a == 0", ...
+
+	The `n' before the names means that the corresponding function
+	value is negated, e.g. nlt is the C expression "-(a &lt; b)".
+
+	maxs, mins, maxu, minu are binary (i.e. two argument) signed
+	respectively unsigned max and min.
+
+	sgn is the unary sign function; -1 for negative, 0 for zero, and +1
+	for positive arguments.
+
+	abs and nabs are absolute value and negative absolute value,
+	respectively.
+
+	For a complete list of goal function and their definitions, look in
+	the file goal.def.  You can easily add your own goal functions to
+	that file.  After having added a new function, you have to recompile
+	the superoptimizer.
+
+
+		READING SUPEROPTIMIZER OUTPUT
+
+The superoptimizer by default outputs sequences in high-level language like
+syntax.  For example, this is the output for M88000/abs:
+
+1:	r1:=arith_shift_right(r0,0x1f)
+	r2:=add_co(r1,r0)
+	r3:=xor(r2,r1)
+2:	r1:=arith_shift_right(r0,0x1f)
+	r2:=add(r1,r0)
+	r3:=xor(r2,r1)
+3:	r1:=arith_shift_right(r0,0x1f)
+	r2:=xor(r1,r0)
+	r3:=adc_co(r2,r1)
+
+r1:=arith_shift_right(r0,0x1f) means "shift r0 right 31 steps
+arithmetically and put the result in r1".  add_co is "add and set carry".
+adc_co is the subtraction instruction found on most RISCs, i.e. "add with
+complement and set carry".  This may seem dumb, but there is an important
+difference in the way carry is set after an addition-with-complement and a
+subtraction.  The suffixes "_ci" and "_cio" means respectively that carry
+is input but not affected, and that carry is both input and generated.
+
+The interesting value is always the value computed by the last instruction.
+
+
+		*********************************
+
+Please send comments, improvements and new ports to tege@gnu.ai.mit.edu.
+
+The GNU superoptimizer was written by Torbjorn Granlund (currently with
+Cygnus Support).  Tom Wood (at the time with Data General, now at Motorola)
+made major improvements, like the clean way to describe goal functions and
+internal instructions.  The original superoptimizer idea is due to Henry
+Massalin.
+
+The GNU superoptimizer and it's application for tuning GCC are described in
+the proceedings of the ACM SIGPLAN conference on Programming Language
+Design an Implementation (PLDI), 1992.
+
+</pre>
+</blockquote>
+
+<h3 id="maintainer">Maintainer</h3>
+
+<p>The current maintainer of GNU superoptimizer is Thien-Thi Nguyen.</p>
+
+<h3 id="license">Licensing</h3>
+
+<p>GNU superoptimizer
+is free software; you can redistribute it and/or modify it under the
+terms of the <a href="/licenses/old-licenses/gpl-2.0.html"
+rel="license">GNU General Public License version&nbsp;2</a> as published by
+the Free Software Foundation.</p>
+
+</div>
+</div><!-- for id="content", starts in the include above -->
+<!--#include virtual="/server/footer.html" -->
+<div id="footer">
+<div class="unprintable">
+
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+
+<p>Please see the <a
+href="/server/standards/README.translations.html">Translations
+README</a> for information on coordinating and contributing translations
+of this article.</p>
+</div>
+
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 1992 Torbjörn Granlund</p>
+
+<p>This page is licensed under a <a rel="license"
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+
+<!--#include virtual="/server/bottom-notes.html" -->
+
+<p class="unprintable">Updated:
+<!-- timestamp start -->
+$Date: 2020/10/11 09:48:21 $
+<!-- timestamp end -->
+</p>
+</div>
+</div><!-- for class="inner", starts in the banner include -->
+</body>
+</html>

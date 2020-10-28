@@ -47,7 +47,7 @@ Black-gray
 
 
 Red
-   #a42e2b      white           6.99
+   #a32d2a      white           7.08
 
 Blue (non-visited links)
    #049         white           9.18          AAA
@@ -110,12 +110,8 @@ From top to bottom:
      - separators
      - tables
 
-   * IMAGES
-     - very small images (less than 10em)
-     - "pictures" (one or several images, with or without caption)
-     - floating pictures
-
-   * EMPHASIZED TEXT
+   * IMAGES & EMPHASIZED TEXT
+     - images
      - text with no background or border
      - text with background (layout, style)
      - text with left border (layout, style)
@@ -154,15 +150,16 @@ body {
    margin: auto;
    background: white;
    border: .1em solid #bbb;
-   border-top: 3px solid #a42e2b;
+   border-top: 0;
    -moz-box-shadow: 0 0 5px 5px #bbb;
    -webkit-box-shadow: 0 0 5px 5px #bbb;
    -icab-box-shadow: 0 0 5px 5px #bbb;
    -o-box-shadow: 0 0 5px 5px #bbb;
    box-shadow: 0 0 5px 5px #bbb;
 }
-.inner { overflow: hidden; }
-
+.inner {
+   border-top: 3px solid #a32d2a;
+}
 
 /**************************************/
 /*  HEADER FOR CSS3-UNAWARE BROWSERS  */
@@ -202,18 +199,18 @@ body {
 
 #switches {
    display: inline-block;
-   line-height: 1.7em;
+   line-height: 2em;
    padding: .3em 0;
 }
 .switch {
    display: inline-block;
-   height: 1.7em;
+   height: 2em;
    margin-left: .4em;
 }
 .switch img {
    display: inline-block;
    vertical-align: top;
-   height: 1.5em;
+   height: 1.8em;
    width: auto;
    padding: .1em;
 }
@@ -243,7 +240,6 @@ ul#edu-navigation { margin: 0 -3.2%; }
    display: inline;
    display: inline-block;
    line-height: 2.25em;
-   padding: 0;
    margin: 0 .2em;
 }
 /* For Firefox (can't set line-height when "a" is displayed inline) */
@@ -262,7 +258,7 @@ ul#edu-navigation { margin: 0 -3.2%; }
 #navigation a, ul#edu-navigation a {
    text-decoration: none;
 }
-#navigation       { background: #a42e2b; }
+#navigation ul    { background: #a32d2a; }
 ul#edu-navigation { background: #eee; }
 
 #navigation a       { color: white; }
@@ -298,7 +294,13 @@ ul#edu-navigation li.current {
 /*  LANGUAGES FOR CSS3-UNAWARE BROWSERS  */
 /*****************************************/
 
-#language-container > .close { display: none; }
+#language-container .backtotop {
+   margin: 0 3%;
+}
+#language-container .backtotop a {
+   margin-top: .5em;
+}
+#languages .close { display: none; }
 #languages {
    font-size: .94em;  /* 15px */
    line-height: 1.2em;
@@ -364,6 +366,7 @@ ul#edu-navigation li.current {
 
    #language-container { display: none; }
    #language-container:target { display: block; }
+   .backtotop b { display: none; }
 
    body { position: relative; }
    #language-container {
@@ -372,28 +375,27 @@ ul#edu-navigation li.current {
       width: 100%;
       height: 100%;
    }
-   #language-container > .close {
-      display: block;
+   #language-container .backtotop a {
       position: absolute;
       width: 100%;
       height: 100%;
       background: transparent;
+      border: none;
+      margin-top: 0;
    }
    #languages .close {
-      font-size: 1px;
-      padding: 0;
-      border: none;
+      float: right;
+      display: block;
+   }
+   #languages .close span {
+      display: none;
    }
    #languages .close:after {
-      content: "\00274E";
-      font-size: 1.2rem;
-      line-height: 1.2rem;
-      padding: .5em;
+      content: "\1F5D9";
       float: right;
+      position: relative; bottom: .1em;
       cursor: pointer;
    }
-/*   #language-container a.close:hover { background: 0; } */
-
    #languages {
       position: relative;
       margin-top: 4em;
@@ -403,7 +405,7 @@ ul#edu-navigation li.current {
       text-align: left;
       padding: .5em 1em;
       background: white;
-      border: .2em solid #bbb;
+      border: 2px solid #bbb;
       box-shadow: 0 0 1em 1em #9999;
    }
    #translations {
@@ -416,23 +418,33 @@ ul#edu-navigation li.current {
 
 /* Expand/shrink navbar */
 
+   #nav-container { position: relative; }
    #navigation, #edu-navigation { font-size: 1em; }
    #navigation {
       height: 2.25em;
       overflow: hidden;
    }
-   a#more-links { display: inline-block; }
-   #navigation:target { height: auto; }
-   #navigation:target a#more-links { display: none; }
-   #navigation:target a#less-links { display: inline-block; }
+   #more-links { display: inline; }
+   #navigation:target {
+      height: auto;
+      position: absolute;
+   }
+   #navigation:target #more-links { display: none; }
+   #navigation:target #less-links { display: inline; }
    #more-links, #less-links {
       float: right;
-      margin: .125em 2%;
       line-height: 2em;
       padding: 0 .6em;
       background: #800300;
+      margin: .125em 2% 0;
+      overflow: hidden;
    }
    #more-links span, #less-links b { display: none; }
+   #more-links:after { content: "\226B"; }
+   #less-links:after {
+      content: "\1F5D9";
+      position: relative; bottom: .1em;
+   }
 }
 
 @media (min-width: 20em) {                         /* 312px */
@@ -531,8 +543,6 @@ p.byline {
    margin: 1.5em auto;
 }
 
-.columns > *:first-child { margin-top: 0 }
-.columns > *:last-child { margin-bottom: 0; }
 .columns p.inline-block {
    display: inline-block;
    margin: 0;
@@ -546,6 +556,8 @@ p.byline {
       column-count: 2;
       column-gap: 1.5em;
    }
+   .columns > *:first-child { margin-top: 0 }
+   .columns > *:last-child { margin-bottom: 0; }
 }
 
 
@@ -1313,7 +1325,7 @@ a[href]:active { text-decoration: none; }
    text-decoration: none;
 }
 #gnu-banner > a strong {
-   color: #a42e2b;
+   color: #a32d2a;
 }
 #fsf-support,
 #fsf-support         a[href]:link,
@@ -1328,7 +1340,7 @@ a[href]:active { text-decoration: none; }
 .back                a[href]:visited,
 .anchor-reference-id a[href]:link,
 .anchor-reference-id a[href]:visited {
-   color: #595959;
+   color: #505050;
    text-decoration-color: #bbb;
 }
 #languages           a[href]:link,
@@ -1372,11 +1384,11 @@ button, input[type="checkbox"], input[type="radio"],
 input[type="reset"], input[type="submit"] {
    padding: 1px;
 }
-form.header input, .button a {
+#fssbox input, .button a {
    line-height: 1.1em;
-   padding: .4em .5em;
+   padding: .4em .6em;
 }
-form.header input[type="submit"], .button a {
+#fssbox input[type="submit"], .button a {
    font-weight: bold;
    margin: 0;
 }
@@ -1389,59 +1401,50 @@ form.header input[type="submit"], .button a {
    margin: 1em 1.5em 0;
 }
 
-a.backtotop, .backtotop a {
+.backtotop a {
    float: right;
    display: inline-block;
    vertical-align: top;
    font-size: 1.2em;
-   font-size: 1.2rem;
    line-height: 1.2em;
    padding: .2em .5em;
    margin: 0 1em;
 }
-a.backtotop span, .backtotop a span { display: none; }
+.backtotop a span { display: none; }
 
 /** STYLE **/
 
-.button a[href], a.backtotop[href], .backtotop a[href] {
+.button a[href], .backtotop a[href] {
    text-decoration: none;
-   background: white;
-}
-.button a[href], a.backtotop[href], .backtotop a[href] {
    color: #049;
+   background: white;
    border: .1em solid #999;
 }
-.button a[href]:hover, a.backtotop[href]:hover, .backtotop a[href]:hover {
+.button a[href]:hover, .backtotop a[href]:hover {
    background: #e7f2e2;
-   border-color: #006400;
+   border-color: #006800;
 }
 
 #join-fsf a, #support-the-fsf a.join {
-   color: #b02500;
-   border-color: #b02500;
+   color: #a32d2a;
+   border-color: #a32d2a;
 }
 #join-fsf a:hover, #support-the-fsf a.join:hover {
-   color: #a42e2b;
    background: #f6e5e1;
-   border-color: #a42e2b;
 }
 #support-the-fsf a.donate {
-   color: #005ccd;
-   border-color: #005ccd;
+   color: #0054bc;
+   border-color: #0054bc;
 }
 #support-the-fsf a.donate:hover {
-   color: #049;
    background: #d9e8f7;
-   border-color: #049;
 }
 #support-the-fsf a.shop {
-   color: #008400;
-   border-color: #008400;
+   color: #006800;
+   border-color: #006800;
 }
 #support-the-fsf a.shop:hover {
-   color: #006400;
    background: #e7f2e2;
-   border-color: #006400;
 }
 
 .switch img:hover {
@@ -1449,44 +1452,34 @@ a.backtotop span, .backtotop a span { display: none; }
    cursor: pointer;
 }
 
-form.header input {
-   border: .1em solid #bbb;
-}
-form.header input[type="text"], form.header input[type="submit"] {
-   color: #555;
+#fssbox input {
    background: white;
 }
-form.header input[type="submit"] {
-   cursor: pointer;
+#fssbox input[type="text"] {
+   color: #555;
+   border: .1em solid #bbb;
 }
-form.header input[type="text"]:focus {
+#fssbox input[type="text"]:focus {
    color: #333;
-   border-color: #006400;
-}
-form.header input[type="text"]:focus + input[type="submit"] {
-   color: #008400;
-   border-color: #008400;
-}
-form.header input[type="submit"]:hover {
-   color: #006400;
-   border-color: #006400;
+   border-color: #006800;
 }
 #fssbox input[type="submit"] {
    color: #008400;
-   border-color: #008400;
+   border: .1em solid #008400;
+   cursor: pointer;
 }
 #fssbox input[type="submit"]:hover {
-   color: #006400;
+   color: #006800;
    background: #e7f2e2;
-   border-color: #006400;
+   border-color: #006800;
 }
 
-.rounded-corners, form.header input, .button a, a.backtotop, .backtotop a {
-   border-radius: .3em;
-   -moz-border-radius: .3em;
-   -khtml-border-radius: .3em;
-   -webkit-border-radius: .3em;
-   -opera-border-radius: .3em;
+.rounded-corners, .button a, .backtotop a, #fssbox input {
+   border-radius: .4em;
+   -moz-border-radius: .4em;
+   -khtml-border-radius: .4em;
+   -webkit-border-radius: .4em;
+   -opera-border-radius: .4em;
 }
 
 
