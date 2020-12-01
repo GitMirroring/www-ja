@@ -157,15 +157,15 @@ body {
    -o-box-shadow: 0 0 5px 5px #bbb;
    box-shadow: 0 0 5px 5px #bbb;
 }
-.inner {
-   border-top: 3px solid #a32d2a;
-}
+
 
 /**************************************/
 /*  HEADER FOR CSS3-UNAWARE BROWSERS  */
 /**************************************/
 
 /*** TOP LINKS ***/
+
+#top { border-top: 3px solid #a32d2a; }
 
 .skip, #fsf-frame {
    position: fixed;
@@ -199,18 +199,18 @@ body {
 
 #switches {
    display: inline-block;
-   line-height: 2em;
+   line-height: 1.7em;
    padding: .3em 0;
 }
 .switch {
    display: inline-block;
-   height: 2em;
+   height: 1.7em;
    margin-left: .4em;
 }
 .switch img {
    display: inline-block;
    vertical-align: top;
-   height: 1.8em;
+   height: 1.5em;
    width: auto;
    padding: .1em;
 }
@@ -418,17 +418,13 @@ ul#edu-navigation li.current {
 
 /* Expand/shrink navbar */
 
-   #nav-container { position: relative; }
    #navigation, #edu-navigation { font-size: 1em; }
    #navigation {
       height: 2.25em;
       overflow: hidden;
    }
    #more-links { display: inline; }
-   #navigation:target {
-      height: auto;
-      position: absolute;
-   }
+   #navigation:target { height: auto; }
    #navigation:target #more-links { display: none; }
    #navigation:target #less-links { display: inline; }
    #more-links, #less-links {
@@ -523,10 +519,9 @@ ul#edu-navigation li.current {
    background: none;
 }
 
-
 /** Author line after the main heading **/
 
-p.byline {
+address.byline {
    font-size: 1.06em;
    font-size: 1.06rem;  /* 17px */
    margin-bottom: 1.5em;
@@ -754,8 +749,7 @@ sub { vertical-align: sub; }
 /*  BASIC CLASSES  */
 /*******************/
 
-/* Please use .italic and .small for whole paragraphs, rather that <em>
-and <small>. Translators will thank you. */
+/* Please use .italic, rather that <em>. Translators will thank you. */
 
 .italic { font-style: italic; }
 .italic em, .italic cite, .italic i { font-style: normal; }
@@ -764,9 +758,6 @@ and <small>. Translators will thank you. */
 .right-align { text-align: right; margin: 2em 0 2em 10%; }
 .underline { text-decoration: underline; }
 .nounderline { text-decoration: none; }
-.small { font-size: .875em; }  /* 16px -> 14px */
-.big   { font-size: 1.2em; } /* 16px -> 19px - replaces deprecated <big> */
-.tt { font-family: monospace; }             /* replaces deprecated <tt>  */
 .inline-list li { display: inline; }
 .no-bullet li { list-style: none; }
 .no-display { display: none; }
@@ -1491,7 +1482,7 @@ input[type="reset"], input[type="submit"] {
 
 a[href] { font-family: sans-serif; }
  
-#fsf-frame a[href], #fssbox label, form.header input, .button a[href],
+#fsf-frame a[href], #fssbox label, .button a[href],
 #header a[href], #fsf-support, #languages, #languages a[href],
 #navlinks, #navlinks a[href], .edu-breadcrumb, .edu-breadcrumb a[href],
 .breadcrumb, .breadcrumb a, .trans-disclaimer, .trans-disclaimer a[href],

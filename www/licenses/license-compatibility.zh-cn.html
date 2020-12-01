@@ -44,13 +44,15 @@ GPL v3 与之兼容了。</p>
 BSD 代码按照此许可证发布。这样就基本上根除了上面所说的问题。现在，原始 BSD 许可证（所幸）已经很少被使用了，但是我们还是必须小心 <a
 href="/licenses/bsd.html">避免讨论 &ldquo;该&rdquo; BSD 许可证</a>。</p>
 
-<p>一般来说，两个不同的 copyleft 许可证是无可避免的不兼容，除非两者之间有明确的兼容条款。这不是因为细节有误；这是 copyleft
-理念与生俱来的特点。copyleft 的理念是
-&ldquo;修改和扩展的版本必须延用同样的许可证。&rdquo;如果使用许可证甲的扩展程序必须延用许可证甲，使用许可证乙的程序必须延用许可证乙，那么它们之间就是不可调和；如果合并程序，许可证必须是甲，<em>也</em>必须是乙。这就是为什么
-GPL v2 和 GPL v3 不兼容；这是无法避免的。同样地，CC-BY-SA 4.0 的要求就天生和 CC-BY-SA 3.0
-不兼容，而且作者也无法避免这一点。</p>
+<p>一般来说，两个不同的 copyleft 许可证是无可避免地不兼容，除非两者之间有明确的兼容条款。这不是因为细节有误；这是 copyleft
+理念与生俱来的特点。copyleft 的理念是 &ldquo;修改和扩展的版本必须延用同样的许可证。&rdquo;如果使用许可证甲的扩展程序 A
+必须延用许可证甲，使用许可证乙的程序 B 必须延用许可证乙，那么它们之间就是不可调和；如果合并程序包含 A 和 B
+的代码，那么合并程序的许可证必须是甲，<em>也</em>必须是乙。</p>
 
-<p>有两个方法来摆脱新版 copyleft 许可证带来的先天不兼容性。</p>
+<p>这就是为什么 GPL v2 和 GPL v3 不兼容；这个无法避免。同样地，CC-BY-SA 4.0 的条件也天然不兼容 CC-BY-SA 3.0
+的条件，其作者也无法避免这一点。</p>
+
+<p>有两个方法来摆脱不同版本 copyleft 许可证带来的先天不兼容性。</p>
 
 <p>FSF 使用请求人们按照 &ldquo;遵循 GNU GPL 版本 N 或任何以后版本&rdquo;
 来发布程序这一方法来解决此兼容性问题。这种授权兼容版本 N，也兼容版本 N+1（因为它确认版本 N+1 是可选项）。当你将遵循 &ldquo;GPL 3
@@ -60,15 +62,15 @@ GPL v2 和 GPL v3 不兼容；这是无法避免的。同样地，CC-BY-SA 4.0 �
 <p>我们希望我们再也不会有 GNU GPL v4，但是人无完人、世事难料，我们无法预见所有的情况。通过按照遵循 GNU GPL 3
 或以后版本来发布程序，你就允许你的代码许可证升级到 GNU GPL v4，一旦我们发布了 v4。</p>
 
-<p>另一个方法是让每一个版本都明确允许升级到以后的版本。这就是 Creative Commons 采用的办法：例如，CC-BY-SA 4.0
-版（当前版）明确允许任何用户将许可证升级到以后版本的 CC-BY-SA（一旦有了）。Mozilla 基金会也是使用该方法。</p>
+<p>另一个方法是让每一个版本都明确允许升级到以后的版本。Mozilla 基金会使用该方法，PHP 也使用该方法。Creative Commons 对
+CC-BY-SA 4.0 版（当前版）使用此方法：明确允许任何用户将修改版作品的许可证升级到以后版本的 CC-BY-SA。</p>
 
 <p>只有 GNU 许可证给了作者选择是否允许升级到未来许可证版本的权利。当年我编写第一个 GNU GPL 版本的时候，那是 1989
 年，我曾经想过包含一个许可证升级的选项，就像现在的 CC 许可证一样，但是我觉得把选择权交给作者更正当。这样，作者就可以把其程序按照 &ldquo;只用
 GPL 1&rdquo; 或者 &ldquo;用 GPL 1 或以后版&rdquo; 来发布。</p>
 
 <p>从那时起，我就在思量当时的决定是否明智。像 Linux 这样的程序，只允许一个版本的 GNU GPL 并拒绝升级许可证，这就导致实际上的不兼容。<a
-href="#f4">(****)</a>或许我们应该在 GPL v4 的时侯包含一个升级条款，如果我们需要版本 4 的话。</p>
+href="#f4">(****)</a>或许我们应该在 GPL v4 的时侯包含一个自动升级条款，如果我们需要版本 4 的话。</p>
 
 <p>有些 copyleft 许可证有一个明确的再次授权条款，该条款允许将代码按照不同的 copyleft 许可证授权，这样就允许了 copyleft
 许可证之间的交叉授权。例如，CeCILL 许可证明确许可将代码按照 GNU GPL v2 或以后版再次授权。如果程序 P 使用 CeCILL
@@ -216,7 +218,7 @@ href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>。</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2016, 2018 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2016, 2018, 2020 Free Software Foundation, Inc.</p>
 
 <p>本页面使用 <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
@@ -232,7 +234,7 @@ href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2020。</d
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2020/01/27 14:30:58 $
+$Date: 2020/11/24 04:29:49 $
 
 <!-- timestamp end -->
 </p>

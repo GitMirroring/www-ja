@@ -59,7 +59,6 @@ au détriment des utilisateurs qu'ils devraient servir.</p>
 </div>
 
 <div class="article">
-<div class="italic">
 <p>Cette page répertorie des failles de sécurité de logiciels privateurs,
 failles clairement établies qui ont de graves conséquences ou méritent
 d'être mentionnées pour d'autres raisons. Bien que la plupart de ces failles
@@ -74,7 +73,6 @@ logiciel privateur est que <em>les utilisateurs n'ont pas la possibilité de
 corriger eux-mêmes les problèmes de sécurité qui pourraient survenir</em>.
 C'est le fait de priver les utilisateurs de cette possibilité qui est
 coupable dans le logiciel privateur.</p>
-</div>
 
 <div class="important">
 <p>Si vous avez connaissance d'un exemple qui devrait se trouver sur cette page
@@ -87,6 +85,18 @@ spécifiques pour l'étayer.</p>
 <div class="column-limit" id="proprietary-insecurity"></div>
 
 <ul class="blurbs">
+  <li id="M202011120">
+    <p>Apple a <a
+href="https://sneak.berlin/20201112/your-computer-isnt-yours">intégré à ses
+ordinateurs un maliciel de surveillance</a> qui lui rapporte ce que font les
+utilisateurs.</p>
+
+    <p>Ces fuites de données durent déjà depuis deux ans et les rapports ne sont
+même pas chiffrés. Le maliciel rapporte à Apple quel utilisateur ouvre quel
+programme et à quel moment. Il donne aussi à Apple le pouvoir de saboter les
+activités informatiques de l'utilisateur.</p>
+  </li>
+
   <li id="M202008110">
     <p>TikTok <a
 href="https://boingboing.net/2020/08/11/tiktok-exploited-android-secur.html">a
@@ -102,6 +112,14 @@ connectés.</p>
 
     <p>De ce fait, n'importe qui peut attaquer l'utilisateur, pas seulement le
 fabricant.</p>
+  </li>
+
+  <li id="M202004150">
+    <p>Le nouveau système anti-triche de Riot Games est malveillant ; sous Windows,
+<a
+href="https://www.extremetech.com/gaming/309320-riot-games-new-anti-cheat-system-runs-at-system-boot-uses-kernel-driver">il
+s'exécute au démarrage, au niveau du noyau</a>. C'est un logiciel non
+sécurisé qui augmente la surface d'attaque du système d'exploitation.</p>
   </li>
 
   <li id="M201912170">
@@ -148,9 +166,9 @@ de détecter un virus de test</a>. Tous demandaient des permissions à risque
 ou contenaient des pisteurs publicitaires, et sept étaient plus dangereux
 que la moyenne des 100 applis Android les plus populaires.</p>
 
-    <p><small>(Notez que cet article qualifie ces applis privatrices de
-<cite>free</cite> (dans le sens de « gratuites »). Il aurait dû dire plutôt
-<cite>gratis</cite>.)</small></p>
+    <p><small>(Notez que cet article qualifie ces applis privatrices de <i>free</i>
+(dans le sens de « gratuites »). Il aurait dû dire plutôt
+<i>gratis</i>.)</small></p>
   </li>
 
   <li id="M201907080">
@@ -300,8 +318,8 @@ utilisateurs</a>.</p>
   </li>
 
   <li id="M201706050">
-    <p id="intel-me-10-year-vulnerability">La porte dérobée des processeurs Intel – <cite>Intel Management
-Engine</cite> – a eu <a
+    <p id="intel-me-10-year-vulnerability">La porte dérobée des processeurs Intel – <i>Intel Management Engine</i> – a
+eu <a
 href="https://arstechnica.com/security/2017/05/intel-patches-remote-code-execution-bug-that-lurked-in-cpus-for-10-years/">une
 faille de sécurité très grave pendant 10 ans</a>.</p>
 
@@ -312,10 +330,10 @@ un mot de passe vide et leur donnait des droits d'administrateur</a> pour
 accéder au clavier, à la souris et au moniteur, entre autres privilèges.</p>
 
     <p>Dans les processeurs récents d'Intel il est impossible de désactiver le
-<cite>Management Engine</cite>, ce qui n'améliore en rien la
-situation. Ainsi, même les utilisateurs qui se préoccupent activement de
-leur sécurité ne peuvent rien faire pour se protéger, à part utiliser des
-machines qui ne sont pas livrées avec la porte dérobée.</p>
+<i>Management Engine</i>, ce qui n'améliore en rien la situation. Ainsi,
+même les utilisateurs qui se préoccupent activement de leur sécurité ne
+peuvent rien faire pour se protéger, à part utiliser des machines qui ne
+sont pas livrées avec la porte dérobée.</p>
   </li>
 
   <li id="M201705250">
@@ -327,15 +345,15 @@ sécurité monstrueuses</a>.</p>
 
   <li id="M201705160">
     <p>Un pilote audio de Conexant préinstallé sur 28 modèles de portables HP
-(<cite>HD Audio Driver Package</cite>, versions 1.0.0.46 et précédentes)
+(<i>HD Audio Driver Package</i>, versions 1.0.0.46 et précédentes)
 journalisait les frappes de l'utilisateur dans un fichier local. Tout
 processus qui avait accès au système de fichiers ou à l'API MapViewOfFile
 pouvait y accéder. De plus, <a
 href="https://www.modzero.ch/advisories/MZ-17-01-Conexant-Keylogger.txt">d'après
 modzero</a>, la « fuite de données transitant par le canal caché de stockage
-<cite>[Covert Storage Channel]</cite> permet aux auteurs de maliciels de
-capturer les saisies clavier sans prendre le risque de voir l'analyseur
-heuristique de l'antivirus classer cette action comme malveillante ».</p>
+<i>[Covert Storage Channel]</i> permet aux auteurs de maliciels de capturer
+les saisies clavier sans prendre le risque de voir l'analyseur heuristique
+de l'antivirus classer cette action comme malveillante ».</p>
   </li>
 
   <li id="M201705120">
@@ -343,14 +361,14 @@ heuristique de l'antivirus classer cette action comme malveillante ».</p>
 puis divulgués par le groupe Shadowbrokers, servent maintenant à <a
 href="https://theintercept.com/2017/05/12/the-nsas-lost-digital-weapon-is-helping-hijack-computers-around-the-world/">attaquer
 un grand nombre d'ordinateurs sous Windows avec un logiciel de
-rançon<cite>[ransomware]</cite></a>.</p>
+rançon<i>[ransomware]</i></a>.</p>
   </li>
 
   <li id="M201704050">
     <p>De nombreux appareils sous Android <a
 href="https://arstechnica.com/security/2017/04/wide-range-of-android-phones-vulnerable-to-device-hijacks-over-wi-fi/">peuvent
 être piratés via leur puce Wi-Fi</a> à cause d'un bogue dans le
-micrologiciel <cite>[firmware]</cite> non libre de Broadcom.</p>
+micrologiciel <i>[firmware]</i> non libre de Broadcom.</p>
   </li>
 
   <li id="M201703270">
@@ -422,8 +440,8 @@ programme n'est pas libre, nous ne pouvons pas le vérifier en l'étudiant.</p>
   </li>
 
   <li id="M201612060.1">
-    <p>Les jouets « intelligents » <cite>Mon amie Cayla</cite> et
-<cite>i-Que</cite> peuvent être <a
+    <p>Les jouets « intelligents » <i>Mon amie Cayla</i> et <i>i-Que</i> peuvent
+être <a
 href="https://www.forbrukerradet.no/siste-nytt/connected-toys-violate-consumer-laws">contrôlés
 à distance par un mobile</a> ; il n'est pas nécessaire d'y avoir accès
 physiquement. Ceci permettrait à des crackers d'écouter les conversations de
@@ -448,7 +466,7 @@ Volkswagen</a>.</p>
   </li>
 
   <li id="M201608080">
-    <p>Des « rançongiciels » <cite>[ransomware]</cite> <a
+    <p>Des « rançongiciels » <i>[ransomware]</i> <a
 href="https://www.pentestpartners.com/security-blog/thermostat-ransomware-a-lesson-in-iot-security/">ont
 été développés pour un thermostat qui utilise du logiciel privateur</a>.</p>
   </li>
@@ -469,8 +487,8 @@ peuvent être récupérés par différents moyens.</p>
   </li>
 
   <li id="M201607220">
-    <p>Une vulnérabilité dans l'interface de programmation (API) <cite>Image
-I/O</cite> d'Apple permettait à un attaquant <a
+    <p>Une vulnérabilité dans l'interface de programmation (API) <i>Image I/O</i>
+d'Apple permettait à un attaquant <a
 href="https://www.theguardian.com/technology/2016/jul/22/stagefright-flaw-ios-iphone-imessage-apple">d'exécuter
 du code malveillant à partir de toute application utilisant cette API pour
 afficher un certain type de fichier image</a>.</p>
@@ -569,8 +587,8 @@ interagissent.</p>
 
   <li id="M201510200">
     <p>Les disques durs « à chiffrement automatique » utilisent pour ce faire un
-micrologiciel <cite>[firmware]</cite> privateur, auquel par conséquent on ne
-peut pas se fier. Les disques « My Passport » de Western Digital <a
+micrologiciel <i>[firmware]</i> privateur, auquel par conséquent on ne peut
+pas se fier. Les disques <i>My Passport</i> de Western Digital <a
 href="https://www.vice.com/en/article/mgbmma/some-popular-self-encrypting-hard-drives-have-really-bad-encryption">ont
 une porte dérobée</a>.</p>
   </li>
@@ -629,8 +647,7 @@ au meurtre.</p>
     <p>Pendant quatre ans, MacOS X a eu <a
 href="https://truesecdev.wordpress.com/2015/04/09/hidden-backdoor-api-to-root-privileges-in-apple-os-x/">une
 porte dérobée intentionnelle</a> qui pouvait être exploitée par des
-attaquants pour obtenir les privilèges du superutilisateur
-<cite>root</cite>.</p>
+attaquants pour obtenir les privilèges du superutilisateur <i>root</i>.</p>
   </li>
 
   <li id="M201405190">
@@ -828,7 +845,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2020/10/17 08:59:36 $
+$Date: 2020/11/30 13:31:13 $
 
 <!-- timestamp end -->
 </p>

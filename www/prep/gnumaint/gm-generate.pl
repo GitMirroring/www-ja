@@ -1,4 +1,4 @@
-# $Id: gm-generate.pl,v 1.24 2020/08/28 09:14:36 th_g Exp $
+# $Id: gm-generate.pl,v 1.25 2020/11/11 18:53:24 th_g Exp $
 # The generate actions for the gm script (see --help message).
 # 
 # Copyright 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2020
@@ -322,7 +322,7 @@ sub generate_packages_html {
   my %pkgs = &read_gnupackages ();
   for my $pkgname (sort keys %pkgs) {
     next if &skip_pkg_p ($pkgname);
-    push (@ret, qq!<a href="$pkgname/">$pkgname</a>&nbsp;!);
+    push (@ret, qq!<a href="$pkgname/">$pkgname</a><span class="no-display">&nbsp;</span>!);
   }
 
   push (@ret, "<!-- End file $autostamp -->");

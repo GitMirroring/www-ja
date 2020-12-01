@@ -91,6 +91,9 @@ if [ `grep '^Id: ' mal.rec | sort | uniq -d | wc -l` -gt 0 ]; then
   exit 1
 fi
 
+# Remove any trailing spaces from the Target: lines.
+sed -i '/Target:/ s,[ \t]*$,,' mal.rec
+
 # List English pages in proprietary/.
 pages=$(ls ../*.html |
         grep -Ev '\.([[:alpha:]]{2}-)?[[:alpha:]]{2}\.html$' |
@@ -130,7 +133,7 @@ echo "x$input" | sed '1s,.,,' | while read f; do
 
   # Check that mal.rec only lists real targets.
   wrong_targets=$(grep "Target:[ \t]*${f//./[.]}" mal.rec | 
-    sed -e 's,[ \t]*$,,' -e 's,^.*html[ \t]*,,' | sort | uniq |
+    sed -e 's,^.*html[ \t]*,,' | sort | uniq |
     while read t; do
     if ! echo " $targets " | grep -q " $t " ; then
       echo "    * $f $t"

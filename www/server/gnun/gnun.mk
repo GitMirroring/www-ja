@@ -153,7 +153,8 @@ distros :=	common-distros \
 doc :=	doc \
 	other-free-books
 
-education :=	edu-cases-argentina-ecen \
+education :=	dangers-of-proprietary-systems-in-online-teaching \
+                edu-cases-argentina-ecen \
 		edu-cases-argentina \
 		edu-cases-india-ambedkar \
 		edu-cases-india-irimpanam \
@@ -175,6 +176,7 @@ education :=	edu-cases-argentina-ecen \
                 remote-education-children-freedom-privacy-at-stake \
                 resisting-proprietary-software \
                 successful-resistance-against-nonfree-software \
+                teachers-help-students-resist-zoom \
                 teaching-my-mit-classes-with-only-free-libre-software
 
 education/misc :=    edu-misc
@@ -682,6 +684,7 @@ proprietary :=	malware-adobe \
 		malware-cars \
 		malware-games \
 		malware-google \
+                malware-in-online-conferencing \
 		malware-microsoft \
 		malware-mobiles \
 		malware-webpages \

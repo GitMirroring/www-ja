@@ -48,8 +48,8 @@ table td {
     border: none;
 }
 <span class="inserted"><ins><em>/* Suppress arrows after thumbnails in German translation. */
-#content</em></ins></span> table <span class="removed"><del><strong>img</strong></del></span> <span class="inserted"><ins><em>tr td:first-child a[href^="http://"]:after,
-#content table tr td:first-child a[href^="https://"]:after</em></ins></span> {
+#content table tr td:first-child a[href^="http://"]:after,
+#content</em></ins></span> table <span class="removed"><del><strong>img</strong></del></span> <span class="inserted"><ins><em>tr td:first-child a[href^="https://"]:after</em></ins></span> {
     <span class="removed"><del><strong>margin-right: 1em;</strong></del></span>
    <span class="inserted"><ins><em>content:"";</em></ins></span>
 }
@@ -1127,7 +1127,15 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
 
 &lt;table&gt;
 &lt;tr style="display:none"&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!-- Dummy entry for xhtml validation.
---&gt;&lt;!--#if expr="$THEME = /^(gnu|tux|rms|)$/
+--&gt;&lt;!--#if expr="$THEME = <span class="inserted"><ins><em>/^(fs|)$/
+               && $TYPE  = /^(logo|)$/" --&gt;
+&lt;!-- RT #1638315 --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="https://free-software-logo.codeberg.page/"&gt;
+    &lt;img src="/graphics/icons/fs-logo.80.png"
+         alt="&nbsp;[Free Software logo]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;Free Software logo&lt;br /&gt;
+    &lt;small&gt;by Robert Martinez&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME =</em></ins></span> /^(gnu|tux|rms|)$/
                && $TYPE  = /^(cartoon|)$/" --&gt;
 <span class="inserted"><ins><em>&lt;!-- RT #1297904 --&gt;</em></ins></span>
 &lt;tr&gt;&lt;td&gt;&lt;a href="https://librefan.eu.org/node/787"&gt;
@@ -1260,7 +1268,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/05/02 16:30:10 $
+$Date: 2020/11/11 15:01:09 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
