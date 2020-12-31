@@ -923,11 +923,13 @@ hr.separator {
    height: .3em;
    border: none;
 }
-hr.thin {
+/* Can be applied to div or hr. */
+.thin {
    clear: both;
    height: 1px;
    margin: 1.5em 0;
    border: none;
+   background: #999;
 }
 /* Can be applied to div or hr. */
 .column-limit {
@@ -951,16 +953,13 @@ th, td {
 th { font-weight: bold; text-align: center; }
 table { margin: 1em 0; }
 
-.listing,
-.stx table {
+.listing {
    /* The default table for document listings. Contains name, document
    types, modification times etc in a file-browser-like fashion */
    border-collapse: collapse;
-   margin: 1em 0;
    border: 1px solid #666;
 }
-.listing th,
-.stx table th {
+.listing th {
    font-weight: normal;
    padding: .7em;
    color: black;
@@ -977,8 +976,7 @@ table { margin: 1em 0; }
 .listing .listingCheckbox {
    text-align: center;
 }
-.listing td,
-.stx table td {
+.listing td {
    padding: 1em;
    text-align: center;
    line-height: 1.3em;

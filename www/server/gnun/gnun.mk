@@ -154,7 +154,7 @@ doc :=	doc \
 	other-free-books
 
 education :=	dangers-of-proprietary-systems-in-online-teaching \
-                edu-cases-argentina-ecen \
+		edu-cases-argentina-ecen \
 		edu-cases-argentina \
 		edu-cases-india-ambedkar \
 		edu-cases-india-irimpanam \
@@ -173,11 +173,11 @@ education :=	dangers-of-proprietary-systems-in-online-teaching \
 		edu-team \
 		edu-why \
 		education \
-                remote-education-children-freedom-privacy-at-stake \
-                resisting-proprietary-software \
-                successful-resistance-against-nonfree-software \
-                teachers-help-students-resist-zoom \
-                teaching-my-mit-classes-with-only-free-libre-software
+		remote-education-children-freedom-privacy-at-stake \
+		resisting-proprietary-software \
+		successful-resistance-against-nonfree-software \
+		teachers-help-students-resist-zoom \
+		teaching-my-mit-classes-with-only-free-libre-software
 
 education/misc :=    edu-misc
 
@@ -254,7 +254,7 @@ gnu :=		2020-announcement-1 \
 		gnu \
 		gnu-history \
 		gnu-linux-faq \
-                gnu-structure \
+		gnu-structure \
 		gnu-users-never-heard-of-gnu \
 		incorrect-quotation \
 		initial-announcement \
@@ -446,6 +446,7 @@ manual :=	blurbs \
 music :=	blues-song \
 		emacsvsvi \
 		free-birthday-song \
+		free-firmware-song \
 		free-software-song \
 		gdb-song \
 		music \
@@ -684,7 +685,7 @@ proprietary :=	malware-adobe \
 		malware-cars \
 		malware-games \
 		malware-google \
-                malware-in-online-conferencing \
+		malware-in-online-conferencing \
 		malware-microsoft \
 		malware-mobiles \
 		malware-webpages \
