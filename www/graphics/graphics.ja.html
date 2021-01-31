@@ -21,48 +21,48 @@ form#select div {
     display: inline-block;
     margin: .5em;
 }
-a:hover img {
-    opacity: 0.7;
-    filter: alpha(opacity=70); /* For IE8 and earlier */
-}
-.button a {
-    display: inline-block;
-}
-table {
+.gnu-art {
     display: block;
     max-width: 100%;
     margin: auto;
     overflow: auto;
 }
-tr {
+.gnu-art tr {
     display: inline-block;
     width: 18.5em;
 }
-table td {
+.gnu-art td {
     padding: 0 .5em;
     border: none;
 }
+.gnu-art td:first-child a {
+    background: none;
+}
+.gnu-art a:hover img {
+    opacity: 0.7;
+    filter: alpha(opacity=70); /* For IE8 and earlier */
+}
 /* Suppress arrows after thumbnails in German translation. */
-#content table tr td:first-child a[href^="http://"]:after,
-#content table tr td:first-child a[href^="https://"]:after {
+.gnu-art td:first-child a[href^="http://"]:after,
+.gnu-art td:first-child a[href^="https://"]:after {
    content:"";
 }
 @media (min-width: 22em) {
-    table {
+    .gnu-art {
         width: 20.5em;
     }
-    tr {
+    .gnu-art tr {
         width: 19em;
         margin: .5em;
     }
 }
 @media (min-width: 44em) {
-    table {
+    .gnu-art {
         width: 41em;
     }
 }
 @media (min-width: 65.5em) {
-    table {
+    .gnu-art {
         width: 61.5em;
     }
 }
@@ -219,7 +219,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 
 <h3 id="whats-new">最新情報</h3>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -337,7 +337,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 
 <p class="button"><a href="#collections">次のセクション</a></p>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -1278,7 +1278,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 </table>
 
 <h4 id="collections">コレクション</h4>
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -1334,7 +1334,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 
 <h3 id="other-sites">ほかのサイトのGNUアート</h3>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 
 <!-- Dummy entry for xhtml validation.
@@ -1499,7 +1499,7 @@ href="/server/standards/README.translations.html">翻訳 README</a>をご覧く�
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2007, 2010, 2012-2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-2007, 2010, 2012-2021 Free Software Foundation, Inc.</p>
 
 <p>このページは<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.ja">Creative
@@ -1514,7 +1514,7 @@ Commons Attribution-NoDerivs 4.0 International License</a>の条件で許諾さ�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2020/12/01 00:59:42 $
+$Date: 2021/01/31 04:29:30 $
 
 <!-- timestamp end -->
 </p>
