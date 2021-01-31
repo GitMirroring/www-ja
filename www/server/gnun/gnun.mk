@@ -1,5 +1,5 @@
 # Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014,
-#   2015, 2016, 2017, 2018, 2019, 2020 Free Software Foundation, Inc.
+#   2015, 2016, 2017, 2018, 2019, 2020, 2021 Free Software Foundation, Inc.
 
 # This file is input for GNUnited Nations.
 
@@ -182,7 +182,8 @@ education :=	dangers-of-proprietary-systems-in-online-teaching \
 education/misc :=    edu-misc
 
 encyclopedia :=	encyclopedia \
-		free-encyclopedia
+		free-encyclopedia \
+		free-encyclopedia-1998-draft
 
 events :=	dinner-20030807 \
 		events \
@@ -773,4 +774,5 @@ thankgnus :=	1997supporters \
 		2018supporters \
 		2019supporters \
 		2020supporters \
+		2021supporters \
 		thankgnus

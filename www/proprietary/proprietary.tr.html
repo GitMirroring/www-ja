@@ -1,7 +1,8 @@
 <!--#set var="ENGLISH_PAGE" value="/proprietary/proprietary.en.html" -->
 
 <!--#include virtual="/server/html5-header.tr.html" -->
-<!-- Parent-Version: 1.94 -->
+<!-- Parent-Version: 1.95 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">
@@ -94,9 +95,14 @@ uygulama. Modern özel mülk yazılımın genellikle sahip olduğu bir yoldur.</
 <hr class="thin" />
 </div>
 
-<p>Kasım 2020 itibarıyla bu dizindeki sayfalar (destekleyen 550'den fazla
-referansla birlikte) yaklaşık 450 kötücül işlevsellik örneğini listeliyor,
+<p>Ocak 2021 itibarıyla bu dizindeki sayfalar (destekleyen 570'ten fazla
+referansla birlikte) yaklaşık 500 kötücül işlevsellik örneğini listeliyor,
 ancak muhakkak henüz bilmediğimiz binlercesi vardır.</p>
+
+<p>Eğer yeni bir örnek eklediğimizde veya değişiklik yaptığımızda haberdar
+olmak istiyorsanız, <a
+href="https://lists.gnu.org/mailman/listinfo/www-malware-commits">&lt;www-malware-commits@gnu.org&gt;
+e-posta listesine</a> abone olabilirsiniz.</p>
 
 <table id="TOC">
  <tr>
@@ -185,53 +191,85 @@ oldukça iyi bir savunmaya sahiptirler.</p>
 <h3 id="latest">Son eklenenler</h3>
 
 <ul class="blurbs">
-  <li id="M202012070">
-    <p>Baidu uygulamaları, kullanıcıları tehlikeye atacak şekilde onları ömür boyu
-izlemek için kullanılabilecek <a
-href="https://www.cpomagazine.com/data-privacy/sensitive-data-leak-from-baidu-apps-allows-lifetime-user-tracking-according-to-researchers/">hassas
-kişisel verileri sızdırdı</a>. Dünya çapında 1.4 milyardan fazla insan bu
-güvensiz özel mülk uygulamalardan etkilendi ve bu gözetim aracıyla
-kullanıcıların gizliliği tehlikeye girdi.</p>
+  <li id="M202101110">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2021-01</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p>Bir güvenlik kırıcı <a
+href="https://www.vice.com/en/article/m7apnn/your-cock-is-mine-now-hacker-locks-internet-connected-chastity-cage-demands-ransom">insanların
+internet bağlantılı bekaret kafeslerinin denetimini ele geçirdi ve fidye
+istedi</a>. Bekaret kafesleri özel mülk mobil bir uygulama tarafından
+denetleniyor.</p>
+
+    <p><small>(Bu yazının güvenlik kırıcılarını yanlış bir şekilde "<a
+href="/philosophy/words-to-avoid.html#Hacker">üstât (hacker)</a>" olarak
+adlandırdığını belirtmek isteriz)</small></p>
   </li>
 
-  <li id="M202011260">
-    <p>Microsoft'un Office 365 yazılım paketi işverenlerin <a
-href="https://www.theguardian.com/technology/2020/nov/26/microsoft-productivity-score-feature-criticised-workplace-surveillance">her
-çalışanlarını gizlice gözetlemesine</a> olanak veriyor. Kamuoyu tepkisinden
-sonra Microsoft <a
-href="https://www.theguardian.com/technology/2020/dec/02/microsoft-apologises-productivity-score-critics-derided-workplace-surveillance">bu
-özelliği kaldıracağını</a> söyledi. Umalım da öyle olsun.</p>
+  <li id="M202101080">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2021-01</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p>2021 itibariyle WhatsApp (Facebook'un iştiraklerinden biri), kullanıcılarını
+ana kuruluşa <a
+href="https://www.forbes.com/sites/carlypage/2021/01/08/whatsapp-tells-users-share-your-data-with-facebook-or-well-deactivate-your-account/">hassas
+kişisel verilerini teslim etmeye zorluyor</a>. Bu Facebook'un kullanıcılar
+üzerindeki iktidarını arttırdığı gibi kullanıcıların gizlilik ve güvenliğini
+tehlikeye sokar.</p>
+
+    <p>WhatsApp yerine <a href="https://directory.fsf.org/wiki/Jami">GNU Jami</a>
+kullanabilirsiniz, özgür bir yazılımdır ve verinizi toplamaz.</p>
   </li>
 
-  <li id="M202011120">
-    <p>Apple bilgisayarlarında kullanıcılara <a
-href="https://sneak.berlin/20201112/your-computer-isnt-yours">gözetim
-dayatan ve kullanıcıların bilişim faaliyetlerini Apple'a bildiren kötücül
-bir yazılım gerçekleştirdi</a>.</p>
-
-    <p>Hatta bildirimler şifresiz ve zaten bu verileri iki yıldır da
-sızdırıyorlar. Bu kötücül yazılım kullanıcıların hangi programı ne zaman
-açtığını Apple'a bildiriyor. Ayrıca Apple'a kullanıcıların bilişim
-faaliyetlerini baltalama gücü de veriyor.</p>
+  <li id="M201604040">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2016-04</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p>Çoğu gözde mobil oyun <a href="#gacha"><i>gacha</i></a> adı verilen,
+özellikle çocuklar üzerinde etkili olan rassal ödül sistemi
+içerir. Gacha'nın bir biçimi 2012 yılında Japonya'da yasadışı olarak ilan
+edilmişti, ancak diğer biçimleri hala oyuncuları sanal oyuncaklara ölçüsüz
+miktarlarda parayı <a
+href="https://www.forbes.com/sites/olliebarder/2016/04/04/japanese-mobile-gaming-still-cant-shake-off-the-spectre-of-exploitation/">
+dürtüsel bir şekilde harcama konusunda ayartıyor</a>.</p>
   </li>
 
-  <li id="M202011090">
-    <p><abbr title="Federal Ticaret Komisyonu">FTC</abbr>'ye göre Zoom konferans
-yazılımının ardındaki şirket, uzun yıllardır, en azından 2016'dan beri <a
-href="https://arstechnica.com/tech-policy/2020/11/zoom-lied-to-users-about-end-to-end-encryption-for-years-ftc-says/">kullanıcılarına
-uçtan uça şifreleme hakkında yalan söylüyor</a>.</p>
-
-    <p>İnsanlar özgürlüğe saygılı <a
-href="https://directory.fsf.org/wiki/Jitsi">Jitsi</a> veya BigBlueButton
-gibi programlar kullanabilirler, elbette bu yazılımların kullanıcılar
-tarafından denetlenen bir sunucuya kurulması en iyisidir.</p>
+  <li id="M202101050">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2021-01</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p>Mozilla'nın <a
+href="https://foundation.mozilla.org/en/privacynotincluded">&ldquo;Gizlilik
+Yok&rdquo;</a> listesindeki çoğu İnternet bağlantılı aygıt, Mozilla'nın
+&ldquo;Asgari Güvenlik Standartlarını&rdquo; sağlasalar bile <a
+href="https://foundation.mozilla.org/privacynotincluded/arlo-video-doorbell">kullanıcıları
+gizlice dinleyecek şekilde tasarlanmış</a>.Bu aygıtların bir kısmındaki
+çalışan programın güvensiz tasarımı <a
+href="https://foundation.mozilla.org/privacynotincluded/vibratissimo-panty-buster">ayrıca
+kullanıcıları, kırıcıların gizlice gözetlemesine ve suistimaline karşı kolay
+bir hedef haline getiriyor</a>.</p>
   </li>
 
-  <li id="M202004150">
-    <p>Riot Games'in yeni hile karşıtı sistemi kötücül bir yazılım; Windows'da <a
-href="https://www.extremetech.com/gaming/309320-riot-games-new-anti-cheat-system-runs-at-system-boot-uses-kernel-driver">sistem
-önyüklemesinde çekirdek düzeyinde çalışıyor</a>. İşletim sisteminde saldırı
-yüzeyini arttıran güvensiz bir yazılım.</p>
+  <li id="M202101040">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2021-01</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p>Kişisel finans yönetim yazılımı &ldquo;Quicken&rdquo; <a
+href="https://www.quicken.com/support/quicken-discontinuation-policy"> bir
+devam etmeme politikasına, namı diğer planlı eskitmeye sahip</a>, bu
+kullanıcılara yönelik bir adaletsizliktir. Özgür bir program kullanıcıların
+yazılımı denetlemesine izin verecektir. Özel mülk bir yazılım
+kullandığınızda denetim sizde olmaz.</p>
   </li>
 </ul>
 
@@ -298,7 +336,7 @@ ziyaret edebilirsiniz.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 Free
+<p>Copyright &copy; 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free
 Software Foundation, Inc.</p>
 
 <p>Bu sayfa <a rel="license"
@@ -320,7 +358,7 @@ href="mailto:theflossinformation@gmail.com">&lt;theflossinformation@gmail.com&gt
 <p class="unprintable"><!-- timestamp start -->
 Son Güncelleme:
 
-$Date: 2020/12/17 17:32:04 $
+$Date: 2021/01/19 21:01:37 $
 
 <!-- timestamp end -->
 </p>

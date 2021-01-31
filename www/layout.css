@@ -268,8 +268,7 @@ ul#edu-navigation li a:hover { background: #fafafa; }
 
 #navigation       li.active a,
 ul#edu-navigation li.active a,
-ul#edu-navigation li.current,
-#navlinks         li.current > a {
+ul#edu-navigation li.current {
    font-style: italic;
    cursor: default;
 }
@@ -281,10 +280,6 @@ ul#edu-navigation li.active,
 ul#edu-navigation li.active a:hover,
 ul#edu-navigation li.current {
    background: white;
-}
-#navlinks li.current > a[href],
-#navlinks li.current > a[href]:hover {
-   color: #333;
 }
 
 
@@ -389,7 +384,7 @@ ul#edu-navigation li.current {
       display: none;
    }
    #languages .close:after {
-      content: "\1F5D9";
+      content: "\2A09";
       float: right;
       position: relative; bottom: .1em;
       cursor: pointer;
@@ -439,7 +434,8 @@ ul#edu-navigation li.current {
       position: relative; bottom: .05em;
    }
    #less-links:after {
-      content: "\1F5D9";
+      content: "\2A09";
+      font-weight: bold;
       position: relative; bottom: .1em;
    }
 }
@@ -544,6 +540,8 @@ address.byline {
    display: inline-block;
    margin: 0;
 }
+.columns > *:first-child { margin-top: 0 }
+.columns > *:last-child { margin-bottom: 0; }
 
 @media (min-width: 55em) {
    .columns {
@@ -554,8 +552,6 @@ address.byline {
       column-count: 2;
       column-gap: 1.5em;
    }
-   .columns > *:first-child { margin-top: 0 }
-   .columns > *:last-child { margin-bottom: 0; }
 }
 
 
@@ -566,12 +562,7 @@ address.byline {
    font-size: .94rem;  /* 15px */
    line-height: 1.3em;
    color: #444;
-   margin: 2.5em 0 0;  
-}
-.infobox h3, h3.footnote {
-   font-size: 1.2em;
-   font-size: 1.125rem;  /* 18px */
-   margin-top: 1.2em;
+   margin: 2.5em 0 0;
 }
 .infobox p {
    margin: .4em 0 0;
@@ -587,7 +578,6 @@ address.byline {
    width: 100%;
    margin: 1.5em 0;
 }
-
 
 /** Translations **/
 
@@ -641,9 +631,6 @@ address.byline {
    margin: 1.7em 0 1.2em;
    border: none;
 }
-.translators-notes h3, .translators-notes > b {
-   font-size: 1.125em;  /* 18px */
-}
 .translators-notes p, .translators-notes ul, .translators-notes ol {
    margin-bottom: 0;
 }
@@ -675,13 +662,13 @@ address.byline {
 #mission-statement {
    padding: .5em 3% 2em;
    background: white;
-   border-top: 3px solid #ddd;
+   border-top: 3px solid #999;
 }
 #mission-statement blockquote {
    font-size: .94em;  /* 15px */
    font-weight: bold;
    font-style: italic;
-   margin: 1.5em 3% .8em;
+   margin: .5em 3% .8em;
 }
 #mission-statement p { margin: 0; }
 #mission-statement img {
@@ -704,7 +691,7 @@ address.byline {
    padding: 1.5em 3%;
    color: #333;
    background: #f5f5f5;
-   border-top: 3px solid #ddd;
+   border-top: 3px solid #999;
 }
 #footer p, #bottom-notes {
    line-height: 1.3em;
@@ -778,9 +765,9 @@ p, pre, address { margin: 1em 0; }
 pre { padding-bottom: .3em; overflow: auto; }
 
 
-/****************/
-/*  H* HEADERS  */
-/****************/
+/*************/
+/*  HEADERS  */
+/*************/
 
 h1 { font-size: 2.375em; margin: 1.0em 0; }                      /* 38px */
 h2 { font-size: 2em; padding-bottom: .2em; margin: .9em 0 .8em; } /* 32px */
@@ -801,9 +788,13 @@ h3.subheader {
    padding-bottom: .2em;
    border-bottom: 1px solid #bbb;
 }
-h3.footnote {
+.infobox h3, h3.footnote {
    font-size: 1.125em;
    font-size: 1.125rem;  /* 18px */
+   margin-top: 1.2em;
+}
+.translators-notes h3, .translators-notes > b {
+   font-size: 1.125em;  /* 18px */
 }
 
 /** BIG SECTION HEADERS **/
@@ -879,9 +870,21 @@ ul li p, ul li pre, ul ul li, ul li blockquote, table li {
 }
 ul ul, ol ul, table ul { margin: 0 1.5%; }
 
+/* For malware items */
 ul.blurbs li { margin-top: 1em; }
 ul.blurbs ul li, ul.blurbs ol li, ul.blurbs dl li {
    margin-top: .5em;
+}
+ul.blurbs > li { list-style: none; }
+.blurbs .date-tag {
+   position: relative; right: 2em;
+   padding: .2em .5em;
+   color: #505050;
+   background: #f3f3f3;
+   border-radius: .25em;
+}
+@media (max-width:30em) {
+   .blurbs .date-tag { right: 1.5em; }
 }
 
 /* Separate description lists from preceding text */
@@ -951,36 +954,26 @@ th, td {
    padding: .5em;
 }
 th { font-weight: bold; text-align: center; }
-table { margin: 1em 0; }
+table { margin: 1.5em 0; }
+
+th, td, td p, td li { line-height: 1.3em; }
 
 .listing {
    /* The default table for document listings. Contains name, document
    types, modification times etc in a file-browser-like fashion */
-   border-collapse: collapse;
-   border: 1px solid #666;
+   border: .2em solid #ccc;
 }
 .listing th {
    font-weight: normal;
    padding: .7em;
    color: black;
    background: #fff1c0;
-   border: 1px solid #666;
-}
-/* This doesn't work if the a element is within normal text. */
-.listing td a { display: block; }
-.listing .top {
-   text-align: right;
-   padding: 0 0 1em 0;
-   border-top: 1px solid #666;
-}
-.listing .listingCheckbox {
-   text-align: center;
+   border: 1px solid #999;
 }
 .listing td {
    padding: 1em;
    text-align: center;
-   line-height: 1.3em;
-   border: 1px solid #666;
+   border: 1px solid #999;
 }
 .listing img {
    vertical-align: middle;
@@ -989,8 +982,6 @@ table { margin: 1em 0; }
    width: 100%;
    display: block;
    overflow: auto;
-   padding: .1em;
-   margin: auto;
 }
 .listing .odd {
    /*every second line should be shaded */
@@ -1064,13 +1055,12 @@ div.highlight-para p, div.highlight-para pre, div.highlight-para ul,
 div.emph-box p, div.emph-box  pre, div.emph-box  ul,
  .lyrics p { margin-bottom: 0; }
 
-/* .highlight doesn't have a border. It can be applied to in-line
-   elements. .highlight-para and .emph-box have borders. They are used
-   for block elements. highlight-para can be used next to .note or
-   .summary without special precaution because it only has top and
-   bottom borders. */
+div.highlight-para > h3, div.emph-box > h3 { margin-top: .7em; }
 
-div.highlight-para, div.emph-box { padding: .2em 1.2em 1.2em; }
+div.highlight-para, div.emph-box {
+   padding: 0 1.2em 1.2em;
+   margin: 2em 0;
+}
 
 .highlight-para, p.highlight,
 p.emph-box, pre.emph-box { padding: .6em 1.2em; }
@@ -1084,6 +1074,11 @@ p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 
 
 /** STYLE **/
+
+/* .highlight doesn't have a border. It can be applied to in-line elements.
+   .highlight-para and .emph-box have borders. They are used for block elements.
+   .highlight-para can be used next to floating elements without special
+   precaution because it only has top and bottom borders. */
 
 .highlight-para, .highlight { background: #fff5d4; }
 span.highlight { background: #fff1c0; }
@@ -1139,9 +1134,11 @@ span.highlight { background: #fff1c0; }
 /***************************************/
 
 /* For comments within or at the beginning of an article. Can be used
-   with .important or .big. */
-.comment { margin: 1.5em 6%; }
-
+   with .important. */
+.comment {
+   font-style: italic;
+   margin: 2em 6%;
+}
 @media (max-width: 30em) {
    .comment { margin: 1.5em 3%; }
 }
@@ -1160,7 +1157,6 @@ blockquote#fsfs p {
 /** LAYOUT **/
 
 .note, .edu-note {
-   text-align: center;
    margin: 2em auto;
 }
 
@@ -1194,16 +1190,21 @@ blockquote#fsfs p {
 
 .summary, .toc {
    font-size: 1rem;
-   padding: 1em 3% 1.7em;
-   margin: 2.5em auto 1.5em;
+   padding: 1.5em 3% 1.6em;
+   margin: 2em auto;
    background: #f5f5f5;
 }
 .summary ul, .toc ul {
    margin: 0 1.5%;
 }
+/* This is for displaying the list as columns without a need to
+   change the padding. */
+.summary > ul > li:first-child, .toc > ul > li:first-child {
+   margin-top: 0
+}
 .summary h3, .toc h3 {
    font-size: 1.25em;   /* 20px */
-   margin-top: .5em;
+   margin-top: .2em;
    text-align: center;
 }
 .summary h4, .toc h4 {
@@ -1246,14 +1247,16 @@ blockquote#fsfs p {
    Place them out of reach. Too bad for its older brother (2.9). */
 @media (min-width: 0) {
    .note, .summary { width: 30rem; }
-   .toc { width: 45em; }
+   .toc {
+      width: 45em;
+      width: max-content;
+   }
    .note,.summary, .toc { max-width: 92%; }
    .edu-note {
       width: 40em;
       max-width: 100%;
    }
 }
-
 @media (min-width: 45em) {
    .note, .summary {
       clear: right;
@@ -1262,7 +1265,7 @@ blockquote#fsfs p {
       max-width: 40%;
       margin: .5em 0 1em 2em;
    }
-   .summary { padding: 1em 1.2em 1.5em; }
+   .summary { padding: 1.5em 1.2em 1.6em; }
    .note { padding: .4em 1.2em; }
 }
 
@@ -1336,8 +1339,6 @@ a[href]:active { text-decoration: none; }
 }
 #languages           a[href]:link,
 #languages           a[href]:visited,
-#navlinks            a[href]:link,
-#navlinks            a[href]:visited,
 #TOC                 a[href]:link,
 #TOC                 a[href]:visited,
 .trans-disclaimer    a[href]:link,
@@ -1358,8 +1359,8 @@ a[href]:hover {
    background: #e7f2e2;
    text-decoration: none;
 }
-#gnu-banner > a[href]:hover, .pict > a[href]:hover {
-   background: none
+#gnu-banner > a, .pict > a, .imgleft a, .imgright a, h3 a, h4 a {
+   background: none;
 }
 
 
@@ -1394,23 +1395,28 @@ input[type="reset"], input[type="submit"] {
 
 .backtotop a {
    float: right;
-   display: inline-block;
-   vertical-align: top;
+   position: relative; bottom: 1.2em;
    font-size: 1.2em;
-   line-height: 1.2em;
-   padding: .2em .5em;
+   font-weight: bold;
+   line-height: 1em;
+   padding: .2em .6em .5em;
    margin: 0 1em;
 }
 .backtotop a span { display: none; }
+.inner > .backtotop { margin-right: 3%; }
+
 
 /** STYLE **/
 
 .button a[href], .backtotop a[href] {
    text-decoration: none;
-   color: #049;
    background: white;
    border: .1em solid #999;
+   border: .1rem solid #999;
 }
+.button a[href] { color: #049; }
+.backtotop a[href] { color: #4b7ab4; } /* Too much contrast with #049. */
+
 .button a[href]:hover, .backtotop a[href]:hover {
    background: #e7f2e2;
    border-color: #006800;
@@ -1438,8 +1444,8 @@ input[type="reset"], input[type="submit"] {
    background: #e7f2e2;
 }
 
-.switch img:hover {
-   background: #e7f2e2;
+a[href].switch:hover {
+   background: none;
    cursor: pointer;
 }
 
@@ -1484,7 +1490,7 @@ a[href] { font-family: sans-serif; }
  
 #fsf-frame a[href], #fssbox label, .button a[href],
 #header a[href], #fsf-support, #languages, #languages a[href],
-#navlinks, #navlinks a[href], .edu-breadcrumb, .edu-breadcrumb a[href],
+.edu-breadcrumb, .edu-breadcrumb a[href],
 .breadcrumb, .breadcrumb a, .trans-disclaimer, .trans-disclaimer a[href],
 #outdated, #outdated a[href] {
    font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",

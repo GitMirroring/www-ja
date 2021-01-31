@@ -21,48 +21,48 @@ form#select div {
     display: inline-block;
     margin: .5em;
 }
-a:hover img {
-    opacity: 0.7;
-    filter: alpha(opacity=70); /* For IE8 and earlier */
-}
-.button a {
-    display: inline-block;
-}
-table {
+.gnu-art {
     display: block;
     max-width: 100%;
     margin: auto;
     overflow: auto;
 }
-tr {
+.gnu-art tr {
     display: inline-block;
     width: 18.5em;
 }
-table td {
+.gnu-art td {
     padding: 0 .5em;
     border: none;
 }
+.gnu-art td:first-child a {
+    background: none;
+}
+.gnu-art a:hover img {
+    opacity: 0.7;
+    filter: alpha(opacity=70); /* For IE8 and earlier */
+}
 /* Suppress arrows after thumbnails in German translation. */
-#content table tr td:first-child a[href^="http://"]:after,
-#content table tr td:first-child a[href^="https://"]:after {
+.gnu-art td:first-child a[href^="http://"]:after,
+.gnu-art td:first-child a[href^="https://"]:after {
    content:"";
 }
 @media (min-width: 22em) {
-    table {
+    .gnu-art {
         width: 20.5em;
     }
-    tr {
+    .gnu-art tr {
         width: 19em;
         margin: .5em;
     }
 }
 @media (min-width: 44em) {
-    table {
+    .gnu-art {
         width: 41em;
     }
 }
 @media (min-width: 65.5em) {
-    table {
+    .gnu-art {
         width: 61.5em;
     }
 }
@@ -228,7 +228,7 @@ este sitio.</p>
 
 <h3 id="whats-new">¿Qué hay de nuevo?</h3>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -350,7 +350,7 @@ con software libre<br />
 
 <p class="button"><a href="#collections">Sección siguiente</a></p>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -1295,7 +1295,7 @@ libre]&nbsp;" /></a></td>
 </table>
 
 <h4 id="collections">Colecciones</h4>
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -1351,7 +1351,7 @@ libre]&nbsp;" /></a></td>
 
 <h3 id="other-sites">Arte gráfico de GNU en otros sitios</h3>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 
 <!-- Dummy entry for xhtml validation.
@@ -1524,7 +1524,7 @@ el envío de traducciones de las páginas de este sitio web.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2007, 2010, 2012-2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-2007, 2010, 2012-2021 Free Software Foundation, Inc.</p>
 
 <p>Esta página está bajo licencia <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.es_ES">Creative
@@ -1539,7 +1539,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2020/11/12 11:00:31 $
+$Date: 2021/01/20 10:31:35 $
 
 <!-- timestamp end -->
 </p>

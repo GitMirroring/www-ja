@@ -21,48 +21,48 @@ form#select div {
     display: inline-block;
     margin: .5em;
 }
-a:hover img {
-    opacity: 0.7;
-    filter: alpha(opacity=70); /* For IE8 and earlier */
-}
-.button a {
-    display: inline-block;
-}
-table {
+.gnu-art {
     display: block;
     max-width: 100%;
     margin: auto;
     overflow: auto;
 }
-tr {
+.gnu-art tr {
     display: inline-block;
     width: 18.5em;
 }
-table td {
+.gnu-art td {
     padding: 0 .5em;
     border: none;
 }
+.gnu-art td:first-child a {
+    background: none;
+}
+.gnu-art a:hover img {
+    opacity: 0.7;
+    filter: alpha(opacity=70); /* For IE8 and earlier */
+}
 /* Suppress arrows after thumbnails in German translation. */
-#content table tr td:first-child a[href^="http://"]:after,
-#content table tr td:first-child a[href^="https://"]:after {
+.gnu-art td:first-child a[href^="http://"]:after,
+.gnu-art td:first-child a[href^="https://"]:after {
    content:"";
 }
 @media (min-width: 22em) {
-    table {
+    .gnu-art {
         width: 20.5em;
     }
-    tr {
+    .gnu-art tr {
         width: 19em;
         margin: .5em;
     }
 }
 @media (min-width: 44em) {
-    table {
+    .gnu-art {
         width: 41em;
     }
 }
 @media (min-width: 65.5em) {
-    table {
+    .gnu-art {
         width: 61.5em;
     }
 }
@@ -227,7 +227,7 @@ pour le design et l'illustration de ce site</a>.</p>
 
 <h3 id="whats-new">Quoi de neuf ?</h3>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -346,7 +346,7 @@ logiciel libre)<br />
 
 <p class="button"><a href="#collections">Section suivante</a></p>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -1291,7 +1291,7 @@ Andrés">UMSA</abbr> <i>Núcleo GNU/Linux</i><br />
 </table>
 
 <h4 id="collections">Collections</h4>
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
@@ -1347,7 +1347,7 @@ Andrés">UMSA</abbr> <i>Núcleo GNU/Linux</i><br />
 
 <h3 id="other-sites">Illustrations GNU sur d'autres sites</h3>
 
-<table>
+<table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 
 <!-- Dummy entry for xhtml validation.
@@ -1519,7 +1519,7 @@ href="/server/standards/README.translations.html">guide de traduction</a>.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2007, 2010, 2012-2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-2007, 2010, 2012-2021 Free Software Foundation, Inc.</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -1537,7 +1537,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2020/12/06 13:31:25 $
+$Date: 2021/01/19 17:31:58 $
 
 <!-- timestamp end -->
 </p>

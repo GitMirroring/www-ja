@@ -11,16 +11,26 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.90</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.95</em></ins></span> --&gt;
 &lt;title&gt;Select language
 - GNU Project - Free Software Foundation&lt;/title&gt;
 <span class="inserted"><ins><em>&lt;style type="text/css"&gt;
 &lt;!--
-  #lscp-rb {
-    text-align: center;
+  ul#lang-select-cp {
+    user-select: none;
   }
-  span.lang-abbr, #lscp-rb a {
+  span.lang-abbr {
+    font-family: monospace;
+    font-weight: bold;
     color: #a42e2b;
+    user-select: none;
+  }
+  #lrbtn a[href], #lrbtn a[href]:visited {
+    font-family: monospace;
+    text-transform: uppercase;
+    color: #a42e2b;
+    text-decoration: none;
+    margin-left: 2.7em;
   }
   ul#lang-select-cp li {
     display: inline-block;
@@ -30,7 +40,7 @@ span.inserted { background-color: #2f2; color: #000; }
   }
   ul#lang-select-cp li a {
     padding: 0.3em;
-    font-family: sans-serif;
+    user-select: text;
   }
 --&gt;
 &lt;/style&gt;</em></ins></span>
@@ -48,7 +58,7 @@ in</strong></del></span> <span class="inserted"><ins><em>of</em></ins></span> yo
 you can reset it with the first option</strong></del></span>
 <span class="inserted"><ins><em>This setting is stored</em></ins></span> in <span class="removed"><del><strong>this list,</strong></del></span> <span class="inserted"><ins><em>a &lt;a href="#explanation"&gt;session cookie&lt;/a&gt;,</em></ins></span>
 and <span class="inserted"><ins><em>will not affect</em></ins></span> your <span class="removed"><del><strong>browser</strong></del></span> <span class="inserted"><ins><em>language preferences on other websites. The Reset
-option</em></ins></span> will <span class="removed"><del><strong>reset it at</strong></del></span> <span class="inserted"><ins><em>delete the cookie, thus going back to</em></ins></span> the <span class="removed"><del><strong>end</strong></del></span> <span class="inserted"><ins><em>preferences</em></ins></span> of your <span class="removed"><del><strong>session.&lt;/p&gt;</strong></del></span>
+option</em></ins></span> will <span class="removed"><del><strong>reset it at</strong></del></span> <span class="inserted"><ins><em>delete</em></ins></span> the <span class="removed"><del><strong>end</strong></del></span> <span class="inserted"><ins><em>cookie, thus going back to the preferences</em></ins></span> of your <span class="removed"><del><strong>session.&lt;/p&gt;</strong></del></span>
 <span class="inserted"><ins><em>browser.&lt;/p&gt;</em></ins></span>
 
 &lt;!--#if expr=";$QUERY_STRING; = /^[^&lt;&gt;]*;callback=([^;&lt;&gt;]+);[^&lt;&gt;]*$/" --&gt;
@@ -64,7 +74,7 @@ option</em></ins></span> will <span class="removed"><del><strong>reset it at</st
 &lt;!--#set</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;ul id="lang-select-cp"&gt;
-&lt;li&gt;&lt;!--#set</em></ins></span> var="link" <span class="removed"><del><strong>value="${link_head}reset'&gt;"</strong></del></span> <span class="inserted"><ins><em>value="${link_head}reset' id='lscp-rb'&gt;"</em></ins></span> --&gt;
+&lt;li id="lrbtn"&gt;&lt;!--#set</em></ins></span> var="link" value="${link_head}reset'&gt;" --&gt;
 &lt;!--#echo encoding="none" var='link' <span class="removed"><del><strong>--&gt;
 Reset
 &lt;span</strong></del></span>
@@ -533,13 +543,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -560,7 +570,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2019, 2020, 2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -570,7 +580,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/04/27 20:59:30 $
+$Date: 2021/01/25 18:04:51 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
