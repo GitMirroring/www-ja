@@ -1,56 +1,102 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.95 -->
 <title>Website Guidelines - GNU Project - Free Software Foundation</title>
-<style type="text/css" media="print,screen"><!--
-ul li { margin-top: 1em; }
+<style type="text/css"><!--
+  .important { margin: 2em 0 3em; }
+  .skiptoc { position: absolute; top: -2.5em; left: 0; }
+  .toc { position: relative; padding: 1.4em 1.5% 1.6em; max-width: 97%; }
+  .toc li { list-style: none; }
+  .emph-box { margin: .7em 0; }
+@media (min-width: 55em) {
+  .flex { display: flex; flex-direction: row; }
+  .flex > * { width: 49%; }
+}
 --></style>
  <!--#include virtual="/server/standards/po/gnu-website-guidelines.translist" -->
 <!--#include virtual="/server/banner.html" -->
 <h2>GNU Website Guidelines</h2>
+<div class="thin"></div>
 
-<p class="center emph-box">
-  Our goal is to get information to people.
-  Keeping the site design simple helps accomplish that.
+<p class="important">
+  <em>Our goal is to get information to people. 
+  Keeping the site design simple helps accomplish that.</em>
 </p>
 
+<div class="toc">
+<p class="skiptoc">
+<small><a href="#intro">[Skip the table of contents]</a></small></p>
+<hr class="no-display" />
 <h3 class="no-display">Table of Contents</h3>
-<ol class="summary">
-  <li><a href="#GeneralGuidelines">General Guidelines</a></li>
-  <li><a href="#CopyrightGuidelines">Copyright Guidelines</a></li>
-  <li><a href="#orthography">Spelling and Punctuation</a></li>
-  <li><a href="#filenames">Filenames</a></li>
-  <li><a href="#urls">URLs</a></li>
-  <li><a href="#HTMLGuidelines">HTML Guidelines</a></li>
-  <li><a href="#tables">Tables and menus</a></li>
-  <li><a href="#templating">Using our page template</a></li>
-  <li><a href="#styling">Page Styling</a></li>
-  <li><a href="#UseofGraphics">Use of Graphics</a></li>
-  <li><a href="#pollinking">Appendix 1 - Linking Policies</a></li>
-  <li><a href="#repo">Appendix 2 - Working with Web CVS Repositories</a>
+<ul class="columns">
+  <li><a href="#GeneralGuidelines"><b>General Guidelines</b></a>
+    <ul>
+      <li><a href="#gnu-policies">GNU Policies</a></li>
+      <li><a href="#CopyrightGuidelines">Copyright</a></li>
+      <li><a href="#HTMLGuidelines">Web and Accessibility Standards</a></li>
+    </ul></li>
+  <li><a href="#new-page"><b>Creating a New Page</b></a>
+    <ul>
+      <li><a href="#filenames">Naming the file</a></li>
+      <li><a href="#html-required">Doctype and required HTML elements</a></li>
+      <li><a href="#page-footer">Page footer</a></li>
+      <li><a href="#templating">Using our page template</a></li>
+    </ul></li>
+  <li><a href="#writing"><b>Writing the Main Text</b></a>
+    <ul style="inline-block">
+      <li><a href="#page-contents">Page contents</a></li>
+      <li><a href="#orthography">Spelling and punctuation</a></li>
+      <li><a href="#urls">URLs - Local links</a></li>
+      <li><a href="#anchors">URLs - Page anchors</a></li>
+      <li><a href="#mailto">URLs - Email links</a></li>
+      <li><a href="#external-links">URLs - External links</a></li>
+      <li><a href="#abbreviations">Acronyms and abbreviations</a></li>
+      <li><a href="#tables">Tables and menus</a></li>
+    </ul></li>
+  <li><a href="#styling"><b>Page Styling</b></a>
+    <ul>
+      <li><a href="#styling-templated">Styling of templated pages</a></li>
+      <li><a href="#other-stylesheets">Other stylesheets</a></li>
+      <li><a href="#text-only">Text-only browsers</a></li>
+    </ul></li>
+  <li><a href="#UseofGraphics"><b>Use of Graphics</b></a>
+    <ul>
+      <li><a href="#caveats">Caveats</a></li>
+      <li><a href="#image-basics">Basic recommendations</a></li>
+      <li><a href="#image-css">CSS classes for images</a></li>
+    </ul></li>
+  <li><a href="#pollinking"><b>Linking Policies</b></a></li>
+  <li><a href="#repo"><b>Working with CVS Repositories</b></a>
     <ul>
       <li><a href="#cvs">Basic CVS commands</a></li>
       <li><a href="#symlinks">Symbolic links</a></li>
       <li><a href="#htaccess">.htaccess and redirections</a></li>
-      <li><a href="#scripts">Scripts</a></li>
+      <li><a href="#scripts">Server-side scripts</a></li>
       <li><a href="#sysadmins">System administrators</a></li>
-    </ul>
-  </li>
-  <li><a href="#UsefulResources">Useful Resources</a></li>
-</ol>
+    </ul></li>
+  <li><a href="#UsefulResources"><b>Useful Resources</b></a>
+    <ul>
+      <li><a href="#external-resources">External resources</a></li>
+      <li><a href="#internal-resources">Internal resources</a></li>
+    </ul></li>
+</ul>
 <hr class="no-display" />
+</div>
 
-
-<p>Please be considerate of all who access our web pages, and accommodate
-them, including those who use devices with limited computing power, as well
-as those with slow connections. We wish to prevent web designs that look
+<p id="intro">
+Please be considerate of all who access our web pages, and accommodate
+them, including those who use low-end hardware, as well as those with slow
+Internet connections. We wish to prevent web designs that look
 great under one version of one browser, and ugly under many others.  Of
 course, please don't install any of the proprietary web browsers
 available if you don't already use them anyway.</p>
 
-<h3 id="GeneralGuidelines">1. General Guidelines</h3>
+
+<h3 id="GeneralGuidelines" class="subheader">General Guidelines</h3>
 
 
-<ul>
+<h4 id="gnu-policies">GNU Policies</h4>
+
+<ul class="para">
 <li>The GNU web server has only <a href="/philosophy/free-sw.html">free
 software</a> available.  We prefer that only free software be used to
 prepare pages for the GNU web server.</li>
@@ -62,24 +108,9 @@ all people and organizations.  If in doubt, ask <a
 href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.</li>
 
 <li>The GNU website gives priority to software covered by either
-the GNU General Public License or GNU Lesser General Public
-License.</li>
-
-<li>The GNU website is more interested in substance than style.
-The use of graphics should be minimized so pages load fast over
-slow links.</li>
-
-<li>Offer a document in as many formats as the GNU Project has it.
-For an example, see <a href="/licenses/fdl.html">The GNU Free
-Documentation License</a>. This lets users get the document in the
-format most useful to them.</li>
-
-<li>In addition to <a href="#CopyrightGuidelines">copyright and license
-notices</a>, all pages should have contact info for both the FSF (or
-responsible party) and the address for bug reports (webmasters for
-general pages, but project-specific addresses otherwise) at the bottom
-of each page.  The reason to note this at the bottom is so the user
-always finds this information at the same place on each page.</li>
+the <a href="/licenses/gpl-3.0.html">GNU General Public License</a> or the
+<a href="/licenses/lgpl-3.0.html">GNU Lesser General Public License</a>.</li>
+<!-- What does this mean exactly? -->
 
 <li>Before you take any graphics or text from another website,
 please ask for permission to use it.  It's polite to do so.  It is also
@@ -91,28 +122,25 @@ href="#pollinking">linking criteria</a>.</li>
 <li>Do not list an address of an individual, including the
 maintainer of a GNU package, unless explicitly asked to have it
 listed.  Most GNU maintainers do not want a lot of extra mail and prefer
-to get bug reports, etc. from the GNU bug report <a
+to get bug reports and other messages from the relevant <a
 href="/prep/mailinglists.html">mailing lists</a>.</li>
-
-<li>On pages with dated entries (e.g., /philosophy/latest-articles.html),
-the newer entries should be first (i.e., reverse chronological order).</li>
 
 <li>Pages should not load CSS from servers other than those run
 by the FSF.</li>
 
 <li>Generally, the use of JavaScript is not allowed.  Exceptions to
-this need to be reviewed and approved by the Chief GNUisance (RMS) on a
+this need to be reviewed and approved by the
+<a href="/people/webmeisters.html"> Chief GNUisance</a> on a
 case-by-case basis.</li>
 </ul>
 
 
-<h3 id="CopyrightGuidelines">2. Copyright Guidelines</h3>
+<h4 id="CopyrightGuidelines">Copyright Guidelines</h4>
 
+<ul class="para">
 
-<ul>
-<li>Every page should have a copyright notice.  See the <a
-href="//web.cvs.savannah.gnu.org/viewvc/*checkout*/www/server/standards/boilerplate.html?root=www&amp;content-type=text%2Fplain">
-boilerplate</a>, referred below.</li>
+<li>Every page should have a copyright notice listing the copyright
+holder(s) and copyright year(s).</li>
 
 <li>Every page should have a notice giving everyone permission
 to distribute it.  If you cannot get such a permission from the author,
@@ -127,13 +155,6 @@ the FSF before posting it.  This applies to CSS as well as to HTML.</li>
 <li>If ultimately we decide to post a new page we don't have permission to
 modify, put the text &ldquo;Posted in 20XX without FSF permission to
 modify&rdquo; inside an HTML comment, just after the copyright notice.</li>
-
-<li>The user of our pages should always find the copyright information
-at the same place on each page.  If the page is copyrighted by some
-other person or entity, use per or its copyright notice instead of the
-FSF copyright notice.  Use the rest of the FSF's normal footer
-material, except when there is a specific reason to change something
-in it.</li>
 
 <li>All pages that explain how to do something, such as how to use
 certain programs, are documentation.  This includes all the pages in
@@ -150,37 +171,32 @@ a similar kind of purpose.</li>
 </ul>
 
 
-<h3 id="orthography">3. Spelling and Punctuation</h3>
+<h4 id="HTMLGuidelines">Web and accessibility standards</h4>
 
+<ul class="para">
+<li>HTML 5 and CSS3 are preferred over older (X)HTML and CSS standards.</li>
 
-<ul>
-<li>English pages should follow the standard American spelling,
-hyphenation and punctuation conventions.</li>
+<li>Regardless of the web standards used, all pages should meet the latest
+<abbr title="Web Content Accessibility Guidelines">WCAG</abbr> published by the
+<abbr title="Web Accessibility Initiative">WAI</abbr>.</li>
 
-<li>Since these conventions are not always very specific, especially as
-regards hyphenation and quotes, gnu.org adds its own rules for the sake of
-consistency:
-  <ul>
-  <li>&ldquo;Nonfree&rdquo; is preferred over &ldquo;non-free&rdquo;;
-  likewise, &ldquo;noncommercial&rdquo; over &ldquo;non-commercial.&rdquo;</li>
-  <li>In ordinary text, HTML entities
-  &ldquo;&amp;ldquo;...&amp;rdquo;&rdquo; and
-  &ldquo;&amp;lsquo;...&amp;rsquo;&rdquo; are preferred over straight quotes
-  ("..." and '...'). This doesn't apply to script-generated documents.</li>
-  <li>Where they exist, the double spaces after sentence breaks should be
-  preserved. They enable Emacs sentence commands to do the right thing.</li>
-  </ul>
-</li>
+<li>All public pages of the GNU website should be strictly compliant with the
+<a href="https://www.w3.org/standards/">W3C standards</a> and the subsets
+of HTML and CSS used must be composed only by official
+<abbr title="W3C Recommendation">REC</abbr>s supported by the most used web
+browsers.</li>
 </ul>
 
 
+<h3 id="new-page" class="subheader">Creating a New Page</h3>
+
+
 <a id="FilenameAndURLGuidelines"></a>
-<h3 id="filenames">4. Filenames</h3>
+<h4 id="filenames">Naming the file</h4>
 
-
-<ul>
+<ul class="para">
 <li>To make simultaneous edition of many files easier,
-try and give each HTML file a unique name; the filename
+try and give each HTML file a unique and descriptive name; the special filename
 <code>index.html</code> should only be used as a symbolic link, as
 explained next.</li>
 
@@ -190,33 +206,170 @@ for that directory.  Use the <a
 href="#symlinks"><code>.symlinks</code></a>
 file to handle this.</li>
 
-<li id="NamingTranslations">If you translate your web page in different
-languages, please name the English file <code>ARTICLE.html</code>, and
-its translations <code>ARTICLE.LANG.html</code>.  LANG should contain the
-two-letter language code from <a
-href="https://www.loc.gov/standards/iso639-2/php/code_list.php">ISO 639</a>,
-and optionally an hyphen followed the two-letter country code given in
-ISO 3166.  For example, the German translation of <code>not-ipr.html</code>
+<li id="NamingTranslations">If you translate your web page (say,
+<code><var>article</var>.html</code>) in different languages, please
+name the translations <code><var>article.lang</var>.html</code>&mdash;
+<code><var>lang</var></code> should contain the relevant two-letter code
+from <a href="https://www.loc.gov/standards/iso639-2/php/code_list.php"
+rel="noopener">ISO 639-1</a>,
+and optionally a hyphen followed by the two-letter <i>Alpha-2</i> country
+code from <a href="https://www.iso.org/obp/ui/#search/code/"
+rel="noopener">ISO 3166-1</a> (converted to lowercase).
+For example, the German translation of <code>not-ipr.html</code>
 should be named <code>not-ipr.de.html</code>; the Brazilian Portuguese
 translation should be named <code>not-ipr.pt-br.html</code>.</li>
 </ul>
 
 
-<h3 id="urls">5. URLs</h3>
+<h4 id="html-required">Doctype and required HTML elements</h4> 
+
+<ul class="para">
+<li>Please follow the above mentioned web standards strictly, even when you are
+forced to follow superseded W3C recommendations: don't neglect
+<a href="https://www.w3.org/TR/html401/struct/global.html#h-7.1">required
+elements</a> such as <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>,
+<code>&lt;title&gt;</code> and <code>&lt;body&gt;</code>,
+and always include the appropriate DTD or Schema reference in all markup
+standards older than HTML 5.
+This appeases overly pedantic web browsers.</li>
+
+<li>Do not add <code>&lt;!-- comments --&gt;</code> at the top of a
+document.  Old web browsers expect the doctype, XML declaration, or Schema to be
+at the top.  Comments will confuse them, and often cause them to
+incorrectly interpret your markup.<br />
+If you <i>must</i> add a comment before <code>&lt;!DOCTYPE html></code>, then
+use <code>&lt;!--[if !IE]> comments &lt;![endif]--></code>.</li>
+
+<li>The <code>&lt;head&gt;</code> element should contain this line:
+<p class="emph-box">
+<code>&lt;link rel="author" href="mailto:webmasters@gnu.org"&gt;</code></p>
+Some browsers use this information to allow users to easily report
+problems they find on a page.</li>
+
+<li>The first header element, generally <code>&lt;h1&gt;</code> or <code>&lt;h2&gt;</code>, should have
+its text duplicated at the start of the <code>&lt;title&gt;</code> element.
+The latter
+is used by many browsers in menus like the history and bookmarks lists,
+as a link to that page.  Repeating the main heading in the
+<code>&lt;title&gt;</code> ensures that, when
+users click on an item in these menus, they get a page with the expected
+heading.  Please properly use your headers in numerical order: 1, 2,
+etc.  These are not used for looks, but for the organization of the
+document.</li>
+
+<li>The <code>&lt;title&gt;</code> element should include the
+phrases <i>&ldquo;GNU Project&rdquo;</i>
+and <i>&ldquo;Free Software Foundation&rdquo;</i> so the pages can be better
+indexed by external search engines.  The default is to add this at the
+end: <code> - GNU Project - Free Software Foundation</code>.</li>
+</ul>
 
 
-<ul>
+<h4 id="page-footer">Page footer</h4>
+
+<ul class="para">
+<li>All pages should have a footer. See the <a
+href="//web.cvs.savannah.gnu.org/viewvc/*checkout*/www/server/standards/
+boilerplate.html?root=www&amp;content-type=text%2Fplain">
+boilerplate</a>, referred below.</li>
+
+<li>The footer should include the <a
+href="#CopyrightGuidelines">copyright and license notices</a> for the
+<em>page itself</em>. The copyright and license notices for material that
+is part of the page (such as images) should normally be placed in the
+main text.<br />
+The rules for listing copyright holders and  years are detailed in
+the <a href="/prep/maintain/html_node/Copyright-Notices.html">GNU
+Maintainers' guide</a>.</li>
+
+<li>The Copyright Infringement Notification is a legal requirement.</li>
+
+<li>In addition, the footer should have contact info for both the FSF (or
+responsible party) and the address for bug reports (webmasters for
+general pages, but project-specific addresses otherwise).
+The reason to note this in the footer is so the user
+always finds this information at the same place on each page.</li>
+</ul>
+
+
+<h4 id="templating">Using our page template</h4>
+
+<ul class="para">
+<li>To help people follow the above guidelines, a page template (or
+&ldquo;boilerplate&rdquo;) is provided for both the main part of the GNU
+website, and the software projects.  Its use is mandatory for new pages in
+www.gnu.org, and highly recommended for software pages.  Please don't start
+out with an existing page to create a new one; use the <a
+href="//web.cvs.savannah.gnu.org/viewvc/*checkout*/www/server/standards/
+boilerplate.html?root=www&amp;content-type=text%2Fplain">
+original source</a> of the boilerplate instead, and follow the instructions
+in it.</li>
+
+<li>The templated pages must follow the <a
+href="https://www.w3.org/TR/xhtml1/">XHTML-1.0 guidelines</a>.
+Well-formedness is essential for translatable pages that need to be
+converted to POT files by the PO4A/Gettext tools.</li>
+
+<li>Our <abbr title="Server-Side Include">SSI</abbr>s declare UTF-8 as the
+character encoding; using any other encoding is problematic.<br />See the
+<a href="https://httpd.apache.org/docs/current/howto/ssi.html">
+    Introduction to Apache SSIs</a> to learn more on this topic.</li>
+</ul>
+
+
+<h3 id="writing" class="subheader">Writing the Main Text</h3>
+
+
+<h4 id="page-contents">Page contents</h4>
+
+<ul class="para">
+<li>On pages with dated entries (e.g., /philosophy/latest-articles.html),
+the newer entries should be first; in other words, preserve reverse
+chronological order.</li>
+
+<li>Offer a document in as many formats as the GNU Project has it.
+For an example, see <a href="/licenses/fdl.html">The GNU Free
+Documentation License</a>.  This lets users get the document in the
+format most useful to them.</li>
+</ul>
+
+
+<h4 id="orthography">Spelling and Punctuation</h4>
+
+<ul class="para">
+<li>English pages should follow the standard American spelling,
+hyphenation and punctuation conventions.</li>
+
+<li>Since these conventions are not always very specific, especially as
+regards hyphenation and quotes, gnu.org adds its own rules for the sake of
+consistency:
+  <ul>
+  <li>The term &ldquo;nonfree&rdquo; is preferred over &ldquo;non-free&rdquo;;
+  likewise, &ldquo;noncommercial&rdquo; over &ldquo;non-commercial.&rdquo;</li>
+  <li>In ordinary text, HTML entities
+  &ldquo;<code>&amp;ldquo;</code>&hellip;<code>&amp;rdquo;</code>&rdquo; and
+  &ldquo;<code>&amp;lsquo;</code>&hellip;<code>&amp;rsquo;</code>&rdquo;
+  are preferred over straight quotes ("..." and '...').
+  This doesn't apply to script-generated documents.</li>
+  <li>Where they exist, the double spaces after sentence breaks should be
+  preserved.  They enable Emacs sentence commands to do the right thing.</li>
+  </ul>
+</li>
+</ul>
+
+
+<h4 id="urls">URLs - Local links</h4>
+
+<ul class="para">
 <li>Hand-written URLs that refer to other files on www.gnu.org should be
 absolute, starting from the root page.  That is, paths should start
 with <code>/</code> (e.g., <code>/gnu/about-gnu.html</code>; <em>not</em>
-<code>http://www.gnu.org/gnu/about-gnu.html</code>, and <em>not</em>
+<code>http://www.gnu.org/gnu/about-gnu.html</code> nor
+<code>https://gnu.org/gnu/about-gnu.html</code>, and <em>not</em>
 <code>about-gnu.html</code>).  This makes it easier to copy and paste
 links from other pages.  Besides, links like
 <code>http://www.gnu.org/</code> will be wrong when the visitor uses
 HTTPS.</li>
-
-<li>Check if the linked host supports HTTPS and always prefer HTTPS over HTTP
-when the former is supported and has a valid certificate.</li>
 
 <li>Collections of files produced automatically from Texinfo source
 contain links with relative file names.  They always refer to another
@@ -224,7 +377,7 @@ file in the same directory.  These relative links are to be
 tolerated.</li>
 
 <li>Don't use just a directory name in a URL; always include the
-specific filename.  E.g., use <code>/gnu/gnu.html</code>, not just
+specific filename.  For instance, use <code>/gnu/gnu.html</code>, not just
 <code>/gnu/</code>.  Never use <code>index.html</code> in a URL.  Both of
 these are kindnesses to the user, as browsers change the highlighting on
 a link after it has been visited.  If links to a given file use several
@@ -232,45 +385,6 @@ different URLs, the URLs that haven't been explicitly referenced will
 not be highlighted as visited.  So the user goes to pages he/she has
 already seen, which is irritating.  Also, this eases maintenance of the site
 as things get moved around.</li>
-
-<li>Be sure to omit the filename entirely when linking to an anchor in
-the same file and double-check that the anchor actually works.</li>
-
-<li>Consider others linking to your page when removing an anchor or
-<code>id</code> attribute from any header tag.</li>
-
-<li>Cite FTP locations of source code with the full URL of the
-directory they are in:
-<p class="emph-box"><code>
-&lt;a href="https://ftp.gnu.org/gnu/foo"&gt;https://ftp.gnu.org/gnu/foo&lt;/a&gt;
-</code></p>
-which browsers display this way:<br />
-<a href="https://ftp.gnu.org/gnu/">https://ftp.gnu.org/gnu/foo</a><br />
-
-We encourage FTP sites to use a directory for each package, and only put
-one package's files in each directory, so that the users can see what
-versions of that package and related information can be downloaded
-(e.g., a <code>README</code> file, information of what versions are
-available, documentations, fonts, etc.).  Also, it means that the FTP
-location URLs do not need to be changed, on this and other sites, as new
-versions are released into that directory.</li>
-
-<li>Cite people with e-mail addresses this way:
-<p class="emph-box"><code>
-&lt;a href="https://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt;
-&lt;a href="mailto:rms@gnu.org"&gt;&amp;lt;rms@gnu.org&amp;gt;&lt;/a&gt;
-</code></p>
-which browsers display this way:<br />
-<a href="https://www.stallman.org/">Richard Stallman</a>
-<a href="mailto:rms@gnu.org">&lt;rms@gnu.org&gt;</a><br />
-It is less confusing to the user, because it's clear what is a
-<code>http(s):</code> link to another web page and what is a
-<code>mailto:</code> anchor that
-will bring up a mail form to fill out and send, if this is
-supported by the client.  Also, if users save a copy of the page,
-they will have a copy of the e-mail address they can use without
-going back to their web browser.  If the person doesn't have a web
-page, leave the name unanchored.</li>
 
 <li>When embedding static resources like videos that are not in
 the <code>www</code> CVS repository along with the rest of the
@@ -285,87 +399,111 @@ they can be used interchangeably.</li>
 </ul>
 
 
-<h3 id="HTMLGuidelines">6. HTML Guidelines</h3>
+<h4 id="anchors">URLs - Page anchors</h4>
+
+<ul class="para">
+<li>Be sure to omit the filename entirely when linking to an anchor in
+the same file, and double-check that the anchor actually works.</li>
+
+<li>Consider others linking to your page when either removing an element
+that carries an <code>id</code> attribute, or changing an <code>id</code>.
+Place the old one on a block element nearby. If there is no suitable
+element, add one. Here is an example from the Philosophy main page:
+
+<pre class="emph-box">
+<samp>&lt;!-- please leave both these ID attributes here. ... --&gt;
+[...]
+&lt;div id="TOCFreedomOrganizations"&gt;
+&lt;p id="FreedomOrganizations"&gt;We also keep a list of
+&lt;a href="/links/links.html#FreedomOrganizations"&gt;Organizations
+that Work for Freedom in
+Computer Development and Electronic Communications&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;</samp>
+</pre>
+
+Please avoid moving the old <code>id</code> to a translatable string,
+unless there is no other way to keep the markup valid. Translators will
+thank you!</li>
+</ul>
 
 
-<ul>
-<li>HTML 5 and CSS 3 are preferred over older (X)HTML and CSS standards.</li>
+<h4 id="external-links">URLs - External links</h4>
 
-<li>All markup on the GNU web server should be strictly compliant with
-<a href="https://www.w3.org/standards/">W3C standards</a>.</li>
+<ul class="para">
+<li>Check if the linked host supports HTTPS and always prefer HTTPS over HTTP
+when the former is supported and has a valid certificate (this is expressed by
+a locked/green lock on most web browsers).</li>
 
-<li>Please follow the above mentioned web standards strictly.  Don't
-neglect <a
-href="https://www.w3.org/TR/html401/struct/global.html#h-7.1">required
-elements</a> such as <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>,
-<code>&lt;title&gt;</code>, <code>&lt;body&gt;</code>, etc. when using (X)HTML,
-and always include the appropriate DTD or Schema reference.
-This appeases overly pedantic web browsers.</li>
+<li>Protocol-relative URLs (e.g., <code>//www.example.org</code>) are not
+recommended when linking to external, third-party domains.</li>
+</ul>
 
-<li>Do not add comments at the top of a document.  Web browsers
-expect the doctype, XML declaration, or Schema to be at the top.
-Comments will confuse them, and often cause them to
-incorrectly interpret your markup.</li>
 
-<li>The &lt;head&gt; element should contain this line:
-<p class="emph-box">
-<code>&lt;link rev="made" href="mailto:webmasters@gnu.org"&gt;</code></p>
-Some browsers use this information to allow users to easily report
-problems they find on a page.</li>
+<h4 id="mailto">URLs - Email links</h4>
 
-<li>The first header tag, &lt;h[n]&gt;, should have its text
-duplicated at the start of the &lt;title&gt; tag.  The &lt;title&gt; tag
-is used by many browsers in menus like the history and bookmarks lists,
-as a link to that page.  Repeating the main heading in the &lt;title&gt;
-ensures that, when
-users click on an item in these menus, they get a page with the expected
-heading.  Please properly use your headers in numerical order: 1, 2,
-etc.  These are not used for looks, but for the organization of the
-document.</li>
+<ul class="para">
+<li>Place angle brackets around <code>mailto:</code> anchors (which will
+bring up a mail form to fill out and send, if this is supported by the
+client) to clearly distinguish them from hypertext links.  See
+<a href="https://tools.ietf.org/html/rfc6068#section-6">RFC 6068</a> for
+advanced examples of how to use mailto URIs to specify a subject, the
+body, etc.</li>
 
-<li>The &lt;title&gt; tag should include the phrases &ldquo;GNU Project&rdquo;
-and &ldquo;Free Software Foundation&rdquo; so the pages will be found
-when web search engines are used.  The default is to add this at the
-end: <code> - GNU Project - Free Software Foundation</code>.</li>
-
-<li>Acronyms/abbreviations:
-  <ul>
-  <li>Never use <code>&lt;acronym&gt;</code>: HTML 5 obsoletes it in
-  favor of <code>&lt;abbr&gt;</code>.</li>
-
-  <li>Don't use <code>&lt;abbr&gt;</code> unless for a really
-  compelling reason.  Browsers render it in an ugly way.</li>
-
-  <li>When an abbreviation may be unfamiliar to a reader, give its
-  expansion the first time it is used in a document, like this:
-  <code>&lt;abbr title="Expanded
-  Abbreviation"&gt;EA&lt;/abbr&gt;</code> or <code>EA
-  (Expanded Abbreviation)</code>.</li>
-
-  <li>Further occurrences, in any case, should be written without any
-  markup: just <code>EA</code>.</li>
-
-  <li>For common-enough initialisms, such as GNU, FSF, BSD, RAM, HTML,
-  DVD, and so on and so on, no markup is needed at all.
-  Use your judgment.</li>
-  </ul>
+<li>When citing people, place the <code>mailto:</code> anchor next to
+their name, so that the email address is retained in printed copies of
+the page; for example,
+<pre class="emph-box">
+<samp>&lt;a href="https://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt;</samp>
+<samp>&lt;a href="mailto:rms@gnu.org"&gt;&amp;lt;rms@gnu.org&amp;gt;&lt;/a&gt;</samp>
+</pre>
+<p>which browsers display this way:</p>
+<p class="emph-box" style="background-color: inherit">
+    <samp>
+        <a href="https://www.stallman.org/">Richard Stallman</a>
+        <a href="mailto:rms@gnu.org">&lt;rms@gnu.org&gt;</a>
+    </samp>
+</p>
+<p>If the person doesn't have a web page, leave the name unanchored.</p>
 </li>
 </ul>
 
 
-<h3 id="tables">7. Tables and menus</h3>
+<h4 id="abbreviations">Acronyms and abbreviations</h4>
+
+<ul class="para">
+      <li>Never use <code>&lt;acronym&gt;</code>: HTML&nbsp;5 obsoletes it in
+      favor of <code>&lt;abbr&gt;</code>. The latter must be expanded in a
+      <code>title</code> attribute.</li>
+
+      <li>When an abbreviation may be unfamiliar to a reader, give its
+      expansion <i>only the first time</i> it is used in a document.<br />
+      Example: <code>&lt;abbr title="Expanded
+      Abbreviation"&gt;EA&lt;/abbr&gt;</code> or <code>EA
+      (Expanded Abbreviation)</code>.</li>
+
+      <li>Make sure <code>&lt;abbr&gt;</code> is styled via CSS to meet the
+      accessibility guidelines.  By default some browsers render it in an
+      ugly way.</li>
+
+      <li>For common-enough initialisms, such as GNU, FSF, BSD, RAM, HTML,
+      DVD, and so on, no markup is needed at all.
+      Use your judgment.</li>
+</ul>
 
 
-<ul>
-<li>Please use tables to organize data, not the presentation of the
-web page.</li>
+<h4 id="tables">Tables and menus</h4>
 
-<li>Screen reader software used by most blind people reads the text
-from left to right, ignoring any tables that you make. If you use
-tables, you should make sure that reading a whole
-page left to right doesn't confuse such software.  Please follow the
-<a href="https://www.w3.org/WAI/">W3C web accessibility guidelines</a>
-to ensure that tables are properly marked for accessibility.</li>
+<ul class="para">
+<li>Please use tables to organize data
+(<i>data</i> tables, see
+<a href="https://www.w3.org/WAI/WCAG21/Techniques/html/H51">WCAG 2.1 H51</a>),
+not the presentation of the web page (<i>layout</i> tables).<br />
+If you must use layout tables, be sure both
+<a href="https://www.w3.org/WAI/WCAG21/Techniques/failures/F49">WCAG 2.1 F49</a>
+and
+<a href="https://www.w3.org/WAI/WCAG21/Techniques/failures/F91">WCAG 2.1 F91</a>
+do not occur under any circumstances.</li>
+<!-- Please explain -->
 
 <li>Some people like to organize links as a menu to
 the left or right of the main text when using graphical browsers.  That
@@ -374,106 +512,186 @@ menu appear either on top of the page or at the bottom.  If you have
 a menu that is more than 30 lines long, then it's very probable
 that a user viewing the page will never bother to read the text
 because it will be too far down.  You should make an effort to keep
-such menus under 20 lines long so that the beginning of the article is
+such menus under 20 lines long, so that the beginning of the article is
 visible on the first page when viewing it with a text browser.  A
 menu bar of one or two horizontal lines might accomplish your
 purpose as well.  Providing a &ldquo;skip link&rdquo; to the main text
-is another option.</li>
+is another option (see the table of contents above for an example).</li>
 </ul>
 
 
-<h3 id="templating">8. Using our page template</h3>
+<h3 id="styling" class="subheader">Page Styling</h3>
 
 
-<ul>
-<li>To help people follow the above guidelines, a page template (or
-&ldquo;boilerplate&rdquo;) is provided for both the main part of the GNU
-website, and the software projects.  Its use is mandatory for new pages in
-www.gnu.org, and highly recommended for software pages.  Please don't start
-out with an existing page to create a new one; use the <a
-href="//web.cvs.savannah.gnu.org/viewvc/*checkout*/www/server/standards/boilerplate.html?root=www&amp;content-type=text%2Fplain">
-original source</a> of the boilerplate instead, and follow the instructions
-in it.</li>
+<h4 id="styling-templated">Styling of templated pages</h4>
 
-<li>The XHTML templated pages must follow the <a
-href="https://www.w3.org/TR/xhtml1/">XHTML-1.0 guidelines</a>.</li>
+<ul class="para">
+<li>Generic styling for desktops and smartphones is provided by <a
+href="/layout.css"><code>layout.css</code></a>; it covers most of our use cases.</li>
 
-<li>Our server-side includes declare UTF-8 as the character encoding, so
-using any other encoding is problematic.</li>
-</ul>
+<li>Mobile devices with very limited resources use <a
+href="/mini.css"><code>mini.css</code></a>.
+This stylesheet is just the Yahoo User Interface (version&nbsp;2) <a
+href="https://yui.github.io/yui2/docs/yui_2.9.0_full/reset/index.html">reset</a>
+and <a
+href="https://yui.github.io/yui2/docs/yui_2.9.0_full/base/index.html">base</a>
+stylesheets, as these devices typically have minimal need for various
+fonts and no need for fancy layouts.</li>
 
-
-<h3 id="styling">9. Styling</h3>
-
-
-<h4>Styling of templated pages</h4>
-
-<ul>
-<li>Generic styling for desktops and smartphones is provided by two CSS:
-<code>/reset.css</code> (from the <a
-href="//web.archive.org/web/20070930230754/http://developer.yahoo.com:80/yui/">
-YUI library, version&nbsp;2</a>), which normalizes the default rendering of all
-HTML elements by the various browsers, and <code>/layout.css</code>, which
-contains gnu.org-specific formatting.  A few responsive elements are defined
-in <code>/layout.css</code>.  They cover most of our use cases.</li>
-
-<li>Mobile devices with very limited resources use <code>/mini.css</code>.
-This stylesheet is just the YUI (version&nbsp;2) reset and base stylesheets, as these
-devices typically have minimal need for various fonts and no need for
-fancy layouts.</li>
-
-<li>Printers use <code>/print.css</code>.  Note that the header, navigation
+<li>Printers use <a href="/print.css"><code>print.css</code></a>.  Note
+that the header, navigation
 bars and footer (except copyright and license) are unprintable.</li>
+
+<li>In addition to <code>layout.css</code>, some pages have specialized
+stylesheets: <a
+href="/graphics/graphics.css"><code>graphics.css</code></a> for the GNU
+Art section, and <a
+href="/side-menu.css"><code>side-menu.css</code></a> for the Malware and
+Education sections.</li>
 
 <li>If some special styling is needed for a specific page, it should be added
 to the page itself in a &lt;style&gt; element, between the SSI directives
-that include <code>header.html</code> and <code>banner.html</code>. If the
+that include <code>header.html</code> and <code>banner.html</code>.  If the
 style applies to a single element, it should normally be added as an attribute.</li>
 
 <li>If you specify any color attribute in the HTML, you should specify all of
-them that are allowed for that tag.  This is because some browsers
+them that are allowed for that element.  This is because some browsers
 allow users to specify defaults for the color attributes, and the
 user's choices could conflict with your choices, as your choices
 override the user's choices.  In the worse case, the foreground and
 background could end up the same.  Please use a stylesheet for
 this, and not HTML 3.2 (HTML 4 Transitional) deprecated
 markup.</li>
-
-<li><em>Note about grids:</em>&nbsp; Very few pages currently use them.  In the
-event you'd like to create one that does, good starting points may be
-found in <a
-href="//web.archive.org/web/20190917161357/http://yuilibrary.com/yui/docs/cssgrids/">
-YUI version&nbsp;3</a>, and <a
-href="//purecss.io/grids/">Pure Grids</a>. The components provided by
-these libraries are licensed under the modified (3-clause) BSD license.</li>
 </ul>
 
 
-<h4>Other stylesheets</h4>
+<h4 id="other-stylesheets">Other stylesheets</h4>
 
-<ul>
+<ul class="para">
 <li>Historical pages (unmaintained translations for the most part) refer
-to <code>/gnu.css</code>, which in turn loads <code>/mini.css</code>,
-as these pages are
+to <a href="/gnu.css"><code>gnu.css</code></a>, which in turn loads
+<code>mini.css</code>, as these pages are
 usually very basic, plain pages with little or no formatting.</li>
 
-<li>Some software manuals use a dedicated CSS, <code>/style.css</code>.</li>
+<li>There are dedicated stylesheets for software manuals.  The main ones are:
+  <ul>
+  <li><a href="/style.css"><code>style.css</code></a>;</li>
+  <li><a href="/software/gnulib/manual.css"><code>gnulib.css</code></a>,
+  which imports <code>style.css</code> and adds a few more definitions;
+  it is used by <code>gendocs.sh</code> to <a
+  href="/prep/maintain/html_node/Invoking-gendocs_002esh.html">
+  regenerate Texinfo manuals</a>.</li>
+  </ul>
+</li>
 
-<li>Translators maintain stylesheets (<code>/style.LANG.css</code>) that
-modify layout.css according to their own needs.  The RTL languages (Arabic,
-Persian, and Hebrew) use <code>/style.rtl.css</code>.</li>
+<li>Translators maintain stylesheets (<code>/style.<var>lang</var>.css</code>)
+that modify <code>layout.css</code> according to
+their own needs.  The RTL languages (Arabic, Persian, and Hebrew) use
+<a href="/style.rtl.css"><code>style.rtl.css</code></a>. Please don't
+forget to update <code>style.rtl.css</code> if you make LTR-specific
+changes to <code>layout.css</code>.</li>
 </ul>
 
 
-<h3 id="UseofGraphics">10. Use of Graphics</h3>
+<h4 id="text-only">Text-only browsers</h4>
+
+<p>Even if the main web development target is composed by modern graphical web
+browsers, browsability through terminal web browsers is an indication of good
+accessibility: they behave similarly to some accessibility tools and may not
+ignore CSS, trying to approximate the graphic render as much as possible.</p>
+
+<ul class="para">
+<li>The webpages which are meaningful without media files (videos, graphics,
+photos, animations, etc.) may be tested on modern, stable text-only browsers
+and should be accessible by text-only users.</li>
+
+<li>The subset of text-only browsers for compatibility testing is composed by
+stable and modern text mode browsers such as Lynx, Elinks and w3m, executed
+on the latest stable xterm, with <i>at least</i> support for 24-bit color,
+italic/bold fonts and UTF-8 enabled.</li>
+
+<li>The CSS media queries can be used to detect graphical web browsers and their
+capabilities, but may be ignored (always return <var>true</var>) on text-only
+browsers.
+
+<p>The correct way to prevent graphical browsers from parsing
+a CSS fragment dedicated to text-only browsers is:</p>
+
+<div class="flex">
+    <pre class="emph-box">
+<code>/* Discarded by GUI-based web browsers */
+@media only screen and (grid: 1) {
+    exp { prop: value; }
+    &hellip;
+}</code></pre>
+    <pre class="emph-box">
+<code>/* Not downloded by GUI-based web browsers */
+@import url('tty.css') screen and (grid: 1);
+/* or, alternatively: */
+/* Not downloded by GUI-based web browsers */
+@import "tty.css" screen and (grid: 1);</code></pre>
+</div>
+
+<p>&hellip;for in-page block embedding:</p>
+
+<div class="flex">
+    <pre class="emph-box">
+<code>&lt;-- Discarded by GUI-based web browsers -->
+&lt;style media="only screen and (grid: 1)">
+    exp { prop: value; }
+    &hellip;
+&lt;/style></code></pre>
+    <pre class="emph-box">
+<code>&lt;style &hellip;&nbsp;>
+    /* Discarded by GUI-based web browsers */
+    @media only screen and (grid: 1) {
+        exp { prop: value; }
+        &hellip;
+    }
+&lt;/style></code></pre>
+</div>
+
+<p>&hellip;and for external resource (direct) inclusion:</p>
+
+<pre class="emph-box">
+<code>&lt;!-- Not downloded by GUI-based web browsers -->
+&lt;link href="tty.css" rel="stylesheet" media="only screen and (grid: 1)">
+</code></pre>
+
+<p>Always double-check the result on different web browsers.</p>
+</li>
+</ul>
+
+<p>To maximize compatibility, assume the terminal buffer has 80 to 132 columns
+with no word-wrap and unlimited rows.  In each screen the user can "scroll" in
+various ways and the terminal can always display at least 23 lines; moreover,
+the user can instantly jump from one link to another and from one end of the
+page to another.  In some particular cases forced word-wrap is advantageous and
+you can use use <code>fold</code> from the GNU coreutils to ease the task.</p>
 
 
-<ul>
+<h3 id="UseofGraphics" class="subheader">Use of Graphics</h3>
+
+
+<h4 id="caveats">Caveats</h4>
+
+<ul class="para">
 <li>The use of graphics should be minimized, so pages load fast
-over slow links, especially animations.</li>
+over slow links, especially animations.<br />
+Ideally, the page loading time should remain under 3000&nbsp;ms
+(with caching and proxying disabled). So, when it exceeds this limit, consider
+using lossless compression or smaller images.</li>
+<!-- The page loading time will not be the same for a visitor on very
+slow ADSL (say, 200kB/s) as for one on fiber (say, 100MB/s), unless the
+server is really lousy. -->
 
 <li>We do not use background images on our pages, as they make text
-significantly harder to read.</li>
+significantly harder to read.<br />
+Non-decorative elements must be implemented so as
+<a href="https://www.w3.org/WAI/WCAG21/Techniques/failures/F83">WCAG 2.1 F83</a>
+does not occur in common use cases.</li>
+<!-- Please explain what this failure is. The W3C documents are nearly
+impossible to understand for the average reader. -->
 
 <li>In the past, GIFs have had patent problems.  However, now that
 the IBM and Unisys patents (and other patents worldwide that are
@@ -489,20 +707,48 @@ Other formats are also allowed, though JPEG is the one most widely
 recognized by web browsers (avoid JPEG 2000, and be careful with PNG
 alpha channels; the former is not widely supported, and the latter are
 not fully supported by some older browsers).</li>
+</ul>
 
-<li>Before you take an image from another website, please ask for
-permission to use it.</li>
 
-<li>Always have a textual alternative for in-line images, for people
-who have text-only access to the web.  For instance:
-<p class="emph-box"><code>&lt;img src="/graphics/*.jpg"
-alt="&amp;nbsp;[DESCRIPTIVE TEXT]&amp;nbsp;"&gt;</code></p>
-We add the non-breaking spaces (&amp;nbsp;) and square brackets to
+<h4 id="image-basics">Basic recommendations</h4>
+
+<ul class="para">
+
+<li><p>Always have a textual alternative for in-line images, to ensure
+indexability by search engines and accessibility.  For instance:</p>
+
+<div style="float: left; text-align: center; border: 1px dotted;
+            padding: 0.5em; margin: .4em 1.5em .4em 0">
+    <p>Loaded in graphic browser:<br />
+    <img src="/graphics/gnu-post/Alternative-GNU-stamp.png"
+         title="BRIEF TEXT"
+         alt="&nbsp;[DESCRIPTIVE TEXT]&nbsp;"
+         style="width: 5em; height: auto; border: 2px solid gray" />
+    </p>
+    <p>Loading failed or text reader:<br />
+      <samp>
+        <img src="/graphics/gnu-post/Alternative-GNU-stamp.invalid"
+             title="BRIEF TEXT"
+             alt="&nbsp;[DESCRIPTIVE TEXT]&nbsp;"
+             style="width: 5em; height: auto; border: 2px solid gray" />
+      </samp>
+    </p>
+</div>
+
+<pre class="emph-box">
+&lt;img src="/graphics/gnu-post/Alternative-GNU-stamp.png"
+     title="BRIEF TEXT"
+     alt="&amp;nbsp;[DESCRIPTIVE TEXT]&amp;nbsp;"&gt;
+</pre>
+
+<p>We add the non-breaking spaces (&amp;nbsp;) and square brackets to
 separate the DESCRIPTIVE TEXT from adjacent text, and help the user
 realize that this is a stand-in for an image.  The point of using
 non-breaking spaces rather than normal ones is to make sure they find
 their way to the translatable strings that are extracted by the
-PO4A/Gettext tools.</li>
+PO4A/Gettext tools.</p>
+<div style="clear: both"></div>
+</li>
 
 <li id="image-size">Make sure the image doesn't look too big or too small
 when displayed at its original size, using the browser's default font
@@ -510,61 +756,105 @@ size.</li>
 
 <li>Adjust image width or height in a style attribute, using scalable
 units such as <code>em</code> or <code>%</code>; for instance:
-<p class="emph-box"><code>&lt;img src="/graphics/*.jpg"
-alt="&amp;nbsp;[DESCRIPTIVE TEXT]&amp;nbsp;"
-style="width: 10em" /&gt;</code></p>
-This way, the page will look the same if the reader increases or
-decreases font size.</li>
+<div style="clear: both"></div>
 
-<li>If you are adding a small floating image to a page that uses
+<img src="/graphics/gnu-post/Alternative-GNU-stamp.png"
+     title="GNU stamp"
+     alt="&nbsp;[Stamp with an abstract GNU head]&nbsp;"
+     style="width: 10em; height: auto; float: right; margin: .5em 0 .5em 1.5em"
+     width="77px"
+     height="77px" />
+
+<pre class="emph-box">
+&lt;img src="/graphics/gnu-post/Alternative-GNU-stamp.png"
+     title="GNU stamp"
+     alt="&amp;nbsp;[Stamp with an abstract GNU head]&amp;nbsp;"
+     style="width: 10em; height: auto; float: right; margin: .5em 0 .5em 1.5em"
+     width="77px"
+     height="77px" /&gt;
+</pre>
+
+<p>This way, the page will look the same if the reader increases or
+decreases font size.<br />Specifying both <code>width</code> and
+<code>height</code> will reserve the space required for the image during
+the page loading phase, preventing incremental layout reflows.</p></li>
+
+<li>Link all images that are displayed throughout the website to the
+relevant page, usually in <code>/graphics/</code>.
+This will allow users to quickly go to pages related to the pictures they
+are interested in. See the next section for an example.</li>
+</ul>
+
+
+<h4 id="image-css">CSS classes for images</h4>
+
+<ul class="para">
+<li><p>If you are adding a small floating image to a page that uses
 <code>layout.css</code> (the stylesheet for <a
-href="/server/standards/README.webmastering.html#templating">templated pages</a>),
-you may want to use the <code>imgright</code> or <code>imgleft</code> class
+href="#templating">templated pages</a>), you may want to use the
+<code>imgright</code> or <code>imgleft</code> class
 (defined in the IMAGES section of the stylesheet).  This will ensure that
 the floating direction is reversed if the page is translated into an RTL
-language.</li>
-
-<li>If the image you are adding is 12em wide or more, and the page is
-templated, you may find it convenient to use one of the responsive
-<code>pict</code> classes that are defined in the IMAGES section of
-<code>layout.css</code> (you can adjust the width in a style
-attribute if none of the predefined ones fits your needs); for instance:
-
-<p class="emph-box"><code>&lt;div class="pict wide"
-style="width: 25em"&gt;&lt;img src="/graphics/*.jpg"
-alt="&amp;nbsp;[DESCRIPTIVE TEXT]&amp;nbsp;"
-/&gt;&lt;/div&gt;</code></p>
-
-Note that the <code>div</code> container is necessary because some browsers (e.g.,
-NetSurf) don't know how to apply <code>max-width</code> to images.</li>
-
-<li><p>Link all images that are displayed throughout the website to the
-relevant page, usually in <code>/graphics/</code>.  This can be done with
-code similar to this, which corresponds to the image on the left:</p>
+language. Here is an example:</p>
 
 <p class="imgleft">
-<a href="/graphics/agnuhead.html"><img
-   src="/graphics/gnu-head-sm.jpg"
-   alt="&nbsp;[Image of the Head of a GNU]&nbsp;"
-   style="width: 8em" />
+<a href="/graphics/gnu-post/"><img
+   src="/graphics/gnu-post/GNU-stamp.png"
+   title="GNU stamp"
+   alt="&nbsp;[Stamp with a GNU head]&nbsp;"
+   style="width: 8em; height: auto"
+   width="129px" height="122px" />
 </a></p>
 
 <pre class="emph-box">
 &lt;p class="imgleft"&gt;
-&lt;a href="/graphics/agnuhead.html"&gt;
-&lt;img src="/graphics/gnu-head-sm.jpg"
-     alt="&nbsp;[Image of the Head of a GNU]&nbsp;"
-     style="width: 8em" /&gt;
-&lt;/a&gt;&lt;/p&gt;
+  &lt;a href="/graphics/gnu-post/"&gt;
+    &lt;img src="/graphics/graphics/gnu-post/GNU-stamp.png"
+         title="GNU stamp"
+         alt="&amp;nbsp;[Stamp with a GNU head]&amp;nbsp;"
+         style="width: 8em; height: auto"
+         width="129px" height="122px" /&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 </pre>
 <div style="clear: both"></div>
+</li>
 
-This will allow users to quickly go to pages related to the pictures they
-are interested in.</li>
+<li><p>If the image you are adding is 12em wide or more, and the page is
+templated, you may find it convenient to use one of the responsive
+<code>pict</code> classes that are defined in the <code>IMAGES</code> section of
+the <code>layout.css</code> stylesheet. You can adjust
+the width in a style attribute if none of the predefined ones fits your needs;
+for instance:</p>
+
+<div class="pict wide" style="width: 14em">
+    <img src="/graphics/gnu-post/GNU-stamp.png"
+         title="GNU stamp"
+         alt="&nbsp;[Stamp with a GNU head]&nbsp;"/>
+</div>
+
+<pre class="emph-box">
+&lt;div class="pict wide" style="width: 14em"&gt;
+    &lt;img src="/graphics/gnu-post/GNU-stamp.png"
+         title="GNU stamp"
+         alt="&amp;nbsp;[Stamp with a GNU head]&amp;nbsp;" /&gt;
+&lt;/div&gt;
+</pre>
+
+<p>Please note that the container (<code>div</code> in this case) is necessary for
+retrocompatibility with some browsers which cannot apply <code>max-width</code>
+to images; in addition, be aware that a nested <code>table</code> may not
+inherit <code>max-width</code> on all web browsers (i.e., always test for
+compatibility when you need to put a table beside a picture).</p>
+<div style="clear: both"></div>
+</li>
+
+<li><a href="/graphics/graphics.css"><code>graphics.css</code></a> has
+some other layouts.</li>
 </ul>
 
 
-<h3 id="pollinking">11. Appendix 1 - Linking Policies</h3>
+<h3 id="pollinking" class="subheader">Linking Policies</h3>
 
 
 <p>One of the most complex aspects of maintaining web pages is following the
@@ -648,9 +938,11 @@ provides support for it, or to compare it against the features of
 well-known proprietary software.  For example, the following
 text&mdash;and not much else&mdash;would be acceptable:</p>
 
-<blockquote>w3 is a web browser for GNU Emacs, similar to Internet Explorer.
+<blockquote><p>w3m is a web browser for GNU Emacs, similar to Internet Explorer.
 It can run on all platforms GNU Emacs runs on, including GNU/Linux,
-proprietary Unix systems, and Windows.</blockquote>
+proprietary Unix systems, and Windows.</p></blockquote>
+<!-- According to Wikipedia, w3m is text-based, whereas (AFAIK) IE is
+graphical. I wouldn't say they are similar. -->
 
 <p>Links which appear in other areas, such as the testimonials or
 philosophy pages, as well as links to user groups may discuss such
@@ -668,14 +960,14 @@ open source is superior&mdash;is usually unacceptable.  GNU software
 project pages should have little mention of open source.  The GNOME
 page used to provide a good example of a tactful way to do it:</p>
 
-<blockquote>GNOME is part of the GNU Project, and is free software (sometimes
-referred to as open source software).</blockquote>
+<blockquote><p>GNOME is part of the GNU Project, and is free software
+(sometimes referred to as open source software).</p></blockquote>
 
 <p>Any exceptions to this rule should be apparent from the context.
 For instance, user groups pages may talk in greater detail about
-open source; we state on the user groups page, &ldquo;As with our links
+open source; we state on the user groups page, <q>As with our links
 page, the FSF is not responsible for the contents of other websites,
-or how up-to-date their information is.&rdquo;</p>
+or how up-to-date their information is.</q></p>
 </dd>
 
 <dt>How does the page treat the GNU Project?</dt>
@@ -683,7 +975,7 @@ or how up-to-date their information is.&rdquo;</p>
 <dd>
 <p>Pages which we link to should treat the GNU Project well.  The
 primary thing to look out for in this regard is whether the page
-calls the system GNU/Linux or just &ldquo;Linux.&rdquo;  GNU software project
+calls the system GNU/Linux or just &ldquo;Linux&rdquo;.  GNU software project
 and user group pages should almost never, if ever, fail to do this.
 Again, exceptions for other pages should be apparent from context.</p>
 
@@ -704,11 +996,14 @@ source software.  It's generally understood that since these pages are not
 primarily about free software, the policies do not hold full force for
 them.</p>
 
-<p>As a final explanation (coming from RMS):
+<p>As a final explanation:</p>
+
+<blockquote><p>
 Even for making links from www.gnu.org, we do not <em>require</em> that
 people call the system GNU/Linux or use the term &ldquo;free software&rdquo;
-rather than &ldquo;open source.&rdquo;  We do, however, require that they not
-promote any nonfree software.</p>
+rather than &ldquo;open source&rdquo;.  We do, however, require that they not
+promote any nonfree software. &mdash; <i>RMS</i>
+</p></blockquote>
 
 <p>If all this seems complicated, that's because, unfortunately, it is.  Don't
 worry; a knack for it comes with time and experience.  You may mis-evaluate
@@ -721,22 +1016,27 @@ possibility and be ready to handle them properly.</p>
 </dl>
 
 
-<h3 id="repo">12. Appendix 2 - Working with Web CVS Repositories</h3>
+<h3 id="repo" class="subheader">Working with CVS Repositories</h3>
 
 
 <h4 id="cvs">Basic CVS commands</h4>
 
-<ul>
+<ul class="para">
+<li>For the offline reference manual, execute <kbd>info cvs</kbd>.</li>
+
 <li>
 Before the initial checkout, set the environment variable
-<code>CVS_RSH=ssh</code>.</li>
+<code>CVS_RSH=ssh</code>.<br />Alternatively, you can replace
+<code>:ext:</code> with
+<a href="/software/trans-coord/manual/cvs/cvs.html#Connecting-with-rsh-or-ssh">
+<code>:extssh:</code></a> to use an external ssh program.</li>
 
 <li>
 <p>If you have write access to www, check out the main www repository
 with your Savannah login:</p>
 
 <pre class="emph-box">
-cvs -z3 -d:ext:&lt;username&gt;@cvs.savannah.gnu.org:/web/www co www
+<kbd>cvs -z3 -d:ext:<var>username</var>@cvs.savannah.gnu.org:/web/www co www</kbd>
 </pre>
 
 <p>You will get a working directory, <code>www</code>, with the same
@@ -748,20 +1048,21 @@ structure as our main website.</p>
 anonymous checkout of www:</p>
 
 <pre class="emph-box">
-cvs -z3 -d:pserver:anonymous@cvs.savannah.gnu.org:/web/www co www
+<kbd>cvs -z3 -d:pserver:anonymous@cvs.savannah.gnu.org:/web/www co www</kbd>
 </pre>
 </li>
 
 <li>
-<p>Check out the web repository of the fooproject:</p>
+<p>Check out the <strong>web</strong> repository of the <var>fooproject</var>:</p>
 
 <pre class="emph-box">
-cvs -z3 -d:ext:&lt;username&gt;@cvs.savannah.gnu.org:/web/fooproject co fooproject
+<kbd>cvs -z3 -d:ext:<var>username</var>@cvs.savannah.gnu.org:/web/<var>fooproject</var> \
+         co <var>fooproject</var></kbd>
 </pre>
 
-<p>You will get a working directory, <code>fooproject</code>, with the same
-structure as the <code>www/software/fooproject</code> subdirectory.  Note,
-however, that the fooproject and www repositories are independent.  The
+<p>You will get a working directory, <code><var>fooproject</var></code>, with the same
+structure as the <code>www/software/<var>fooproject</var></code> subdirectory.  Note,
+however, that the <var>fooproject</var> and www repositories are independent.  The
 working directories can be anywhere in your filesystem.</p>
 
 <p><em>Webmasters, please read <a
@@ -774,7 +1075,7 @@ of a software project.</em></p>
 <p>Add a file or directory:</p>
 
 <pre class="emph-box">
-cvs add foo
+<kbd>cvs add <var>foo</var></kbd>
 </pre>
 </li>
 
@@ -782,7 +1083,7 @@ cvs add foo
 <p>Update before you edit a file:</p>
 
 <pre class="emph-box">
-cvs update -P foo
+<kbd>cvs update -P <var>foo</var></kbd>
 </pre>
 </li>
 
@@ -790,7 +1091,7 @@ cvs update -P foo
 <p>Check the changes you are going to commit:</p>
 
 <pre class="emph-box">
-cvs diff -U2 foo
+<kbd>cvs diff -U2 <var>foo</var></kbd>
 </pre>
 </li>
 
@@ -799,7 +1100,7 @@ cvs diff -U2 foo
 already in the repository):</p>
 
 <pre class="emph-box">
-cvs commit foo
+<kbd>cvs commit <var>foo</var></kbd>
 </pre>
 
 <p>This will open a text editor where you should enter a log message.  The
@@ -844,7 +1145,8 @@ i.e., the symbolic link is created if it does not exist yet.  If a
 symbolic link is found in the directory and is not listed in the
 .symlinks file, it is removed.</p>
 
-<p>The .symlinks files obey the <code>ln -s</code> format, as described below:</p>
+<p>The <code>.symlinks</code> files obey the <code>ln -s</code> format,
+as described below:</p>
 
 <ul>
 <li>Lines starting with a sharp sign (&ldquo;#&rdquo;) are ignored.</li>
@@ -853,7 +1155,7 @@ symbolic link is found in the directory and is not listed in the
 ignored.</li>
 </ul>
 
-<p>Here is an example of a .symlinks file:</p>
+<p>Here is an example of <code>.symlinks</code>:</p>
 
 <pre class="emph-box">
 # Make a link named l.html to a target t.html.
@@ -864,27 +1166,29 @@ t.html l.html
 <p>On each line the first file name must be a relative path name to an
 existing file.  The second file name may not contain any slash; it is the
 name of the symbolic link to be created in the present directory.  For
-instance, if a page named <code>DIR.html</code> exists in the
-<code>/DIR</code> directory, and <code>index.html</code> does not exist,
-<code>/DIR/.symlinks</code> should contain a line like this:</p>
+instance, if a page named <code><var>dir</var>.html</code> exists in the
+<code>/<var>dir</var></code> directory, and <code>index.html</code> does not exist,
+<code>/<var>dir</var>/.symlinks</code> should contain a line like this:</p>
 
 <pre class="emph-box">
-DIR.html index.html
+<var>dir</var>.html index.html
 </pre>
 
 <p>The <code>ln -s</code> analogy accounts for only part of the story.
 The current method actually takes advantage of the flexibility of URL
-rewriting.  Thus a single HTML entry in the .symlinks file defines links
+rewriting.  Thus a single HTML entry in <code>.symlinks</code> defines links
 to all possible translations that follow our <a
 href="#NamingTranslations">naming
 conventions</a>.  This makes it impossible to use
 symlinks to redirect to and from HTML files whose names look like
-translations, that is, <code>page.<var>LL</var>.html</code> or
-<code>page.<var>LL-CC</var>.html</code>, where LL and CC are two-letter
-codes.  When you need such redirections, use the <a
-href="#htaccess">htaccess mechanism</a>.</p>
+translations, that is, <code><var>page</var>.<var>ll</var>.html</code> or
+<code><var>page</var>.<var>ll</var>-<var>cc</var>.html</code>, where
+<var>ll</var> and <var>cc</var> are two-letter codes, as seen in
+the <a href="#filenames">Filenames</a> section.
+When you need such redirections, use the
+<a href="#htaccess">htaccess mechanism</a>.</p>
 
-<p>These days, the .symlinks handling happens on www.gnu.org
+<p>These days, the handling of symlinks happens on www.gnu.org
 via a cron job that runs twice an hour.  Webmasters do not have
 access to it.</p>
 
@@ -899,9 +1203,13 @@ file to be redirected:</p>
 
 <p class="emph-box"><code>
 &lt;meta http-equiv="refresh" content="0;
-  url=http://www.gnu.org/target"&gt;
+  url=https://www.gnu.org/<var>target</var>"&gt;
 </code></p>
 
+<p>However, the latter must be implemented so as
+<a href="https://www.w3.org/WAI/WCAG21/Techniques/failures/F41"
+rel="noopener">WCAG 2.1 F41</a> does not occur in any circumstance.</p>
+<!-- Please explain -->
 
 <h4 id="scripts">Server-side scripts</h4>
 
@@ -918,49 +1226,48 @@ email the sysadmin list &lt;sysadmin@gnu.org&gt; rather than an individual,
 unless you have a specific reason to do so.</p>
 
 
-<h3 id="UsefulResources">13. Useful Resources</h3>
+<h3 id="UsefulResources" class="subheader">Useful Resources</h3>
 
+
+<h4 id="external-resources">External resources</h4>
+
+<p>This section contains references managed by third parties.</p>
 
 <ul>
-<li>Outside gnu.org:
-  <ul>
     <li>We follow the guidelines of the <a
     href="https://www.anybrowser.org/campaign/" rel="noopener"
-    style="text-decoration: none; vertical-align: middle;">
-      <img src="/graphics/icons/anybrowser.png" width="80px" height="15px"
-      title="Best Viewed on Any Browser" alt="Icon of the Any Browser campaign">
-    </a> campaign;</li>
+    style="text-decoration: none;">
+    <!-- You may use this icon on the pages which are intentionally simple -->
+      <img src="../graphics/icons/anybrowser.png" width="96px" height="18px"
+      title="Visit the 'Best Viewed on Any Browser' campaign website"
+      alt="Best Viewed on Any Browser"
+      style="vertical-align: middle; width: 6em; height: auto"  /></a>
+      campaign.</li>
 
-    <!-- Removed on 01/2021 because of declared obsolescence.
-    <li>Use of the <a
-    href="https://www.cs.tcd.ie/15445/UG.HTML">ISO</a> standard for the
-    <a href="https://www.w3.org/MarkUp/">Hypertext Markup Language
-    (HTML)</a> allows for consistent backwards compatibility among web
-    user agents.</li>-->
+    <li>Use of <a href="https://w3.org/TR/2021/SPSD-html52-20210128/"
+    rel="noopener">HTML&nbsp;5.2</a> allows for consistent backwards
+    compatibility among web browsers.</li>
 
-    <!-- Removed on 01/2021 because of declared obsolescence.
-    <li>The GNU web server follows the w3.org <a
-    href="https://www.w3.org/Provider/Style/Overview.html">Style
-    Guide</a>.</li>-->
+    <li>Use of <a href="https://www.w3.org/TR/2020/NOTE-css-2020-20201222/"
+    rel="noopener">CSS3</a> RECs in
+    place of <abbr title="Working Draft">WD</abbr>s,
+    <abbr title="Proposed Recommendation">PR</abbr>s and
+    <abbr title="Candidate Recommendation">CR</abbr>s allows for stable
+    cross-browser styling.</li>
 
-    <li>Use of <a href="https://w3.org/TR/html52/" rel="noopener">HTML 5.2</a>
-    allows for consistent backwards compatibility among web browsers;</li>
-
-    <li>Use of <a href="https://w3.org/TR/WCAG21/" rel="noopener">WCAG 2.1</a>
+    <li>Use of <a href="https://www.w3.org/TR/2018/REC-WCAG21-20180605/"
+    rel="noopener">
+    WCAG&nbsp;2.1</a>
     ensures accessibility for a wide range of people with disabilities.</li>
-  </ul>
-</li>
+</ul>
 
-<li>On gnu.org:
-  <ul>
+
+<h4 id="internal-resources">Internal resources</h4>
+
+<p>This section contains references managed by us.</p>
+
+<ul>
     <li><a href="#content">The GNU Website Guidelines</a> (this page);</li>
-
-    <li><a href="/philosophy/kind-communication.html">
-    The GNU Kind Communication Guidelines</a>;</li>
-
-    <li>The
-    <a href="https://www.gnu.org/software/trans-coord/manual/cvs/">
-    full reference manual</a> of our CVS;</li>
 
     <li>Guidelines for
     <a href="/server/standards/README.editors.html">Web Page Creation</a> at
@@ -992,10 +1299,8 @@ unless you have a specific reason to do so.</p>
     administrators</a>, and occasionally by GNU webmasters, to update
     the <code>/*/allgnupkgs.html</code> files in www);</li>
 
-    <li>Here is the <a href="/server/tasks.html">help</a> we need with our
+    <li><a href="/server/tasks.html">How to help</a> with our
     <a href="/server/server.html">web server</a>.</li>
-  </ul>
-</li>
 </ul>
 
 </div><!-- for id="content", starts in the include above -->
@@ -1018,13 +1323,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -1045,7 +1350,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2010, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free Software
+<p>Copyright &copy; 2010, 2013-2021 Free Software
 Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -1056,7 +1361,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/01/29 17:08:31 $
+$Date: 2021/02/26 19:16:35 $
 <!-- timestamp end --></p>
 </div>
 </div><!-- for class="inner", starts in the banner include -->

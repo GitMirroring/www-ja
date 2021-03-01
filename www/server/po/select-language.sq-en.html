@@ -1,14 +1,24 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.90 -->
+<!-- Parent-Version: 1.95 -->
 <title>Select language
 - GNU Project - Free Software Foundation</title>
 <style type="text/css">
 <!--
-  #lscp-rb {
-    text-align: center;
+  ul#lang-select-cp {
+    user-select: none;
   }
-  span.lang-abbr, #lscp-rb a {
+  span.lang-abbr {
+    font-family: monospace;
+    font-weight: bold;
     color: #a42e2b;
+    user-select: none;
+  }
+  #lrbtn a[href], #lrbtn a[href]:visited {
+    font-family: monospace;
+    text-transform: uppercase;
+    color: #a42e2b;
+    text-decoration: none;
+    margin-left: 2.7em;
   }
   ul#lang-select-cp li {
     display: inline-block;
@@ -18,7 +28,7 @@
   }
   ul#lang-select-cp li a {
     padding: 0.3em;
-    font-family: sans-serif;
+    user-select: text;
   }
 -->
 </style>
@@ -43,7 +53,7 @@ browser.</p>
  value="<a href='/server/select-language.html?goto=$callback;language=" -->
 
 <ul id="lang-select-cp">
-<li><!--#set var="link" value="${link_head}reset' id='lscp-rb'>" -->
+<li id="lrbtn"><!--#set var="link" value="${link_head}reset'>" -->
 <!--#echo encoding="none" var='link'
 -->Reset<span class="gnun-split"></span></a></li>
 <li><!--#set var="link"
@@ -293,13 +303,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -320,7 +330,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2015, 2019, 2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2015, 2019, 2020, 2021 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -330,7 +340,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/04/27 20:59:31 $
+$Date: 2021/02/01 21:01:19 $
 <!-- timestamp end -->
 </p>
 </div>

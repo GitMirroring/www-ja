@@ -380,6 +380,7 @@ help :=		evaluation \
 		gnu-bucks-recipients \
 		help \
 		help-hardware \
+		help-javascript \
 		linking-gnu \
 		priority-projects
 

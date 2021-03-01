@@ -1,5 +1,6 @@
 <!--#include virtual="/server/html5-header.html" -->
-<!-- Parent-Version: 1.94 -->
+<!-- Parent-Version: 1.95 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit <ul class="blurbs">!
@@ -76,6 +77,12 @@ This power is in itself an injustice.</p>
 software often leads to further injustices: malicious
 functionalities.</p>
 
+<p>In this section, we also list <a
+href="/proprietary/malware-mobiles.html#phone-communications">one
+other malicious characteristic of mobile phones, location tracking</a>
+which is caused by the underlying radio system rather than by the
+specific software in them.</p>
+
 <p>Power corrupts; the proprietary program's developer is tempted to
 design the program to mistreat its users.  (Software whose functioning
 mistreats the user is called <em>malware</em>.)  Of course, the
@@ -90,8 +97,13 @@ a way to be had.</p>
 </div>
 
 <p>As of January, 2021, the pages in this directory list around 500
-instances of malicious functionalities (with more than 560 references to
+instances of malicious functionalities (with more than 570 references to
 back them up), but there are surely thousands more we don't know about.</p>
+
+<p>If you want to be notified when we add new items or make other changes,
+subscribe to the <a
+href="https://lists.gnu.org/mailman/listinfo/www-malware-commits">mailing list
+&lt;www-malware-commits@gnu.org&gt;</a>.</p>
 
 <table id="TOC">
  <tr>
@@ -174,58 +186,68 @@ software functionality.</p>
 <h3 id="latest">Latest additions</h3>
 
 <ul class="blurbs">
-  <li id="M202101040">
-    <p>The personal finance management software &ldquo;Quicken&rdquo; <a
-    href="https://www.quicken.com/support/quicken-discontinuation-policy">
-    has a discontinuation policy, a.k.a. planned obsolescence</a>, which is
-    an injustice to users. A free (as in freedom) program would let users
-    control the software. But when you use a proprietary software,
-    you won't be in control.</p>
+  <li id="M202102010">
+    <!--#set var="DATE" value='<small class="date-tag">2021-02</small>'
+    --><!--#echo encoding="none" var="DATE" -->
+    <p>Many cr&hellip;apps, developed by various
+    companies for various organizations, do <a
+    href="https://www.expressvpn.com/digital-security-lab/investigation-xoth">
+    location tracking unknown to those companies and those
+    organizations</a>.  It's actually some widely used libraries that do
+    the tracking.</p>
+
+    <p>What's unusual here is that proprietary software developer A tricks
+    proprietary software developers B1 &hellip; B50 into making platforms for
+    A to mistreat the end user.</p>
   </li>
 
-  <li id="M202012020">
-    <p>Adobe Flash Player <a
-    href="https://www.adobe.com/products/flashplayer/end-of-life.html">
-    has a universal back door</a> which lets Adobe control
-    the software and, for example, disable it whenever it
-    wants. Adobe will block Flash content from running in Flash Player
-    beginning January 12, 2021, which indicates that they have access to
-    every Flash Player through a back door.</p>
-
-    <p>The back door won't be dangerous in the future, as it'll disable
-    a proprietary program and make users delete the software, but it
-    was an injustice for many years. Users should have deleted Flash Player
-    even before its end of life.</p>
+  <li id="M202010120">
+    <!--#set var="DATE" value='<small class="date-tag">2020-10</small>'
+    --><!--#echo encoding="none" var="DATE" -->
+    <p>Samsung is forcing its smartphone users in Hong Kong (and Macau) <a
+    href="https://blog.headuck.com/2020/10/12/samsung-phones-force-mainland-china-dns-service-upon-hong-kong-wifi-users/">to
+    use a public DNS in Mainland China</a>, using software update released
+    in September 2020, which causes many unease and privacy concerns.</p>
   </li>
 
-  <li id="M202010210">
-    <p>As of 2019-2020, Minecraft players are <a
-    href="https://www.minecraft.net/en-us/article/java-edition-moving-house">being
-    forced to move to Microsoft servers</a>, which results in
-    privacy violation. Microsoft publishes a program so users can run
-    their own server, but the program is proprietary and it's another <a
-    href="/philosophy/free-software-even-more-important.html">injustice
-    to users</a>.</p>
-
-    <p>People can play <a
-    href="https://directory.fsf.org/wiki/Minetest">Minetest</a>
-    instead. Minetest is free software and respects the user's computer
-    freedom.</p>
+  <li id="M202101130">
+    <!--#set var="DATE" value='<small class="date-tag">2021-01</small>'
+    --><!--#echo encoding="none" var="DATE" -->
+    <p>The authorities in Venice track the <a
+    href="https://edition.cnn.com/travel/article/venice-control-room-tourism/index.html">
+    movements of all tourists</a> using their portable phones.  The article
+    says that <em>at present</em> the system is configured to report only
+    aggregated information.  But that could be changed.  What will that
+    system do 10 years from now?  What will a similar system in another
+    country do?  Those are the questions this raises.</p>
   </li>
 
-  <li id="M202009070">
-    <p>While the world is still
-    struggling with COVID-19 coronavirus, many <a
-    href="https://mashable.com/article/privacy-in-the-age-of-coronavirus/">people
-    are in danger of surveillance</a> and their computers are infected
-    with malware as a result of installing proprietary software.</p>
+  <li id="M202101110">
+    <!--#set var="DATE" value='<small class="date-tag">2021-01</small>'
+    --><!--#echo encoding="none" var="DATE" -->
+    <p>A cracker <a
+    href="https://www.vice.com/en/article/m7apnn/your-cock-is-mine-now-hacker-locks-internet-connected-chastity-cage-demands-ransom">took
+    control of people's internet-connected chastity cages and demanded
+    ransom</a>. The chastity cages are being controlled by a proprietary
+    app (mobile program).</p>
+
+    <p><small>(Please note that the article
+    wrongly refers to crackers as "<a
+    href="/philosophy/words-to-avoid.html#Hacker">hackers</a>".)</small></p>
   </li>
 
-  <li id="M202011050">
-    <p>HP tricked users into installing
-    a mischievous update in their printers that <a
-    href="https://www.eff.org/deeplinks/2020/11/ink-stained-wretches-battle-soul-digital-freedom-taking-place-inside-your-printer">made
-    the devices reject all third-party ink cartridges</a>.</p>
+  <li id="M202101080">
+    <!--#set var="DATE" value='<small class="date-tag">2021-01</small>'
+    --><!--#echo encoding="none" var="DATE" -->
+    <p>As of 2021, WhatsApp (one of Facebook's subsidiaries) is <a
+    href="https://www.forbes.com/sites/carlypage/2021/01/08/whatsapp-tells-users-share-your-data-with-facebook-or-well-deactivate-your-account/">forcing
+    its users to hand over sensitive personal data</a> to its parent
+    company. This increases Facebook's power over users, and further
+    jeopardizes people's privacy and security.</p>
+
+    <p>Instead of WhatsApp you can use <a
+    href="https://directory.fsf.org/wiki/Jami">GNU Jami</a>, which is
+    free software and will not collect your data.</p>
   </li>
 </ul>
 
@@ -289,7 +311,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/01/05 20:00:07 $
+$Date: 2021/02/07 19:01:05 $
 <!-- timestamp end -->
 </p>
 </div>

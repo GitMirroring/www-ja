@@ -128,7 +128,6 @@ From top to bottom:
 
 
 
-
 /*====================================================================*/
 /*                   MAIN DIVS & CONSTANT FEATURES                    */
 /*====================================================================*/
@@ -147,7 +146,8 @@ html { background: #e4e4e4; }
    consistency with fsf.org.  */
 body {
    max-width: 74.92em;   /* About 1200px */
-   margin: auto;
+   padding: 0;
+   margin: 0 auto;
    background: white;
    border: .1em solid #bbb;
    border-top: 0;
@@ -156,6 +156,10 @@ body {
    -icab-box-shadow: 0 0 5px 5px #bbb;
    -o-box-shadow: 0 0 5px 5px #bbb;
    box-shadow: 0 0 5px 5px #bbb;
+}
+div {
+   padding: 0;
+   margin: 0;
 }
 .inner { overflow: hidden; }
 
@@ -522,6 +526,7 @@ ul#edu-navigation li.current {
 address.byline {
    font-size: 1.06em;
    font-size: 1.06rem;  /* 17px */
+   font-style: italic;
    margin-bottom: 1.5em;
 }
 
@@ -579,6 +584,7 @@ address.byline {
    margin: 1.5em 0;
 }
 
+
 /** Translations **/
 
 /* For the note saying the page is a translation */
@@ -600,22 +606,23 @@ address.byline {
 /* For outdated translations */
 #outdated {
    clear: both;
-   width: 46.6em;
-   max-width: 100%;
+   font-size: .94em;  /* 15px */
+   width: 48.6em;
+   max-width: 90%;
    text-align: center;
+   padding: .3em .5em .5em;
+   border: .2em solid #fc7;
    margin: .8em auto;
 }
 #outdated p {
-   font-size: .94em;  /* 15px */
-   padding: .5em;
-   border: .2em solid #fc7;
+   display: inline;
    margin: 0;
    color: black;
 }
 
-#outdated span.hide { display: none; }
-@media (min-width: 45em) {
-   #outdated span.hide { display: inline; }
+#outdated p.hide { display: none; }
+@media (min-width: 50em) {
+   #outdated p.hide { display: inline; }
 }
 
 
@@ -646,13 +653,6 @@ address.byline {
 }
 .edu-cases ul, .edu-cases ol { margin: 1em 4%; }
 .edu-cases h3 { font-size: 1.3em; }          /* 22 px */
-
-
-/** Introduction of malware pages **/
-
-.about-dir { color: #444; }
-.about-page { font-style: italic; }
-.about-dir p, .about-page p { margin: .5em 0; }
 
 
 /***********************/
@@ -715,10 +715,11 @@ address.byline {
 /*************************/
 
 small { font-size: .875em; }  /* 16px -> 14px */
-strong { font-weight: bold; }
-em, cite, var { font-style: italic; }
-em i, em cite, cite i, cite em { font-style: normal; }
+strong { font-style: inherit; font-weight: bold; }
+em, cite, var, dfn { font-style: italic; font-weight: inherit; }
+em i, em cite, cite i, cite em, i em, i cite, i i { font-style: normal; }
 acronym, abbr {
+   font-variant: normal;
    text-decoration: none;
    border-bottom: 1px dotted #000;
    cursor: help;
@@ -730,6 +731,7 @@ code, samp, kbd {
 kbd { background: #f0f0f0; }
 
 /* Rarely used */
+ins { text-decoration: none; }
 del { text-decoration: line-through; }
 sup { vertical-align: super; }
 sub { vertical-align: sub; }
@@ -739,11 +741,9 @@ sub { vertical-align: sub; }
 /*  BASIC CLASSES  */
 /*******************/
 
-i em, i cite, i i { font-style: normal; }
 .center, .c { text-align: center; }
 .nocenter { text-align: left; }
 .right-align { text-align: right; margin: 2em 0 2em 10%; }
-.nounderline { text-decoration: none; }
 .inline-list li { display: inline; }
 .no-bullet li { list-style: none; }
 .no-display { display: none; }
@@ -756,27 +756,28 @@ i em, i cite, i i { font-style: normal; }
 
 p, pre { line-height: 1.5em; }
 address { line-height: 1.3em; }
-caption { margin-bottom: .5em; text-align: center; }
-blockquote {  margin: 1em 3%; }
+p, blockquote { padding: 0; }
+pre { padding: 0 0 .3em; overflow: auto; }
 
 /* The top margin should be sufficient. The bottom margin is only useful
    if the element that follows is an anonymous box. */
 p, pre, address { margin: 1em 0; }
-pre { padding-bottom: .3em; overflow: auto; }
+blockquote { margin: 1em 3%; }
 
 
 /*************/
 /*  HEADERS  */
 /*************/
 
+h1, h3, h4, h5, h6 { padding: 0; }
 h1 { font-size: 2.375em; margin: 1.0em 0; }                      /* 38px */
-h2 { font-size: 2em; padding-bottom: .2em; margin: .9em 0 .8em; } /* 32px */
+h2 { font-size: 2em; padding: 0 0 .2em; margin: .9em 0 .8em; }   /* 32px */
 h3 { font-size: 1.5em;   margin: 1.2em 0  .8em; }                /* 24px */
 .article h3 { font-size: 1.41em; }                               /* 24px */
 h4 { font-size: 1.25em;  margin: 1.2em 0  .85em; }               /* 20px */
 .article h4 { font-size: 1.18em; }                               /* 20px */
 h5 { font-size: 1.125em; margin: 1em   0  .9em; }                /* 18px */ 
-h6 { margin: 1em 0; }
+h6 { font-size: 1.0em;   margin: 1em   0; }
 
 h2 { clear: both; }
 
@@ -854,21 +855,27 @@ h3.subheader {
 /*  LISTS  */
 /***********/
 
+ul, ol, li, dl, dd, dt { padding: 0; }
+li, dt, dd { line-height: 1.5em; }
+
 ol li { list-style: decimal outside; }
 ul li { list-style: square outside; }
 ul ul li, ol ul li { list-style: circle; }
 
-li, dt, dd { line-height: 1.5em; }
 ul, ol { margin: 1em 1.5%; }
 
 /* Lists of underlined links are difficult to read. The top margin
    gives a little more spacing between entries. */
 ol li { margin: 1em 0 0 1em; }
 ul li, ul ol li { margin: .5em 0 0 1em; }
-ul li p, ul li pre, ul ul li, ul li blockquote, table li {
+ul ul li { margin-top: .3em; }
+ul li p, ul li pre, ul li blockquote, table li {
    margin-top: .3em; margin-bottom: .3em;
 }
 ul ul, ol ul, table ul { margin: 0 1.5%; }
+
+/* For items that are whole paragraphs. E.g., gnu-website-guidelines. */
+ul.para > li { margin-top: 1em; }
 
 /* For malware items */
 ul.blurbs li { margin-top: 1em; }
@@ -937,7 +944,7 @@ hr.separator {
 /* Can be applied to div or hr. */
 .column-limit {
    height: .4em;
-   width: 10%; min-width: 5em;
+   width: 15%; min-width: 7em;
    margin: 2em auto;
    border: none;
    background: #bbb; /* default */
@@ -949,12 +956,23 @@ hr.separator {
 /*  TABLES  */
 /************/
 
+table {
+   border-collapse: collapse;
+   border-spacing: 0;
+   margin: 1.5em 0;
+}
+caption {
+   font-style: inherit;
+   font-weight: inherit;
+   text-align: center;
+   margin-bottom: .5em;
+}
 th, td {
    border: 1px solid #bbb; /* default */
    padding: .5em;
+   margin: 0;
 }
 th { font-weight: bold; text-align: center; }
-table { margin: 1.5em 0; }
 
 th, td, td p, td li { line-height: 1.3em; }
 
@@ -992,6 +1010,7 @@ th, td, td p, td li { line-height: 1.3em; }
 }
 
 
+
 /*====================================================================*/
 /*                      IMAGES & EMPHASIZED TEXT                      */
 /*====================================================================*/
@@ -1001,8 +1020,10 @@ th, td, td p, td li { line-height: 1.3em; }
 /*  IMAGES  */
 /************/
 
-/* This removes the extended background below images. */
-img { vertical-align: top; }
+img {
+   vertical-align: top;
+   border: 0;
+}
 
 .imgright, .imgleft { max-width: 100%; }
 .imgright { float: right; margin: .3em 0 1em 2em; }
@@ -1049,11 +1070,9 @@ img { vertical-align: top; }
 
 /* NetSurf collapses the bottom border of the last element with that of
    its parent div, even when the div has a padding or border.
-   To fix this, strip the bottom margin of <p> and <pre>. If another
-   element comes last, it may need a special clause. */
-div.highlight-para p, div.highlight-para pre, div.highlight-para ul,
-div.emph-box p, div.emph-box  pre, div.emph-box  ul,
- .lyrics p { margin-bottom: 0; }
+   To get consistent results, strip the bottom margin of the last child. */
+div.highlight-para > *:last-child, div.emph-box > *:last-child,
+.lyrics > *:last-child { margin-bottom: 0; }
 
 div.highlight-para > h3, div.emph-box > h3 { margin-top: .7em; }
 
@@ -1066,10 +1085,18 @@ div.highlight-para, div.emph-box {
 p.emph-box, pre.emph-box { padding: .6em 1.2em; }
 
 .lyrics {
-   max-width: 25em;
+   width: 25em;
+   width: max-content;
+   max-width: 80%;
    font-style: italic;
-   padding: 1em 2em 2em;
-   margin-left: 3%; margin-right: 3%;
+   padding: .5em 2em 1.7em;
+   margin: 2em 3%;
+}
+@media (max-width: 30em) {
+   .lyrics {
+       padding: 0 1.2em 1.2em;
+       margin: 2em auto;
+    }
 }
 
 
@@ -1370,8 +1397,18 @@ a[href]:hover {
 
 /** LAYOUT **/
 
-fieldset { margin: 1em 0; }
-optgroup { font-weight: normal; }
+form, legend, fieldset, textarea { padding: 0; }
+form, legend, button, textarea, input { margin: 0; }
+fieldset {
+   border: 0;
+   margin: 1em 0;
+}
+input, button, textarea, select, optgroup, option {
+   font-family: inherit;
+   font-size: inherit;
+   font-style: normal;
+   font-weight: normal;
+}
 button, input[type="checkbox"], input[type="radio"],
 input[type="reset"], input[type="submit"] {
    padding: 1px;
