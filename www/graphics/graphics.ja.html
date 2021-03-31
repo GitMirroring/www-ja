@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/graphics/graphics.en.html" -->
 
 <!--#include virtual="/server/header.ja.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.96 -->
 <!--#if expr="$QUERY_STRING = /theme=([^&#]+)/"
 -->
 <!--#set var="THEME" value="$1"
@@ -38,6 +38,10 @@ form#select div {
 .gnu-art td:first-child a {
     background: none;
 }
+.gnu-art img {
+    width: 5em;
+    height: 5em;
+}
 .gnu-art a:hover img {
     opacity: 0.7;
     filter: alpha(opacity=70); /* For IE8 and earlier */
@@ -72,6 +76,7 @@ form#select div {
 <!--#include virtual="/graphics/po/graphics.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
 <h2>GNUアートギャラリー</h2>
+<div class="thin"></div>
 
 <p>GNUのウェブサイトのほかに、<a href="/doc/doc.html">GNUマニュアル</a>の表紙、<a
 href="https://shop.fsf.org/collection/gnu-gear#Tshirts">GNUTシャツ</a>、そして<a
@@ -89,7 +94,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 <p>*** すべてのアーティストのみなさんに感謝します! ***</p>
 
 <form id="select" action="#whats-new">
-<div><strong>テーマで選ぶ:</strong><br />
+<div><label for="theme"><strong>テーマで選ぶ:</strong></label><br />
 <select name="theme" id="theme" title="Theme">
 <option value="">すべて</option>
 <!--#if expr="$THEME = gnuhead"
@@ -148,7 +153,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 </select>
 </div>
 
-<div><strong>タイプで選ぶ:</strong><br />
+<div><label for="type"><strong>タイプで選ぶ:</strong></label><br />
 <select name="type" id="type" title="Type">
 <option value="">すべて</option>
 <!--#if expr="$TYPE = ascii"
@@ -224,6 +229,15 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 <!-- Dummy entry for xhtml validation.
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|banner|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-silhouette-logos/gnu-silhouette-logos.html">
+    <img src="/graphics/icons/gnu-profile.80.png"
+         alt="&nbsp;[GNUの頭のシルエット、横顔]&nbsp;" /></a></td>
+    <td>2021年3月: GNUのシルエット<br />
+    <small>JC作</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(wallpaper|)$/" -->
 <tr><td><a href="/graphics/wilgus-gnutiling.html">
     <img src="/graphics/icons/wilgus-gnutiling-embossed.80.png"
@@ -236,7 +250,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(svg|logo|)$/" -->
 <tr><td><a href="/graphics/gnu-smiling.html">
     <img src="/graphics/icons/gnu-smiling.80.png"
-          alt="&nbsp;[微笑むGNUの頭]&nbsp;" /></a></td>
+         alt="&nbsp;[微笑むGNUの頭]&nbsp;" /></a></td>
     <td>2020年3月: GNUの微笑み<br />
     <small>ラース作</small></td></tr>
 <!--#endif
@@ -245,7 +259,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
-          alt="&nbsp;[Freedo とヌーと Libreboot の鹿がソフトウェアの自由をもたらす]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo とヌーと Libreboot の鹿がソフトウェアの自由をもたらす]&nbsp;" /></a></td>
     <td>2019年9月: 休みの配達<br />
     <small>ジェイソン・セルフ作</small></td></tr>
 <!--#endif
@@ -254,7 +268,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-    alt="&nbsp;[Freedo が2019の0の場所に立ち、ヌーが9を持つ。]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo が2019の0の場所に立ち、ヌーが9を持つ。]&nbsp;" /></a></td>
     <td>2019年9月: あけましておGNUめでとう 2019!<br />
     <small>ジェイソン・セルフ作</small></td></tr>
 <!--#endif
@@ -263,7 +277,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
-          alt="&nbsp;[ビーチで休暇を楽しむ Freedo]&nbsp;" /></a></td>
+         alt="&nbsp;[ビーチで休暇を楽しむ Freedo]&nbsp;" /></a></td>
     <td>2019年9月: Freedo オン・ザ・ビーチ<br />
     <small>ジェイソン・セルフ作</small></td></tr>
 <!--#endif
@@ -272,7 +286,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
-          alt="&nbsp;[シャワーから出てきたペンギン]&nbsp;" /></a></td>
+         alt="&nbsp;[シャワーから出てきたペンギン]&nbsp;" /></a></td>
     <td>2019年9月: Freedo、GNU Linux-libreのマスコット <br />
     <small>ルーベン・ロドリゲス・ペレス作</small></td></tr>
 <!--#endif
@@ -281,54 +295,9 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
-          alt="&nbsp;[モダンなスタイルのGNUの頭]&nbsp;" /></a></td>
+         alt="&nbsp;[モダンなスタイルのGNUの頭]&nbsp;" /></a></td>
     <td>2019年9月: モダン・アートのスタイルのGNUの頭<br />
     <small>アンジェロ・A.作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(logo|)$/" -->
-<tr><td><a href="/graphics/barr-gnu.html">
-    <img src="/graphics/icons/barr-gnu.80.png"
-         alt="&nbsp;[GNUのロゴ]&nbsp;" /></a></td>
-    <td>2018年9月: GNUのロゴ<br />
-    <small>ポール・バー作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(logo|)$/" -->
-<tr><td><a href="/graphics/gg3po.html">
-    <img src="/graphics/icons/gg3po-newGnu.80.png"
-         alt="&nbsp;[新しいGNU]&nbsp;" /></a></td>
-    <td>2018年8月: 新しいGNU<br />
-    <small>gg3po作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(banner|logo|)$/" -->
-<tr><td><a href="/graphics/arantxa.html">
-    <img src="/graphics/icons/arantxa-glitch.80.png"
-         alt="&nbsp;[Glitch]&nbsp;" /></a></td>
-    <td>2018年7月: 晴れたGNUデザイン<br />
-    <small>アランチャ・セランテス作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnu|tux|rms|)$/
-               && $TYPE  = /^(cartoon|)$/" -->
-<tr><td><a href="https://librefan.eu.org/node/787">
-    <img src="/graphics/icons/pepper-and-carrot-24.80.png"
-         alt="&nbsp;[ペッパー&amp;にんじん]&nbsp;" /></a></td>
-    <td>2018年5月: <em>ペッパー&amp;にんじん</em>第24話 &ndash; 自由ソフトウェアのマンガ<br />
-    <small>Librefan作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(poster|)$/" -->
-<tr><td><a href="/graphics/freedom-reflection.html">
-    <img src="/graphics/icons/freedom-reflection.80.png"
-         alt="&nbsp;[GNUと自由の反射]&nbsp;" /></a></td>
-    <td>May 2018: 自由の反射<br />
-    <small>クリスタ・モレノ作</small></td></tr>
 <!--#endif
 -->
 </table>
@@ -570,7 +539,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
-          alt="&nbsp;[シャワーから出てきたペンギン]&nbsp;" /></a></td>
+         alt="&nbsp;[シャワーから出てきたペンギン]&nbsp;" /></a></td>
     <td>Freedo<br />
     <small>ルーベン・ロドリゲス・ペレス作</small></td></tr>
 <!--#endif
@@ -597,17 +566,17 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
-          alt="&nbsp;[ビーチで休暇を楽しむ Freedo]&nbsp;" /></a></td>
+         alt="&nbsp;[ビーチで休暇を楽しむ Freedo]&nbsp;" /></a></td>
     <td>Freedo オン・ザ・ビーチ<br />
     <small>ジェイソン・セルフ作</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME = /^(gnu|tux|)$/
+<!--#if expr="$THEME = /^(gnu|tux|fs|)$/
                && $TYPE  = /^(poster|)$/" -->
 <tr><td><a href="/graphics/free-software-dealers.html">
     <img src="/graphics/icons/free-software-dealers.80.png"
          alt="&nbsp;[[GnuとTux、プロプライエタリなソフトウェアの荒涼とした土地でのフリーソフトウェアのメッセンジャーとして]&nbsp;" /></a></td>
-    <td>自由ソフトウェア・ディーラー<br />
+    <td>自由ソフトウェア・ディーラー &amp; 引いたゲームカード<br />
     <small>ペハ作</small></td></tr>
 <!--#endif
 -->
@@ -803,7 +772,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(svg|logo|)$/" -->
 <tr><td><a href="/graphics/gnu-smiling.html">
     <img src="/graphics/icons/gnu-smiling.80.png"
-          alt="&nbsp;[微笑むGNUの頭]&nbsp;" /></a></td>
+         alt="&nbsp;[微笑むGNUの頭]&nbsp;" /></a></td>
     <td>GNUの微笑み<br />
     <small>ラース作</small></td></tr>
 <!--#endif
@@ -863,6 +832,15 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 <!--#endif
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|banner|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-silhouette-logos/gnu-silhouette-logos.html">
+    <img src="/graphics/icons/gnu-profile.80.png"
+         alt="&nbsp;[GNUの頭のシルエット、横顔]&nbsp;" /></a></td>
+    <td>GNUシルエットのロゴ<br />
+    <small>JC作</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/groff-head.html">
     <img src="/graphics/icons/groff-head.80.png"
@@ -875,7 +853,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-    alt="&nbsp;[Freedo が2019の0の場所に立ち、ヌーが9を持つ。]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo が2019の0の場所に立ち、ヌーが9を持つ。]&nbsp;" /></a></td>
     <td>2019年9月: あけましておGNUめでとう 2019!<br />
     <small>ジェイソン・セルフ作</small></td></tr>
 <!--#endif
@@ -902,7 +880,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
-          alt="&nbsp;[Freedo とヌーと Libreboot の鹿がソフトウェアの自由をもたらす]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo とヌーと Libreboot の鹿がソフトウェアの自由をもたらす]&nbsp;" /></a></td>
     <td>休みの配達<br />
     <small>ジェイソン・セルフ作</small></td></tr>
 <!--#endif
@@ -983,7 +961,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
-          alt="&nbsp;[モダンなスタイルのGNUの頭]&nbsp;" /></a></td>
+         alt="&nbsp;[モダンなスタイルのGNUの頭]&nbsp;" /></a></td>
     <td>モダンなスタイルのGNUの頭<br />
     <small>アンジェロ・A.作</small></td></tr>
 <!--#endif
@@ -1402,7 +1380,8 @@ href="http://web-old.archive.org/web/*/http://www.davidam.com/art/free-software/
 -->
 <!--#if expr="$THEME = /^(gnu|fs|)$/
                && $TYPE  = /^(banner|logo|poster|)$/" -->
-<tr><td><a href="http://gnuart.onshore.com">
+<tr><td><a
+href="https://web.archive.org/web/20210116144718/http://gnuart.onshore.com/">
     <img src="/graphics/icons/gsam-want-gnu.80.png"
          alt="&nbsp;['I want GNU’ポスター]&nbsp;" /></a></td>
     <td>GNUアート<br />
@@ -1455,7 +1434,7 @@ You can also find GNU-related public domain graphics at
 
 <!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.ja.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>FSFおよびGNUに関する問い合わせは<a
@@ -1474,12 +1453,12 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>までお送り�
 
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 正確で良い品質の翻訳を提供するよう努力していますが、不完全な場合もあるかと思います。翻訳に関するコメントと提案は、<a
-href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>におねがいします。</p><p>わたしたちのウェブページの翻訳の調整と提出については、<a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>におねがいします。</p><p>わたしたちのウェブページの翻訳の調整と貢献については、<a
 href="/server/standards/README.translations.html">翻訳 README</a>をご覧ください。</p>
 </div>
 
@@ -1514,7 +1493,7 @@ Commons Attribution-NoDerivs 4.0 International License</a>の条件で許諾さ�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2021/01/31 04:29:30 $
+$Date: 2021/03/31 08:30:12 $
 
 <!-- timestamp end -->
 </p>
