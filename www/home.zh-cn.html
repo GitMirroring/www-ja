@@ -28,51 +28,44 @@
 h2 { margin: 1.2em 0 .8em; }
 h2.first { margin-top: .9em; }
 
-#gnu-linux, .thumbs {
+.screenshot, .thumbs {
    text-align: center;
    font-style: italic;
-   margin: 1em auto;
+   margin: 1.5em auto;
 }
-#gnu-linux {
-   width: 32em;
-   max-width: 100%;
-   margin: .5em auto;
+.screenshot p, .thumbs p {
+   line-height: 1.2em;
 }
 .screenshot {
-   line-height: .8em;
-   background: #444;
-   padding: .2em;
+   width: 32.4em; max-width: 100%;
 }
-.screenshot a {
-   color: white;
-}
-.screenshot a[href]:hover, .thumbs a[href]:hover {
+.screenshot >
+ a[href]:hover, .thumbs > a[href]:hover {
    background-color: transparent;
 }
 .screenshot img {
-   width: 100%;
+   width: 32em; max-width: 98%; height: auto;
+   border: .2em solid #444;;
 }
-#gnu-linux p {
-   line-height: 1.2em;
+.screenshot p {
    margin: .2em 0 0;
 }
-div.thumbs {
-   display: inline-block;
-   width: 100%;
+.thumbs {
    white-space: nowrap;
-   overflow: auto;
-   padding-bottom: .8em;
+   overflow-x: auto;
 }
-div.thumbs div {
+.thumbs div {
    display: inline-block;
    vertical-align: top;
    white-space: normal;
-   width: 8em;
-   margin: 0 2px;
+   margin: 0 1px;
 }
-div.thumbs img {
-   width: 100%;
-   border: 1px solid #444;
+.thumbs img {
+   width: 8em; height: auto;
+   border: 1px solid #444;;
+}
+.thumbs p {
+   margin: 0 0 .7em;
 }
 .btn-left a[href], .btn-right a[href] {
    display: inline-block;
@@ -95,11 +88,11 @@ div.thumbs img {
 }
 .btn-left {
    float: left;
-   margin: 2em 0;
+   margin: 2em 0 1em;
 }
 .btn-right {
    float: right;
-   margin: 2em 0 1.5em;
+   margin: 1.5em 0;
 }
 .btn-right a { margin-left: .7em; }
 
@@ -211,7 +204,7 @@ video track a[href] { color: white; }
 <p class="no-display">GNU是唯一一个专门为用户的自由而设计的操作系统。GNU是什么，何种自由受到威胁？</p>
 
 <div id="home">
-<div class="first-column">
+<div class="first-column" role="article">
 
 <div style="max-width: 40em; margin: 2.3em auto 0">
 <video width="100%" controls="controls" crossorigin="anonymous"
@@ -246,117 +239,115 @@ href="#More-GNU">更多关于 GNU</a>。</p>
   <a href="/distros/free-distros.html">试用GNU/Linux</a></div>
 <div style="clear:both"></div>
 
-<div id="gnu-linux">
-<!--#if expr="$DISTRO = dragora" -->
+<div id="gnu-linux" role="figure">
 <div class="screenshot">
- <a href="/distros/screenshots/dragora-ice.png"><img
+
+ <!--#if expr="$DISTRO = dragora" -->
+<a href="/distros/screenshots/dragora-ice.png"><img
+   width="512" height="288"
    src="/distros/screenshots/dragora-ice.png"
    alt="&nbsp;[带有 IceWM 窗口管理器的 Dragora&nbsp;3.0-beta1 截图]&nbsp;" /></a>
-</div>
 <p><small>带有自定义 <a href="https://ice-wm.org/">IceWM</a> 窗口管理器的 <a
 href="https://dragora.org/en/index.html"> Dragora&nbsp;3.0-beta1</a></small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
-<div class="screenshot">
- <a href="/distros/screenshots/guixSD-gnome3.jpg"><img
+<a href="/distros/screenshots/guixSD-gnome3.jpg"><img
+   width="512" height="288"
    src="/distros/screenshots/guixSD-gnome3-medium.jpg"
    alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的Guix&nbsp;0.15发行版截图]&nbsp;" /></a>
-</div>
 <p><small><a href="/software/guix/">Guix&nbsp;发行版</a>，带有<a
 href="https://www.gnome.org/">GNOME&nbsp;3&nbsp;</a>桌面、Epiphany浏览器、Totem视频播放器和GNOME终端模拟器</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = hyperbola" -->
-<div class="screenshot">
- <a href="/distros/screenshots/hyperbola-i3.png"><img
+<a href="/distros/screenshots/hyperbola-i3.png"><img
+   width="512" height="288"
    src="/distros/screenshots/hyperbola-i3.png"
    alt="&nbsp;[带有 i3 窗口管理器的 Hyperbola 截图]&nbsp;" /></a>
-</div>
 <p><small>带有 <a href="https://i3wm.org/">i3
 窗口管理器</a>、cool-retro-term（终端模拟器）、Gimp（图像编辑器）和 Iceweasel-UXP（网络浏览器）的<a
 href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a></small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = parabola" -->
-<div class="screenshot">
- <a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+<a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+   width="512" height="288"
    src="/distros/screenshots/parabola2020-lxde-medium.jpg"
    alt="&nbsp;[带有 LXDE 桌面的 Parabola 发行版截图]&nbsp;" /></a>
-</div>
 <p><small>带有 <a href="http://lxde.sourceforge.net/about.html">LXDE 桌面</a> 的 <a
 href="https://www.parabola.nu">Parabola&nbsp;2020</a> 发行版截图</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = pureos" -->
-<div class="screenshot">
- <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
+<a href="/distros/screenshots/pureos8-gnome3.jpg"><img
+   width="512" height="264"
    src="/distros/screenshots/gnome3-medium.jpg"
    alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的PureOS&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a>GNU/Linux发行版，带有<a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>桌面，PureBrowser（浏览器）和Gimp（图像编辑器）</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = trisquel" -->
-<div class="screenshot">
- <a href="https://trisquel.info/files/screenshots/etiona-media.jpg"><img
+<a href="https://trisquel.info/files/screenshots/etiona-media.jpg"><img
+   width="512" height="320"
    src="/distros/screenshots/trisquel9-mate.jpg"
    alt="&nbsp;[带MATE桌面的Trisquel&nbsp;9&nbsp;发行版截图]&nbsp;" /></a>
-</div>
 <p><small><a href="https://trisquel.info">Trisquel&nbsp;9&nbsp;发行版</a>，带有<a
 href="https://mate-desktop.org/">MATE</a>桌面和VLC媒体播放器</small></p>
+
 <!--#endif -->
 </div>
 
 <div class="thumbs">
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/dragora-ice-thumb.jpg"
    alt="&nbsp;[带有 IceWM 窗口管理器的 Dragora&nbsp;3.0-beta1 截图]&nbsp;" /></a>
-  
-  <small>Dragora / IceWM</small>
+  <p><small>Dragora / IceWM</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=guix#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
    alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的Guix&nbsp;0.15发行版截图]&nbsp;" /></a>
-  
-  <small>Guix / GNOME3</small>
+  <p><small>Guix / GNOME3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=hyperbola#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/hyperbola-i3-thumb.jpg"
    alt="&nbsp;[带有 i3 窗口管理器的 Hyperbola&nbsp;0.3 截图]&nbsp;" /></a>
-  
-  <small>Hyperbola / i3</small>
+  <p><small>Hyperbola / i3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=parabola#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/parabola2020-lxde-thumb.jpg"
    alt="&nbsp;[带有 LXDE 桌面的 Parabola&nbsp;2020]&nbsp;" /></a>
-  
-  <small>Parabola / LXDE</small>
+  <p><small>Parabola / LXDE</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=pureos#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[带有GNOME&nbsp;3&nbsp;桌面的PureOS&nbsp;8&nbsp;GNU/Linux发行版截图]&nbsp;" /></a>
-  
-  <small>PureOS / GNOME3</small>
+  <p><small>PureOS / GNOME3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=trisquel#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/trisquel9-mate-thumb.jpg"
    alt="&nbsp;[带MATE桌面的Trisquel&nbsp;9&nbsp;发行版截图]&nbsp;" /></a>
-  
-  <small>Trisquel / MATE</small>
+  <p><small>Trisquel / MATE</small></p>
  </div>
+</div>
 </div>
 
 <div class="btn-right">...或者<a
@@ -411,7 +402,8 @@ Hurd</a>，开始于1990年（早于Linux）。志愿者们仍在继续开发Hur
 </div>
 
 <!-- /first-column -->
-<div class="second-column">
+<div class="second-column" role="complementary" aria-describedby="petititon,
+newsfeed, take action, priority projects, maintainers needed, etc.">
 
 <div class="emph-box beige">
 <p><strong>GNU 工程支持自由软件基金会关于呼吁全球学校停止要求学生使用非自由软件的请愿。<a
@@ -529,7 +521,7 @@ href="http://fsf.org.in/">印度</a>都有相关组织。<br />
 请加入我们！</p>
 
 <!--#include virtual="/server/fs-gang.zh-cn.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p id="ContactInfo">请将对FSF&amp;GNU的一般询问发送到<a
@@ -548,12 +540,13 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>。</p>
 
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
-关于协调和提交本文的翻译，请参看<a
-href="/server/standards/README.translations.html">翻译须知</a>。</p>
+我们尽最大努力来提供精准和高质量的翻译，但难免会存在错误和不足。如果您在这方面有评论或一般性的建议，请发送至 <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>。</p><p>关于进行协调与提交翻译的更多信息参见
+<a href="/server/standards/README.translators.html">《译者指南》</a>。</p>
 </div>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
@@ -590,7 +583,7 @@ href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017-2021�
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2021/02/15 20:29:50 $
+$Date: 2021/03/15 13:39:11 $
 
 <!-- timestamp end -->
 </p>

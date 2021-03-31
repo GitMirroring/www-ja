@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/graphics/graphics.en.html" -->
 
 <!--#include virtual="/server/header.fr.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.96 -->
 <!--#if expr="$QUERY_STRING = /theme=([^&#]+)/"
 -->
 <!--#set var="THEME" value="$1"
@@ -38,6 +38,10 @@ form#select div {
 .gnu-art td:first-child a {
     background: none;
 }
+.gnu-art img {
+    width: 5em;
+    height: 5em;
+}
 .gnu-art a:hover img {
     opacity: 0.7;
     filter: alpha(opacity=70); /* For IE8 and earlier */
@@ -72,6 +76,7 @@ form#select div {
 <!--#include virtual="/graphics/po/graphics.translist" -->
 <!--#include virtual="/server/banner.fr.html" -->
 <h2>La galerie du projet GNU</h2>
+<div class="thin"></div>
 
 <p>Outre le site GNU, vous trouverez certaines de ces illustrations sur les
 couvertures des <a href="/doc/doc.html">manuels GNU</a>, sur les <a
@@ -97,7 +102,7 @@ pour le design et l'illustration de ce site</a>.</p>
 <p>*** Un grand merci à tous les artistes ! ***</p>
 
 <form id="select" action="#whats-new">
-<div><strong>Sélection par thème :</strong><br />
+<div><label for="theme"><strong>Sélection par thème :</strong></label><br />
 <select name="theme" id="theme" title="Thème">
 <option value="">tout</option>
 <!--#if expr="$THEME = gnuhead"
@@ -156,7 +161,7 @@ pour le design et l'illustration de ce site</a>.</p>
 </select>
 </div>
 
-<div><strong>Sélection par type :</strong><br />
+<div><label for="type"><strong>Sélection par type :</strong></label><br />
 <select name="type" id="type" title="Type">
 <option value="">tout</option>
 <!--#if expr="$TYPE = ascii"
@@ -232,6 +237,15 @@ pour le design et l'illustration de ce site</a>.</p>
 <!-- Dummy entry for xhtml validation.
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|banner|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-silhouette-logos/gnu-silhouette-logos.html">
+    <img src="/graphics/icons/gnu-profile.80.png"
+         alt=" [Silhoutte d'une tête de GNU de profil] " /></a></td>
+    <td>Mars 2021 : Silhouette de GNU en logos<br />
+    <small>par JC</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(wallpaper|)$/" -->
 <tr><td><a href="/graphics/wilgus-gnutiling.html">
     <img src="/graphics/icons/wilgus-gnutiling-embossed.80.png"
@@ -244,7 +258,7 @@ pour le design et l'illustration de ce site</a>.</p>
               && $TYPE  = /^(svg|logo|)$/" -->
 <tr><td><a href="/graphics/gnu-smiling.html">
     <img src="/graphics/icons/gnu-smiling.80.png"
-          alt=" [Tête de GNU souriante] " /></a></td>
+         alt=" [Tête de GNU souriante] " /></a></td>
     <td>Mars 2020 : GNU souriant<br />
     <small>par Las</small></td></tr>
 <!--#endif
@@ -253,7 +267,7 @@ pour le design et l'illustration de ce site</a>.</p>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
-          alt=" [Freedo, le gnou et le renne de Libreboot livrent des logiciels libres] " /></a></td>
+         alt=" [Freedo, le gnou et le renne de Libreboot livrent des logiciels libres] " /></a></td>
     <td>Septembre 2019 : Livraison de cadeaux<br />
     <small>par Jason Self</small></td></tr>
 <!--#endif
@@ -262,7 +276,7 @@ pour le design et l'illustration de ce site</a>.</p>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-    alt=" [Freedo prend la place du 0 de 2019 et le gnou soutient le 9] " /></a></td>
+         alt=" [Freedo prend la place du 0 de 2019 et le gnou soutient le 9] " /></a></td>
     <td>Septembre 2019 : Bonne année GNU 2019<br />
     <small>par Jason Self</small></td></tr>
 <!--#endif
@@ -271,7 +285,7 @@ pour le design et l'illustration de ce site</a>.</p>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
-          alt=" [Freedo prend des vacances à la plage] " /></a></td>
+         alt=" [Freedo prend des vacances à la plage] " /></a></td>
     <td>Septembre 2019: Freedo à la plage<br />
     <small>par Jason Self</small></td></tr>
 <!--#endif
@@ -280,7 +294,7 @@ pour le design et l'illustration de ce site</a>.</p>
               && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
-          alt=" [Un manchot qui sort de la douche] " /></a></td>
+         alt=" [Un manchot qui sort de la douche] " /></a></td>
     <td>Septembre 2019: Freedo, la mascotte de GNU Linux-libre<br />
     <small>par Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr>
 <!--#endif
@@ -289,55 +303,9 @@ pour le design et l'illustration de ce site</a>.</p>
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
-          alt=" [Tête de GNU en style moderne] " /></a></td>
+         alt=" [Tête de GNU en style moderne] " /></a></td>
     <td>Septembre 2019: Tête de GNU en style moderne<br />
     <small>par Angelo A.</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(logo|)$/" -->
-<tr><td><a href="/graphics/barr-gnu.html">
-    <img src="/graphics/icons/barr-gnu.80.png"
-         alt=" [Logo pour GNU] " /></a></td>
-    <td>Septembre 2018 : Un logo pour GNU<br />
-    <small>par Paul Barr</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(logo|)$/" -->
-<tr><td><a href="/graphics/gg3po.html">
-    <img src="/graphics/icons/gg3po-newGnu.80.png"
-         alt="&nbsp;[Nouveau GNU]&nbsp;" /></a></td>
-    <td>Août 2018 : Nouveau GNU<br />
-    <small>par gg3po</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(banner|logo|)$/" -->
-<tr><td><a href="/graphics/arantxa.html">
-    <img src="/graphics/icons/arantxa-glitch.80.png"
-         alt=" [« Glitch » (Déformation)] " /></a></td>
-    <td>Juillet 2018 : Graphismes GNU ensoleillés<br />
-    <small>par Arantxa Serantes</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnu|tux|rms|)$/
-               && $TYPE  = /^(cartoon|)$/" -->
-<tr><td><a href="https://librefan.eu.org/node/787">
-    <img src="/graphics/icons/pepper-and-carrot-24.80.png"
-         alt=" [Pepper &amp; Carrot] " /></a></td>
-    <td>Mai 2018 : <em>Pepper &amp; Carrot</em> épisode 24 (bande dessinée sur le
-logiciel libre)<br />
-    <small>par Librefan</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(poster|)$/" -->
-<tr><td><a href="/graphics/freedom-reflection.html">
-    <img src="/graphics/icons/freedom-reflection.80.png"
-         alt=" [Réflexion sur GNU et la liberté] " /></a></td>
-    <td>Mai 2018 : Réflexion sur la liberté<br />
-    <small>par Crista Moreno</small></td></tr>
 <!--#endif
 -->
 </table>
@@ -579,7 +547,7 @@ logiciel libre)<br />
               && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
-          alt=" [Un manchot qui sort de la douche] " /></a></td>
+         alt=" [Un manchot qui sort de la douche] " /></a></td>
     <td>Freedo<br />
     <small>par Rub&eacute;n Rodr&iacute;guez P&eacute;rez (et autres
 versions)</small></td></tr>
@@ -607,18 +575,18 @@ versions)</small></td></tr>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
-          alt=" [Freedo prend des vacances à la plage] " /></a></td>
+         alt=" [Freedo prend des vacances à la plage] " /></a></td>
     <td>Freedo à la plage<br />
     <small>par Jason Self</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME = /^(gnu|tux|)$/
+<!--#if expr="$THEME = /^(gnu|tux|fs|)$/
                && $TYPE  = /^(poster|)$/" -->
 <tr><td><a href="/graphics/free-software-dealers.html">
     <img src="/graphics/icons/free-software-dealers.80.png"
          alt="&nbsp;[Gnou and Tux, messagers du logiciel libre au pays dévasté du logiciel
 privateur] " /></a></td>
-    <td>Messagers du logiciel libre<br />
+    <td>Messagers du logiciel libre et carte de jeu dérivée<br />
     <small>de Péhä</small></td></tr>
 <!--#endif
 -->
@@ -814,7 +782,7 @@ privateur] " /></a></td>
               && $TYPE  = /^(svg|logo|)$/" -->
 <tr><td><a href="/graphics/gnu-smiling.html">
     <img src="/graphics/icons/gnu-smiling.80.png"
-          alt=" [Tête de GNU souriante] " /></a></td>
+         alt=" [Tête de GNU souriante] " /></a></td>
     <td>GNU souriant<br />
     <small>par Las</small></td></tr>
 <!--#endif
@@ -874,6 +842,15 @@ privateur] " /></a></td>
 <!--#endif
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(logo|banner|svg|)$/" -->
+<tr><td><a href="/graphics/gnu-silhouette-logos/gnu-silhouette-logos.html">
+    <img src="/graphics/icons/gnu-profile.80.png"
+         alt=" [Silhoutte d'une tête de GNU de profil] " /></a></td>
+    <td>Silhouette de GNU en logos<br />
+    <small>par JC</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/groff-head.html">
     <img src="/graphics/icons/groff-head.80.png"
@@ -886,7 +863,7 @@ privateur] " /></a></td>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-    alt=" [Freedo prend la place du 0 de 2019 et le gnou soutient le 9] " /></a></td>
+         alt=" [Freedo prend la place du 0 de 2019 et le gnou soutient le 9] " /></a></td>
     <td>Bonne année GNU 2019<br />
     <small>par Jason Self</small></td></tr>
 <!--#endif
@@ -913,7 +890,7 @@ privateur] " /></a></td>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
-          alt=" [Freedo, le gnou et le renne de Libreboot livrent des logiciels libres] " /></a></td>
+         alt=" [Freedo, le gnou et le renne de Libreboot livrent des logiciels libres] " /></a></td>
     <td>Livraison de cadeaux<br />
     <small>par Jason Self</small></td></tr>
 <!--#endif
@@ -994,7 +971,7 @@ privateur] " /></a></td>
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
-          alt=" [Tête de GNU en style moderne] " /></a></td>
+         alt=" [Tête de GNU en style moderne] " /></a></td>
     <td>Tête de GNU en style moderne<br />
     <small>par Angelo A.</small></td></tr>
 <!--#endif
@@ -1416,7 +1393,8 @@ href="http://web-old.archive.org/web/*/http://www.davidam.com/art/free-software/
 -->
 <!--#if expr="$THEME = /^(gnu|fs|)$/
                && $TYPE  = /^(banner|logo|poster|)$/" -->
-<tr><td><a href="http://gnuart.onshore.com">
+<tr><td><a
+href="https://web.archive.org/web/20210116144718/http://gnuart.onshore.com/">
     <img src="/graphics/icons/gsam-want-gnu.80.png"
          alt=" [Poster « I want GNU »] " /></a></td>
     <td>Illustrations GNU<br />
@@ -1469,7 +1447,7 @@ You can also find GNU-related public domain graphics at
 
 <!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.fr.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Veuillez envoyer les requêtes concernant la FSF et GNU à <a
@@ -1489,18 +1467,16 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
-Nous faisons le maximum pour proposer des traductions fidèles et de bonne
-qualité, mais nous ne sommes pas parfaits. Merci d'adresser vos commentaires
-sur cette page, ainsi que vos suggestions d'ordre général sur les
-traductions, à <a href="mailto:web-translators@gnu.org">
-&lt;web-translators@gnu.org&gt;</a>.</p>
-<p>Pour tout renseignement sur la coordination et la soumission des
-traductions de nos pages web, reportez-vous au <a
-href="/server/standards/README.translations.html">guide de traduction</a>.</p>
+Merci d'adresser vos commentaires sur cette page et sur les traductions en
+général à <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
+Si vous souhaitez y contribuer, vous trouverez dans le <a
+href="/server/standards/README.translations.html">guide de traduction</a>
+les infos nécessaires.</p>
 </div>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
@@ -1537,7 +1513,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2021/01/19 17:31:58 $
+$Date: 2021/03/30 22:30:35 $
 
 <!-- timestamp end -->
 </p>

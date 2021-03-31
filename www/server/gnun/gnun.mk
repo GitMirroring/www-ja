@@ -18,12 +18,12 @@
 
 # TRANSLATORS: Add here your language code.  Please keep the
 # alphabetical order.
-TEMPLATE_LINGUAS := af ar bg ca cs da de el es fa fi fr he hr id it ja ko lt \
+TEMPLATE_LINGUAS := af ar bg ca cs da de el eo es fa fi fr he hr id it ja ko lt \
                     ml ms nb nl pl pt-br ro ru sk sq sr sv ta te tr uk zh-cn zh-tw
 
 # TRANSLATORS: Add here your language code if you want PO files with wdiffs
 # to previous msgids.
-FUZZY_DIFF_LINGUAS := af ar bg ca cs da de el es fi fr he hr id it ko lt ml \
+FUZZY_DIFF_LINGUAS := af ar bg ca cs da de el eo es fi fr he hr id it ko lt ml \
                       ms nb nl pl ro ru sk sv ta te zh-tw
 
 # List of articles for which GRACE do not apply; i.e. they are
@@ -650,6 +650,7 @@ philosophy := 	15-years-of-free-software \
 		words-to-avoid \
 		wsis \
 		wsis-2003 \
+		wwworst-app-store \
 		x \
 		your-freedom-needs-free-software
 

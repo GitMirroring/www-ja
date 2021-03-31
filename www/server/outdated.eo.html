@@ -1,0 +1,67 @@
+<div id="outdated">
+<p>
+
+<!--#set var="ORIGINAL_LINK" value="<a href=\"${ORIGINAL_FILE}.en\">" -->
+<!--#if expr='${OUTDATED_SINCE}' -->
+<!-- TRANSLATORS: The date will follow this string. -->
+Tiu ĉi traduko povus ne reflekti la ŝanĝojn faritajn post
+
+
+<!--#echo encoding="none" var="OUTDATED_SINCE" -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+en la
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+angla originala versio</a>.
+
+<!--#else -->
+<!--
+TRANSLATORS: The link to the English page will follow this string. -->
+Tiu ĉi traduko povus ne reflekti la lastajn ŝanĝojn de
+
+
+<!--#echo encoding="none" var="ORIGINAL_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+la originala angla versio</a><span>.</span>
+
+<!--#endif -->
+</p>
+<p class="hide">
+
+<!--#if expr='${DIFF_FILE}' -->
+<!--#set var="DIFF_LINK" value="<a href=\"${DIFF_FILE}\">" -->
+<!--
+TRANSLATORS: The link to the page with differences
+             will follow this string. -->
+Vi devus rigardi 
+
+<!--#echo encoding="none" var="DIFF_LINK" -->
+<!--
+TRANSLATORS: The text of the link; the next string is the last part
+             of the sentence (just a period in English). -->
+tiujn ŝanĝojn</a><span class="outdated-html-dummy-span">.</span>
+
+
+<!--#endif -->
+<!--#if expr='${LANGUAGE_SUFFIX} = /^[.](de|es|fr)$/' -->
+<!--
+TRANSLATORS: Please replace web-translators@gnu.org with the email address
+             of your translation team. -->
+Se vi ŝatus helpi nin teni tiun ĉi paĝon ĝisdatigita, bonvolu kontakti <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
+</p>
+
+<!--#else -->
+Bonvolu rigardi la <a
+href="/server/standards/README.translations.html">klarigojn pri tradukoj</a>
+por havi pli da informo pri la maniero teni tiun ĉi artikolon ĝisdatigita.</p>
+
+<!--#endif -->
+</div>

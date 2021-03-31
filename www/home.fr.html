@@ -32,51 +32,44 @@ partager et d'améliorer les logiciels qu'ils utilisent." />
 h2 { margin: 1.2em 0 .8em; }
 h2.first { margin-top: .9em; }
 
-#gnu-linux, .thumbs {
+.screenshot, .thumbs {
    text-align: center;
    font-style: italic;
-   margin: 1em auto;
+   margin: 1.5em auto;
 }
-#gnu-linux {
-   width: 32em;
-   max-width: 100%;
-   margin: .5em auto;
+.screenshot p, .thumbs p {
+   line-height: 1.2em;
 }
 .screenshot {
-   line-height: .8em;
-   background: #444;
-   padding: .2em;
+   width: 32.4em; max-width: 100%;
 }
-.screenshot a {
-   color: white;
-}
-.screenshot a[href]:hover, .thumbs a[href]:hover {
+.screenshot >
+ a[href]:hover, .thumbs > a[href]:hover {
    background-color: transparent;
 }
 .screenshot img {
-   width: 100%;
+   width: 32em; max-width: 98%; height: auto;
+   border: .2em solid #444;;
 }
-#gnu-linux p {
-   line-height: 1.2em;
+.screenshot p {
    margin: .2em 0 0;
 }
-div.thumbs {
-   display: inline-block;
-   width: 100%;
+.thumbs {
    white-space: nowrap;
-   overflow: auto;
-   padding-bottom: .8em;
+   overflow-x: auto;
 }
-div.thumbs div {
+.thumbs div {
    display: inline-block;
    vertical-align: top;
    white-space: normal;
-   width: 8em;
-   margin: 0 2px;
+   margin: 0 1px;
 }
-div.thumbs img {
-   width: 100%;
-   border: 1px solid #444;
+.thumbs img {
+   width: 8em; height: auto;
+   border: 1px solid #444;;
+}
+.thumbs p {
+   margin: 0 0 .7em;
 }
 .btn-left a[href], .btn-right a[href] {
    display: inline-block;
@@ -99,11 +92,11 @@ div.thumbs img {
 }
 .btn-left {
    float: left;
-   margin: 2em 0;
+   margin: 2em 0 1em;
 }
 .btn-right {
    float: right;
-   margin: 2em 0 1.5em;
+   margin: 1.5em 0;
 }
 .btn-right a { margin-left: .7em; }
 
@@ -217,7 +210,7 @@ pour donner à ses utilisateurs la liberté. Qu'est-ce que GNU et de quelle
 liberté parle-t-on ?</p>
 
 <div id="home">
-<div class="first-column">
+<div class="first-column" role="article">
 
 <div style="max-width: 40em; margin: 2.3em auto 0">
 <video width="100%" controls="controls" crossorigin="anonymous"
@@ -258,127 +251,125 @@ plus sur GNU, voir ci-dessous</a>.</p>
   <a href="/distros/free-distros.html">Essayer GNU/Linux</a></div>
 <div style="clear:both"></div>
 
-<div id="gnu-linux">
-<!--#if expr="$DISTRO = dragora" -->
+<div id="gnu-linux" role="figure">
 <div class="screenshot">
- <a href="/distros/screenshots/dragora-ice.png"><img
+
+ <!--#if expr="$DISTRO = dragora" -->
+<a href="/distros/screenshots/dragora-ice.png"><img
+   width="512" height="288"
    src="/distros/screenshots/dragora-ice.png"
    alt="&nbsp;[Capture d'écran de Dragora&nbsp;3.0-beta1 avec le gestionnaire de
 fenêtres IceWM]&nbsp;" /></a>
-</div>
 <p><small><a
 href="https://dragora.org/en/index.html">Dragora&nbsp;3.0-beta1</a> avec un
 gestionnaire de fenêtres <a href="https://ice-wm.org/">IceWM</a>
 personnalisé</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
-<div class="screenshot">
- <a href="/distros/screenshots/guixSD-gnome3.jpg"><img
+<a href="/distros/screenshots/guixSD-gnome3.jpg"><img
+   width="512" height="288"
    src="/distros/screenshots/guixSD-gnome3-medium.jpg"
    alt="&nbsp;[Capture d'écran de Guix&nbsp;0.15 avec le bureau GNOME&nbsp;3]&nbsp;" /></a>
-</div>
 <p><small><a href="/software/guix/">Guix&nbsp;0.15</a> avec le bureau <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>, le navigateur web Epiphany,
 le lecteur vidéo Totem et l'émulateur de terminal de GNOME</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = hyperbola" -->
-<div class="screenshot">
- <a href="/distros/screenshots/hyperbola-i3.png"><img
+<a href="/distros/screenshots/hyperbola-i3.png"><img
+   width="512" height="288"
    src="/distros/screenshots/hyperbola-i3.png"
    alt="&nbsp;[Capture d'écran de Hyperbola avec le gestionnaire de fenêtres
 i3]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> avec le
 <a href="https://i3wm.org/">gestionnaire de fenêtres i3 window manager</a>,
 l'émulateur de terminal cool-retro-term , l'éditeur d'image Gimp et le
 navigateur web Iceweasel-UXP</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = parabola" -->
-<div class="screenshot">
- <a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+<a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+   width="512" height="288"
    src="/distros/screenshots/parabola2020-lxde-medium.jpg"
    alt="&nbsp;[Capture d'écran de Parabola avec le bureau LXDE]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.parabola.nu">Parabola 2020</a> avec le bureau <a
 href="http://lxde.sourceforge.net/about.html">LXDE</a></small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = pureos" -->
-<div class="screenshot">
- <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
+<a href="/distros/screenshots/pureos8-gnome3.jpg"><img
+   width="512" height="264"
    src="/distros/screenshots/gnome3-medium.jpg"
    alt="&nbsp;[Capture d'écran de PureOS&nbsp;8 avec le bureau GNOME&nbsp;3]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a> avec le bureau <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>, le navigateur web
 PureBrowser et l'éditeur d'image Gimp</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = trisquel" -->
-<div class="screenshot">
- <a href="https://trisquel.info/files/screenshots/etiona-media.jpg"><img
+<a href="https://trisquel.info/files/screenshots/etiona-media.jpg"><img
+   width="512" height="320"
    src="/distros/screenshots/trisquel9-mate.jpg"
    alt="&nbsp;[Capture d'écran de Trisquel&nbsp;9 avec le bureau MATE]&nbsp;" /></a>
-</div>
 <p><small><a href="https://trisquel.info">Trisquel&nbsp;9</a> avec le bureau <a
 href="https://mate-desktop.org/">MATE</a> et le lecteur multimédia
 VLC</small></p>
+
 <!--#endif -->
 </div>
 
 <div class="thumbs">
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/dragora-ice-thumb.jpg"
    alt="&nbsp;[Capture d'écran de Dragora&nbsp;3.0-beta1 avec le gestionnaire de
 fenêtres IceWM]&nbsp;" /></a>
-  
-  <small>Dragora / IceWM</small>
+  <p><small>Dragora / IceWM</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=guix#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
    alt="&nbsp;[Capture d'écran de Guix&nbsp;0.15 avec le bureau GNOME&nbsp;3]&nbsp;" /></a>
-  
-  <small>Guix / GNOME3</small>
+  <p><small>Guix / GNOME3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=hyperbola#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/hyperbola-i3-thumb.jpg"
    alt="&nbsp;[Capture d'écran de Hyperbola&nbsp;0.3 avec le gestionnaire de
 fenêtres i3]&nbsp;" /></a>
-  
-  <small>Hyperbola / i3</small>
+  <p><small>Hyperbola / i3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=parabola#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/parabola2020-lxde-thumb.jpg"
    alt="&nbsp;[Capture d'écran de Parabola 2020 avec le bureau LXDE]&nbsp;" /></a>
-  
-  <small>Parabola / LXDE</small>
+  <p><small>Parabola / LXDE</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=pureos#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[Capture d'écran de PureOS&nbsp;8 avec le bureau GNOME&nbsp;3]&nbsp;" /></a>
-  
-  <small>PureOS / GNOME3</small>
+  <p><small>PureOS / GNOME3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=trisquel#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/trisquel9-mate-thumb.jpg"
    alt="&nbsp;[Capture d'écran de Trisquel&nbsp;9 avec le bureau MATE]&nbsp;" /></a>
-  
-  <small>Trisquel / MATE</small>
+  <p><small>Trisquel / MATE</small></p>
  </div>
+</div>
 </div>
 
 <div class="btn-right">... ou <a
@@ -463,7 +454,8 @@ développer parce que c'est un projet technique intéressant.</p>
 </div>
 
 <!-- /first-column -->
-<div class="second-column">
+<div class="second-column" role="complementary" aria-describedby="petititon,
+newsfeed, take action, priority projects, maintainers needed, etc.">
 
 <div class="emph-box beige">
 <p><strong>Le projet GNU soutient la pétition de la Free Software Foundation
@@ -591,7 +583,7 @@ href="http://fsf.org.in/">Inde</a>.<br />
 N'hésitez pas à les rejoindre !</p>
 
 <!--#include virtual="/server/fs-gang.fr.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p id="ContactInfo">Veuillez envoyer les requêtes concernant la FSF et GNU à <a
@@ -611,18 +603,16 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
-Nous faisons le maximum pour proposer des traductions fidèles et de bonne
-qualité, mais nous ne sommes pas parfaits. Merci d'adresser vos commentaires
-sur cette page, ainsi que vos suggestions d'ordre général sur les
-traductions, à <a href="mailto:web-translators@gnu.org">
-&lt;web-translators@gnu.org&gt;</a>.</p>
-<p>Pour tout renseignement sur la coordination et la soumission des
-traductions de nos pages web, reportez-vous au <a
-href="/server/standards/README.translations.html">guide de traduction</a>.</p>
+Merci d'adresser vos commentaires sur cette page et sur les traductions en
+général à <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
+Si vous souhaitez y contribuer, vous trouverez dans le <a
+href="/server/standards/README.translations.html">guide de traduction</a>
+les infos nécessaires.</p>
 </div>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
@@ -659,7 +649,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2021/02/15 21:59:54 $
+$Date: 2021/03/15 13:39:10 $
 
 <!-- timestamp end -->
 </p>

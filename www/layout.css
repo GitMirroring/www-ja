@@ -3,7 +3,7 @@ layout.css -- css stylesheet used on www.gnu.org
 (This version should be used with reset.css. A few basic parameters that used
 to be set in combo.css are now defined here.)
 
-Copyright (C) 2006-2011, 2013-2017, 2019, 2020 Free Software Foundation
+Copyright (C) 2006-2011, 2013-2017, 2019-2021 Free Software Foundation
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -92,7 +92,7 @@ From top to bottom:
      - media queries for header, navbars & languages
          #fsf-frame (> 57em)
      - #content
-         navigation (breadcrumb & edu-breadcrumb)
+         navigation (breadcrumb)
          byline
          text of the article (reduced-width, columns, infobox)
          for translations (trans-disclaimer, #outdated, translators-notes)
@@ -193,7 +193,7 @@ div {
 #gnu-banner img {
    display: inline-block;
    vertical-align: middle;
-   height: 1.5em;
+   height: 1.5em; width: auto;
    margin-right: .15em;
 }
 #gnu-banner strong { font-weight: normal; }
@@ -214,7 +214,6 @@ div {
 }
 .switch img {
    display: inline-block;
-   vertical-align: top;
    height: 1.5em;
    width: auto;
    padding: .1em;
@@ -507,17 +506,15 @@ ul#edu-navigation li.current {
 
 /** Navigation **/
 
-.nav { margin: .5em 1.5em 0 0; }
-
-.breadcrumb, .edu-breadcrumb {
+.breadcrumb {
    display: inline-block;
+   vertical-align: top;
    line-height: 1.6em;
-   margin: 0;
+   margin: .5em 1.5em 0 0;
 }
-#content .breadcrumb a[href] img {
-   height: 1.3em;
+.breadcrumb img {
+   height: 1.4em;
    padding: 0;
-   background: none;
 }
 
 
@@ -728,7 +725,8 @@ code, samp, kbd {
    font-family: monospace;
    padding: 0 .2em;
 }
-kbd { background: #f0f0f0; }
+code, kbd { background: #f2f2f2; }
+kbd { color: #752b1b; }
 
 /* Rarely used */
 ins { text-decoration: none; }
@@ -787,15 +785,17 @@ h3, h4, h5, h6 { color: #333; }
 
 h3.subheader {
    padding-bottom: .2em;
+   margin: 1.8em 0 1.2em;
    border-bottom: 1px solid #bbb;
 }
+
 .infobox h3, h3.footnote {
-   font-size: 1.125em;
-   font-size: 1.125rem;  /* 18px */
+   font-size: 1.25em;
+   font-size: 1.25rem;  /* 20px */
    margin-top: 1.2em;
 }
 .translators-notes h3, .translators-notes > b {
-   font-size: 1.125em;  /* 18px */
+   font-size: 1.25em;  /* 20px */
 }
 
 /** BIG SECTION HEADERS **/
@@ -887,7 +887,7 @@ ul.blurbs > li { list-style: none; }
    position: relative; right: 2em;
    padding: .2em .5em;
    color: #505050;
-   background: #f3f3f3;
+   background: #f2f2f2;
    border-radius: .25em;
 }
 @media (max-width:30em) {
@@ -945,7 +945,7 @@ hr.separator {
 .column-limit {
    height: .4em;
    width: 15%; min-width: 7em;
-   margin: 2em auto;
+   margin: 2.5em auto;
    border: none;
    background: #bbb; /* default */
    background-image: linear-gradient(to right, white, #bbb, white);
@@ -1025,16 +1025,27 @@ img {
    border: 0;
 }
 
+/** SMALL FLOATING IMAGES **
+
+/* The floating direction will be reversed for rtl languages. */
 .imgright, .imgleft { max-width: 100%; }
 .imgright { float: right; margin: .3em 0 1em 2em; }
 .imgleft  { float: left;  margin: .3em 2em 1em 0; }
 
-/* For pictures with/without legend. */
+
+/** ALL IMAGES, with or without legends **/
+
+/* 'narrow', 'medium' and 'wide' define both image width and breakpoint
+   between centered and floating image. If the preset combination doesn't
+   work, it is easier to redefine width than breakpoint. */
+/* 'pict' without 'narrow', 'medium' or 'wide' will always be centered
+   and resize to fit the screen. Image width needs to be defined in a
+   style element or attribute.*/
 .narrow { width: 15em; }
 .medium { width: 20em; }
 .wide   { width: 27em; }
 .pict { max-width: 100%; margin: 1em auto; }
-.pict img { width: 100%; }
+.pict img { width: 100%; height: auto; }
 .pict p {
    text-align: center;
    font-style: italic;
@@ -1115,7 +1126,7 @@ span.highlight { background: #fff1c0; }
 }
 
 .emph-box, .lyrics {
-   background: #f5f5f5;
+   background: #f2f2f2;
    border: .1em solid #ddd;
 }
 
@@ -1136,9 +1147,9 @@ span.highlight { background: #fff1c0; }
    margin: 0;
 }
 .announcement ul, .important ul { margin: 0 1em; }
-.announcement ul li, .important ul li {
-   padding: .3em;
-   margin: 0 3%;
+.announcement li, .important li {
+   padding: .2em 0 .3em;
+   margin-top: 0;
 }
 .announcement h3, .important h3 {
    font-size: 1.25em;
@@ -1217,7 +1228,7 @@ blockquote#fsfs p {
 
 .summary, .toc {
    font-size: 1rem;
-   padding: 1.5em 3% 1.6em;
+   padding: 1.4em 3% 1.6em;
    margin: 2em auto;
    background: #f5f5f5;
 }
@@ -1231,7 +1242,7 @@ blockquote#fsfs p {
 }
 .summary h3, .toc h3 {
    font-size: 1.25em;   /* 20px */
-   margin-top: .2em;
+   margin-top: 0;
    text-align: center;
 }
 .summary h4, .toc h4 {
@@ -1278,7 +1289,7 @@ blockquote#fsfs p {
       width: 45em;
       width: max-content;
    }
-   .note,.summary, .toc { max-width: 92%; }
+   .note,.summary, .toc { max-width: 94%; }
    .edu-note {
       width: 40em;
       max-width: 100%;
@@ -1355,8 +1366,6 @@ a[href]:active { text-decoration: none; }
 #fssbox              a[href]:visited,
 .breadcrumb          a[href]:link,
 .breadcrumb          a[href]:visited,
-.edu-breadcrumb      a[href]:link,
-.edu-breadcrumb      a[href]:visited,
 .back                a[href]:link,
 .back                a[href]:visited,
 .anchor-reference-id a[href]:link,
@@ -1527,7 +1536,6 @@ a[href] { font-family: sans-serif; }
  
 #fsf-frame a[href], #fssbox label, .button a[href],
 #header a[href], #fsf-support, #languages, #languages a[href],
-.edu-breadcrumb, .edu-breadcrumb a[href],
 .breadcrumb, .breadcrumb a, .trans-disclaimer, .trans-disclaimer a[href],
 #outdated, #outdated a[href] {
    font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",

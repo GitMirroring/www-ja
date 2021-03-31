@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.96 -->
    <!--#if expr="$QUERY_STRING = /theme=([^&#]+)/"
 --><!--#set var="THEME" value="$1"
 --><!--#endif
@@ -29,6 +29,10 @@ form#select div {
 }
 .gnu-art td:first-child a {
     background: none;
+}
+.gnu-art img {
+    width: 5em;
+    height: 5em;
 }
 .gnu-art a:hover img {
     opacity: 0.7;
@@ -62,6 +66,7 @@ form#select div {
 <!--#include virtual="/graphics/po/graphics.translist" -->
 <!--#include virtual="/server/banner.html" -->
 <h2>The GNU Art Gallery</h2>
+<div class="thin"></div>
 
 <p>Besides the GNU website, you will find some of these designs on the
 covers of <a href="/doc/doc.html">GNU Manuals</a>, on <a
@@ -85,7 +90,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 <p>*** Many thanks to all the artists! ***</p>
 
 <form id="select" action="#whats-new">
-<div><strong>Select by theme:</strong><br />
+<div><label for="theme"><strong>Select by theme:</strong></label><br />
 <select name="theme" id="theme" title="Theme">
 <option value="">all</option>
 <!--#if expr="$THEME = gnuhead"
@@ -117,7 +122,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 --><option value="surveillance">surveillance</option><!--#endif --></select>
 </div>
 
-<div><strong>Select by type:</strong><br />
+<div><label for="type"><strong>Select by type:</strong></label><br />
 <select name="type" id="type" title="Type">
 <option value="">all</option>
 <!--#if expr="$TYPE = ascii"
@@ -171,43 +176,43 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(svg|logo|)$/" -->
 <tr><td><a href="/graphics/gnu-smiling.html">
     <img src="/graphics/icons/gnu-smiling.80.png"
-          alt="&nbsp;[Smiling GNU head]&nbsp;" /></a></td>
+         alt="&nbsp;[Smiling GNU head]&nbsp;" /></a></td>
     <td>March 2020: GNU Smiling<br />
     <small>by Las</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(tux|gnu|)$/
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
-          alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver software freedom]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver software freedom]&nbsp;" /></a></td>
     <td>September 2019: Holiday Deliveries<br />
     <small>by Jason Self</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(tux|gnu|)$/
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-    alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
-    is holding the 9.]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
+         is holding the 9.]&nbsp;" /></a></td>
     <td>September 2019: Happy GNU Year 2019!<br />
     <small>by Jason Self</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(tux|)$/
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
-          alt="&nbsp;[Freedo taking a vacation on the beach]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo taking a vacation on the beach]&nbsp;" /></a></td>
     <td>September 2019: Freedo on the beach<br />
     <small>by Jason Self</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(tux|)$/
               && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
-          alt="&nbsp;[A penguin getting out of the shower]&nbsp;" /></a></td>
+         alt="&nbsp;[A penguin getting out of the shower]&nbsp;" /></a></td>
     <td>September 2019: Freedo, the GNU Linux-libre mascot<br />
     <small>by Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnuhead|)$/
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
-          alt="&nbsp;[Modern-style GNU head]&nbsp;" /></a></td>
+         alt="&nbsp;[Modern-style GNU head]&nbsp;" /></a></td>
     <td>September 2019: a representation of GNU head in modern art style<br />
     <small>by Angelo A.</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnuhead|)$/
@@ -435,7 +440,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
-          alt="&nbsp;[A penguin getting out of the shower]&nbsp;" /></a></td>
+         alt="&nbsp;[A penguin getting out of the shower]&nbsp;" /></a></td>
     <td>Freedo<br />
     <small>by Rub&eacute;n Rodr&iacute;guez P&eacute;rez (and other versions)</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(rms|fs|)$/
@@ -456,16 +461,16 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
-          alt="&nbsp;[Freedo taking a vacation on the beach]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo taking a vacation on the beach]&nbsp;" /></a></td>
     <td>Freedo on the beach<br />
     <small>by Jason Self</small></td></tr><!--#endif
---><!--#if expr="$THEME = /^(gnu|tux|)$/
+--><!--#if expr="$THEME = /^(gnu|tux|fs|)$/
                && $TYPE  = /^(poster|)$/" -->
 <tr><td><a href="/graphics/free-software-dealers.html">
     <img src="/graphics/icons/free-software-dealers.80.png"
          alt="&nbsp;[Gnu and Tux as messengers of free software in the
            desolate land of proprietary software]&nbsp;" /></a></td>
-    <td>Free-Software Dealers<br />
+    <td>Free Software Dealers &amp; derived game card<br />
     <small>by P&eacute;h&auml;</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnu|)$/
                && $TYPE  = /^(wallpaper|)$/" -->
@@ -617,7 +622,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(svg|logo|)$/" -->
 <tr><td><a href="/graphics/gnu-smiling.html">
     <img src="/graphics/icons/gnu-smiling.80.png"
-          alt="&nbsp;[Smiling GNU head]&nbsp;" /></a></td>
+         alt="&nbsp;[Smiling GNU head]&nbsp;" /></a></td>
     <td>GNU Smiling<br />
     <small>by Las</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnuhead|)$/
@@ -674,8 +679,8 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-    alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
-    is holding the 9.]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
+         is holding the 9.]&nbsp;" /></a></td>
     <td>Happy GNU Year 2019!<br />
     <small>by Jason Self</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnuhead|)$/
@@ -696,7 +701,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(banner|)$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
-          alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver software freedom]&nbsp;" /></a></td>
+         alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver software freedom]&nbsp;" /></a></td>
     <td>Holiday Deliveries<br />
     <small>by Jason Self</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(fs|)$/
@@ -759,7 +764,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
-          alt="&nbsp;[Modern-style GNU head]&nbsp;" /></a></td>
+         alt="&nbsp;[Modern-style GNU head]&nbsp;" /></a></td>
     <td>Modern-style GNU Head<br />
     <small>by Angelo A.</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnu|)$/
@@ -1083,7 +1088,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
     <small>by Apolonis</small></td></tr><!--#endif
 --><!--#if expr="$THEME = /^(gnu|fs|)$/
                && $TYPE  = /^(banner|logo|poster|)$/" -->
-<tr><td><a href="http://gnuart.onshore.com">
+<tr><td><a href="https://web.archive.org/web/20210116144718/http://gnuart.onshore.com/">
     <img src="/graphics/icons/gsam-want-gnu.80.png"
          alt="&nbsp;['I want GNU' poster]&nbsp;" /></a></td>
     <td>GNU art<br />
@@ -1121,7 +1126,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -1139,13 +1144,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -1176,7 +1181,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/01/20 10:31:35 $
+$Date: 2021/03/27 10:00:41 $
 <!-- timestamp end -->
 </p>
 </div>

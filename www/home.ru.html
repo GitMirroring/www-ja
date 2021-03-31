@@ -33,51 +33,44 @@ GNU" />
 h2 { margin: 1.2em 0 .8em; }
 h2.first { margin-top: .9em; }
 
-#gnu-linux, .thumbs {
+.screenshot, .thumbs {
    text-align: center;
    font-style: italic;
-   margin: 1em auto;
+   margin: 1.5em auto;
 }
-#gnu-linux {
-   width: 32em;
-   max-width: 100%;
-   margin: .5em auto;
+.screenshot p, .thumbs p {
+   line-height: 1.2em;
 }
 .screenshot {
-   line-height: .8em;
-   background: #444;
-   padding: .2em;
+   width: 32.4em; max-width: 100%;
 }
-.screenshot a {
-   color: white;
-}
-.screenshot a[href]:hover, .thumbs a[href]:hover {
+.screenshot >
+ a[href]:hover, .thumbs > a[href]:hover {
    background-color: transparent;
 }
 .screenshot img {
-   width: 100%;
+   width: 32em; max-width: 98%; height: auto;
+   border: .2em solid #444;;
 }
-#gnu-linux p {
-   line-height: 1.2em;
+.screenshot p {
    margin: .2em 0 0;
 }
-div.thumbs {
-   display: inline-block;
-   width: 100%;
+.thumbs {
    white-space: nowrap;
-   overflow: auto;
-   padding-bottom: .8em;
+   overflow-x: auto;
 }
-div.thumbs div {
+.thumbs div {
    display: inline-block;
    vertical-align: top;
    white-space: normal;
-   width: 8em;
-   margin: 0 2px;
+   margin: 0 1px;
 }
-div.thumbs img {
-   width: 100%;
-   border: 1px solid #444;
+.thumbs img {
+   width: 8em; height: auto;
+   border: 1px solid #444;;
+}
+.thumbs p {
+   margin: 0 0 .7em;
 }
 .btn-left a[href], .btn-right a[href] {
    display: inline-block;
@@ -100,11 +93,11 @@ div.thumbs img {
 }
 .btn-left {
    float: left;
-   margin: 2em 0;
+   margin: 2em 0 1em;
 }
 .btn-right {
    float: right;
-   margin: 2em 0 1.5em;
+   margin: 1.5em 0;
 }
 .btn-right a { margin-left: .7em; }
 
@@ -218,7 +211,7 @@ video track a[href] { color: white; }
 свободе идет речь?</p>
 
 <div id="home">
-<div class="first-column">
+<div class="first-column" role="article">
 
 <div style="max-width: 40em; margin: 2.3em auto 0">
 <video width="100%" controls="controls" crossorigin="anonymous"
@@ -257,123 +250,121 @@ href="/philosophy/free-sw.html">свободны</a>&nbsp;&mdash; они ува�
   <a href="/distros/free-distros.html">Попробуй GNU/Linux</a></div>
 <div style="clear:both"></div>
 
-<div id="gnu-linux">
-<!--#if expr="$DISTRO = dragora" -->
+<div id="gnu-linux" role="figure">
 <div class="screenshot">
- <a href="/distros/screenshots/dragora-ice.png"><img
+
+ <!--#if expr="$DISTRO = dragora" -->
+<a href="/distros/screenshots/dragora-ice.png"><img
+   width="512" height="288"
    src="/distros/screenshots/dragora-ice.png"
    alt="&nbsp;[Экран Dragora&nbsp;3.0-beta1 с оконной системой IceWM]&nbsp;" /></a>
-</div>
 <p><small><a href="https://dragora.org/en/index.html">
 Dragora&nbsp;3.0-beta1</a> с перенастроенной оконной системой <a
 href="https://ice-wm.org/"> IceWM</a></small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
-<div class="screenshot">
- <a href="/distros/screenshots/guixSD-gnome3.jpg"><img
+<a href="/distros/screenshots/guixSD-gnome3.jpg"><img
+   width="512" height="288"
    src="/distros/screenshots/guixSD-gnome3-medium.jpg"
    alt="&nbsp;[Экран Guix&nbsp;0.15 с оконной системой GNOME&nbsp;3]&nbsp;" /></a>
-</div>
 <p><small><a href="/software/guix/">Guix&nbsp;0.15</a> с оконной системой <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>, браузером Epiphany,
 видеопроигрывателем Totem и эмулятором терминала GNOME</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = hyperbola" -->
-<div class="screenshot">
- <a href="/distros/screenshots/hyperbola-i3.png"><img
+<a href="/distros/screenshots/hyperbola-i3.png"><img
+   width="512" height="288"
    src="/distros/screenshots/hyperbola-i3.png"
    alt="&nbsp;[Экран Hyperbola с оконной системой i3]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> с <a
 href="https://i3wm.org/">оконной системой i3</a>, эмулятором терминала
 cool-retro-term, редактором изображений Gimp и браузером
 Iceweasel-UXP</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = parabola" -->
-<div class="screenshot">
- <a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+<a href="/distros/screenshots/parabola2020-lxde.jpg"><img
+   width="512" height="288"
    src="/distros/screenshots/parabola2020-lxde-medium.jpg"
    alt="&nbsp;[Экран Parabola с рабочим столом LXDE]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.parabola.nu">Parabola&nbsp;2020</a> с <a
 href="http://lxde.sourceforge.net/about.html">рабочим столом
 LXDE</a></small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = pureos" -->
-<div class="screenshot">
- <a href="/distros/screenshots/pureos8-gnome3.jpg"><img
+<a href="/distros/screenshots/pureos8-gnome3.jpg"><img
+   width="512" height="264"
    src="/distros/screenshots/gnome3-medium.jpg"
    alt="&nbsp;[Экран PureOS&nbsp;8 с оконной системой GNOME&nbsp;3]&nbsp;" /></a>
-</div>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a> с оконной
 системой <a href="https://www.gnome.org/">GNOME&nbsp;3</a> с браузером
 IceCat и графическим редактором Gimp</small></p>
-<!--#endif
--->
+
+ <!--#endif -->
 <!--#if expr="$DISTRO = trisquel" -->
-<div class="screenshot">
- <a href="https://trisquel.info/files/screenshots/etiona-media.jpg"><img
+<a href="https://trisquel.info/files/screenshots/etiona-media.jpg"><img
+   width="512" height="320"
    src="/distros/screenshots/trisquel9-mate.jpg"
    alt="&nbsp;[Экран Trisquel&nbsp;9 с оконной системой MATE]&nbsp;" /></a>
-</div>
 <p><small><a href="https://trisquel.info">Trisquel&nbsp;9</a> с оконной
 системой <a href="https://mate-desktop.org/">MATE</a> и проигрывателем
 записей VLC</small></p>
+
 <!--#endif -->
 </div>
 
 <div class="thumbs">
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/dragora-ice-thumb.jpg"
    alt="&nbsp;[Экран Dragora&nbsp;3.0-beta1 с оконной системой IceWM]&nbsp;" /></a>
-  
-  <small>Dragora / IceWM</small>
+  <p><small>Dragora / IceWM</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=guix#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/guixSD-gnome3-thumb.jpg"
    alt="&nbsp;[Экран Guix&nbsp;0.15 с оконной системой GNOME&nbsp;3]&nbsp;" /></a>
-  
-  <small>Guix / GNOME3</small>
+  <p><small>Guix / GNOME3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=hyperbola#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/hyperbola-i3-thumb.jpg"
    alt="&nbsp;[Экран Hyperbola&nbsp;0.3 с оконной системой i3]&nbsp;" /></a>
-  
-  <small>Hyperbola / i3</small>
+  <p><small>Hyperbola / i3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=parabola#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/parabola2020-lxde-thumb.jpg"
    alt="&nbsp;[Экран Parabola&nbsp;2020 с рабочим столом LXDE]&nbsp;" /></a>
-  
-  <small>Parabola / LXDE</small>
+  <p><small>Parabola / LXDE</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=pureos#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/gnome3-thumb.jpg"
    alt="&nbsp;[Экран PureOS&nbsp;8 с оконной системой GNOME&nbsp;3]&nbsp;" /></a>
-  
-  <small>PureOS / GNOME3</small>
+  <p><small>PureOS / GNOME3</small></p>
  </div>
 
  <div>
   <a href="/home.html?distro=trisquel#gnu-linux"><img
+   width="128" height="72"
    src="/distros/screenshots/trisquel9-mate-thumb.jpg"
    alt="&nbsp;[Экран Trisquel&nbsp;9 с оконной системой MATE]&nbsp;" /></a>
-  
-  <small>Trisquel / MATE</small>
+  <p><small>Trisquel / MATE</small></p>
  </div>
+</div>
 </div>
 
 <div class="btn-right">... или <a
@@ -455,7 +446,8 @@ href="/software/hurd/hurd.html">Hurd</a>, начались в 1990&nbsp;году
 </div>
 
 <!-- /first-column -->
-<div class="second-column">
+<div class="second-column" role="complementary" aria-describedby="petititon,
+newsfeed, take action, priority projects, maintainers needed, etc.">
 
 <div class="emph-box beige">
 <p><strong>Проект GNU поддерживает петицию Фонда свободного программного
@@ -581,7 +573,7 @@ href="http://fsf.org.in/">Индии</a><br />
 Присоединяйтесь к ним!</p>
 
 <!--#include virtual="/server/fs-gang.ru.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p id="ContactInfo">Пожалуйста, присылайте общие запросы фонду и GNU по адресу <a
@@ -601,7 +593,7 @@ href="/contact/">другие способы связаться</a> с фонд�
 
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
@@ -647,7 +639,7 @@ Creative Commons Attribution-NoDerivs (<em>Атрибуция&nbsp;&mdash; Бе�
 <p class="unprintable"><!-- timestamp start -->
 Обновлено:
 
-$Date: 2021/02/18 10:00:43 $
+$Date: 2021/03/15 13:39:11 $
 
 <!-- timestamp end -->
 </p>

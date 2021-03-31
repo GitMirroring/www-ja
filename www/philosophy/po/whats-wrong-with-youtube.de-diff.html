@@ -10,28 +10,29 @@ span.removed { background-color: #f22; color: #000; }
 span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
-&lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.92 --&gt;
+&lt;!--#include <span class="removed"><del><strong>virtual="/server/header.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/html5-header.html" --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
-
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.96</em></ins></span> --&gt;
 &lt;title&gt;What's Wrong with YouTube
 - GNU Project - Free Software Foundation&lt;/title&gt;
  &lt;!--#include virtual="/philosophy/po/whats-wrong-with-youtube.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+<span class="inserted"><ins><em>&lt;div class="reduced-width"&gt;</em></ins></span>
 &lt;h2&gt;What's Wrong with YouTube&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;p&gt;Please
 cite &lt;a href="http://audio-video.gnu.org/"&gt;audio-video.gnu.org&lt;/a&gt; as</strong></del></span>
+<span class="inserted"><ins><em>&lt;div class="thin"&gt;&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;
+&lt;p&gt;
 YouTube is a peculiar case.  As of September 2020, it is possible to
 watch YouTube videos without running any nonfree software, even coming
-in via Tor, via some of the &ldquo;Invidious&rdquo; intermediary sites.&lt;/p&gt;
+in via Tor, via some of</em></ins></span> the <span class="removed"><del><strong>site</strong></del></span> <span class="inserted"><ins><em>&ldquo;Invidious&rdquo; intermediary sites.&lt;/p&gt;
 
 &lt;p&gt;
 We recommend using LibreJS with them.  The Invidious sites are not
 all alike: some won't let you in without nonfree Javascript code.
-Also, while most of</em></ins></span> the <span class="removed"><del><strong>site</strong></del></span> <span class="inserted"><ins><em>JavaScript code on those sites carries a free
+Also, while most of the JavaScript code on those sites carries a free
 license, there is one file, handlers.js, which does not.  LibreJS will
 prevent its execution, and watching videos still works.&lt;/p&gt;
 
@@ -146,7 +147,7 @@ without you're having to run any nonfree</strong></del></span> software <span cl
 servers is free&mdash;either published free software or private
 unreleased free software.&lt;/p&gt;
 
-&lt;hr /&gt;</em></ins></span>
+&lt;hr class="column-limit" /&gt;</em></ins></span>
 
 &lt;p&gt;To post a video without requiring nonfree software to view it,
 you can place the video as an Ogg Theora or WebM file on an ordinary web site.
@@ -156,18 +157,19 @@ can seed a torrent and suggest people download through that.&lt;/p&gt;
 &lt;p&gt;Another way to publish videos on the web using free software is
 &lt;a <span class="removed"><del><strong>href="http://mediagoblin.org/"&gt;GNU</strong></del></span> <span class="inserted"><ins><em>href="https://mediagoblin.org/"&gt;GNU</em></ins></span> MediaGoblin&lt;/a&gt;.  Ideally
 you will set up
-&lt;a <span class="removed"><del><strong>href="http://docs.mediagoblin.org/"&gt;your</strong></del></span> <span class="inserted"><ins><em>href="https://docs.mediagoblin.org/"&gt;your</em></ins></span> own server&lt;/a&gt;, or run
+&lt;a <span class="removed"><del><strong>href="http://docs.mediagoblin.org/"&gt;your</strong></del></span> <span class="inserted"><ins><em>href="https://mediagoblin.readthedocs.io/en/master/"&gt;your</em></ins></span> own server&lt;/a&gt;, or run
 one for your family and friends, but you can also post on
-&lt;a href="https://wiki.mediagoblin.org/Live_instances"&gt;public
-servers&lt;/a&gt;.&lt;/p&gt;
+&lt;a <span class="removed"><del><strong>href="https://wiki.mediagoblin.org/Live_instances"&gt;public</strong></del></span> <span class="inserted"><ins><em>href="https://web.archive.org/web/20210123015349/https://wiki.mediagoblin.org/Live_instances"&gt;
+public</em></ins></span> servers&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Please
-&lt;a href="https://wiki.mediagoblin.org/HackingHowto"&gt;contribute to
-GNU MediaGoblin&lt;/a&gt; if you can.&lt;/p&gt;
+&lt;a <span class="removed"><del><strong>href="https://wiki.mediagoblin.org/HackingHowto"&gt;contribute</strong></del></span> <span class="inserted"><ins><em>href="https://web.archive.org/web/20210121025759/https://wiki.mediagoblin.org/HackingHowto"&gt;
+contribute</em></ins></span> to GNU MediaGoblin&lt;/a&gt; if you can.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -185,17 +187,17 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2015, 2016, 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2018, 2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2015, 2016, 2017, 2018</strong></del></span> <span class="inserted"><ins><em>2015-2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -205,7 +207,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/09/20 18:29:08 $
+$Date: 2021/03/27 13:01:42 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
