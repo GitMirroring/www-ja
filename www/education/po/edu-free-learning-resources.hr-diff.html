@@ -11,25 +11,39 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.87 --&gt;
-<span class="inserted"><ins><em>&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;</em></ins></span>
+&lt;!-- Parent-Version: 1.92 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;title&gt;Free Learning Resources - GNU Project - Free Software Foundation&lt;/title&gt;
+&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" /&gt;
  &lt;!--#include virtual="/education/po/edu-free-learning-resources.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;!--#include virtual="/education/education-menu.html" --&gt;
-&lt;p class="edu-breadcrumb"&gt;
-&lt;a href="/education/education.html"&gt;Education&lt;/a&gt; &rarr; 
-&lt;a href="/education/edu-resources.html"&gt;Educational Resources&lt;/a&gt; &rarr;
-Free Learning Resources&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" /&gt;
+&lt;/a&gt;
+
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/education/education.html"&gt;Education&lt;/a&gt;&nbsp;/ 
+ &lt;a href="/education/edu-resources.html"&gt;Resources&lt;/a&gt;&nbsp;/&lt;/p&gt;
+&lt;/div&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
 &lt;!--#endif --&gt;
-&lt;!--#endif --&gt;</em></ins></span>
+&lt;!--#endif --&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;
 &lt;h2&gt;Free Learning Resources&lt;/h2&gt;
 
+&lt;div class="article"&gt;
 &lt;p&gt;Free learning resources, like free software, is a matter of freedom, 
 not price. It's about bringing the principles of free software to 
 general knowledge and educational materials. Knowledge should be usable 
@@ -57,7 +71,7 @@ are allowed to copy, use, and adapt the articles, provided that the source
 is mentioned and that eventual derivative works are released under the same 
 terms (see &lt;a href="/licenses/copyleft.html"&gt;Copyleft&lt;/a&gt;).&lt;/dd&gt; 
 
-&lt;dt&gt;&lt;a href="http://www.gutenberg.org/wiki/Main_Page"&gt;Project
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>href="http://www.gutenberg.org/wiki/Main_Page"&gt;Project</strong></del></span> <span class="inserted"><ins><em>href="https://www.gutenberg.org/"&gt;Project</em></ins></span>
 Gutenberg&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;This project offers general knowledge books that are free as in freedom. 
@@ -65,7 +79,7 @@ It publishes plain text digital versions of public-domain works. If you are
 looking for a copy of a classic book, your search should start here.
 
 &lt;p&gt;They have a very clear explanation about the
-&lt;a href="http://www.gutenberg.org/wiki/Gutenberg:No_Cost_or_Freedom%3f"&gt;
+&lt;a <span class="removed"><del><strong>href="http://www.gutenberg.org/wiki/Gutenberg:No_Cost_or_Freedom%3f"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://www.gutenberg.org/about/background/free_ebook.html"&gt;</em></ins></span>
 difference between free as in price and free as in freedom&lt;/a&gt; related to 
 printed material.&lt;/p&gt;
 &lt;/dd&gt;
@@ -79,7 +93,9 @@ published by the
 &lt;a href="http://shop.fsf.org/category/books/"&gt;Free Software Foundation&lt;/a&gt; 
 are free as in freedom.&lt;/dd&gt;
 
-&lt;dt&gt;&lt;a href="http://ftacademy.org/"&gt;Free Technology Academy&lt;/a&gt;&lt;/dt&gt;
+<span class="removed"><del><strong>&lt;dt&gt;&lt;a href="http://ftacademy.org/"&gt;Free</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;dt&gt;&lt;!--a href="http://ftacademy.org/"--&gt;Free</em></ins></span> Technology <span class="removed"><del><strong>Academy&lt;/a&gt;&lt;/dt&gt;</strong></del></span> <span class="inserted"><ins><em>Academy&lt;!--/a--&gt;&lt;/dt&gt;</em></ins></span>
 
 &lt;dd&gt;The Free Technology Academy (FTA) is a joint initiative from 
 several educational institutions in various countries. It aims to 
@@ -104,8 +120,10 @@ We are looking for free educational games, or information about free games
 that can be used for educational purposes. Contact 
 &lt;a href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;.
 &lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
+&lt;/div&gt;
+&lt;!--#include virtual="/education/education-menu.html" --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
 &lt;div id="footer"&gt;
 &lt;div class="unprintable"&gt;
@@ -125,13 +143,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -152,7 +170,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2019</strong></del></span> <span class="inserted"><ins><em>2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2019, <span class="removed"><del><strong>2020</strong></del></span> <span class="inserted"><ins><em>2020, 2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -162,7 +180,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/04/30 12:30:41 $
+$Date: 2021/04/01 17:30:48 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
