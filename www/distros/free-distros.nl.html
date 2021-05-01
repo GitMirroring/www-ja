@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/distros/po/free-distros.nl.po">
- https://www.gnu.org/distros/po/free-distros.nl.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/distros/free-distros.html"
- --><!--#set var="DIFF_FILE" value="/distros/po/free-distros.nl-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2018-06-22" -->
+<!--#set var="ENGLISH_PAGE" value="/distros/free-distros.en.html" -->
 
 <!--#include virtual="/server/header.nl.html" -->
 <!-- Parent-Version: 1.92 -->
@@ -22,7 +17,7 @@ Foundation</title>
 #fsf-licensing { margin-bottom: 0; border-bottom: 0; }
 #fsf-disclaimer { padding-top: 0; margin-top: 0; border-top: 0; }
 #fsf-disclaimer hr.thin { margin: 0 0 .4em; }
-.listing { padding: 0; margin-bottom: 2.5em; table-layout: auto; }
+.listing { padding: 0; margin-bottom: 2.5em; }
 .listing td { text-align: initial; }
 .listing td.icon { width: 20%; text-align: center; }
 .listing td.icon img { max-width: 100%; max-height: 4em; }
@@ -32,7 +27,6 @@ Foundation</title>
 
 <!--#include virtual="/distros/po/free-distros.translist" -->
 <!--#include virtual="/server/banner.nl.html" -->
-<!--#include virtual="/server/outdated.nl.html" -->
 <h2>Vrije GNU/Linux-distributies</h2>
 <div class="thin"></div>
 
@@ -141,16 +135,16 @@ gesponsord door de FSF.</td></tr>
  <tr class="odd">
    <td class="icon"><a href="/software/guix/">
        <img src="/software/guix/static/base/img/Guix.png" alt="guix" /></a></td>
-   <td><em>Guix System</em> is een geavanceerde GNU/Linux-distributie gebaseerd op
-GNU Guix (uitgesproken als &ldquo;gieks&rdquo;); puur functioneel
-pakketbeheer voor het GNU-systeem. </td></tr>
+   <td>Guix System, een geavanceerde GNU/Linux-distributie gebaseerd op GNU Guix
+(uitgesproken als &ldquo;gieks&rdquo;); puur functioneel pakketbeheer voor
+het GNU-systeem. </td></tr>
 
  <tr class="even">
    <td class="icon"><a href="https://www.hyperbola.info/">
        <img src="/graphics/distro-hyperbola.png" alt="Hyperbola" /></a></td>
    <td>
-   <em>Hyperbola GNU/Linux-libre</em>, een distributie die is gebaseerd op Arch
-GNU/Linux.
+   <em>Hyperbola GNU/Linux-libre</em>, a long-term support simplicity-focused
+distribution based on Arch GNU/Linux.
    </td>
  </tr>
 
@@ -167,6 +161,7 @@ met aandacht voor eenvoudig pakket- en systeembeheer.</td></tr>
             alt="PureOS" /></a></td>
    <td><em>PureOS</em> is een GNU-distributie gebaseerd op Debian met de focus op
 privacy, veiligheid en gemak.</td></tr>
+ 
  <tr class="odd">
    <td class="icon"><a href="https://trisquel.info/">
        <img src="/graphics/distros-trisquel.png" alt="Trisquel" /></a></td>
@@ -262,6 +257,7 @@ aanbevolen.</p>
   <thead><tr>
     <th>Distributie</th>
     <th>Korte beschrijving</th>
+    <th>Gestopt</th>
   </tr></thead>
 
   <tr class="odd">
@@ -269,6 +265,8 @@ aanbevolen.</p>
 href="https://web.archive.org/web/20200620205430/http://www.blagblagblag.org/">
        <img src="/graphics/distros-blag.jpg" alt="BLAG Linux en GNU" /></a></td>
    <td><em>Blag Linux en GNU</em> is een GNU/Linux-distributie gebaseerd op Fedora.</td>
+   <td><em>Juni 2018 verwijderd</em>.Verwijderd op verzoek van de onderhoudsploeg,
+ze zijn gestopt met onderhoud.</td>
   </tr>
 
   <tr class="even">
@@ -279,18 +277,20 @@ speciale nadruk op audioproductie. Dit is een &ldquo;statische&rdquo;
 distributie die normaal gesproken wordt uitgevoerd vanaf een live-cd. Omdat
 de distributie geen beveiligingsupdates ontvangt, dient het offline gebruikt
 te worden.</td>
+   <td><em>Maart 2019 verwijderd</em>.Verwijderd op verzoek van de onderhoudsploeg,
+ze zijn gestopt met onderhoud.</td>
   </tr>
 </table>
 
 <div class="translators-notes">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.-->
-</div>
+<!-- --></div>
 </div>
 
 <!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.nl.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Gelieve algemene vragen over FSF &amp; GNU te sturen naar <a
@@ -329,15 +329,17 @@ website.</p>
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
      document was modified, or published.
+     
      If you wish to list earlier years, that is ok too.
      Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
      years, as long as each year in the range is in fact a copyrightable
      year, i.e., a year in which the document was published (including
      being publicly visible on the web or in a revision control system).
+     
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019 Free Software
-Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free
+Software Foundation, Inc.</p>
 
 <p>Dit werk is uitgebracht onder een <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/3.0/us/deed.nl">Creative
@@ -347,12 +349,13 @@ Commons Naamsvermelding-GeenAfgeleiden 4.0 Internationaal licentie</a>.</p>
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
-</div>
+<strong>Vertaling:</strong> <a
+href="//savannah.gnu.org/projects/www-nl">www-nl</a></div>
 
 <p class="unprintable"><!-- timestamp start -->
 Bijgewerkt:
 
-$Date: 2021/01/01 15:32:36 $
+$Date: 2021/04/07 21:00:08 $
 
 <!-- timestamp end -->
 </p>

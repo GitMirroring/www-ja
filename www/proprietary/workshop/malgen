@@ -64,7 +64,7 @@ EOF
 }
 
 function rec2html () {
-# Convert the blurbs to HTML.
+# Convert the blurbs to entries in malware-*.html or proprietary-*.html.
   sed    '$ { /^$/d }' $temp1 > $temp2
   sed    '/^[-0-9][-0-9]*$/d' $temp2 |
   sed    '/^Id:/p;/^Blurb:/p;/^+/p;/^$/p;d' |
@@ -73,6 +73,18 @@ function rec2html () {
     --><!--#echo encoding="none" var="DATE" -->,
           s,date-tag">\([0-9]\{4\}\)-00,date-tag">[\1],
           s,^$,  </li>\n,
+          s,^Blurb:[ \t]*,    ,
+          s,^+, ,
+          s,^[ \t]*$,,
+          $s,$,\n  </li>\n</ul>,' > $temp1
+}
+
+function rec2all () {
+# Convert the blurbs to entries in all.html.
+  sed    '$ { /^$/d }' $temp1 > $temp2
+  sed    '/^Added:/p;/^Id:/p;/^Blurb:/p;/^+/p;/^$/p;d' $temp2 |
+  sed    "/Added:/ {N; s,Added:[ \t]*\\(20[012][0-9]-[0-9]\\{2\\}-[0-9]\\{2\\}\\)\\nId:[ \t]*\\(20[012][0-9]\\)\\([0-9]\\{2\\}\\)\\([0-9]\\{2\\}\\).*$,<!--#set var='ADD' value='\\1' --><!--#set var='PUB' value='\\2-\\3-\\4' --><li><small class='date-tag'>Added: <span class=\"gnun-split\"></span><!--#echo encoding='none' var='ADD' --><span class=\"gnun-split\"></span> \\&mdash; Latest reference: <span class=\"gnun-split\"></span><!--#echo encoding='none' var='PUB' --></small>, }" |
+  sed    's,^$,  </li>\n,
           s,^Blurb:[ \t]*,    ,
           s,^+, ,
           s,^[ \t]*$,,
@@ -150,7 +162,7 @@ $wrong_targets
     exit 1
   fi
   for t in $targets; do
-    if [ "$f" != 'proprietary.html' ]; then
+    if [ "$f" != 'proprietary.html' ] && [ "$f" != 'all.html' ]; then
 
       awk 'BEGIN { RS=""; ORS="\n\n"; FS="\n" }
            /\nTarget: '"${f//./[.]}[ \t]+${t//./[.]}"'\n/ { print }' \
@@ -163,17 +175,19 @@ $wrong_targets
         echo 1>&2 "!!! No item was found for $f#$t."
       fi
 
-    else
+    else 
       # List 5 recently added items. Sort by descending date.
       # 20 items are sorted, to allow for variants that will not be displayed
       # (e.g. Id: 201902041.1).
-      recent=`grep "^Added: " $sorted | sort -r | head -n 20 \
+      all=`grep "^Added: " $sorted | sort -r \
               | sed "s/Added: //" | uniq`
-      echo "x$recent" | sed '1s,.,,' | grep -v "^[-0-9]*$" \
+      echo "x$all" | sed '1s,.,,' | grep -v "^[-0-9]*$" \
         | while read i; do
             echo 1>&2 "Malformed \"Added\" field found: '$i'"
           done
-      for i in $recent; do
+
+     if [ "$f" = 'proprietary.html' ]; then
+      for i in $all; do
         awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n" }
              /(\n|^)Added: '$i'(\n|$)/ && !/(\n|^)Id: [^\n]*[.]/ { print }
             ' $sorted;
@@ -182,6 +196,17 @@ $wrong_targets
                  ' > $temp1
       rec2html
       insert_list
+     else
+      for i in $all; do
+        awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n" }
+             /(\n|^)Added: '$i'(\n|$)/ && !/(\n|^)Id: [^\n]*[.]/ { print }
+            ' $sorted;
+      done | awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n"; i = 1 }
+                  { print }
+                 ' > $temp1
+      rec2all
+      insert_list
+     fi
     fi
   done # for t in $targets
  fi

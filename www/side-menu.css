@@ -1,5 +1,5 @@
 /* Stylesheet for the section menus of https://www.gnu.org,
-created November 27, 2019; last modified May 9, 2020.
+created November 27, 2019; last modified April 28, 2021.
 This file is in the public domain. */
 
 
@@ -17,7 +17,7 @@ This file is in the public domain. */
 #side-menu-button {
    display: inline-block;
    height: 1.6em;
-   margin: .4em 1em .3em -.1em;;
+   margin: .4em 1em .3em -.1em;
    text-decoration: none;
 }
 #side-menu-icon {
@@ -28,7 +28,6 @@ This file is in the public domain. */
    display: block;
    padding: .6em 3.2% 1.5em;
    margin: 0 -3.2%;
-   background: #fffdf5;
    border-top: 3px solid #ddd;
 }
 #navlinks .reduced-width { width: 30em; }
@@ -110,18 +109,21 @@ This file is in the public domain. */
 /*  Style  */
 /***********/
 
+#navlinks { background: #fffdf5; }
+
 #navlinks a { text-decoration: none; }
 #navlinks li a, #navlinks dt a { color: #049; }
+#navlinks li a:hover, #navlinks dt a:hover { background: #eee; }
+
 #navlinks li.current > a[href],
 #navlinks li.current > a[href]:hover,
 #navlinks dt.current   a[href],
 #navlinks dt.current   a[href]:hover {
    font-style: italic;
    color: #333;
-   background: #e7f2e2;
+   background: #eee;
 }
 #navlinks .reduced-width, #navlinks .reduced-width a[href] {
    font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
                 sans-serif;
 }
-a#side-menu-button[href] img { background: none; }

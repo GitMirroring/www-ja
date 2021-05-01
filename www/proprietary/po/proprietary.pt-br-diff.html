@@ -11,7 +11,8 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/html5-header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.94</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.95</strong></del></span> <span class="inserted"><ins><em>1.96</em></ins></span> --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!-- 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                   Please do not edit &lt;ul class="blurbs"&gt;!
@@ -29,7 +30,7 @@ span.inserted { background-color: #2f2; color: #000; }
 #about-section { font-size: 1.1em; font-style: italic; }
 table#TOC {
    display: block;
-   max-width: 100%;
+   max-width: 100%; <span class="inserted"><ins><em>width: max-content;</em></ins></span>
    overflow: auto;
    border: .2em solid #e0dfda;
    margin: 2.5em auto;
@@ -88,6 +89,12 @@ This power is in itself an injustice.&lt;/p&gt;
 software often leads to further injustices: malicious
 functionalities.&lt;/p&gt;
 
+&lt;p&gt;In this section, we also list &lt;a
+href="/proprietary/malware-mobiles.html#phone-communications"&gt;one
+other malicious characteristic of mobile phones, location tracking&lt;/a&gt;
+which is caused by the underlying radio system rather than by the
+specific software in them.&lt;/p&gt;
+
 &lt;p&gt;Power corrupts; the proprietary program's developer is tempted to
 design the program to mistreat its users.  (Software whose functioning
 mistreats the user is called &lt;em&gt;malware&lt;/em&gt;.)  Of course, the
@@ -101,9 +108,14 @@ a way to be had.&lt;/p&gt;
 &lt;hr class="thin" /&gt;
 &lt;/div&gt;
 
-&lt;p&gt;As of <span class="removed"><del><strong>July,</strong></del></span> <span class="inserted"><ins><em>November,</em></ins></span> 2020, the pages in this directory list around 450
-instances of malicious functionalities (with more than <span class="removed"><del><strong>520</strong></del></span> <span class="inserted"><ins><em>550</em></ins></span> references to
+&lt;p&gt;As of <span class="removed"><del><strong>January,</strong></del></span> <span class="inserted"><ins><em>March,</em></ins></span> 2021, the pages in this directory list around 500
+instances of malicious functionalities (with more than <span class="removed"><del><strong>570</strong></del></span> <span class="inserted"><ins><em>590</em></ins></span> references to
 back them up), but there are surely thousands more we don't know about.&lt;/p&gt;
+
+&lt;p&gt;If you want to be notified when we add new items or make other changes,
+subscribe to the &lt;a
+href="https://lists.gnu.org/mailman/listinfo/www-malware-commits"&gt;mailing list
+&lt;www-malware-commits@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
 &lt;table id="TOC"&gt;
  &lt;tr&gt;
@@ -141,7 +153,7 @@ back them up), but there are surely thousands more we don't know about.&lt;/p&gt
     &lt;li&gt;&lt;a href="/proprietary/malware-games.html"&gt;Games&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/proprietary/malware-mobiles.html"&gt;Mobiles&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="/proprietary/malware-webpages.html"&gt;Webpages&lt;/a&gt;&lt;/li&gt;
-    <span class="inserted"><ins><em>&lt;li&gt;&lt;a href="/proprietary/malware-in-online-conferencing.html"&gt;Conferencing&lt;/a&gt;&lt;/li&gt;</em></ins></span>
+    &lt;li&gt;&lt;a href="/proprietary/malware-in-online-conferencing.html"&gt;Conferencing&lt;/a&gt;&lt;/li&gt;
    &lt;/ul&gt;
    &lt;ul&gt;
     &lt;li&gt;&lt;a href="/proprietary/malware-adobe.html"&gt;Adobe&lt;/a&gt;&lt;/li&gt;
@@ -186,99 +198,112 @@ software functionality.&lt;/p&gt;
 &lt;h3 id="latest"&gt;Latest additions&lt;/h3&gt;
 
 &lt;ul class="blurbs"&gt;
-  &lt;li <span class="removed"><del><strong>id="M202007010"&gt;
-    &lt;p&gt;BMW will remotely</strong></del></span> <span class="inserted"><ins><em>id="M202011260"&gt;
-    &lt;p&gt;Microsoft's Office 365 suite enables employers</em></ins></span> &lt;a
-    <span class="removed"><del><strong>href="https://www.cnet.com/roadshow/news/bmw-vehicle-as-a-platform/"&gt;
-    enable and disable functionality in cars&lt;/a&gt; through</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.theguardian.com/technology/2020/nov/26/microsoft-productivity-score-feature-criticised-workplace-surveillance"&gt;to
-    snoop on each employee&lt;/a&gt;. After</em></ins></span>
-    a <span class="removed"><del><strong>universal
-    back door.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>public outburst, Microsoft stated that &lt;a
-    href="https://www.theguardian.com/technology/2020/dec/02/microsoft-apologises-productivity-score-critics-derided-workplace-surveillance"&gt;it
-    would remove this capability&lt;/a&gt;. Let's hope so.&lt;/p&gt;</em></ins></span>
+  &lt;li <span class="removed"><del><strong>id="M202102010"&gt;</strong></del></span> <span class="inserted"><ins><em>id="M202104060"&gt;</em></ins></span>
+    &lt;!--#set var="DATE" value='&lt;small <span class="removed"><del><strong>class="date-tag"&gt;2021-02&lt;/small&gt;'</strong></del></span> <span class="inserted"><ins><em>class="date-tag"&gt;2021-04&lt;/small&gt;'</em></ins></span>
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    <span class="removed"><del><strong>&lt;p&gt;Many cr&hellip;apps, developed by various
+    companies for various organizations, do &lt;a
+    href="https://www.expressvpn.com/digital-security-lab/investigation-xoth"&gt;
+    location tracking unknown</strong></del></span>
+    <span class="inserted"><ins><em>&lt;p&gt;&lt;a
+    href="https://www.wired.com/story/weddings-social-media-apps-photos-memories-miscarriage-problem/"&gt;WeddingWire
+    app saves people's wedding photos forever and hands over data</em></ins></span>
+    to <span class="removed"><del><strong>those companies</strong></del></span> <span class="inserted"><ins><em>others&lt;/a&gt;,</em></ins></span> and <span class="removed"><del><strong>those
+    organizations&lt;/a&gt;.  It's actually some widely used libraries that do
+    the tracking.&lt;/p&gt;
+
+    &lt;p&gt;What's unusual here is that proprietary software developer A tricks
+    proprietary software developers B1 &hellip; B50 into making platforms for
+    A</strong></del></span> <span class="inserted"><ins><em>gives people no control over their personal
+    information/data. The app also sometimes shows old photos and memories</em></ins></span>
+    to <span class="removed"><del><strong>mistreat</strong></del></span> the <span class="removed"><del><strong>end user.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>user without user having control over this.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li <span class="removed"><del><strong>id="M202006300"&gt;
-    &lt;p&gt;&ldquo;Bossware&rdquo; is malware that bosses</strong></del></span> <span class="inserted"><ins><em>id="M202011120"&gt;
-    &lt;p&gt;Apple has</em></ins></span> &lt;a
-    <span class="removed"><del><strong>href="https://www.eff.org/deeplinks/2020/06/inside-invasive-secretive-bossware-tracking-workers"&gt;
-    coerce workers into installing</strong></del></span>
-    <span class="inserted"><ins><em>href="https://sneak.berlin/20201112/your-computer-isnt-yours"&gt;implemented
-    a malware</em></ins></span> in <span class="removed"><del><strong>their own computers&lt;/a&gt;, so the
-    bosses can spy</strong></del></span> <span class="inserted"><ins><em>its computers that imposes surveillance&lt;/a&gt;</em></ins></span> on <span class="removed"><del><strong>them.&lt;/p&gt;
-
-    &lt;p&gt;This shows why requiring the user's &ldquo;consent&rdquo; is not
-    an adequate basis for protecting digital privacy.  The boss can coerce
-    most workers into consenting</strong></del></span> <span class="inserted"><ins><em>users
-    and reports users' computing</em></ins></span> to <span class="removed"><del><strong>almost anything,</strong></del></span> <span class="inserted"><ins><em>Apple.&lt;/p&gt;
-
-    &lt;p&gt;The reports are</em></ins></span> even <span class="removed"><del><strong>probable exposure
-    to contagious disease that can be fatal.  Software like this should
-    be illegal</strong></del></span> <span class="inserted"><ins><em>unencrypted</em></ins></span> and <span class="removed"><del><strong>bosses that demand it should be prosecuted</strong></del></span> <span class="inserted"><ins><em>they've been leaking this
-    data</em></ins></span> for <span class="removed"><del><strong>it.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>two years already. This malware is reporting to Apple what
-    user opens what program at what time. It also gives Apple
-    power to sabotage users' computing.&lt;/p&gt;</em></ins></span>
+  &lt;li <span class="removed"><del><strong>id="M202010120"&gt;</strong></del></span> <span class="inserted"><ins><em>id="M202104090"&gt;</em></ins></span>
+    &lt;!--#set var="DATE" value='&lt;small <span class="removed"><del><strong>class="date-tag"&gt;2020-10&lt;/small&gt;'</strong></del></span> <span class="inserted"><ins><em>class="date-tag"&gt;2021-04&lt;/small&gt;'</em></ins></span>
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    <span class="removed"><del><strong>&lt;p&gt;Samsung is forcing its smartphone users</strong></del></span>
+    <span class="inserted"><ins><em>&lt;p&gt;A zero-day vulnerability</em></ins></span> in <span class="removed"><del><strong>Hong Kong (and Macau)</strong></del></span> <span class="inserted"><ins><em>Zoom which</em></ins></span> &lt;a
+    <span class="removed"><del><strong>href="https://blog.headuck.com/2020/10/12/samsung-phones-force-mainland-china-dns-service-upon-hong-kong-wifi-users/"&gt;to
+    use</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.zdnet.com/article/critical-zoom-vulnerability-triggers-remote-code-execution-without-user-input/"&gt;can
+    be used to launch remote code execution (RCE) attacks&lt;/a&gt; has been
+    disclosed by researchers. The researchers demonstrated</em></ins></span> a <span class="removed"><del><strong>public DNS in Mainland China&lt;/a&gt;, using software update released
+    in September 2020, which causes many unease</strong></del></span> <span class="inserted"><ins><em>three-bug
+    attack chain that caused an RCE on a target machine,</em></ins></span> and <span class="removed"><del><strong>privacy concerns.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>all without
+    any form of user interaction.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li <span class="removed"><del><strong>id="M201504210"&gt;
-    &lt;p&gt;Runescape is a popular online game with some &lt;a
-    href="https://www.reddit.com/r/runescape/comments/33cd8g/question_why_is_runescape_so_addicting/"&gt;
-    addictive features&lt;/a&gt; derived from &lt;a
-    href="/proprietary/proprietary-addictions.html#addictiveness"&gt;
-    behavioral manipulation techniques&lt;/a&gt;. Certain
-    repetitive aspects of</strong></del></span> <span class="inserted"><ins><em>id="M202011090"&gt;
-    &lt;p&gt;According to FTC, the
-    company behind</em></ins></span> the <span class="removed"><del><strong>game, like</strong></del></span> <span class="inserted"><ins><em>Zoom conferencing software</em></ins></span> &lt;a
-    <span class="removed"><del><strong>href="https://en.wikipedia.org/wiki/Grinding_(video_games)"&gt;
-    grinding&lt;/a&gt;,</strong></del></span>
-    <span class="inserted"><ins><em>href="https://arstechnica.com/tech-policy/2020/11/zoom-lied-to-users-about-end-to-end-encryption-for-years-ftc-says/"&gt;has
-    lied to users about its end-to-end encryption&lt;/a&gt; for years, at least
-    since 2016.&lt;/p&gt;
-
-    &lt;p&gt;People</em></ins></span> can <span class="removed"><del><strong>be minimised by becoming</strong></del></span> <span class="inserted"><ins><em>use free (as in freedom) programs such as &lt;a
-    href="https://directory.fsf.org/wiki/Jitsi"&gt;Jitsi&lt;/a&gt; or BigBlueButton,
-    better still if installed in</em></ins></span> a <span class="removed"><del><strong>paying member, and can
-    thus encourage children and impressionable people to spend money on</strong></del></span> <span class="inserted"><ins><em>server controlled by</em></ins></span> the <span class="removed"><del><strong>game.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>users.&lt;/p&gt;</em></ins></span>
+  &lt;li <span class="removed"><del><strong>id="M202101130"&gt;</strong></del></span> <span class="inserted"><ins><em>id="M202102160"&gt;</em></ins></span>
+    &lt;!--#set var="DATE" value='&lt;small <span class="removed"><del><strong>class="date-tag"&gt;2021-01&lt;/small&gt;'</strong></del></span> <span class="inserted"><ins><em>class="date-tag"&gt;2021-02&lt;/small&gt;'</em></ins></span>
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    <span class="removed"><del><strong>&lt;p&gt;The authorities in Venice track the</strong></del></span>
+    <span class="inserted"><ins><em>&lt;p&gt;Google</em></ins></span> &lt;a
+    <span class="removed"><del><strong>href="https://edition.cnn.com/travel/article/venice-control-room-tourism/index.html"&gt;
+    movements</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.indiatoday.in/technology/news/story/disha-ravi-arrest-puts-privacy-of-all-google-india-users-in-doubt-1769772-2021-02-16"&gt;handed
+    over personal data</em></ins></span> of <span class="removed"><del><strong>all tourists&lt;/a&gt; using</strong></del></span> <span class="inserted"><ins><em>Indian protesters and activists to Indian
+    police&lt;/a&gt; which led to</em></ins></span> their <span class="removed"><del><strong>portable phones.</strong></del></span> <span class="inserted"><ins><em>arrest.</em></ins></span> The <span class="removed"><del><strong>article
+    says that &lt;em&gt;at present&lt;/em&gt;</strong></del></span> <span class="inserted"><ins><em>cops requested</em></ins></span> the <span class="removed"><del><strong>system is configured to report only
+    aggregated information.  But that could be changed.  What will that
+    system do 10 years from now?  What will a similar system in another
+    country do?  Those are</strong></del></span> <span class="inserted"><ins><em>IP
+    address and</em></ins></span> the <span class="removed"><del><strong>questions this raises.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>location where a document was created and with that
+    information, they identified protesters and activists.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li <span class="removed"><del><strong>id="M202006260"&gt;
-    &lt;p&gt;Most apps are malware, but
-    Trump's campaign app, like Modi's campaign app,</strong></del></span> <span class="inserted"><ins><em>id="M202004150"&gt;
-    &lt;p&gt;Riot Games’ new anti-cheat</em></ins></span> is <span class="inserted"><ins><em>malware;</em></ins></span> &lt;a
-    <span class="removed"><del><strong>href="https://www.technologyreview.com/2020/06/21/1004228/trumps-data-hungry-invasive-app-is-a-voter-surveillance-tool-of-extraordinary-scope/"&gt;
-    especially nasty malware, helping companies snoop</strong></del></span>
-    <span class="inserted"><ins><em>href="https://www.extremetech.com/gaming/309320-riot-games-new-anti-cheat-system-runs-at-system-boot-uses-kernel-driver"&gt;runs</em></ins></span>
-    on <span class="removed"><del><strong>users as well
-    as snooping</strong></del></span> <span class="inserted"><ins><em>system boot at kernel level&lt;/a&gt;</em></ins></span> on <span class="removed"><del><strong>them itself&lt;/a&gt;.&lt;/p&gt;
+  &lt;li <span class="removed"><del><strong>id="M202101110"&gt;</strong></del></span> <span class="inserted"><ins><em>id="M202007020"&gt;</em></ins></span>
+    &lt;!--#set var="DATE" value='&lt;small <span class="removed"><del><strong>class="date-tag"&gt;2021-01&lt;/small&gt;'</strong></del></span> <span class="inserted"><ins><em>class="date-tag"&gt;2020-07&lt;/small&gt;'</em></ins></span>
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    <span class="removed"><del><strong>&lt;p&gt;A cracker</strong></del></span>
+    <span class="inserted"><ins><em>&lt;p&gt;BMW is trying to</em></ins></span> &lt;a
+    <span class="removed"><del><strong>href="https://www.vice.com/en/article/m7apnn/your-cock-is-mine-now-hacker-locks-internet-connected-chastity-cage-demands-ransom"&gt;took
+    control</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.theverge.com/2020/7/2/21311332/bmw-in-car-purchase-heated-seats-software-over-the-air-updates"&gt;lock
+    certain features</em></ins></span> of <span class="removed"><del><strong>people's internet-connected chastity cages</strong></del></span> <span class="inserted"><ins><em>its cars,</em></ins></span> and <span class="removed"><del><strong>demanded
+    ransom&lt;/a&gt;. The chastity cages are being controlled by a proprietary
+    app (mobile program).&lt;/p&gt;
 
-    &lt;p&gt;The article says that Biden's app has a less manipulative overall
-    approach, but</strong></del></span> <span class="inserted"><ins><em>Windows. It is insecure software</em></ins></span>
-    that <span class="removed"><del><strong>does not tell us whether it has functionalities we
-    consider malicious, such as sending data</strong></del></span> <span class="inserted"><ins><em>increases</em></ins></span> the <span class="removed"><del><strong>user has not explicitly
-    asked to send.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>attack surface of the operating system.&lt;/p&gt;</em></ins></span>
+    &lt;p&gt;&lt;small&gt;(Please note that the article
+    wrongly refers</strong></del></span> <span class="inserted"><ins><em>force people</em></ins></span> to <span class="removed"><del><strong>crackers as "&lt;a
+    href="/philosophy/words-to-avoid.html#Hacker"&gt;hackers&lt;/a&gt;".)&lt;/small&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>pay to use part of
+    the car they already bought&lt;/a&gt;. This is done through forced update
+    of the car software via a radio-operated back door.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li <span class="removed"><del><strong>id="M202006250"&gt;
-    &lt;p&gt;TV manufacturers are able to &lt;a
-    href="https://www.zdnet.com/article/fbi-warns-about-snoopy-smart-tvs-spying-on-you/"&gt;snoop
-    every second</strong></del></span> <span class="inserted"><ins><em>id="M202003260"&gt;
-    &lt;p&gt;The Apple iOS version</em></ins></span> of <span class="removed"><del><strong>what</strong></del></span> <span class="inserted"><ins><em>Zoom &lt;a
-    href="https://www.vice.com/en/article/k7e599/zoom-ios-app-sends-data-to-facebook-even-if-you-dont-have-a-facebook-account"&gt;is
-    sending users' data to Facebook&lt;/a&gt; even if</em></ins></span> the user <span class="removed"><del><strong>is watching&lt;/a&gt;. This is illegal due</strong></del></span> <span class="inserted"><ins><em>doesn't have
-    a Facebook account. According</em></ins></span> to the <span class="removed"><del><strong>Video Privacy Protection Act</strong></del></span> <span class="inserted"><ins><em>article, Zoom and Facebook
-    don't even mention this surveillance on their privacy policy page,
-    making this an obvious violation</em></ins></span> of <span class="removed"><del><strong>1988, but they're circumventing
-    it through EULAs.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>people's privacy even in their
-    own terms.&lt;/p&gt;</em></ins></span>
+  &lt;li <span class="removed"><del><strong>id="M202101080"&gt;</strong></del></span> <span class="inserted"><ins><em>id="M202103100"&gt;</em></ins></span>
+    &lt;!--#set var="DATE" value='&lt;small <span class="removed"><del><strong>class="date-tag"&gt;2021-01&lt;/small&gt;'</strong></del></span> <span class="inserted"><ins><em>class="date-tag"&gt;2021-03&lt;/small&gt;'</em></ins></span>
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    <span class="removed"><del><strong>&lt;p&gt;As of 2021, WhatsApp (one of Facebook's subsidiaries)</strong></del></span>
+    <span class="inserted"><ins><em>&lt;p&gt;Amazon's monopoly and DRM</em></ins></span> is &lt;a
+    <span class="removed"><del><strong>href="https://www.forbes.com/sites/carlypage/2021/01/08/whatsapp-tells-users-share-your-data-with-facebook-or-well-deactivate-your-account/"&gt;forcing
+    its users to hand over sensitive personal data&lt;/a&gt; to</strong></del></span>
+    <span class="inserted"><ins><em>href="https://www.washingtonpost.com/technology/2021/03/10/amazon-library-ebook-monopoly/"&gt;stopping
+    public libraries from lending e-books and
+    audiobooks&lt;/a&gt;. Amazon became powerful in e-book world by &lt;a
+    href="/philosophy/why-call-it-the-swindle.html"&gt;Swindle&lt;/a&gt;,
+    and is now misusing</em></ins></span> its <span class="removed"><del><strong>parent
+    company. This increases Facebook's</strong></del></span> power <span class="removed"><del><strong>over users,</strong></del></span> and <span class="removed"><del><strong>further
+    jeopardizes</strong></del></span> <span class="inserted"><ins><em>violates</em></ins></span> people's <span class="removed"><del><strong>privacy and security.&lt;/p&gt;
+
+    &lt;p&gt;Instead of WhatsApp you can use</strong></del></span> <span class="inserted"><ins><em>rights using</em></ins></span>
+    &lt;a
+    <span class="removed"><del><strong>href="https://directory.fsf.org/wiki/Jami"&gt;GNU Jami&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="https://www.defectivebydesign.org"&gt;Digital Restrictions
+    Management&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;The article is written in a way that endorses DRM in general,</em></ins></span> which
+    is
+    <span class="removed"><del><strong>free software and will not collect your data.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>unacceptable. &lt;a href="/proprietary/proprietary-drm.html"&gt;DRM is
+    an injustice to people&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 &lt;/ul&gt;
-
+<span class="inserted"><ins><em>&lt;p class="button right-align"&gt;
+&lt;a href="/proprietary/all.html"&gt;More items&hellip;&lt;/a&gt;&lt;/p&gt;</em></ins></span>
 &lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -323,7 +348,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020 
+&lt;p&gt;Copyright &copy; 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 
 Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
@@ -334,7 +359,7 @@ Commons Attribution 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/12/05 11:38:25 $
+$Date: 2021/04/26 13:32:15 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

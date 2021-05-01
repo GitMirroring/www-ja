@@ -173,6 +173,7 @@ education :=	dangers-of-proprietary-systems-in-online-teaching \
 		edu-team \
 		edu-why \
 		education \
+		how-i-fought-to-graduate-without-using-non-free-software \
 		remote-education-children-freedom-privacy-at-stake \
 		resisting-proprietary-software \
 		successful-resistance-against-nonfree-software \
@@ -681,7 +682,8 @@ press :=		2001-07-09-DotGNU-Mono \
 			2002-03-19-Affero \
 			press
 
-proprietary :=	malware-adobe \
+proprietary :=	all \
+		malware-adobe \
 		malware-amazon \
 		malware-apple \
 		malware-appliances \

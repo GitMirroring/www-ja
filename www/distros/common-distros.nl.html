@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/distros/po/common-distros.nl.po">
- https://www.gnu.org/distros/po/common-distros.nl.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/distros/common-distros.html"
- --><!--#set var="DIFF_FILE" value="/distros/po/common-distros.nl-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2018-01-01" -->
+<!--#set var="ENGLISH_PAGE" value="/distros/common-distros.en.html" -->
 
 <!--#include virtual="/server/header.nl.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -17,7 +12,6 @@ Foundation</title>
 
 <!--#include virtual="/distros/po/common-distros.translist" -->
 <!--#include virtual="/server/banner.nl.html" -->
-<!--#include virtual="/server/outdated.nl.html" -->
 <h2>Waarom we andere systemen niet aanbevelen</h2>
 
 <!--#include virtual="/licenses/fsf-licensing.nl.html" -->
@@ -68,6 +62,13 @@ onze aanbeveling.</p>
 <p>Arch heeft geen beleid over het blokkeren van niet-vrije software via hun
 normale kanalen, en niet-vrije blobs worden geleverd met hun kernel, Linux.</p>
 
+<!--
+<p>
+Instead of this nonfree distribution, use <a
+href="/distros/free-distros.html#for-pc">Parabola</a> or <a
+href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>,
+free distros which are made from it.</p>
+-->
 <h3 id="Canaima">Canaima</h3>
 
 <p>Canaima GNU/Linux is een distributie die is gemaakt door de overheid van
@@ -76,10 +77,10 @@ is, kan Canaima niet worden aangeraden vanwege niet-vrije software die
 meegeleverd wordt.</p>
 
 <p>Het hoofdmenu heeft een optie, &ldquo;niet-vrije software
-installeren&rdquo;, dat alle niet-vrije drivers installeert (zelfs die niet
-noodzakelijk zijn). De distributie bevat ook blobs voor de kernel, Linux, en
-nodigt uit om niet-vrije toepassingen te installeren, waaronder Flash
-Player.</p>
+installeren&rdquo;, dat alle niet-vrije drivers installeert (zelfs diegene
+niet noodzakelijk zijn). De distributie distribueert ook blobs voor de
+kernel, Linux, en vraagt om niet-vrije toepassingen te installeren,
+waaronder Flash Player.</p>
 
 <h3 id="CentOS">CentOS</h3>
 
@@ -94,28 +95,36 @@ we over het hoofd hebben gezien.</p>
 <p>Het Sociale Contract van Debian vermeldt als doel om Debian volledig van
 vrije software te maken en Debian houdt niet-vrije software consequent
 buiten het offici&euml;le Debian-systeem. Debian beheert echter ook een
-pakketbron met niet-vrije software. Volgens het Debian-project maakt deze
-software &ldquo;geen onderdeel uit van het Debian-systeem&rdquo;, maar de
-pakketbron is ge&iuml;nstalleerd op veel van de hoofdservers van het project
-en mensen kunnen deze niet-vrije pakketten aantreffen bij het doorbladeren
-van de online pakketverzameling en wiki van Debian.</p>
+pakketbron met niet-vrije software. Volgens het project maakt deze software
+&ldquo;geen onderdeel uit van het Debian-systeem&rdquo;, maar de pakketbron
+is ge&iuml;nstalleerd op veel van de servers van het project en mensen
+kunnen deze niet-vrije pakketten vinden bij het doorbladeren van de online
+pakketlijst en wiki van Debian.</p>
 
 <p>Er is ook een &ldquo;contrib&rdquo;-pakketbron; de pakketten erin zijn vrij,
 maar sommigen bestaan alleen maar om niet-vrije programma's te laden. Dit is
-helaas ook niet goed genoeg gescheiden van het hoofdsysteem van Debian. </p>
+helaas ook niet goed genoeg gescheiden van het hoofdsysteem van Debian.</p>
 
-<p>Eerdere versies van Debian bevatten niet-vrije blobs in Linux, de
-kernel. Sinds de uitgave van Debian 6.0 (&ldquo;squeeze&rdquo;) in februari
-2011 zijn deze blobs verwijderd uit het hoofdsysteem en verplaatst naar
-gescheiden pakketten in de niet-vrije pakketbron. Het probleem bestaat nog
-gedeeltelijk: de installatie beveelt in sommige situaties niet-vrije
-firmware-bestanden aan voor onderdelen in de machine.</p>
+<p>Debian is de enige algemene distributie die niet-vrije blobs weert. Het
+probleem is echter niet helemaal verdwenen. De niet-vrije firmware-bestanden
+zitten in de niet-vrije repository van Debian, waarnaar wordt verwezen in de
+documentatie op debian.org en worden soms aanbevolen tijdens installatie
+voor de aangesloten randapparatuur.</p>
 
-<p>De wiki van Debian bevat pagina's over het installeren van niet-vrije
-firmware.</p>
+<p>Ook vragen sommige vrije programma's die onderdeel zijn van Debian om
+niet-vrije programma's te installeren. Met name de Debian-versies van
+Firefox en Chromium raden het gebruik van niet-vrije plug-ins aan.</p>
+
+<p>Debian's wiki also includes pages about installing nonfree firmware.</p>
 
 <!-- https://wiki.debian.org/ATIProprietary -->
-
+<!--
+<p>
+Instead of this nonfree distribution, use one of the free distros
+which are made from it: <a
+href="/distros/free-distros.html#for-pc">gNewSense</a>, and <a
+href="/distros/free-distros.html#for-pc">PureOS</a>.</p>
+-->
 <h3 id="Fedora">Fedora</h3>
 
 <p>Fedora heeft een duidelijk beleid welke software kan worden bijgesloten in
@@ -138,8 +147,14 @@ bepaalde niet-vrije firmware toelaat in de distributie. Bovendien levert het
 software mee die is uitgebracht onder de originele Artistieke Licentie,
 terwijl dit een niet-vrije licentie is.</p>
 
-<p>Mandriva levert ook niet-vrije software door middel van aparte
-pakketbronnen.</p>
+<p>Mandriva levert ook niet-vrije software via aparte pakketbronnen.</p>
+
+<h3 id="Manjaro">Manjaro GNU/Linux</h3>
+
+<p>Manjaro heeft ook niet-vrije software in zijn distributiekanalen en heeft
+niet-vrije blobs in zijn kernel, Linux. Onder andere een commerci&euml;le
+office suite en spellen met DRM. De distributie raadt ook de installatie van
+niet-vrije stuurprogramma's aan.</p>
 
 <h3 id="Mint">Mint GNU/Linux</h3>
 
@@ -177,9 +192,9 @@ Slackware.</p>
 <p>SteamOS is een versie van GNU/Linux die wordt verspreid door Valve. Het
 bevat niet-vrije (private) software, waaronder de Steam-client en niet-vrije
 drivers. Steam gebruikt <a
-href="https://www.defectivebydesign.org/what_is_drm">digitaal beheer van
-beperkingen (DRM)</a> om beperkingen op te leggen op de software die het
-verspreidt, alsmede op de niet-vrije software die het promoot via de
+href="https://www.defectivebydesign.org/what_is_drm_digital_restrictions_management">digitaal
+beheer van beperkingen (DRM)</a> om beperkingen op te leggen op de software
+die het verspreidt, alsmede op de niet-vrije software die het promoot via de
 Steam-winkel.</p>
 
 <h3 id="SUSE">SUSE GNU/Linux Enterprise</h3>
@@ -196,11 +211,11 @@ bevat.</p>
 <h3 id="Ubuntu">Ubuntu GNU/Linux</h3>
 
 <p>Ubuntu levert specifieke pakketbronnen met niet-vrije software, en Canonical
-promoot en raadt deze niet-vrije software uitdrukkelijk aan onder de noemer
-Ubuntu in sommige distributiekanalen. Ubuntu biedt de optie aan om alleen
-vrije pakketten te installeren, wat betekent dat het ook de optie aanbiedt
-om ook niet-vrije pakketten te installeren. Daarnaast bevat Ubuntu's versie
-van Linux, de kernel, niet-vrije firmware-blobs.</p>
+promoot en raadt deze niet-vrije software  aan onder de Ubuntu-naam in hun
+distributiekanalen. Ubuntu biedt de optie aan om alleen vrije pakketten te
+installeren, wat betekent dat het ook de optie aanbiedt om ook niet-vrije
+pakketten te installeren. Daarnaast bevat Ubuntu's versie van Linux
+firmware-blobs.</p>
 
 <p>Het &ldquo;Ubuntu Software Center&rdquo; vermeldt niet-vrije (private) en
 vrije programma's op dezelfde lijst. Het is <a
@@ -227,6 +242,14 @@ schadelijk, dus na het verwijzen naar een pagina die die term gebruikt,
 moeten we het altijd afwijzen. Echter zegt dat niets over Ubuntu als
 GNU/Linux-distributie.</p>
 
+<!--
+<p>
+Instead of this nonfree distribution, use one of the free distros
+which are made from it: <a
+href="/distros/free-distros.html#for-pc">Dyne:bolic</a>, <a
+href="/distros/free-distros.html#for-pc">Trisquel</a>, and <a
+href="/distros/free-distros.html#for-pc">Ututo S</a>.</p>
+-->
 <h2>Enkele andere distributies</h2>
 
 <p>Hier behandelen we enkele welbekende of grote
@@ -261,6 +284,16 @@ praten niet over firmware-blobs.</p>
 niet-vrije binaire firmware die geladen kan worden door vrije
 stuurprogramma's.</p>
 
+<h3 id="ChromeOS">Chrome OS</h3>
+
+<p>Het centrale onderdeel van Chrome OS is de niet-vrije Chrome browser. Er kan
+ook andere niet-vrije software op staan.</p>
+
+<h3 id="e">/e/</h3>
+
+<p>/e/ (eerder: eelo) is een aangepaste versie van Android, die niet-vrije
+bibliotheken bevat.</p>
+
 <h3 id="Haiku">Haiku</h3>
 
 <p>Haiku bevat software die niet mag worden gewijzigd. Het bevat ook niet-vrije
@@ -282,7 +315,7 @@ stuurprogramma's voor Windows te faciliteren.</p>
 <div class="translators-notes">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.-->
- </div>
+<!-- --></div>
 </div>
 
 <!-- for id="content", starts in the include above -->
@@ -326,14 +359,17 @@ website.</p>
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
      document was modified, or published.
+     
      If you wish to list earlier years, that is ok too.
      Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
      years, as long as each year in the range is in fact a copyrightable
      year, i.e., a year in which the document was published (including
      being publicly visible on the web or in a revision control system).
+     
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2014, 2015, 2016, 2017 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020 Free Software
+Foundation, Inc.</p>
 
 <p>Deze pagina is uitgebracht onder een <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
@@ -349,7 +385,7 @@ href="//savannah.gnu.org/projects/www-nl">www-nl</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Bijgewerkt:
 
-$Date: 2019/07/27 16:51:43 $
+$Date: 2021/04/07 21:00:08 $
 
 <!-- timestamp end -->
 </p>

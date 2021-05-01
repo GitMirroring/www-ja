@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/html5-header.ru.html" -->
-<!-- Parent-Version: 1.92 -->
+<!-- Parent-Version: 1.96 -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 -->
 <!--#set var="DISTRO" value="$1"
@@ -50,7 +50,8 @@ h2.first { margin-top: .9em; }
 }
 .screenshot img {
    width: 32em; max-width: 98%; height: auto;
-   border: .2em solid #444;;
+   background: #444;
+   padding: .2em;
 }
 .screenshot p {
    margin: .2em 0 0;
@@ -58,6 +59,9 @@ h2.first { margin-top: .9em; }
 .thumbs {
    white-space: nowrap;
    overflow-x: auto;
+   padding-top: 1px;
+   background: #f7f7f7;
+   border: 1px solid #999;
 }
 .thumbs div {
    display: inline-block;
@@ -80,16 +84,16 @@ h2.first { margin-top: .9em; }
    font-weight: bold;
    text-decoration: none;
    padding: .4em .6em .5em;
-   color: #b02500;
+   color: #55b;
    background: white;
-   border: .1em solid #b02500;
+   border: .1em solid #55b;
    border-radius: .3em;
 }
 .btn-left a[href]:hover, .btn-right a[href]:hover {
    text-decoration: none;
-   color: #a42e2b;
-   background: #f6e5e1;
-   border-color: #a42e2b;
+   color: #33c;
+   background: #ebebff;
+   border-color: #55b;
 }
 .btn-left {
    float: left;
@@ -101,30 +105,33 @@ h2.first { margin-top: .9em; }
 }
 .btn-right a { margin-left: .7em; }
 
-.first-column p.back {
+.first-column .button {
    margin-bottom: 0;
 }
-
 .second-column .emph-box {
    margin-top: 2.3em;
 }
-.second-column .emph-box.white {
-   background: white;
+.second-column .emph-box.color1 {
+   background: #f6f6ff;
+   background: linear-gradient(#eef, white);
 }
-.second-column .emph-box.beige {
-   background: #faf8ed;
+.second-column .emph-box.color2 {
+   background: #eff;
+   background: linear-gradient(#dff, white);
 }
 .second-column .emph-box .back {
    margin-top: 1em;
 }
+.emph-box h3 { font-size: 1.4em; }
 h3 img {
    height: .8em;
    vertical-align: middle;
    padding: 0 .5em .2em;
+   background: none;
 }
 #blurb h4 {
    text-align: left;
-   font-size: 1.5em;
+   font-size: 1.4em;
    margin-top: .4em;
 }
 #blurb h4 img {
@@ -162,6 +169,7 @@ h3 img {
    padding: 0 3% 2em;
    margin: 0;
 }
+
 video track a[href] { color: white; }
 
 @media (min-width: 60em) {
@@ -203,7 +211,6 @@ video track a[href] { color: white; }
 
 </style>
 
-<!--#include virtual="/server/fs-gang-definitions.html" -->
 <!--#include virtual="/po/home.translist" -->
 <!--#include virtual="/server/banner.ru.html" -->
 <p class="no-display">GNU&nbsp;&mdash; единственная операционная система, разработанная специально
@@ -215,15 +222,15 @@ video track a[href] { color: white; }
 
 <div style="max-width: 40em; margin: 2.3em auto 0">
 <video width="100%" controls="controls" crossorigin="anonymous"
-poster="https://static.fsf.org/nosvn/videos/fight-to-repair/thumbnails/FTR_David_Bike1_meme_7.jpeg">
+poster="https://static.gnu.org/nosvn/videos/fight-to-repair/thumbnails/FTR_David_Bike1_meme_7.jpeg">
 
-<source src="https://static.fsf.org/nosvn/videos/fight-to-repair/videos/Fight-to-Repair-720p.webm" type="video/webm" />
-<source src="https://static.fsf.org/nosvn/videos/fight-to-repair/videos/Fight-to-Repair-720p.ogv"  type="video/ogg" />
-<source src="https://static.fsf.org/nosvn/videos/fight-to-repair/videos/Fight-to-Repair-720p.mp4"  type="video/mp4" />
+<source src="https://static.gnu.org/nosvn/videos/fight-to-repair/videos/Fight-to-Repair-720p.webm" type="video/webm" />
+<source src="https://static.gnu.org/nosvn/videos/fight-to-repair/videos/Fight-to-Repair-720p.ogv"  type="video/ogg" />
+<source src="https://static.gnu.org/nosvn/videos/fight-to-repair/videos/Fight-to-Repair-720p.mp4"  type="video/mp4" />
 
-<track kind="subtitles" label="английские" srclang="en" src="https://static.fsf.org/nosvn/videos/fight-to-repair/captions/fight-to-repair_en.vtt" default="default" />
-<track kind="subtitles" label="персидские" srclang="fa" src="https://static.fsf.org/nosvn/videos/fight-to-repair/captions/fight-to-repair_fa.vtt" />
-<track kind="subtitles" label="французские" srclang="fr" src="https://static.fsf.org/nosvn/videos/fight-to-repair/captions/fight-to-repair_fr.vtt" />
+<track kind="subtitles" label="английские" srclang="en" src="https://static.gnu.org/nosvn/videos/fight-to-repair/captions/fight-to-repair_en.vtt" default="default" />
+<track kind="subtitles" label="персидские" srclang="fa" src="https://static.gnu.org/nosvn/videos/fight-to-repair/captions/fight-to-repair_fa.vtt" />
+<track kind="subtitles" label="французские" srclang="fr" src="https://static.gnu.org/nosvn/videos/fight-to-repair/captions/fight-to-repair_fr.vtt" />
 <track kind="subtitles" label="бразильские" srclang="pt-br" src="/server/banners/fight-to-repair_pt-br.vtt" />
 </video>
 </div>
@@ -442,14 +449,13 @@ href="/software/hurd/hurd.html">Hurd</a>, начались в 1990&nbsp;году
 начала работ над Linux). Добровольцы продолжают развивать Hurd, поскольку
 это представляет технический интерес.</p>
 
-<p class="back"><a href="/gnu/gnu.html">Другие сведения</a></p>
+<p class="button right-align"><a href="/gnu/gnu.html">Другие сведения</a></p>
 </div>
 
 <!-- /first-column -->
-<div class="second-column" role="complementary" aria-describedby="petititon,
-newsfeed, take action, priority projects, maintainers needed, etc.">
+<div class="second-column" role="complementary">
 
-<div class="emph-box beige">
+<div id="petition" class="emph-box color1">
 <p><strong>Проект GNU поддерживает петицию Фонда свободного программного
 обеспечения, призывающую администрацию учебных заведений по всему миру
 прекратить требовать от студентов работы с несвободными программами. <a
@@ -457,14 +463,14 @@ href="https://my.fsf.org/give-students-userfreedom">Подпиши петици�
 свободу в классе</a></strong>.</p>
 </div>
 
-<div class="emph-box beige">
+<div id="kind-comm" class="emph-box color2">
 <p><strong>Проект GNU настоятельно призывает сообщество общаться дружелюбно,
 приветливо и доброжелательно. См. <a
 href="/philosophy/kind-communication.html"> Рекомендации GNU по общению в
 проекте</a></strong>.</p>
 </div>
 
-<div id="Flashes" class="emph-box white">
+<div id="Flashes" class="emph-box color1">
 <h3><a href="https://planet.gnu.org/">GNU на планете:</a> <a
 href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="Лента новостей" /></a></h3>
@@ -474,7 +480,7 @@ alt="Лента новостей" /></a></h3>
 </div>
 </div>
 
-<div id="Action" class="emph-box beige">
+<div id="Action" class="emph-box color2">
 <h3>Действуйте!</h3>
 
 <ul>
@@ -500,7 +506,7 @@ href="/server/takeaction.html#swpat">в Европе</a>.</li>
 <p class="back"><a href="/server/takeaction.html">Другая деятельность</a></p>
 </div>
 
-<div id="unmaint" class="emph-box beige">
+<div id="unmaint" class="emph-box color1">
 <p><strong>Могли бы вы помочь в какой-нибудь из этих <a
 href="//www.fsf.org/campaigns/priority-projects/">приоритетных
 областей</a>?</strong> </p>
@@ -536,7 +542,7 @@ href="/software/xboard/">xboard</a>.</li>
 <p>Подробности см. на страницах сайтов пакетов.</p>
 </div>
 
-<div id="blurb" class="emph-box white">
+<div id="blurb" class="emph-box color2">
 <p><strong><a href="/software/recent-releases.html">Последние выпуски
 GNU</a></strong></p>
 
@@ -572,7 +578,6 @@ href="http://www.fsfla.org/">Латинской Америке</a>, <a
 href="http://fsf.org.in/">Индии</a><br />
 Присоединяйтесь к ним!</p>
 
-<!--#include virtual="/server/fs-gang.ru.html" -->
 <div id="footer" role="contentinfo">
 <div class="unprintable">
 
@@ -639,7 +644,7 @@ Creative Commons Attribution-NoDerivs (<em>Атрибуция&nbsp;&mdash; Бе�
 <p class="unprintable"><!-- timestamp start -->
 Обновлено:
 
-$Date: 2021/03/15 13:39:11 $
+$Date: 2021/04/28 23:59:52 $
 
 <!-- timestamp end -->
 </p>
