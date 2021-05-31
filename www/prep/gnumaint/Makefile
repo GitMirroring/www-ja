@@ -1,4 +1,4 @@
-# $Id: Makefile,v 1.64 2019/05/11 11:21:15 ineiev Exp $
+# $Id: Makefile,v 1.65 2021/05/13 08:33:32 th_g Exp $
 # Copyright 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015,
 #  2019 Free Software Foundation, Inc.
 #
@@ -18,6 +18,7 @@ html-update html: pkgblurbs.txt
 	gm generate logos html    >$(gw)/graphics/allgnupkgs.html
 	gm generate manual html   >$(gw)/manual/allgnupkgs.html
 	gm generate packages html >$(gw)/software/allgnupkgs.html
+	gm generate oldpackages html >$(gw)/software/oldgnupkgs.html
 	gm generate blurbs html   >$(gw)/server/home-pkgblurbs.html
 
 html-diff:

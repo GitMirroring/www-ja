@@ -1,6 +1,6 @@
 <!--#set var="ENGLISH_PAGE" value="/graphics/graphics.en.html" -->
 
-<!--#include virtual="/server/header.es.html" -->
+<!--#include virtual="/server/html5-header.es.html" -->
 <!-- Parent-Version: 1.96 -->
 <!--#if expr="$QUERY_STRING = /theme=([^&#]+)/"
 -->
@@ -236,6 +236,33 @@ este sitio.</p>
 <table class="gnu-art">
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" -->
+<tr><td><a href="/graphics/goschler-its-me-and-gnu.html">
+    <img src="/graphics/icons/goschler-flower-fractal.80.png"
+         alt="&nbsp;[Flower fractal]&nbsp;" /></a></td>
+    <td>Mayo de 2021: It's Me and GNU<br />
+    <small>de Stefan Goschler</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" -->
+<tr><td><a href="/graphics/sventsitsky-sadgnu.html">
+    <img src="/graphics/icons/sventsitsky-sadgnu.80.png"
+         alt="&nbsp;[GNU y Tux tristes]&nbsp;" /></a></td>
+    <td>Mayo de 2021: GNU y Tux tristes<br />
+    <small>de Nadia Sventsitsky</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/sevinc-gnu-watercolor.html">
+    <img src="/graphics/icons/sevinc-gnu-watercolor.80.png"
+         alt="&nbsp;[Cabeza de GNU a acuarela]&nbsp;" /></a></td>
+    <td>Mayo de 2021: Acuarela de mascota GNU<br />
+    <small>de Uzay Onat Sevinç</small></td></tr>
+<!--#endif
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(logo|banner|svg|)$/" -->
@@ -689,7 +716,7 @@ libre</i><br />
     <img src="/graphics/icons/gnu-and-tux-icon.80.png"
          alt="&nbsp;[Gnu and Tux icon]&nbsp;" /></a></td>
     <td>Icono Gnu y Tux<br />
-    <small>de Sventsitskaya Nadezda</small></td></tr>
+    <small>de Nadia Sventsitsky</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
@@ -855,6 +882,15 @@ libre</i><br />
 <!--#endif
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" -->
+<tr><td><a href="/graphics/goschler-its-me-and-gnu.html">
+    <img src="/graphics/icons/goschler-flower-fractal.80.png"
+         alt="&nbsp;[Flower fractal]&nbsp;" /></a></td>
+    <td>It's Me and GNU<br />
+    <small>de Stefan Goschler</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/groff-head.html">
     <img src="/graphics/icons/groff-head.80.png"
@@ -964,15 +1000,6 @@ libre]&nbsp;" /></a></td>
     <small>del Nevrax Design Team</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME = /^(gnuhead|tux|)$/
-               && $TYPE  = /^(icon|)$/" -->
-<tr><td><a href="/graphics/gnu-and-tux-icon.html">
-    <img src="/graphics/icons/gnu-and-tux-icon.80.png"
-         alt="&nbsp;[Gnu and Tux icon]&nbsp;" /></a></td>
-    <td>Icono Gnu y Tux<br />
-    <small>de Sventsitskaya Nadezda</small></td></tr>
-<!--#endif
--->
 <!--#if expr="$THEME = /^(gnuhead|)$/
               && $TYPE  = /^(banner|logo|)$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
@@ -1073,6 +1100,15 @@ libre]&nbsp;" /></a></td>
 <!--#endif
 -->
 <!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|)$/" -->
+<tr><td><a href="/graphics/sevinc-gnu-watercolor.html">
+    <img src="/graphics/icons/sevinc-gnu-watercolor.80.png"
+         alt="&nbsp;[Cabeza de GNU a acuarela]&nbsp;" /></a></td>
+    <td>Acuarela de mascota GNU<br />
+    <small>de Uzay Onat Sevinç</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(logo|)$/" -->
 <tr><td><a href="/graphics/skwetu-gnu-logo.html">
     <img src="/graphics/icons/skwetu-gnu-logo.80.png"
@@ -1142,6 +1178,15 @@ libre]&nbsp;" /></a></td>
          alt="&nbsp;[Simplified GNU Head]&nbsp;" /></a></td>
     <td>Cabeza GNU simplificada<br />
     <small>de Sven H.</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" -->
+<tr><td><a href="/graphics/sventsitsky-sadgnu.html">
+    <img src="/graphics/icons/sventsitsky-sadgnu.80.png"
+         alt="&nbsp;[GNU y Tux tristes]&nbsp;" /></a></td>
+    <td>GNU y Tux tristes<br />
+    <small>de Nadia Sventsitsky</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME = /^(gnu|)$/
@@ -1437,12 +1482,10 @@ href="https://web.archive.org/web/20110513011151/http://graphics.rootmode.com/">
 
 <p class="button"><a href="#select">Back to selection form</a></p>
 
-<!-- RT #902381 -->
-<!-- 2019-06-23 - offline since May 3rd.
-<p id="openclipart">
-You can also find GNU-related public domain graphics at
-<a href="https://openclipart.org/search/?query=GNU">openclipart.org</a>.</p>
--->
+<p id="openclipart">Puede encontrar gráficos relacionados con GNU y que están en el de dominio
+público en <a
+href="https://openclipart.org/search/?query=GNU">openclipart.org</a>.</p>
+
 <div class="translators-notes">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.-->
@@ -1517,7 +1560,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2021/04/30 09:12:07 $
+$Date: 2021/05/08 11:59:35 $
 
 <!-- timestamp end -->
 </p>

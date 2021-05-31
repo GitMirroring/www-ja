@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/education/education.en.html" -->
 
-<!--#include virtual="/server/html5-header.ml.html" -->
-<!-- Parent-Version: 1.92 -->
+<!--#include virtual="/server/header.ml.html" -->
+<!-- Parent-Version: 1.96 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 
@@ -9,34 +9,31 @@
 <title>സ്വതന്ത്ര സോഫ്റ്റ്‌വെയറും വിദ്യാഭ്യാസവും - ഗ്നു സംരംഭം - സ്വതന്ത്ര
 സോഫ്റ്റ്‌വെയര്‍ പ്രസ്ഥാനം</title>
 <link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
-<style type="text/css" media="screen">
-<!--
+<style type="text/css" media="screen"><!--
 #video-container {
-   width: 40em; max-width: 100%;
-   margin: 1.5em auto;
+   width: 37.7em; max-width: 100%;
+   margin: 2em auto;
 }
 #video-container p { text-align: justify; }
+#video-container .emph-box {
+   font-size: smaller;
+   margin-top: 0;
+}
 #rms-movie { width: 100%; }
+.edu-note { width: 37.7em; }
+.table { text-align: center; }
+.table ul { display: inline-block; margin: auto; text-align: left; }
+.table ul, .edu-note { text-align: left; }
+.table ul, .table ul li:first-child { margin-top: 0; }
 @media (min-width: 48em) {
-   #content .edu-note {
-      float: right;
-      max-width: 40%;
-      margin: 3.2em 0 2.5em 1.5em;
+   .table { display: table; margin-bottom: 1.5em; }
+   .table ul, .edu-note {
+      display: table-cell;
+      vertical-align: middle;
    }
-}-->
-<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
-<!--
-@media (min-width: 48em) {
-   #content .edu-note {
-      float: left;
-      margin: 3.4em 1.5em 2.5em 0;
-   }
-}-->
-<!--#endif -->
-
-
-
-
+   .edu-note { width: 45%; max-width: 45%; padding-left: 2em; }
+}
+-->
 </style>
 
 <!--#include virtual="/education/po/education.translist" -->
@@ -154,15 +151,8 @@ href="/education/misc/edu-misc.html#subtitles-rms-education">മറ്റു
 <!-- /.emph-box -->
 </div>
 
-<div class="edu-note"><p>
-സ്വതന്ത്രവും വിദ്യാഭ്യാസപരവുമായ ഗെയിമുകൾ, അല്ലെങ്കിൽ വിദ്യാഭ്യാസ
-ആവശ്യങ്ങൾക്കുപയോഗിയ്ക്കാൻ കഴിയുന്ന സ്വതന്ത്ര ഗെയിമുകളെ കുറിച്ചുള്ള വിവരങ്ങൾ
-എന്നിവ ഞങ്ങൾ തിരയുന്നു. <a
-href="mailto:education@gnu.org">&lt;education@gnu.org&gt;</a> എന്ന
-വിലാസത്തിൽ ബന്ധപ്പെടുക.
-</p></div>
-
 <h3 id="indepth">കൂടുതൽ ആഴത്തിൽ</h3>
+<div class="table">
 <ul>
 <li>വിദ്യാഭ്യാസ സ്ഥാപനങ്ങളിൽ സ്വതന്ത്രസോഫ്റ്റ്‌വെയര്‍ മാത്രം ഉപയോഗിക്കേണ്ടതു് <a
 href="/education/edu-why.html">എന്തുകൊണ്ടെന്നതിന്റെ കാരണങ്ങൾ</a> അറിയുക.</li>
@@ -174,6 +164,15 @@ href="/education/edu-schools.html">വിദ്യാലയങ്ങളില്
 <li><a href="/education/edu-system-india.html">ഇന്ത്യയിലെ വിദ്യാഭ്യാസ
 സമ്പ്രദായം</a> എന്ന വിഷയത്തിൽ ഡോ.വി.ശശി കുമാർ എഴുതിയ ഒരു ലേഖനം.</li>
 </ul>
+
+<div class="edu-note"><p>
+സ്വതന്ത്രവും വിദ്യാഭ്യാസപരവുമായ ഗെയിമുകൾ, അല്ലെങ്കിൽ വിദ്യാഭ്യാസ
+ആവശ്യങ്ങൾക്കുപയോഗിയ്ക്കാൻ കഴിയുന്ന സ്വതന്ത്ര ഗെയിമുകളെ കുറിച്ചുള്ള വിവരങ്ങൾ
+എന്നിവ ഞങ്ങൾ തിരയുന്നു. <a
+href="mailto:education@gnu.org">&lt;education@gnu.org&gt;</a> എന്ന
+വിലാസത്തിൽ ബന്ധപ്പെടുക.
+</p></div>
+</div>
 </div>
 
 <div class="translators-notes">
@@ -184,7 +183,7 @@ href="/education/edu-schools.html">വിദ്യാലയങ്ങളില്
 
 <!--#include virtual="/education/education-menu.ml.html" -->
 <!--#include virtual="/server/footer.ml.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>എഫ്.എസ്.എഫിനെ കുറിച്ചും ഗ്നുവിനെ കുറിച്ചുമുള്ള ചോദ്യങ്ങളും സംശയങ്ങളും ദയവായി
@@ -220,7 +219,8 @@ href="/server/standards/README.translations.html">Translations README</a>
 നോക്കുക.</p>
 </div>
 
-<p>Copyright &copy; 2011, 2012, 2014, 2016, 2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2011, 2012, 2014, 2016, 2020, 2021 സ്വതന്ത്ര സോഫ്റ്റ്‍വെയർ
+പ്രസ്ഥാനം, Inc.</p>
 
 <p>ഈ താളു് <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">ക്രിയേറ്റീവ് കോമണ്‍സ്
@@ -237,11 +237,12 @@ href="http://creativecommons.org/licenses/by-nd/4.0/">ക്രിയേറ്�
 <p class="unprintable"><!-- timestamp start -->
 പുതുക്കിയതു്:
 
-$Date: 2021/02/02 16:32:06 $
+$Date: 2021/05/26 21:36:28 $
 
 <!-- timestamp end -->
 </p>
 </div>
 </div>
+<!-- for class="inner", starts in the banner include -->
 </body>
 </html>

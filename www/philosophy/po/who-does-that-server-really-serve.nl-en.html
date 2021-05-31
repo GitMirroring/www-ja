@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.79 -->
+<!-- Parent-Version: 1.86 -->
 <title>Who Does That Server Really Serve?
 - GNU Project - Free Software Foundation</title>
 
@@ -15,13 +15,13 @@ in <a href="http://www.bostonreview.net/richard-stallman-free-software-DRM">
 Boston Review</a>.)</p></blockquote>
 
 <p><strong>On the Internet, proprietary software isn't the only way to
-lose your freedom.  Service as a Software Substitute, or SaaSS, is
+lose your computing freedom.  Service as a Software Substitute, or SaaSS, is
 another way to give someone else power over your computing.</strong></p>
 
-<p>The basic point is, you can have control over a program someone else
-wrote (if it's free), but you can never have control over a service
-someone else runs, so never use a service where in principle a program
-would do.</p>
+<p>The basic point is, you can have control over a program someone
+else wrote (if it's free), but you can never have control over a
+service someone else runs, so never use a service where in principle
+running a program would do.</p>
 
 
 <p>SaaSS means using a service implemented by someone else as a
@@ -66,18 +66,36 @@ have to reject that too.</p>
 <p>Service as a Software Substitute (SaaSS) means using a service as a
 substitute for running your copy of a program.  Concretely, it means
 that someone sets up a network server that does certain computing
-tasks&mdash;for instance, modifying a photo, translating text into
-another language, etc.&mdash;then invites users to do computing via
-that server.  A user of the server would send her data to the server,
-which does <em>her own computing</em> on the data thus provided, then
-sends the results back to her or acts directly on her behalf.</p>
+activities&mdash;for instance, modifying a photo, translating text into
+another language, etc.&mdash;then invites users to let that server do
+<em>their own computing</em> for them.  As a user of the server, you
+would send your data to the server, which does that computing
+activity on the data thus provided, then sends the results back
+to you or else acts directly on your behalf.</p>
 
-<p>The computing is <em>her own</em> because, by assumption, she
-could, in principle, have done it by running a program on her own
-computer (whether or not that program is available to her at
-present).  In cases where this assumption is not so, it isn't SaaSS.</p>
+<p>What does it mean to say that a given computing activity
+is <em>your own</em>?  It means that no one else is inherently
+involved in it.  To clarify the meaning of &ldquo;inherently
+involved&rdquo;, we present a thought experiment.  Suppose that any
+free software you might need for the job is available to you, and
+whatever data you might need, as well as computers of whatever speed,
+functionality and capacity might be required.  Could you do this
+particular computing activity entirely within those computers, not
+communicating with anyone else's computers?</p>
 
-<p>These servers wrest control from the users even more inexorably
+<p>If you could, then the activity is <em>entirely your own</em>.  For
+your freedom's sake, you deserve to control it.  If you do it by
+running free software, you do control it.  However, doing it via
+someone else's service would give that someone else control over your
+computing activity.  We call that scenario SaaSS, and we say it is
+unjust.</p>
+
+<p>By contrast, if for fundamental reasons you couldn't possibly do
+that activity in your own computers, then the activity isn't entirely
+your own, so the issue of SaaSS is not applicable to that activity.
+In general, these activities involve communication with others.</p>
+
+<p>SaaSS servers wrest control from the users even more inexorably
 than proprietary software.  With proprietary software, users typically
 get an executable file but not the source code.  That makes it hard to
 study the code that is running, so it's hard to determine what the
@@ -115,7 +133,8 @@ leaked from there</a>.
 point where future SaaSS services might be constructed to be unable to
 understand some of the data that users send them.  Such
 services <em>could</em> be set up not to snoop on users; this does not
-mean they <em>will</em> do no snooping.</p>
+mean they <em>will</em> do no snooping.  Also, snooping is only one
+among the secondary injustices of SaaSS.</p>
 
 <p>Some proprietary operating systems have a universal back door,
 permitting someone to remotely install software changes.  For
@@ -200,7 +219,7 @@ to do your own computing on data provided by you.</p>
 &ldquo;open&rdquo; and &ldquo;free&rdquo;.  Source code that is open
 source <a href="/philosophy/free-open-overlap.html">is, nearly always,
 free</a>.  However, the idea of
-an <a href="http://opendefinition.org/software-service">&ldquo;open
+an <a href="https://opendefinition.org/ossd/">&ldquo;open
 software&rdquo; service</a>, meaning one whose server software is open
 source and/or free, fails to address the issue of SaaSS.</p>
 
@@ -352,6 +371,10 @@ yours.</p>
 if you had the server at home, but that is a separate issue from
 SaaSS.</p>
 
+<p>This kind of server rental is sometimes called &ldquo;IaaS,&rdquo;
+but that term fits into a conceptual structure that downplays the issues
+that we consider important.</p>
+
 <h3>Dealing with the SaaSS Problem</h3>
 
 <p>Only a small fraction of all web sites do SaaSS; most don't raise
@@ -450,7 +473,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2010, 2013, 2015, 2016 Richard Stallman</p>
+<p>Copyright &copy; 2010, 2013, 2015, 2016, 2018, 2020 Richard Stallman</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -460,10 +483,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2016/11/18 07:33:05 $
+$Date: 2021/05/31 17:59:37 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

@@ -77,29 +77,38 @@ trouble to identify the nontrivial nonfree programs and block them.
 However, even in the free software community most users are not aware
 of this issue; the browsers' silence tends to conceal it.</p>
 
-<p>It is possible to release a JavaScript program as free software, by
+<p>To be clear, the language JavaScript is not inherently better or worse 
+for users' freedom than any other language.
+It is possible to release a JavaScript program as free software, by
 distributing the source code under a free software license.  If the
 program is self-contained&mdash;if its functioning and purpose are
 independent of the page it came in&mdash;that is fine; you can copy it
 to a file on your machine, modify it, and visit that file with a
-browser to run it.  But that is an unusual case.</p>
+browser to run it.  It's even possible to package it for installation
+just like other free programs and invocation with a shell command.
+These programs present no special moral issue different from those
+of C programs.</p>
 
-<p>In the usual case, JavaScript programs are meant to work with a
+<p>The issue of the JavaScript trap applies when the JavaScript
+program comes along with a web page that users visit.
+Those JavaScript programs are written to work with a
 particular page or site, and the page or site depends on them to
-function.  Then another problem arises: even if the program's source
+function.</p>
+
+<p>Suppose you copy and modify the page's JavaScript code.
+Then another problem arises: even if the program's source
 is available, browsers do not offer a way to run your modified version
 instead of the original when visiting that page or site.  The effect
 is comparable to tivoization, although in principle not quite so hard
 to overcome.</p>
 
 <p>JavaScript is not the only language web sites use for programs sent
-to the user.  Flash supports programming through an extended variant
-of JavaScript; if we ever have a sufficiently complete free Flash
-player, we will need to deal with the issue of nonfree Flash programs.
-Silverlight seems likely to create a problem similar to Flash, except
-worse, since Microsoft uses it as a platform for nonfree codecs.  A
-free replacement for Silverlight does not do the job for the free
-world unless it normally comes with free replacement codecs.</p>
+to the user.  Flash supported programming through an extended variant
+of JavaScript, but that is a thing of the past.  Microsoft Silverlight
+seems likely to create a problem similar to Flash, except worse, since
+Microsoft uses it as a platform for nonfree codecs.  A free
+replacement for Silverlight does not do the job adequately for the
+free world unless it normally comes with free replacement codecs.</p>
 
 <p>Java applets also run in the browser, and raise similar issues.  In
 general, any sort of applet system poses this sort of problem.  Having
@@ -282,7 +291,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019 Richard Stallman</p>
+<p>Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019, 2021 Richard Stallman</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -292,7 +301,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/12/30 12:08:32 $
+$Date: 2021/05/31 10:30:23 $
 <!-- timestamp end -->
 </p>
 </div>

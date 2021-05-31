@@ -10,8 +10,9 @@ span.removed { background-color: #f22; color: #000; }
 span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
-&lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.90</em></ins></span> --&gt;
+&lt;!--#include <span class="removed"><del><strong>virtual="/server/header.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/html5-header.html"</em></ins></span> --&gt;
+&lt;!-- <span class="inserted"><ins><em>This page is derived from /server/standards/boilerplate.html</em></ins></span>
+     Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.96</em></ins></span> --&gt;
 &lt;title&gt;Various Licenses and Comments about Them
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/licenses/po/license-list.translist" --&gt;
@@ -20,11 +21,18 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--
 /* These statements are commented out in HTML to
    make them untranslatable.  */
-div.toc { margin-bottom: 1em; }
+<span class="removed"><del><strong>div.toc</strong></del></span>
+<span class="inserted"><ins><em>.toc</em></ins></span> { margin-bottom: 1em; }
 .toc ul { font-weight: normal; }
-.toc &gt; ul { font-weight: bold; list-style: none; }
+.toc &gt; ul <span class="inserted"><ins><em>&gt; li</em></ins></span> {
+   <span class="inserted"><ins><em>display: inline-block; width: 100%;</em></ins></span>
+   font-weight: bold; <span class="removed"><del><strong>list-style: none;</strong></del></span>
+<span class="inserted"><ins><em>}
+.toc a { display: block;</em></ins></span> }
 #fsf-licensing { margin: 1em auto; }
-p.back { margin-top: 2em; }
+<span class="removed"><del><strong>p.back</strong></del></span>
+<span class="inserted"><ins><em>.short-lines</em></ins></span> { <span class="removed"><del><strong>margin-top: 2em;</strong></del></span> <span class="inserted"><ins><em>width: 47em; max-width: 100%;</em></ins></span> }
+
 /* Definitions for color-coded border */
 dl.green, dl.orange, dl.red, dl.blue, dl.purple {
    padding-left: 1em;
@@ -42,29 +50,31 @@ dl.purple { border-left: .4em groove purple; }
 #legend { display: none; }
 /* Enable legend for CSS2+ browsers. */
 @media print,screen {
-div#legend { display: block; }
+<span class="removed"><del><strong>div#legend</strong></del></span>
+<span class="inserted"><ins><em>#legend</em></ins></span> { display: block; }
 }
 #legend {
    float: left;
+   <span class="inserted"><ins><em>font-size: .875em;</em></ins></span>
    max-width: 92%;
    padding: 1.2em 4%;
    margin: 1.5em 0;
-   background: #f5f5f5;
+   background: <span class="removed"><del><strong>#f5f5f5;</strong></del></span> <span class="inserted"><ins><em>#f4f4f4;</em></ins></span>
    border: 1px solid #bbb; 
 }
-#legend blockquote {
+<span class="removed"><del><strong>#legend blockquote {
    font-style: normal;
-}
+}</strong></del></span>
 @media (min-width: 48em) {
    #fsf-licensing {
-      margin: 1.7em  0 2em 2em;
+      margin: <span class="removed"><del><strong>1.7em</strong></del></span> <span class="inserted"><ins><em>1.8em</em></ins></span>  0 2em 2em;
    }
    #legend {
       float: right;
       width: 20em;
-      max-width: 40%;
+      max-width: <span class="removed"><del><strong>40%;</strong></del></span> <span class="inserted"><ins><em>30%;</em></ins></span>
       padding: 1.2em;
-      margin: 1.6em 0 2em 1.5em;
+      margin: <span class="removed"><del><strong>1.6em</strong></del></span> <span class="inserted"><ins><em>2em</em></ins></span> 0 2em 1.5em;
    }
 }
 #legend dl { margin: 1em 0 0 0; }
@@ -105,13 +115,16 @@ div#legend { display: block; }
 &lt;/style&gt;
 
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;h2&gt;Various Licenses and Comments about Them&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Various</strong></del></span>
+<span class="inserted"><ins><em>&lt;h2 class="c"&gt;Various</em></ins></span> Licenses and Comments about Them&lt;/h2&gt;
 
 &lt;div class="toc"&gt;
 
-&lt;h3 id="TableOfContents"&gt;Table of Contents&lt;/h3&gt;
+&lt;h3 <span class="removed"><del><strong>id="TableOfContents"&gt;Table</strong></del></span> <span class="inserted"><ins><em>id="TableOfContents" class="no-display"&gt;Table</em></ins></span> of Contents&lt;/h3&gt;
 
-&lt;ul&gt;
+<span class="removed"><del><strong>&lt;ul&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;ul class="columns"&gt;</em></ins></span>
 &lt;li&gt;&lt;a href="#Introduction"&gt;Introduction&lt;/a&gt;&lt;/li&gt;
 
 &lt;li&gt;&lt;a href="#SoftwareLicenses"&gt;Software Licenses&lt;/a&gt;
@@ -206,9 +219,9 @@ developers.  We will do our best to help you find an existing free
 software license that meets your needs.&lt;/p&gt;
 
 &lt;p&gt;If you are wondering what license a particular software package is
-  using, please visit the &lt;a <span class="removed"><del><strong>href="http://directory.fsf.org"&gt;Free</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org"&gt;Free</em></ins></span>
-  Software <span class="removed"><del><strong>Directory&lt;/a&gt;. 
-The Free Software Directory catalogues over 6000</strong></del></span> <span class="inserted"><ins><em>Directory&lt;/a&gt;, which catalogs thousands of</em></ins></span> free software
+  using, please visit the &lt;a <span class="removed"><del><strong>href="http://directory.fsf.org"&gt;Free Software Directory&lt;/a&gt;. 
+The Free</strong></del></span> <span class="inserted"><ins><em>href="https://directory.fsf.org"&gt;Free</em></ins></span>
+  Software <span class="removed"><del><strong>Directory catalogues over 6000</strong></del></span> <span class="inserted"><ins><em>Directory&lt;/a&gt;, which catalogs thousands of</em></ins></span> free software
   packages and their licensing information.&lt;/p&gt;
 
 
@@ -221,7 +234,8 @@ The Free Software Directory catalogues over 6000</strong></del></span> <span cla
 &lt;dl class="blue"&gt;&lt;dt&gt;&lt;/dt&gt;&lt;dd&gt;&lt;/dd&gt;&lt;/dl&gt;
 &lt;/div&gt;
 
-&lt;div class="big-section"&gt;
+&lt;div <span class="inserted"><ins><em>class="short-lines"&gt;
+&lt;div</em></ins></span> class="big-section"&gt;
 &lt;h3 id="SoftwareLicenses"&gt;
      Software Licenses&lt;/h3&gt;
 &lt;/div&gt;
@@ -682,15 +696,14 @@ recommendations&lt;/a&gt; that we suggest you follow.&lt;/p&gt;&lt;/dd&gt;
 &lt;p&gt;This license <span class="removed"><del><strong>is sometimes also known as the OpenBSD License,
 although there is one minor difference between the two licenses. The
 OpenBSD license was updated to remove the ambiguous term:
-&quot;and/or&quot;. The ISC license provides</strong></del></span> <span class="inserted"><ins><em>had an unfortunate wording choice: it provided</em></ins></span> recipients with
-<span class="removed"><del><strong>&quot;Permission</strong></del></span> <span class="inserted"><ins><em>&ldquo;Permission</em></ins></span> to use, copy, modify, <span class="removed"><del><strong>and/or</strong></del></span> <span class="inserted"><ins><em>and</em></ins></span> distribute this
+&quot;and/or&quot;. The ISC license provides recipients with
+&quot;Permission</strong></del></span> <span class="inserted"><ins><em>had an unfortunate wording choice: it provided recipients with &ldquo;Permission</em></ins></span> to use, copy, modify, <span class="removed"><del><strong>and/or</strong></del></span> <span class="inserted"><ins><em>and</em></ins></span> distribute this
 <span class="removed"><del><strong>software&hellip;&quot;, whereas the OpenBSD license provides
 recipients with &quot;Permission to use, copy, modify, and
 distribute&hellip;&quot;. &lt;/p&gt;
 
-&lt;p&gt;At</strong></del></span> <span class="inserted"><ins><em>software&hellip;&rdquo; This was</em></ins></span> the <span class="removed"><del><strong>time the ISC license was released, the use of
-&quot;and/or&quot; construct was a concern because it is similar
-language used in</strong></del></span> <span class="inserted"><ins><em>same language from</em></ins></span> the license of Pine that the University of Washington later claimed prohibited people from distributing modified versions of the <span class="removed"><del><strong>software. However, ISC</strong></del></span> <span class="inserted"><ins><em>software.&lt;/p&gt;
+&lt;p&gt;At the time the ISC license</strong></del></span> <span class="inserted"><ins><em>software&hellip;&rdquo; This</em></ins></span> was <span class="removed"><del><strong>released,</strong></del></span> the <span class="removed"><del><strong>use of
+&quot;and/or&quot; construct was a concern because it is similar</strong></del></span> <span class="inserted"><ins><em>same</em></ins></span> language <span class="removed"><del><strong>used in</strong></del></span> <span class="inserted"><ins><em>from</em></ins></span> the license of Pine that the University of Washington later claimed prohibited people from distributing modified versions of the <span class="removed"><del><strong>software. However, ISC</strong></del></span> <span class="inserted"><ins><em>software.&lt;/p&gt;
 
 &lt;p&gt;ISC</em></ins></span> has told us they do not share the University of Washington's interpretation, and we have every reason to believe them.  <span class="removed"><del><strong>Thus,</strong></del></span> <span class="inserted"><ins><em>ISC also updated the license to read &ldquo;Permission to use, copy, modify, &lt;strong&gt;and/or&lt;/strong&gt; distribute this software&hellip;&rdquo; While the inclusion of &ldquo;and/or&rdquo; doesn't completely solve the issue,</em></ins></span> there's no reason to avoid software released under this license. However, to help make sure this language cannot cause any trouble in the future, we encourage developers to choose a different license for their own works. The &lt;a <span class="removed"><del><strong>href="#Expat"&gt;Expat
 License&lt;/a&gt; and &lt;a</strong></del></span> href="#FreeBSD"&gt;FreeBSD License&lt;/a&gt; <span class="removed"><del><strong>are</strong></del></span> <span class="inserted"><ins><em>is</em></ins></span> similarly permissive and <span class="removed"><del><strong>brief.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>brief. However, if you want a lax, weak license, we recommend using the Apache 2.0 license.&lt;/p&gt;&lt;/dd&gt;</em></ins></span>
@@ -1199,11 +1212,10 @@ GPL <span class="removed"><del><strong>and a module covered by the CDDL
 cannot legally be linked together.  We urge you</strong></del></span> <span class="inserted"><ins><em>because it has requirements that are</em></ins></span> not <span class="removed"><del><strong>to use</strong></del></span> <span class="inserted"><ins><em>present in</em></ins></span> the <span class="removed"><del><strong>CDDL
 for this reason.&lt;/p&gt;
 
-&lt;p&gt;For an illustrative example</strong></del></span> <span class="inserted"><ins><em>GPL. The
-credit requirements in section 5.3.4 exceed those</em></ins></span> of <span class="removed"><del><strong>why</strong></del></span> <span class="inserted"><ins><em>the GPL. It also
-has a strange requirement that</em></ins></span> you <span class="removed"><del><strong>should not combine
-CDDL-licensed works</strong></del></span> <span class="inserted"><ins><em>use your &ldquo;best efforts&rdquo;
-to get third parties to agree &ldquo;to comply</em></ins></span> with the <span class="removed"><del><strong>GPL-licensed</strong></del></span> <span class="inserted"><ins><em>obligations set
+&lt;p&gt;For an</strong></del></span> <span class="inserted"><ins><em>GPL. The
+credit requirements in section 5.3.4 exceed those of the GPL. It also
+has a strange requirement that you use your &ldquo;best efforts&rdquo;
+to get third parties to agree &ldquo;to comply with the obligations set
 forth in this Article.&rdquo;&lt;/p&gt;
 
 &lt;p&gt;Please do not release software under this license.&lt;/p&gt;&lt;/dd&gt;
@@ -1233,8 +1245,8 @@ means a module covered by the GPL and a module covered by the CDDL
 cannot legally be linked together.  We urge you not to use the CDDL
 for this reason.&lt;/p&gt;
 
-&lt;p&gt;For an illustrative example of why you should not combine
-CDDL-licensed works with the GPL-licensed</em></ins></span> works, see the FSF's
+&lt;p&gt;For an</em></ins></span> illustrative example of why you should not combine
+CDDL-licensed works with the GPL-licensed works, see the FSF's
 statement, &lt;a href="https://www.fsf.org/licensing/zfs-and-linux"&gt;
 &lt;em&gt;Interpreting, enforcing and changing the GNU GPL, as applied to
 combining Linux and ZFS&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;
@@ -1310,8 +1322,7 @@ selected licenses, and some</strong></del></span>
 <span class="inserted"><ins><em>code.&lt;/p&gt;
 
 &lt;p&gt;If an initial contributor releases a specific piece</em></ins></span> of <span class="removed"><del><strong>those&mdash;the &lt;a href="#EPL"&gt;Eclipse
-Public License&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>code</em></ins></span> and <span class="removed"><del><strong>the &lt;a href="#CommonPublicLicense10"&gt;Common
-Public License&lt;/a&gt; in particular&mdash;only provide</strong></del></span>
+Public License&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>code</em></ins></span> and <span class="removed"><del><strong>the &lt;a href="#CommonPublicLicense10"&gt;Common</strong></del></span>
 <span class="inserted"><ins><em>designates GNU GPL version 2 or later as a secondary license, that
 provides explicit compatibility with those GPL versions for that
 code. (Doing so is roughly equivalent, for users, to releasing that
@@ -1327,8 +1338,8 @@ without this designation remains incompatible with the GPL.&lt;/p&gt;&lt;/dd&gt;
 comparable to the GPL's, and incompatible with it.  However, it gives
 recipients ways to relicense the work under the terms of other
 selected licenses, and some of those&mdash;the &lt;a href="#EPL"&gt;Eclipse
-Public License&lt;/a&gt; and the &lt;a href="#CommonPublicLicense10"&gt;Common
-Public License&lt;/a&gt; in particular&mdash;only provide</em></ins></span> a weaker copyleft.
+Public License&lt;/a&gt; and the &lt;a href="#CommonPublicLicense10"&gt;Common</em></ins></span>
+Public License&lt;/a&gt; in particular&mdash;only provide a weaker copyleft.
 Thus, developers can't rely on this license to provide a strong
 copyleft.&lt;/p&gt;
 
@@ -1344,8 +1355,7 @@ suitable module already available that way, and add it to the
 program.  Adding that code to the EUPL-covered program provides
 grounds to relicense it to the CeCILL v2.  Then you need to write a
 piece of code which you can license under the GPLv3+, or find a
-<span class="removed"><del><strong>suitable module already available that way,</strong></del></span>
-<span class="inserted"><ins><em>suitable module already available that way, and add it to the program.
+suitable module already available that way, and <span class="removed"><del><strong>add it to</strong></del></span> <span class="inserted"><ins><em>add it to the program.
 Adding that code to the CeCILL-covered program provides grounds to
 relicense it to GPLv3+.&lt;/p&gt;&lt;/dd&gt;
 
@@ -1395,7 +1405,7 @@ be wise to avoid the program.&lt;/p&gt;
 &lt;p&gt;It is possible that the pertinent patents have expired.  Depending on
 whether Fraunhofer still has active patents covering the work, the
 software might be a trap now, or not.  (Of course, any program is
-potentially threatened by patents,</em></ins></span> and <span class="removed"><del><strong>add it to</strong></del></span> the <span class="removed"><del><strong>program.
+potentially threatened by patents, and</em></ins></span> the <span class="removed"><del><strong>program.
 Adding that code</strong></del></span> <span class="inserted"><ins><em>only way</em></ins></span> to <span class="removed"><del><strong>the CeCILL-covered program provides grounds</strong></del></span> <span class="inserted"><ins><em>end that is</em></ins></span> to
 <span class="removed"><del><strong>relicense it</strong></del></span>
 <span class="inserted"><ins><em>change patent law</em></ins></span> to <span class="removed"><del><strong>GPLv3+.&lt;/p&gt;&lt;/dd&gt;</strong></del></span> <span class="inserted"><ins><em>&lt;a href="/philosophy/limit-patent-effect.html"&gt;
@@ -2132,7 +2142,8 @@ United States citizen, please write to NASA and call for the use of a
 truly free software license.&lt;/p&gt;&lt;/dd&gt;
 
 
-&lt;dt&gt;&lt;a id="OculusRift" href="http://directory.fsf.org/wiki/License:Oculus_VR_Rift_SDK_License"&gt;
+&lt;dt&gt;&lt;a <span class="removed"><del><strong>id="OculusRift"</strong></del></span> <span class="inserted"><ins><em>id="OculusRift"&gt;&lt;/a&gt; &lt;!-- old id, leave for compatibility --&gt;
+    &lt;a id="OculusRiftSDK"</em></ins></span> href="http://directory.fsf.org/wiki/License:Oculus_VR_Rift_SDK_License"&gt;
     Oculus Rift SDK License&lt;/a&gt;
     &lt;span class="anchor-reference-id"&gt;
        (&lt;a href="#OculusRiftSDK"&gt;#OculusRiftSDK&lt;/a&gt;)&lt;/span&gt;&lt;/dt&gt;
@@ -2887,13 +2898,15 @@ licenses that are free: CC-BY, CC-BY-SA, or CC0.&lt;/p&gt;
 &lt;p&gt;3D-printer plans for decorative objects are artistic works; any of the
 Creative Commons licenses is ok for them.&lt;/p&gt;
 
-&lt;hr class="separator" /&gt;
+<span class="removed"><del><strong>&lt;hr class="separator" /&gt;
 
 
-&lt;p class="back"&gt;&lt;strong&gt;&lt;a href="/licenses/licenses.html"&gt;More about licenses&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p class="back"&gt;&lt;strong&gt;&lt;a href="/licenses/licenses.html"&gt;More about licenses&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
+
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to &lt;a
@@ -2911,16 +2924,16 @@ href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;.&lt;/p&
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations README&lt;/a&gt; for
-information on coordinating and submitting translations of this article.&lt;/p&gt;
+information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2016, 2017, 2018, 2019, 2020, 2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2014, 2015, 2016</strong></del></span> <span class="inserted"><ins><em>2014-2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -2930,7 +2943,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/01/31 17:33:49 $
+$Date: 2021/05/07 10:59:30 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

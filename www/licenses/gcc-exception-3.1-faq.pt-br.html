@@ -50,11 +50,11 @@ os desenvolvedores do GCC consideraram adicionar uma estrutura de plugins ao
 compilador. Isso facilitaria a contribuição de outros para o projeto e
 aceleraria o desenvolvimento de novas técnicas de compilação para o GCC. No
 entanto, também houve preocupações de que desenvolvedores inescrupulosos
-pudessem escrever plugins que chamavam software proprietário para
-transformar o código compilado &ndash; criando efetivamente extensões
-proprietárias para o GCC e derrotando o propósito da GPL. A exceção
-atualizada impede esse abuso, permitindo que a equipe do GCC esteja ansiosa
-por desenvolvimentos de plugin.</p></li>
+pudessem escrever plugins que chamavam software privativo para transformar o
+código compilado &ndash; criando efetivamente extensões privativas para o
+GCC e derrotando o propósito da GPL. A exceção atualizada impede esse abuso,
+permitindo que a equipe do GCC esteja ansiosa por desenvolvimentos de
+plugin.</p></li>
 <li><p>Fazer exceções em toda a base de código do GCC consistente. Ao longo dos
 anos, quando novos arquivos foram adicionados ao GCC, que precisavam levar
 essa exceção de licença, analisamos e atualizamos o idioma para ajudar a
@@ -140,7 +140,7 @@ compilador diferente.) Entretanto, se você usou o GCC em conjunto com o
 software incompatível com GPL durante o processo de transformação de código
 de nível para código de baixo nível, esse <em>não</em> seria um Processo de
 Compilação Apto. Isso aconteceria se, por exemplo, você usasse o GCC com um
-plug-in proprietário.</p>
+plug-in privativo.</p>
 
 <p>Desde que você use um Processo de Compilação Apto, você tem permissão para
 tomar o Código Alvo que o GCC gera e propagá-lo “sob os termos de sua
@@ -176,16 +176,16 @@ quais as pessoas usam o GCC hoje e garantir que todas elas possam continuar
 essas atividades sob a nova exceção.</p></dd>
 
 <dt>Eu uso o GCC em conjunto com pré-processadores e/ou geradores de fontes
-proprietários para compilar meu programa. Ainda posso aproveitar a exceção?</dt>
+privativos para compilar meu programa. Ainda posso aproveitar a exceção?</dt>
 
 <dd><p>Sim. O Processo de Compilação pode começar com qualquer “código totalmente
 representado por meio de linguagem não intermediária de alto nível”. Isso
 inclui código gerado por um pré-processador ou outro software
-proprietário. Como tal, o processo de compilação, neste caso, não envolve
-nenhum software proprietário; qualifica-se como Apto e a exceção está
+privativo. Como tal, o processo de compilação, neste caso, não envolve
+nenhum software privativo; qualifica-se como Apto e a exceção está
 disponível para este programa.</p></dd>
 
-<dt>Eu uso o GCC em conjunto com montadores e/ou vinculadores proprietários para
+<dt>Eu uso o GCC em conjunto com montadores e/ou vinculadores privativos para
 compilar meu programa. Ainda posso aproveitar a exceção?</dt>
 
 <dd><p>Sim. O Processo de Compilação termina quando o compilador gera o Código
@@ -193,24 +193,23 @@ Alvo, que inclui uma saída que é “adequada para entrada em um montador,
 carregador, vinculador e/ou fase de execução”. Em outras palavras, o
 Processo de Compilação, neste caso, acaba quando você tem o código de
 montagem ou arquivos de objeto desvinculados do GCC, e por isso não envolve
-nenhum software proprietário. Qualifica-se como Apto e a exceção está
+nenhum software privativo. Qualifica-se como Apto e a exceção está
 disponível para este programa.</p></dd>
 
-<dt>Eu uso o GCC para compilar partes do meu programa e um compilador
-proprietário para compilar outras partes. As peças são combinadas
-posteriormente, durante as fases de montagem ou de vinculação. Ainda posso
-aproveitar a exceção?</dt>
+<dt>Eu uso o GCC para compilar partes do meu programa e um compilador privativo
+para compilar outras partes. As peças são combinadas posteriormente, durante
+as fases de montagem ou de vinculação. Ainda posso aproveitar a exceção?</dt>
 
 <dd><p>Sim. Neste caso, cada Módulo Independente é transformado em Código Alvo
 através de um Processo de Compilação Apto. Mesmo que diferentes módulos
 passem por diferentes processos, a exceção ainda está disponível para este
 programa.</p></dd>
 
-<dt>Eu uso uma cadeia de ferramentas de compilador proprietário sem qualquer
-parte do GCC para compilar meu programa e vinculá-lo ao libstdc++. Meu
-programa em si não inclui nenhum código de biblioteca de tempo de execução
-da mesma maneira que programas compilados pelo GCC incluem libgcc. Ainda
-posso aproveitar a exceção?</dt>
+<dt>Eu uso uma cadeia de ferramentas de compilador privativo sem qualquer parte
+do GCC para compilar meu programa e vinculá-lo ao libstdc++. Meu programa em
+si não inclui nenhum código de biblioteca de tempo de execução da mesma
+maneira que programas compilados pelo GCC incluem libgcc. Ainda posso
+aproveitar a exceção?</dt>
 
 <dd><p>Sim. Embora a combinação de libgcc com código objeto compilado pelo GCC seja
 provavelmente a forma mais comum de uso da exceção, a GPL e a Exceção da
@@ -243,9 +242,9 @@ arranjo.</p>
 disso, mesmo que alguém escreva um plug-in que armazene essas informações no
 disco, todos os programas que alterarem as estruturas antes de o GCC
 escrever o Código Alvo estarão envolvidos no Processo de Compilação. Se esse
-programa for proprietário, a exceção não estará disponível para nenhum
-software compilado com ele; o código objeto que o GCC cria finalmente terá
-que ser distribuído sob os termos da GPL.</p></dd>
+programa for privativo, a exceção não estará disponível para nenhum software
+compilado com ele; o código objeto que o GCC cria finalmente terá que ser
+distribuído sob os termos da GPL.</p></dd>
 
 <dt>Se eu escrever algum código em linguagem assembly, posso combinar isso com
 outro código objeto compilado normalmente e ainda aproveitar a exceção?</dt>
@@ -337,12 +336,12 @@ Commons Atribuição-SemDerivações 3.0 Estados Unidos</a>.</p>
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
 Traduzido por: Rafael Fontenelle <a
-href="mailto:rafaelff@gnome.org">&lt;rafaelff@gnome.org&gt;</a>, 2018.</div>
+href="mailto:rafaelff@gnome.org">&lt;rafaelff@gnome.org&gt;</a>, 2018-2021.</div>
 
 <p class="unprintable"><!-- timestamp start -->
 Última atualização:
 
-$Date: 2020/05/22 22:05:14 $
+$Date: 2021/05/03 15:04:17 $
 
 <!-- timestamp end -->
 </p>

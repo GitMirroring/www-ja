@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2021-04-12 08:56+0000\n"
+"POT-Creation-Date: 2021-05-24 19:25+0000\n"
 "PO-Revision-Date: 2021-04-10 21:34-0600\n"
 "Last-Translator: Jan Owoc <jsowoc AT gmail DOT com>\n"
 "Language-Team: \n"
@@ -23,15 +23,15 @@ msgstr ""
 "Porady dotyczące prowadzenia serwerów lustrzanych - Projekt GNU - Fundacja "
 "Wolnego Oprogramowania"
 
-#. type: Content of: <h2>
+#. type: Content of: <div><h2>
 msgid "Using and running mirrors"
 msgstr "Porady dotyczące prowadzenia serwerów lustrzanych"
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "Downloading from mirrors"
 msgstr "Pobieranie z&nbsp;serwerów lustrzanych"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "First, for users/downloaders: the address <a href=\"http://ftpmirror.gnu.org/"
 "\">http://ftpmirror.gnu.org/</a> multiplexes between the mirrors, trying to "
@@ -50,11 +50,11 @@ msgstr ""
 "ftpmirror.gnu.org na&nbsp;ile to możliwe w&nbsp;odnośnikach, dokumentacji, "
 "itd., aby&nbsp;odciążyć główny serwer GNU."
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "Mirroring the GNU FTP server"
 msgstr "Tworzenie lustra serwera FTP GNU"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 # | Mirroring the GNU FTP server requires approximately [-46GB-] {+63GB+} disk
 # | space (as of [-June&nbsp;2013).-] {+February&nbsp;2017).+}  You can rsync
 # | directly from ftp.gnu.org:
@@ -70,12 +70,12 @@ msgstr ""
 "46GB miejsca na&nbsp;dysku (stan na&nbsp;czerwiec 2013). Możecie robić rsync "
 "bezpośrednio z&nbsp;ftp.gnu.org:"
 
-#. type: Content of: <pre>
+#. type: Content of: <div><pre>
 #, no-wrap
 msgid "rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/\n"
 msgstr "rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/\n"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 # | However, please consider mirroring from another site, again to reduce load
 # | on the GNU server.  These sites provide access to all the material on
 # | ftp.gnu.org.  They update from us nightly (at least){+,+} and you may
@@ -98,364 +98,291 @@ msgstr ""
 "org. Aktualizują się od&nbsp;nas codziennie (lub częściej) i&nbsp;macie "
 "do&nbsp;nich dostęp (przez rsync):"
 
-#. type: Content of: <dl><dt>
+#. type: Content of: <div><dl><dt>
 msgid "Africa"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://uberglobalmirror.com/gnu </tt>
-# | (Australia)-]{+<code>rsync://mirror.ufs.ac.za/gnu</code> (South Africa)+}
-#, fuzzy
-#| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgid "<code>rsync://mirror.ufs.ac.za/gnu</code> (South Africa)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.marwan.ma/gnu/</code> (Morocco)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirror.ufs.ac.za/gnu</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(South Africa)"
 msgstr ""
 
-#. type: Content of: <dl><dt>
+#. type: Content of: <div><dl><dt>
 msgid "North America"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://uberglobalmirror.com/gnu </tt>
-# | (Australia)-]{+<code>rsync://gnu.mirror.iweb.com/gnu</code> (Canada)+}
-#, fuzzy
-#| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgid "<code>rsync://gnu.mirror.iweb.com/gnu</code> (Canada)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois,
-# | USA)-]{+<code>rsync://mirror.sergal.org/gnu</code> (Canada)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirror.sergal.org/gnu</code> (Canada)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.its.dal.ca/gnu</code> (Canada)"
+#. #set var='mirror'
+#.   value='<code>rsync://gnualpha.freemirror.org/gnualpha</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Canada)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California,
-# | USA)-]{+<code>rsync://mirror.csclub.uwaterloo.ca/gnu/</code> (Canada)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirror.csclub.uwaterloo.ca/gnu/</code> (Canada)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://uberglobalmirror.com/gnu </tt>
-# | (Australia)-]{+<code>rsync://gnu.freemirror.org/gnu</code> (Canada)+}
-#, fuzzy
-#| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgid "<code>rsync://gnu.freemirror.org/gnu</code> (Canada)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror2.evolution-host.com/gnu</code> (Canada)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirrors.sarata.com/gnu-alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Arizona, USA)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt>
-# | (Illinois,-]{+<code>rsync://mirrors.sarata.com/gnu/</code> (Arizona,+} USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirrors.sarata.com/gnu/</code> (Arizona, USA)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirrors.ocf.berkeley.edu/gnu/</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(California, USA)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt>-]{+<code>rsync://mirror.keystealth.org/gnu/</code>+}
-# | (California, USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirror.keystealth.org/gnu/</code> (California, USA)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirrors.syringanetworks.net/gnu/</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Idaho, USA)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt>-]{+<code>rsync://mirrors.ocf.berkeley.edu/gnu/</code>+}
-# | (California, USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirrors.ocf.berkeley.edu/gnu/</code> (California, USA)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirror.team-cymru.com/gnu/</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Illinois, USA)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt>
-# | (California,-]{+<code>rsync://mirrors.syringanetworks.net/gnu/</code>
-# | (Idaho,+} USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirrors.syringanetworks.net/gnu/</code> (Idaho, USA)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirror.leifrogers.com/gnu/gnu/</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Indiana, USA)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt>-]{+<code>rsync://mirror.team-cymru.com/gnu/</code>+}
-# | (Illinois, USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirror.team-cymru.com/gnu/</code> (Illinois, USA)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirrors.tripadvisor.com/gnu/</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Massachusetts, USA)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt>
-# | (Illinois,-]{+<code>rsync://mirror.leifrogers.com/gnu/gnu/</code>
-# | (Indiana,+} USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirror.leifrogers.com/gnu/gnu/</code> (Indiana, USA)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#. #set var='mirror'
+#.  value='<code>rsync://mirror.clarkson.edu/gnu/</code>' 
+#. #echo
+#.  encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(New York, USA)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt>
-# | (Illinois,-]{+<code>rsync://mirrors.tripadvisor.com/gnu/</code>
-# | (Massachusetts,+} USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirrors.tripadvisor.com/gnu/</code> (Massachusetts, USA)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt>
-# | (California,-]{+<code>rsync://mirror.clarkson.edu/gnu/</code> (New York,+}
-# | USA)
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirror.clarkson.edu/gnu/</code> (New York, USA)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
-
-#. type: Content of: <dl><dt>
+#. type: Content of: <div><dl><dt>
 msgid "South America"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois,
-# | USA)-]{+<code>rsync://mirror.nbtelecom.com.br/gnu/</code> (Brazil)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirror.nbtelecom.com.br/gnu/</code> (Brazil)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#. #set var='mirror'
+#.   value='<code>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Brazil)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt>-]{+<code>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</code>+}
-# | (Brazil)
-#, fuzzy
-#| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
-msgid "<code>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</code> (Brazil)"
-msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.cedia.org.ec/gnualpha</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Ecuador)"
+msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois,
-# | USA)-]{+<code>rsync://mirror.cedia.org.ec/gnu</code> (Ecuador)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirror.cedia.org.ec/gnu</code> (Ecuador)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.marwan.ma/gnualpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Morocco)"
+msgstr ""
 
-#. type: Content of: <dl><dt>
+#. type: Content of: <div><dl><dt>
 msgid "Asia"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California,
-# | USA)-]{+<code>rsync://mirrors.ustc.edu.cn/gnu/</code> (China)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirrors.ustc.edu.cn/gnu/</code> (China)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California,
-# | USA)-]{+<code>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</code> (China)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
-msgid "<code>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</code> (China)"
-msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror-hk.koddos.net/gnu/</code> (Hong Kong)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(China)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://ftp.jaist.ac.jp/pub/GNU/</code> (Japan)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror-hk.koddos.net/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Hong Kong)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.jre655.com/GNU</code> (Japan)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.jre655.com/GNU</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Japan)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://ftp.kaist.ac.kr/gnu/</code> (Korea)"
+#. #set var='mirror'
+#.   value='<code>rsync://ftp.kaist.ac.kr/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Korea)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.ossplanet.net/gnu</code> (Taiwan)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.ossplanet.net/gnu</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Taiwan)"
 msgstr ""
 
-#. type: Content of: <dl><dt>
+#. type: Content of: <div><dl><dt>
 msgid "Europe"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://uberglobalmirror.com/gnu </tt>
-# | (Australia)-]{+<code>rsync://mirror.kumi.systems/gnu/</code> (Austria)+}
-#, fuzzy
-#| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgid "<code>rsync://mirror.kumi.systems/gnu/</code> (Austria)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt>-]{+<code>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</code>+}
-# | (Finland)
-#, fuzzy
-#| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finland)"
-msgid "<code>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</code> (Finland)"
-msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finlandia)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://rsync.cyberbits.eu/gnu/</code> (France)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.kumi.systems/gnualpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Austria)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.clientvps.com/gnu</code> (Germany)"
+#. #set var='mirror'
+#.   value='<code>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Finland)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://de.freedif.org/gnu/</code> (Germany)"
+#. #set var='mirror'
+#.   value='<code>rsync://rsync.cyberbits.eu/gnu/alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(France)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt>-]{+<code>rsync://ftp.fau.de/gnu</code>+}
-# | (Germany)
-#, fuzzy
-#| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
-msgid "<code>rsync://ftp.fau.de/gnu</code> (Germany)"
-msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt>-]{+<code>rsync://ftp.halifax.rwth-aachen.de/gnu/</code>+}
-# | (Germany)
-#, fuzzy
-#| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
-msgid "<code>rsync://ftp.halifax.rwth-aachen.de/gnu/</code> (Germany)"
-msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt>-]{+<code>rsync://mirror.netcologne.de/gnu</code>+}
-# | (Germany)
-#, fuzzy
-#| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
-msgid "<code>rsync://mirror.netcologne.de/gnu</code> (Germany)"
-msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt>-]{+<code>rsync://ftp.wrz.de/pub/gnu/</code>+}
-# | (Germany)
-#, fuzzy
-#| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
-msgid "<code>rsync://ftp.wrz.de/pub/gnu/</code> (Germany)"
-msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://quantum-mirror.hu/gnu/</code> (Hungary)"
+#. #set var='mirror'
+#.   value='<code>rsync://de.freedif.org/alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Germany)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.ihost.md/gnu</code> (Moldova)"
+#. #set var='mirror'
+#.   value='<code>rsync://quantum-mirror.hu/gnualpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Hungary)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois,
-# | USA)-]{+<code>rsync://mirrors.mivocloud.com/gnu/</code> (Moldova)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-msgid "<code>rsync://mirrors.mivocloud.com/gnu/</code> (Moldova)"
-msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.lyrahosting.com/gnu</code> (Netherlands)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.ihost.md/gnu-alpha</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Moldova)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt>
-# | (Germany)-]{+<code>rsync://ftp.snt.utwente.nl/gnu/</code> (Netherlands)+}
-#, fuzzy
-#| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
-msgid "<code>rsync://ftp.snt.utwente.nl/gnu/</code> (Netherlands)"
-msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirror.koddos.net/gnu</code> (Netherlands)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.koddos.net/gnu</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Netherlands)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt>
-# | (Brazil)-]{+<code>rsync://gnuftp.uib.no/gnuftp/</code> (Norway)+}
-#, fuzzy
-#| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
-msgid "<code>rsync://gnuftp.uib.no/gnuftp/</code> (Norway)"
-msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://mirrors.up.pt/pub/gnu/</code> (Portugal)"
+#. #set var='mirror'
+#.   value='<code>rsync://gnualpha.uib.no/gnualpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Norway)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://uberglobalmirror.com/gnu </tt>
-# | (Australia)-]{+<code>rsync://mirrors.nav.ro/gnu</code> (Romania)+}
-#, fuzzy
-#| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgid "<code>rsync://mirrors.nav.ro/gnu</code> (Romania)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>-]{+<code>rsync://mirror.sbb.rs/gnu/</code>
-# | (Serbia)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-msgid "<code>rsync://mirror.sbb.rs/gnu/</code> (Serbia)"
-msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>-]{+<code>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</code>
-# | (Sweden)+}
-#, fuzzy
-#| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-msgid "<code>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</code> (Sweden)"
-msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-
-#. type: Content of: <dl><dd><p>
-msgid "<code>rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/</code> (UK)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirrors.up.pt/pub/gnu-alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Portugal)"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt>-]{+<code>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</code>+}
-# | (Ukraine)
-#, fuzzy
-#| msgid "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraine)"
-msgid ""
-"<code>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</code> (Ukraine)"
-msgstr "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraina)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirrors.nav.ro/gnu</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Romania)"
+msgstr ""
 
-#. type: Content of: <dl><dt>
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.sbb.rs/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Serbia)"
+msgstr ""
+
+#. #set var='mirror'
+#.   value='<code>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Sweden)"
+msgstr ""
+
+#. #set var='mirror'
+#.   value='<code>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(UK)"
+msgstr ""
+
+#. #set var='mirror'
+#.   value='<code>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(Ukraine)"
+msgstr ""
+
+#. type: Content of: <div><dl><dt>
 msgid "Oceania"
 msgstr ""
 
-#. type: Content of: <dl><dd><p>
-# | [-<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (North Carolina,
-# | USA)-]{+<code>rsync://mirror.lagoon.nc/gnu/</code> (New Caledonia)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (North Carolina, USA)"
-msgid "<code>rsync://mirror.lagoon.nc/gnu/</code> (New Caledonia)"
-msgstr "<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (North Carolina, USA)"
+#. #set var='mirror'
+#.   value='<code>rsync://mirror.lagoon.nc/gnu/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(New Caledonia)"
+msgstr ""
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "Making your mirror public"
 msgstr ""
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "You can keep your mirror private, but we will be very grateful if you "
 "support free software by making it public. However, your mirror needs to "
@@ -463,25 +390,25 @@ msgid ""
 "\">public mirror list</a>:"
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid "Text (if any) should be as short as possible, and strictly explanatory."
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid ""
 "Images, including logos, should be avoided by courtesy to people who use "
 "devices with small screens, except if the images are on the site being "
 "mirrored."
 msgstr ""
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid ""
 "The header and footer shouldn't have links, except possibly for bug-"
 "reporting. Extra links are annoying for users, and in some cases are "
 "considered spam."
 msgstr ""
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 # | [-You can keep your mirror private, but we appreciate the support if you
 # | can make your mirror public.-]To add your mirror to the [-<a
 # | href=\"/order/ftp.html\">public-] {+public+} mirror [-list</a>,-]
@@ -511,7 +438,7 @@ msgstr ""
 "webmasters@gnu.org\">&lt;webmasters@gnu.org&gt;</a>, abyśmy mogli ocenić. "
 "Proszę dostarczyć następujące informacje:"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 # | URL of the mirror [-(ftp/http/rsync-] {+(https/http/ftp/rsync+} as
 # | appropriate),
 #, fuzzy
@@ -519,15 +446,15 @@ msgstr ""
 msgid "URL of the mirror (https/http/ftp/rsync as appropriate),"
 msgstr "URL serwera lustrzanego (czy jest ftp/http/rsync),"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid "country where the mirror is located,"
 msgstr "kraj w&nbsp;którym znajduje się serwer lustrzany,"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid "update frequency (once daily is recommended),"
 msgstr "jak często się aktualizuje (sugerujemy raz dziennie),"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid ""
 "preferred contact information for any mirror-related issues (we will keep "
 "all contact information confidential), and"
@@ -535,29 +462,29 @@ msgstr ""
 "preferowane formy kontaktu gdyby był problem z&nbsp;serwerem lustrzanym (nie "
 "ujawniamy danych kontaktowych), oraz"
 
-#. type: Content of: <ul><li>
+#. type: Content of: <div><ul><li>
 msgid "whether your site can also be a source for other mirrors."
 msgstr ""
 "czy&nbsp;Wasza strona może być źródłem dla innych serwerów lustrzanych."
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "Web setup for mirrors"
 msgstr "Ustawianie dostępu www do&nbsp;serwerów lustrzanych"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "It is very useful to make your mirror available to users via HTTP or HTTPS, "
 "so please support this if you can. We highly encourage new mirrors to "
 "support HTTPS as the most secure option."
 msgstr ""
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "Set up your web server configuration to avoid sending the Content-Encoding "
 "header because it causes problems with some gateways."
 msgstr ""
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 # | [-Finally,-]{+With Apache,+} we highly recommend the following setting, so
 # | that users can see full filenames in generated listings instead of having
 # | them be truncated:
@@ -573,12 +500,12 @@ msgstr ""
 "użytkownicy widzieli pełne nazwy plików w&nbsp;generowanych listach, zamiast "
 "aby&nbsp;były ucinane:"
 
-#. type: Content of: <pre>
+#. type: Content of: <div><pre>
 #, no-wrap
 msgid "IndexOptions NameWidth=*\n"
 msgstr "IndexOptions NameWidth=*\n"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "If you set up an HTTPS mirror, please make sure its SSL certificate carries "
 "a valid signature from a certification authority; it's difficult for us to "
@@ -586,140 +513,36 @@ msgid ""
 "valid signature, Let's Encrypt is a good place to get it."
 msgstr ""
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "Mirroring the GNU Alpha release server"
 msgstr "Robienie serwera lustrzanego GNU Alpha"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "ftp.gnu.org and other sites also offer alpha.gnu.org (around 10GB) for your "
 "mirroring pleasure:"
 msgstr ""
 "ftp.gnu.org and i&nbsp;inne strony także oferują alpha.gnu.org (około 10GB):"
 
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://ftp.gnu.org/alpha/</tt>-]{+<code>rsync://ftp.gnu.org/alpha/</code>
-# | (USA - primary site)+}
-#, fuzzy
-#| msgid "<tt>rsync://ftp.gnu.org/alpha/</tt>"
-msgid "<code>rsync://ftp.gnu.org/alpha/</code> (USA - primary site)"
-msgstr "<tt>rsync://ftp.gnu.org/alpha/</tt>"
-
-#. type: Content of: <dl><dd>
-msgid "<code>rsync://mirrors.sarata.com/gnu-alpha/</code> (USA - Arizona)"
+#. #set var='mirror'
+#.   value='<code>rsync://ftp.gnu.org/alpha/</code>' 
+#. #echo
+#.   encoding='none' var='mirror' 
+#. type: Content of: <div><dl><dd><p>
+msgid "(USA - primary site)"
 msgstr ""
 
-#. type: Content of: <dl><dd>
-msgid "<code>rsync://gnualpha.freemirror.org/gnualpha</code> (Canada)"
-msgstr ""
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt>-]{+<code>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</code>+}
-# | (Brazil)
-#, fuzzy
-#| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
-msgid "<code>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</code> (Brazil)"
-msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>-]{+<code>rsync://mirror.cedia.org.ec/gnualpha</code>
-# | (Ecuador)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-msgid "<code>rsync://mirror.cedia.org.ec/gnualpha</code> (Ecuador)"
-msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://uberglobalmirror.com/gnu </tt>
-# | (Australia)-]{+<code>rsync://mirror.kumi.systems/gnualpha/</code>
-# | (Austria)+}
-#, fuzzy
-#| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-msgid "<code>rsync://mirror.kumi.systems/gnualpha/</code> (Austria)"
-msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>-]{+<code>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</code>
-# | (Finland)+}
-#, fuzzy
-#| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-msgid ""
-"<code>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</code> "
-"(Finland)"
-msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-
-#. type: Content of: <dl><dd>
-msgid "<code>rsync://rsync.cyberbits.eu/gnu/alpha/</code> (France)"
-msgstr ""
-
-#. type: Content of: <dl><dd>
-msgid "<code>rsync://de.freedif.org/alpha/</code> (Germany)"
-msgstr ""
-
-#. type: Content of: <dl><dd>
-msgid "<code>rsync://quantum-mirror.hu/gnualpha/</code> (Hungary)"
-msgstr ""
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>-]{+<code>rsync://mirror.ihost.md/gnu-alpha</code>
-# | (Moldova)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-msgid "<code>rsync://mirror.ihost.md/gnu-alpha</code> (Moldova)"
-msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>-]{+<code>rsync://gnualpha.uib.no/gnualpha/</code>
-# | (Norway)+}
-#, fuzzy
-#| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>"
-msgid "<code>rsync://gnualpha.uib.no/gnualpha/</code> (Norway)"
-msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>-]{+<code>rsync://mirrors.up.pt/pub/gnu-alpha/</code>
-# | (Portugal)+}
-#, fuzzy
-#| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-msgid "<code>rsync://mirrors.up.pt/pub/gnu-alpha/</code> (Portugal)"
-msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://ftp.gnu.org/alpha/</tt>-]{+<code>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</code>
-# | (Sweden)+}
-#, fuzzy
-#| msgid "<tt>rsync://ftp.gnu.org/alpha/</tt>"
-msgid "<code>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</code> (Sweden)"
-msgstr "<tt>rsync://ftp.gnu.org/alpha/</tt>"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>-]{+<code>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</code>
-# | (UK)+}
-#, fuzzy
-#| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-msgid "<code>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</code> (UK)"
-msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
-
-#. type: Content of: <dl><dd>
-# | [-<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt>-]{+<code>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</code>+}
-# | (Ukraine)
-#, fuzzy
-#| msgid "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraine)"
-msgid ""
-"<code>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</code> (Ukraine)"
-msgstr "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraina)"
-
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid "Nightly updates are sufficient for GNU FTP and Alpha material."
 msgstr ""
 "Codzienne aktualizacje są wystarczające dla materiałów na&nbsp;GNU FTP "
 "i&nbsp;Alpha."
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "Mirroring nongnu releases from Savannah"
 msgstr "Robienie serwera lustrzanego nongnu z&nbsp;Savannah"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 # | We also greatly appreciate additional mirrors of the <em>nongnu</em>
 # | projects hosted at <a
 # | href=\"http://savannah.nongnu.org/\">savannah.nongnu.org</a>.  The total
@@ -746,12 +569,12 @@ msgstr ""
 "i&nbsp;utrzymywali pliki za&nbsp;pomocą rsync, używając tych samych "
 "argumentów co powyżej dla ftp.gnu.org, tzn.:"
 
-#. type: Content of: <pre>
+#. type: Content of: <div><pre>
 #, no-wrap
 msgid "rsync -rltpHS --delete-excluded rsync://dl.sv.gnu.org/releases/ /your/dir\n"
 msgstr "rsync -rltpHS --delete-excluded rsync://dl.sv.gnu.org/releases/ /your/dir\n"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "These options ensure that it is an exact mirror.  (There will probably be "
 "some permission errors; just ignore them.  They are due to choices or "
@@ -761,7 +584,7 @@ msgstr ""
 "błędy uprawnień; można je zignorować. To są wybory lub&nbsp;błędy opiekunów "
 "indywidualnych projektów.)"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "It is fine to update savannah/nongnu once a day as well; twice a day if you "
 "like.  More than that is not worth the bandwidth, the contents are not that "
@@ -771,7 +594,7 @@ msgstr ""
 "dziennie; dwa razy dziennie, jeśli chcecie. Częściej nie warto, bo&nbsp;"
 "zawartość nie zmienia się zbyt często."
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "If you can help with this, please <a href=\"mailto:webmasters@gnu.org"
 "\">email us</a> with the url to your mirror so we can add you to the <a href="
@@ -782,11 +605,11 @@ msgstr ""
 "do&nbsp;<a href=\"http://dl.sv.gnu.org/releases/00_MIRRORS.html\">listy</a>. "
 "Dzięki!"
 
-#. type: Content of: <h3>
+#. type: Content of: <div><h3>
 msgid "(Not) Mirroring the GNU web server"
 msgstr "(Nie) robienie serwera lustrzanego serwera www GNU"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
 "We no longer recommend creating web mirrors, because it has turned out that "
 "(a)&nbsp;few people can make use of them, and (b)&nbsp;many mirrors either "
@@ -799,7 +622,7 @@ msgstr ""
 "niedostępnych dość często. Nie chcemy, aby&nbsp;były rozprowadzane "
 "nieaktualne informacje o projekcie GNU."
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 # | Nonetheless, if you wish to mirror www.gnu.org for your own purposes, that
 # | is ok with us.  We recommend using [-<tt>mod_proxy</tt>.-]
 # | {+<code>mod_proxy</code>.+}  Here is an <i>unsupported</i> recipe of
@@ -821,7 +644,7 @@ msgstr ""
 "mamy nic przeciwko. Sugerujemy użyć <tt>mod_proxy</tt>. Oto <i>niewspierany</"
 "i> przepis dyrektyw Apache dla Waszego <tt>&lt;VirtualHost&gt;</tt>:"
 
-#. type: Content of: <pre>
+#. type: Content of: <div><pre>
 #, no-wrap
 msgid ""
 "ServerName gnumirror.example.org\n"
@@ -836,7 +659,7 @@ msgstr ""
 "ProxyPass / http://www.gnu.org/\n"
 "CacheEnable disk /\n"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid "(Thanks to Juri Hoerner for providing this Apache information.)"
 msgstr "(Dziękujemy Juri Hoerner za&nbsp;powyższe informacje o Apache.)"
 
@@ -867,14 +690,20 @@ msgstr ""
 #.         Please send your comments and general suggestions in this regard
 #.         to <a href="mailto:web-translators@gnu.org">
 #.         &lt;web-translators@gnu.org&gt;</a>.</p>
-#.         <p>For information on coordinating and submitting translations of
+#.         <p>For information on coordinating and contributing translations of
 #.         our web pages, see <a
 #.         href="/server/standards/README.translations.html">Translations
 #.         README</a>. 
 #. type: Content of: <div><div><p>
+# || No change detected.  The change might only be in amounts of spaces.
+#, fuzzy
+#| msgid ""
+#| "Please see the <a href=\"/server/standards/README.translations.html"
+#| "\">Translations README</a> for information on coordinating and "
+#| "contributing translations of this article."
 msgid ""
 "Please see the <a href=\"/server/standards/README.translations.html"
-"\">Translations README</a> for information on coordinating and submitting "
+"\">Translations README</a> for information on coordinating and contributing "
 "translations of this article."
 msgstr ""
 "Staramy się, aby&nbsp;tłumaczenia były wierne i&nbsp;wysokiej jakości, "
@@ -916,6 +745,241 @@ msgstr "Tłumaczenie: Wojciech Kotwica 2002, Jan Owoc 2021."
 #. type: Content of: <div><p>
 msgid "Updated:"
 msgstr "Aktualizowane:"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.gnu.org/alpha/</tt>"
+#~ msgid "<code>rsync://ftp.gnu.org/alpha/</code> (USA - primary site)"
+#~ msgstr "<tt>rsync://ftp.gnu.org/alpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirrors.sarata.com/gnu-alpha/</code> (USA - Arizona)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+#~ msgid "<code>rsync://gnualpha.freemirror.org/gnualpha</code> (Canada)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
+#~ msgid "<code>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</code> (Brazil)"
+#~ msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+#~ msgid "<code>rsync://mirror.cedia.org.ec/gnualpha</code> (Ecuador)"
+#~ msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+#~ msgid "<code>rsync://mirror.kumi.systems/gnualpha/</code> (Austria)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+#~ msgid ""
+#~ "<code>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</code> "
+#~ "(Finland)"
+#~ msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
+#~ msgid "<code>rsync://rsync.cyberbits.eu/gnu/alpha/</code> (France)"
+#~ msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
+#~ msgid "<code>rsync://de.freedif.org/alpha/</code> (Germany)"
+#~ msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+#~ msgid "<code>rsync://quantum-mirror.hu/gnualpha/</code> (Hungary)"
+#~ msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+#~ msgid "<code>rsync://mirror.ihost.md/gnu-alpha</code> (Moldova)"
+#~ msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>"
+#~ msgid "<code>rsync://gnualpha.uib.no/gnualpha/</code> (Norway)"
+#~ msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+#~ msgid "<code>rsync://mirrors.up.pt/pub/gnu-alpha/</code> (Portugal)"
+#~ msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.gnu.org/alpha/</tt>"
+#~ msgid "<code>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</code> (Sweden)"
+#~ msgstr "<tt>rsync://ftp.gnu.org/alpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+#~ msgid "<code>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</code> (UK)"
+#~ msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+
+#, fuzzy
+#~| msgid ""
+#~| "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraine)"
+#~ msgid ""
+#~ "<code>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</code> "
+#~ "(Ukraine)"
+#~ msgstr ""
+#~ "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraina)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+#~ msgid "<code>rsync://mirror.ufs.ac.za/gnu</code> (South Africa)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+#~ msgid "<code>rsync://gnu.mirror.iweb.com/gnu</code> (Canada)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirror.sergal.org/gnu</code> (Canada)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirror.csclub.uwaterloo.ca/gnu/</code> (Canada)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirror.keystealth.org/gnu/</code> (California, USA)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirrors.ocf.berkeley.edu/gnu/</code> (California, USA)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirrors.syringanetworks.net/gnu/</code> (Idaho, USA)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirror.team-cymru.com/gnu/</code> (Illinois, USA)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirror.leifrogers.com/gnu/gnu/</code> (Indiana, USA)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid ""
+#~ "<code>rsync://mirrors.tripadvisor.com/gnu/</code> (Massachusetts, USA)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirror.clarkson.edu/gnu/</code> (New York, USA)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirror.nbtelecom.com.br/gnu/</code> (Brazil)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
+#~ msgid "<code>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</code> (Brazil)"
+#~ msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirror.cedia.org.ec/gnu</code> (Ecuador)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirrors.ustc.edu.cn/gnu/</code> (China)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (California, USA)"
+#~ msgid "<code>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</code> (China)"
+#~ msgstr "<tt>rsync://mirrors.ocf.berkeley.edu/gnu/</tt> (Kalifornia, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+#~ msgid "<code>rsync://mirror.kumi.systems/gnu/</code> (Austria)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finland)"
+#~ msgid "<code>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</code> (Finland)"
+#~ msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</tt> (Finlandia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
+#~ msgid "<code>rsync://ftp.fau.de/gnu</code> (Germany)"
+#~ msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
+#~ msgid "<code>rsync://ftp.halifax.rwth-aachen.de/gnu/</code> (Germany)"
+#~ msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
+#~ msgid "<code>rsync://mirror.netcologne.de/gnu</code> (Germany)"
+#~ msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+#~ msgid "<code>rsync://mirrors.mivocloud.com/gnu/</code> (Moldova)"
+#~ msgstr "<tt>rsync://mirror.team-cymru.org/gnu/</tt> (Illinois, USA)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Germany)"
+#~ msgid "<code>rsync://ftp.snt.utwente.nl/gnu/</code> (Netherlands)"
+#~ msgstr "<tt>rsync://ftp.hawo.stw.uni-erlangen.de/gnu</tt> (Niemcy)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazil)"
+#~ msgid "<code>rsync://gnuftp.uib.no/gnuftp/</code> (Norway)"
+#~ msgstr "<tt>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</tt> (Brazylia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+#~ msgid "<code>rsync://mirrors.nav.ro/gnu</code> (Romania)"
+#~ msgstr "<tt>rsync://uberglobalmirror.com/gnu </tt> (Australia)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+#~ msgid "<code>rsync://mirror.sbb.rs/gnu/</code> (Serbia)"
+#~ msgstr "<tt>rsync://mirrors.ibiblio.org/gnualpha/</tt>"
+
+#, fuzzy
+#~| msgid "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+#~ msgid "<code>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</code> (Sweden)"
+#~ msgstr "<tt>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</tt>"
+
+#, fuzzy
+#~| msgid ""
+#~| "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraine)"
+#~ msgid ""
+#~ "<code>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</code> (Ukraine)"
+#~ msgstr ""
+#~ "<tt>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</tt> (Ukraina)"
+
+#, fuzzy
+#~| msgid "<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (North Carolina, USA)"
+#~ msgid "<code>rsync://mirror.lagoon.nc/gnu/</code> (New Caledonia)"
+#~ msgstr "<tt>rsync://mirrors.ibiblio.org/gnuftp/</tt> (North Carolina, USA)"
 
 #~ msgid ""
 #~ "rsync is so much more efficient than other protocols that we always "

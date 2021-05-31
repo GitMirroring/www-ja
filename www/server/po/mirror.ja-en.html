@@ -1,11 +1,12 @@
-<!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.87 -->
+<!--#include virtual="/server/html5-header.html" -->
+<!-- Parent-Version: 1.96 -->
 <title>Using and Running Mirrors
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/server/po/mirror.translist" -->
 <!--#include virtual="/server/banner.html" -->
-
+<div class="reduced-width" style="width:55em">
 <h2>Using and running mirrors</h2>
+<div class="thin"></div>
 
 <h3>Downloading from mirrors</h3>
 
@@ -36,13 +37,13 @@ access them via rsync with the same options as above:</p>
 
 <dl class="compact">
 <dt>Africa</dt>
-<dd>
+<!--#set var='mirror-list' value='<dd>
 <p><code>rsync://mirror.ufs.ac.za/gnu</code> (South Africa)</p>
 <p><code>rsync://mirror.marwan.ma/gnu/</code> (Morocco)</p>
 </dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>North America</dt>
-<dd>
+<!--#set var='mirror-list' value='<dd>
 <p><code>rsync://gnu.mirror.iweb.com/gnu</code> (Canada)</p>
 <p><code>rsync://mirror.sergal.org/gnu</code> (Canada)</p>
 <p><code>rsync://mirror.its.dal.ca/gnu</code> (Canada)</p>
@@ -58,16 +59,16 @@ access them via rsync with the same options as above:</p>
 <p><code>rsync://mirrors.tripadvisor.com/gnu/</code> (Massachusetts, USA)</p>
 <p><code>rsync://mirror.clarkson.edu/gnu/</code> (New York, USA)</p>
 </dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>South America</dt>
-<dd>
+<!--#set var='mirror-list' value='<dd>
 <p><code>rsync://mirror.nbtelecom.com.br/gnu/</code> (Brazil)</p>
 <p><code>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</code> (Brazil)</p>
 <p><code>rsync://mirror.cedia.org.ec/gnu</code> (Ecuador)</p>
 </dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>Asia</dt>
-<dd>
+<!--#set var='mirror-list' value='<dd>
 <p><code>rsync://mirrors.ustc.edu.cn/gnu/</code> (China)</p>
 <p><code>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</code> (China)</p>
 <p><code>rsync://mirror-hk.koddos.net/gnu/</code> (Hong Kong)</p>
@@ -76,9 +77,9 @@ access them via rsync with the same options as above:</p>
 <p><code>rsync://ftp.kaist.ac.kr/gnu/</code> (Korea)</p>
 <p><code>rsync://mirror.ossplanet.net/gnu</code> (Taiwan)</p>
 </dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>Europe</dt>
-<dd>
+<!--#set var='mirror-list' value='<dd>
 <p><code>rsync://mirror.kumi.systems/gnu/</code> (Austria)</p>
 <p><code>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</code> (Finland)</p>
 <p><code>rsync://rsync.cyberbits.eu/gnu/</code> (France)</p>
@@ -102,13 +103,12 @@ access them via rsync with the same options as above:</p>
 <p><code>rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/</code> (UK)</p>
 <p><code>rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/</code> (Ukraine)</p>
 </dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>Oceania</dt>
-<dd>
+<!--#set var='mirror-list' value='<dd>
 <p><code>rsync://mirror.lagoon.nc/gnu/</code> (New Caledonia)</p>
 </dd>
-
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 </dl>
 
 <h3 id="mirror-guidelines">Making your mirror public</h3>
@@ -174,15 +174,18 @@ your mirroring pleasure:</p>
 
 <dl class="compact">
 <dt>North America</dt>
+<!--#set var='mirror-list' value='
 <dd><code>rsync://ftp.gnu.org/alpha/</code> (USA - primary site)</dd>
 <dd><code>rsync://mirrors.sarata.com/gnu-alpha/</code> (USA - Arizona)</dd>
 <dd><code>rsync://gnualpha.freemirror.org/gnualpha</code> (Canada)</dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>South America</dt>
+<!--#set var='mirror-list' value='
 <dd><code>rsync://gnu.c3sl.ufpr.br/gnu/alpha/</code> (Brazil)</dd>
 <dd><code>rsync://mirror.cedia.org.ec/gnualpha</code> (Ecuador)</dd>
-
+' --><!--#echo encoding='none' var='mirror-list' -->
 <dt>Europe</dt>
+<!--#set var='mirror-list' value='
 <dd><code>rsync://mirror.kumi.systems/gnualpha/</code> (Austria)</dd>
 <dd><code>rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/</code> (Finland)</dd>
 <dd><code>rsync://rsync.cyberbits.eu/gnu/alpha/</code> (France)</dd>
@@ -194,6 +197,7 @@ your mirroring pleasure:</p>
 <dd><code>rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</code> (Sweden)</dd>
 <dd><code>rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</code> (UK)</dd>
 <dd><code>rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/</code> (Ukraine)</dd>
+' --><!--#echo encoding='none' var='mirror-list' -->
 </dl>
 
 <p>Nightly updates are sufficient for GNU FTP and Alpha material.</p>
@@ -249,10 +253,11 @@ CacheEnable disk /
 </pre>
 
 <p>(Thanks to Juri Hoerner for providing this Apache information.)</p>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -270,13 +275,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -307,7 +312,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/04/12 09:02:54 $
+$Date: 2021/05/05 12:30:41 $
 <!-- timestamp end -->
 </p>
 </div>

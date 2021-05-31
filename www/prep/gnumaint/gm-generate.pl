@@ -1,4 +1,4 @@
-# $Id: gm-generate.pl,v 1.25 2020/11/11 18:53:24 th_g Exp $
+# $Id: gm-generate.pl,v 1.27 2021/05/15 19:18:30 th_g Exp $
 # The generate actions for the gm script (see --help message).
 # 
 # Copyright 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2020
@@ -319,13 +319,24 @@ sub generate_packages_html {
   my $autostamp = &generated_by_us ();
   my @ret = ("<!-- File $autostamp -->");
 
-  my %pkgs = &read_gnupackages ();
+  if (!%pkgs) {
+    %pkgs = &read_gnupackages ();
+  }
   for my $pkgname (sort keys %pkgs) {
     next if &skip_pkg_p ($pkgname);
     push (@ret, qq!<a href="$pkgname/">$pkgname</a><span class="no-display">&nbsp;</span>!);
   }
 
   push (@ret, "<!-- End file $autostamp -->");
+  return @ret;
+}
+
+
+# Return old packages  as relative HTML links to directories by the
+# package name.
+sub generate_oldpackages_html {
+  local %pkgs = &read_oldpackages ();
+  my @ret = &generate_packages_html ();
   return @ret;
 }
 

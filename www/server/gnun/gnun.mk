@@ -38,7 +38,7 @@ sitemap := server/sitemap
 # are maintained without PO files.
 localized-ssis :=	server/header server/head-include-1 \
 			server/banner \
-			server/html5-header server/html5-head-include-1 \
+			server/html5-header \
 			server/footer server/generic
 
 # List of mandatory templates (all %.$lang.po files are generated).

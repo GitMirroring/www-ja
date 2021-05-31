@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: javascript-trap.html\n"
-"POT-Creation-Date: 2019-03-14 01:26+0000\n"
+"POT-Creation-Date: 2021-05-31 03:55+0000\n"
 "PO-Revision-Date: 2016-01-25 14:05+0200\n"
 "Last-Translator: Donatas Klimašauskas <klimasauskas.d@gmail.com>\n"
 "Language-Team: Lithuanian <web-translators@gnu.org>\n"
@@ -22,7 +22,7 @@ msgstr "JavaScript spąstai"
 
 #. type: Content of: <p>
 msgid "by <a href=\"http://www.stallman.org/\">Richard Stallman</a>"
-msgstr "Pagal <a href=\"http://www.stallman.org/\">Richard Stallman</a>"
+msgstr "pagal <a href=\"http://www.stallman.org/\">Richard Stallman</a>"
 
 #. type: Content of: <p>
 msgid ""
@@ -207,13 +207,35 @@ msgstr ""
 "problemą; naršyklių tyla linksta ją nuslėpti."
 
 #. type: Content of: <p>
+# | {+To be clear, the language JavaScript is not inherently better or worse
+# | for users' freedom than any other language.+}  It is possible to release a
+# | JavaScript program as free software, by distributing the source code under
+# | a free software license.  If the program is self-contained&mdash;if its
+# | functioning and purpose are independent of the page it came in&mdash;that
+# | is fine; you can copy it to a file on your machine, modify it, and visit
+# | that file with a browser to run it.  [-But that is an unusual case.-] 
+# | {+It's even possible to package it for installation just like other free
+# | programs and invocation with a shell command.  These programs present no
+# | special moral issue different from those of C programs.+}
+#, fuzzy
+#| msgid ""
+#| "It is possible to release a JavaScript program as free software, by "
+#| "distributing the source code under a free software license.  If the "
+#| "program is self-contained&mdash;if its functioning and purpose are "
+#| "independent of the page it came in&mdash;that is fine; you can copy it to "
+#| "a file on your machine, modify it, and visit that file with a browser to "
+#| "run it.  But that is an unusual case."
 msgid ""
-"It is possible to release a JavaScript program as free software, by "
-"distributing the source code under a free software license.  If the program "
-"is self-contained&mdash;if its functioning and purpose are independent of "
-"the page it came in&mdash;that is fine; you can copy it to a file on your "
-"machine, modify it, and visit that file with a browser to run it.  But that "
-"is an unusual case."
+"To be clear, the language JavaScript is not inherently better or worse for "
+"users' freedom than any other language.  It is possible to release a "
+"JavaScript program as free software, by distributing the source code under a "
+"free software license.  If the program is self-contained&mdash;if its "
+"functioning and purpose are independent of the page it came in&mdash;that is "
+"fine; you can copy it to a file on your machine, modify it, and visit that "
+"file with a browser to run it.  It's even possible to package it for "
+"installation just like other free programs and invocation with a shell "
+"command.  These programs present no special moral issue different from those "
+"of C programs."
 msgstr ""
 "Yra įmanoma JavaScript programą išleisti laisva programine įranga, šaltinio "
 "kodą platinant pagal laisvos programinės įrangos licenciją.  Jei ta programa "
@@ -224,10 +246,33 @@ msgstr ""
 
 #. type: Content of: <p>
 msgid ""
-"In the usual case, JavaScript programs are meant to work with a particular "
-"page or site, and the page or site depends on them to function.  Then "
-"another problem arises: even if the program's source is available, browsers "
-"do not offer a way to run your modified version instead of the original when "
+"The issue of the JavaScript trap applies when the JavaScript program comes "
+"along with a web page that users visit.  Those JavaScript programs are "
+"written to work with a particular page or site, and the page or site depends "
+"on them to function."
+msgstr ""
+
+#. type: Content of: <p>
+# | [-In the usual case, JavaScript programs are meant to work with a
+# | particular page or site,-]{+Suppose you copy+} and {+modify+} the [-page
+# | or site depends on them to function.-] {+page's JavaScript code.+}  Then
+# | another problem arises: even if the program's source is available,
+# | browsers do not offer a way to run your modified version instead of the
+# | original when visiting that page or site.  The effect is comparable to
+# | tivoization, although in principle not quite so hard to overcome.
+#, fuzzy
+#| msgid ""
+#| "In the usual case, JavaScript programs are meant to work with a "
+#| "particular page or site, and the page or site depends on them to "
+#| "function.  Then another problem arises: even if the program's source is "
+#| "available, browsers do not offer a way to run your modified version "
+#| "instead of the original when visiting that page or site.  The effect is "
+#| "comparable to tivoization, although in principle not quite so hard to "
+#| "overcome."
+msgid ""
+"Suppose you copy and modify the page's JavaScript code.  Then another "
+"problem arises: even if the program's source is available, browsers do not "
+"offer a way to run your modified version instead of the original when "
 "visiting that page or site.  The effect is comparable to tivoization, "
 "although in principle not quite so hard to overcome."
 msgstr ""
@@ -240,15 +285,33 @@ msgstr ""
 "principo ir ne tiek sunkus įveikti."
 
 #. type: Content of: <p>
+# | JavaScript is not the only language web sites use for programs sent to the
+# | user.  Flash [-supports-] {+supported+} programming through an extended
+# | variant of [-JavaScript; if we ever have-] {+JavaScript, but that is+} a
+# | [-sufficiently complete free Flash player, we will need to deal with the
+# | issue-] {+thing+} of [-nonfree Flash programs.-] {+the past.  Microsoft+}
+# | Silverlight seems likely to create a problem similar to Flash, except
+# | worse, since Microsoft uses it as a platform for nonfree codecs.  A free
+# | replacement for Silverlight does not do the job {+adequately+} for the
+# | free world unless it normally comes with free replacement codecs.
+#, fuzzy
+#| msgid ""
+#| "JavaScript is not the only language web sites use for programs sent to "
+#| "the user.  Flash supports programming through an extended variant of "
+#| "JavaScript; if we ever have a sufficiently complete free Flash player, we "
+#| "will need to deal with the issue of nonfree Flash programs.  Silverlight "
+#| "seems likely to create a problem similar to Flash, except worse, since "
+#| "Microsoft uses it as a platform for nonfree codecs.  A free replacement "
+#| "for Silverlight does not do the job for the free world unless it normally "
+#| "comes with free replacement codecs."
 msgid ""
 "JavaScript is not the only language web sites use for programs sent to the "
-"user.  Flash supports programming through an extended variant of JavaScript; "
-"if we ever have a sufficiently complete free Flash player, we will need to "
-"deal with the issue of nonfree Flash programs.  Silverlight seems likely to "
-"create a problem similar to Flash, except worse, since Microsoft uses it as "
-"a platform for nonfree codecs.  A free replacement for Silverlight does not "
-"do the job for the free world unless it normally comes with free replacement "
-"codecs."
+"user.  Flash supported programming through an extended variant of "
+"JavaScript, but that is a thing of the past.  Microsoft Silverlight seems "
+"likely to create a problem similar to Flash, except worse, since Microsoft "
+"uses it as a platform for nonfree codecs.  A free replacement for "
+"Silverlight does not do the job adequately for the free world unless it "
+"normally comes with free replacement codecs."
 msgstr ""
 "JavaScript nėra vienintelė tinklo svetainių naudojama kalba naudotojui "
 "atsiųstoms programoms.  Flash palaiko programavimą per išplėstos JavaScript "
@@ -643,9 +706,6 @@ msgstr ""
 "pasiūlymai gali būti atsiųsti į <a href=\"mailto:webmasters@gnu.org\">&lt;"
 "webmasters@gnu.org&gt;</a>."
 
-#
-#
-#
 #.  TRANSLATORS: Ignore the original text in this paragraph,
 #.         replace it with the translation of these two:
 #.         We work hard and do our best to provide accurate, good quality
@@ -672,11 +732,12 @@ msgstr ""
 "PERSKAITYKITEMANE</a>."
 
 #. type: Content of: <div><p>
-# | Copyright &copy; 2009-2013, [-2016-] {+2016, 2017, 2018, 2019+} Richard
-# | Stallman
+# | Copyright &copy; 2009-2013, [-2016-] {+2016, 2017, 2018, 2019, 2021+}
+# | Richard Stallman
 #, fuzzy
 #| msgid "Copyright &copy; 2009-2013, 2016 Richard Stallman"
-msgid "Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019 Richard Stallman"
+msgid ""
+"Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019, 2021 Richard Stallman"
 msgstr "Copyright &copy; 2009-2013, 2016 Richard Stallman"
 
 #. type: Content of: <div><p>
@@ -687,7 +748,7 @@ msgid ""
 msgstr ""
 "Šiam puslapiui taikoma <a rel=\"license\" href=\"http://creativecommons.org/"
 "licenses/by-nd/4.0/deed.lt\">Creative Commons Priskyrimas - Jokių išvestinių "
-"darbų 4.0 Tarptautinė licencija</a>."
+"kūrinių 4.0 Tarptautinė licencija</a>."
 
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.
 #. type: Content of: <div><div>

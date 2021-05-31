@@ -763,15 +763,16 @@ sub { vertical-align: sub; }
 /*  BLOCKS OF TEXT  */
 /********************/
 
-p, pre { line-height: 1.5em; }
-address { line-height: 1.3em; }
-p, blockquote { padding: 0; }
-pre { padding: 0 0 .3em; overflow: auto; }
-
 /* The top margin should be sufficient. The bottom margin is only useful
    if the element that follows is an anonymous box. */
-p, pre, address { margin: 1em 0; }
+p, pre, address {
+   line-height: 1.5em;
+   margin: 1em 0;
+}
 blockquote { margin: 1em 3%; }
+
+p, blockquote { padding: 0; }
+pre { padding: 0 0 .3em; overflow: auto; }
 
 
 /*************/
@@ -1113,9 +1114,6 @@ img {
    }
 }
 
-/* This would be in the page if outdated translations could be modified. */
-#dynamic-duo p { font-size: .875em; }
-
 
 /***************************************/
 /*  TEXT WITH NO BACKGROUND OR BORDER  */
@@ -1266,7 +1264,7 @@ span.highlight { background: #fff1c0; }
 .summary, .toc {
    width: 45em;
    text-align: center;
-   padding: 1.3em 3% 1.4em;
+   padding: 1.3em 3%;
    margin: 2em auto;
    background: #f4f4f4;
 }
@@ -1282,21 +1280,20 @@ span.highlight { background: #fff1c0; }
 }
 /* This is for displaying the list as columns without a need to
    change the padding. */
-.summary > ul > li:first-child, .toc > ul > li:first-child {
-   margin-top: 0
+.summary > ul > li, .toc > ul > li {
+   margin-top: 0; padding-bottom: .1em;
 }
 .summary h3, .toc h3 {
    font-size: 1.125em;   /* 18px */
-   margin-top: 0;
+   margin-top: .3em;
 }
 .summary h4, .toc h4 {
    text-align: left;
    font-size: 1em;
 }
 .summary a, .toc a {
-   display: inline-block;
-   vertical-align: top;
-   padding: .05em 0;
+   display: block;
+   padding: .2em 0;
 }
 
 
@@ -1304,7 +1301,7 @@ span.highlight { background: #fff1c0; }
    font-size: .94em;
    text-align: center;
    padding: 0 3%;
-   margin: auto;
+   margin: 2em auto;
 }
 .toc-inline a {
    display: inline-block;
@@ -1349,12 +1346,13 @@ span.highlight { background: #fff1c0; }
       margin: .5em 0 1em 2em;
    }
    #content .note { margin-right: 0; margin-left: 2em; }
-   .summary { padding: 1em .8em 1.1em; }
+   .summary { padding: 1em .8em; }
    .note { padding: .3em .8em .4em; }
 }
 
-/* ~~~~~~~ For outdated translations of proprietary.html ~~~~~~~ */
-/*             (These pages should be fixed instead)             */
+/* ~~~~~~~~~~~~~~~~~~~ For outdated translations ~~~~~~~~~~~~~~~~~~~ */
+
+/* proprietary.html */
 div.toc .malfunctions h3, div.toc .companies h3 {
    padding: 0;
    margin: 0 0 .5em;
@@ -1372,12 +1370,37 @@ div.toc .malfunctions h3, div.toc .companies h3 {
    padding: 0 0 .5em; margin: 0;
 }
 
-/* ~~~~~~~~ For outdated translations of education.html ~~~~~~~~ */
-/*             (These pages should be fixed instead)             */
+/* proprietary.de.html & malware-*.de.html */
+.malfunctions a + br, .summary a + br { display: none; }
+
+/* malware-amazon.(de|it).html */
+#content div.toc.c { background: none; }
+#content div.toc.c h3 { display: none; }
+#content div.toc.c a {
+   display: inline-block;
+   padding: .1em .4em;
+   margin: .3em;
+   background: #f2f2f2;
+   border: .1em solid #bbb;
+}
+#content div.toc.c a:hover { background: white; }
+
+/* education.html */
 #content #video-container { width: 37.7em; margin: 2em auto; }
 #video-container .emph-box { font-size: smaller; margin-top: 0; }
 
-/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+/* software.html */
+div.package-list a, div.package-list a:visited {
+   margin-bottom: .1em;
+}
+@media (min-width: 48em) { 
+   #content #dynamic-duo { 
+      width: 19.2em; max-width: 38%;
+      margin-bottom: 1.5em;
+   }
+   #dynamic-duo p { font-size: .875em; }
+}
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
 
 
 

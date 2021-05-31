@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.77 -->
+<!-- Parent-Version: 1.86 -->
 <title>Who Does That Server Really Serve?
 - GNU Project - Free Software Foundation</title>
 
@@ -15,18 +15,23 @@ in <a href="http://www.bostonreview.net/richard-stallman-free-software-DRM">
 Boston Review</a>.)</p></blockquote>
 
 <p><strong>On the Internet, proprietary software isn't the only way to
-lose your freedom.  Service as a Software Substitute, or SaaSS, is
-another way to let someone else have power over your
-computing.</strong></p>
+lose your computing freedom.  Service as a Software Substitute, or SaaSS, is
+another way to give someone else power over your computing.</strong></p>
 
-SaaSS means using a service implemented by someone else as a
+<p>The basic point is, you can have control over a program someone
+else wrote (if it's free), but you can never have control over a
+service someone else runs, so never use a service where in principle
+running a program would do.</p>
+
+
+<p>SaaSS means using a service implemented by someone else as a
 substitute for running your copy of a program.  The term is ours;
 articles and ads won't use it, and they won't tell you whether a
 service is SaaSS.  Instead they will probably use the vague and
 distracting term &ldquo;cloud&rdquo;, which lumps SaaSS together with
 various other practices, some abusive and some ok.  With the
 explanation and examples in this page, you can tell whether a service
-is SaaSS.
+is SaaSS.</p>
 
 <h3>Background: How Proprietary Software Takes Away Your Freedom</h3>
 
@@ -51,28 +56,46 @@ definition</a>.)</p>
 
 <p>With free software, we, the users, take back control of our
 computing.  Proprietary software still exists, but we can exclude it
-from our lives and many of us have done so.  However, we now face a
-new threat to our control over our computing: Service as a Software
-Substitute (SaaSS).  For our freedom's sake, we have to reject that
-too.</p>
+from our lives and many of us have done so.  However, we are now
+offered another tempting way to cede control over our computing:
+Service as a Software Substitute (SaaSS).  For our freedom's sake, we
+have to reject that too.</p>
 
 <h3>How Service as a Software Substitute Takes Away Your Freedom</h3>
 
 <p>Service as a Software Substitute (SaaSS) means using a service as a
 substitute for running your copy of a program.  Concretely, it means
 that someone sets up a network server that does certain computing
-tasks&mdash;for instance, modifying a photo, translating text into
-another language, etc.&mdash;then invites users to do computing via
-that server.  A user of the server would send her data to the server,
-which does <em>her own computing</em> on the data thus provided, then
-sends the results back to her or acts directly on her behalf.</p>
+activities&mdash;for instance, modifying a photo, translating text into
+another language, etc.&mdash;then invites users to let that server do
+<em>their own computing</em> for them.  As a user of the server, you
+would send your data to the server, which does that computing
+activity on the data thus provided, then sends the results back
+to you or else acts directly on your behalf.</p>
 
-<p>The computing is <em>her own</em> because, by assumption, she
-could, in principle, have done it by running a program on her own
-computer (whether or not that program is available to her at
-present).  When this assumption is not so, it isn't SaaSS.</p>
+<p>What does it mean to say that a given computing activity
+is <em>your own</em>?  It means that no one else is inherently
+involved in it.  To clarify the meaning of &ldquo;inherently
+involved&rdquo;, we present a thought experiment.  Suppose that any
+free software you might need for the job is available to you, and
+whatever data you might need, as well as computers of whatever speed,
+functionality and capacity might be required.  Could you do this
+particular computing activity entirely within those computers, not
+communicating with anyone else's computers?</p>
 
-<p>These servers wrest control from the users even more inexorably
+<p>If you could, then the activity is <em>entirely your own</em>.  For
+your freedom's sake, you deserve to control it.  If you do it by
+running free software, you do control it.  However, doing it via
+someone else's service would give that someone else control over your
+computing activity.  We call that scenario SaaSS, and we say it is
+unjust.</p>
+
+<p>By contrast, if for fundamental reasons you couldn't possibly do
+that activity in your own computers, then the activity isn't entirely
+your own, so the issue of SaaSS is not applicable to that activity.
+In general, these activities involve communication with others.</p>
+
+<p>SaaSS servers wrest control from the users even more inexorably
 than proprietary software.  With proprietary software, users typically
 get an executable file but not the source code.  That makes it hard to
 study the code that is running, so it's hard to determine what the
@@ -105,6 +128,13 @@ photos of her.  Eventually
 <a href="http://www.slate.com/articles/technology/data_mine_1/2013/09/privacy_facebook_kids_don_t_post_photos_of_your_kids_on_social_media.html"> they
 leaked from there</a>.
 </p>
+
+<p>Theoretically, homomorphic encryption might some day advance to the
+point where future SaaSS services might be constructed to be unable to
+understand some of the data that users send them.  Such
+services <em>could</em> be set up not to snoop on users; this does not
+mean they <em>will</em> do no snooping.  Also, snooping is only one
+among the secondary injustices of SaaSS.</p>
 
 <p>Some proprietary operating systems have a universal back door,
 permitting someone to remotely install software changes.  For
@@ -161,11 +191,12 @@ issue of using the service itself.</p>
 <p>Many free software supporters assume that the problem of SaaSS will
 be solved by developing free software for servers.  For the server
 operator's sake, the programs on the server had better be free; if
-they are proprietary, their owners have power over the server.  That's
-unfair to the server operator, and doesn't help the users at all.  But if the
-programs on the server are free, that doesn't protect <em>the server's
-users</em> from the effects of SaaSS.  These programs liberate the
-server operator, but not the server's users.</p>
+they are proprietary, their developers/owners have power over the
+server.  That's unfair to the server operator, and doesn't help the
+server's users at all.  But if the programs on the server are free,
+that doesn't protect <em>the server's users</em> from the effects of
+SaaSS.  These programs liberate the server operator, but not the
+server's users.</p>
 
 <p>Releasing the server software source code does benefit the
 community: it enables suitably skilled users to set up similar
@@ -175,19 +206,20 @@ recommend using the GNU Affero GPL</a> as the license for programs
 often used on servers.</p>
 
 <p>But none of these servers would give you control over computing you
-do on it, unless it's <em>your</em> server.  It may be OK to trust
-your friend's server for some jobs, just as you might let your friend
-maintain the software on your own computer.  Outside of that, all
-these servers would be SaaSS for you.  SaaSS always subjects you to
-the power of the server operator, and the only remedy is, <em>Don't
-use SaaSS!</em>  Don't use someone else's server to do your own
-computing on data provided by you.</p>
+do on it, unless it's <em>your</em> server (one whose software load
+you control, regardless of whether the machine is your property).  It
+may be OK to trust your friend's server for some jobs, just as you
+might let your friend maintain the software on your own computer.
+Outside of that, all these servers would be SaaSS for you.  SaaSS
+always subjects you to the power of the server operator, and the only
+remedy is, <em>Don't use SaaSS!</em>  Don't use someone else's server
+to do your own computing on data provided by you.</p>
 
 <p>This issue demonstrates the depth of the difference between
 &ldquo;open&rdquo; and &ldquo;free&rdquo;.  Source code that is open
 source <a href="/philosophy/free-open-overlap.html">is, nearly always,
 free</a>.  However, the idea of
-an <a href="http://opendefinition.org/software-service">&ldquo;open
+an <a href="https://opendefinition.org/ossd/">&ldquo;open
 software&rdquo; service</a>, meaning one whose server software is open
 source and/or free, fails to address the issue of SaaSS.</p>
 
@@ -212,20 +244,22 @@ over your computing, it does you wrong.</p>
 <p>Another clear example is using a service such as Flickr or
 Instagram to modify a photo.  Modifying photos is an activity that
 people have done in their own computers for decades; doing it in a
-server instead of your own computer is SaaSS.</p>
+server you don't control, rather than your own computer, is SaaSS.</p>
 
 <p>Rejecting SaaSS does not mean refusing to use any network servers
 run by anyone other than you.  Most servers are not SaaSS because the
-jobs they do are not the user's own computing.</p>
+jobs they do are some sort of communication, rather than the user's
+own computing.</p>
 
 <p>The original idea of web servers wasn't to do computing for you, it
 was to publish information for you to access.  Even today this is what
 most web sites do, and it doesn't pose the SaaSS problem, because
 accessing someone's published information isn't doing your own
-computing.  Neither is publishing your own materials via a blog site
-or a microblogging service such as Twitter or StatusNet.  (These
-services may have other problems, of course.)  The same goes for other
-communication not meant to be private, such as chat groups.</p>
+computing.  Neither is use of a blog site to publish your own works,
+or using a microblogging service such as Twitter or StatusNet.  (These
+services may or may not have other problems, depending on details.)
+The same goes for other communication not meant to be private, such as
+chat groups.</p>
 
 <p>In its essence, social networking is a form of communication and
 publication, not SaaSS.  However, a service whose main facility is
@@ -248,12 +282,12 @@ SaaSS.  However, using someone else's server to implement a search
 facility for your own site <em>is</em> SaaSS.</p>
 
 <p>Purchasing online is not SaaSS, because the computing
-isn't <em>your own</em>; rather, it is done jointly by and for you and
-the store.  The real issue in online shopping is whether you trust the
-other party with your money and other personal information (starting
-with your name).</p>
+isn't <em>your own</em> activity; rather, it is done jointly by and
+for you and the store.  The real issue in online shopping is whether
+you trust the other party with your money and other personal
+information (starting with your name).</p>
 
-<p>Repository sites such as as Savannah and SourceForge are not
+<p>Repository sites such as Savannah and SourceForge are not
 inherently SaaSS, because a repository's job is publication of data
 supplied to it.</p>
 
@@ -322,6 +356,24 @@ Trust companies without hesitation.&rdquo; In other words, &ldquo;Be a
 sucker.&rdquo; A cloud in the mind is an obstacle to clear thinking.
 For the sake of clear thinking about computing, let's avoid the term
 &ldquo;cloud.&rdquo;</p>
+
+<h3 id="renting">Renting a Server Distinguished from SaaSS</h3>
+
+<p>If you rent a server (real or virtual), whose software load you
+have control over, that's not SaaSS.  In SaaSS, someone else decides
+what software runs on the server and therefore controls the computing
+it does for you.  In the case where you install the software on the
+server, you control what computing it does for you.  Thus, the rented
+server is virtually your computer.  For this issue, it counts as
+yours.</p>
+
+<p>The <em>data</em> on the rented remote server is less secure than
+if you had the server at home, but that is a separate issue from
+SaaSS.</p>
+
+<p>This kind of server rental is sometimes called &ldquo;IaaS,&rdquo;
+but that term fits into a conceptual structure that downplays the issues
+that we consider important.</p>
 
 <h3>Dealing with the SaaSS Problem</h3>
 
@@ -406,7 +458,7 @@ of this article.</p>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -421,20 +473,20 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2010, 2013, 2015 Richard Stallman</p>
+<p>Copyright &copy; 2010, 2013, 2015, 2016, 2018, 2020 Richard Stallman</p>
 
 <p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2015/02/14 21:04:04 $
+$Date: 2021/05/29 22:59:06 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

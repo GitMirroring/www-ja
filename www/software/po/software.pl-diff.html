@@ -27,7 +27,7 @@ div.package-list a, div.package-list a:visited {
    display: inline-block;
    width: <span class="removed"><del><strong>9em;</strong></del></span> <span class="inserted"><ins><em>10.5em;</em></ins></span>
    line-height: 1.5em;
-   <span class="inserted"><ins><em>padding: 0 .2em;</em></ins></span>
+   <span class="inserted"><ins><em>padding: 0 .2em; margin-bottom: .1em;</em></ins></span>
    text-decoration: none;
 }
 #dynamic-duo { display: none; }
@@ -35,17 +35,16 @@ div.package-list a, div.package-list a:visited {
    #dynamic-duo {
       display: block;
       float: right;
-      width: 20em;
-      max-width: 40%;
+      width: <span class="removed"><del><strong>20em;</strong></del></span> <span class="inserted"><ins><em>19.2em;</em></ins></span>
+      max-width: <span class="removed"><del><strong>40%;</strong></del></span> <span class="inserted"><ins><em>38%;</em></ins></span>
       text-align: center;
       padding: .9em;
-      margin: .3em 0 1em 1.5em;
+      margin: .3em 0 1em <span class="removed"><del><strong>1.5em;</strong></del></span> <span class="inserted"><ins><em>2em;</em></ins></span>
       background: #f9f9f9;
       border: .3em solid #acc890;
    }
-   #dynamic-duo p strong {
-      font-size: 1.3em;
-   }
+   #dynamic-duo p <span class="inserted"><ins><em>{ font-size: .875em; }
+   #dynamic-duo p</em></ins></span> strong { font-size: 1.3em; }
    #dynamic-duo img { width: 100%; }
 }
 --&gt;
@@ -58,10 +57,16 @@ div.package-list {
 @media (min-width: 48em) {
    #dynamic-duo {
       float: left;
-      margin: .3em 1.5em 1em 0;
+      margin: <span class="removed"><del><strong>.3em 1.5em</strong></del></span> <span class="inserted"><ins><em>-2em 2em</em></ins></span> 1em 0;
    }
 } --&gt;
 &lt;!--#endif --&gt;
+<span class="inserted"><ins><em>&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](zh-cn|zh-tw)/" --&gt;
+&lt;!--
+@media (min-width: 48em) {
+   #dynamic-duo { margin-top: -2.8em; }
+} --&gt;
+&lt;!--#endif --&gt;</em></ins></span>
 &lt;/style&gt;
 
 &lt;!--#include virtual="/server/fs-gang-definitions.html" --&gt;
@@ -240,7 +245,8 @@ contact &lt;a
 href="mailto:maintainers@gnu.org"&gt;&lt;maintainers@gnu.org&gt;&lt;/a&gt;.  Here
 is the list; we leave the old project pages up (when they <span class="removed"><del><strong>existed):</strong></del></span> <span class="inserted"><ins><em>existed):&lt;/p&gt;
 
-&lt;div class="package-list emph-box"&gt;</em></ins></span>
+&lt;div class="package-list emph-box"&gt;
+&lt;!--#set var='decommissioned' value='</em></ins></span>
 &lt;a <span class="removed"><del><strong>href="aeneas/"&gt;aeneas&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="abcsh/"&gt;abcsh&lt;/a&gt;&lt;span class="no-display"&gt;&nbsp;&lt;/span&gt;</em></ins></span>
 &lt;a <span class="removed"><del><strong>href="aetherspace/"&gt;aetherspace&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="aeneas/"&gt;aeneas&lt;/a&gt;&lt;span class="no-display"&gt;&nbsp;&lt;/span&gt;</em></ins></span>
 &lt;a <span class="removed"><del><strong>href="aroundme/"&gt;aroundme&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="aetherspace/"&gt;aetherspace&lt;/a&gt;&lt;span class="no-display"&gt;&nbsp;&lt;/span&gt;</em></ins></span>
@@ -352,6 +358,7 @@ sovix,</strong></del></span> <span class="inserted"><ins><em>href="myserver/"&gt
 &lt;a href="xinfo/"&gt;xinfo&lt;/a&gt;&lt;span class="no-display"&gt;&nbsp;&lt;/span&gt;
 &lt;a href="xmhtml/"&gt;xmhtml&lt;/a&gt;&lt;span class="no-display"&gt;&nbsp;&lt;/span&gt;
 &lt;a href="zebra/"&gt;zebra&lt;/a&gt;
+' --&gt;&lt;!--#echo encoding='none' var='decommissioned' --&gt;
 &lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
@@ -414,7 +421,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/28 02:31:01 $
+$Date: 2021/05/02 16:30:10 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

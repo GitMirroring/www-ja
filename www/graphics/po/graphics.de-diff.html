@@ -10,7 +10,7 @@ span.removed { background-color: #f22; color: #000; }
 span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
-&lt;!--#include virtual="/server/header.html" --&gt;
+&lt;!--#include <span class="removed"><del><strong>virtual="/server/header.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/html5-header.html"</em></ins></span> --&gt;
 &lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.96</em></ins></span> --&gt;
    &lt;!--#if expr="$QUERY_STRING = /theme=([^&#]+)/"
 --&gt;&lt;!--#set var="THEME" value="$1"
@@ -53,13 +53,13 @@ table</strong></del></span>
 <span class="inserted"><ins><em>.gnu-art td:first-child a {
     background: none;
 }
-.gnu-art img {
-    width: 5em;
+.gnu-art</em></ins></span> img {
+    <span class="removed"><del><strong>margin-right: 1em;</strong></del></span>
+    <span class="inserted"><ins><em>width: 5em;
     height: 5em;
 }
-.gnu-art a:hover</em></ins></span> img {
-    <span class="removed"><del><strong>margin-right: 1em;</strong></del></span>
-    <span class="inserted"><ins><em>opacity: 0.7;
+.gnu-art a:hover img {
+    opacity: 0.7;
     filter: alpha(opacity=70); /* For IE8 and earlier */
 }
 /* Suppress arrows after thumbnails in German translation. */
@@ -198,56 +198,77 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
 <span class="inserted"><ins><em>&lt;table class="gnu-art"&gt;</em></ins></span>
 &lt;tr style="display:none"&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!-- Dummy entry for xhtml validation.
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = <span class="removed"><del><strong>/^(logo|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(logo|banner|svg|)$/"</em></ins></span> --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/barr-gnu.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/gnu-silhouette-logos/gnu-silhouette-logos.html"&gt;</em></ins></span>
+               && $TYPE  = <span class="removed"><del><strong>/^(logo|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(poster|wallpaper|)$/"</em></ins></span> --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/barr-gnu.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/goschler-its-me-and-gnu.html"&gt;</em></ins></span>
     &lt;img <span class="removed"><del><strong>src="/graphics/icons/barr-gnu.80.png"
-         alt="&nbsp;[GNU logo]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/gnu-profile.80.png"
-         alt="&nbsp;[Silhouette of a GNU head, in profile]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
+         alt="&nbsp;[GNU logo]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/goschler-flower-fractal.80.png"
+         alt="&nbsp;[Flower fractal]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
     <span class="removed"><del><strong>&lt;td&gt;September 2018:</strong></del></span>
-    <span class="inserted"><ins><em>&lt;td&gt;March 2021:</em></ins></span> GNU <span class="removed"><del><strong>logo&lt;br</strong></del></span> <span class="inserted"><ins><em>Silhouette Logos&lt;br</em></ins></span> /&gt;
-    &lt;small&gt;by <span class="removed"><del><strong>Paul Barr&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>JC&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+    <span class="inserted"><ins><em>&lt;td&gt;May 2021: It's Me and GNU&lt;br /&gt;
+    &lt;small&gt;by Stefan Goschler&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/sventsitsky-sadgnu.html"&gt;
+    &lt;img src="/graphics/icons/sventsitsky-sadgnu.80.png"
+         alt="&nbsp;[Sad</em></ins></span> GNU <span class="removed"><del><strong>logo&lt;br</strong></del></span> <span class="inserted"><ins><em>and Tux]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;May 2021: Sad GNU and Tux&lt;br</em></ins></span> /&gt;
+    &lt;small&gt;by <span class="removed"><del><strong>Paul Barr&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Nadia Sventsitsky&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = <span class="removed"><del><strong>/^(logo|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(wallpaper|)$/"</em></ins></span> --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/gg3po.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/wilgus-gnutiling.html"&gt;</em></ins></span>
+               && $TYPE  = <span class="removed"><del><strong>/^(logo|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(poster|)$/"</em></ins></span> --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/gg3po.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/sevinc-gnu-watercolor.html"&gt;</em></ins></span>
     &lt;img <span class="removed"><del><strong>src="/graphics/icons/gg3po-newGnu.80.png"
-         alt="&nbsp;[New GNU]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/wilgus-gnutiling-embossed.80.png"
-         alt="&nbsp;[Embossed GNU-head tiling]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
+         alt="&nbsp;[New GNU]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/sevinc-gnu-watercolor.80.png"
+         alt="&nbsp;[Watercolor GNU Head]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
     <span class="removed"><del><strong>&lt;td&gt;August 2018: New GNU&lt;br</strong></del></span>
-    <span class="inserted"><ins><em>&lt;td&gt;May 2020: GNU-Head Tiling wallpapers&lt;br</em></ins></span> /&gt;
-    &lt;small&gt;by <span class="removed"><del><strong>gg3po&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Kacper Wilgus&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+    <span class="inserted"><ins><em>&lt;td&gt;May 2021: GNU Mascot Watercolor&lt;br</em></ins></span> /&gt;
+    &lt;small&gt;by <span class="removed"><del><strong>gg3po&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Uzay Onat Sevinç&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
-              && $TYPE  = <span class="removed"><del><strong>/^(banner|logo|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(svg|logo|)$/"</em></ins></span> --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/arantxa.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/gnu-smiling.html"&gt;</em></ins></span>
+               && $TYPE  = <span class="removed"><del><strong>/^(banner|logo|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(logo|banner|svg|)$/"</em></ins></span> --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/arantxa.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/gnu-silhouette-logos/gnu-silhouette-logos.html"&gt;</em></ins></span>
     &lt;img <span class="removed"><del><strong>src="/graphics/icons/arantxa-glitch.80.png"
-         alt="&nbsp;[Glitch]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/gnu-smiling.80.png"
-         alt="&nbsp;[Smiling GNU head]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
+         alt="&nbsp;[Glitch]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/gnu-profile.80.png"
+         alt="&nbsp;[Silhouette of a GNU head, in profile]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
     <span class="removed"><del><strong>&lt;td&gt;July 2018:</strong></del></span>
-    <span class="inserted"><ins><em>&lt;td&gt;March 2020:</em></ins></span> GNU <span class="removed"><del><strong>designs&lt;br</strong></del></span> <span class="inserted"><ins><em>Smiling&lt;br</em></ins></span> /&gt;
-    &lt;small&gt;by <span class="removed"><del><strong>Arantxa Serantes&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Las&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
---&gt;&lt;!--#if expr="$THEME = <span class="removed"><del><strong>/^(gnu|tux|rms|)$/</strong></del></span> <span class="inserted"><ins><em>/^(tux|gnu|)$/</em></ins></span>
-              && $TYPE  = <span class="removed"><del><strong>/^(cartoon|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(banner|)$/"</em></ins></span> --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="https://librefan.eu.org/node/787"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/holiday_deliveries.html"&gt;</em></ins></span>
+    <span class="inserted"><ins><em>&lt;td&gt;March 2021:</em></ins></span> GNU <span class="removed"><del><strong>designs&lt;br</strong></del></span> <span class="inserted"><ins><em>Silhouette Logos&lt;br</em></ins></span> /&gt;
+    &lt;small&gt;by <span class="removed"><del><strong>Arantxa Serantes&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>JC&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+--&gt;&lt;!--#if expr="$THEME = <span class="removed"><del><strong>/^(gnu|tux|rms|)$/</strong></del></span> <span class="inserted"><ins><em>/^(gnuhead|)$/</em></ins></span>
+               && $TYPE  = <span class="removed"><del><strong>/^(cartoon|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(wallpaper|)$/"</em></ins></span> --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="https://librefan.eu.org/node/787"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/wilgus-gnutiling.html"&gt;</em></ins></span>
     &lt;img <span class="removed"><del><strong>src="/graphics/icons/pepper-and-carrot-24.80.png"
-         alt="&nbsp;[Pepper &amp; Carrot]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;May 2018: &lt;em&gt;Pepper &amp; Carrot&lt;/em&gt; episode 24 &ndash; a free</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/holiday_deliveries.80.png"
-         alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver</em></ins></span> software <span class="removed"><del><strong>cartoon&lt;br</strong></del></span> <span class="inserted"><ins><em>freedom]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;September 2019: Holiday Deliveries&lt;br</em></ins></span> /&gt;
-    &lt;small&gt;by <span class="removed"><del><strong>Librefan&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Jason Self&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
---&gt;&lt;!--#if expr="$THEME = <span class="removed"><del><strong>/^(gnuhead|)$/</strong></del></span> <span class="inserted"><ins><em>/^(tux|gnu|)$/</em></ins></span>
-              && $TYPE  = <span class="removed"><del><strong>/^(poster|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(banner|)$/"</em></ins></span> --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/freedom-reflection.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/happy_gnu_year_2019.html"&gt;</em></ins></span>
+         alt="&nbsp;[Pepper &amp; Carrot]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/wilgus-gnutiling-embossed.80.png"
+         alt="&nbsp;[Embossed GNU-head tiling]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;May <span class="removed"><del><strong>2018: &lt;em&gt;Pepper &amp; Carrot&lt;/em&gt; episode 24 &ndash; a free
+    software cartoon&lt;br</strong></del></span> <span class="inserted"><ins><em>2020: GNU-Head Tiling wallpapers&lt;br</em></ins></span> /&gt;
+    &lt;small&gt;by <span class="removed"><del><strong>Librefan&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Kacper Wilgus&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+--&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
+              && $TYPE  = <span class="removed"><del><strong>/^(poster|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(svg|logo|)$/"</em></ins></span> --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/freedom-reflection.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/gnu-smiling.html"&gt;</em></ins></span>
     &lt;img <span class="removed"><del><strong>src="/graphics/icons/freedom-reflection.80.png"
-         alt="&nbsp;[Reflecting on GNU</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/happy_gnu_year_2019.80.png"
-         alt="&nbsp;[Freedo stands in place of the 0 of 2019,</em></ins></span> and <span class="removed"><del><strong>freedom]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>the gnu
-         is holding the 9.]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
+         alt="&nbsp;[Reflecting on</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/gnu-smiling.80.png"
+         alt="&nbsp;[Smiling GNU head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;March 2020:</em></ins></span> GNU <span class="inserted"><ins><em>Smiling&lt;br /&gt;
+    &lt;small&gt;by Las&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME = /^(tux|gnu|)$/
+              && $TYPE  = /^(banner|)$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/holiday_deliveries.html"&gt;
+    &lt;img src="/graphics/icons/holiday_deliveries.80.png"
+         alt="&nbsp;[Freedo, the gnu</em></ins></span> and <span class="inserted"><ins><em>the Libreboot deer deliver software</em></ins></span> freedom]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     <span class="removed"><del><strong>&lt;td&gt;May 2018: Freedom Reflection&lt;br</strong></del></span>
-    <span class="inserted"><ins><em>&lt;td&gt;September 2019: Happy GNU Year 2019!&lt;br</em></ins></span> /&gt;
+    <span class="inserted"><ins><em>&lt;td&gt;September 2019: Holiday Deliveries&lt;br</em></ins></span> /&gt;
     &lt;small&gt;by <span class="removed"><del><strong>Crista Moreno&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Jason Self&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
---&gt;&lt;!--#if expr="$THEME = <span class="removed"><del><strong>/^(gnu|emacs|)$/</strong></del></span> <span class="inserted"><ins><em>/^(tux|)$/</em></ins></span>
+--&gt;&lt;!--#if expr="$THEME = <span class="removed"><del><strong>/^(gnu|emacs|)$/</strong></del></span> <span class="inserted"><ins><em>/^(tux|gnu|)$/</em></ins></span>
               && $TYPE  = <span class="removed"><del><strong>/^(wallpaper|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(banner|)$/"</em></ins></span> --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="https://goblinrefuge.com/mediagoblin/u/emacsomancer/m/my-god-it-s-full-of-car-s-png"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/freedo_on_the_beach.html"&gt;</em></ins></span>
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="https://goblinrefuge.com/mediagoblin/u/emacsomancer/m/my-god-it-s-full-of-car-s-png"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/happy_gnu_year_2019.html"&gt;</em></ins></span>
     &lt;img <span class="removed"><del><strong>src="/graphics/icons/lisp-meditate.80.png"
-         alt="&nbsp;[Meditating GNU with Lisp</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/freedo_on_the_beach.80.png"
+         alt="&nbsp;[Meditating</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/happy_gnu_year_2019.80.png"
+         alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
+         is holding the 9.]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;September 2019: Happy</em></ins></span> GNU <span class="removed"><del><strong>with Lisp</strong></del></span> <span class="inserted"><ins><em>Year 2019!&lt;br /&gt;
+    &lt;small&gt;by Jason Self&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME = /^(tux|)$/
+              && $TYPE  = /^(banner|)$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/freedo_on_the_beach.html"&gt;
+    &lt;img src="/graphics/icons/freedo_on_the_beach.80.png"
          alt="&nbsp;[Freedo taking a vacation</em></ins></span> on <span class="removed"><del><strong>background]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>the beach]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
     <span class="removed"><del><strong>&lt;td&gt;January 2018: My God, it's full of &lsquo;car&rsquo;s!&lt;br</strong></del></span>
     <span class="inserted"><ins><em>&lt;td&gt;September 2019: Freedo on the beach&lt;br</em></ins></span> /&gt;
@@ -591,7 +612,7 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
     &lt;img src="/graphics/icons/gnu-and-tux-icon.80.png"
          alt="&nbsp;[Gnu and Tux icon]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;Gnu and Tux Icon&lt;br /&gt;
-    &lt;small&gt;by Sventsitskaya Nadezda&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+    &lt;small&gt;by Nadia Sventsitsky&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  = /^(ascii|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/gnu-ascii.html"&gt;
@@ -664,21 +685,20 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
 --&gt;&lt;!--#if expr="$THEME = /^(gnu|tux|)$/
                && $TYPE  = /^(wallpaper|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/gnu-slash-linux.html"&gt;
-    &lt;img <span class="removed"><del><strong>src="/graphics/icons/gnu-linux-on-black.80.png"
-         alt="&nbsp;[GNU/Linux on black]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/gnu-linux-on-black.80.png"
-         alt="&nbsp;[Gnu and Tux on black]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;GNU/Linux Art&lt;br /&gt;
+    &lt;img src="/graphics/icons/gnu-linux-on-black.80.png"
+         <span class="removed"><del><strong>alt="&nbsp;[GNU/Linux</strong></del></span>
+         <span class="inserted"><ins><em>alt="&nbsp;[Gnu and Tux</em></ins></span> on black]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;GNU/Linux <span class="removed"><del><strong>art&lt;br</strong></del></span> <span class="inserted"><ins><em>Art&lt;br</em></ins></span> /&gt;
     &lt;small&gt;by Rui Damas&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
-              && $TYPE  = /^(svg|logo|)$/" --&gt;
+              && $TYPE  = <span class="inserted"><ins><em>/^(svg|logo|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/gnu-smiling.html"&gt;
     &lt;img src="/graphics/icons/gnu-smiling.80.png"
-         alt="&nbsp;[Smiling GNU head]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
-    <span class="removed"><del><strong>&lt;td&gt;GNU/Linux art&lt;br</strong></del></span>
-    <span class="inserted"><ins><em>&lt;td&gt;GNU Smiling&lt;br</em></ins></span> /&gt;
-    &lt;small&gt;by <span class="removed"><del><strong>Rui Damas&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Las&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+         alt="&nbsp;[Smiling GNU head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;GNU Smiling&lt;br /&gt;
+    &lt;small&gt;by Las&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(banner|)$/" --&gt;
+               && $TYPE  =</em></ins></span> /^(banner|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/gnubanner.html"&gt;
     &lt;img src="/graphics/icons/gnubanner-2.80.png"
          alt="&nbsp;[Come and see what GNU creates for YOU]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
@@ -731,6 +751,13 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
          alt="&nbsp;[Silhouette of a GNU head, in profile]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;GNU Silhouette Logos&lt;br /&gt;
     &lt;small&gt;by JC&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/goschler-its-me-and-gnu.html"&gt;
+    &lt;img src="/graphics/icons/goschler-flower-fractal.80.png"
+         alt="&nbsp;[Flower fractal]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;It's Me and GNU&lt;br /&gt;
+    &lt;small&gt;by Stefan Goschler&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
                && $TYPE  =</em></ins></span> /^(logo|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/groff-head.html"&gt;
@@ -823,22 +850,16 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
          alt="&nbsp;[Levitating, Meditating, Flue-playing Gnu]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;Levitating, Meditating, Flute-playing Gnu&lt;br /&gt;
     &lt;small&gt;by the Nevrax Design Team&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME = /^(gnuhead|tux|)$/
-               && $TYPE  = /^(icon|)$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/gnu-and-tux-icon.html"&gt;
-    &lt;img src="/graphics/icons/gnu-and-tux-icon.80.png"
-         <span class="removed"><del><strong>alt="&nbsp;[GNU</strong></del></span>
-         <span class="inserted"><ins><em>alt="&nbsp;[Gnu</em></ins></span> and <span class="removed"><del><strong>Tux]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>Tux icon]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;Gnu and Tux Icon&lt;br /&gt;
-    &lt;small&gt;by Sventsitskaya Nadezda&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME = <span class="inserted"><ins><em>/^(gnuhead|)$/
-              && $TYPE  = /^(banner|logo|)$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/modern_art_gnu.html"&gt;
-    &lt;img src="/graphics/icons/modern_art_gnu.80.png"
-         alt="&nbsp;[Modern-style GNU head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;Modern-style GNU Head&lt;br /&gt;
-    &lt;small&gt;by Angelo A.&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME =</em></ins></span> /^(gnu|)$/
+--&gt;&lt;!--#if expr="$THEME = <span class="removed"><del><strong>/^(gnuhead|tux|)$/</strong></del></span> <span class="inserted"><ins><em>/^(gnuhead|)$/</em></ins></span>
+              && $TYPE  = <span class="removed"><del><strong>/^(icon|)$/"</strong></del></span> <span class="inserted"><ins><em>/^(banner|logo|)$/"</em></ins></span> --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a <span class="removed"><del><strong>href="/graphics/gnu-and-tux-icon.html"&gt;</strong></del></span> <span class="inserted"><ins><em>href="/graphics/modern_art_gnu.html"&gt;</em></ins></span>
+    &lt;img <span class="removed"><del><strong>src="/graphics/icons/gnu-and-tux-icon.80.png"
+         alt="&nbsp;[GNU and Tux]&nbsp;"</strong></del></span> <span class="inserted"><ins><em>src="/graphics/icons/modern_art_gnu.80.png"
+         alt="&nbsp;[Modern-style GNU head]&nbsp;"</em></ins></span> /&gt;&lt;/a&gt;&lt;/td&gt;
+    <span class="removed"><del><strong>&lt;td&gt;Gnu and Tux Icon&lt;br</strong></del></span>
+    <span class="inserted"><ins><em>&lt;td&gt;Modern-style GNU Head&lt;br</em></ins></span> /&gt;
+    &lt;small&gt;by <span class="removed"><del><strong>Sventsitskaya Nadezda&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</strong></del></span> <span class="inserted"><ins><em>Angelo A.&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+--&gt;&lt;!--#if expr="$THEME = /^(gnu|)$/
                && $TYPE  = /^(cartoon|svg|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/nandakumar-gnu.html"&gt;
     &lt;img src="/graphics/icons/gnu-gives-freedom.80.png"
@@ -910,7 +931,14 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
     &lt;td&gt;Gnu Characters&lt;br /&gt;
     &lt;small&gt;by Carol Anne Scowcroft&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
-               && $TYPE  = /^(logo|)$/" --&gt;
+               && $TYPE  = <span class="inserted"><ins><em>/^(poster|)$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/sevinc-gnu-watercolor.html"&gt;
+    &lt;img src="/graphics/icons/sevinc-gnu-watercolor.80.png"
+         alt="&nbsp;[Watercolor GNU Head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;GNU Mascot Watercolor&lt;br /&gt;
+    &lt;small&gt;by Uzay Onat Sevinç&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME = /^(gnuhead|)$/
+               && $TYPE  =</em></ins></span> /^(logo|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/skwetu-gnu-logo.html"&gt;
     &lt;img src="/graphics/icons/skwetu-gnu-logo.80.png"
          alt="&nbsp;[Skwetu's GNU Logo]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
@@ -968,7 +996,14 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
     &lt;img src="/graphics/icons/nu-gnu.80.png"
          alt="&nbsp;[Simplified GNU Head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;Simplified GNU Head&lt;br /&gt;
-    &lt;small&gt;by Sven H.&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
+    &lt;small&gt;by Sven H.&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME = /^(gnu|tux|)$/
+               && $TYPE  = /^(poster|wallpaper|)$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/sventsitsky-sadgnu.html"&gt;
+    &lt;img src="/graphics/icons/sventsitsky-sadgnu.80.png"
+         alt="&nbsp;[Sad GNU and Tux]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;Sad GNU and Tux&lt;br /&gt;
+    &lt;small&gt;by Nadia Sventsitsky&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif</em></ins></span>
 --&gt;&lt;!--#if expr="$THEME = /^(gnu|)$/
                && $TYPE  = /^(ascii|)$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/supergnu-ascii.html"&gt;
@@ -1207,11 +1242,9 @@ graphic style guidelines&lt;/a&gt; used in designing and illustrating this site.
 &lt;/table&gt;
 
 &lt;p class="button"&gt;&lt;a href="#select"&gt;Back to selection form&lt;/a&gt;&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;!-- RT #902381 --&gt;
-&lt;!-- 2019-06-23 - offline since May 3rd.</em></ins></span>
+
 &lt;p id="openclipart"&gt;You can also find GNU-related public domain graphics at
 &lt;a href="https://openclipart.org/search/?query=GNU"&gt;openclipart.org&lt;/a&gt;.&lt;/p&gt;
-<span class="inserted"><ins><em>--&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -1270,7 +1303,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/30 11:18:32 $
+$Date: 2021/05/31 13:39:49 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
