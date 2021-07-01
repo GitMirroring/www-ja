@@ -44,17 +44,17 @@ span.inserted { background-color: #2f2; color: #000; }
 @media (min-width: 48em) {
    <span class="removed"><del><strong>#content</strong></del></span>
    <span class="inserted"><ins><em>.table { display: table; margin-bottom: 1.5em; }
-   .table ul,</em></ins></span> .edu-note {
+   .table ul, .edu-note {
+      display: table-cell;
+      vertical-align: middle;
+   }</em></ins></span>
+   .edu-note {
       <span class="removed"><del><strong>float: left;
-      margin: 3.4em 1.5em 2.5em 0;</strong></del></span>
-      <span class="inserted"><ins><em>display: table-cell;
-      vertical-align: middle;</em></ins></span>
-   }
+      margin: 3.4em 1.5em 2.5em 0;</strong></del></span> <span class="inserted"><ins><em>width: 45%; max-width: 45%; padding-left: 2em;</em></ins></span> }
 <span class="removed"><del><strong>}--&gt;
 &lt;!--#endif --&gt;
 &lt;/style&gt;</strong></del></span>
-   <span class="inserted"><ins><em>.edu-note { width: 45%; max-width: 45%; padding-left: 2em; }
-}
+<span class="inserted"><ins><em>}
 --&gt;&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/education/po/education.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
@@ -72,12 +72,12 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;/p&gt;
 &lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
-&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
+<span class="removed"><del><strong>&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
 &lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
-&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;</strong></del></span>
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
-&lt;!--#endif --&gt;
-&lt;!--#endif --&gt;
+<span class="removed"><del><strong>&lt;!--#endif --&gt;
+&lt;!--#endif --&gt;</strong></del></span>
 &lt;div style="clear: both"&gt;&lt;/div&gt;
 &lt;div id="last-div" class="reduced-width"&gt;
 
@@ -238,7 +238,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/05/31 13:39:46 $
+$Date: 2021/06/08 08:44:38 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

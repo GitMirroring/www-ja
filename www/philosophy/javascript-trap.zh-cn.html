@@ -40,12 +40,20 @@ href="https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-per
 
 <p>浏览器一般不会告诉你它们什么时候会加载JavaScript程序。有些浏览器提供了完全禁用JavaScript的方法，可是即使你知道有问题，你还是需要花很多精力去确认这些非自由软件并拦截它们。然而，就连自由软件社区的大多数用户都不知道这个有问题；而浏览器的沉默也好似在掩盖这个问题。</p>
 
-<p>可以把JavaScript程序发布为自由软件，使用自由软件许可证发布其源代码就行。如果该程序是自给自足的&mdash;&mdash;如果它的功能和目的独立于它所应用的网站&mdash;&mdash;这就没问题；你可以将其拷贝到你的电脑，修改它，使用浏览器加载它并运行它。但是这并不是其通常的情形。</p>
+<p>澄清一下，JavaScript 语言本身和其他语言一样，并不影响用户的自由。JavaScript
+程序也能发布为自由软件，使用自由软件许可证发布其源代码就行。如果该程序是自给自足的&mdash;&mdash;如果它的功能和目的独立于它所应用的网站&mdash;&mdash;这就没问题；你可以将其拷贝到你的电脑，修改它，使用浏览器加载它并运行它。你甚至可以把
+JavaScript 象其他自由软件一样打包，并在命令行调用。这些程序和 C 程序一样并没有特别的道德问题。</p>
 
-<p>通常情况下，JavaScript程序会和特定的网页或网站一起工作，而那个网页或网站有了这个程序才能正常工作。这就出现了另一个问题：即使有源程序，浏览器也无法运行你修改的版本，除非你使用原来的版本访问特定的网站或网页。这个效果和tivoization<sup><a
-href="#TransNote1">1</a></sup>类似，虽然从根本上不是那么难以解决。</p>
+<p>JavaScript 陷阱适用于用户访问网页时网页带有的 JavaScript 程序。这些 JavaScript
+程序专门为特定网页或网站编写，这些网页或网站依赖这些程序才能工作。</p>
 
-<p>JavaScript不是网站发送到用户的程序使用的唯一语言。Flash支持用一种扩展的JavaScript语言编程；如果我们有足够完整的自由Flash播放器，我们就可以对付非自由Flash程序带来的问题。Silverlight似乎也和Flash一样创建一些程序，可能更糟，因为微软使用它作为非自由编解码器的平台。自由的Silverlight替代不能为自由世界正常工作，除非它还带有自由的编解码替代。</p>
+<p>假定你可以复制和修改这些
+JavaScript程序。这就出现了另一个问题：即使有源程序，浏览器也无法运行你修改的版本，它只支持使用原来的版本访问该网站或网页。这个效果和
+tivoization<sup><a href="#TransNote1">1</a></sup>类似，虽然从根本上不象那么难以解决。</p>
+
+<p>JavaScript 不是网站发送到用户的程序使用的唯一语言。Flash 支持用一种扩展的 JavaScript
+语言编程，不过这个已经是历史了。Silverlight 似乎也和 Flash 一样创建一些程序，可能更糟，因为微软使用它作为非自由编解码器的平台。自由的
+Silverlight 替代不能为自由世界正常工作，除非它还带有自由的编解码替代。</p>
 
 <p>Java小程序<sup><a
 href="#TransNote2">2</a></sup>也会在浏览器里运行，也就有同样的问题。一般来说，各种小程序系统都有这样的问题。创建一个运行小程序的自由环境仅仅是让我们能够看到这个问题。</p>
@@ -146,8 +154,9 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>。</p>
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
-若您想翻译本文，请参看<a
-href="/server/standards/README.translations.html">翻译须知</a>获取有关协调和提交翻译的相关事项。</p>
+我们尽最大努力来提供精准和高质量的翻译，但难免会存在错误和不足。如果您在这方面有评论或一般性的建议，请发送至 <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>。</p><p>关于进行协调与提交翻译的更多信息参见
+<a href="/server/standards/README.translations.html">《译者指南》</a>。</p>
 </div>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
@@ -166,7 +175,7 @@ href="/server/standards/README.translations.html">翻译须知</a>获取有关�
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019 Richard Stallman</p>
+<p>Copyright &copy; 2009-2013, 2016, 2017, 2018, 2019, 2021 Richard Stallman</p>
 
 <p>本页面使用<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
@@ -177,12 +186,12 @@ Attribution-NoDerivatives 4.0 International License</a>授权。</p>
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
 <b>翻译团队</b>：<a rel="team"
-href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017-2019。</div>
+href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017-2019，2021。</div>
 
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2019/12/30 12:08:30 $
+$Date: 2021/06/01 04:59:58 $
 
 <!-- timestamp end -->
 </p>

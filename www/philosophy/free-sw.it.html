@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/philosophy/po/free-sw.it.po">
- https://www.gnu.org/philosophy/po/free-sw.it.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/philosophy/free-sw.html"
- --><!--#set var="DIFF_FILE" value="/philosophy/po/free-sw.it-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2021-02-03" -->
+<!--#set var="ENGLISH_PAGE" value="/philosophy/free-sw.en.html" -->
 
 <!--#include virtual="/server/header.it.html" -->
 <!-- Parent-Version: 1.86 -->
@@ -26,7 +21,6 @@ utilizzano." />
 
 <!--#include virtual="/philosophy/po/free-sw.translist" -->
 <!--#include virtual="/server/banner.it.html" -->
-<!--#include virtual="/server/outdated.it.html" -->
 <h2>Cos'è il Software Libero?</h2>
 
 <div class="article">
@@ -120,26 +114,52 @@ programmi A e B è libera. Altrimenti, se vogliamo modificare A in modo che
 non usi B, dovrà essere libero solo A e non ci importa di B.</p>
 
 <p>
-&ldquo;Software libero&rdquo; non vuol dire &ldquo;non-commerciale&rdquo;.
-Un programma libero deve essere disponibile per uso commerciale, sviluppo
-commerciale e distribuzione commerciale.  Lo sviluppo commerciale di
-software libero non è più inusuale: questo software commerciale libero è
-molto importante. Si può ottenere software libero pagandolo o non pagandolo,
-ma, a prescindere da come lo si è ottenuto, rimane sempre la libertà di
-copiare e modificare il software, persino di <a
-href="/philosophy/selling.it.html">venderne copie</a>.
+&ldquo;Software libero&ldquo; non vuol dire non commerciale. Al contrario,
+con un programma libero deve essere possibile anche l'uso commerciale, lo
+sviluppo commerciale, e la distribuzione commerciale. Questa politica è di
+importanza fondamentale &mdash; senza questa il software libero non potrebbe
+raggiungere i suoi obiettivi.
 </p>
 
 <p>
-Un programma libero deve offrire le quattro libertà a qualsiasi utente che
-riceve una copia del programma, purché l'utente abbia rispettato fino a quel
-momento le condizioni della licenza libera applicata al programma. Escludere
-alcune delle libertà per quanto riguarda certi utenti, o esigere che gli
-utenti paghino, in qualsiasi forma, per poterli esercitare, equivale a non
-garantire le libertà in questione, e quindi rende il programma non libero.
+Vogliamo invitare tutti ad usare il sistema GNU, incluse le aziende e i loro
+lavoratori. E per questo è necessario permettere l'uso commerciale. Speriamo
+che i programmi sostitutivi liberi soppiantino i programmi proprietari
+equiparabili, ma non possono farlo se alle attività commerciali è proibito
+usarli. Vogliamo che i prodotti commerciali che contengono software
+includano il sistema GNU, e questo costituirebbe una distribuzione
+commerciale a pagamento. Lo sviluppo di software libero commerciale non è
+più un attività di nicchia; il software libero commerciale è molto
+importante. Il supporto professionale a pagamento per il software libero
+soddisfa un importante bisogno.
 </p>
 
-<h3>Chiarimento della linea in vari punti</h3>
+<p>
+Quindi, escludere l'utilizzo commerciale, lo sviluppo commerciale o la
+distribuzione commerciale ostacolerebbe la comunità del software libero e
+ostacolerebbe il suo cammino verso il successo. Dobbiamo concludere che un
+programma la cui licenza prevede queste restrizioni non può essere
+considerato software libero.
+</p>
+
+<p>
+Un programma libero deve offrire le quattro libertà a qualunque potenziale
+utente che ne ottenga una copia, purché questi abbia rispettato fino a quel
+momento le condizioni della licenza libera applicata al programma in una
+qualunque precedente distribuzione. Escludere alcune delle libertà per
+quanto riguarda certi utenti, o esigere che gli utenti paghino, in qualsiasi
+forma, per poterle esercitare, equivale a non garantire le libertà in
+questione, e quindi rende il programma non libero.
+</p>
+
+<p>
+Potreste aver pagato per una copia di un programma libero, o potreste averne
+ottenuto copie gratuitamente. Ma a prescindere da come lo si è ottenuto,
+rimane sempre la libertà di copiare e modificare il software, o anche di <a
+href="/philosophy/selling.it.html">venderne copie</a>.
+</p>
+
+<h3>Chiariamento del confine tra software libero e non libero</h3>
 
 <p>Nel resto di questo articolo spieghiamo più precisamente fino a che punto
 devono estendersi le varie libertà, su varie questioni, affinché un
@@ -173,6 +193,11 @@ conflitto con la libertà 0. Se il programma è software libero, gli utenti
 possono superare la perdita di utilità, perché le libertà 1 e 3 consentono
 agli utenti e alle comunità di creare e distribuire versioni modificate
 senza il codice di disturbo arbitrario.</p>
+
+<p>&ldquo;Come si desidera&ldquo; include, opzionalmente, &ldquo;per
+niente&ldquo;, se questo è quello che si desidera. Quindi non c'è la
+necessità di una libertà aggiuntiva &ldquo;di non eseguire un
+programma&ldquo;.</p>
 
 <h4>Libertà di studiare il codice sorgente ed apportare modifiche</h4>
 
@@ -212,6 +237,13 @@ Se una modifica costituisca o meno un miglioramento è una questione
 soggettiva. Se i vostri diritti di modificare un programma sono limitati, in
 sostanza, a variazioni che qualcun altro considera miglioramenti, quel
 programma non è libero.
+</p>
+
+<p>
+Un caso particolare della libertà 1 consiste nel cancellare il codice del
+programma in modo che ritorni senza aver fatto nulla, o fargli chiamare un
+altro programma. Quindi la libertà 1 comprende la &rdquo;libertà di
+cancellare il programma.&rdquo;
 </p>
 
 <h4>Libertà di ridistribuire copie se si desidera: requisiti di base</h4>
@@ -478,7 +510,14 @@ effettuate, con collegamenti che illustrano esattamente cosa è cambiato.</p>
 <ul>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.164&amp;r2=1.165">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.168&amp;r2=1.169">Versione
+1.169</a>: Spiegazione più chiara di perché le quattro libertà vadano
+applicate alle attività commerciali. Spiegazione di perché le quattro
+libertà implicano la libertà di non eseguire il programma e la libertà di
+cancellarlo, per cui non è necessario indicarle come requisiti separati.</li>
+
+<li><a
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.164&amp;r2=1.165">Versione
 1.165</a>: Chiarito che le seccature arbitrarie nel codice non negano la
 libertà 0 e che le libertà 1 e 3 consentono agli utenti di rimuoverle.</li>
 
@@ -488,20 +527,20 @@ href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=ww
 nulla lo ostacola.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.140&amp;r2=1.141">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.140&amp;r2=1.141">Versione
 1.141</a>: Chiarimenti su quale codice deve essere libero.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.134&amp;r2=1.135">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.134&amp;r2=1.135">Versione
 1.135</a>: Specificato in ogni occasione che la libertà 0 è la libertà di
 eseguire il programma come si desidera.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.133&amp;r2=1.134">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.133&amp;r2=1.134">Versione
 1.134</a>: La libertà 0 non dipende dalle funzionalità del programma.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.130&amp;r2=1.131">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.130&amp;r2=1.131">Versione
 1.131</a>: Una licenza libera non può richiedere di rispettare i termini di
 licenza di un altro programma non libero.</li>
 
@@ -511,12 +550,12 @@ href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=ww
 controversie, secondo quanto già in essere.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.121&amp;r2=1.122">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.121&amp;r2=1.122">Versione
 1.122</a>: Un requisito sul controllo delle esportazioni è un problema vero
 se il requisito è non banale, altrimenti è solo un problema potenziale.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.117&amp;r2=1.118">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.117&amp;r2=1.118">Versione
 1.118</a>: Chiarimento: la questione è limitare i diritto di modificare, non
 quali modifiche si possono fare. E le modifiche non devono necessariamente
 essere &ldquo;miglioramenti&rdquo;.</li>
@@ -550,7 +589,7 @@ href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=ww
 modificate come software libero.</li>
 
 <li><a
-href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.79&amp;r2=1.80">Version
+href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.79&amp;r2=1.80">Versione
 1.80</a>: La libertà 1 deve essere pratica, non teorica; la "tivoization"
 non vale.</li>
 
@@ -700,25 +739,26 @@ href="/server/standards/README.translations.html">Guida alle traduzioni</a>.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996, 2002, 2004-2007, 2009-2019 Free Software Foundation,
-Inc.</p>
+<p>Copyright &copy; 1996, 2002, 2004-2007, 2009-2019, 2021 Free Software
+Foundation, Inc.</p>
 
 <p>Questa pagina è distribuita secondo i termini della licenza <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
-Attribuzione - Non opere derivate 4.0 internazionale</a> (CC BY-ND 4.0).</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/deed.it">Creative
+Commons Attribuzione - Non opere derivate 4.0 Internazionale</a> (CC BY-ND
+4.0).</p>
 
 <!--#include virtual="/server/bottom-notes.it.html" -->
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
-Tradotto originariamente da Dino Distefano.                Modifiche
-successive di Francesco Potortì,                Alessandro Rubini,
-Paola Blason e Giorgio V. Felchero, Andrea Pescetti.</div>
+Tradotto originariamente da Dino Distefano. Modifiche successive di
+Francesco Potortì, Alessandro Rubini, Paola Blason e Giorgio V. Felchero,
+Andrea Pescetti, Marco Calegaro.</div>
 
 <p class="unprintable"><!-- timestamp start -->
 Ultimo aggiornamento:
 
-$Date: 2021/04/30 06:36:16 $
+$Date: 2021/06/27 08:59:48 $
 
 <!-- timestamp end -->
 </p>
