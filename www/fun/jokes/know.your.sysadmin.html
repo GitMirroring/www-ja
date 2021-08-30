@@ -1,283 +1,310 @@
 <!--#include virtual="/server/header.html" -->
-<title>Know your System Administrator - GNU Project - Free Software Foundation 
-(FSF)</title>
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
+<title>Know your System Administrator - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+ul.sysadm li { margin-top: 1em; }
+--></style>
 <!--#include virtual="/fun/jokes/po/know.your.sysadmin.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Know your System Administrator</h2>
+<div class="breadcrumb" role="navigation">
+ <a href="/"><img src="/graphics/icons/home.png" height="26" width="26"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/fun/humor.html#content">GNU&nbsp;humor</a>&nbsp;/
+ <a href="/fun/humor.html#Documentation">Documentation</a>&nbsp;/
+</div>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="reduced-width" style="width: 55em">
+<h2 class="c">Know your System Administrator<br />
+<small>A Field Guide</small></h2>
 
-<p>(A field guide)</p>
+<address class="byline c">by Stephan Zielinski</address>
 
-<p>There are four major species of Unix sysad:</p>
+<p style="margin-top:2.5em">There are four major species of Unix sysad:</p>
 <ol>
-<li>The <b>TECHNICAL THUG</b>.  Usually a systems programmer who has
+<li><p>The <b>Technical thug</b> &mdash; Usually a systems programmer who has
 been forced into system administration; writes scripts in a polyglot
-of the Bourne shell, sed, C, awk, perl, and APL.</li>
-<li>The <b>ADMINISTRATIVE FASCIST</b>.  Usually a retentive drone (or
+of the Bourne shell, sed, C, awk, Perl, and APL.</p></li>
+<li><p>The <b>Administrative fascist</b> &mdash; Usually a retentive drone (or
 rarely, a harridan ex-secretary) who has been forced into system
-administration.</li>
-<li>The <b>MANIAC</b>.  Usually an aging cracker who discovered that
+administration.</p></li>
+<li><p>The <b>Maniac</b> &mdash; Usually an aging cracker who discovered that
 neither the Mossad nor Cuba are willing to pay a living wage for
 computer espionage.  Fell into system administration; occasionally
-approaches major competitors with indesp schemes.</li>
-<li>The <b>IDIOT</b>.  Usually a cretin, or old COBOL
+approaches major competitors with indesp schemes.</p></li>
+<li><p>The <b>Idiot</b> &mdash; Usually a cretin, or old COBOL
 programmer selected to be the system administrator by a committee of
-cretins, and old COBOL programmers.</li>
+cretins, and old COBOL programmers.</p></li>
 </ol>
 
-<h3>HOW TO IDENTIFY YOUR SYSTEM ADMINISTRATOR</h3>
+<h3 class="subheader">How to Identify Your System Administrator</h3>
 
-<h4><b>SITUATION:</b> Low disk space</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Writes a suite of scripts to monitor disk
+<dl>
+<dt>SITUATION: Low disk space</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Writes a suite of scripts to monitor disk
 usage, maintain a database of historic disk usage, predict future disk
 usage via least squares regression analysis, identify users who are
 more than a standard deviation over the mean, and send mail to the
 offending parties.  Places script in cron.  Disk usage does not
 change, since disk-hogs, by nature, either ignore script-generated
-mail, or file it away in triplicate.</li>
+mail, or file it away in triplicate.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts disk usage policy in
+<li><p><i>Administrative fascist:</i>&nbsp; Puts disk usage policy in
 <code>motd</code>. Uses disk quotas. Allows no exceptions, thus crippling
-development work.  Locks accounts that go over quota.</li>
+development work.  Locks accounts that go over quota.</p></li>
 
-<li><i>MANIAC:</i>
-<pre>
+<li><p><i>Maniac:</i></p>
+<pre class="emph-box">
 # cd /home
 # rm -rf `du -s * | sort -rn | head -1 | awk '{print $2}'`;
 </pre></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # cd /home
 # cat `du -s * | sort -rn | head -1 | awk '{ printf "%s/*\n", $2}'` | compress
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Excessive CPU usage</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Writes a suite of scripts to monitor
+<dt>SITUATION: Excessive CPU usage</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Writes a suite of scripts to monitor
 processes, maintain a database of CPU usage, identify processes more
 than a standard deviation over the norm, and renice offending
 processes.  Places script in cron.  Ends up renicing the production
 database into oblivion, bringing operations to a grinding halt, much
-to the delight of the xtrek freaks.</li>
+to the delight of the xtrek freaks.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts CPU usage policy
+<li><p><i>Administrative fascist:</i>&nbsp; Puts CPU usage policy
 in <code>motd</code>.  Uses CPU quotas.  Locks accounts that go over
 quota.  Allows no exceptions, thus crippling development work, much to
-the delight of the xtrek freaks.</li>
+the delight of the xtrek freaks.</p></li>
 
-<li><i>MANIAC:</i>
-<pre>
+<li><p><i>Maniac:</i></p>
+<pre class="emph-box">
 # kill -9 `ps -augxww | sort -rn +8 -9  | head -1 | awk '{print $2}'`
 </pre></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # compress -f `ps -augxww | sort -rn +8 -9  | head -1 | awk '{print $2}'`
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> New account creation</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Writes perl script that creates home
+<dt>SITUATION: New account creation</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Writes Perl script that creates home
 directory, copies in incomprehensible default environment, and places
 entries in <code>/etc/passwd</code>, <code>/etc/shadow</code>,
-and <code>/etc/group</code>.  (By hand, NOT with passmgmt.)  Slaps on
+and <code>/etc/group</code>.  (By hand, <em>not</em> with passmgmt.)  Slaps on
 setuid bit; tells a nearby secretary to handle new accounts.  Usually,
 said secretary is still dithering over the difference between
 &lsquo;enter&rsquo; and &lsquo;return&rsquo;; and so, no new accounts
-are ever created.</li>
+are ever created.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts new account policy
+<li><p><i>Administrative fascist:</i>&nbsp; Puts new account policy
 in <code>motd</code>.  Since people without accounts cannot read
 the <code>motd</code>, nobody ever fulfills the bureaucratic requirements;
-and so, no new accounts are ever created.</li>
+and so, no new accounts are ever created.</p></li>
 
-<li><i>MANIAC:</i> &ldquo;If you're too stupid to break in and create
+<li><p><i>Maniac:</i>&nbsp; &ldquo;If you're too stupid to break in and create
 your own account, I don't want you on the system. We've got too many
-goddamn sh*t-for-brains a**holes on this box anyway.&rdquo;</li>
+goddamn sh*t-for-brains a**holes on this box anyway.&rdquo;</p></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # cd /home; mkdir "Bob's home directory"
 # echo "Bob Simon:gandalf:0:0::/dev/tty:compress -f" > /etc/passwd
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Root disk fails</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Repairs drive.  Usually is able to repair
+<dt>SITUATION: Root disk fails</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Repairs drive.  Usually is able to repair
 filesystem from boot monitor.  Failing that, front-panel toggles
 microkernel in and starts script on neighboring machine to load binary
 boot code into broken machine, reformat and reinstall OS.  Lets it run
-over the weekend while he goes mountain climbing.</li>
+over the weekend while he goes mountain climbing.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Begins investigation to determine
+<li><p><i>Administrative fascist:</i>&nbsp; Begins investigation to determine
 who broke the drive.  Refuses to fix system until culprit is
-identified and charged for the equipment.</li>
+identified and charged for the equipment.</p></li>
 
-<li><i>MANIAC, LARGE SYSTEM:</i> Rips drive from system, uses
+<li><p><i>Maniac, large system:</i>&nbsp; Rips drive from system, uses
 sledgehammer to smash same to flinders.  Calls manufacturer, threatens
 pets.  Abuses field engineer while they put in a new drive and
-reinstall the OS.</li>
+reinstall the OS.</p></li>
 
-<li><i>MANIAC, SMALL SYSTEM:</i> Rips drive from system, uses
+<li><p><i>Maniac, small system:</i>&nbsp; Rips drive from system, uses
 ball-peen hammer to smash same to flinders.  Calls Requisitions,
 threatens pets.  Abuses bystanders while putting in new drive and
-reinstalling OS.</li>
+reinstalling OS.</p></li>
 
-<li><i>IDIOT:</i> Doesn't notice anything wrong.</li>
+<li><p><i>Idiot:</i>&nbsp; Doesn't notice anything wrong.</p></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Poor network response</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Writes scripts to monitor network, then
+<dt>SITUATION: Poor network response</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Writes scripts to monitor network, then
 rewires entire machine room, improving response time by 2%.  Shrugs
 shoulders, says, &ldquo;I've done all I can do,&rdquo; and goes
-mountain climbing.</li>
+mountain climbing.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts network usage policy in
+<li><p><i>Administrative fascist:</i>&nbsp; Puts network usage policy in
 <code>motd</code>.  Calls up Berkeley and AT&amp;T, badgers whoever
-answers for network quotas.  Tries to get xtrek freaks fired.</li>
+answers for network quotas.  Tries to get xtrek freaks fired.</p></li>
 
-<li><i>MANIAC:</i> Every two hours, pulls ethernet cable from wall and
-waits for connections to time out.</li>
+<li><p><i>Maniac:</i>&nbsp; Every two hours, pulls ethernet cable from wall and
+waits for connections to time out.</p></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # compress -f /dev/en0
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> User questions</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Hacks the code of
+<dt>SITUATION: User questions</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Hacks the code of
 emacs' <code>doctor-mode</code> to answer new users questions.
 Doesn't bother to tell people how to start the new
-&ldquo;guru-mode&rdquo;, or for that matter, emacs.</li>
+&ldquo;guru-mode&rdquo;, or for that matter, emacs.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts user support policy in
+<li><p><i>Administrative fascist:</i>&nbsp; Puts user support policy in
 <code>motd</code>.  Maintains queue of questions.  Answers them when he
 gets a chance, often within two weeks of receipt of the proper
-form.</li>
+form.</p></li>
 
-<li><i>MANIAC:</i> Screams at users until they go away.  Sometimes
+<li><p><i>Maniac:</i>&nbsp; Screams at users until they go away.  Sometimes
 barters knowledge for powerful drink and/or sycophantic
-adulation.</li>
+adulation.</p></li>
 
-<li><i>IDIOT:</i> Answers all questions to best of his knowledge until
-the user realizes few Unix systems support punched cards or JCL.</li>
+<li><p><i>Idiot:</i>&nbsp; Answers all questions to best of his knowledge until
+the user realizes few Unix systems support punched cards or JCL.</p></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Stupid user questions</h4>
+<dt>SITUATION: Stupid user questions</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Answers question in hex, binary, postfix,
+and/or French until user gives up and goes away.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Answers question in hex, binary, postfix,
-and/or French until user gives up and goes away.</li>
-
-<li><i>ADMINISTRATIVE FASCIST:</i> Locks user's account until user can
+<li><p><i>Administrative fascist:</i>&nbsp; Locks user's account until user can
 present documentation demonstrating their qualification to use the
-machine.</li>
+machine.</p></li>
 
-<li><i>MANIAC:</i>
-<pre>
+<li><p><i>Maniac:</i></p>
+<pre class="emph-box">
 # cat > > ~luser/.cshrc
 alias vi 'rm \!*;unalias vi;grep -v BoZo ~/.cshrc > ~/.z; mv -f ~/.z ~/.cshrc'
 ^D
 </pre></li>
 
-<li><i>IDIOT:</i> Answers all questions to best of his knowledge.
-Recruits user to system administration team.</li>
+<li><p><i>Idiot:</i>&nbsp; Answers all questions to best of his knowledge.
+Recruits user to system administration team.</p></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Process accounting management</h4>
+<dt>SITUATION: Process accounting management</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Ignores packaged accounting software;
+trusts scripts to sniff out any problems &amp; compute charges.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Ignores packaged accounting software;
-trusts scripts to sniff out any problems &amp; compute charges.</li>
+<li><p><i>Administrative fascist:</i>&nbsp; Devotes 75% of disk space to
+accounting records owned by root and <code>chmod</code>'ed 000.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Devotes 75% of disk space to
-accounting records owned by root and <code>chmod</code>'ed 000.</li>
+<li><p><i>Maniac:</i>&nbsp; Laughs fool head off at very mention of
+accounting.</p></li>
 
-<li><i>MANIAC:</i> Laughs fool head off at very mention of
-accounting.</li>
-
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # lpr /etc/wtmp /usr/adm/paact
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Religious war, BSD vs. System V</h4>
+<dt>SITUATION: Religious war, BSD vs. System V</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; BSD. Crippled on System V boxes.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> BSD. Crippled on System V boxes.</li>
+<li><p><i>Administrative fascist:</i>&nbsp; System V. Horrified by the people
+who use BSD.  Places frequent calls to DEA.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> System V. Horrified by the people
-who use BSD.  Places frequent calls to DEA.</li>
+<li><p><i>Maniac:</i>&nbsp; Prefers BSD, but doesn't care as long as <em>his</em>
+processes run quickly.</p></li>
 
-<li><i>MANIAC:</i> Prefers BSD, but doesn't care as long as HIS
-processes run quickly.</li>
-
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # cd c:
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Religious war, System V vs. AIX</h4>
+<dt>SITUATION: Religious war, System V vs. AIX</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Weeps.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Weeps.</li>
+<li><p><i>Administrative fascist:</i>&nbsp; AIX&mdash;doesn't much care for the
+OS, but loves the jackboots.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> AIX&mdash;doesn't much care for the
-OS, but loves the jackboots.</li>
+<li><p><i>Maniac:</i>&nbsp; System V, but keeps AIX skills up, knowing full
+well how much Big Financial Institutions love IBM&hellip;</p></li>
 
-<li><i>MANIAC:</i> System V, but keeps AIX skills up, knowing full
-well how much Big Financial Institutions love IBM&hellip;.</li>
-
-<li><i>IDIOT:</i> AIX.</li>
+<li><p><i>Idiot:</i>&nbsp; AIX.</p></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Balky printer daemons.</h4>
+<dt>SITUATION: Balky printer daemons</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Rewrites lpd in FORTH.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Rewrites lpd in FORTH.</li>
-
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts printer use policy
+<li><p><i>Administrative fascist:</i>&nbsp; Puts printer use policy
 in <code>motd</code>.  Calls customer support every time the printer
 freezes.  Tries to get user who submitted the most recent job
-fired.</li>
+fired.</p></li>
 
-<li><i>MANIAC:</i> Writes script that kills all the daemons, clears
+<li><p><i>Maniac:</i>&nbsp; Writes script that kills all the daemons, clears
 all the print queues, and maybe restarts the daemons.  Runs it once a
-hour from cron.</li>
+hour from cron.</p></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # kill -9 /dev/lp ; /dev/lp &amp;
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> OS upgrade.</h4>
+<dt>SITUATION: OS upgrade</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Reads source code of new release, takes
+only what he likes.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Reads source code of new release, takes
-only what he likes.</li>
-
-<li><i>ADMINISTRATIVE FASCIST:</i> Instigates lawsuit against the
+<li><p><i>Administrative fascist:</i>&nbsp; Instigates lawsuit against the
 vendor for having shipped a product with bugs in it in the first
-place.</li>
+place.</p></li>
 
-<li><i>MANIAC:</i>
-<pre>
+<li><p><i>Maniac:</i></p>
+<pre class="emph-box">
 # uptime
 1:33pm  up 19 days, 22:49,  167 users,  load average: 6.49, 6.45, 6.31
 # wall
@@ -286,27 +313,28 @@ that 5:00 deadline, guys!  We're all pulling for you!
 ^D
 </pre></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # dd if=/dev/rmt8 of=/vmunix
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Balky mail.</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Rewrites <code>sendmail.cf</code> from scratch.
+<dt>SITUATION: Balky mail</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Rewrites <code>sendmail.cf</code> from scratch.
 Rewrites sendmail in SNOBOL.  Hacks kernel to implement file locking.
 Hacks kernel to implement &ldquo;better&rdquo; semaphores.  Rewrites
-sendmail in assembly.  Hacks kernel to &hellip;</li>
+sendmail in assembly.  Hacks kernel to &hellip;</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Puts mail use policy
+<li><p><i>Administrative fascist:</i>&nbsp; Puts mail use policy
 in <code>motd</code>.  Locks accounts that go over mail use quota.  Keeps
 quota low enough that people go back to interoffice mail, thus solving
-problem.</li>
+problem.</p></li>
 
-<li><i>MANIAC:</i>
-<pre>
+<li><p><i>Maniac:</i></p>
+<pre class="emph-box">
 # kill -9 `ps -augxww | grep sendmail | awk '{print $2}'`
 # rm -f /usr/spool/mail/*
 # wall
@@ -317,54 +345,60 @@ I've got my boots and backpack.  Ready to leave for Mount Tam?
 ^D
 </pre></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 # echo "HELP!" | mail
 tech_support.AT.vendor.com%kremvax%bitnet!BIFF!!!
 </pre></li>
 </ul>
+</dd>
 
-<h4><b>SITUATION:</b> Users want phone list application.</h4>
+<dt>SITUATION: Users want phone list application</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Writes RDBMS in Perl and Smalltalk.  Users
+give up and go back to post-it notes.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Writes RDBMS in perl and Smalltalk.  Users
-give up and go back to post-it notes.</li>
+<li><p><i>Administrative fascist:</i>&nbsp; Oracle.  Users give up and go back
+to post-it notes.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Oracle.  Users give up and go back
-to post-it notes.</li>
-
-<li><i>MANIAC:</i> Tells the users to use flat files and grep, the way
+<li><p><i>Maniac:</i>&nbsp; Tells the users to use flat files and grep, the way
 God meant man to keep track of phone numbers.  Users give up and go
-back to post-it notes.</li>
+back to post-it notes.</p></li>
 
-<li><i>IDIOT:</i>
-<pre>
+<li><p><i>Idiot:</i></p>
+<pre class="emph-box">
 % dd ibs=80 if=/dev/rdisk001s7 | grep "Fred"
 </pre></li>
 </ul>
+</dd>
+</dl>
 
-<h4>Typical root <code>.cshrc</code> file:</h4>
+<h3 class="subheader">Other Guidelines</h3>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Longer than eight kilobytes.  Sources the
-output of a perl script, rewrites itself.</li>
+<dl>
+<dt>Typical root <code>.cshrc</code> file</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Longer than eight kilobytes.  Sources the
+output of a Perl script, rewrites itself.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Typical lines include:
-<pre>
+<li><p><i>Administrative fascist:</i>&nbsp; Typical lines include</p>
+<pre class="emph-box">
 umask 777
 alias cd 'cd \!*; rm -rf ching *hack mille omega rogue xtrek > /dev/null &amp;'
 </pre></li>
 
-<li><i>MANIAC:</i> Typical lines include:
-<pre>
+<li><p><i>Maniac:</i>&nbsp; Typical lines include</p>
+<pre class="emph-box">
 alias rm 'rm -rf \!*'
 alias hose kill -9 '`ps -augxww | grep \!* | awk \'{print $2}\'`'
 alias kill 'kill -9 \!* ; kill -9 \!* ; kill -9 \!*'
 alias renice 'echo Renice\?  You must mean kill -9.; kill -9 \!*'
 </pre></li>
 
-<li><i>IDIOT:</i> Typical lines include:
-<pre>
+<li><p><i>Idiot:</i>&nbsp; Typical lines include</p>
+<pre class="emph-box">
 alias dir ls
 alias era rm
 alias kitty cat
@@ -372,148 +406,161 @@ alias process_table ps
 setenv DISPLAY vt100
 </pre></li>
 </ul>
+</dd>
 
-<h4>Hobbies, technical:</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Writes entries for Obsfuscated C contest.
+<dt>Hobbies, technical</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Writes entries for Obsfuscated C contest.
 Optimizes INTERCAL scripts.  Maintains ENIAC emulator.  Virtual
-reality.</li>
+reality.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Bugs office.  Audits card-key logs.
+<li><p><i>Administrative fascist:</i>&nbsp; Bugs office.  Audits card-key logs.
 Modifies old TVs to listen in on cellular phone conversations.
-Listens to police band.</li>
+Listens to police band.</p></li>
 
-<li><i>MANIAC:</i> Volunteers at Survival Research Labs.  Bugs office.
+<li><p><i>Maniac:</i>&nbsp; Volunteers at Survival Research Labs.  Bugs office.
 Edits card-key logs.  Modifies old TVs to listen in on cellular phone
-conversations.  Jams police band.</li>
+conversations.  Jams police band.</p></li>
 
-<li><i>IDIOT:</i> Ties shoes.  Maintains COBOL decimal to roman
+<li><p><i>Idiot:</i>&nbsp; Ties shoes.  Maintains COBOL decimal to roman
 numeral converter.  Rereads flowcharts from his salad days at
-Rand.</li>
+Rand.</p></li>
 </ul>
+</dd>
 
-<h4>Hobbies, nontechnical:</h4>
-
-<ul>
-<li><i>TECHNICAL THUG:</i> Drinks &ldquo;Smart Drinks.&rdquo;  Attends
+<dt>Hobbies, nontechnical</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Drinks &ldquo;Smart Drinks.&rdquo;  Attends
 raves.  Hangs out at poetry readings and Whole Earth Review events and
-tries to pick up Birkenstock MOTAS.</li>
+tries to pick up Birkenstock MOTAS.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Reads Readers Digest and Mein
-Kampf.  Sometimes turns up car radio and sings along to John Denver.
+<li><p><i>Administrative fascist:</i>&nbsp; Reads <cite>Readers Digest</cite> and <cite>Mein
+Kampf</cite>.  Sometimes turns up car radio and sings along to John Denver.
 Golfs.  Drinks gin martinis.  Hangs out in yuppie bars and tries to
-pick up dominatrixes.</li>
+pick up dominatrixes.</p></li>
 
-<li><i>MANIAC:</i> Reads Utne Reader and Mein Kampf.  Faithfully
+<li><p><i>Maniac:</i>&nbsp; Reads <cite>Utne Reader</cite> and <cite>Mein Kampf</cite>.  Faithfully
 attends Dickies and Ramones concerts.  Punches out people who say
 &ldquo;virtual reality.&rdquo;  Drinks damn near anything, but favors
 Wild Turkey, Black Bush, and grain alcohol.  Hangs out in neighborhood
 bars and tries to pick up MOTAS by drinking longshoremen under the
-table.</li>
+table.</p></li>
 
-<li><i>IDIOT:</i> Reads Time and Newsweek&mdash;and <b>believes</b>
+<li><p><i>Idiot:</i>&nbsp; Reads <cite>Time</cite> and <cite>Newsweek</cite>&mdash;and <em>believes</em>
 them.  Drinks Jagermeister.  Tries to pick up close blood
 relations&mdash;often succeeds, producing next generation of
-idiots.</li>
+idiots.</p></li>
 </ul>
+</dd>
 
-<h4>1992 Presidential Election:</h4>
+<dt>1992 Presidential Election</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Clinton, but only because he liked Gore's
+book.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Clinton, but only because he liked Gore's
-book.</li>
+<li><p><i>Administrative fascist:</i>&nbsp; Bush.  Possibly Clinton, but only
+because he liked Tipper.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Bush.  Possibly Clinton, but only
-because he liked Tipper.</li>
+<li><p><i>Maniac:</i>&nbsp; Frank Zappa.</p></li>
 
-<li><i>MANIAC:</i> Frank Zappa.</li>
-
-<li><i>IDIOT:</i> Perot.</li>
+<li><p><i>Idiot:</i>&nbsp; Perot.</p></li>
 </ul>
+</dd>
 
-<h4>1996 Presidential Election:</h4>
+<dt>1996 Presidential Election</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical thug:</i>&nbsp; Richard Stallman &mdash; Larry Wall.</p></li>
 
-<ul>
-<li><i>TECHNICAL THUG:</i> Richard Stallman &mdash; Larry Wall.</li>
+<li><p><i>Administrative fascist:</i>&nbsp; Nixon &mdash; Buchanan.</p></li>
 
-<li><i>ADMINISTRATIVE FASCIST:</i> Nixon &mdash; Buchanan.</li>
+<li><p><i>Maniac:</i>&nbsp; Frank Zappa.</p></li>
 
-<li><i>MANIAC:</i> Frank Zappa.</li>
-
-<li><i>IDIOT:</i> Quayle.</li>
+<li><p><i>Idiot:</i>&nbsp; Quayle.</p></li>
 </ul>
+</dd>
 
-<h4>Compound System Administrators:</h4>
-
-<ul>
-<li><i>TECHNICAL FASCIST:</i> Hacks kernel &amp; writes a horde of
+<dt>Compound System Administrators</dt>
+<dd>
+<ul class="sysadm">
+<li><p><i>Technical fascist:</i>&nbsp; Hacks kernel &amp; writes a horde of
 scripts to prevent folk from ever using more than their fair share of
 system resources.  Resulting overhead and load brings system to its
-knees.</li>
+knees.</p></li>
 
-<li><i>TECHNICAL MANIAC:</i> Writes scripts that SEEM to be monitoring
+<li><p><i>Technical maniac:</i>&nbsp; Writes scripts that <em>seem</em> to be monitoring
 the system, but are actually encrypting large lists of passwords.
-Uses nearby nodes as beta test sites for worms.</li>
+Uses nearby nodes as beta test sites for worms.</p></li>
 
-<li><i>TECHNICAL IDIOT:</i> Writes superuser-run scripts that sooner
-or later do <code>rm -rf /</code>.</li>
+<li><p><i>Technical idiot:</i>&nbsp; Writes superuser-run scripts that sooner
+or later do <code>rm -rf /</code>.</p></li>
 
-<li><i>FASCISTIC MANIAC:</i> At first hint of cracker incursions,
+<li><p><i>Fascistic maniac:</i>&nbsp; At first hint of cracker incursions,
 whether real or imagined, shuts down system by triggering
-water-on-the-brain detectors and Halon system.</li>
+water-on-the-brain detectors and Halon system.</p></li>
 
-<li><i>FASCISTIC IDIOT:</i>
-<pre>
+<li><p><i>Fascistic idiot:</i></p>
+<pre class="emph-box">
 # cp /dev/null /etc/passwd
 </pre></li>
 
-<li><i>MANIACAL IDIOT:</i> Napalms the CPU.</li>
+<li><p><i>Maniacal idiot:</i>&nbsp; Napalms the CPU.</p></li>
 </ul>
+</dd>
+</dl>
 
-<p>
-&mdash;Stephan Zielinski</p>
+<p class="button right-align"><a href="/fun/jokes/know.your.sysadmin.txt">Plain
+text version</a></p>
 
-<p>&mdash;Submitted by <b>Durval Menezes</b></p>
-
-<p>This joke is also available
-in <a href="/fun/jokes/know.your.sysadmin.txt">plain text</a>.</p>
-
-<p><a href="/fun/humor.html">Other humor</a> in the GNU Humor
-Collection.</p>
-
-<h4 id="Disclaimer">Disclaimer</h4>
-<p>The joke on this page was obtained from the
-FSF's <a href="http://lists.gnu.org/">email archives</a> of the GNU
-Project.</p>
-<p>The Free Software Foundation claims no copyright on this joke.</p>
-
+<div class="infobox" role="contentinfo">
+<hr />
+<p> Source:&nbsp; <a
+href="https://www.netfunny.com/rhf/jokes/92q4/sysadminguide.html">
+rec.humor.funny</a> (1992), among others.</p>
+</div>
 </div>
 
+</div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
+<div id="footer" role="contentinfo">
+<div class="unprintable">
 
-<div id="footer">
-<p>Please send FSF &amp; GNU inquiries to
+<p>Please send general FSF &amp; GNU inquiries to
 <a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
 There are also <a href="/contact/">other ways to contact</a>
-the FSF.<br />
-Please send broken links and other corrections or suggestions to
-<a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
-<p>Please see
-the <a href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+<p><!-- TRANSLATORS: Ignore the original text in this paragraph,
+        replace it with the translation of these two:
+
+        We work hard and do our best to provide accurate, good quality
+        translations.  However, we are not exempt from imperfection.
+        Please send your comments and general suggestions in this regard
+        to <a href="mailto:web-translators@gnu.org">
+        &lt;web-translators@gnu.org&gt;</a>.</p>
+
+        <p>For information on coordinating and contributing translations of
+        our web pages, see <a
+        href="/server/standards/README.translations.html">Translations
+        README</a>. -->
+Please see the <a
+href="/server/standards/README.translations.html">Translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
+</div>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
-<p>Updated:
+<p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/07/06 13:43:09 $
+$Date: 2021/07/15 15:38:14 $
 <!-- timestamp end -->
 </p>
 </div>
-
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

@@ -1,6 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated June 12, 2020.
+<!-- The GNU coding standards, last updated July 1, 2021.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -173,7 +173,7 @@ Next: <a href="#Preface" accesskey="n" rel="next">Preface</a>, Up: <a href="/man
 <a name="GNU-Coding-Standards"></a>
 <h1 class="top">GNU Coding Standards</h1>
 
-<p>The GNU coding standards, last updated June 12, 2020.
+<p>The GNU coding standards, last updated July 1, 2021.
 </p>
 <p>Copyright &copy; 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -279,7 +279,7 @@ coding standards for a trivial program.
 <a href="https://www.gnu.org/software/hello/hello.html">https://www.gnu.org/software/hello/hello.html</a>.
 </p>
 <p>This release of the GNU Coding Standards was last updated
-June 12, 2020.
+July 1, 2021.
 </p>
 
 <hr>
@@ -1117,7 +1117,7 @@ Next: <a href="#Graphical-Interfaces" accesskey="n" rel="next">Graphical Interfa
 
 <p>A program may need to find the executable file it was started with, so
 as to relaunch the same program.  It may need to find associated
-files, either source files or files constructed by building, that 
+files, either source files or files constructed by building, that
 it uses at run time.
 </p>
 <p>The way to find them starts with looking at <code>argv[0]</code>.
@@ -1477,7 +1477,7 @@ is seen, and the program should not perform its normal function.
 <a name="index-bug-reports"></a>
 <p>Near the end of the &lsquo;<samp>--help</samp>&rsquo; option&rsquo;s output, please place lines
 giving the email address for bug reports, the package&rsquo;s home page
-(normally &lsquo;<code>https://www.gnu.org/software/<var>pkg</var></code>&rsquo;, and the
+(normally &lsquo;<code>https://www.gnu.org/software/<var>pkg</var></code>&rsquo;), and the
 general page for help using GNU programs.  The format should be like this:
 </p>
 <div class="example">
@@ -4498,28 +4498,28 @@ where can it be found?
 <a name="index-version-control-system_002c-for-keeping-change-logs"></a>
 <p>Historically, change logs were maintained on specially formatted
 files.  Nowadays, projects commonly keep their source files under a
-<em>version control system</em> (<acronym>VCS</acronym>), such as Git,
-Subversion, or Mercurial.  If the <acronym>VCS</acronym> repository is publicly
+<em>version control system</em> (VCS), such as Git,
+Subversion, or Mercurial.  If the VCS repository is publicly
 accessible, and changes are committed to it separately (one commit for
 each logical changeset) and record the authors of each change, then
-the information recorded by the <acronym>VCS</acronym> can be used to produce
-the change logs out of <acronym>VCS</acronym> logs, and to answer the above
-questions by using the suitable <acronym>VCS</acronym> commands.  (However, the
-<acronym>VCS</acronym> log messages still need to provide some supporting
+the information recorded by the VCS can be used to produce
+the change logs out of VCS logs, and to answer the above
+questions by using the suitable VCS commands.  (However, the
+VCS log messages still need to provide some supporting
 information, as described below.)  Projects that maintain such
-<acronym>VCS</acronym> repositories can decide not to maintain separate change
-log files, and instead rely on the <acronym>VCS</acronym> to keep the change
+VCS repositories can decide not to maintain separate change
+log files, and instead rely on the VCS to keep the change
 logs.
 </p>
 <p>If you decide not to maintain separate change log files, you should
 still consider providing them in the release tarballs, for the benefit
 of users who&rsquo;d like to review the change logs without accessing the
-project&rsquo;s <acronym>VCS</acronym> repository.  Scripts exist that can produce
-<samp>ChangeLog</samp> files from the <acronym>VCS</acronym> logs; for example, the
+project&rsquo;s VCS repository.  Scripts exist that can produce
+<samp>ChangeLog</samp> files from the VCS logs; for example, the
 <samp>gitlog-to-changelog</samp> script, which is part of Gnulib, can do
 that for Git repositories.  In Emacs, the command <kbd>C-x v a</kbd>
 (<code>vc-update-change-log</code>) does the job of incrementally updating a
-<samp>ChangeLog</samp> file from the <acronym>VCS</acronym> logs.
+<samp>ChangeLog</samp> file from the VCS logs.
 </p>
 <p>If separate change log files <em>are</em> maintained, they are normally
 called <samp>ChangeLog</samp>, and each such file covers an entire
@@ -4563,8 +4563,8 @@ batch of changes that belong together, also known as a <em>changeset</em>.
 <a name="index-header-line_002c-change-log-entry"></a>
 <p>It is a good idea to start the change log entry with a <em>header
 line</em>: a single line that is a complete sentence which summarizes the
-changeset.  If you keep the change log in a <acronym>VCS</acronym>, this
-should be a requirement, as <acronym>VCS</acronym> commands that show the
+changeset.  If you keep the change log in a VCS, this
+should be a requirement, as VCS commands that show the
 change log in abbreviated form, such as <kbd>git log --oneline</kbd>, treat
 the header line specially.  (In a <samp>ChangeLog</samp> file, the header
 line follows a line that says who was the author of the change and
@@ -4604,7 +4604,7 @@ description of the change which did that.
 to give a list of names of the entities or definitions that you
 changed, according to the files they are in, and what was changed in
 each one.  See <a href="#Style-of-Change-Logs">Style of Change Logs</a>.  If a project uses a modern
-<acronym>VCS</acronym> to keep the change log information, as described in
+VCS to keep the change log information, as described in
 <a href="#Change-Logs">Change Logs</a>, explicitly listing the files and functions that
 were changed is not strictly necessary, and in some cases (like
 identical mechanical changes in many places) even tedious.  It is up
@@ -4615,9 +4615,9 @@ However, while making this decision, please consider the following
 benefits of providing the list of changed entities with each change:
 </p>
 <ul>
-<li> Generation of useful <samp>ChangeLog</samp> files from <acronym>VCS</acronym> logs
+<li> Generation of useful <samp>ChangeLog</samp> files from VCS logs
 becomes more difficult if the change log entries don&rsquo;t list the
-modified functions/macros, because <acronym>VCS</acronym> commands cannot
+modified functions/macros, because VCS commands cannot
 reliably reproduce their names from the commit information alone.  For
 example, when there is a change in the header part of a function
 definition, the heading of the diff hunk as shown in the VCS log
@@ -4629,7 +4629,7 @@ results.  You will need to use specialized scripts, such as gnulib&rsquo;s
 difficulties, and make sure it supports the source languages used by
 your project.
 
-</li><li> While modern <acronym>VCS</acronym> commands, such as Git&rsquo;s <kbd>git log -L</kbd>
+</li><li> While modern VCS commands, such as Git&rsquo;s <kbd>git log -L</kbd>
 and <kbd>git log -G</kbd>, provide powerful means for finding changes that
 affected a certain function or macro or data structure (and thus might
 make <samp>ChangeLog</samp> files unnecessary if you have the repository
@@ -4638,12 +4638,12 @@ doesn&rsquo;t support syntax of some programming languages out of the box.
 Mentioning the modified functions/macros explicitly allows finding the
 related changes simply and reliably.
 
-</li><li> Some <acronym>VCS</acronym> commands have difficulties or limitations when
+</li><li> Some VCS commands have difficulties or limitations when
 tracking changes across file moves or renames.  Again, if the entities
 are mentioned explicitly, those difficulties can be overcome.
 
 </li><li> Users that review changes using the generated <samp>ChangeLog</samp> files
-may not have the repository and the <acronym>VCS</acronym> commands available
+may not have the repository and the VCS commands available
 to them.  Naming the modified entities alleviates that problem.
 </li></ul>
 
@@ -4659,7 +4659,7 @@ part of the <code>vcs-to-changelog</code> module.  Note that these scripts
 currently support fewer programming languages than the manual commands
 provided by Emacs (see <a href="#Style-of-Change-Logs">Style of Change Logs</a>).  Therefore, the
 above mentioned method of generating the <code>ChangeLog</code> file from
-the <acronym>VCS</acronym> commit history, for instance via the
+the VCS commit history, for instance via the
 <code>gitlog-to-changelog</code> script, usually gives better
 results&mdash;provided that the contributors stick to providing good
 commit messages.
@@ -4680,7 +4680,7 @@ followed by descriptions of specific changes.  (These examples are
 drawn from Emacs.)  Keep in mind that the line which shows the date of
 the change and the author&rsquo;s name and email address is needed only in a
 separate <samp>ChangeLog</samp> file, not when the change logs are kept in a
-<acronym>VCS</acronym>.
+VCS.
 </p>
 <div class="example">
 <pre class="example">2019-08-29  Noam Postavsky  &lt;npostavs@gmail.com&gt;
@@ -4765,19 +4765,19 @@ words, write this:
         * sewing.c: Make it sew.  Patch by jdoe@gnu.org.
 </pre></div>
 
-<p>When committing someone else&rsquo;s changes into a <acronym>VCS</acronym>, use the
-<acronym>VCS</acronym> features to specify the author.  For example, with Git,
+<p>When committing someone else&rsquo;s changes into a VCS, use the
+VCS features to specify the author.  For example, with Git,
 use <kbd>git commit --author=<var>author</var></kbd>.
 </p>
 <p>As for the date, that should be the date you applied the change.
-(With a <acronym>VCS</acronym>, use the appropriate command-line switches,
+(With a VCS, use the appropriate command-line switches,
 e.g., <kbd>git commit --date=<var>date</var></kbd>.)
 </p>
-<p>Modern <acronym>VCS</acronym> have commands to apply changes sent via email
+<p>Modern VCS have commands to apply changes sent via email
 (e.g., Git has <kbd>git am</kbd>); in that case the author of the changeset
 and the date it was made will be automatically gleaned from the email
 message and recorded in the repository.  If the patches are prepared
-with suitable <acronym>VCS</acronym> commands, such as <kbd>git format-patch</kbd>,
+with suitable VCS commands, such as <kbd>git format-patch</kbd>,
 the email message body will also have the original author of the
 changeset, so resending or forwarding the message will not interfere
 with attributing the changes to their author.  Thus, we recommend that
@@ -5136,7 +5136,7 @@ this:
 alternatives for how to describe a machine.  Thus,
 &lsquo;<samp>athlon-pc-gnu/linux</samp>&rsquo; would be a valid alias.  There is a shell
 script called
-<a href="https://git.savannah.gnu.org/gitweb/?p=config.git;a=blob_plain;f=config.sub;hb=HEAD"><samp>config.sub</samp></a> that you can use as a subroutine to validate system
+<a href="https://git.savannah.gnu.org/cgit/config.git/plain/config.sub"><samp>config.sub</samp></a> that you can use as a subroutine to validate system
 types and canonicalize aliases.
 </p>
 <p>The <code>configure</code> script should also take the option
@@ -5146,7 +5146,7 @@ plain <var>buildtype</var> argument.  For example, &lsquo;<samp>configure
 i686-pc-linux-gnu</samp>&rsquo;.  When the build type is not specified by an option
 or argument, the <code>configure</code> script should normally guess it using
 the shell script
-<a href="https://git.savannah.gnu.org/gitweb/?p=config.git;a=blob_plain;f=config.guess;hb=HEAD"><samp>config.guess</samp></a>.
+<a href="https://git.savannah.gnu.org/cgit/config.git/plain/config.guess"><samp>config.guess</samp></a>.
 </p>
 <a name="index-optional-features_002c-configure_002dtime"></a>
 <p>Other options are permitted to specify in more detail the software
@@ -7106,7 +7106,7 @@ not give you any rights to use it.
 of the GNU Free Documentation License from time to time.  Such new
 versions will be similar in spirit to the present version, but may
 differ in detail to address new problems or concerns.  See
-<a href="https://www.gnu.org/copyleft/">https://www.gnu.org/copyleft/</a>.
+<a href="https://www.gnu.org/licenses/">https://www.gnu.org/licenses/</a>.
 </p>
 <p>Each version of the License is given a distinguishing version number.
 If the Document specifies that a particular numbered version of this

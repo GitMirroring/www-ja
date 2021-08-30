@@ -4,18 +4,22 @@
 </div>
 <!-- GNUN: localize URL /server/banners/sign1.png
   /server/banners/sign2.png /server/banners/sign3.png -->
+
+<!--#set var="fr_link"
+value='<a href="https://fsf.org/appeal?mtm_campaign=summer21&amp;mtm_kwd=banner">'
+ --><!--#set var='a_close' value='</a>' -->
 <div id='fundraiser'>
   <div class="message">
-    <p>
-      <a href="https://fsf.org/appeal?pk_campaign=fall20&amp;pk_kwd=banner">
-      Your membership fuels the voyage forward, and
-      will help us reach our ultimate destination: full software freedom.
-      Become an associate member by December 31st.
-      <span class="highlight">Read more &gt;</span></a>
+    <p><!--#echo encoding='none' var='fr_link' -->
+      Your donation helps us lead the journey to freedom for all computer users. Help us maximize our summer fundraising goal by donating before July 19 &mdash; Every contribution will be matched dollar for dollar by generous donors up to USD 11,000.
+      <span class="highlight">Read more &gt;</span><span class="gnun-split"></span><!--#echo
+      encoding='none' var='a_close' -->
     </p>
   </div><!-- .message -->
+<!--#set var='a_close' value='</a><span class="percentage">' --><!--#set
+var="d_val" value="$d_value</span>" -->
   <img class="fence" src="/server/banners/fence.png" alt="" />
-  <a href="https://my.fsf.org/join?pk_campaign=frfall2020&amp;pk_source=banner">
+  <!--#echo encoding='none' var='fr_link' -->
   <img class="clouds" id="cloud1" src="/server/banners/cloud1.png" alt="" />
   <img class="clouds" id="cloud2" src="/server/banners/cloud1.png" alt="" />
   <img class="clouds" id="cloud3" src="/server/banners/cloud2.png" alt="" />
@@ -30,15 +34,16 @@
   <div class="progresswidget">
     <div class="progress">
       <div class="progress-bar">
-        <a href="https://my.fsf.org/join?pk_campaign=frfall2020&amp;pk_source=banner">
-          <img class="train" src="/server/banners/fsf35-train.png" alt="" />
-        </a>
-        <span class="percentage"><!--#echo var="joined" --></span>
+<!--#echo encoding="none" var="fr_link" -->
+          <img class="train" src="/server/banners/train.png" alt="" />
+<!--#echo encoding="none" var="a_close" -->
+<!--#echo encoding='none' var="d_val" -->
       </div>
-      <span class="goal">500 members</span>
+      <span class="goal">USD 11,000</span>
     </div>
   </div><!-- .progresswidget -->
 </div><!-- #fundraiser -->
+
 
 <div style="clear: both"></div>
 </div>

@@ -1,15 +1,63 @@
 
 
-<!-- begin philosophy/philosophy-menu.html -->
-<!-- begin edu navigation bar -->
-<ul id="edu-navigation">
-	<li><a href="/philosophy/essays-and-articles.html">Ensayos y artículos</a></li>
-	<li><a href="/philosophy/speeches-and-interview.html">Conferencias y
-entrevistas</a></li>
-	<li><a href="/philosophy/third-party-ideas.html">Ideas de terceros</a></li>
-	<li><a href="/server/sitemap.html#directory-philosophy">Todos los artículos</a></li>
-	<li><a href="http://audio-video.gnu.org/">Audio y video</a></li>
-</ul>
-
-<!-- end edu navigation bar -->
-<!-- end philosophy/philosophy-menu.html -->
+<!--#set var="MARK_START" value=" <span class='no-display'>=</span> " -->
+<!--#set var="MARK_END" value=" <span class='no-display'>=</span> " -->
+<div role="navigation">
+ <ul id="edu-navigation">
+  <!--#if expr="$REQUEST_URI = /\/essays-and-articles/" -->
+<li class="active">
+  
+   <!--#echo encoding="none" var="MARK_START" -->
+<a
+href="/philosophy/essays-and-articles.html">Ensayos&nbsp;y&nbsp;artículos</a>
+   
+  
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>  <!--#else
+-->
+<li><a
+href="/philosophy/essays-and-articles.html">Ensayos&nbsp;y&nbsp;artículos</a></li>
+  <!--#endif -->
+<!--#if expr="$REQUEST_URI = /\/speeches-and-interview/" -->
+<li class="active">
+  
+   <!--#echo encoding="none" var="MARK_START" -->
+<a
+href="/philosophy/speeches-and-interview.html">Conferencias&nbsp;y&nbsp;entrevistas</a>
+   
+  
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>  <!--#else
+-->
+<li><a
+href="/philosophy/speeches-and-interview.html">Conferencias&nbsp;y&nbsp;entrevistas</a></li>
+  <!--#endif -->
+<!--#if expr="$REQUEST_URI = /\/third-party-ideas/" -->
+<li class="active">
+  
+   <!--#echo encoding="none" var="MARK_START" -->
+<a href="/philosophy/third-party-ideas.html">Ideas&nbsp;de&nbsp;terceros</a>
+   
+  
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>  <!--#else
+-->
+<li><a href="/philosophy/third-party-ideas.html">Ideas&nbsp;de&nbsp;terceros</a></li>
+  <!--#endif -->
+<!--#if expr="$REQUEST_URI = /\/latest-articles/" -->
+<li class="active">
+  
+   <!--#echo encoding="none" var="MARK_START" -->
+<a
+href="/philosophy/latest-articles.html">Artículos&nbsp;más&nbsp;recientes</a>
+   
+  
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>  <!--#else
+-->
+<li><a
+href="/philosophy/latest-articles.html">Artículos&nbsp;más&nbsp;recientes</a></li>
+  <!--#endif -->
+<li><a href="http://audio-video.gnu.org/">Audio&nbsp;y&nbsp;video</a></li>
+ </ul>
+</div>

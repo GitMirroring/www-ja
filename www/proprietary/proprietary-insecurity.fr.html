@@ -58,15 +58,25 @@ failles clairement établies qui ont de graves conséquences ou méritent
 d'être mentionnées pour d'autres raisons. Bien que la plupart de ces failles
 soient involontaires, et donc ne constituent pas à proprement parler des
 fonctionnalités malveillantes, nous les signalons pour montrer que le
-logiciel privateur n'est pas exempt de bogues et qu'il est souvent tout à
-fait bâclé.</p>
+logiciel privateur n'offre pas autant de sécurité que le prétendent les
+média.</p>
 
-<p>Tous les programmes complexes, qu'ils soient libres ou privateurs,
-contiennent des bogues. Ce qui rend ces dernières plus dangereuses dans le
-logiciel privateur est que <em>les utilisateurs n'ont pas la possibilité de
-corriger eux-mêmes les problèmes de sécurité qui pourraient survenir</em>.
-C'est le fait de priver les utilisateurs de cette possibilité qui est
-coupable dans le logiciel privateur.</p>
+<p>Cela ne signifie pas que le logiciel libre est immunisé contre les
+bogues. La différence entre les logiciels libres et privateurs à cet égard
+réside dans le traitement des failles de sécurité : les utilisateurs de
+programmes libres ont la possibilité de les étudier et éventuellement de
+corriger les bogues qu'ils trouvent (souvent au sein d'une communauté
+puisqu'ils peuvent se communiquer le programme), alors que les utilisateurs
+de programmes privateurs sont forcés de s'en remettre au développeur pour
+les corrections.</p>
+
+
+<p>Si le développeur ne s'occupe pas du problème (ce qui est souvent le cas
+pour les systèmes embarqués et les anciennes versions), les utilisateurs
+n'ont pas de recours. Et même si le développeur publie une version corrigée,
+elle peut contenir de nouvelles fonctionnalités malveillantes en plus des
+corrections.</p>
+
 
 <div class="important">
 <p>Si vous avez connaissance d'un exemple qui devrait se trouver sur cette page
@@ -79,6 +89,52 @@ spécifiques pour l'étayer.</p>
 <div class="column-limit" id="proprietary-insecurity"></div>
 
 <ul class="blurbs">
+  <li id="M202107180">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2021-07</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p><a
+href="https://www.theguardian.com/news/2021/jul/18/what-is-pegasus-spyware-and-how-does-it-hack-phones">Le
+logiciel espion Pegasus utilise des vulnérabilités des systèmes
+d'exploitation privateurs pour smartphones</a> pour espionner. Il peut
+enregistrer les appels, copier les messages et filmer les gens
+secrètement. Il existe une <a
+href="https://info.lookout.com/rs/051-ESQ-475/images/lookout-pegasus-technical-analysis.pdf">analyse
+technique de ce logiciel espion</a> en format PDF.</p>
+
+    <p>Un système d'exploitation libre laisserait les gens corriger ces bogues,
+mais dans l'état actuel des choses ils seront obligés d'attendre que les
+entreprises le fassent.</p>
+
+    <p><small>(Notez que cet article utilise le terme « <a
+href="/philosophy/words-to-avoid.html#Hacker">hackers</a> » à mauvais
+escient.)</small></p>
+  </li>
+
+  <li id="M202107090">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2021-07</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p>Une vulnérabilité détectée récemment dans Microsoft Windows <a
+href="https://edition.cnn.com/2021/07/08/tech/microsoft-windows-10-printnightmare/">permet
+à des pirates d'avoir accès au système d'exploitation</a> pour installer des
+programmes, voir et supprimer des données et même créer de nouveaux comptes
+utilisateurs avec tous les droits.</p>
+
+    <p>L'entreprise de recherche en sécurité a divulgué accidentellement des
+instructions sur la manière d'exploiter cette faille, mais les utilisateurs
+de Windows attendent toujours que Microsoft la corrige – si cela arrive un
+jour.</p>
+
+    <p><small>(Notez que cet article utilise le terme « <a
+href="/philosophy/words-to-avoid.html#Hacker">hackers</a> » à mauvais
+escient.)</small></p>
+  </li>
+
   <li id="M202106030">
     
     <!--#set var="DATE" value='<small class="date-tag">
@@ -1440,7 +1496,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2021/06/30 18:29:45 $
+$Date: 2021/08/11 07:01:41 $
 
 <!-- timestamp end -->
 </p>

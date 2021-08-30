@@ -11,20 +11,32 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.77 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
+&lt;!--#set var="TAGS" value="essays licensing traps" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes"</em></ins></span> --&gt;
 &lt;title&gt;Free but Shackled - The Java Trap
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/philosophy/po/java-trap.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+<span class="inserted"><ins><em>&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;div class="reduced-width"&gt;</em></ins></span>
 
 &lt;h2&gt;Free but Shackled - The Java Trap&lt;/h2&gt;
 
-&lt;p&gt;by &lt;a href="http://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt;&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;by</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;address class="byline"&gt;by</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt;&lt;/p&gt;
 
 
-&lt;div class="announcement"&gt;&lt;blockquote&gt;&lt;h3&gt;Headnote&lt;/h3&gt;
+&lt;div class="announcement"&gt;&lt;blockquote&gt;&lt;h3&gt;Headnote&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://www.stallman.org/"&gt;Richard
+Stallman&lt;/a&gt;&lt;/address&gt;
+
+&lt;h3 class="footnote"&gt;Headnote&lt;/h3&gt;</em></ins></span>
 &lt;p&gt;Since this article was first published, Sun <span class="inserted"><ins><em>(now part of Oracle)</em></ins></span>
-has &lt;a href="http://www.fsf.org/news/fsf-welcomes-gpl-java.html"&gt;relicensed&lt;/a&gt;
+has &lt;a <span class="removed"><del><strong>href="http://www.fsf.org/news/fsf-welcomes-gpl-java.html"&gt;relicensed&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://www.fsf.org/news/fsf-welcomes-gpl-java.html"&gt;relicensed&lt;/a&gt;</em></ins></span>
 most of its Java platform reference implementation under the GNU
 General Public License, and there is now a free development
 environment for Java.  Thus, the Java language as such is no longer a
@@ -59,10 +71,14 @@ Java, so we can avoid other traps in the future.&lt;/p&gt;
 
 &lt;p&gt;Please also see: &lt;a href="/philosophy/javascript-trap.html"&gt;
 The JavaScript Trap&lt;/a&gt;.&lt;/p&gt;
-&lt;/blockquote&gt;
+<span class="removed"><del><strong>&lt;/blockquote&gt;
 &lt;/div&gt;
 
-&lt;p&gt;April 12, 2004&lt;/p&gt;
+&lt;p&gt;April</strong></del></span>
+<span class="inserted"><ins><em>&lt;hr class="column-limit" /&gt;
+
+&lt;div class="article"&gt;
+&lt;p&gt;&lt;em&gt;April</em></ins></span> 12, <span class="removed"><del><strong>2004&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>2004&lt;/em&gt;&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;
   If your program is free software, it is basically ethical&mdash;but
@@ -77,8 +93,8 @@ The JavaScript Trap&lt;/a&gt;.&lt;/p&gt;
   freedoms. Roughly speaking, they are: the freedom to run the
   program, the freedom to study and change the source, the freedom to
   redistribute the source and binaries, and the freedom to publish
-  improved versions. (See
-  &lt;a href="/philosophy/free-sw.html"&gt;http://www.gnu.org/philosophy/free-sw.html&lt;/a&gt;.)
+  improved versions. (See <span class="inserted"><ins><em>the</em></ins></span>
+  &lt;a <span class="removed"><del><strong>href="/philosophy/free-sw.html"&gt;http://www.gnu.org/philosophy/free-sw.html&lt;/a&gt;.)</strong></del></span> <span class="inserted"><ins><em>href="/philosophy/free-sw.html"&gt;Free Software Definition&lt;/a&gt;.)</em></ins></span>
   Whether any given program in source form is free software depends
   solely on the meaning of its license.
 &lt;/p&gt;
@@ -122,7 +138,9 @@ The JavaScript Trap&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;
   Sun's implementation of Java is nonfree. The standard Java libraries are
   nonfree also. We do have free implementations of Java, such as the &lt;a
-  href="http://gcc.gnu.org/java/"&gt;GNU Compiler for Java&lt;/a&gt; (GCJ) and &lt;a
+  <span class="removed"><del><strong>href="http://gcc.gnu.org/java/"&gt;GNU</strong></del></span>
+  <span class="inserted"><ins><em>href="https://objectcomputing.com/resources/publications/sett/january-2003-gcj-the-gnu-compiler-for-java"&gt;
+  GNU</em></ins></span> Compiler for Java&lt;/a&gt; (GCJ) and &lt;a
   href="/software/classpath"&gt;GNU Classpath&lt;/a&gt;, but they don't support all the
   features yet. We are still catching up.
 &lt;/p&gt;
@@ -148,9 +166,11 @@ The JavaScript Trap&lt;/a&gt;.&lt;/p&gt;
   libraries, and nearly all of them are nonfree; in many cases, even
   a library's specification is a trade secret, and Sun's latest
   license for these specifications prohibits release of anything less
-  than a full implementation of the specification. (See
-  &lt;a href="http://jcp.org/aboutJava/communityprocess/JSPA2.pdf"&gt;http://jcp.org/aboutJava/communityprocess/JSPA2.pdf&lt;/a&gt; and
-  &lt;a href="http://jcp.org/aboutJava/communityprocess/final/jsr129/j2me_pb-1_0-fr-spec-license.html"&gt;http://jcp.org/aboutJava/communityprocess/final/jsr129/j2me_pb-1_0-fr-spec-license.html&lt;/a&gt;
+  than a full implementation of the specification. (See <span class="inserted"><ins><em>the</em></ins></span>
+  &lt;a <span class="removed"><del><strong>href="http://jcp.org/aboutJava/communityprocess/JSPA2.pdf"&gt;http://jcp.org/aboutJava/communityprocess/JSPA2.pdf&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://jcp.org/aboutJava/communityprocess/JSPA2.pdf"&gt;
+  Java Specification Participation Agreement&lt;/a&gt;</em></ins></span> and <span class="inserted"><ins><em>the</em></ins></span>
+  &lt;a <span class="removed"><del><strong>href="http://jcp.org/aboutJava/communityprocess/final/jsr129/j2me_pb-1_0-fr-spec-license.html"&gt;http://jcp.org/aboutJava/communityprocess/final/jsr129/j2me_pb-1_0-fr-spec-license.html&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://jcp.org/aboutJava/communityprocess/final/jsr129/j2me_pb-1_0-fr-spec-license.html"&gt;
+  J2ME&trade; Personal Basis Profile Specification&lt;/a&gt;</em></ins></span>
   for examples.)
 &lt;/p&gt;
 
@@ -193,11 +213,13 @@ The JavaScript Trap&lt;/a&gt;.&lt;/p&gt;
   development environment and use it. More generally, whatever
   language you use, keep your eyes open, and check the free status of
   programs your code depends on. The easiest way to verify that a
-  program is free is by looking for it in the Free Software Directory
-  (&lt;a href="http://www.fsf.org/directory"&gt;http://www.fsf.org/directory&lt;/a&gt;).
+  program is free is by looking for it in the <span class="removed"><del><strong>Free</strong></del></span> <span class="inserted"><ins><em>&lt;a
+  href="https://www.fsf.org/directory"&gt;Free</em></ins></span> Software <span class="removed"><del><strong>Directory
+  (&lt;a href="http://www.fsf.org/directory"&gt;http://www.fsf.org/directory&lt;/a&gt;).</strong></del></span> <span class="inserted"><ins><em>Directory&lt;/a&gt;.</em></ins></span>
   If a program is not in the directory, you can check its license(s)
-  against the list of free software licenses
-  (&lt;a href="/licenses/license-list.html"&gt;http://www.gnu.org/licenses/license-list.html&lt;/a&gt;).
+  against the <span class="removed"><del><strong>list</strong></del></span> <span class="inserted"><ins><em>&lt;a href="/licenses/license-list.html"&gt;list</em></ins></span> of free software <span class="removed"><del><strong>licenses
+  (&lt;a href="/licenses/license-list.html"&gt;http://www.gnu.org/licenses/license-list.html&lt;/a&gt;).</strong></del></span>
+  <span class="inserted"><ins><em>licenses&lt;/a&gt;.</em></ins></span>
 &lt;/p&gt;
 
 &lt;p&gt;
@@ -211,13 +233,17 @@ The JavaScript Trap&lt;/a&gt;.&lt;/p&gt;
   today, write it to run on free facilities from the start.
 &lt;/p&gt;
 
-&lt;h3&gt;See also:&lt;/h3&gt;
+<span class="removed"><del><strong>&lt;h3&gt;See</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+
+&lt;h3 class="footnote"&gt;See</em></ins></span> also:&lt;/h3&gt;
 &lt;p&gt;&lt;a href="/philosophy/sun-in-night-time.html"&gt;The Curious Incident
 of Sun in the Night-Time&lt;/a&gt;&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -235,17 +261,17 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2004, <span class="removed"><del><strong>2010</strong></del></span> <span class="inserted"><ins><em>2010, 2015</em></ins></span> Richard Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2004, <span class="removed"><del><strong>2010</strong></del></span> <span class="inserted"><ins><em>2010, 2015, 2021</em></ins></span> Richard Stallman&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 <span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
@@ -256,11 +282,12 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United State
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2016/01/16 00:05:08 $
+$Date: 2021/08/19 08:13:26 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

@@ -1,6 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated June 12, 2020.
+<!-- The GNU coding standards, last updated July 1, 2021.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -113,28 +113,28 @@ where can it be found?
 <a name="index-version-control-system_002c-for-keeping-change-logs"></a>
 <p>Historically, change logs were maintained on specially formatted
 files.  Nowadays, projects commonly keep their source files under a
-<em>version control system</em> (<acronym>VCS</acronym>), such as Git,
-Subversion, or Mercurial.  If the <acronym>VCS</acronym> repository is publicly
+<em>version control system</em> (VCS), such as Git,
+Subversion, or Mercurial.  If the VCS repository is publicly
 accessible, and changes are committed to it separately (one commit for
 each logical changeset) and record the authors of each change, then
-the information recorded by the <acronym>VCS</acronym> can be used to produce
-the change logs out of <acronym>VCS</acronym> logs, and to answer the above
-questions by using the suitable <acronym>VCS</acronym> commands.  (However, the
-<acronym>VCS</acronym> log messages still need to provide some supporting
+the information recorded by the VCS can be used to produce
+the change logs out of VCS logs, and to answer the above
+questions by using the suitable VCS commands.  (However, the
+VCS log messages still need to provide some supporting
 information, as described below.)  Projects that maintain such
-<acronym>VCS</acronym> repositories can decide not to maintain separate change
-log files, and instead rely on the <acronym>VCS</acronym> to keep the change
+VCS repositories can decide not to maintain separate change
+log files, and instead rely on the VCS to keep the change
 logs.
 </p>
 <p>If you decide not to maintain separate change log files, you should
 still consider providing them in the release tarballs, for the benefit
 of users who&rsquo;d like to review the change logs without accessing the
-project&rsquo;s <acronym>VCS</acronym> repository.  Scripts exist that can produce
-<samp>ChangeLog</samp> files from the <acronym>VCS</acronym> logs; for example, the
+project&rsquo;s VCS repository.  Scripts exist that can produce
+<samp>ChangeLog</samp> files from the VCS logs; for example, the
 <samp>gitlog-to-changelog</samp> script, which is part of Gnulib, can do
 that for Git repositories.  In Emacs, the command <kbd>C-x v a</kbd>
 (<code>vc-update-change-log</code>) does the job of incrementally updating a
-<samp>ChangeLog</samp> file from the <acronym>VCS</acronym> logs.
+<samp>ChangeLog</samp> file from the VCS logs.
 </p>
 <p>If separate change log files <em>are</em> maintained, they are normally
 called <samp>ChangeLog</samp>, and each such file covers an entire

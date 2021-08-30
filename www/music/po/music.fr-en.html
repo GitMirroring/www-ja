@@ -1,86 +1,70 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.79 -->
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <title>GNU Music and Songs
 - GNU Project - Free Software Foundation</title>
 <style type="text/css" media="print,screen">
+.reduced-width { width: 40em; }
 <!--
-#content { margin-left: 3%; margin-right: 3%;}
-p#listen { margin: 1em 10% 2em 10%; }
-p#listen img { width: 15em; max-width: 100%; }
-#hap-bash {
-   width: 30em; max-width: 100%;
-   margin: 2em auto .5em auto;
+ul.songs { margin-left: 5%; }
+#hap-bash { width: 30em; margin-top: 2em; }
+#hap-bash p { color: #334683; font-size: 1.125em; }
+@media (min-width: 45em) {
+  #listen { margin: .8em 5%; }
+  ul.songs.columns { column-count: 2; column-gap: 5%; }
 }
-#hap-bash img { width: 100%; }
-#hap-bash p { margin: 0; }
-#hap-bash p.caption {
-   font-size: 1.3em; text-align: center;
-   color: #334683;
-}
-@media (min-width:50em) {
-   p#listen { float: right; }
-   #content { margin-left: 10%; margin-right: 10%;}
-}
--->
-</style>
+--></style>
 <!--#include virtual="/music/po/music.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>GNU Music and Songs</h2>
+<div class="reduced-width">
+<h2 class="c">GNU Music and Songs</h2>
+<div class="thin"></div>
 
-<p id="listen"><a href="/graphics/listen.html"><img
-src="/graphics/listen-tiny.jpg" alt="A Listening GNU" /></a></p>
+<div id="listen" class="pict narrow"><a href="/graphics/listen.html"><img
+src="/graphics/listen-tiny.jpg" alt="A Listening GNU" /></a></div>
 
-<p>This is a collection of music and songs for the amusement of all hackers.</p>
-
-<ul>
-  <li>Read the <a href="/music/free-software-song.html">lyrics, score, and
-    source code</a> of the Free Software Song.</li>
-  <li>Hear the Song <a href="/music/free-software-song.au">sung</a> by <a
-    href="http://www.stallman.org/">Richard Stallman</a> himself. (If you are
-    not used to a meter of 7/8, you may perceive it as inability to keep
-  time.)</li>
-  <li>Hear the Song <a href="/music/FreeSWSong.ogg">performed</a> in a good
-    Bulgarian style.</li>
-  <li>Hear Katie Herzog <a href="/music/free-software-song-herzog.ogg">perform</a> 
-    the Free Software Song, released under <a
-    href="http://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND</a>.</li>
-  <li>The <a href="/music/free-birthday-song.html">
-      Free Birthday Song</a>, written and performed by Steven Sheffey.</li>
-  <li><a href="/music/till_there_was_gnu.html">'Till There Was GNU</a> </li>
-  <li>The <a href="/music/blues-song.html">Programmer's Blues</a> song!</li>
-  <li><a href="/music/whole-gnu-world.html">A Whole GNU World</a>
-    by Daniel Vukelich</li>
-  <li><a href="/music/gdb-song.html">The GDB Song</a>!</li>
-  <li><a href="/fun/jokes/vi.song.html">Addicted to vi</a>.</li>
-  <li><a href="/fun/jokes/welcome-to-gnu-emacs.html">GNU Emacs Song</a>.</li>
-  <li><a href="/fun/jokes/gnu-song.html">The GNU Song</a></li>
-  <li><a href="/fun/jokes/musical-pickup.html">Musical pick-up!</a></li>
-  <li><a href="/fun/jokes/eternal-flame.ogg">"God wrote in Lisp code"</a> (See
-    also the <a href="/fun/jokes/eternal-flame.html">lyrics</a>.)</li>
-  <li><a href="/fun/jokes/hackersong.html">If the Beatles were Hackers&#8230;</a></li>
-  <li><a href="/fun/jokes/nobody-owns.html">Nobody owns this song</a></li>
-  <li><a href="/fun/jokes/wonderful-code.html">What a Wonderful Code</a></li>
-  <li><a href="/fun/jokes/vim-songs.html">VIM Songs</a></li>
-  <li><a href="/fun/jokes/hap-bash.html">Happiness is a bash prompt</a></li>
-  <li><a href="/fun/jokes/hackforfreedom.html">Hack for Freedom Song</a></li>
+<h3>Lyrics and performance</h3>
+<ul class="songs">
+  <li><a href="/music/free-software-song.html">The Free Software Song</a></li>
+  <li><a href="/music/free-birthday-song.html">The Free Birthday Song</a></li>
+  <li><a href="/music/free-firmware-song.html">The Free Firmware Song</a></li>
+  <li><a href="/fun/jokes/eternal-flame.html">God Wrote in Lisp Code</a></li>
   <li><a href="http://infinite-hands.draketo.de">Infinite Hands</a></li>
-  <li><a href="/music/emacsvsvi.html">Emacs vs VI</a></li>
-  <li><a href="/fun/jokes/lauper.html">Gnus Just Wanna Have Fun</a></li>
-  <li><a href="/music/free-firmware-song.html">Free firmware song</a></li>
 </ul>
 
-<div id="hap-bash">
-  <p><a href="/fun/jokes/hap-bash.html">
+<h3>Lyrics only</h3>
+<ul class="songs columns">
+  <li><a href="/fun/jokes/gnu-song.html">The GNU Song</a></li>
+  <li><a href="/music/till_there_was_gnu.html">'Till There Was GNU</a> </li>
+  <li><a href="/music/whole-gnu-world.html">A Whole GNU World</a></li>
+  <li><a href="/fun/jokes/only-gnu.html">Only GNU</a></li>
+  <li><a href="/fun/jokes/lauper.html">Gnus Just Wanna Have Fun</a></li>
+  <li><a href="/fun/jokes/welcome-to-gnu-emacs.html">The GNU Emacs Song</a></li>
+  <li><a href="/music/gdb-song.html">The GDB Song</a></li>
+  <li><a href="/music/emacsvsvi.html">Emacs vs Vi</a></li>
+  <li><a href="/fun/jokes/vi.song.html">Addicted to Vi</a></li>
+  <li><a href="/fun/jokes/vim-songs.html">Vim, Send Me an Angel!</a></li>
+  <li><a href="/fun/jokes/hap-bash.html">Happiness Is a Bash Prompt</a></li>
+  <li><a href="/fun/jokes/hackforfreedom.html">Hack for Freedom</a></li>
+  <li><a href="/music/blues-song.html">The Programmer's Blues</a></li>
+  <li><a href="/fun/jokes/hackersong.html">If the Beatles were hackers&hellip;</a></li>
+  <li><a href="/fun/jokes/wonderful-code.html">What a Wonderful Code</a></li>
+  <li><a href="/fun/jokes/nobody-owns.html">Nobody Owns This Song</a></li>
+  <li><a href="/fun/jokes/filks.html">Some filks</a></li>
+</ul>
+
+<div id="hap-bash" class="pict">
+  <a href="/fun/jokes/hap-bash.html">
   <img src="/graphics/rms-dinnertime-radio.jpg"
-    alt="Happiness is a bash prompt" /></a></p>
-  <p class="caption">Happiness is a bash prompt</p>
+    alt="Photo of Richard Stallman on the Dinnertime Sampler show" /></a>
+  <p>Happiness is a Bash prompt</p>
 </div>
 
 <p>You can also listen to Richard Stallman's appearances on the <a
 href="https://web.archive.org/web/20180822053320/http://web.mit.edu/echemi/www/">
 Dinnertime Sampler</a> show on <a
 href="http://www.wmbr.org/">WMBR</a>, the MIT Campus Radio Station. In these
-shows, Richard shares some examples of his electric musical tastes with you,
+shows, Richard shares some examples of his eclectic musical tastes with you,
 the listener.</p>
 
 <ul class="c no-bullet">
@@ -89,10 +73,11 @@ the listener.</p>
   <li><a href="https://web.archive.org/web/20180925153007/http://web.mit.edu/echemi/www/040324.html">March 24<sup>th</sup>
     2004</a></li>
 </ul>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to <a
@@ -110,17 +95,17 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations README</a> for
-information on coordinating and submitting translations of this article.</p>
+information on coordinating and contributing translations of this article.</p>
 </div>
 
-<p>Copyright &copy; 1999, 2001, 2005, 2006, 2007, 2011, 2014, 2015, 2016, 2019, 2020 Free Software
-Foundation, Inc.</p>
+<p>Copyright &copy; 1999, 2001, 2005-2007, 2011, 2014-2016, 2019-2021 Free
+Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -130,10 +115,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/12/12 21:59:37 $
+$Date: 2021/07/12 20:30:42 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

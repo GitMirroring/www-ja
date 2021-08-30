@@ -55,6 +55,7 @@ extra-templates :=	server/body-include-1 \
 optional-templates :=	education/education-menu \
 			licenses/fsf-licensing \
 			manual/allgnupkgs \
+			philosophy/ph-breadcrumb \
 			philosophy/philosophy-menu \
 			proprietary/proprietary-menu \
 			planetfeeds \

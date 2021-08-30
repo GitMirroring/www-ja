@@ -11,7 +11,8 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.86 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
 &lt;title&gt;Explaining Why We Don't Endorse Other Systems - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;link rel="alternate" title="Free GNU/Linux distributions"
       href="http://www.gnu.org/distros/distros.rss"
@@ -19,7 +20,7 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;!--#include virtual="/distros/po/common-distros.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;Explaining Why We Don't Endorse Other Systems&lt;/h2&gt;
-&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+<span class="removed"><del><strong>&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;</strong></del></span>
 
 &lt;p&gt;We're often asked why we don't endorse a particular
 system&mdash;usually a popular GNU/Linux distribution.  The short
@@ -33,6 +34,8 @@ nonfree system distros.&lt;/p&gt;
 &lt;p&gt;To learn more about the GNU/Linux systems that we do endorse, check
 out our list of &lt;a href="/distros/free-distros.html"&gt;free GNU/Linux
 distributions&lt;/a&gt;.&lt;/p&gt;
+
+<span class="inserted"><ins><em>&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;</em></ins></span>
 
 &lt;p&gt;Except where noted, all of the distributions listed on this page
 fail to follow the guidelines in at least two important ways:&lt;/p&gt;
@@ -199,8 +202,7 @@ in Slackware.&lt;/p&gt;
 &lt;p&gt;SteamOS, a version of GNU/Linux to be distributed by Valve. It
 contains proprietary software, including the Steam client and
 proprietary drivers. Steam uses &lt;a
-<span class="removed"><del><strong>href="https://www.defectivebydesign.org/what_is_drm"&gt;Digital</strong></del></span>
-<span class="inserted"><ins><em>href="https://www.defectivebydesign.org/what_is_drm_digital_restrictions_management"&gt;Digital</em></ins></span>
+href="https://www.defectivebydesign.org/what_is_drm_digital_restrictions_management"&gt;Digital
 Restrictions Management (DRM)&lt;/a&gt; to impose restrictions on the
 software it distributes, as well as on the proprietary software it
 promotes via the Steam store.&lt;/p&gt;
@@ -224,19 +226,19 @@ option to install only free packages, which means it also offers the
 option to install nonfree packages too.  In addition, the version of
 Linux, the kernel, included in Ubuntu contains firmware blobs.&lt;/p&gt;
 
-&lt;p&gt;The &ldquo;Ubuntu Software Center&rdquo; lists proprietary programs
+<span class="removed"><del><strong>&lt;p&gt;The &ldquo;Ubuntu Software Center&rdquo; lists proprietary programs
 and free programs jumbled together.  It
 is &lt;a href="http://www.freesoftwaremagazine.com/articles/ubuntu_software_center_proprietary_and_free_software_mixed_confusing_ui"&gt;hard
 to tell which ones are free&lt;/a&gt; since proprietary programs for
-download at no charge are labelled &ldquo;free&rdquo;.&lt;/p&gt;
+download at no charge are labelled &ldquo;free&rdquo;.&lt;/p&gt;</strong></del></span>
 
 &lt;p&gt;Ubuntu &lt;a href="https://www.ubuntu.com/legal/intellectual-property-policy#your-use-of-ubuntu"&gt;appears
 to permit commercial redistribution of exact copies with the
 trademarks&lt;/a&gt;; removal of the trademarks is required only for
-modified versions.  That is an acceptable policy for trademarks.  The
-same page, further down, makes a vague and ominous statement about
-&ldquo;Ubuntu patents,&rdquo; without giving enough details to show
-whether that constitutes aggression or not.&lt;/p&gt;
+modified versions.  That is an acceptable policy for trademarks.  <span class="removed"><del><strong>The</strong></del></span>
+<span class="inserted"><ins><em>However, the</em></ins></span> same page, further down, makes a vague and ominous
+statement about &ldquo;Ubuntu patents,&rdquo; without giving enough
+details to show whether that constitutes aggression or not.&lt;/p&gt;
 
 &lt;p&gt;That page spreads confusion by using the misleading
 term &lt;a href="/philosophy/not-ipr.html"&gt;&ldquo;intellectual property
@@ -290,6 +292,22 @@ binary-only firmware that might be loaded even by free drivers.&lt;/p&gt;
 &lt;p&gt;The central part of Chrome OS is the nonfree Chrome browser.
 It may contain other nonfree software as well.&lt;/p&gt;
 
+<span class="inserted"><ins><em>&lt;p&gt;The rest of it is based on &lt;a href="#ChromiumOS"&gt;ChromiumOS&lt;/a&gt;,
+so it also has the problems of Chromium OS, plus the nonfree parts of
+Android.&lt;/p&gt;
+
+&lt;h3 id="ChromiumOS"&gt;Chromium OS&lt;/h3&gt;
+
+&lt;p&gt;Chromium OS contains proprietary software, including firmware blobs and
+nonfree user-space binaries to support specific hardware on
+some computers.&lt;/p&gt;
+
+&lt;p&gt;In addition, the login system surveils users, as it requires a Google
+account (Chromium OS does not support local accounts).  The
+&ldquo;guest&rdquo; session feature is not a real alternative to
+logging in with a Google account, because it doesn't allow persistent
+storage and limits the system's features.&lt;/p&gt;</em></ins></span>
+
 &lt;h3 id="e"&gt;/e/&lt;/h3&gt;
 
 &lt;p&gt;/e/ (formerly eelo) is a modified version of Android,
@@ -314,7 +332,7 @@ is one of the stated goals of the project.&lt;/p&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -359,7 +377,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017, 2018, <span class="removed"><del><strong>2019</strong></del></span> <span class="inserted"><ins><em>2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2014, 2015, 2016, 2017, 2018, 2019, 2020</strong></del></span> <span class="inserted"><ins><em>2014-2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -369,7 +387,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/30 11:18:29 $
+$Date: 2021/07/09 00:29:54 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

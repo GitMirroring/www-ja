@@ -293,9 +293,11 @@ div {
 #edu-navigation a { color: #333; }
 
 #navigation li a:hover,
-#navigation li.active a    { background: #800300; }
-#edu-navigation li a:hover { background: white; }
+#navigation li.active a     { background: #800300; }
+#edu-navigation li a:hover,
+#edu-navigation li.active a { background: white; }
 
+#edu-navigation li.active a,
 #navigation li.active a {
    font-style: italic;
    cursor: default;
@@ -347,7 +349,7 @@ div {
 /***************************************************/
 
 @media (min-width: 0) {
-   body { font-size: .94em; }
+   html { font-size: .94em; }
 
 /* Header */
 
@@ -468,7 +470,7 @@ div {
 }
 
 @media (min-width: 45em) {                           /* 720px */
-   body { font-size: 1em; }
+   html { font-size: 1em; }
 
    #header { padding-top: .3em; }
    p#gnu-banner { line-height: .7em; }
@@ -526,17 +528,18 @@ div {
    vertical-align: top;
    line-height: 1.6em;
    margin: .5em 1.5em 0 0;
+   text-align: left;
 }
 .breadcrumb img {
    height: 1.4em; width: auto;
    padding: 0;
 }
+.breadcrumb a { white-space: nowrap; }
 
 
 /** Author line after the main heading **/
 
 address.byline {
-   font-size: 1.06em;
    font-size: 1.06rem;  /* 17px */
    font-style: italic;
    margin-bottom: 1.5em;
@@ -547,11 +550,19 @@ address.byline {
 
 .article { font-size: 1.06em; }  /* 17px */
 
-.reduced-width, .reduced-width + .translators-notes {
-   width: 47em;
-   max-width: 100%;
-   margin: 1.5em auto;
+.reduced-width { max-width: 100%; }
+@media (min-width: 48em) {
+   .reduced-width, .reduced-width + .translators-notes {
+      width: 48em;
+      margin: 1.5em auto;
+   }
+   .article.reduced-width { width: 45em; }
 }
+
+
+/** Footnotes **/
+
+h3.footnote + ol { font-size: 1rem; }
 
 
 /** Back links **/
@@ -573,7 +584,6 @@ address.byline {
    font-size: .94rem;  /* 15px */
    line-height: 1.3em;
    color: #444;
-   margin: 2.5em 0 0;
 }
 .infobox p {
    margin: .4em 0 0;
@@ -589,6 +599,7 @@ address.byline {
    width: 100%;
    margin: 1.5em 0;
 }
+div.infobox { margin: 2.5em 0 0; }
 
 
 /* Note about Free Software Free Society */
@@ -596,6 +607,7 @@ blockquote#fsfs p {
    padding: .3em 0;
    font-size: 1.2em;
 }
+p#fsfs { margin: 2.5em 0; }
 
 
 /** Translations **/
@@ -779,37 +791,35 @@ pre { padding: 0 0 .3em; overflow: auto; }
 /*  HEADERS  */
 /*************/
 
-h1, h3, h4, h5, h6 { padding: 0; }
-h1 { font-size: 2.375em; margin: 1.0em 0; }                      /* 38px */
-h2 { font-size: 2em; padding: 0 0 .2em; margin: .9em 0 .8em; }   /* 32px */
+h1 { font-size: 2.375em; margin:  .8em 0; }                      /* 38px */
+h2 { font-size: 2em;     margin:  .8em 0  .7em; }                /* 32px */
+.article h2 { font-size: 1.89em; }                               /* 32px */
 h3 { font-size: 1.5em;   margin: 1.2em 0  .8em; }                /* 24px */
 .article h3 { font-size: 1.41em; }                               /* 24px */
 h4 { font-size: 1.25em;  margin: 1.2em 0  .85em; }               /* 20px */
 .article h4 { font-size: 1.18em; }                               /* 20px */
-h5 { font-size: 1.125em; margin: 1em   0  .9em; }                /* 18px */ 
-h6 { font-size: 1.0em;   margin: 1em   0; }
+h5 { font-size: 1.125em; margin: 1.3em 0  .9em; }                /* 18px */ 
+.article h5 { font-size: 1.06em; }                               /* 18px */
+h6 { font-size: 1em;     margin: 1.3em 0 1.0em; }                /* 16px */ 
 
 h2 { clear: both; }
 
-h1, h2, h3, h4, h5, h6 { font-weight: bold; }
+h1, h2, h3, h4 { font-weight: bold; }
+h1, h2, h3  { padding: .2em 0; }
+h3 { color: #333; }
+h4 { color: #505050; }
+h5, h6 { font-weight: normal; font-style: italic; } 
 
-h3, h4, h5, h6 { color: #333; }
-
-h3.subheader {
-   padding-bottom: .2em;
-   margin: 1.8em 0 1.2em;
-   border-bottom: 1px solid #bbb;
-}
-
-.infobox h3, h3.footnote {
+.infobox h3, h3.footnote,
+.translators-notes h3, .translators-notes > b {
    font-size: 1.19em;
    font-size: 1.19rem;  /* 19px */
-   margin-top: 1.2em;
 }
-.translators-notes h3, .translators-notes > b {
+.translators-notes > b {
+   margin: 1.2em 0 .8em;
    color: #333;
-   font-size: 1.19em;  /* 19px */
 }
+
 
 /** BIG SECTION HEADERS **/
 
@@ -821,7 +831,6 @@ h3.subheader {
 .big-section h3 {
    display: inline-block;
    font-size: 1.75em;  /* 28px */
-   padding: .2em 0;
    margin: 1em .3em .5em 0;
    color: black;
    border-top: .12em solid #e74c3c;
@@ -893,8 +902,16 @@ ul li p, ul li pre, ul li blockquote, table li {
 }
 ul ul, ol ul, table ul { margin: 0 1.5%; }
 
-/* For items that are whole paragraphs. E.g., gnu-website-guidelines. */
+/* For items that are whole paragraphs (e.g., gnu-website-guidelines) */
 ul.para > li { margin-top: 1em; }
+
+/* For dated items  (e.g., malware, essays-and-articles)*/
+.date-tag {
+   padding: .2em .5em;
+   color: #505050;
+   background: #f2f2f2;
+   border-radius: .25em;
+}
 
 /* For malware items */
 ul.blurbs li { margin-top: 1em; }
@@ -902,13 +919,8 @@ ul.blurbs ul li, ul.blurbs ol li, ul.blurbs dl li {
    margin-top: .5em;
 }
 ul.blurbs > li { list-style: none; }
-.blurbs .date-tag {
-   position: relative; right: 2em;
-   padding: .2em .5em;
-   color: #505050;
-   background: #f2f2f2;
-   border-radius: .25em;
-}
+
+.blurbs .date-tag { position: relative; right: 2em; }
 @media (max-width:30em) {
    .blurbs .date-tag { right: 1.5em; }
 }
@@ -955,16 +967,16 @@ hr.separator {
 /* Can be applied to div or hr. */
 .thin {
    clear: both;
-   height: 1px;
+   height: 2px;
    margin: 1.5em 0;
    border: none;
-   background: #999;
+   background: #bbb;
 }
 /* Can be applied to div or hr. */
 .column-limit {
    height: .4em;
    width: 15%; min-width: 7em;
-   margin: 2.5em auto;
+   margin: 2em auto;
    border: none;
    background: #bbb; /* default */
    background-image: linear-gradient(to right, white, #bbb, white);
@@ -1125,6 +1137,8 @@ img {
    font-style: italic;
    margin: 1.5em 6%;
 }
+.comment cite { font-style: normal; }
+
 @media (max-width: 30em) {
    .comment { margin: 1.5em 0; }
 }
@@ -1142,6 +1156,7 @@ img {
 
 /** emph-box, highlight-para, highlight **/
 
+blockquote.highlight-para, blockquote.emph-box,
 div.highlight-para, div.emph-box {
    padding: 0 1.2em 1.1em;
    margin: 2em 0;
@@ -1152,6 +1167,9 @@ p.emph-box, pre.emph-box { padding: .7em 1.2em .8em; }
 .emph-box h3, .highlight-para h3, .lyrics h3 {
    font-size: 1.25em;  /* 20px */
    margin: .8em 0;
+}
+.emph-box h4, .highlight-para h4, .lyrics h4 {
+   font-size: 1em;
 }
 pre.emph-box code, pre.emph-box kbd, pre.emph-box samp,
 p.emph-box code, p.emph-box kbd, p.emph-box samp { padding: 0; }
@@ -1173,18 +1191,21 @@ span.highlight { background: #fff1c0; }
 
 .lyrics {
    display: inline-block;
+   max-width: 80%;
    font-style: italic;
    padding: .5em 2em 1.7em;
-   background: #f4f4f4;
+   background: #f7f7f7;
    border: .1em solid #bbb;
    border-radius: .5em;
-   margin: 1em 1.5em 1em 4%;
+   margin: .5em 0 .5em 6%;
 }
-@media (max-width: 30em) {
-   .lyrics { margin: 1em 0; }
-}
-@media (min-width: 48em) {
-   .lyrics { margin-left: 8%; }
+@media (max-width: 45em) {
+   .lyrics {
+      box-sizing: border-box;
+      max-width: 100%;
+      padding: 0 1em 1.2em;
+      margin-left: 0;
+   }
 }
 
 
@@ -1192,7 +1213,8 @@ span.highlight { background: #fff1c0; }
 
 .announcement, .important {
    padding: .4em 1em;
-   margin: 1.5em 0;
+   margin-top: 1.5em;
+   margin-bottom: 1.5em;
 }
 .announcement blockquote { margin: 0; }
 .announcement p, .important p {
@@ -1271,18 +1293,16 @@ span.highlight { background: #fff1c0; }
 .summary { max-width: 82%; }
 .toc { max-width: 94%; }
 .summary > ul, .toc > ul {
-   display: inline-block;
-}
-.summary ul, .toc ul {
    text-align: left;
    font-size: .94em;
-   margin: 0 .5em;
+   display: inline-block;
+   margin: 0 .5em 0 0;
 }
-/* This is for displaying the list as columns without a need to
-   change the padding. */
-.summary > ul > li, .toc > ul > li {
-   margin-top: 0; padding-bottom: .1em;
+.summary ul ul, .toc ul ul { margin: 0; }
+.summary li, .toc li {
+   margin: 0 0 0 1.5em; padding: .1em 0;
 }
+
 .summary h3, .toc h3 {
    font-size: 1.125em;   /* 18px */
    margin-top: .3em;
@@ -1415,13 +1435,14 @@ div.package-list a, div.package-list a:visited {
 
 /* Inline links */
 
+a[href] {
+   text-decoration-color: #bbb;
+}
 a[href]:link {
    color: #049;
-   text-decoration-color: #57a;
 }
 a[href]:visited {
    color: #505050;
-   text-decoration-color: #777;
 }
 a[href]:active { text-decoration: none; }
 
@@ -1441,7 +1462,6 @@ a[href]:active { text-decoration: none; }
 .back                a[href],
 .anchor-reference-id a[href] {
    color: #4b4b4b;
-   text-decoration-color: #bbb;
 }
 #translations        a[href],
 .trans-disclaimer    a[href],
@@ -1462,7 +1482,7 @@ a[href]:hover,
    text-decoration: none;
 }
 #translations        a[href]:hover {
-   background: #dff;
+   background: #ebebff;
 }
 .toc                 a[href]:hover,
 .summary             a[href]:hover,
@@ -1530,17 +1550,16 @@ input[type="reset"], input[type="submit"] {
 .button    a[href],
 .backtotop a[href] {
    text-decoration: none;
+   color: #4040bb;
    background: white;
    border: .1em solid #999;
    border: .1rem solid #999;
 }
-.button    a[href] { color: #049; }
-.backtotop a[href] { color: #469; }
-
 .button    a[href]:hover,
 .backtotop a[href]:hover {
-   background: #dff;
-   border-color: #088;
+   color: #33c;
+   background: #ebebff;
+   border-color: #55b;
 }
 
 #join-fsf a, #support-the-fsf a.join {

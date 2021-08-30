@@ -1,15 +1,30 @@
 <!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>Ed source code</title>
 <!--#include virtual="/fun/jokes/po/ed.translist" -->
 <!--#include virtual="/server/banner.html" -->
-
+<div class="breadcrumb" role="navigation">
+ <a href="/"><img src="/graphics/icons/home.png" height="26" width="26"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/fun/humor.html#content">GNU humor</a>&nbsp;/
+ <a href="/fun/humor.html#Software">Software</a>&nbsp;/
+</div>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="reduced-width">
 <h2>Ed source code</h2>
 
-<p><kbd>while :;do read x;echo \?;done</kbd></p>
+<pre class="emph-box" style="margin-top: 2.5em">
+<kbd>while :;do read x;echo \?;done</kbd></pre>
+
+<p class="button right-align"><a href="/fun/jokes/ed.txt">plain
+text version</a></p>
 
 <p>Here is the source code in x86 assembly (submitted by Nate):</p>
 
-<pre>[ORG 0x100]
+<pre class="emph-box">[ORG 0x100]
 top:  mov ah,0x0a
       mov dx, buffer
       int 0x21
@@ -22,12 +37,9 @@ message:
 buffer:
 </pre>
 
-<p>An initial variant of this joke is also available
-in <a href="/fun/jokes/ed.txt">plain text</a>.</p>
+<p style="margin-top: 2em">Another variant, submitted by Hunter Turcin:</p>
 
-<p>Another, submitted by Hunter Turcin:</p>
-<pre>
-
+<pre class="emph-box">
 #include &lt;iostream&gt;
 #include &lt;string&gt;
 using namespace std;
@@ -45,43 +57,53 @@ main()
 }
 </pre>
 
-<p><a href="/fun/humor.html">Other humor</a> in the GNU Humor
-Collection.</p>
-
-<h4 id="Disclaimer">Disclaimer</h4>
-<p>The joke on this page was obtained from the
-FSF's <a href="http://lists.gnu.org/">email archives</a> of the GNU
-Project.</p>
-<p>The Free Software Foundation claims no copyright on this joke.</p>
-
+<div class="infobox" role="contentinfo">
+<hr />
+<h3 id="Disclaimer">Disclaimer</h3>
+<p>The jokes on this page were obtained from the FSF's email archives of the
+GNU Project. The Free Software Foundation claims no copyright on them.</p>
+</div>
 </div>
 
+</div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
+<div id="footer" role="contentinfo">
+<div class="unprintable">
 
-<div id="footer">
-<p>Please send FSF &amp; GNU inquiries to
+<p>Please send general FSF &amp; GNU inquiries to
 <a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
 There are also <a href="/contact/">other ways to contact</a>
-the FSF.<br />
-Please send broken links and other corrections or suggestions to
-<a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
-<p>
-Please see the 
+<p><!-- TRANSLATORS: Ignore the original text in this paragraph,
+        replace it with the translation of these two:
+
+        We work hard and do our best to provide accurate, good quality
+        translations.  However, we are not exempt from imperfection.
+        Please send your comments and general suggestions in this regard
+        to <a href="mailto:web-translators@gnu.org">
+        &lt;web-translators@gnu.org&gt;</a>.</p>
+
+        <p>For information on coordinating and contributing translations of
+        our web pages, see <a
+        href="/server/standards/README.translations.html">Translations
+        README</a>. -->
+Please see the
 <a href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting
+README</a> for information on coordinating and contributing
 translations of this article.
 </p>
+</div>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
-<p>Updated:
+<p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2019/06/04 06:36:45 $
+$Date: 2021/07/14 16:05:29 $
 <!-- timestamp end -->
 </p>
 </div>
-
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

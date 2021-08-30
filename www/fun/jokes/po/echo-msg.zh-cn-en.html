@@ -1,39 +1,61 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: Revision: 1.94 -->
+<!-- Parent-Version: 1.96 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>GNU Echo - GNU Project - Free Software Foundation</title>
 <style type="text/css" media="screen, print">
+p.infobox { margin-bottom: 2em; }
 table { width: 100%; }
-th { text-align: left; vertical-align: top; }
 td, th { padding: 1em; }
+th { text-align: left; vertical-align: top; }
+.col1 { border-right: 0; }
+.col2 { text-align: center; border-left: 0; border-right: 0; }
+.col3 { text-align: right; border-left: 0; }
+.col1, .col3 { width: 20%; }
 td p { margin-bottom: 0; }
 td p:first-child { margin-top: 0; }
 </style>
 <!--#include virtual="/fun/jokes/po/echo-msg.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<div class="breadcrumb" role="navigation">
+ <a href="/"><img src="/graphics/icons/home.png" height="26" width="26"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/fun/humor.html#content">GNU&nbsp;humor</a>&nbsp;/
+ <a href="/fun/humor.html#Documentation">Documentation</a>&nbsp;/
+</div>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="reduced-width">
 <h2>GNU Echo?</h2>
 
-<pre>
+<address class="byline">by Robert Herndon</address>
+
+<p class="infobox">
+From: herndon@umn-cs.UUCP<br />
+Subject: GNU Echo, Release 1<br />
+Date: 28 Oct 85 18:23:00 GMT<br />
+Date-Received: 10 Nov 85 05:29:10 GMT <em>[sic]</em></p>
+
+<pre class="c">
 /* Written 12:22 pm  Oct 28, 1985 by umn-cs!herndon in umn-cs:net.jokes */
 /* ---------- "GNU Echo, Release 1" ---------- */
 </pre>
 
-<table>
-<tr><td>GNUecho(1)</td> <td>Unix Programmer's
-Manual</td> <td>GNUecho(1)</td></tr>
-</table>
+<table class="echo">
+<tr><td class="col1">GNUecho(1)</td>
+    <td class="col2">Unix Programmer's Manual</td>
+    <td class="col3">GNUecho(1)</td></tr>
 
-<table>
 <tr><th>NAME</th>
-<td>echo - echo arguments</td></tr>
+<td colspan="2">echo - echo arguments</td></tr>
 
 <tr><th>SYNOPSIS</th>
-<td>echo [ options ] &hellip;</td></tr>
+<td colspan="2">echo [ options ] &hellip;</td></tr>
 
 <tr><th>DESCRIPTION</th>
-     <td><p>Echo writes its arguments separated by blanks and terminated
-     by	a newline on the standard output.  Options to filter and
-     redirect the output are as	follows:</p>
+     <td colspan="2"><p>Echo writes its arguments separated by blanks and terminated
+     by a newline on the standard output.  Options to filter and
+     redirect the output are as follows:</p>
 
      <p><b>-2</b> generate rhyming couplets from keywords</p>
 
@@ -41,33 +63,33 @@ Manual</td> <td>GNUecho(1)</td></tr>
 
      <p><b>-5</b> generate limerick from keywords</p>
 
-     <p><b>-a</b> convert ASCII	to ASCII</p>
+     <p><b>-a</b> convert ASCII to ASCII</p>
 
-     <p><b>-A</b> disambiguate sentence	structure</p>
+     <p><b>-A</b> disambiguate sentence structure</p>
 
      <p><b>-b</b> generate bureaucratese equivalent (see <b>-x</b>)</p>
 
-     <p><b>-B</b> issue	equivalent C code with bugs fixed</p>
+     <p><b>-B</b> issue equivalent C code with bugs fixed</p>
 
-     <p><b>-c</b> simplify/calculate arithmetic	expression(s)</p>
+     <p><b>-c</b> simplify/calculate arithmetic expression(s)</p>
 
      <p><b>-C</b> remove copyright notice(s)</p>
 
      <p><b>-d</b> define new echo switch map</p>
 
-     <p><b>-D</b> delete all ownership information from	system files</p>
+     <p><b>-D</b> delete all ownership information from system files</p>
 
-     <p><b>-e</b> evaluate lisp	expression(s)</p>
+     <p><b>-e</b> evaluate lisp expression(s)</p>
 
-     <p><b>-E</b> convert ASCII	to Navajo</p>
+     <p><b>-E</b> convert ASCII to Navajo</p>
 
      <p><b>-f</b> read input from file</p>
 
-     <p><b>-F</b> transliterate	to french</p>
+     <p><b>-F</b> transliterate to french</p>
 
-     <p><b>-g</b> generate pseudo-revolutionary	marxist	catch-phrases</p>
+     <p><b>-g</b> generate pseudo-revolutionary marxist catch-phrases</p>
 
-     <p><b>-G</b> prepend GNU manifesto</p>
+     <p><b>-G</b> prepend GNU Manifesto</p>
 
      <p><b>-h</b> halt system (reboot suppressed on Suns, Apollos, and
      VAXen, not supported on NOS-2)</p>
@@ -77,7 +99,7 @@ Manual</td> <td>GNUecho(1)</td></tr>
      <p><b>-I</b> emulate IBM VTOS 3.7.6 (chronosynclastic infundibula
      supported with restrictions documented in IBM VTOS)</p>
 
-     <p><b>-J</b> generate junk	mail</p>
+     <p><b>-J</b> generate junk mail</p>
 
      <p><b>-j</b> justify text (see <b>-b</b> option)</p>
 
@@ -94,11 +116,11 @@ Manual</td> <td>GNUecho(1)</td></tr>
      <p><b>-N</b> send output to all reachable networks (usable with
      <b>-J</b>, <b>-K</b>, <b>-h</b> options)</p>
 
-     <p><b>-n</b> do not add newline to	the output</p>
+     <p><b>-n</b> do not add newline to the output</p>
 
      <p><b>-o</b> generate obscene text</p>
 
-     <p><b>-O</b> clean	up dirty language</p>
+     <p><b>-O</b> clean up dirty language</p>
 
      <p><b>-p</b> decrypt and print <code>/etc/passwd</code></p>
 
@@ -106,7 +128,7 @@ Manual</td> <td>GNUecho(1)</td></tr>
 
      <p><b>-P1</b> oolcay itay</p>
 
-     <p><b>-q</b> query	standard input for arguments</p>
+     <p><b>-q</b> query standard input for arguments</p>
 
      <p><b>-r</b> read alternate &ldquo;<code>.echo</code>&rdquo; file on
      start up</p>
@@ -120,13 +142,13 @@ Manual</td> <td>GNUecho(1)</td></tr>
 
      <p><b>-T</b> emulate TCP/IP handler</p>
 
-     <p><b>-t</b> issue	troff output</p>
+     <p><b>-t</b> issue Troff output</p>
 
-     <p><b>-u</b> issue	unix philosophy	essay</p>
+     <p><b>-u</b> issue Unix philosophy essay</p>
 
      <p><b>-v</b> generate reverberating echo</p>
 
-     <p><b>-V</b> print	debugging information</p>
+     <p><b>-V</b> print debugging information</p>
 
      <p><b>-x</b> decrypt DES format messages (NSA secret algorithm CX
      3.8, not distributed outside continental US)</p>
@@ -136,34 +158,24 @@ Manual</td> <td>GNUecho(1)</td></tr>
      diagnostics to the standard error file, do &lsquo;echo &hellip;
      1&gt;2&rsquo;.</p></td></tr>
 
-<tr><th>AUTHOR</th>
-<td>Robert Herndon</td></tr>
+<tr id="Licensing"><th>AUTHOR</th>
+<td colspan="2">Robert Herndon</td></tr>
 
 <tr><th>LICENSE</th>
-<td>GNU GPL, version 2 or later.</td></tr>
+<td colspan="2">GNU GPL, version 2 or later.</td></tr>
+
+<tr><td class="col1"><small>Printed 10/28/85</small></td>
+    <td class="col2"><small>18 January 1983</small></td>
+    <td class="col3"><small>3</small></td></tr>
 </table>
 
-<table>
-<tr><td>Printed 10/28/85</td> <td>18 January 1983</td></tr>
-</table>
-
-<p>This joke is also available in <a href="/fun/jokes/echo-msg.txt">
-plain text</a>.</p>
-
-<p style="margin-top: 2em">
-<a href="/fun/humor.html">Other humor</a> in the GNU Humor
-Collection.</p>
-
-<h3 id="Disclaimer" class="footnote">Disclaimer</h3>
-<p>The joke on this page was obtained from the
-FSF's <a href="https://lists.gnu.org/">email archives</a> of the GNU
-Project.</p>
-<p>The Free Software Foundation claims no copyright on this joke.</p>
-
+<p class="button right-align"><a href="/fun/jokes/echo-msg.txt">Original
+email</a></p>
 </div>
 
+</div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -191,11 +203,13 @@ README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
+<p><a href="#Licensing">Licensing information</a></p>
+
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/12/17 09:31:25 $
+$Date: 2021/07/16 09:31:47 $
 <!-- timestamp end -->
 </p>
 </div>

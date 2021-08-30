@@ -1,6 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated June 12, 2020.
+<!-- The GNU coding standards, last updated July 1, 2021.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -85,8 +85,8 @@ batch of changes that belong together, also known as a <em>changeset</em>.
 <a name="index-header-line_002c-change-log-entry"></a>
 <p>It is a good idea to start the change log entry with a <em>header
 line</em>: a single line that is a complete sentence which summarizes the
-changeset.  If you keep the change log in a <acronym>VCS</acronym>, this
-should be a requirement, as <acronym>VCS</acronym> commands that show the
+changeset.  If you keep the change log in a VCS, this
+should be a requirement, as VCS commands that show the
 change log in abbreviated form, such as <kbd>git log --oneline</kbd>, treat
 the header line specially.  (In a <samp>ChangeLog</samp> file, the header
 line follows a line that says who was the author of the change and
@@ -126,7 +126,7 @@ description of the change which did that.
 to give a list of names of the entities or definitions that you
 changed, according to the files they are in, and what was changed in
 each one.  See <a href="Style-of-Change-Logs.html#Style-of-Change-Logs">Style of Change Logs</a>.  If a project uses a modern
-<acronym>VCS</acronym> to keep the change log information, as described in
+VCS to keep the change log information, as described in
 <a href="Change-Logs.html#Change-Logs">Change Logs</a>, explicitly listing the files and functions that
 were changed is not strictly necessary, and in some cases (like
 identical mechanical changes in many places) even tedious.  It is up
@@ -137,9 +137,9 @@ However, while making this decision, please consider the following
 benefits of providing the list of changed entities with each change:
 </p>
 <ul>
-<li> Generation of useful <samp>ChangeLog</samp> files from <acronym>VCS</acronym> logs
+<li> Generation of useful <samp>ChangeLog</samp> files from VCS logs
 becomes more difficult if the change log entries don&rsquo;t list the
-modified functions/macros, because <acronym>VCS</acronym> commands cannot
+modified functions/macros, because VCS commands cannot
 reliably reproduce their names from the commit information alone.  For
 example, when there is a change in the header part of a function
 definition, the heading of the diff hunk as shown in the VCS log
@@ -151,7 +151,7 @@ results.  You will need to use specialized scripts, such as gnulib&rsquo;s
 difficulties, and make sure it supports the source languages used by
 your project.
 
-</li><li> While modern <acronym>VCS</acronym> commands, such as Git&rsquo;s <kbd>git log -L</kbd>
+</li><li> While modern VCS commands, such as Git&rsquo;s <kbd>git log -L</kbd>
 and <kbd>git log -G</kbd>, provide powerful means for finding changes that
 affected a certain function or macro or data structure (and thus might
 make <samp>ChangeLog</samp> files unnecessary if you have the repository
@@ -160,12 +160,12 @@ doesn&rsquo;t support syntax of some programming languages out of the box.
 Mentioning the modified functions/macros explicitly allows finding the
 related changes simply and reliably.
 
-</li><li> Some <acronym>VCS</acronym> commands have difficulties or limitations when
+</li><li> Some VCS commands have difficulties or limitations when
 tracking changes across file moves or renames.  Again, if the entities
 are mentioned explicitly, those difficulties can be overcome.
 
 </li><li> Users that review changes using the generated <samp>ChangeLog</samp> files
-may not have the repository and the <acronym>VCS</acronym> commands available
+may not have the repository and the VCS commands available
 to them.  Naming the modified entities alleviates that problem.
 </li></ul>
 
@@ -181,7 +181,7 @@ part of the <code>vcs-to-changelog</code> module.  Note that these scripts
 currently support fewer programming languages than the manual commands
 provided by Emacs (see <a href="Style-of-Change-Logs.html#Style-of-Change-Logs">Style of Change Logs</a>).  Therefore, the
 above mentioned method of generating the <code>ChangeLog</code> file from
-the <acronym>VCS</acronym> commit history, for instance via the
+the VCS commit history, for instance via the
 <code>gitlog-to-changelog</code> script, usually gives better
 results&mdash;provided that the contributors stick to providing good
 commit messages.

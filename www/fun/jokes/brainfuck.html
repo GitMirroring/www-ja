@@ -1,11 +1,23 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.78 -->
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>Ed-like in BrainFuck
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/fun/jokes/po/brainfuck.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<div class="breadcrumb" role="navigation">
+ <a href="/"><img src="/graphics/icons/home.png" height="26" width="26"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/fun/humor.html#content">GNU humor</a>&nbsp;/
+ <a href="/fun/humor.html#Software">Software</a>&nbsp;/
+</div>
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="reduced-width">
 <h2>BrainFuck</h2>
 
+<div class="comment">
 <p>Brainfuck is an amusing and minimalistic programming language which
 doesn't serve any real purpose except being a funny joke, challenging
 programmers and testing the boundaries of computer language
@@ -14,43 +26,44 @@ design.</p>
 <p><b>Warning!</b> Brainfuck isn't suitable for practical use when
 programming!</p>
 
-<p>This is a piece of source code like Ed in Brainfuck language:</p>
+<p>Wikipedia has <a href="https://wikipedia.org/wiki/Brainfuck">more
+information about the Brainfuck language</a>.</p>
+</div>
 
-<pre>
+<div class="column-limit"></div>
+
+<!-- RT #212869 -->
+<p>This is a piece of Ed-like source code in Brainfuck language, by
+Nicolas Favre-Felix:</p>
+
+<pre class="emph-box">
 +[[,][-]+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.[-]+++++++++++++.---.+]
 </pre>
+<div class="column-limit"></div>
 
-<p>The following was offered from Andrea Bolognani, with this
-comment:</p>
+<p id="AB">The following was offered by Andrea Bolognani, with this comment:</p>
 
 <blockquote><p>The above version reads from standard input until it
 encounters a EOF character, and then starts printing <code>?</code>
-in an infinite loop.  I've written a drop-in replacement&hellip;as an
+in an infinite loop.  I've written a drop-in replacement [...]; as an
 added bonus, this version uses only 69 instructions, which is 30 less
 than the one above.</p></blockquote>
 
-<pre>
+<pre class="emph-box">
 ++[&gt;+++++[&gt;++++++&lt;-]&lt;-]++[&gt;+++++&lt;-]&gt;&gt;+++&lt;&lt;+[[,----------]&gt;&gt;.&lt;.&lt;+]
 </pre>
 
-<p>More information about Brainfuck
-language: <a href="http://en.wikipedia.org/wiki/Brainfuck">http://en.wikipedia.org/wiki/Brainfuck</a>.
-</p>
 
-<p><a href="/fun/humor.html">Other humor</a> in the GNU Humor
-Collection.</p>
-
-<h3 id="Disclaimer">Disclaimer</h3>
-<p>The joke on this page was obtained from the
-FSF's <a href="http://lists.gnu.org/">email archives</a> of the GNU
-Project.</p>
-<p>The Free Software Foundation claims no copyright on this joke.</p>
-<p>The code from Andrea Bolognani is licensed under the terms of
-the GNU GPL, version 2 or later.</p>
+<div class="infobox" role="contentinfo">
+<hr />
+<p>These jokes were submitted to the GNU Project by their authors,
+respectively in 2004 and 2008.</p>
+</div>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -68,47 +81,31 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
-<!-- Regarding copyright, in general, standalone pages (as opposed to
-     files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 4.0.  Please do NOT change or remove this
-     without talking with the webmasters or licensing team first.
-     Please make sure the copyright date is consistent with the
-     document.  For web pages, it is ok to list just the latest year the
-     document was modified, or published.
-     
-     If you wish to list earlier years, that is ok too.
-     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
-     years, as long as each year in the range is in fact a copyrightable
-     year, i.e., a year in which the document was published (including
-     being publicly visible on the web or in a revision control system).
-     
-     There is more detail about copyright years in the GNU Maintainers
-     Information document, www.gnu.org/prep/maintain. -->
+<p>Copyright &copy; 2008 Andrea Bolognani (<a href="#AB">second Ed-like
+code</a>)</p>
 
-<p>Copyright &copy; 2015 Free Software Foundation, Inc.</p>
-
-<p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
-Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+<p>Andrea Bolognani's code is licensed under the terms of the <a
+rel="license" href="/licenses/gpl.html">GNU General Public License</a>,
+version&nbsp;2 or later.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2015/05/29 08:33:21 $
+$Date: 2021/07/14 16:05:29 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>
