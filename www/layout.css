@@ -622,6 +622,7 @@ p#fsfs { margin: 2.5em 0; }
    margin: .2em 0 0;
 }
 @media (max-width: 30em) {
+   .breadcrumb ~ .trans-disclaimer,
    .nav ~ .trans-disclaimer { text-align: right; }
 }
 
@@ -791,8 +792,8 @@ pre { padding: 0 0 .3em; overflow: auto; }
 /*  HEADERS  */
 /*************/
 
-h1 { font-size: 2.375em; margin:  .8em 0; }                      /* 38px */
-h2 { font-size: 2em;     margin:  .8em 0  .7em; }                /* 32px */
+h1 { font-size: 2.375em; margin: .7em 0; }                       /* 38px */
+h2 { font-size: 2em;     margin: .7em 0; }                       /* 32px */
 .article h2 { font-size: 1.89em; }                               /* 32px */
 h3 { font-size: 1.5em;   margin: 1.2em 0  .8em; }                /* 24px */
 .article h3 { font-size: 1.41em; }                               /* 24px */
@@ -866,6 +867,7 @@ h5, h6 { font-weight: normal; font-style: italic; }
 @media (max-width: 30em) {    /* 480 px - 1em = 15px */
    h1 { font-size: 2em; }                              /* 30px */
    h2 { font-size: 1.73em; }                           /* 26px */
+   .article h2 { font-size: 1.63em; }                  /* 26px */
    h3 { font-size: 1.4em; }                            /* 21px */
    .article h3 { font-size: 1.32em; }                  /* 21px */
    h4 { font-size: 1.2em; }                            /* 18px */
@@ -1131,12 +1133,13 @@ img {
 /*  TEXT WITH NO BACKGROUND OR BORDER  */
 /***************************************/
 
-/* For comments within or at the beginning of an article. Can be used
-   with .important. */
+/* For comments within an article (suppressed by the reading mode of
+Firefox). Can be used with 'announcement'. */
 .comment {
    font-style: italic;
    margin: 1.5em 6%;
 }
+.article .comment { font-size: .94em; }
 .comment cite { font-style: normal; }
 
 @media (max-width: 30em) {
