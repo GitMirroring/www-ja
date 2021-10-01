@@ -1,20 +1,20 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.90 -->
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="TAGS" value="essays cultural access" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>The Right to Read
 - GNU Project - Free Software Foundation</title>
 <style type="text/css" media="print,screen"><!--
-blockquote, .comment {
-   font-style: italic;
-}
-blockquote cite {
-   font-style: normal;
-}
 .announcement {
    text-align: center;
+   box-sizing: border-box;
    background: #f5f5f5;
-   border-left: .3em solid #fc7;
-   border-right: .3em solid #fc7;   
-   margin: 2.5em 0;
+   border-left: .4em solid #5c5;
+   border-right: .4em solid #5c5;
+   border-top: .1em solid #5c5;
+   border-bottom: .1em solid #5c5;
+   margin: 2.5em auto;
 }
 #AuthorsNote ul, #AuthorsNote li {
    margin: 0;
@@ -39,18 +39,10 @@ blockquote cite {
 #BadNews p.emph-box {
    margin: 2.5em 6% 1em;
 }
-#References {
-   margin: 3em 0 2em;
-}
-#References h3 {
-   font-size: 1.2em;
-}
 @media (min-width: 55em) {
    #AuthorsNote .columns > p:first-child,
-    #AuthorsNote li p.inline-block {
-      margin-top: 0;
-   }
-   .comment { text-align: center; }
+    #AuthorsNote li p.inline-block { margin-top: 0; }
+   .update { font-style: italic; text-align: center; }
    .table { display: table; }
    .table-cell {
       display: table-cell;
@@ -59,35 +51,32 @@ blockquote cite {
    }
    .left { padding-right: .75em; }
    .right { padding-left: .75em; }
-   }
 }-->
 <!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
 <!--
 @media (min-width: 55em) {
-   .left { padding-left: .75em; }
-   .right { padding-right: .75em; }
-   }
+   .left { padding-left: .75em; padding-right: 0; }
+   .right { padding-right: .75em; padding-left: 0; }
 }-->
 <!--#endif -->
 </style>
 <!--#include virtual="/philosophy/po/right-to-read.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<!--#include virtual="/philosophy/ph-breadcrumb.html" -->
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="article">
 <h2 class="center">The Right to Read</h2>
 
 <address class="byline center">
-by <a href="http://www.stallman.org/">Richard Stallman</a></address>
-<p class="center">
-<em>This article appeared in the February 1997 issue
-of <cite>Communications of the ACM</cite> (Volume 40, Number
-2).</em></p>
-<hr class="thin" />
+by <a href="https://www.stallman.org/">Richard Stallman</a></address>
 
-<div class="article">
-<blockquote class="center comment"><p>
+<p class="infobox c">
 	     From <cite>The Road To Tycho</cite>, a collection of
 	     articles about the antecedents of the Lunarian
 	     Revolution, published in Luna City in 2096.
-</p></blockquote>
+</p>
+<hr class="thin" />
 
 <div class="columns">
 <p>
@@ -227,10 +216,11 @@ the long arm of the SPA.  When the Tycho Uprising began in 2062, the
 universal right to read soon became one of its central aims.</p>
 </div>
 
-<div class="reduced-width">
-<blockquote class="announcement">
-<p><a href="http://defectivebydesign.org/ebooks.html">Join our mailing list about the dangers of e-books</a>.</p>
-</blockquote>
+<div class="announcement reduced-width comment" role="complementary">
+<hr class="no-display" />
+<p><a href="https://www.defectivebydesign.org/ebooks.html">
+Join our mailing list about the dangers of e-books</a>.</p>
+<hr class="no-display" />
 </div>
 
 <div id="AuthorsNote">
@@ -255,9 +245,9 @@ href="/philosophy/words-to-avoid.html#Piracy">&ldquo;Piracy&rdquo;</a>.
 <div class="reduced-width">
 <p>Computer-enforced restrictions on lending or reading books (and other
 kinds of published works) are known as DRM, short for
-&ldquo;Digital Restrictions Management&rdquo;.  To
+&ldquo;Digital Restrictions Management.&rdquo;  To
 eliminate DRM, the Free Software Foundation has
-established the <a href="http://DefectiveByDesign.org">Defective by
+established the <a href="https://www.defectivebydesign.org/">Defective by
 Design</a> campaign.  We ask for your support.</p>
 
 <p>The Electronic Frontier Foundation, a separate organization not
@@ -268,7 +258,7 @@ DRM.</p>
 </li>
 </ul>
 
-<p class="comment">
+<p class="update">
 The following note has been updated several times since the first
 publication of the story.</p>
 
@@ -348,8 +338,8 @@ them.</p>
 
 <p>
 The proponents of this scheme gave early versions names such as
-&ldquo;trusted computing&rdquo; and &ldquo;Palladium&rdquo;, but as
-ultimately put into use, it is called &ldquo;secure boot&rdquo;.</p>
+&ldquo;trusted computing&rdquo; and &ldquo;Palladium,&rdquo; but as
+ultimately put into use, it is called &ldquo;secure boot.&rdquo;</p>
 
 <p>
 What Microsoft keeps is not exactly a password in the traditional
@@ -475,19 +465,17 @@ software, for e-books, for music, or for anything else.</p>
 <p class="emph-box">
 If we want to stop the bad news and create some good news, we need
 to organize and fight.  Subscribe to the
-FSF's <a href="http://defectivebydesign.org"> Defective by Design</a>
+FSF's <a href="https://www.defectivebydesign.org/"> Defective by Design</a>
 campaign to lend a hand.  You
-can <a href="http://www.fsf.org/associate">join the FSF</a> to support
+can <a href="https://www.fsf.org/associate">join the FSF</a> to support
 our work more generally.  There is also a <a href="/help/help.html">list of ways
 to participate in our work</a>.
 </p>
 </div>
 </div>
 <div class="column-limit"></div>
-</div>
 
-<div id="References">
-<h3>References</h3>
+<h3 class="footnote">References</h3>
 
 <ul>
   <li>The administration's &ldquo;White Paper&rdquo;: Information
@@ -496,32 +484,37 @@ to participate in our work</a>.
        National Information Infrastructure: The Report of the Working
        Group on Intellectual Property [sic] Rights (1995).</li>
 
-  <li><a href="http://www.wired.com/wired/archive/4.01/white.paper_pr.html">An
+  <li><a href="https://www.wired.com/1996/01/white-paper/">An
        explanation of the White Paper:
        The Copyright Grab</a>, Pamela Samuelson, <cite>Wired</cite>,
        January 1st, 1996.</li>
 
-  <li><a href="http://www.law.duke.edu/boylesite/sold_out.htm">Sold Out</a>,
+  <li><a href="https://law.duke.edu/boylesite/sold_out.htm">Sold Out</a>,
        James Boyle, <cite>New York Times</cite>, March 31, 1996.</li>
 
-  <li><a href="http://web.archive.org/web/20130508120533/http://www.interesting-people.org/archives/interesting-people/199611/msg00012.html">Public Data or Private Data</a>, 
+  <li><a href="https://web.archive.org/web/20130508120533/http://www.interesting-people.org/archives/interesting-people/199611/msg00012.html">Public Data or Private Data</a>, 
        Dave Farber, <cite>Washington Post</cite>, November 4, 1996.</li>
  
   <li><a href="https://web.archive.org/web/20151113122141/http://public-domain.org/">Union for the Public
        Domain</a>&mdash;an organization which aims to resist and
        reverse the overextension of copyright and patent powers.</li>
 </ul>
+
+<div class="infobox extra" role="complementary">
+<hr />
+<p>This article appeared in the February 1997 issue of <cite>Communications
+of the ACM</cite> (Volume 40, Number 2).</p>
 </div>
 
-<hr class="thin" />
-<blockquote id="fsfs"><p>This essay is published
-in <a href="http://shop.fsf.org/product/free-software-free-society/"><cite>Free
+<div class="edu-note c"><p id="fsfs">This essay is published in
+<a href="https://shop.fsf.org/product/free-software-free-society/"><cite>Free
 Software, Free Society: The Selected Essays of Richard
-M. Stallman</cite></a>.</p></blockquote>
+M. Stallman</cite></a>.</p></div>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -539,13 +532,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -566,7 +559,8 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 1996, 2002, 2007, 2009, 2010, 2014, 2015, 2016, 2019, 2020 Richard Stallman</p>
+<p>Copyright &copy; 1996, 2002, 2007, 2009, 2012, 2014, 2016, 2021
+Richard Stallman</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -576,10 +570,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/10/26 13:34:18 $
+$Date: 2021/10/01 05:32:42 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>
