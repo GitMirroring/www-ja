@@ -1,43 +1,17 @@
-<!--#include virtual="/server/html5-header.html" -->
+<!--#include virtual="/server/header.html" -->
 <!-- Parent-Version: 1.96 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <title>Webmastering Guidelines - GNU Project - Free Software Foundation</title>
 <style type="text/css"><!--
   .skiptoc { position: absolute; top: -2.5em; left: 0; }
-  .toc {
-    position: relative;
-    text-align: center;
-    padding: 1em 0 1.1em;
-    background: #f4f4f4;
-    max-width: 100%;
-    margin: 3em auto 1.5em;
-  }
- .toc { width: 55em; width: max-content; }
-
- .toc ul {
-    display: inline-block;
-    text-align: left;
-    line-height: 1.2em;
-  }
-  .toc > ul {
-    padding: 0 1em 0 1.5em;
-    margin: 0;
-  }
-  .toc ul ul {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-  }
-  .toc ul li { margin: 0 0 0 1em; }
-  .toc a {
-    display: block;
-    padding: .2em;
-    margin-bottom: .1em;
-  }
+  .toc { position: relative; width: 55em; margin-top: 3em; }
+  .toc ul { font-weight: normal; }
+  .toc > ul > li { list-style-type: none; font-weight: bold; }
   .emph-box { margin: .7em 0; }
   .emph-box code, .emph-box kbd, .emph-box samp { padding: 0; }
-@media (min-width: 45em) {
-  .columns { column-count: 2; }
+@media (min-width: 55em) {
+  .columns { column-count: 2; width: 100%; }
+  .toc > ul > li { display: inline-block; width: 95%; }
 }
 --></style>
 <!--#include virtual="/server/gnun/initial-translations-list.html" -->
@@ -49,17 +23,19 @@
 complete the <a
 href="/server/standards/webmaster-quiz.html">GNU webmaster quiz</a>.</em></p>
 
+<p>By the way, please edit and improve this document!</p>
+
 <div class="toc">
 <p class="skiptoc">
-<small><a href="#intro">[Skip the table of contents]</a></small></p>
+<small><a href="#working">[Skip the table of contents]</a></small></p>
 <h3 class="no-display">Table of Contents</h3>
 <ul class="columns">
-  <li><a href="#working"><b>Working as a www.gnu.org Webmaster</b></a>
+  <li><a href="#working">Working as a www.gnu.org Webmaster</a>
     <ul>
       <li><a href="#organization">Webmaster organization</a></li>
       <li><a href="#leaving">Leaving webmasters</a></li>
     </ul></li>
-  <li><a href="#rt"><b>Using RT</b></a>
+  <li><a href="#rt">Using RT</a>
     <ul>
       <li><a href="#rtguide">RT - quick guide</a></li>
       <li><a href="#rtreply">RT - correspondence vs. comments</a></li>
@@ -68,7 +44,7 @@ href="/server/standards/webmaster-quiz.html">GNU webmaster quiz</a>.</em></p>
       <li><a href="#rtescalate">RT - ticket escalation</a></li>
       <li><a href="#rtmisdirected">RT - misdirected tickets</a></li>
     </ul></li>
-  <li><a href="#webpages"><b>Editing and Creating Web Pages</b></a>
+  <li><a href="#webpages">Editing and Creating Web Pages</a>
     <ul style="display: inline-block">
       <li><a href="#structure">Site structure and navigation</a></li>
       <li><a href="/server/standards/gnu-website-guidelines.html#templating">
@@ -82,40 +58,39 @@ href="/server/standards/webmaster-quiz.html">GNU webmaster quiz</a>.</em></p>
       <li><a href="#announcements">Making a new page visible - Posting on Planet GNU</a></li>
       <li><a href="#gnupackages">Web pages for official GNU software</a></li>
     </ul></li>
-  <li><a href="#linking"><b>Linking</b></a>
+  <li><a href="#linking">Linking</a>
     <ul>
       <li><a href="#deadlink">Fixing dead links</a></li>
       <li><a href="#addlink">Adding links</a></li>
       <li><a href="#distros">Links to free GNU/Linux distributions</a></li>
       <li><a href="#usergroups">Links to GNU &amp; Free Software User Groups</a></li>
     </ul></li>
-  <li><a href="#mirrors"><b>Mirrors</b></a>
+  <li><a href="#mirrors">Mirrors</a>
     <ul>
       <li><a href="#gnu">GNU mirrors</a></li>
       <li><a href="#nongnu">Non-GNU mirrors</a></li>
       <li><a href="#www">Mirrors of www.gnu.org</a></li>
     </ul></li>
-  <li><a href="#commonreq"><b>Other Common Requests</b></a>
+  <li><a href="#commonreq">Other Common Requests</a>
     <ul>
       <li><a href="#thankgnu">ThankGNU/ThankCRM</a></li>
       <li><a href="#image">Requests for permission to use an image</a></li>
       <li><a href="#addimage">Adding an image to the GNU Gallery</a></li>
       <li><a href="#allgnupkgs">Updating info in GNU package lists</a></li>
+      <li><a href="#planet">Planet GNU</a></li>
     </ul></li>
   <li><a href="/server/standards/gnu-website-guidelines.html#pollinking">
-  <b>Linking Criteria</b></a></li>
+  Linking Criteria</a></li>
   <li><a href="/server/standards/gnu-website-guidelines.html#repo">
-  <b>Technical Tips</b></a></li>
+  Technical Tips</a></li>
   <li><a href="/server/standards/gnu-website-guidelines.html#UsefulResources">
-  <b>Useful Resources</b></a></li>
+  Useful Resources</a></li>
 </ul>
 <hr class="no-display" />
 </div>
 
-<p id="intro">By the way, please edit and improve this document!</p>
 
-
-<h3 id="working" class="subheader">Working as a www.gnu.org Webmaster</h3>
+<h3 id="working">Working as a www.gnu.org Webmaster</h3>
 
 
 <p>All active webmasters have access to the <a
@@ -231,7 +206,7 @@ href="mailto:chief-webmaster@gnu.org">
 changes.</p>
 
 
-<h3 id="rt" class="subheader">Using RT</h3>
+<h3 id="rt">Using RT</h3>
 
 
 <p>Mail sent to webmasters is stored in a ticket management system
@@ -535,7 +510,8 @@ this via the RT cc mechanism.  Instead, forward the message in normal
 email.</p>
 
 
-<h3 id="webpages" class="subheader">Editing and Creating Web Pages</h3>
+<h3 id="webpages">Editing and Creating Web Pages</h3>
+
 
 <p>This section only contains information that is specifically aimed at
 webmasters. For general info, <span class="highlight">refer to the
@@ -691,7 +667,7 @@ boilerplate, replacing a wrong bug-reporting address in the footer, etc.
 In any event, you should inform the maintainer of the change.</p>
 
 
-<h3 id="linking" class="subheader">Linking</h3>
+<h3 id="linking">Linking</h3>
 
 
 <p><span class="highlight">Before adding or replacing any links, please
@@ -787,7 +763,7 @@ additions.</p>
 to the LibrePlanet website.  Our ticket can then be resolved.</p>
 
 
-<h3 id="mirrors" class="subheader">Mirrors</h3>
+<h3 id="mirrors">Mirrors</h3>
 
 
 <h4 id="gnu">GNU mirrors</h4>
@@ -860,7 +836,7 @@ privacy issues, it's better to  use &lt;savannah-hackers-public@gnu.org&gt;.</p>
 <p>We no longer recommend or list mirrors of www.gnu.org.</p>
 
 
-<h3 id="commonreq" class="subheader">Other Common Requests</h3>
+<h3 id="commonreq">Other Common Requests</h3>
 
 
 <p>This section deals with frequent requests that may require non-obvious
@@ -1067,6 +1043,31 @@ list</a>.
 </li>
 </ol>
 
+<h4 id="planet">Planet GNU</h4>
+
+<p>Feeds on Planet GNU should generally be following our <a
+href="/server/standards/gnu-website-guidelines.html#pollinking">linking
+policies</a>.</p>
+
+<p>Making changes to <a href="//planet.gnu.org/">Planet GNU</a>, such 
+as adding or removing feeds, is done by making changes in 
+the appropriate git repository:</p>
+
+<p>Planet GNU configuration files:</p>
+<p><code>git clone <membername>@git.savannah.gnu.org:/srv/git/www/planet-config.git</code></p>
+<p><a href="//git.savannah.gnu.org/cgit/www/planet-config.git">https://git.savannah.gnu.org/cgit/www/planet-config.git</a></p>
+
+<p>Planet GNU-specific code parts (templates, cron scripts, etc.)</p>
+<p><code>git clone 
+<membername>@git.savannah.gnu.org:/srv/git/www/planet-infra.git</code></p>
+<p><a href="//git.savannah.gnu.org/cgit/www/planet-infra.git">https://git.savannah.gnu.org/cgit/www/planet-infra.git</a></p>
+
+<p>Changes are not made live immediately but after the cron job is 
+run, which starts at minute 25 of every hour.</p>
+
+<p>More information can be found on Savannah's
+<a href="//savannah.gnu.org/maintenance/UsingGit/">Using Git page</a>.</p>
+
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer" role="contentinfo">
@@ -1112,7 +1113,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/04/21 14:11:08 $
+$Date: 2021/09/09 23:47:14 $
 <!-- timestamp end -->
 </p>
 </div>

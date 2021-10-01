@@ -325,7 +325,6 @@ graphics :=	3dbabygnutux \
 		gnuolantern \
 		gnupascal \
 		gnupumpkin \
-		gnusvgart \
 		graphics \
 		groff-head \
 		happy_gnu_year_2019 \

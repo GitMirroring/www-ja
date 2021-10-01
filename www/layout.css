@@ -581,7 +581,6 @@ h3.footnote + ol { font-size: 1rem; }
 
 .infobox {
    font-size: .94em;
-   font-size: .94rem;  /* 15px */
    line-height: 1.3em;
    color: #444;
 }
@@ -1133,17 +1132,16 @@ img {
 /*  TEXT WITH NO BACKGROUND OR BORDER  */
 /***************************************/
 
-/* For comments within an article (suppressed by the reading mode of
-Firefox). Can be used with 'announcement'. */
-.comment {
+/* Watch out, 'comment' is suppressed by the reading mode of Firefox. */
+.comment, .introduction {
    font-style: italic;
    margin: 1.5em 6%;
 }
 .article .comment { font-size: .94em; }
-.comment cite { font-style: normal; }
+.comment cite, .introduction cite { font-style: normal; }
 
 @media (max-width: 30em) {
-   .comment { margin: 1.5em 0; }
+   .comment, .introduction { margin: 1.5em 0; }
 }
 
 
@@ -1297,7 +1295,7 @@ span.highlight { background: #fff1c0; }
 .toc { max-width: 94%; }
 .summary > ul, .toc > ul {
    text-align: left;
-   font-size: .94em;
+   font-size: .94em; font-size: .94rem;
    display: inline-block;
    margin: 0 .5em 0 0;
 }
