@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.86</em></ins></span> --&gt;
+&lt;!-- Parent-Version: 1.86 --&gt;
 &lt;title&gt;Free System Distribution Guidelines (GNU FSDG) - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;link rel="alternate" title="Free GNU/Linux distributions"
       href="http://www.gnu.org/distros/distros.rss"
@@ -24,7 +24,7 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;h3 id="introduction"&gt;Introduction&lt;/h3&gt;
 
 &lt;p&gt;The purpose of these guidelines is to explain what it means for an
-installable system distribution (such as a <span class="removed"><del><strong>GNU/Linux</strong></del></span> <span class="inserted"><ins><em>&lt;a href="/gnu/linux-and-gnu.html"&gt;GNU/Linux&lt;/a&gt;</em></ins></span> distribution) to
+installable system distribution (such as a &lt;a href="/gnu/linux-and-gnu.html"&gt;GNU/Linux&lt;/a&gt; distribution) to
 qualify as &lt;a href="/philosophy/free-sw.html"&gt;free&lt;/a&gt; (libre), and
 help distribution developers make their distributions qualify.&lt;/p&gt;
 
@@ -32,8 +32,8 @@ help distribution developers make their distributions qualify.&lt;/p&gt;
 are aware of now, but we're sure there are more.  We will add them
 when we come across them.&lt;/p&gt;
 
-&lt;p&gt;We would like to thank the Fedora Project for their help in focusing
-these policies, and allowing us to use their own distribution license
+&lt;p&gt;We would like to thank the Fedora Project for <span class="removed"><del><strong>their</strong></del></span> help in focusing
+these policies, and allowing us to use <span class="removed"><del><strong>their</strong></del></span> <span class="inserted"><ins><em>its</em></ins></span> own distribution license
 guidelines as a basis for this document.&lt;/p&gt;
 
 &lt;h3 id="complete-distros"&gt;Complete Distros&lt;/h3&gt;
@@ -45,15 +45,23 @@ incomplete &mdash; if it requires further development, or presupposes
 installing other software as well &mdash; then it is not listed here,
 even if it is free software.&lt;/p&gt;
 
-&lt;p&gt;An exception to this requirement and to the self-hosting
-requirement above is for &lt;em&gt;small system distributions&lt;/em&gt;, which
-are distros designed for devices with limited resources, like a
-wireless router for example. Free small system distributions do not
-need to be self-hosting or complete, because it is impractical to do
-development on such a system, but it must be developable and buildable
-on top of a free complete system distribution from our list of
-distributions, perhaps with the aid of free tools distributed
-alongside the small system distribution itself.&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;An exception</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;p&gt;In particular, a free system distribution should be self-hosting.
+This means that you must be able</em></ins></span> to <span class="removed"><del><strong>this requirement</strong></del></span> <span class="inserted"><ins><em>develop</em></ins></span> and <span class="removed"><del><strong>to</strong></del></span> <span class="inserted"><ins><em>build</em></ins></span> the <span class="removed"><del><strong>self-hosting</strong></del></span> <span class="inserted"><ins><em>system with
+tools that the system provides you.  As a result, a free system
+distribution cannot include free software that can only be built by
+using nonfree software.&lt;/p&gt;
+
+&lt;p&gt;We make an exception to this</em></ins></span> requirement <span class="removed"><del><strong>above is</strong></del></span> for &lt;em&gt;small system
+distributions&lt;/em&gt;, which are distros designed for devices with
+limited resources, like a wireless router for example. Free small
+system distributions do not need to be self-hosting or complete,
+because it is impractical to do development on such a system, but it
+must be developable and buildable on top of a free complete system
+distribution from our list of distributions, perhaps with the aid of
+free tools distributed alongside the small system distribution
+itself.&lt;/p&gt;
 
 &lt;h3 id="license-rules"&gt;License Rules&lt;/h3&gt;
 
@@ -88,15 +96,26 @@ software today, that may not be true tomorrow.  Programs in the system
 should not suggest installing nonfree plugins, documentation, and so
 on.&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;For instance, a free system distribution must not contain browsers
+&lt;p&gt;For instance, a free system distribution must not contain browsers
 that implement EME, the browser functionality designed to load DRM
-modules.&lt;/p&gt;</em></ins></span>
+modules.&lt;/p&gt;
 
-&lt;p&gt;A free system distribution should be self-hosting.  This means that
-you must be able to develop and build the system with tools that the
-system provides you.  As a result, a free system distribution cannot
-include free software that can only be built by using nonfree
-software.&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;A free system distribution should be self-hosting.  This means that
+you must be able</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;p&gt;Some nonfree distros offer an installation option</em></ins></span> to <span class="removed"><del><strong>develop and build</strong></del></span> <span class="inserted"><ins><em>exclude
+nonfree packages.  That option is a step forward, since it makes
+avoiding them much easier, provided</em></ins></span> the <span class="removed"><del><strong>system with tools that</strong></del></span> <span class="inserted"><ins><em>distro's implementation of</em></ins></span> the
+<span class="removed"><del><strong>system provides you.  As a result, a free system distribution cannot
+include free</strong></del></span>
+<span class="inserted"><ins><em>option is fully correct.  However, the nonfree packages are
+nonetheless included in the distro.  Moreover, we know that most users
+are not strongly committed to</em></ins></span> software <span class="inserted"><ins><em>freedom, and will not reject
+packages</em></ins></span> that <span class="removed"><del><strong>can only be built by using</strong></del></span> <span class="inserted"><ins><em>seem handy just for being nonfree.  Practically
+speaking, to list one of these distros as free would mostly lead
+people to install</em></ins></span> nonfree
+<span class="removed"><del><strong>software.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>software.  For these reasons, we do not list
+them.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;There's a lot of code in most free system distributions today; the
 amount of effort it would take to audit it all directly is impractical
@@ -296,8 +315,7 @@ your public statements and discussions with the public.&lt;/p&gt;
 GNU system distributions&lt;/a&gt; we know about.  If you know about a free
 distribution that isn't listed there, please ask its developers write
 to &lt;&lt;a class="reference"
-<span class="removed"><del><strong>href="mailto:licensing@fsf.org"&gt;licensing@fsf.org&lt;/a&gt;&gt;</strong></del></span>
-<span class="inserted"><ins><em>href="mailto:webmasters@gnu.org"&gt;webmasters@gnu.org&lt;/a&gt;&gt;</em></ins></span> with a description of
+href="mailto:webmasters@gnu.org"&gt;webmasters@gnu.org&lt;/a&gt;&gt; with a description of
 their system and a link to their web page.&lt;/p&gt;
 
 &lt;p&gt;We also list &lt;a href="/distros/free-non-gnu-distros.html"&gt;free
@@ -357,7 +375,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2017, 2018</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2014, 2015, 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2018, 2021</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -367,12 +385,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/07/09 14:59:12 $
+$Date: 2021/10/30 11:32:47 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

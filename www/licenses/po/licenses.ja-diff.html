@@ -11,12 +11,13 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.86</em></ins></span> --&gt;
+&lt;!-- Parent-Version: 1.96 --&gt;
 &lt;title&gt;Licenses
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/licenses/po/licenses.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;Licenses&lt;/h2&gt;
+&lt;hr class="thin" /&gt;
 
 &lt;div class="summary"&gt;
 &lt;h3 class="no-display"&gt;Table of Contents&lt;/h3&gt;
@@ -38,12 +39,13 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;hr class="no-display" /&gt;
 &lt;/div&gt;
 
+&lt;div style="width: 47em; max-width: 100%"&gt;
 &lt;p&gt;
 Published software should be &lt;a href="/philosophy/free-sw.html"&gt;free
 software&lt;/a&gt;.  To make it free software, you need to release it under
 a free software license.  We normally use the &lt;a href="#GPL"&gt;GNU
-General Public License&lt;/a&gt; (GNU GPL), <span class="inserted"><ins><em>specifying version 3 or any
-later version,</em></ins></span> but occasionally we
+General Public License&lt;/a&gt; (GNU GPL), specifying version 3 or any
+later version, but occasionally we
 use &lt;a href="/licenses/license-list.html#SoftwareLicenses"&gt;other free
 software licenses&lt;/a&gt;.  We use only licenses that are compatible with
 the GNU GPL for GNU software.
@@ -236,7 +238,7 @@ are intended to be included in another document.&lt;/li&gt;
 
 &lt;p&gt;When linking to our licenses, it's usually best to link to the latest
 version; hence the standard URLs such as
-&lt;tt&gt;http://www.gnu.org/licenses/gpl.html&lt;/tt&gt; have no version number.
+&lt;code&gt;http://www.gnu.org/licenses/gpl.html&lt;/code&gt; have no version number.
 Occasionally, however, you may want to link to a specific version of a
 given license.  In those situations, you can use the following links
 [&lt;a href="#urlskip"&gt;skip links&lt;/a&gt;]:&lt;/p&gt;
@@ -256,7 +258,7 @@ given license.  In those situations, you can use the following links
 &lt;dt&gt;GNU Affero General Public License (AGPL)&lt;/dt&gt;
 &lt;dd&gt;&lt;a href="http://www.gnu.org/licenses/agpl-3.0.html"&gt;GNU
     AGPLv3&lt;/a&gt;  (The &lt;a
-    href="http://www.affero.org/oagpl.html"&gt;Affero General 
+    href="https://web.archive.org/web/20190826200024/http://www.affero.org/oagpl.html"&gt;Affero General 
     Public License version 1&lt;/a&gt; is not a GNU license, but it was
     designed to serve a purpose much like the GNU AGPL's.)&lt;/dd&gt;
 
@@ -266,7 +268,7 @@ given license.  In those situations, you can use the following links
 &lt;a href="http://www.gnu.org/licenses/fdl-1.1.html"&gt;FDLv1.1&lt;/a&gt;&lt;/dd&gt;
 &lt;/dl&gt;
 
-&lt;p&gt;&lt;a name="urlskip"&gt;&lt;/a&gt;Stable links to each license's alternative
+&lt;p id="urlskip"&gt;Stable links to each license's alternative
   formats are available on its respective page.  Not every version of
   every license is available in every format.  If you need one that is
   missing, please &lt;a href="mailto:licensing@gnu.org"&gt;email us&lt;/a&gt;.&lt;/p&gt;
@@ -277,12 +279,26 @@ given license.  In those situations, you can use the following links
 &lt;h3 id="UnofficialTransl"&gt;Unofficial Translations&lt;/h3&gt;
 
 &lt;p&gt;
-Legally speaking, the original (English) version of the licenses is what
-specifies the actual distribution terms for GNU programs and others that
-use them. But to help people better understand the licenses, we give
-permission to publish translations into other languages provided that
-they follow our regulations for unofficial translations:
+Legally speaking, the original (English) version of the licenses is
+what specifies the actual distribution terms for GNU programs and
+others that use them. But to help people better understand the
+licenses, we give <span class="inserted"><ins><em>others</em></ins></span> permission to publish <span class="inserted"><ins><em>unofficial</em></ins></span> translations
+into other <span class="removed"><del><strong>languages</strong></del></span> <span class="inserted"><ins><em>languages,</em></ins></span> provided that they follow our regulations for
+unofficial <span class="removed"><del><strong>translations:</strong></del></span> <span class="inserted"><ins><em>translations.</em></ins></span>
 &lt;/p&gt;
+
+<span class="inserted"><ins><em>&lt;p&gt;
+The FSF does not approve license translations as officially valid.
+The reason is that checking them would be difficult and expensive
+(needing the help of bilingual lawyers in other countries).  Even
+worse, if an error did slip through, the results could be disastrous
+for the whole free software community.  As long as the translations
+are unofficial, they can't do any legal harm.&lt;/p&gt;
+
+&lt;p&gt;To underscore the fact that these translations are not officially
+valid, we do not publish translations.  To make that clear, we don't
+post them on gnu.org, or on other GNU and FSF web sites; we only link
+to them.&lt;/p&gt;</em></ins></span>
 
 &lt;ul&gt;
   &lt;li&gt;
@@ -342,7 +358,7 @@ and avoid various practical problems.
 &lt;h3 id="WhatIsCopyleft"&gt;What Is Copyleft?&lt;/h3&gt;
 
 &lt;p&gt;
-&lt;a href="/copyleft/copyleft.html"&gt;&lt;em&gt;Copyleft&lt;/em&gt;&lt;/a&gt; is a general
+&lt;a href="/licenses/copyleft.html"&gt;&lt;em&gt;Copyleft&lt;/em&gt;&lt;/a&gt; is a general
 method for making a program free
 software and requiring all modified and extended versions of the
 program to be free software as well.
@@ -463,10 +479,11 @@ We don't take the position that artistic or entertainment works must
 be free, but if you want to make one free, we recommend
 the &lt;a href="//directory.fsf.org/wiki/License:Free-Art-L-v1.3"&gt;Free Art
 License&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -484,13 +501,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -511,7 +528,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2016, 2018</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2018, 2020, 2021 Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -521,12 +538,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/06/26 20:32:24 $
+$Date: 2021/10/23 15:01:26 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

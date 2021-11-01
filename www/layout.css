@@ -551,7 +551,7 @@ address.byline {
 .article { font-size: 1.06em; }  /* 17px */
 
 .reduced-width { max-width: 100%; }
-@media (min-width: 48em) {
+@media (min-width: 51em) {
    .reduced-width, .reduced-width + .translators-notes {
       width: 48em;
       margin: 1.5em auto;
@@ -562,7 +562,7 @@ address.byline {
 
 /** Footnotes **/
 
-h3.footnote + ol { font-size: 1rem; }
+h3.footnote + ol, h3.footnote + ul { font-size: 1rem; }
 
 
 /** Back links **/
@@ -639,6 +639,10 @@ p#fsfs { margin: 2.5em 0; }
    display: inline;
    margin: 0;
    color: black;
+}
+#outdated a.original-link {
+   font-weight: bold;
+   color: brown;
 }
 
 #outdated p.hide { display: none; }
@@ -811,11 +815,11 @@ h4 { color: #505050; }
 h5, h6 { font-weight: normal; font-style: italic; } 
 
 .infobox h3, h3.footnote,
-.translators-notes h3, .translators-notes > b {
+.translators-notes h3, .translators-notes > b, .translators-notes > strong {
    font-size: 1.19em;
    font-size: 1.19rem;  /* 19px */
 }
-.translators-notes > b {
+.translators-notes > b, .translators-notes > strong {
    margin: 1.2em 0 .8em;
    color: #333;
 }

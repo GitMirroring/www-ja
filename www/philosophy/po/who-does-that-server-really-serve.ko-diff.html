@@ -11,28 +11,36 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-<span class="inserted"><ins><em>&lt;!-- Parent-Version: 1.86 --&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
+&lt;!--#set var="TAGS" value="essays cultural ns" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;</em></ins></span>
 &lt;title&gt;Who Does That Server Really Serve?
-- GNU Project - Free Software <span class="removed"><del><strong>Foundation (FSF)&lt;/title&gt;</strong></del></span> <span class="inserted"><ins><em>Foundation&lt;/title&gt;</em></ins></span>
-
-&lt;!--#include <span class="removed"><del><strong>virtual="/server/banner.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/philosophy/po/who-does-that-server-really-serve.translist"</em></ins></span> --&gt;
-&lt;!--#include <span class="removed"><del><strong>virtual="/philosophy/po/who-does-that-server-really-serve.translist"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/banner.html"</em></ins></span> --&gt;
-   
+- GNU Project - Free Software <span class="removed"><del><strong>Foundation (FSF)&lt;/title&gt;</strong></del></span> <span class="inserted"><ins><em>Foundation&lt;/title&gt;
+&lt;!--#include virtual="/philosophy/po/who-does-that-server-really-serve.translist" --&gt;</em></ins></span>
+&lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;!--#include <span class="removed"><del><strong>virtual="/philosophy/po/who-does-that-server-really-serve.translist"</strong></del></span> <span class="inserted"><ins><em>virtual="/philosophy/ph-breadcrumb.html"</em></ins></span> --&gt;
+<span class="inserted"><ins><em>&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;div class="article reduced-width"&gt;</em></ins></span>
 &lt;h2&gt;Who does that server really serve?&lt;/h2&gt;
 
-&lt;p&gt;by &lt;strong&gt;Richard Stallman&lt;/strong&gt;&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;by &lt;strong&gt;Richard Stallman&lt;/strong&gt;&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;p&gt;(First</strong></del></span>
+&lt;p&gt;(First published by &lt;a href="http://bostonreview.net/BR35.2/stallman.php"&gt;
+Boston Review&lt;/a&gt;.)&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;blockquote&gt;&lt;p&gt;(The first version was</em></ins></span> published <span class="removed"><del><strong>by</strong></del></span>
-<span class="inserted"><ins><em>in</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://bostonreview.net/BR35.2/stallman.php"&gt;</strong></del></span> <span class="inserted"><ins><em>href="http://www.bostonreview.net/richard-stallman-free-software-DRM"&gt;</em></ins></span>
-Boston <span class="removed"><del><strong>Review&lt;/a&gt;.)&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>Review&lt;/a&gt;.)&lt;/p&gt;&lt;/blockquote&gt;</em></ins></span>
+&lt;p&gt;&lt;strong&gt;On</strong></del></span>
 
-&lt;p&gt;&lt;strong&gt;On the Internet, proprietary software isn't the only way to
+<span class="inserted"><ins><em>&lt;address class="byline"&gt;by Richard Stallman&lt;/address&gt;
+
+&lt;div class="introduction"&gt;
+&lt;p&gt;&lt;em&gt;On</em></ins></span> the Internet, proprietary software isn't the only way to
 lose your <span class="inserted"><ins><em>computing</em></ins></span> freedom.  <span class="removed"><del><strong>Software</strong></del></span>  <span class="inserted"><ins><em>Service</em></ins></span> as a <span class="removed"><del><strong>Service</strong></del></span> <span class="inserted"><ins><em>Software Substitute, or SaaSS,</em></ins></span> is
-another way to <span class="removed"><del><strong>let</strong></del></span> <span class="inserted"><ins><em>give</em></ins></span> someone else <span class="removed"><del><strong>have</strong></del></span> power over your computing.&lt;/strong&gt;&lt;/p&gt;
+another way to <span class="removed"><del><strong>let</strong></del></span> <span class="inserted"><ins><em>give</em></ins></span> someone else <span class="removed"><del><strong>have</strong></del></span> power over your <span class="removed"><del><strong>computing.&lt;/strong&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>computing.&lt;/em&gt;&lt;/p&gt;
+&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;The basic point is, you can have control over a program someone
+&lt;p&gt;The basic point is, you can have control over a program someone
 else wrote (if it's free), but you can never have control over a
 service someone else runs, so never use a service where in principle
 running a program would do.&lt;/p&gt;
@@ -42,7 +50,7 @@ running a program would do.&lt;/p&gt;
 substitute for running your copy of a program.  The term is ours;
 articles and ads won't use it, and they won't tell you whether a
 service is SaaSS.  Instead they will probably use the vague and
-distracting term &ldquo;cloud&rdquo;, which lumps SaaSS together with
+distracting term &ldquo;cloud,&rdquo; which lumps SaaSS together with
 various other practices, some abusive and some ok.  With the
 explanation and examples in this page, you can tell whether a service
 is SaaSS.&lt;/p&gt;</em></ins></span>
@@ -55,7 +63,8 @@ from &lt;em&gt;proprietary software&lt;/em&gt;: software that the users cannot
 control because the owner (a company such as Apple or Microsoft)
 controls it.  The owner often takes advantage of this unjust power by
 inserting malicious features such as spyware, back doors, and &lt;a
-href="http://DefectiveByDesign.org"&gt;Digital Restrictions Management
+<span class="removed"><del><strong>href="http://DefectiveByDesign.org"&gt;Digital</strong></del></span>
+<span class="inserted"><ins><em>href="https://www.defectivebydesign.org"&gt;Digital</em></ins></span> Restrictions Management
 (DRM)&lt;/a&gt; (referred to as &ldquo;Digital Rights Management&rdquo; in
 their propaganda).&lt;/p&gt;
 
@@ -98,7 +107,7 @@ directly.&lt;/p&gt;
 &lt;p&gt;What does it mean to say that a given computing activity
 is &lt;em&gt;your own&lt;/em&gt;?  It means that no one else is inherently
 involved in it.  To clarify the meaning of &ldquo;inherently
-involved&rdquo;, we present a thought experiment.  Suppose that any
+involved,&rdquo; we present a thought experiment.  Suppose that any
 free software you might need for the job is available to you, and
 whatever data you might need, as well as computers of whatever speed,
 functionality and capacity might be required.  Could you do this
@@ -149,9 +158,8 @@ server operator gets the <span class="removed"><del><strong>data.  He gets it wi
 nature of <span class="removed"><del><strong>SaaS.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>SaaSS.  Amy Webb, who intended never to post any photos of
 her daughter, made the mistake of using SaaSS (Instagram) to edit
 photos of her.  Eventually
-&lt;a href="http://www.slate.com/articles/technology/data_mine_1/2013/09/privacy_facebook_kids_don_t_post_photos_of_your_kids_on_social_media.html"&gt; they
-leaked from there&lt;/a&gt;.
-&lt;/p&gt;
+&lt;a href="https://slate.com/technology/2013/09/privacy-facebook-kids-dont-post-photos-of-your-kids-on-social-media.html"&gt;
+they leaked from there&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Theoretically, homomorphic encryption might some day advance to the
 point where future SaaSS services might be constructed to be unable to
@@ -194,8 +202,8 @@ resist.&lt;/p&gt;
 &lt;h3&gt;SaaSS and SaaS&lt;/h3&gt;
 
 &lt;p&gt;Originally we referred to this problematical practice as
-&ldquo;SaaS&rdquo;, which stands for &ldquo;Software as a
-Service&rdquo;.  It's a commonly used term for setting up software on a
+&ldquo;SaaS,&rdquo; which stands for &ldquo;Software as a
+Service.&rdquo;  It's a commonly used term for setting up software on a
 server rather than offering copies of it to users, and we thought it
 described precisely the cases where this problem occurs.&lt;/p&gt;
 
@@ -203,7 +211,7 @@ described precisely the cases where this problem occurs.&lt;/p&gt;
 communication services&mdash;activities for which this issue is not
 applicable.  In addition, the term &ldquo;Software as a Service&rdquo;
 doesn't explain &lt;em&gt;why&lt;/em&gt; the practice is bad.  So we coined the term
-&ldquo;Service as a Software Substitute&rdquo;, which defines the bad
+&ldquo;Service as a Software Substitute,&rdquo; which defines the bad
 practice more clearly and says what is bad about it.&lt;/p&gt;
 
 &lt;h3&gt;Untangling the SaaSS</em></ins></span> Issue from the Proprietary Software Issue&lt;/h3&gt;
@@ -258,7 +266,7 @@ remedy is, &lt;em&gt;Don't use <span class="removed"><del><strong>SaaS!&lt;/em&g
 to do your own computing on data provided by you.&lt;/p&gt;
 
 <span class="inserted"><ins><em>&lt;p&gt;This issue demonstrates the depth of the difference between
-&ldquo;open&rdquo; and &ldquo;free&rdquo;.  Source code that is open
+&ldquo;open&rdquo; and &ldquo;free.&rdquo;  Source code that is open
 source &lt;a href="/philosophy/free-open-overlap.html"&gt;is, nearly always,
 free&lt;/a&gt;.  However, the idea of
 an &lt;a href="https://opendefinition.org/ossd/"&gt;&ldquo;open
@@ -278,12 +286,12 @@ avoid describing a service as &ldquo;free&rdquo; or
 
 <span class="inserted"><ins><em>&lt;p&gt;Which online services are SaaSS?  The clearest example is a
 translation service, which translates (say) English text into Spanish
-text.  Translating a text for you is computing that is purely yours.
+text.  Translating a text for</em></ins></span> you <span class="removed"><del><strong>refuse</strong></del></span> <span class="inserted"><ins><em>is computing that is purely yours.
 You could do it by running a program on your own computer, if only you
 had the right program.  (To be ethical, that program should be free.)
 The translation service substitutes for that program, so it is Service
 as a Software Substitute, or SaaSS.  Since it denies you control
-over your computing, it does</em></ins></span> you <span class="removed"><del><strong>refuse</strong></del></span> <span class="inserted"><ins><em>wrong.&lt;/p&gt;
+over your computing, it does you wrong.&lt;/p&gt;
 
 &lt;p&gt;Another clear example is using a service such as Flickr or
 Instagram to modify a photo.  Modifying photos is an activity that
@@ -318,10 +326,9 @@ that</strong></del></span> is not <span class="inserted"><ins><em>SaaSS, that do
 other ethical issues about services.  For instance, Facebook
 distributes video in Flash, which pressures users to run nonfree
 software; it requires running nonfree JavaScript code; and it gives
-users</em></ins></span> a <span class="removed"><del><strong>significant issue.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>misleading impression of privacy while luring them into baring
+users</em></ins></span> a <span class="removed"><del><strong>significant</strong></del></span> <span class="inserted"><ins><em>misleading impression of privacy while luring them into baring
 their lives to Facebook.  Those are important issues, different from
-the SaaSS issue.
-&lt;/p&gt;</em></ins></span>
+the SaaSS</em></ins></span> issue.&lt;/p&gt;
 
 &lt;p&gt;Services such as search engines collect data from around the web
 and let you examine it.  Looking through their collection of data
@@ -397,9 +404,9 @@ and downloading documents in standard formats.  A free software editor
 can do so through this API.  This usage scenario</em></ins></span> is not <span class="removed"><del><strong>SaaS, but keeping track of</strong></del></span> <span class="inserted"><ins><em>SaaSS, because
 it uses Google Docs as a mere repository.  Showing all</em></ins></span> your <span class="removed"><del><strong>dealings with them, if
 substantial,</strong></del></span> <span class="inserted"><ins><em>data to a
-company</em></ins></span> is <span class="removed"><del><strong>SaaS.&lt;/p&gt;
+company is bad, but that</em></ins></span> is <span class="removed"><del><strong>SaaS.&lt;/p&gt;
 
-&lt;p&gt;If</strong></del></span> <span class="inserted"><ins><em>bad, but that is a matter of privacy, not SaaSS; depending
+&lt;p&gt;If</strong></del></span> <span class="inserted"><ins><em>a matter of privacy, not SaaSS; depending
 on</em></ins></span> a service <span class="inserted"><ins><em>for access to your data</em></ins></span> is <span class="removed"><del><strong>not SaaS,</strong></del></span> <span class="inserted"><ins><em>bad, but</em></ins></span> that <span class="removed"><del><strong>does not mean it</strong></del></span> is <span class="removed"><del><strong>OK.  There are
 other bad things</strong></del></span> a <span class="inserted"><ins><em>matter of
 risk, not SaaSS.  On the other hand, using the</em></ins></span> service <span class="removed"><del><strong>can do.  For instance, Facebook distributes
@@ -420,10 +427,10 @@ crucial to know.&lt;/p&gt;
 
 &lt;p&gt;Publishing via someone else's repository does not raise privacy
 issues,</em></ins></span> but <span class="removed"><del><strong>this article's concern</strong></del></span> <span class="inserted"><ins><em>publishing through Google Docs has a special problem: it</em></ins></span>
-is <span class="inserted"><ins><em>impossible even to &lt;em&gt;view</em></ins></span> the <span class="removed"><del><strong>issue</strong></del></span> <span class="inserted"><ins><em>text&lt;/em&gt;</em></ins></span> of <span class="removed"><del><strong>SaaS.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>a Google Docs document
+is <span class="inserted"><ins><em>impossible even to &lt;em&gt;view</em></ins></span> the <span class="removed"><del><strong>issue</strong></del></span> <span class="inserted"><ins><em>text&lt;/em&gt; of a Google Docs document
 in a browser without running the nonfree JavaScript code.  Thus, you
 should not use Google Docs to publish anything&mdash;but the reason
-is not a matter of SaaSS.&lt;/p&gt;</em></ins></span>
+is not a matter</em></ins></span> of <span class="removed"><del><strong>SaaS.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>SaaSS.&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;The IT industry discourages users from <span class="removed"><del><strong>considering</strong></del></span> <span class="inserted"><ins><em>making</em></ins></span> these distinctions.
 That's what the buzzword &ldquo;cloud computing&rdquo; is for.  This
@@ -502,7 +509,7 @@ you a basis for trust beyond a mere commercial relationship.&lt;/p&gt;
 using servers.  For instance, we can create a peer-to-peer program
 through which collaborators can share data encrypted.  The free
 software community should develop distributed peer-to-peer
-replacements for important &ldquo;web applications&rdquo;.  It may be
+replacements for important &ldquo;web <span class="removed"><del><strong>applications&rdquo;.</strong></del></span> <span class="inserted"><ins><em>applications.&rdquo;</em></ins></span>  It may be
 wise to release them under
 the &lt;a href="/licenses/why-affero-gpl.html"&gt; GNU Affero GPL&lt;/a&gt;, since
 they are likely candidates for being converted into server-based
@@ -512,24 +519,32 @@ free software projects to consider this issue in their design.&lt;/p&gt;
 
 &lt;p&gt;In the meantime, if a company invites you to use its server to do
 your own computing tasks, don't yield; don't use <span class="removed"><del><strong>SaaS.</strong></del></span> <span class="inserted"><ins><em>SaaSS.</em></ins></span>  Don't buy or
-install &ldquo;thin clients&rdquo;, which are simply computers so weak
+install &ldquo;thin <span class="removed"><del><strong>clients&rdquo;,</strong></del></span> <span class="inserted"><ins><em>clients,&rdquo;</em></ins></span> which are simply computers so weak
 they make you do the real work on a server, unless you're going to use
 them with &lt;em&gt;your&lt;/em&gt; server.  Use a real computer and keep your
 data there.  Do your <span class="removed"><del><strong>work</strong></del></span> <span class="inserted"><ins><em>own computing</em></ins></span> with your own copy of a free
 program, for your freedom's sake.&lt;/p&gt;
 
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;div class="announcement comment" role="complementary"&gt;
+&lt;p&gt;See also:
+&lt;a href="/philosophy/bug-nobody-allowed-to-understand.html"&gt;The
+Bug Nobody is Allowed to Understand&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;h3&gt;See also:&lt;/h3&gt;
-&lt;p&gt;&lt;a href="/philosophy/bug-nobody-allowed-to-understand.html"&gt;The
-Bug Nobody is Allowed to Understand&lt;/a&gt;.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;div class="infobox extra" role="complementary"&gt;
+&lt;hr /&gt;
+&lt;p&gt;The first version of this article was published
+in the &lt;a href="http://www.bostonreview.net/richard-stallman-free-software-DRM"&gt;
+Boston Review&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;</em></ins></span>
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
-<span class="removed"><del><strong>&lt;p&gt;
-Please</strong></del></span>
-<span class="inserted"><ins><em>&lt;div class="unprintable"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;
+&lt;p&gt;
+Please</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;
+&lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please</em></ins></span> send <span class="inserted"><ins><em>general</em></ins></span> FSF &amp; GNU inquiries to
 &lt;a href="mailto:gnu@gnu.org"&gt;&lt;gnu@gnu.org&gt;&lt;/a&gt;.
@@ -551,13 +566,13 @@ to &lt;a <span class="removed"><del><strong>href="mailto:webmasters@gnu.org"&gt;
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please</em></ins></span> see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 <span class="inserted"><ins><em>&lt;/div&gt;
 
@@ -578,7 +593,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;</em></ins></span>
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2010</strong></del></span> <span class="inserted"><ins><em>2010, 2013, 2015, 2016, 2018, 2020</em></ins></span> Richard <span class="removed"><del><strong>Stallman
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2010</strong></del></span> <span class="inserted"><ins><em>2010, 2013, 2015, 2016, 2018, 2020, 2021</em></ins></span> Richard <span class="removed"><del><strong>Stallman
 &lt;br /&gt;
 This</strong></del></span> <span class="inserted"><ins><em>Stallman&lt;/p&gt;
 
@@ -594,7 +609,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United State
 
 &lt;p class="unprintable"&gt;Updated:</em></ins></span>
 &lt;!-- timestamp start --&gt;
-$Date: 2021/06/08 08:44:42 $
+$Date: 2021/10/01 11:06:26 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

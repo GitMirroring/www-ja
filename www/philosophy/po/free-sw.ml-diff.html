@@ -11,53 +11,33 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.86 --&gt;
-&lt;title&gt;What is free software?
+&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
+&lt;!--#set var="TAGS" value="essays aboutfs principles" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
+&lt;title&gt;What is Free Software?
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;style type="text/css" media="print,screen"&gt;&lt;!--
-.note { margin-left: 6%; margin-right: 6%; }
+.toc &gt; ul &gt; li { list-style-type: none; font-weight: bold; }
+.toc ul { font-weight: normal; }
+<span class="removed"><del><strong>.note</strong></del></span>
+<span class="inserted"><ins><em>#History ~ p, #History ~ ul</em></ins></span> { <span class="removed"><del><strong>margin-left: 6%; margin-right: 6%; }
 @media (min-width: 48em) {
-   .note { margin-top: .8em; }
-}
+   .note { margin-top: .8em; }</strong></del></span> <span class="inserted"><ins><em>font-size: 1rem;</em></ins></span> }
 --&gt;&lt;/style&gt;
 &lt;meta http-equiv="Keywords" content="GNU, FSF, Free Software Foundation, Linux, Emacs, GCC, Unix, Free Software, Operating System, GNU Kernel, HURD, GNU HURD, Hurd" /&gt;
 &lt;meta http-equiv="Description" content="Since 1983, developing the free Unix style operating system GNU, so that computer users can have the freedom to share and improve the software they use." /&gt;
-
 &lt;!--#include virtual="/philosophy/po/free-sw.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;div <span class="removed"><del><strong>class="reduced-width"&gt;</strong></del></span> <span class="inserted"><ins><em>class="article reduced-width"&gt;</em></ins></span>
+&lt;h2&gt;What is Free Software?&lt;/h2&gt;
+&lt;div class="thin"&gt;&lt;/div&gt;
 
-&lt;h2&gt;What is free software?&lt;/h2&gt;
-
-&lt;div class="article"&gt;
-&lt;h3&gt;The Free Software Definition&lt;/h3&gt;
-
-&lt;blockquote class="note" id="fsf-licensing"&gt;&lt;p style="font-size: 80%"&gt;
-Have a question about free software licensing not answered here?
-See our other &lt;a href="http://www.fsf.org/licensing"&gt;licensing resources&lt;/a&gt;,
-and if necessary contact the FSF Compliance Lab
-at &lt;a href="mailto:licensing@fsf.org"&gt;licensing@fsf.org&lt;/a&gt;.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;div class="comment"&gt;
-&lt;p&gt;
-The free software definition presents the criteria for whether a
-particular software program qualifies as free software.  From time to
-time we revise this definition, to clarify it or to resolve questions
-about subtle issues.  See the &lt;a href="#History"&gt;History section&lt;/a&gt;
-below for a list of changes that affect the definition of free
-software.
-&lt;/p&gt;
-
-&lt;p&gt;
-&ldquo;Open source&rdquo; is something different: it has a very
-different philosophy based on different values.  Its practical
-definition is different too, but nearly all open source programs are
-in fact free.  We explain the
-difference in &lt;a href="/philosophy/open-source-misses-the-point.html"&gt;
-Why &ldquo;Open Source&rdquo; misses the point of Free Software&lt;/a&gt;.
-&lt;/p&gt;
-&lt;/div&gt;
-
+&lt;div <span class="removed"><del><strong>class="article"&gt;
+&lt;div</strong></del></span> class="important"&gt;
 &lt;p&gt;
 &ldquo;Free software&rdquo; means software that respects users'
 freedom and community.  Roughly, it means that &lt;b&gt;the users have the
@@ -65,11 +45,19 @@ freedom to run, copy, distribute, study, change and improve the
 software&lt;/b&gt;.  Thus, &ldquo;free software&rdquo; is a matter of
 liberty, not price.  To understand the concept, you should think of
 &ldquo;free&rdquo; as in &ldquo;free speech,&rdquo; not as in
-&ldquo;free beer&rdquo;.  We sometimes call it &ldquo;libre
+&ldquo;free <span class="removed"><del><strong>beer&rdquo;.</strong></del></span> <span class="inserted"><ins><em>beer.&rdquo;</em></ins></span>  We sometimes call it &ldquo;libre
 software,&rdquo; borrowing the French or Spanish word for
 &ldquo;free&rdquo; as in freedom, to show we do not mean the software
 is gratis.
 &lt;/p&gt;
+
+&lt;p&gt;
+You may have paid money to get copies of a free program, or you may
+have obtained copies at no charge.  But regardless of how you got your
+copies, you always have the freedom to copy and change the software,
+even to &lt;a href="/philosophy/selling.html"&gt;sell copies&lt;/a&gt;.
+&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;p&gt;
 We campaign for these freedoms because everyone deserves them.  With
@@ -82,8 +70,76 @@ program &lt;a href="/philosophy/free-software-even-more-important.html"&gt;
 an instrument of unjust power&lt;/a&gt;.
 &lt;/p&gt;
 
-&lt;h4&gt; The four essential freedoms&lt;/h4&gt;
+&lt;p&gt;
+&ldquo;Open source&rdquo; is something different: it has a very
+different philosophy based on different values.  Its practical
+definition is different too, but nearly all open source programs are
+in fact free.  We explain the
+difference in &lt;a href="/philosophy/open-source-misses-the-point.html"&gt;
+Why &ldquo;Open Source&rdquo; misses the point of Free Software&lt;/a&gt;.
+&lt;/p&gt;
 
+&lt;div class="toc"&gt;
+&lt;hr class="no-display" /&gt;
+&lt;h3 class="no-display"&gt;Table of contents&lt;/h3&gt;
+&lt;ul&gt;
+ &lt;li&gt;&lt;a href="#fs-definition"&gt;The Free Software Definition&lt;/a&gt;
+  &lt;ul&gt;
+   &lt;li&gt;&lt;a href="#four-freedoms"&gt;The four essential freedoms&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#selling"&gt;Free software &lt;em&gt;can&lt;/em&gt; be commercial&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#clarifying"&gt;Clarifying the Boundary Between Free and Nonfree&lt;/a&gt;
+  &lt;ul&gt;
+   &lt;li&gt;&lt;a href="#run-the-program"&gt;The freedom to run the program as you
+     wish&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#make-changes"&gt;The freedom to study the source code and make
+     changes&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#redistribute"&gt;The freedom to redistribute if you wish:
+     basic requirements&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#copyleft"&gt;Copyleft&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#packaging"&gt;Rules about packaging and distribution
+     details&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#exportcontrol"&gt;Export regulations&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#legal-details"&gt;Legal considerations&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#contracts"&gt;Contract-based licenses&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#in-practice"&gt;The Free Software Definition in Practice&lt;/a&gt;
+  &lt;ul&gt;
+   &lt;li&gt;&lt;a href="#interpretation"&gt;How we interpret these criteria&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#get-help"&gt;Get help with free licenses&lt;/a&gt;&lt;/li&gt;
+   &lt;li&gt;&lt;a href="#terminology"&gt;Use the right words when talking about free
+     software&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#beyond-software"&gt;Beyond Software&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#History"&gt;History&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;div class="edu-note" <span class="removed"><del><strong>id="fsf-licensing"&gt;</strong></del></span> <span class="inserted"><ins><em>id="fsf-licensing" role="complementary"&gt;</em></ins></span>
+&lt;p style="font-size:80%"&gt;
+Have a question about free software licensing not answered here?
+See our other &lt;a href="http://www.fsf.org/licensing"&gt;licensing resources&lt;/a&gt;,
+and if necessary contact the FSF Compliance Lab
+at &lt;a href="mailto:licensing@fsf.org"&gt;licensing@fsf.org&lt;/a&gt;.&lt;/p&gt;
+&lt;hr class="no-display" /&gt;
+&lt;/div&gt;
+
+
+&lt;h3 <span class="removed"><del><strong>id="fs-definition" class="subheader"&gt;The</strong></del></span> <span class="inserted"><ins><em>id="fs-definition"&gt;The</em></ins></span> Free Software Definition&lt;/h3&gt;
+
+&lt;p&gt;
+The free software definition presents the criteria for whether a
+particular software program qualifies as free software.  From time to
+time we revise this definition, to clarify it or to resolve questions
+about subtle issues.  See the &lt;a href="#History"&gt;History section&lt;/a&gt;
+below for a list of changes that affect the definition of free
+software.
+&lt;/p&gt;
+
+&lt;h4 id="four-freedoms"&gt;The four essential freedoms&lt;/h4&gt;
 &lt;p&gt;
 A program is free software if the program's users have the
 four essential freedoms: &lt;a href="#f1"&gt;[1]&lt;/a&gt;
@@ -120,10 +176,13 @@ implies users will need B, so we need to judge whether both A and B
 are free.  However, if we plan to modify A so that it doesn't use B,
 only A needs to be free; B is not pertinent to that plan.&lt;/p&gt;
 
+
+&lt;h4 id="selling"&gt;Free software &lt;em&gt;can&lt;/em&gt; be commercial&lt;/h4&gt;
+
 &lt;p&gt;
-&ldquo;Free software&rdquo; does not mean &ldquo;noncommercial&rdquo;.  <span class="removed"><del><strong>A</strong></del></span>
-<span class="inserted"><ins><em>On the contrary, a</em></ins></span> free program must be available for commercial use,
-commercial development, and commercial distribution.  <span class="inserted"><ins><em>This policy is
+&ldquo;Free software&rdquo; does not mean <span class="removed"><del><strong>&ldquo;noncommercial&rdquo;.</strong></del></span> <span class="inserted"><ins><em>&ldquo;noncommercial.&rdquo;</em></ins></span>
+On the contrary, a free program must be available for commercial use,
+commercial development, and commercial distribution.  This policy is
 of fundamental importance&mdash;without this, free software could not
 achieve its aims.
 &lt;/p&gt;
@@ -135,46 +194,36 @@ that free replacement programs will supplant comparable proprietary
 programs, but they can't do that if businesses are forbidden to use
 them.  We want commercial products that contain software to include
 the GNU system, and that would constitute commercial distribution for
-a price.</em></ins></span>  Commercial development of free software is no longer
-unusual; such free commercial software is very important.
-<span class="removed"><del><strong>You may have paid money to get copies of</strong></del></span>  <span class="inserted"><ins><em>Paid,
-professional support for</em></ins></span> free <span class="removed"><del><strong>software,</strong></del></span> <span class="inserted"><ins><em>software fills an important need.
+a price.  Commercial development of free software is no longer
+unusual; such free commercial software is very important.  Paid,
+professional support for free software fills an important need.
 &lt;/p&gt;
 
 &lt;p&gt;
-Thus, to exclude commercial use, commercial development</em></ins></span> or <span class="removed"><del><strong>you may have
-obtained copies at no charge.  But regardless of how you got your copies,
-you always have</strong></del></span> <span class="inserted"><ins><em>commercial
-distribution would hobble</em></ins></span> the <span class="removed"><del><strong>freedom to copy</strong></del></span> <span class="inserted"><ins><em>free software community</em></ins></span> and <span class="removed"><del><strong>change the software, even</strong></del></span> <span class="inserted"><ins><em>obstruct its
-path</em></ins></span> to 
-<span class="removed"><del><strong>&lt;a href="/philosophy/selling.html"&gt;sell copies&lt;/a&gt;.</strong></del></span> <span class="inserted"><ins><em>success.  We must conclude that a program licensed with such
-restrictions does not qualify as free software.</em></ins></span>
+Thus, to exclude commercial use, commercial development or commercial
+distribution would hobble the free software community and obstruct its
+path to success.  We must conclude that a program licensed with such
+restrictions does not qualify as free software.
 &lt;/p&gt;
 
 &lt;p&gt;
-A free program must offer the four freedoms to any <span class="inserted"><ins><em>would-be</em></ins></span> user that
-obtains a copy of the software, <span class="removed"><del><strong>provided the user</strong></del></span> <span class="inserted"><ins><em>who</em></ins></span> has complied thus far with the
-conditions of the free license covering the <span class="removed"><del><strong>software.</strong></del></span> <span class="inserted"><ins><em>software in any previous
-distribution of it.</em></ins></span>  Putting some of the freedoms off limits to some
+A free program must offer the four freedoms to any would-be user that
+obtains a copy of the software, who has complied thus far with the
+conditions of the free license covering the software in any previous
+distribution of it.  Putting some of the freedoms off limits to some
 users, or requiring that users pay, in money or in kind, to exercise
 them, is tantamount to not granting the freedoms in question, and thus
 renders the program nonfree.
 &lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;
-You may have paid money to get copies of a free program, or you may
-have obtained copies at no charge.  But regardless of how you got your
-copies, you always have the freedom to copy and change the software,
-even to &lt;a href="/philosophy/selling.html"&gt;sell copies&lt;/a&gt;.
-&lt;/p&gt;</em></ins></span>
 
-&lt;h3&gt;Clarifying the <span class="removed"><del><strong>line at various points&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>boundary between free and nonfree&lt;/h3&gt;</em></ins></span>
+&lt;h3 <span class="removed"><del><strong>id="clarifying" class="subheader"&gt;Clarifying</strong></del></span> <span class="inserted"><ins><em>id="clarifying"&gt;Clarifying</em></ins></span> the Boundary Between Free and Nonfree&lt;/h3&gt;
 
 &lt;p&gt;In the rest of this article we explain more precisely how far the
 various freedoms need to extend, on various issues, in order for a
 program to be free.&lt;/p&gt;
 
-&lt;h4&gt;The freedom to run the program as you wish&lt;/h4&gt;
+&lt;h4 id="run-the-program"&gt;The freedom to run the program as you wish&lt;/h4&gt;
 
 &lt;p&gt;
 The freedom to run the program means the freedom for any kind of person
@@ -203,11 +252,11 @@ loss of usefulness, because freedoms 1 and 3 permit users and
 communities to make and distribute modified versions without the
 arbitrary nuisance code.&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;&ldquo;As you wish&rdquo; includes, optionally, &ldquo;not at
+&lt;p&gt;&ldquo;As you wish&rdquo; includes, optionally, &ldquo;not at
 all&rdquo; if that is what you wish.  So there is no need for a
-separate &ldquo;freedom not to run a program.&rdquo;&lt;/p&gt;</em></ins></span>
+separate &ldquo;freedom not to run a program.&rdquo;&lt;/p&gt;
 
-&lt;h4&gt;The freedom to study the source code and make changes&lt;/h4&gt;
+&lt;h4 id="make-changes"&gt;The freedom to study the source code and make changes&lt;/h4&gt;
 
 &lt;p&gt;
 In order for freedoms 1 and 3 (the freedom to make changes and the
@@ -221,10 +270,11 @@ as source code.
 &lt;p&gt;
 Freedom 1 includes the freedom to use your changed version in place of
 the original.  If the program is delivered in a product designed to
-run someone else's modified versions but refuse to run yours &mdash; a
-practice known as &ldquo;tivoization&rdquo; or &ldquo;lockdown&rdquo;,
+run someone else's modified versions but refuse to run <span class="removed"><del><strong>yours &mdash; a</strong></del></span> <span class="inserted"><ins><em>yours&mdash;a</em></ins></span>
+practice known as &ldquo;tivoization&rdquo; or <span class="removed"><del><strong>&ldquo;lockdown&rdquo;,</strong></del></span> <span class="inserted"><ins><em>&ldquo;lockdown,&rdquo;</em></ins></span>
 or (in its practitioners' perverse terminology) as &ldquo;secure
-boot&rdquo; &mdash; freedom 1 becomes an empty pretense rather than a
+<span class="removed"><del><strong>boot&rdquo; &mdash; freedom</strong></del></span>
+<span class="inserted"><ins><em>boot&rdquo;&mdash;freedom</em></ins></span> 1 becomes an empty pretense rather than a
 practical reality.  These binaries are not free
 software even if the source code they are compiled from is free.
 &lt;/p&gt;
@@ -232,8 +282,8 @@ software even if the source code they are compiled from is free.
 &lt;p&gt;
 One important way to modify a program is by merging in available free
 subroutines and modules.  If the program's license says that you
-cannot merge in a suitably licensed existing module &mdash; for instance, if it
-requires you to be the copyright holder of any code you add &mdash; then the
+cannot merge in a suitably licensed existing <span class="removed"><del><strong>module &mdash; for</strong></del></span> <span class="inserted"><ins><em>module&mdash;for</em></ins></span> instance, if it
+requires you to be the copyright holder of any code you <span class="removed"><del><strong>add &mdash; then</strong></del></span> <span class="inserted"><ins><em>add&mdash;then</em></ins></span> the
 license is too restrictive to qualify as free.
 &lt;/p&gt;
 
@@ -243,13 +293,14 @@ If your right to modify a program is limited, in substance, to changes that
 someone else considers an improvement, that program is not free.
 &lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;
+&lt;p&gt;
 One special case of freedom 1 is to delete the program's code so it
 returns after doing nothing, or make it invoke some other program.
 Thus, freedom 1 includes the &ldquo;freedom to delete the program.&rdquo;
-&lt;/p&gt;</em></ins></span>
+&lt;/p&gt;
 
-&lt;h4&gt;The freedom to redistribute if you wish: basic requirements&lt;/h4&gt;
+&lt;h4 id="redistribute"&gt;The freedom to redistribute if you wish: basic
+requirements&lt;/h4&gt;
 
 &lt;p&gt;Freedom to distribute (freedoms 2 and 3) means you are free to
 redistribute copies, either with or without modifications, either
@@ -270,7 +321,7 @@ notify anyone in particular, or in any particular way.
 Freedom 3 includes the freedom to release your modified versions
 as free software.  A free license may also permit other ways of
 releasing them; in other words, it does not have to be
-a &lt;a href="/copyleft/copyleft.html"&gt;copyleft&lt;/a&gt; license.  However, a
+a &lt;a href="/licenses/copyleft.html"&gt;copyleft&lt;/a&gt; license.  However, a
 license that requires modified versions to be nonfree does not qualify
 as a free license.
 &lt;/p&gt;
@@ -286,12 +337,12 @@ freedom to redistribute such forms should you find or develop a way to
 make them.
 &lt;/p&gt;
 
-&lt;h4&gt;Copyleft&lt;/h4&gt;
+&lt;h4 id="copyleft"&gt;Copyleft&lt;/h4&gt;
 
 &lt;p&gt;
 Certain kinds of rules about the manner of distributing free
 software are acceptable, when they don't conflict with the central
-freedoms.  For example, &lt;a href="/copyleft/copyleft.html"&gt;copyleft&lt;/a&gt;
+freedoms.  For example, &lt;a href="/licenses/copyleft.html"&gt;copyleft&lt;/a&gt;
 (very simply stated) is the rule that when redistributing the program,
 you cannot add restrictions to deny other people the central freedoms.
 This rule does not conflict with the central freedoms; rather it
@@ -311,7 +362,7 @@ Software&lt;/a&gt; for a description of how &ldquo;free software,&rdquo;
 relate to each other.
 &lt;/p&gt;
 
-&lt;h4&gt;Rules about packaging and distribution details&lt;/h4&gt;
+&lt;h4 id="packaging"&gt;Rules about packaging and distribution details&lt;/h4&gt;
 
 &lt;p&gt;
 Rules about how to package a modified version are acceptable,
@@ -346,10 +397,10 @@ sort of requirement is acceptable only if there's a suitable aliasing
 facility that allows you to specify the original program's name as an
 alias for the modified version.&lt;/p&gt;
 
-&lt;h4&gt;Export regulations&lt;/h4&gt;
+&lt;h4 id="exportcontrol"&gt;Export regulations&lt;/h4&gt;
 
 &lt;p&gt;
-Sometimes government &lt;a id="exportcontrol"&gt;export control regulations&lt;/a&gt;
+Sometimes government export control regulations
 and trade sanctions can constrain your freedom to distribute copies of
 programs internationally.  Software developers do not have the power to
 eliminate or override these restrictions, but what they can and must do
@@ -370,7 +421,7 @@ export law could make the requirement nontrivial and thus render the
 software nonfree.
 &lt;/p&gt;
 
-&lt;h4&gt;Legal considerations&lt;/h4&gt;
+&lt;h4 id="legal-details"&gt;Legal considerations&lt;/h4&gt;
 
 &lt;p&gt;
 In order for these freedoms to be real, they must be permanent and
@@ -383,7 +434,7 @@ cause, the software is not free.
 &lt;p&gt;
 A free license may not require compliance with the license of a
 nonfree program.  Thus, for instance, if a license requires you to
-comply with the licenses of &ldquo;all the programs you use&rdquo;, in
+comply with the licenses of &ldquo;all the programs you <span class="removed"><del><strong>use&rdquo;,</strong></del></span> <span class="inserted"><ins><em>use,&rdquo;</em></ins></span> in
 the case of a user that runs nonfree programs this would require
 compliance with the licenses of those nonfree programs; that makes the
 license nonfree.
@@ -394,7 +445,7 @@ It is acceptable for a free license to specify which jurisdiction's
 law applies, or where litigation must be done, or both.
 &lt;/p&gt;
 
-&lt;h4&gt;Contract-based licenses&lt;/h4&gt;
+&lt;h4 id="contracts"&gt;Contract-based licenses&lt;/h4&gt;
 
 &lt;p&gt;
 Most free software licenses are based on copyright, and there are limits
@@ -415,23 +466,12 @@ legitimate, we will have to think about it, and we will probably conclude
 it is nonfree.
 &lt;/p&gt;
 
-&lt;h4&gt;Use the right words when talking about free software&lt;/h4&gt;
+&lt;h3 <span class="removed"><del><strong>id="in-practice" class="subheader"&gt;The</strong></del></span> <span class="inserted"><ins><em>id="in-practice"&gt;The</em></ins></span> Free Software Definition in Practice&lt;/h3&gt;
+
+&lt;h4 id="interpretation"&gt;How we interpret these criteria&lt;/h4&gt;
 
 &lt;p&gt;
-When talking about free software, it is best to avoid using terms
-like &ldquo;give away&rdquo; or &ldquo;for free,&rdquo; because those terms imply that
-the issue is about price, not freedom.  Some common terms such
-as &ldquo;piracy&rdquo; embody opinions we hope you won't endorse.  See 
-&lt;a href="/philosophy/words-to-avoid.html"&gt;Confusing Words and Phrases that
-are Worth Avoiding&lt;/a&gt; for a discussion of these terms.  We also have
-a list of proper &lt;a href="/philosophy/fs-translations.html"&gt;translations of
-&ldquo;free software&rdquo;&lt;/a&gt; into various languages.
-&lt;/p&gt;
-
-&lt;h4&gt;How we interpret these criteria&lt;/h4&gt;
-
-&lt;p&gt;
-Finally, note that criteria such as those stated in this free software
+Note that criteria such as those stated in this free software
 definition require careful thought for their interpretation.  To decide
 whether a specific software license qualifies as a free software license,
 we judge it based on these criteria to determine whether it fits their
@@ -444,7 +484,7 @@ a conclusion about a new issue, we often update these criteria to make
 it easier to see why certain licenses do or don't qualify.
 &lt;/p&gt;
 
-&lt;h4&gt;Get help with free licenses&lt;/h4&gt;
+&lt;h4 id="get-help"&gt;Get help with free licenses&lt;/h4&gt;
 
 &lt;p&gt;
 If you are interested in whether a specific license qualifies as a free
@@ -468,7 +508,28 @@ help you can ensure that the license really is a free software license
 and avoid various practical problems.
 &lt;/p&gt;
 
-&lt;h3 id="beyond-software"&gt;Beyond Software&lt;/h3&gt;
+&lt;h4 id="terminology"&gt;Use the right words when talking about free software&lt;/h4&gt;
+
+&lt;p&gt;
+When talking about free software, it is best to avoid using terms
+like &ldquo;give away&rdquo; or &ldquo;for free,&rdquo; because those terms imply that
+the issue is about price, not freedom.  Some common terms such
+as &ldquo;piracy&rdquo; embody opinions we hope you won't endorse.  See 
+&lt;a href="/philosophy/words-to-avoid.html"&gt;Confusing Words and Phrases that
+are Worth Avoiding&lt;/a&gt; for a discussion of these terms.  We also have
+a list of proper &lt;a href="/philosophy/fs-translations.html"&gt;translations of
+&ldquo;free software&rdquo;&lt;/a&gt; into various languages.
+&lt;/p&gt;
+
+&lt;p id="open-source"&gt;
+Another group uses the term &ldquo;open source&rdquo; to mean
+something close (but not identical) to &ldquo;free <span class="removed"><del><strong>software&rdquo;.</strong></del></span> <span class="inserted"><ins><em>software.&rdquo;</em></ins></span>  We
+prefer the term &ldquo;free software&rdquo; because, once you have heard that
+it refers to freedom rather than price, it calls to mind freedom.  The
+word &ldquo;open&rdquo; never refers to freedom.
+&lt;/p&gt;
+
+&lt;h3 <span class="removed"><del><strong>id="beyond-software" class="subheader"&gt;Beyond</strong></del></span> <span class="inserted"><ins><em>id="beyond-software"&gt;Beyond</em></ins></span> Software&lt;/h3&gt;
 
 &lt;p&gt;
 &lt;a href="/philosophy/free-doc.html"&gt;Software manuals must be free&lt;/a&gt;,
@@ -478,9 +539,9 @@ manuals are in effect part of the software.
 
 &lt;p&gt;
 The same arguments also make sense for other kinds of works of
-practical use &mdash; that is to say, works that embody useful knowledge,
+practical <span class="removed"><del><strong>use &mdash; that</strong></del></span> <span class="inserted"><ins><em>use&mdash;that</em></ins></span> is to say, works that embody useful knowledge,
 such as educational works and reference
-works.  &lt;a href="http://wikipedia.org"&gt;Wikipedia&lt;/a&gt; is the best-known
+works.  &lt;a href="https://wikipedia.org"&gt;Wikipedia&lt;/a&gt; is the best-known
 example.
 &lt;/p&gt;
 
@@ -489,18 +550,8 @@ Any kind of work &lt;em&gt;can&lt;/em&gt; be free, and the definition of free so
 has been extended to a definition of &lt;a href="http://freedomdefined.org/"&gt;
 free cultural works&lt;/a&gt; applicable to any kind of works.
 &lt;/p&gt;
-
-&lt;h3 id="open-source"&gt;Open Source?&lt;/h3&gt;
-
-&lt;p&gt;
-Another group uses the term &ldquo;open source&rdquo; to mean
-something close (but not identical) to &ldquo;free software&rdquo;.  We
-prefer the term &ldquo;free software&rdquo; because, once you have heard that
-it refers to freedom rather than price, it calls to mind freedom.  The
-word &ldquo;open&rdquo; &lt;a href="/philosophy/open-source-misses-the-point.html"&gt;
-never refers to freedom&lt;/a&gt;.
-&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;hr class="column-limit" /&gt;
+&lt;/div&gt;</strong></del></span>
 
 &lt;h3 id="History"&gt;History&lt;/h3&gt;
 
@@ -510,84 +561,85 @@ was changed.&lt;/p&gt;
 
 &lt;ul&gt;
 
-&lt;li&gt;&lt;a <span class="inserted"><ins><em>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.168&amp;r2=1.169"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.168&amp;r2=1.169"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.168&amp;r2=1.169"&gt;Version</em></ins></span>
 1.169&lt;/a&gt;: Explain more clearly why the four freedoms must apply
 to commercial activity.  Explain why the four freedoms imply the
 freedom not to run the program and the freedom to delete it, so there
 is no need to state those as separate requirements.&lt;/li&gt;
 
-&lt;li&gt;&lt;a</em></ins></span> href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.164&amp;r2=1.165"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.164&amp;r2=1.165"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.164&amp;r2=1.165"&gt;Version</em></ins></span>
 1.165&lt;/a&gt;: Clarify that arbitrary annoyances in the code do not
 negate freedom 0, and that freedoms 1 and 3 enable users to remove them.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.152&amp;r2=1.153"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.152&amp;r2=1.153"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.152&amp;r2=1.153"&gt;Version</em></ins></span>
 1.153&lt;/a&gt;: Clarify that freedom to run the program means nothing stops
 you from making it run.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.140&amp;r2=1.141"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.140&amp;r2=1.141"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.140&amp;r2=1.141"&gt;Version</em></ins></span>
 1.141&lt;/a&gt;: Clarify which code needs to be free.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.134&amp;r2=1.135"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.134&amp;r2=1.135"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.134&amp;r2=1.135"&gt;Version</em></ins></span>
 1.135&lt;/a&gt;: Say each time that freedom 0 is the freedom to run the program
 as you wish.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.133&amp;r2=1.134"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.133&amp;r2=1.134"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.133&amp;r2=1.134"&gt;Version</em></ins></span>
 1.134&lt;/a&gt;: Freedom 0 is not a matter of the program's functionality.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.130&amp;r2=1.131"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.130&amp;r2=1.131"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.130&amp;r2=1.131"&gt;Version</em></ins></span>
 1.131&lt;/a&gt;: A free license may not require compliance with a nonfree license
 of another program.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.128&amp;r2=1.129"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.128&amp;r2=1.129"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.128&amp;r2=1.129"&gt;Version</em></ins></span>
 1.129&lt;/a&gt;: State explicitly that choice of law and choice of forum
 specifications are allowed.  (This was always our policy.)&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.121&amp;r2=1.122"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.121&amp;r2=1.122"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.121&amp;r2=1.122"&gt;Version</em></ins></span>
 1.122&lt;/a&gt;: An export control requirement is a real problem if the
 requirement is nontrivial; otherwise it is only a potential problem.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.117&amp;r2=1.118"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.117&amp;r2=1.118"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.117&amp;r2=1.118"&gt;Version</em></ins></span>
 1.118&lt;/a&gt;: Clarification: the issue is limits on your right to modify,
 not on what modifications you have made.  And modifications are not limited
 to &ldquo;improvements&rdquo;&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.110&amp;r2=1.111"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.110&amp;r2=1.111"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.110&amp;r2=1.111"&gt;Version</em></ins></span>
 1.111&lt;/a&gt;: Clarify 1.77 by saying that only
 retroactive &lt;em&gt;restrictions&lt;/em&gt; are unacceptable.  The copyright
 holders can always grant additional &lt;em&gt;permission&lt;/em&gt; for use of the
 work by releasing the work in another way in parallel.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.104&amp;r2=1.105"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.104&amp;r2=1.105"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.104&amp;r2=1.105"&gt;Version</em></ins></span>
 1.105&lt;/a&gt;: Reflect, in the brief statement of freedom 1, the point
 (already stated in version 1.80) that it includes really using your modified
 version for your computing.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.91&amp;r2=1.92"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.91&amp;r2=1.92"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.91&amp;r2=1.92"&gt;Version</em></ins></span>
 1.92&lt;/a&gt;: Clarify that obfuscated code does not qualify as source code.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.89&amp;r2=1.90"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.89&amp;r2=1.90"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.89&amp;r2=1.90"&gt;Version</em></ins></span>
 1.90&lt;/a&gt;: Clarify that freedom 3 means the right to distribute copies
 of your own modified or improved version, not a right to participate
 in someone else's development project.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.88&amp;r2=1.89"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.88&amp;r2=1.89"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.88&amp;r2=1.89"&gt;Version</em></ins></span>
 1.89&lt;/a&gt;: Freedom 3 includes the right to release modified versions as
 free software.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.79&amp;r2=1.80"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.79&amp;r2=1.80"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.79&amp;r2=1.80"&gt;Version</em></ins></span>
 1.80&lt;/a&gt;: Freedom 1 must be practical, not just theoretical;
 i.e., no tivoization.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.76&amp;r2=1.77"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.76&amp;r2=1.77"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.76&amp;r2=1.77"&gt;Version</em></ins></span>
 1.77&lt;/a&gt;: Clarify that all retroactive changes to the license are
 unacceptable, even if it's not described as a complete
 replacement.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.73&amp;r2=1.74"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.73&amp;r2=1.74"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.73&amp;r2=1.74"&gt;Version</em></ins></span>
 1.74&lt;/a&gt;: Four clarifications of points not explicit enough, or stated
 in some places but not reflected everywhere:
 &lt;ul&gt;
-&lt;li&gt;"Improvements" does not mean the license can
+<span class="removed"><del><strong>&lt;li&gt;"Improvements"</strong></del></span>
+<span class="inserted"><ins><em>&lt;li&gt;&ldquo;Improvements&rdquo;</em></ins></span> does not mean the license can
 substantively limit what kinds of modified versions you can release.
 Freedom 3 includes distributing modified versions, not just changes.&lt;/li&gt;
 &lt;li&gt;The right to merge in existing modules
@@ -597,38 +649,38 @@ refers to those that are suitably licensed.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.56&amp;r2=1.57"&gt;Version
-1.57&lt;/a&gt;: Add &quot;Beyond Software&quot; section.&lt;/li&gt;
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.56&amp;r2=1.57"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.56&amp;r2=1.57"&gt;Version</em></ins></span>
+1.57&lt;/a&gt;: Add <span class="removed"><del><strong>&quot;Beyond Software&quot;</strong></del></span> <span class="inserted"><ins><em>&ldquo;Beyond Software&rdquo;</em></ins></span> section.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.45&amp;r2=1.46"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.45&amp;r2=1.46"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.45&amp;r2=1.46"&gt;Version</em></ins></span>
 1.46&lt;/a&gt;: Clarify whose purpose is significant in the freedom to run
 the program for any purpose.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.40&amp;r2=1.41"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.40&amp;r2=1.41"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.40&amp;r2=1.41"&gt;Version</em></ins></span>
 1.41&lt;/a&gt;: Clarify wording about contract-based licenses.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.39&amp;r2=1.40"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.39&amp;r2=1.40"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.39&amp;r2=1.40"&gt;Version</em></ins></span>
 1.40&lt;/a&gt;: Explain that a free license must allow to you use other
 available free software to create your modifications.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.38&amp;r2=1.39"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.38&amp;r2=1.39"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.38&amp;r2=1.39"&gt;Version</em></ins></span>
 1.39&lt;/a&gt;: Note that it is acceptable for a license to require you to
 provide source for versions of the software you put into public
 use.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.30&amp;r2=1.31"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.30&amp;r2=1.31"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.30&amp;r2=1.31"&gt;Version</em></ins></span>
 1.31&lt;/a&gt;: Note that it is acceptable for a license to require you to
 identify yourself as the author of modifications.  Other minor
 clarifications throughout the text.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.22&amp;r2=1.23"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.22&amp;r2=1.23"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.22&amp;r2=1.23"&gt;Version</em></ins></span>
 1.23&lt;/a&gt;: Address potential problems related to contract-based
 licenses.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.15&amp;r2=1.16"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.15&amp;r2=1.16"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.15&amp;r2=1.16"&gt;Version</em></ins></span>
 1.16&lt;/a&gt;: Explain why distribution of binaries is important.&lt;/li&gt;
 
-&lt;li&gt;&lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.10&amp;r2=1.11"&gt;Version
+&lt;li&gt;&lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.10&amp;r2=1.11"&gt;Version</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;r1=1.10&amp;r2=1.11"&gt;Version</em></ins></span>
 1.11&lt;/a&gt;: Note that a free license may require you to send a copy of
 versions you distribute to previous developers on request.&lt;/li&gt;
 
@@ -639,10 +691,12 @@ other changes in this page that do not affect the definition or its
 interpretations.  For instance, the list does not include changes in
 asides, formatting, spelling, punctuation, or other parts of the page.
 You can review the complete list of changes to the page through
-the &lt;a href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;view=log"&gt;cvsweb
+the &lt;a <span class="removed"><del><strong>href="http://web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;view=log"&gt;cvsweb</strong></del></span> <span class="inserted"><ins><em>href="//web.cvs.savannah.gnu.org/viewvc/www/philosophy/free-sw.html?root=www&amp;view=log"&gt;cvsweb</em></ins></span>
 interface&lt;/a&gt;.&lt;/p&gt;
+<span class="removed"><del><strong>&lt;hr class="column-limit" /&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;div class="column-limit"&gt;&lt;/div&gt;</em></ins></span>
 
-&lt;h3 style="font-size:1em"&gt;Footnote&lt;/h3&gt;
+&lt;h3 class="footnote"&gt;Footnote&lt;/h3&gt;
 &lt;ol&gt;
 &lt;li id="f1"&gt;The reason they are numbered 0, 1, 2 and 3 is historical. Around
 1990 there were three freedoms, numbered 1, 2 and 3. Then we realized that
@@ -650,10 +704,11 @@ the freedom to run the program needed to be mentioned explicitly.
 It was clearly more basic than the other three, so it properly should
 precede them. Rather than renumber the others, we made it freedom&nbsp;0.&lt;/li&gt;
 &lt;/ol&gt;
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -671,13 +726,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -698,7 +753,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 1996, 2002, 2004-2007, <span class="removed"><del><strong>2009-2019</strong></del></span> <span class="inserted"><ins><em>2009-2019, 2021</em></ins></span>
+&lt;p&gt;Copyright &copy; 1996-2002, <span class="removed"><del><strong>2004-2007, 2009-2019,</strong></del></span> <span class="inserted"><ins><em>2004-2019,</em></ins></span> 2021
 Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
@@ -709,7 +764,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/04 00:53:03 $
+$Date: 2021/10/20 07:01:23 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

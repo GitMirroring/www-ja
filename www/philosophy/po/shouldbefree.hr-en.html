@@ -1,15 +1,26 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="TAGS" value="essays aboutfs principles" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>Why Software Should Be Free
 - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+#content h3 { margin-top: 1.6em; }
+-->
+</style>
 <!--#include virtual="/philosophy/po/shouldbefree.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<!--#include virtual="/philosophy/ph-breadcrumb.html" -->
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="article reduced-width">
 <h2>Why Software Should Be Free</h2>
 
-<p>
-by <a href="http://www.stallman.org/"><strong>Richard Stallman</strong></a></p>
-<h3 id="introduction">Introduction</h3>
-<p>
+<address class="byline">by <a href="https://www.stallman.org/">Richard
+Stallman</a></address>
+
+<p  id="introduction">
 The existence of software inevitably raises the question of how
 decisions about its use should be made.  For example, suppose one
 individual who has a copy of a program meets another who would like a
@@ -286,7 +297,7 @@ and laws have no moral force.</p>
 will not be allowed to use their work.  This leads to an attitude of
 cynicism or denial.  A programmer may describe enthusiastically the
 work that he finds technically exciting; then when asked, &ldquo;Will I be
-permitted to use it?&rdquo;, his face falls, and he admits the answer is no. 
+permitted to use it?&rdquo; his face falls, and he admits the answer is no. 
 To avoid feeling discouraged, he either ignores this fact most of the
 time or adopts a cynical stance designed to minimize the importance of
 it.</p>
@@ -312,7 +323,7 @@ change the numbers to make the program do something different.</p>
 program, which is written in a programming language such as Fortran or
 C.  It uses names to designate the data being used and the parts of
 the program, and it represents operations with symbols such as
-&lsquo;+&rsquo; for addition and &lsquo;-&rsquo; for subtraction.  It
+<code>+</code> for addition and <code>-</code> for subtraction.  It
 is designed to help programmers read and change programs.  Here is an
 example; a program to calculate the distance between two points in a
 plane:</p>
@@ -556,7 +567,7 @@ development.</p>
 <p>
    It is common today for university researchers to get grants to
 develop a system, develop it nearly to the point of completion and
-call that &ldquo;finished&rdquo;, and then start companies where they
+call that &ldquo;finished,&rdquo; and then start companies where they
 really finish the project and make it usable.  Sometimes they declare
 the unfinished version &ldquo;free&rdquo;; if they are thoroughly
 corrupt, they instead get an exclusive license from the university.
@@ -802,9 +813,9 @@ cooperates when appropriate, not one who is successful at taking from
 others.  I hope that the free software movement will contribute to
 this: at least in one area, we will replace the jungle with a more
 efficient system which encourages and runs on voluntary cooperation.</p>
+<div class="column-limit"></div>
 
-
-<h3 id="footnotes">Footnotes</h3>
+<h3 id="footnotes" class="footnote">Footnotes</h3>
 
 <ol>
 <li id="f1">The word &ldquo;free&rdquo; in &ldquo;free software&rdquo;
@@ -831,15 +842,16 @@ wish in the case of a program whose use is considered
 destructive.</li>
 </ol>
 
-<hr />
-<blockquote id="fsfs"><p>This essay is published
-in <a href="http://shop.fsf.org/product/free-software-free-society/"><cite>Free
+<hr class="no-display" />
+<div class="edu-note c"><p id="fsfs">This essay is published in
+<a href="https://shop.fsf.org/product/free-software-free-society/"><cite>Free
 Software, Free Society: The Selected Essays of Richard
-M. Stallman</cite></a>.</p></blockquote>
+M. Stallman</cite></a>.</p></div>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to <a
@@ -857,17 +869,34 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations README</a> for
-information on coordinating and submitting translations of this article.</p>
+information on coordinating and contributing translations of this article.</p>
 </div>
 
-<p>Copyright &copy; 1991, 1992, 1998, 2000, 2001, 2006, 2007, 2010, 2017, 2018, 2020 Free
-Software Foundation, Inc.</p>
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 1991, 1992, 1998, 2006, 2010, 2021 Free Software
+Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -877,7 +906,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/10/26 13:34:18 $
+$Date: 2021/10/18 13:02:04 $
 <!-- timestamp end -->
 </p>
 </div>

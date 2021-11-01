@@ -53,6 +53,7 @@ extra-templates :=	server/body-include-1 \
 # List of templates that are translated or not on the discretion
 # of the respective team (the PO files are merged, but are not created).
 optional-templates :=	education/education-menu \
+			gnu/gnu-breadcrumb \
 			licenses/fsf-licensing \
 			manual/allgnupkgs \
 			philosophy/ph-breadcrumb \
@@ -155,6 +156,7 @@ doc :=	doc \
 	other-free-books
 
 education :=	dangers-of-proprietary-systems-in-online-teaching \
+                drm-in-school-ebooks-when-life-imitates-dystopian-stories \
 		edu-cases-argentina-ecen \
 		edu-cases-argentina \
 		edu-cases-india-ambedkar \
