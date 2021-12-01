@@ -1,19 +1,18 @@
 #header {
   background: #ddefff;
-  background: linear-gradient(#d3dcff, #ffffff);
+  background: linear-gradient(#d3dcff, #fff);
 }
 
 #fundraiser {
-  background: #fdf7b9;
+  background: #0cf;
+  background: linear-gradient(to right, #0cf, #ff2f82),
+              #0cf;
+
   position  : relative;
   height    : 150px;
   overflow  : hidden;
 }
 
-#fundraiser .highlight {
-   background: none;
-   font-style: italic;
-}
 #fundraiser a[href]:hover { background: none; }
 #fundraiser, #fundraiser a[href] { font-family: monospace; }
 #fundraiser a {
@@ -22,12 +21,13 @@
 }
 
 .progress-bar {
-  background: #7e9d1b;
+  background: #9385c6;
   background: repeating-linear-gradient(
     -55deg,
-    #3d4d0d,
-    #3d4d0d 10px,
-    #7e9d1b 25px
+    #e24190,
+    #b25ea8 15px,
+    #9471b6 10px,
+    #9385c6 25px
   );
 
   position        : absolute;
@@ -40,99 +40,29 @@
 }
 
 .percentage {
-  width: 100%;
   color: white;
+  position: absolute;
+  right: 1em;
 }
 
 .fence {
   position: absolute;
   left: 0;
   bottom: 15px;
-}
-
-.train {
-  /* Move train with progress bar. */
-  position: absolute;
-  right: 0;
-  bottom: 20px;
-}
-
-/* Sign posts */
-.signs {
-  display: none;
-  position: absolute;
-  top: 50px;
-  right: 0;
-}
-
-#sign1 {
-  right: 70%;
-}
-
-#sign2 {
-  right: 42%;
-}
-
-#sign3 {
-  right: 40px;
-}
-
-.signsxs {
-  position: absolute;
-  top: 97px;
-  right: 0;
-}
-
-#signxs1 {
-  right: 80%;
-}
-
-#signxs2 {
-  right: 45%;
-}
-
-#signxs3 {
-  right: 10%;
-}
-
-/* Clouds in the sky */
-.clouds {
-  position: absolute;
-}
-
-#cloud1 {
-  display: none;
-  top: 60px;
-  left: 10%;
-}
-
-#cloud2 {
-  top: 60px;
-  left: 30%;
-}
-
-#cloud3 {
-  display: none;
-  top: 78px;
-  left: 50%;
-}
-
-#cloud4 {
-  top: 67px;
-  left: 70%;
+  width: 100%;
+  height: 135px;
 }
 
 .message {
   max-height    : 132px;
-  padding-right : 7px;
-  padding-left  : 7px;
+  padding-right : .7em;
+  padding-left  : .7em;
   padding-top   : 0;
   margin-top    : 0;
 }
 
 .message p {
-  position: relative; z-index: 10;
-  font-size   : 10px;
+  position: relative;
   padding-top : 0;
   margin-top  : 0;
 }
@@ -144,46 +74,26 @@
   padding-left : 0;
   height       : 18px;
   width        : 100%;
-  border-top   : dashed #7c45ad;
 }
 
 .progress {
   font-weight  : bold;
   height       : 18px;
-  border-radius: 0;
-  background   : #ffe240;
+  background   : #0cf;
 }
 
 .goal {
   color      : #000000;
   position   : absolute;
-  padding    : 0 6px;
+  padding    : 0 .1em;
+  padding-top: .1em;
   right      : 0;
-  top        : -2px;
 }
 
-/* We don't need to display a banner at this size! */
 @media (max-width:320px) {
+/* We don't need to display a banner at this size! */
   #fundraiser {
     display: none;
-  }
-}
-
-@media (min-width: 560px) {
-  .signs {
-    display: block;
-  }
-
-  .signsxs {
-    display: none;
-  }
-
-  #cloud3, #cloud1 {
-    display: block;
-  }
-
-  #cloud2 {
-    top: 50px;
   }
 }
 

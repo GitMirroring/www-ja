@@ -690,6 +690,7 @@ proprietary :=	all \
 		malware-apple \
 		malware-appliances \
 		malware-cars \
+  malware-edtech \
 		malware-games \
 		malware-google \
 		malware-in-online-conferencing \

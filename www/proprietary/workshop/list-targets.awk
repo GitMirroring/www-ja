@@ -1,4 +1,4 @@
-#!/usr/bin/awk
+#! /usr/bin/awk -f
 
 # List targets for malware items (specific id's on <h?> or <div>) for
 # each page of proprietary/

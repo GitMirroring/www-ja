@@ -1,4 +1,4 @@
-#!/bin/bash
+#! /bin/bash
 
 # malgen regenerates lists in malware pages from mal.rec.
 
@@ -7,7 +7,7 @@
 
 # The script processes all pages when no argument is given.
 
-# Copyright (C) 2018, 2019 Free Software Foundation, Inc.
+# Copyright (C) 2018, 2019, 2020, 2021 Free Software Foundation, Inc.
 
 # Copying and distribution of this file, with or without modification,
 # are permitted in any medium without royalty provided the copyright
@@ -144,13 +144,17 @@ echo "x$input" | sed '1s,.,,' | while read f; do
   echo "Regenerating '$f'"
   # List all possible targets.
   targets=$(awk 'BEGIN { RS = ""; FS="\nTargets: " }'"
-                 /^Page: ${f//./[.]}\n/"'{$1=""; print $0}' targets.rec)
+                 /^Page: ${f//./[.]}\n/"'{$1=""; print $0}' targets.rec \
+                 | sed 's,^ *,,;s, *$,,')
 
   # Check that mal.rec only lists real targets.
   wrong_targets=$(grep "Target:[ \t]*${f//./[.]}" mal.rec | 
     sed -e 's,^.*html[ \t]*,,' | sort | uniq |
     while read t; do
     if ! echo " $targets " | grep -q " $t " ; then
+      if test "x$t" = x; then
+         t='<empty target>'
+      fi
       echo "    * $f $t"
     fi
   done)

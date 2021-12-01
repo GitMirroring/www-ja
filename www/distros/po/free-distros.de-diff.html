@@ -10,40 +10,54 @@ span.removed { background-color: #f22; color: #000; }
 span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
-&lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.86 --&gt;
+&lt;!--#include <span class="removed"><del><strong>virtual="/server/html5-header.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/header.html"</em></ins></span> --&gt;
+&lt;!-- Parent-Version: 1.96 --&gt;
+<span class="inserted"><ins><em>&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;</em></ins></span>
 &lt;title&gt;List of Free GNU/Linux Distributions
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;link rel="alternate" title="Free GNU/Linux distributions"
       href="http://www.gnu.org/distros/distros.rss"
       type="application/rss+xml" /&gt;
 &lt;style type="text/css" media="screen"&gt;&lt;!--
-<span class="removed"><del><strong>h2 { margin-bottom: 1.5em; }
-h3 { margin: 1.8em 0 1.3em; }</strong></del></span>
-.summary {
-   padding-top: .7em; padding-bottom: 1.2em;
-   <span class="removed"><del><strong>margin-top: 0;</strong></del></span>
-   border: .15em <span class="removed"><del><strong>dotted</strong></del></span> <span class="inserted"><ins><em>solid</em></ins></span> #ccc;
+#fsf-notes {
+  border: .15em solid #099;
+  margin: 2em 0 3em;
 }
-<span class="removed"><del><strong>.note</strong></del></span>
-<span class="inserted"><ins><em>#fsf-licensing</em></ins></span> { <span class="removed"><del><strong>margin-top: .8em;</strong></del></span> margin-bottom: <span class="removed"><del><strong>1em;</strong></del></span> <span class="inserted"><ins><em>0; border-bottom: 0;</em></ins></span> }
-<span class="removed"><del><strong>p.highlight</strong></del></span>
-<span class="inserted"><ins><em>#fsf-disclaimer</em></ins></span> {
-   <span class="removed"><del><strong>border: .1em solid #ccc;
-   margin-bottom:</strong></del></span> <span class="inserted"><ins><em>padding-top: 0; margin-top: 0; border-top:</em></ins></span> 0; }
-<span class="inserted"><ins><em>.column-limit { margin: 0 auto .1em; }</em></ins></span>
-table.listing { margin-bottom: 3em; }
-<span class="inserted"><ins><em>table.listing</em></ins></span> td.icon { width: 20%; }
-<span class="inserted"><ins><em>table.listing</em></ins></span> td.icon img { max-width: 100%; max-height: 4em; }
-<span class="removed"><del><strong>@media (max-width: 48em) {
-   .note, .summary</strong></del></span>
-<span class="inserted"><ins><em>table.listing td a</em></ins></span> { <span class="removed"><del><strong>width: 30em; max-width: 93%; }</strong></del></span> <span class="inserted"><ins><em>display: inline;</em></ins></span> }
+.note {
+  width: auto; max-width: 100%;
+  border: 0; margin: 0;
+}
+@media (min-width: 48em) {
+  .note {
+    float: none;
+    display: table-cell;
+    vertical-align: middle;
+  }
+}
+.listing { margin-bottom: 2.5em; }
+.listing td { text-align: initial; }
+.listing td.icon { width: 20%; text-align: center; }
+.listing td.icon img { max-width: 100%; max-height: 4em; }
 --&gt;&lt;/style&gt;
 &lt;!--#include virtual="/distros/po/free-distros.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+<span class="removed"><del><strong>&lt;div class="reduced-width"&gt;</strong></del></span>
 &lt;h2&gt;Free GNU/Linux distributions&lt;/h2&gt;
 
-<span class="removed"><del><strong>&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;</strong></del></span>
+&lt;div <span class="removed"><del><strong>class="thin"&gt;&lt;/div&gt;
+
+&lt;div</strong></del></span> class="important"&gt;
+&lt;p&gt;This page lists the &lt;a href="/gnu/linux-and-gnu.html"&gt;GNU/Linux&lt;/a&gt;
+distributions that are
+entirely &lt;a href="/philosophy/free-sw.html"&gt;free&lt;/a&gt; as in freedom.
+&lt;a href="/distros/free-non-gnu-distros.html"&gt;Non-GNU-based
+free system distributions&lt;/a&gt; are listed separately.&lt;/p&gt;
+
+&lt;p&gt;The Free Software Foundation recommends and endorses these GNU/Linux
+distros, although &lt;strong&gt;we do not try to judge or compare them based on any
+criterion other than freedom&lt;/strong&gt;; therefore, we list them in alphabetical
+order.&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;div class="summary"&gt;
 &lt;h3 class="no-display"&gt;Table of Contents&lt;/h3&gt;
@@ -55,38 +69,13 @@ table.listing { margin-bottom: 3em; }
   &lt;li&gt;&lt;a href="#NewDistro"&gt;See something we missed?&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="#Historical"&gt;Historical&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-<span class="removed"><del><strong>&lt;p class="highlight"&gt;&lt;em&gt;The</strong></del></span>
-<span class="inserted"><ins><em>&lt;hr class="no-display" /&gt;
+&lt;hr class="no-display" /&gt;
 &lt;/div&gt;
 
-
-&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
-&lt;div id="fsf-disclaimer" class="note"&gt;
-&lt;div class="column-limit"&gt;&lt;/div&gt;
-&lt;p&gt;&lt;em&gt;The</em></ins></span> &lt;a href="http://www.fsf.org/"&gt;Free
-Software Foundation&lt;/a&gt; is not responsible for other websites, or how
-up-to-date their information is.&lt;/em&gt;&lt;/p&gt; 
-&lt;/div&gt;
-<span class="removed"><del><strong>&lt;hr class="no-display" /&gt;</strong></del></span>
-
-
-&lt;h3 id="intro"&gt;Introduction&lt;/h3&gt;
-
-&lt;p&gt;This page lists the &lt;a href="/gnu/linux-and-gnu.html"&gt;GNU/Linux&lt;/a&gt;
-distributions that are
-entirely &lt;a href="/philosophy/free-sw.html"&gt;free&lt;/a&gt; as in freedom.
-&lt;a href="/distros/free-non-gnu-distros.html"&gt;Non-GNU-based
-free system distributions&lt;/a&gt; are listed separately.&lt;/p&gt;
-
-&lt;p&gt;The Free Software Foundation recommends and endorses these GNU/Linux
-distros, although &lt;strong&gt;we do not try to judge or compare them based on any
-criterion other than freedom&lt;/strong&gt;; therefore, we list them in alphabetical
-order.&lt;/p&gt;
-
-&lt;p&gt;These distros are ready-to-use full systems whose developers have made
+&lt;p id="intro"&gt;These distros are ready-to-use full systems whose developers have made
 a commitment to follow the 
-&lt;a href="/distros/free-system-distribution-guidelines.html"&gt;Guidelines
-for Free System Distributions&lt;/a&gt;.  This means they will
+&lt;a <span class="removed"><del><strong>href="/distros/free-system-distribution-guidelines.html"&gt;Guidelines
+for Free</strong></del></span> <span class="inserted"><ins><em>href="/distros/free-system-distribution-guidelines.html"&gt;Free</em></ins></span> System <span class="removed"><del><strong>Distributions&lt;/a&gt;.</strong></del></span> <span class="inserted"><ins><em>Distribution Guidelines&lt;/a&gt;.</em></ins></span>  This means they will
 include, and propose, exclusively free software.  They will reject
 nonfree applications, nonfree programming platforms, nonfree drivers,
 nonfree firmware &ldquo;blobs&rdquo;, nonfree games, and any other
@@ -117,7 +106,18 @@ after reading the short descriptions below, you consult these sites as
 well as other available information, to judge which distro is most
 convenient for you.&lt;/p&gt;
 
-&lt;h3 id="for-pc"&gt;GNU/Linux distros for PCs and
+&lt;div id="fsf-notes"&gt;
+&lt;hr class="no-display" /&gt;
+&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+&lt;div id="fsf-disclaimer" class="note"&gt;
+&lt;p&gt;&lt;em&gt;The &lt;a href="http://www.fsf.org/"&gt;Free
+Software Foundation&lt;/a&gt; is not responsible for other websites, or how
+up-to-date their information is.&lt;/em&gt;&lt;/p&gt; 
+&lt;/div&gt;
+&lt;hr class="no-display" /&gt;
+&lt;/div&gt;
+
+&lt;h3 id="for-pc" style="clear: both"&gt;GNU/Linux distros for PCs and
 workstations&lt;/h3&gt;
 
 &lt;p&gt;The distributions that follow are installable to a computer's hard
@@ -133,31 +133,25 @@ drive and/or can be run live.&lt;/p&gt;
     &lt;th&gt;Brief Description&lt;/th&gt;
   &lt;/tr&gt;&lt;/thead&gt;
 
- &lt;tr class="even"&gt;
+ &lt;tr class="odd"&gt;
    &lt;td class="icon"&gt;&lt;a href="https://dragora.org/en/index.html"&gt;
        &lt;img src="/graphics/distros-dragora.png"
             alt="Dragora GNU/Linux-Libre" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Dragora GNU/Linux-Libre, an independent GNU/Linux distribution
+   &lt;td&gt;&lt;em&gt;Dragora GNU/Linux-Libre&lt;/em&gt;, an independent GNU/Linux distribution
        based on concepts of simplicity.&lt;/td&gt;&lt;/tr&gt;
 
- &lt;tr class="odd"&gt;
+ &lt;tr class="even"&gt;
    &lt;td class="icon"&gt;&lt;a href="https://www.dyne.org/software/dynebolic/"&gt;
        &lt;img src="/graphics/distros-dyen.png" alt="Dyne:bolic" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Dyne:bolic, a GNU/Linux distribution with special emphasis on audio 
+   &lt;td&gt;&lt;em&gt;Dyne:bolic&lt;/em&gt;, a GNU/Linux distribution with special emphasis on audio 
        and video editing. This is a &ldquo;static&rdquo; distro, normally
        run from a live CD. Since it will not receive security updates, it
        should be used offline.&lt;/td&gt;&lt;/tr&gt;
 
- &lt;tr class="even"&gt;
-   &lt;td class="icon"&gt;&lt;a href="http://www.gnewsense.org/"&gt;
-       &lt;img src="/graphics/distros-gnewsense.png" alt="gNewSense" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;gNewSense, a GNU/Linux distribution based on Debian, with
-       sponsorship from the FSF.&lt;/td&gt;&lt;/tr&gt;
-
  &lt;tr class="odd"&gt;
    &lt;td class="icon"&gt;&lt;a href="/software/guix/"&gt;
        &lt;img src="/software/guix/static/base/img/Guix.png" alt="guix" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Guix System, an advanced GNU/Linux distro built
+   &lt;td&gt;&lt;em&gt;Guix System&lt;/em&gt;, an advanced GNU/Linux distro built
        on top of GNU Guix (pronounced &ldquo;geeks&rdquo;), a purely
        functional package manager for the GNU system. &lt;/td&gt;&lt;/tr&gt;
 
@@ -165,7 +159,7 @@ drive and/or can be run live.&lt;/p&gt;
    &lt;td class="icon"&gt;&lt;a href="https://www.hyperbola.info/"&gt;
        &lt;img src="/graphics/distro-hyperbola.png" alt="Hyperbola" /&gt;&lt;/a&gt;&lt;/td&gt;
    &lt;td&gt;
-   Hyperbola GNU/Linux-libre, a
+   &lt;em&gt;Hyperbola GNU/Linux-libre&lt;/em&gt;, a
    long-term support simplicity-focused distribution based on Arch
    GNU/Linux.
    &lt;/td&gt;
@@ -175,26 +169,26 @@ drive and/or can be run live.&lt;/p&gt;
    &lt;td class="icon"&gt;&lt;a href="https://www.parabola.nu"&gt;
        &lt;img src="/graphics/distros-parabola.png"
             alt="Parabola GNU/Linux-libre" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Parabola GNU/Linux-libre, a distribution based on Arch that
+   &lt;td&gt;&lt;em&gt;Parabola GNU/Linux-libre&lt;/em&gt;, a distribution based on Arch that
        prioritizes simple package and system management.&lt;/td&gt;&lt;/tr&gt;
 
  &lt;tr class="even"&gt;
    &lt;td class="icon"&gt;&lt;a href="https://pureos.net/"&gt;
        &lt;img src="/graphics/pureos-logo-small.png" style="max-height: 1.8em;"
             alt="PureOS" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;PureOS, a GNU distribution based on Debian with a focus on
+   &lt;td&gt;&lt;em&gt;PureOS&lt;/em&gt;, a GNU distribution based on Debian with a focus on
        privacy, security, and convenience.&lt;/td&gt;&lt;/tr&gt;
  
  &lt;tr class="odd"&gt;
    &lt;td class="icon"&gt;&lt;a href="https://trisquel.info/"&gt;
        &lt;img src="/graphics/distros-trisquel.png" alt="Trisquel" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Trisquel, a GNU/Linux distribution based on Ubuntu that's oriented 
+   &lt;td&gt;&lt;em&gt;Trisquel&lt;/em&gt;, a GNU/Linux distribution based on Ubuntu that's oriented 
  toward small enterprises, domestic users and educational centers.&lt;/td&gt;&lt;/tr&gt;
 
 &lt;tr class="even"&gt;
    &lt;td class="icon"&gt;&lt;a href="http://www.ututo.org/"&gt;
        &lt;img src="/graphics/distros-ututo.png" alt="Ututo" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Ututo S, a GNU/Linux 100% free distribution.  It was the first
+   &lt;td&gt;&lt;em&gt;Ututo S&lt;/em&gt;, a GNU/Linux 100% free distribution.  It was the first
        fully free GNU/Linux system recognized by the GNU Project.&lt;/td&gt;&lt;/tr&gt;
 
 &lt;/table&gt;
@@ -217,7 +211,7 @@ drive and/or can be run live.&lt;/p&gt;
  &lt;tr class="odd"&gt;
    &lt;td class="icon"&gt;&lt;a href="http://librecmc.org/"&gt; &lt;img
        src="/graphics/librecmc.png" alt="libreCMC" /&gt;&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;libreCMC is an embedded GNU/Linux distro for devices with
+      &lt;td&gt;&lt;em&gt;libreCMC&lt;/em&gt; is an embedded GNU/Linux distro for devices with
        very limited resources. While primarily targeting routers, it
        offers support for a wide range of devices and use cases. In
        2015, LibreWRT merged with libreCMC.&lt;/td&gt;&lt;/tr&gt;
@@ -225,7 +219,7 @@ drive and/or can be run live.&lt;/p&gt;
  &lt;tr class="even"&gt;
    &lt;td class="icon"&gt;&lt;a href="http://proteanos.com/"&gt; &lt;img
        src="/graphics/proteanos.png" alt="ProteanOS" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;ProteanOS is a new, small, and fast distribution for embedded
+   &lt;td&gt;&lt;em&gt;ProteanOS&lt;/em&gt; is a new, small, and fast distribution for embedded
        devices. Its platform configuration feature allows binary
        packages to be configured at build-time and run-time for
        different hardware and use cases.&lt;/td&gt;&lt;/tr&gt;
@@ -284,28 +278,37 @@ longer recommended.&lt;/p&gt;
   &lt;/tr&gt;&lt;/thead&gt;
 
   &lt;tr class="odd"&gt;
-   &lt;td class="icon"&gt;&lt;a href="http://www.blagblagblag.org/"&gt;
+   &lt;td class="icon"&gt;&lt;a href="https://web.archive.org/web/20200620205430/http://www.blagblagblag.org/"&gt;
        &lt;img src="/graphics/distros-blag.jpg" alt="BLAG Linux and GNU" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;BLAG Linux and GNU, a GNU/Linux distribution based on Fedora.&lt;/td&gt;
-   &lt;td&gt;&lt;em&gt;Removed June 2018&lt;/em&gt;. Removed at the request of the
+   &lt;td&gt;&lt;em&gt;BLAG Linux and GNU&lt;/em&gt;, a GNU/Linux distribution based on Fedora.&lt;/td&gt;
+   &lt;td&gt;&lt;em&gt;Removed June 2018&lt;/em&gt; at the request of the
        maintainers, as they had stopped maintaining it.&lt;/td&gt;
   &lt;/tr&gt;
 
   &lt;tr class="even"&gt;
+   &lt;td class="icon"&gt;
+       &lt;img src="/graphics/distros-gnewsense.png" alt="gNewSense" /&gt;&lt;/td&gt;
+   &lt;td&gt;&lt;em&gt;gNewSense&lt;/em&gt;, a GNU/Linux distribution based on Debian, with
+       sponsorship from the FSF.&lt;/td&gt;
+   &lt;td&gt;&lt;em&gt;Removed April 2021&lt;/em&gt;.&lt;/td&gt;
+  &lt;/tr&gt;
+
+  &lt;tr class="odd"&gt;
    &lt;td class="icon"&gt;&lt;a href="https://musixdistro.wordpress.com/"&gt;
        &lt;img src="/graphics/distros-musix.png" alt="Musix GNU+Linux" /&gt;&lt;/a&gt;&lt;/td&gt;
-   &lt;td&gt;Musix, a GNU+Linux distribution based on Knoppix, with special
+   &lt;td&gt;&lt;em&gt;Musix&lt;/em&gt;, a GNU+Linux distribution based on Knoppix, with special
        emphasis on audio production. This is a &ldquo;static&rdquo;
        distro, normally run from a live CD. Since it will not receive
        security updates, it should be used offline.&lt;/td&gt;
-   &lt;td&gt;&lt;em&gt;Removed March 2019&lt;/em&gt;. Removed at the request of the
+   &lt;td&gt;&lt;em&gt;Removed March 2019&lt;/em&gt; at the request of the
        maintainer, as they had stopped maintaining it.&lt;/td&gt;
   &lt;/tr&gt;
 &lt;/table&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -323,13 +326,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -350,7 +353,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017, 2018, <span class="removed"><del><strong>2019</strong></del></span> <span class="inserted"><ins><em>2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -360,7 +363,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/04/26 14:29:00 $
+$Date: 2021/11/26 06:45:54 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
