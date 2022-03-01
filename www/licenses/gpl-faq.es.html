@@ -9,6 +9,7 @@
 Software Foundation</title>
 <style type="text/css" media="screen">
 <!--
+ul .emph-box { padding-top: .7em; }
 #template-diagram {
    width: 37.5em; max-width: 100%;
    margin: auto;
@@ -20,10 +21,9 @@ table#gpl-compat-matrix td, table#gpl-compat-matrix th {
 }
 table#gpl-compat-matrix {
    display: block;
-   width: 100%;
    overflow: auto;
    padding: .1em;
-   margin: auto;
+   margin: 2.5em auto 1.5em;
    border-collapse: collapse;
    border: 2px solid black;
 }
@@ -37,8 +37,13 @@ table#gpl-compat-matrix td.mok { background-color: #e4ffcc; }
 table#gpl-compat-matrix td.nok { background-color: #dddddd; }
 th.gpl-matrix-license { text-align: right; }
 tr.gpl-matrix-use-type { border-top: 2px solid black; }
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
 -->
-<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--#if expr="$RTL_SCRIPT = yes" -->
 <!--
 th.gpl-matrix-license { text-align: left; }
 -->
@@ -51,12 +56,59 @@ th.gpl-matrix-license { text-align: left; }
 
 <!--#include virtual="/licenses/po/gpl-faq.translist" -->
 <!--#include virtual="/server/banner.es.html" -->
-<h2>Preguntas frecuentes acerca de las licencias de GNU</h2>
+<h2 class="c">Preguntas frecuentes acerca de las licencias de GNU</h2>
 
-<!--#include virtual="/licenses/fsf-licensing.es.html" -->
-<h3>Índice</h3>
+<div class="toc">
+<h3 class="no-display">Índice</h3>
+<!--#set var='CLOSE' value='</b></a>' -->
+<ul>
+  <li><!--#set var='ANCHOR' value='<a href="#basics"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Preguntas básicas acerca del proyecto GNU, la <cite>Free Software
+Foundation</cite> y sus licencias<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#understanding"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Nociones generales acerca de las licencias de GNU<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#licensing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Cómo utilizar la GPL para sus programas<!--#echo encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#distributing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Distribución de programas publicados bajo la GPL<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#using-programs"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Utilización de programas publicados bajo la GPL cuando se escriben otros
+programas<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#combining"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Combinación de otras obras con código publicado bajo la GPL<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#violations"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Preguntas acerca de incumplimientos de las licencias de GNU<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+</ul>
+<hr class="thin" />
 
-  <h4>Preguntas básicas acerca del proyecto GNU, la <cite>Free Software
+  <h4 id="basics">Preguntas básicas acerca del proyecto GNU, la <cite>Free Software
 Foundation</cite> y sus licencias</h4>
 
   <ul>
@@ -100,7 +152,7 @@ modificada?</a></li>
 GPLv3 de GNU como licencia aparte?</a></li>
   </ul>
 
-  <h4>Nociones generales acerca de las licencias de GNU</h4>
+  <h4 id="understanding">Nociones generales acerca de las licencias de GNU</h4>
 
   <ul>
     <li><a href="#WhyDoesTheGPLPermitUsersToPublishTheirModifiedVersions">¿Por qué
@@ -280,7 +332,7 @@ el código fuente a los usuarios que interactúan con ese código?</a></li>
 
   </ul>
 
-  <h4>Cómo utilizar la GPL para sus programas</h4>
+  <h4 id="licensing">Cómo utilizar la GPL para sus programas</h4>
 
   <ul>
     <li><a href="#v3HowToUpgrade">¿Cómo actualizo de la (L)GPLv2 a la (L)GPLv3?</a></li>
@@ -367,7 +419,7 @@ interactivas de carácter no visual. ¿Cómo puedo ajustarme al requisito de
 los Avisos Legales Apropiados de la GPLv3?</a></li>
   </ul>
 
-  <h4>Distribución de programas publicados bajo la GPL</h4>
+  <h4 id="distributing">Distribución de programas publicados bajo la GPL</h4>
 
   <ul>
     <li><a href="#ModifiedJustBinary">¿Puedo publicar únicamente en forma binaria
@@ -499,7 +551,7 @@ proporcionan Información de Instalación no se les exige que proporcionen
 soporte» se refieren?</a></li>
   </ul>
 
-  <h4>Utilización de programas publicados bajo la GPL cuando se escriben otros
+  <h4 id="using-programs">Utilización de programas publicados bajo la GPL cuando se escriben otros
 programas</h4>
 
   <ul>
@@ -540,7 +592,7 @@ ofrecer? </a></li>
 excepción relativa a las bibliotecas en tiempo de ejecución de GCC?</a></li>
   </ul>
 
-  <h4>Combinación de otras obras con código publicado bajo la GPL</h4>
+  <h4 id="combining">Combinación de otras obras con código publicado bajo la GPL</h4>
 
   <ul>
     <li><a href="#v2v3Compatibility">¿Es compatible la GPLv3 con la GPLv2?</a></li>
@@ -673,7 +725,7 @@ fuente cubierto por la GPL dentro de una documentación licenciada bajo otra
 licencia que sea incompatible con la GPL?</a></li>
   </ul>
 
-  <h4>Preguntas acerca de incumplimientos de las licencias de GNU</h4>
+  <h4 id="violations">Preguntas acerca de incumplimientos de las licencias de GNU</h4>
 
   <ul>
     <li><a href="#ReportingViolation">¿Qué debo hacer si descubro un posible
@@ -710,9 +762,11 @@ que sólo funciona con el software firmado de la primera. ¿Constituye esto un
 incumplimiento de la GPLv3?</a></li>
   </ul>
 
-<hr />
+<hr class="no-display" />
+</div>
 
-<dl>
+<!--#include virtual="/licenses/fsf-licensing.es.html" -->
+<dl class="article reduced-width">
 
 <dt id="WhatDoesGPLStandFor">Qué significa «GPL»? <span class="anchor-reference-id">(<a
 href="#WhatDoesGPLStandFor" >#WhatDoesGPLStandFor</a>)</span></dt>
@@ -1285,7 +1339,7 @@ fuente de las bibliotecas con las que tiene intención de enlazar, deberá
 suprimir el texto entre llaves; de lo contrario, quite simplemente solo las
 llaves.</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[years]</var> <var>[name of copyright holder]</var></p>
 
 <p>This program is free software; you can redistribute it and/or modify it
@@ -1321,7 +1375,7 @@ programa. Si no todo el mundo puede distribuir el código fuente de las
 bibliotecas con las que tiene intención de enlazar, deberá suprimir el texto
 entre llaves; de lo contrario, quite simplemente sólo las llaves.</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[years]</var> <var>[name of copyright holder]</var></p>
 
 <p>This program is free software; you can redistribute it and/or modify it
@@ -1886,7 +1940,7 @@ class="anchor-reference-id">(<a href="#LinkingOverControlledInterface"
 Añada este texto a la nota legal de cada archivo incluido en el paquete, al
 final del texto que dice que el archivo se distribuye bajo la GPL de GNU:</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Linking ABC statically or dynamically with other modules is making a
 combined work based on ABC.  Thus, the terms and conditions of the GNU
 General Public License cover the whole combination.</p>
@@ -2636,7 +2690,7 @@ href="mailto:licensing@gnu.org">licensing@gnu.org</a>.</p>
 licencia de cada archivo del paquete (hasta donde sea posible), al final del
 texto que dice que el archivo se distribuye bajo la GPL de GNU:</p>
 
-<blockquote><p>
+<blockquote class="emph-box"><p>
 As a special exception, if you create a document which uses this font, and
 embed this font or unaltered portions of this font into the document, this
 font does not by itself cause the resulting document to be covered by the
@@ -2677,7 +2731,8 @@ divisoria entre el JavaScript (bajo copyleft) y el código del usuario
 
 <p>Así lo hace esta excepción para el código JavaScript:</p>
 
-<blockquote><p>As a special exception to the GPL, any HTML file which merely makes function
+<blockquote class="emph-box"><p>
+As a special exception to the GPL, any HTML file which merely makes function
 calls to this code, and for that purpose includes it by reference shall be
 deemed a separate work for copyright law purposes.  In addition, the
 copyright holders of this code give you permission to combine this code with
@@ -2752,7 +2807,7 @@ legalmente válidas y vinculantes.</p>
   <p>Una traducción no aprobada no tiene fuerza legal, y así debe decirlo de
 forma explícita. Debe indicarlo como sigue:</p>
 
-  <blockquote><p>
+  <blockquote class="emph-box"><p>
     This translation of the GPL is informal, and not officially approved by the
 Free Software Foundation as valid.  To be completely sure of what is
 permitted, refer to the original GPL (in English).<a href="#TransNote7"
@@ -3654,7 +3709,9 @@ enlace, importación u otro de los mecanismos típicos que ligan las diversas
 fuentes cuando compila o ejecuta el código.</p>
 
 <p>En el cuadro de compatibilidad, cada vez que se menciona la GPLv3, la
-compatibilidad se aplica también a la AGPLv3.</p>
+compatibilidad se aplica también a la AGPLv3.</p></dd>
+
+</dl>
 
 <p><a href="#matrix-skip-target">Saltar cuadro de compatibilidad</a></p>
 
@@ -3877,9 +3934,7 @@ pueden ignorar en este caso.</p>
 ha de difundir (<cite>convey</cite>) el proyecto bajo las condiciones
 estipuladas en la GPLv3, puesto que ésta sí le permite dicha combinación.</p>
 
-<div id="matrix-skip-target"></div></dd>
-
-</dl>
+<div id="matrix-skip-target"></div>
 
 <div class="translators-notes">
 
@@ -4062,7 +4117,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2021/11/23 08:39:13 $
+$Date: 2021/12/28 15:00:46 $
 
 <!-- timestamp end -->
 </p>

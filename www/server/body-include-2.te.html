@@ -80,6 +80,20 @@ navigation</span></a> <a id="less-links" href="#content"><b>Skip</b></a>
 <li id="tabSoftware"><a href="/software/software.html">సాఫ్టువేర్</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/distros\//" -->
+<li id="tabDistros" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/distros/distros.html">DISTROS</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabDistros"><a href="/distros/distros.html">DISTROS</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/(doc|manual)\//" -->
 <li id="tabDoc" class="active">
     
@@ -136,6 +150,20 @@ navigation</span></a> <a id="less-links" href="#content"><b>Skip</b></a>
 <li id="tabArt"><a href="/graphics/graphics.html">గ్నూ&nbsp;కళ</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/(fun|music)\//" -->
+<li id="tabFun" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/fun/humor.html">FUN</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabFun"><a href="/fun/humor.html">FUN</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/people\//" -->
 <li id="tabPeople" class="active">
     
@@ -150,9 +178,9 @@ navigation</span></a> <a id="less-links" href="#content"><b>Skip</b></a>
 <li id="tabPeople"><a href="/people/people.html">గ్నూ&nbsp;ఎవరు?</a></li>
 
   <!--#endif -->
-<li><a href="/server/sitemap.html">పేజీల&nbsp;పట్టిక</a></li>
-  <li><a href="//directory.fsf.org">స్వేచ్ఛ&nbsp;సాఫ్టువేర్&nbsp;జాబితా</a></li>
+<li><a href="//directory.fsf.org">స్వేచ్ఛ&nbsp;సాఫ్టువేర్&nbsp;జాబితా</a></li>
   <li><a href="https://h-node.org/">హార్డువేర్</a></li>
+  <li><a href="/server/sitemap.html">పేజీల&nbsp;పట్టిక</a></li>
  </ul>
  <div style="clear: both"></div>
 </div>

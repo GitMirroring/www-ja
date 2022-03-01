@@ -80,6 +80,20 @@ retejo</span></a> <a id="less-links" href="#content"><b>Pretersalti</b></a>
 <li id="tabSoftware"><a href="/software/software.html">PROGRAMARO</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/distros\//" -->
+<li id="tabDistros" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/distros/distros.html">DISTROS</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabDistros"><a href="/distros/distros.html">DISTROS</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/(doc|manual)\//" -->
 <li id="tabDoc" class="active">
     
@@ -136,6 +150,20 @@ retejo</span></a> <a id="less-links" href="#content"><b>Pretersalti</b></a>
 <li id="tabArt"><a href="/graphics/graphics.html">ARTO&nbsp;DE&nbsp;GNU</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/(fun|music)\//" -->
+<li id="tabFun" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/fun/humor.html">FUN</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabFun"><a href="/fun/humor.html">FUN</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/people\//" -->
 <li id="tabPeople" class="active">
     
@@ -150,9 +178,9 @@ retejo</span></a> <a id="less-links" href="#content"><b>Pretersalti</b></a>
 <li id="tabPeople"><a href="/people/people.html">KUNLABORANTOJ</a></li>
 
   <!--#endif -->
-<li><a href="/server/sitemap.html">MAPO DE RETEJO</a></li>
-  <li><a href="//directory.fsf.org">KATALOGO&nbsp;DE&nbsp;PROGRAMARO</a></li>
+<li><a href="//directory.fsf.org">KATALOGO&nbsp;DE&nbsp;PROGRAMARO</a></li>
   <li><a href="https://h-node.org/">APARATARO</a></li>
+  <li><a href="/server/sitemap.html">MAPO DE RETEJO</a></li>
  </ul>
  <div style="clear: both"></div>
 </div>

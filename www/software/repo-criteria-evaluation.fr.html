@@ -10,7 +10,9 @@ Projet GNU- Free Software Foundation</title>
 
 <!--#include virtual="/software/po/repo-criteria-evaluation.translist" -->
 <!--#include virtual="/server/banner.fr.html" -->
+<div class="reduced-width">
 <h2>Évaluation des hébergeurs de logiciel selon les critères éthiques de GNU</h2>
+<div class="thin"></div>
 
 <p>Ce rapport, qui évoluera dans la durée, présente le niveau de conformité des
 services d'hébergement avec les <a
@@ -21,6 +23,16 @@ est faite par des <a
 href="/software/repo-criteria.html#volunteers">bénévoles</a> coordonnés par
 la <a href="//www.fsf.org">Free Software Foundation</a> et tout le monde est
 invité à contribuer.</p>
+
+<p>Nous désignons ces services par leur nom de domaine plutôt que par leur nom
+courant (par exemple: savannah.gnu.org au lieu de Savannah), ceci parce que
+les logiciels de la plupart d'entre eux sont également disponibles pour
+l'autohébergement de logiciel libre. En installant ces logiciels sur votre
+propre serveur et en les utilisant vous-mêmes, vous évitez la plupart de ces
+problèmes éthiques (tous sauf A1).</p>
+
+<p>Par conséquent, nous nous intéressons ici à l'éthique des opérateurs de
+service.</p>
 
 <table class="listing" style="border: 0">
   <thead>
@@ -38,16 +50,28 @@ invité à contribuer.</p>
       <td>1/10/2015</td>
       <td>1.1</td>
     </tr>
-    <tr class="even">
-      <td><a href="#GitLab">GitLab</a></td>
-      <td><a href="/software/repo-criteria.html#C">C</a></td>
-      <td>5/11/2015</td>
+	<tr class="even">
+      <td><a href="#sr-ht">sr.ht</a></td>
+      <td><a href="/software/repo-criteria.html#B">B</a></td>
+      <td>5/3/2021</td>
       <td>1.1</td>
     </tr>
     <tr class="odd">
-      <td><a href="#GitHub">GitHub</a></td>
+      <td><a href="#notabug-org">notabug.org</a></td>
+      <td><a href="/software/repo-criteria.html#C">C</a></td>
+      <td>23/3/2021</td>
+      <td>1.1</td>
+    </tr>
+    <tr class="even">
+      <td><a href="#gitlab-com">gitlab.com</a></td>
       <td><a href="/software/repo-criteria.html#F">F</a></td>
-      <td>13/4/2016</td>
+      <td>5/5/2021</td>
+      <td>1.1</td>
+    </tr>
+    <tr class="odd">
+      <td><a href="#github-com">github.com</a></td>
+      <td><a href="/software/repo-criteria.html#F">F</a></td>
+      <td>2/4/2021</td>
       <td>1.1</td>
     </tr>
     <tr class="even">
@@ -92,56 +116,76 @@ les contributeurs du projet. (<a
 href="/software/repo-criteria.html#A-plus-5">A+5</a>)</li>
 </ul>
 
+<h3 id="sr-ht">sr.ht — B</h3>
 
-<h3 id="GitLab">GitLab — C</h3>
+<p>Ce qui empêche <a href="https://sr.ht/">sr.ht</a> de passer à la catégorie
+supérieure, <a href="/software/repo-criteria.html#A">A</a> :</p>
 
-<p>Ce qui empêche <a href="https://about.gitlab.com/">GitLab</a> de passer à la
+<ul>
+  <li id="sr-ht-A4">Il autorise les licences non libres et l'absence de licence. (<a
+href="/software/repo-criteria.html#A4">A4</a>)</li>
+  <li id="sr-ht-A6">La description du service mentionne : « Logiciel 100 % libre et open
+source. » (<a href="/software/repo-criteria.html#A6">A6</a>)</li>
+  <li id="sr-ht-A7">La description du service mentionne : « Logiciel 100 % libre et open
+source. » (<a href="/software/repo-criteria.html#A7">A7</a>)</li>
+  <li id="sr-ht-A8">La description du service mentionne : « Fait tourner des exécutables
+entièrement virtualisés sur différentes distributions Linux et BSD. » (<a
+href="/software/repo-criteria.html#A8">A8</a>)</li>
+  <li id="sr-ht-A9">Aucune exigence de ce type. (<a
+href="/software/repo-criteria.html#A9">A9</a>)</li>
+</ul>
+
+
+<h3 id="notabug-org">notabug.org — C</h3>
+
+<p>Ce qui empêche <a href="https://notabug.org/">notabug.org</a> de passer à la
 catégorie supérieure, <a href="/software/repo-criteria.html#B">B</a> :</p>
 
 <ul>
-  <li id="GitLab-B0">Tout le Javascript envoyé au client est libre, mais il ne fonctionne pas
-lorsque LibreJS est activé. (<a
+  <li id="notabug-org-B0">Tout le Javascript envoyé au client est libre, mais un script
+(<code>js/semantic-2.2.13.min.js</code>) est rejeté lorsque LibreJS est
+activé. Il manque peut-être une étiquette web, ou bien elle est obsolète ;
+voir https://notabug.org/assets/librejs/librejs.html. (<a
 href="/software/repo-criteria.html#B0">B0</a>)</li>
-
-  <li id="GitLab-B2">Encourage de mauvaises pratiques en matière de licence, y compris l'absence
-de licence ; ne précise pas la licence de chaque fichier source et n'indique
-pas quelles versions de la GPL s'appliquent. (<a
-href="/software/repo-criteria.html#B2">B2</a>)</li>
 </ul>
 
 
-<h3 id="GitHub">GitHub — F</h3>
+<h3 id="gitlab-com">gitlab.com — F</h3>
 
-<p>Ce qui empêche <a href="http://github.com/">GitHub</a> de passer à la
+<p>Ce qui empêche <a href="https://about.gitlab.com/">gitlab.com</a> de passer
+à la catégorie supérieure, <a href="/software/repo-criteria.html#C">C</a> :</p>
+
+<ul>
+  <li id="gitlab-com-C0">Captcha non libre à l'inscription. (<a
+href="/software/repo-criteria.html#C0">C0</a>)</li>
+</ul>
+
+
+<h3 id="github-com">github.com — F</h3>
+
+<p>Ce qui empêche <a href="http://github.com/">github.com</a> de passer à la
 catégorie supérieure, <a href="/software/repo-criteria.html#C">C</a> :</p>
 
 <ul>
-  <li id="GitHub-C0">
+  <li id="github-com-C0">
     Une fonctionnalité importante du site est inopérante sans JavaScript non
 libre. (<a href="/software/repo-criteria.html#C0">C0</a>)
   </li>
-
-  <li id="GitHub-C2">Certaines informations ne sont pas disponibles dans tous les pays; voir <a
-href="https://github.com/github/roskomnadzor">roskomnadzor</a> et <a
-href="https://help.github.com/articles/github-and-export-controls/">export
-controls</a> (contrôles à l'exportation) pour plus de détails. (<a
-href="/software/repo-criteria.html#C2">C2</a>)
-  </li>
 </ul>
 
-<p>Ce que Github fait de pire est d'encourager les mauvaises pratiques en
-matière de licence, par exemple omettre d'indiquer la licence, omettre
-l'avis de licence dans certains fichiers sources ou omettre d'indiquer
-« version 3 ou ultérieure » quand on utilise la GPL. (<a
-href="/software/repo-criteria.html#B2">B2</a>)</p>
+<p>Ce que github.com fait de pire est d'encourager les mauvaises pratiques en
+matière de licence, par exemple omettre d'inclure une licence, omettre
+d'indiquer la licence, omettre l'avis de licence dans certains fichiers
+sources ou omettre d'indiquer « version 3 ou ultérieure » quand on utilise
+la GPL. (<a href="/software/repo-criteria.html#B2">B2</a>)</p>
 
 <p>Il y a aussi <a href="https://sanctum.geek.nz/why-not-github.html">d'autres
-raisons d'éviter GitHub</a>.</p>
+raisons d'éviter github.com</a>.</p>
 
 
 <h3 id="sourceforge-net">sourceforge.net — F</h3>
 
-<p>Ce qui empêche <a href="http://sourceforge.net/">sourceforge.net</a> de
+<p>Ce qui empêche <a href="https://sourceforge.net/">sourceforge.net</a> de
 passer à la catégorie supérieure, <a
 href="/software/repo-criteria.html#C">C</a> :</p>
 
@@ -156,6 +200,7 @@ href="/software/repo-criteria.html#C0">C0</a>)
 href="/software/repo-criteria.html#C2">C2</a>)
   </li>
 </ul>
+</div>
 
 <div class="translators-notes">
 
@@ -214,7 +259,7 @@ les infos nécessaires.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2016-2019, 2021 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2016-2019, 2021, 2022 Free Software Foundation, Inc.</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -232,7 +277,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2021/11/28 10:04:29 $
+$Date: 2022/02/19 19:30:49 $
 
 <!-- timestamp end -->
 </p>

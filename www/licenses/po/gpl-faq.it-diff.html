@@ -17,6 +17,7 @@ span.inserted { background-color: #2f2; color: #000; }
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;style type="text/css" media="screen"&gt;
 &lt;!--
+<span class="inserted"><ins><em>ul .emph-box { padding-top: .7em; }</em></ins></span>
 #template-diagram {
    width: 37.5em; max-width: 100%;
    margin: auto;
@@ -28,10 +29,10 @@ table#gpl-compat-matrix <span class="inserted"><ins><em>td, table#gpl-compat-mat
 }
 table#gpl-compat-matrix</em></ins></span> {
    display: block;
-   width: 100%;
+   <span class="removed"><del><strong>width: 100%;</strong></del></span>
    overflow: auto;
    padding: .1em;
-   margin: auto;
+   margin: <span class="removed"><del><strong>auto;</strong></del></span> <span class="inserted"><ins><em>2.5em auto 1.5em;</em></ins></span>
    border-collapse: collapse;
    <span class="inserted"><ins><em>border: 2px solid black;</em></ins></span>
 }
@@ -46,8 +47,13 @@ table#gpl-compat-matrix td.mok { background-color: #e4ffcc; }
 table#gpl-compat-matrix td.nok { background-color: #dddddd; }
 th.gpl-matrix-license { text-align: right; }
 tr.gpl-matrix-use-type { border-top: 2px solid black; }
+<span class="inserted"><ins><em>.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}</em></ins></span>
 --&gt;
-&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" --&gt;
+&lt;!--#if <span class="removed"><del><strong>expr="$LANGUAGE_SUFFIX</strong></del></span> <span class="inserted"><ins><em>expr="$RTL_SCRIPT</em></ins></span> = <span class="removed"><del><strong>/[.](ar|fa|he)/"</strong></del></span> <span class="inserted"><ins><em>yes"</em></ins></span> --&gt;
 &lt;!--
 th.gpl-matrix-license { text-align: left; }
 --&gt;
@@ -56,12 +62,48 @@ th.gpl-matrix-license { text-align: left; }
 &lt;!--#include virtual="/licenses/po/gpl-faq.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 
-&lt;h2&gt;Frequently Asked Questions about the GNU Licenses&lt;/h2&gt;
-&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Frequently</strong></del></span>
+<span class="inserted"><ins><em>&lt;h2 class="c"&gt;Frequently</em></ins></span> Asked Questions about the GNU Licenses&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;!--#include virtual="/licenses/fsf-licensing.html"</strong></del></span>
 
-&lt;h3&gt;Table of Contents&lt;/h3&gt;
+<span class="inserted"><ins><em>&lt;div class="toc"&gt;
+&lt;h3 class="no-display"&gt;Table of Contents&lt;/h3&gt;&lt;!--#set var='CLOSE' value='&lt;/b&gt;&lt;/a&gt;'</em></ins></span> --&gt;
 
-  &lt;h4&gt;Basic questions about the GNU Project, the Free
+<span class="removed"><del><strong>&lt;h3&gt;Table</strong></del></span>
+<span class="inserted"><ins><em>&lt;ul&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#basics"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Basic questions about the GNU
+Project, the Free Software Foundation, and its licenses&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#understanding"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;General understanding</em></ins></span> of <span class="removed"><del><strong>Contents&lt;/h3&gt;
+
+  &lt;h4&gt;Basic</strong></del></span> <span class="inserted"><ins><em>the GNU
+licenses&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#licensing"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Using GNU licenses for your
+programs&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#distributing"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Distribution of programs released
+under the GNU licenses&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#using-programs"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Using programs released under
+the GNU licenses when writing other programs&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#combining"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Combining work with code
+released under the GNU licenses&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#violations"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Questions about violations of the
+GNU licenses&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr class="thin" /&gt;
+
+  &lt;h4 id="basics"&gt;Basic</em></ins></span> questions about the GNU Project, the Free
       Software Foundation, and its licenses&lt;/h4&gt;
 
   &lt;ul&gt;
@@ -107,7 +149,9 @@ th.gpl-matrix-license { text-align: left; }
     Affero GPLv3 as a separate license?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-  &lt;h4&gt;General understanding of the GNU licenses&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;General</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="understanding"&gt;General</em></ins></span> understanding of the GNU licenses&lt;/h4&gt;
 
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#WhyDoesTheGPLPermitUsersToPublishTheirModifiedVersions"&gt;Why
@@ -290,7 +334,9 @@ th.gpl-matrix-license { text-align: left; }
 
   &lt;/ul&gt;
 
-  &lt;h4&gt;Using GNU licenses for your programs&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Using</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="licensing"&gt;Using</em></ins></span> GNU licenses for your programs&lt;/h4&gt;
 
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#v3HowToUpgrade"&gt;How do I upgrade from (L)GPLv2 to
@@ -379,7 +425,9 @@ th.gpl-matrix-license { text-align: left; }
     Appropriate Legal Notices requirement in GPLv3?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-  &lt;h4&gt;Distribution of programs released under the GNU licenses&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Distribution</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="distributing"&gt;Distribution</em></ins></span> of programs released under the GNU licenses&lt;/h4&gt;
 
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#ModifiedJustBinary"&gt;Can I release a modified version
@@ -514,7 +562,9 @@ th.gpl-matrix-license { text-align: left; }
     service&rdquo; do you mean?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-  &lt;h4&gt;Using programs released under the GNU licenses when writing other
+  <span class="removed"><del><strong>&lt;h4&gt;Using</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="using-programs"&gt;Using</em></ins></span> programs released under the GNU licenses when writing other
       programs&lt;/h4&gt;
 
   &lt;ul&gt;
@@ -558,7 +608,9 @@ th.gpl-matrix-license { text-align: left; }
     GCC Runtime Library Exception?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-  &lt;h4&gt;Combining work with code released under the GNU licenses&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Combining</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="combining"&gt;Combining</em></ins></span> work with code released under the GNU licenses&lt;/h4&gt;
 
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#v2v3Compatibility"&gt;Is GPLv3 compatible with
@@ -699,7 +751,9 @@ th.gpl-matrix-license { text-align: left; }
     some license that is incompatible with the GPL?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-  &lt;h4&gt;Questions about violations of the GNU licenses&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Questions</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="violations"&gt;Questions</em></ins></span> about violations of the GNU licenses&lt;/h4&gt;
 
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#ReportingViolation"&gt;What should I do if I discover a
@@ -738,9 +792,13 @@ th.gpl-matrix-license { text-align: left; }
     company. Is this a violation of GPLv3?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-&lt;hr /&gt;
+&lt;hr <span class="inserted"><ins><em>class="no-display"</em></ins></span> /&gt;
 
-&lt;dl&gt;
+<span class="removed"><del><strong>&lt;dl&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+
+&lt;dl class="article reduced-width"&gt;</em></ins></span>
 
 &lt;dt id="WhatDoesGPLStandFor"&gt;What does &ldquo;GPL&rdquo; stand for?
  &lt;span class="anchor-reference-id"&gt;(&lt;a href="#WhatDoesGPLStandFor"
@@ -1327,7 +1385,9 @@ appropriate for your program.  If not everybody can distribute source for
 the libraries you intend to link with, you should remove the text in
 braces; otherwise, just remove the braces themselves.&lt;/p&gt;
 
-&lt;blockquote&gt;
+<span class="removed"><del><strong>&lt;blockquote&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;</em></ins></span>
 &lt;p&gt;Copyright (C) &lt;var&gt;[years]&lt;/var&gt; &lt;var&gt;[name of copyright
 holder]&lt;/var&gt;&lt;/p&gt;
 
@@ -1363,7 +1423,9 @@ your program.  If not everybody can distribute source for
 the libraries you intend to link with, you should remove the text in
 braces; otherwise, just remove the braces themselves.&lt;/p&gt;
 
-&lt;blockquote&gt;
+<span class="removed"><del><strong>&lt;blockquote&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;</em></ins></span>
 &lt;p&gt;Copyright (C) &lt;var&gt;[years]&lt;/var&gt; &lt;var&gt;[name of copyright
 holder]&lt;/var&gt;&lt;/p&gt;
 
@@ -1934,7 +1996,9 @@ Add this text to the license notice of each file in the package, at
 the end of the text that says the file is distributed under the GNU
 GPL:&lt;/p&gt;
 
-&lt;blockquote&gt;
+<span class="removed"><del><strong>&lt;blockquote&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;</em></ins></span>
 &lt;p&gt;Linking ABC statically or dynamically with other modules is making a
 combined work based on ABC.  Thus, the terms and conditions of the GNU
 General Public License cover the whole combination.&lt;/p&gt;
@@ -2703,7 +2767,9 @@ essay&lt;/a&gt; and write to
 file in the package (to the extent possible), at the end of the text
 that says the file is distributed under the GNU GPL:&lt;/p&gt;
 
-&lt;blockquote&gt;&lt;p&gt;
+<span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>
 As a special exception, if you create a document which uses
 this font, and embed this font or unaltered portions of this font into
 the document, this font does not by itself cause the resulting
@@ -2745,7 +2811,10 @@ copyright law.  A line needs to be drawn between the JavaScript
 
 &lt;p&gt;Here's an exception for JavaScript code that does this:&lt;/p&gt;
 
-&lt;blockquote&gt;&lt;p&gt;As a special exception to the GPL, any HTML file which
+<span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;As</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;
+As</em></ins></span> a special exception to the GPL, any HTML file which
 merely makes function calls to this code, and for that purpose includes
 it by reference shall be deemed a separate work for copyright law
 purposes.  In addition, the copyright holders of this code give you
@@ -2822,7 +2891,9 @@ things:&lt;/p&gt;
   &lt;p&gt;An unapproved translation has no legal force, and it should say so
   explicitly.  It should be marked as follows:&lt;/p&gt;
 
-  &lt;blockquote&gt;&lt;p&gt;
+  <span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>
     This translation of the GPL is informal, and not officially approved
     by the Free Software Foundation as valid.  To be completely sure of
     what is permitted, refer to the original GPL (in English).
@@ -3733,7 +3804,9 @@ importing, or other typical mechanisms that bind the sources together when
 you compile or run the code.&lt;/p&gt;
 
 &lt;p&gt;Each place that the matrix states GPLv3, the same statement about
-compatibility is true for AGPLv3 as well.&lt;/p&gt;
+compatibility is true for AGPLv3 as <span class="removed"><del><strong>well.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>well.&lt;/p&gt;&lt;/dd&gt;
+
+&lt;/dl&gt;</em></ins></span>
 
 &lt;p&gt;&lt;a href="#matrix-skip-target"&gt;Skip compatibility matrix&lt;/a&gt;&lt;/p&gt;
 
@@ -3925,9 +3998,9 @@ permissions that you can ignore in this case.&lt;/p&gt;
 combinations with LGPLv3, you must convey the project under GPLv3's
 terms in this case, since it will allow that combination.&lt;/p&gt;
 
-&lt;div id="matrix-skip-target"&gt;&lt;/div&gt;&lt;/dd&gt;
+&lt;div <span class="removed"><del><strong>id="matrix-skip-target"&gt;&lt;/div&gt;&lt;/dd&gt;
 
-&lt;/dl&gt;
+&lt;/dl&gt;</strong></del></span> <span class="inserted"><ins><em>id="matrix-skip-target"&gt;&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -3987,7 +4060,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/11/23 08:39:14 $
+$Date: 2021/12/28 15:00:48 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

@@ -11,14 +11,30 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.86 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
 &lt;title&gt;Frequently Asked Questions about the GNU GPL v2.0
 - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;style type="text/css" media="screen"&gt;&lt;!--
+ul .emph-box { padding-top: .7em; }
+#template-diagram {
+   width: 37.5em; max-width: 100%;
+   margin: auto;
+}
+#template-diagram img { width: 100%; }
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
+--&gt;&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/licenses/old-licenses/po/gpl-2.0-faq.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;h2&gt;Frequently Asked Questions about version 2 of the GNU GPL&lt;/h2&gt;
-&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+<span class="removed"><del><strong>&lt;h2&gt;Frequently</strong></del></span>
+<span class="inserted"><ins><em>&lt;h2 class="c"&gt;Frequently</em></ins></span> Asked Questions about version 2 of the GNU GPL&lt;/h2&gt;
+<span class="removed"><del><strong>&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;</strong></del></span>
 
+<span class="inserted"><ins><em>&lt;div class="comment"&gt;</em></ins></span>
 &lt;p&gt;
 This page contains answers to commonly asked questions about the GNU General
 Public License (GPL), version 2. The FAQ for the current version of the GPL is
@@ -30,12 +46,46 @@ href="/licenses/licenses.html"&gt;our licenses page&lt;/a&gt;.&lt;/p&gt;
 After you read this FAQ, &lt;a href="/cgi-bin/license-quiz.cgi"&gt;you can
 test your knowledge of Free Software licensing with our quiz&lt;/a&gt;.
 &lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;!-- Replace this list with the page's contents. --&gt;
-&lt;h3 style="clear: both; padding: .3em 0; border-bottom: 1px solid #999"&gt;
-Table of Contents&lt;/h3&gt;
+<span class="inserted"><ins><em>&lt;div class="toc"&gt;</em></ins></span>
+&lt;h3 <span class="removed"><del><strong>style="clear: both; padding: .3em 0; border-bottom: 1px solid #999"&gt;
+Table</strong></del></span> <span class="inserted"><ins><em>class="no-display"&gt;Table of Contents&lt;/h3&gt;&lt;!--#set var='CLOSE' value='&lt;/b&gt;&lt;/a&gt;' --&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#basics"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Basic questions about the GPL,
+the GNU Project, and the Free Software Foundation&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#understanding"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;General understanding</em></ins></span> of <span class="removed"><del><strong>Contents&lt;/h3&gt;
 
-  &lt;h4&gt;Basic questions about the GPL, the GNU Project, and the Free
+  &lt;h4&gt;Basic</strong></del></span> <span class="inserted"><ins><em>the
+GPL&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#licensing"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Using the GPL for your
+programs&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#distributing"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Distribution of programs released
+under the GPL&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#using-programs"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Using programs released under
+the GPL when writing other programs&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#combining"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Combining work with code
+released under the GPL&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;!--#set var='ANCHOR' value='&lt;a href="#violations"&gt;&lt;b&gt;' --&gt;&lt;!--#echo
+encoding='none' var='ANCHOR' --&gt;&lt;span class="gnun-split"&gt;&lt;/span&gt;Questions about violations of the
+GPL&lt;span class="gnun-split"&gt;&lt;/span&gt;&lt;!--#echo
+encoding='none' var='CLOSE' --&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr class="thin" /&gt;
+
+  &lt;h4 id="basics"&gt;Basic</em></ins></span> questions about the GPL, the GNU Project, and the Free
   Software Foundation&lt;/h4&gt;
 
   &lt;ul&gt;
@@ -80,7 +130,9 @@ Table of Contents&lt;/h3&gt;
 
   &lt;/ul&gt;
 
-  &lt;h4&gt;General understanding of the GPL&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;General</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="understanding"&gt;General</em></ins></span> understanding of the GPL&lt;/h4&gt;
   
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="#WhyDoesTheGPLPermitUsersToPublishTheirModifiedVersions"
@@ -183,7 +235,9 @@ Table of Contents&lt;/h3&gt;
   
   &lt;/ul&gt;
 
-  &lt;h4&gt;Using the GPL for your programs&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Using</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="licensing"&gt;Using</em></ins></span> the GPL for your programs&lt;/h4&gt;
 
   &lt;ul&gt;
 
@@ -239,7 +293,9 @@ Table of Contents&lt;/h3&gt;
     a program under the GPL which I developed using nonfree tools?&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 
-  &lt;h4&gt;Distribution of programs released under the GPL&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Distribution</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="distributing"&gt;Distribution</em></ins></span> of programs released under the GPL&lt;/h4&gt;
 
   &lt;ul&gt;
 
@@ -310,12 +366,12 @@ Table of Contents&lt;/h3&gt;
     program, does the GPL give him the right to redistribute that
     version?&lt;/a&gt;&lt;/li&gt;
 
-    &lt;li&gt;&lt;a href="#TradeSecretRelease" <span class="removed"><del><strong>name="TOCTradeSecretRelease"&gt;</strong></del></span> <span class="inserted"><ins><em>id="TOCTradeSecretRelease"&gt;</em></ins></span>
-    What if a company distributes a copy <span class="inserted"><ins><em>of some other developers'
+    &lt;li&gt;&lt;a href="#TradeSecretRelease" <span class="removed"><del><strong>name="TOCTradeSecretRelease"&gt;</strong></del></span> <span class="inserted"><ins><em>id="TOCTradeSecretRelease"&gt;
+    What if a company distributes a copy of some other developers'
     GPL-covered work to me as a trade secret?&lt;/a&gt;&lt;/li&gt;
 
-    &lt;li&gt;&lt;a href="#TradeSecretRelease2" id="TOCTradeSecretRelease2"&gt;
-    What if a company distributes a copy of its own GPL-covered work to
+    &lt;li&gt;&lt;a href="#TradeSecretRelease2" id="TOCTradeSecretRelease2"&gt;</em></ins></span>
+    What if a company distributes a copy <span class="inserted"><ins><em>of its own GPL-covered work to
     me</em></ins></span> as a trade secret?&lt;/a&gt;&lt;/li&gt;
 
     &lt;li&gt;&lt;a href="#DistributeSubsidiary" <span class="removed"><del><strong>name="TOCDistributeSubsidiary"&gt;</strong></del></span> <span class="inserted"><ins><em>id="TOCDistributeSubsidiary"&gt;</em></ins></span> 
@@ -332,7 +388,9 @@ Table of Contents&lt;/h3&gt;
 
   &lt;/ul&gt;
 
-  &lt;h4&gt;Using programs released under the GPL when writing other
+  <span class="removed"><del><strong>&lt;h4&gt;Using</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="using-programs"&gt;Using</em></ins></span> programs released under the GPL when writing other
   programs&lt;/h4&gt;
 
   &lt;ul&gt;
@@ -359,7 +417,9 @@ Table of Contents&lt;/h3&gt;
   
   &lt;/ul&gt;
 
-  &lt;h4&gt;Combining work with code released under the GPL&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Combining</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="combining"&gt;Combining</em></ins></span> work with code released under the GPL&lt;/h4&gt;
 
   &lt;ul&gt;
 
@@ -482,7 +542,9 @@ Table of Contents&lt;/h3&gt;
   
   &lt;/ul&gt;
 
-  &lt;h4&gt;Questions about violations of the GPL&lt;/h4&gt;
+  <span class="removed"><del><strong>&lt;h4&gt;Questions</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;h4 id="violations"&gt;Questions</em></ins></span> about violations of the GPL&lt;/h4&gt;
 
   &lt;ul&gt;
 
@@ -507,9 +569,13 @@ Table of Contents&lt;/h3&gt;
 
   &lt;/ul&gt;
 
-&lt;hr /&gt;
+&lt;hr <span class="inserted"><ins><em>class="no-display"</em></ins></span> /&gt;
 
-&lt;dl&gt;
+<span class="removed"><del><strong>&lt;dl&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;
+&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+
+&lt;dl class="article reduced-width"&gt;</em></ins></span>
 
 &lt;dt&gt;&lt;b&gt;&lt;a href="#TOCWhatDoesGPLStandFor"
 <span class="removed"><del><strong>name="WhatDoesGPLStandFor"&gt;What</strong></del></span>
@@ -954,7 +1020,8 @@ software?&lt;/a&gt;&lt;/b&gt;&lt;/dt&gt;
 &lt;dd&gt;
 If the libraries that you link with fall within the following exception
 in the GPL:
-&lt;blockquote&gt;&lt;p&gt;
+<span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>
      However, as a special exception, the source code distributed need not
      include anything that is normally distributed (in either source or
      binary form) with the major components (compiler, kernel, and so on) of
@@ -974,7 +1041,9 @@ exception, you need to add your own exception, wholly outside of the
 GPL. This copyright notice and license notice give permission to link
 with the program FOO:&lt;/p&gt;
 
-&lt;blockquote&gt;&lt;p&gt;      
+<span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>      
    Copyright (C) yyyy  &lt;name of copyright holder&gt;
 &lt;/p&gt;&lt;p&gt;
     This program is free software; you can redistribute it and/or modify
@@ -1347,7 +1416,7 @@ Because it imposes a specific requirement that is not in the GPL;
 namely, the requirement on advertisements of the program.  The GPL
 states:
 <span class="removed"><del><strong>&lt;pre&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;blockquote&gt;&lt;p&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>
     You may not impose any further restrictions on the recipients' exercise
     of the rights granted herein.
 <span class="removed"><del><strong>&lt;/pre&gt;</strong></del></span>
@@ -1474,7 +1543,7 @@ Add this text to the license notice of each file in the package, at
 the end of the text that says the file is distributed under the GNU
 GPL:
 <span class="removed"><del><strong>&lt;pre&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;blockquote&gt;
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;
 &lt;p&gt;</em></ins></span>
 Linking ABC statically or dynamically with other modules is making
 a combined work based on ABC.  Thus, the terms and conditions of
@@ -2216,7 +2285,7 @@ that says the file is distributed under the GNU GPL:&lt;/p&gt;
 <span class="removed"><del><strong>&lt;p&gt;
 &lt;tt&gt;</strong></del></span>
 
-<span class="inserted"><ins><em>&lt;blockquote&gt;&lt;p&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>
 As a special exception, if you create a document which uses
 this font, and embed this font or unaltered portions of this font into
 the document, this font does not by itself cause the resulting
@@ -2256,11 +2325,17 @@ copyright law.  A line needs to be drawn between the Javascript
 (usually under incompatible terms). &lt;/p&gt;
 
 &lt;!-- GNUN: localize URL /licenses/template-diagram.png --&gt;
-&lt;p&gt;&lt;a href="/licenses/template-diagram.png"&gt;&lt;img src="/licenses/template-diagram.png" alt="A diagram of the above content" /&gt;&lt;/a&gt;&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;&lt;a href="/licenses/template-diagram.png"&gt;&lt;img</strong></del></span>
+<span class="inserted"><ins><em>&lt;p id="template-diagram"&gt;&lt;a href="/licenses/template-diagram.png"&gt;
+&lt;img</em></ins></span> src="/licenses/template-diagram.png"
+     alt="A diagram of the above <span class="removed"><del><strong>content" /&gt;&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>content"/&gt;&lt;/a&gt;&lt;/p&gt;</em></ins></span>
 
 &lt;p&gt;Here's an exception for Javascript code that does this:&lt;/p&gt;
 
-&lt;blockquote&gt;&lt;p&gt;As a special exception to GPL, any HTML file which merely makes
+<span class="removed"><del><strong>&lt;blockquote&gt;&lt;p&gt;As</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;
+As</em></ins></span> a special exception to GPL, any HTML file which merely makes
 function calls to this code, and for that purpose includes it by
 reference shall be deemed a separate work for copyright law purposes.
 In addition, the copyright holders of this code give you permission to
@@ -2335,7 +2410,7 @@ we don't approve them as legally valid and binding.
 An unapproved translation has no legal force, and it should say so
 explicitly.  It should be marked as follows:&lt;/p&gt;
 <span class="removed"><del><strong>&lt;pre&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;blockquote&gt;&lt;p&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;blockquote class="emph-box"&gt;&lt;p&gt;</em></ins></span>
     This translation of the GPL is informal, and not officially approved
     by the Free Software Foundation as valid.  To be completely sure of
     what is permitted, refer to the original GPL (in English).
@@ -2549,7 +2624,7 @@ result, the terms of the GPL do not apply to the installation software.&lt;/p&gt
 &lt;/dl&gt;
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to &lt;a
@@ -2567,16 +2642,17 @@ href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;.&lt;/p&
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations README&lt;/a&gt; for
-information on coordinating and submitting translations of this article.&lt;/p&gt;
+information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2001, 2006, 2007, 2008, 2014, 2015, 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2018, 2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2001, 2006, 2007, 2008,</strong></del></span> <span class="inserted"><ins><em>2001-2007, 2009, 2011,</em></ins></span> 2014, 2015, 2017, <span class="removed"><del><strong>2018</strong></del></span> <span class="inserted"><ins><em>2019, 2021</em></ins></span> Free
+Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -2586,7 +2662,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/30 06:36:14 $
+$Date: 2021/12/29 16:01:01 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

@@ -9,6 +9,7 @@
 Vakfı</title>
 <style type="text/css" media="screen">
 <!--
+ul .emph-box { padding-top: .7em; }
 #template-diagram {
    width: 37.5em; max-width: 100%;
    margin: auto;
@@ -20,10 +21,9 @@ table#gpl-compat-matrix td, table#gpl-compat-matrix th {
 }
 table#gpl-compat-matrix {
    display: block;
-   width: 100%;
    overflow: auto;
    padding: .1em;
-   margin: auto;
+   margin: 2.5em auto 1.5em;
    border-collapse: collapse;
    border: 2px solid black;
 }
@@ -37,8 +37,13 @@ table#gpl-compat-matrix td.mok { background-color: #e4ffcc; }
 table#gpl-compat-matrix td.nok { background-color: #dddddd; }
 th.gpl-matrix-license { text-align: right; }
 tr.gpl-matrix-use-type { border-top: 2px solid black; }
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
 -->
-<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--#if expr="$RTL_SCRIPT = yes" -->
 <!--
 th.gpl-matrix-license { text-align: left; }
 -->
@@ -51,12 +56,58 @@ th.gpl-matrix-license { text-align: left; }
 
 <!--#include virtual="/licenses/po/gpl-faq.translist" -->
 <!--#include virtual="/server/banner.tr.html" -->
-<h2>GNU Lisansları Hakkında Sıkça Sorulan Sorular</h2>
+<h2 class="c">GNU Lisansları Hakkında Sıkça Sorulan Sorular</h2>
 
-<!--#include virtual="/licenses/fsf-licensing.tr.html" -->
-<h3>İçindekiler</h3>
+<div class="toc">
+<h3 class="no-display">İçindekiler</h3>
+<!--#set var='CLOSE' value='</b></a>' -->
+<ul>
+  <li><!--#set var='ANCHOR' value='<a href="#basics"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+GNU Projesi, Özgür Yazılım Vakfı ve lisansları hakkında temel sorular<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#understanding"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+GNU lisanslarının genel anlayışı<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#licensing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Programlarınız için GNU lisanslarını kullanma<!--#echo encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#distributing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+GNU lisansları altında yayımlanan programın dağıtımı<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#using-programs"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Başka programlar yazarken GNU lisansları altında yayımlanan programları
+kullanma<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#combining"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+GNU lisansları altında yayımlanmış kodla çalışmayı birleştirme<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#violations"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+GNU lisanslarının ihlali hakkında sorular<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+</ul>
+<hr class="thin" />
 
-  <h4>GNU Projesi, Özgür Yazılım Vakfı ve lisansları hakkında temel sorular</h4>
+  <h4 id="basics">GNU Projesi, Özgür Yazılım Vakfı ve lisansları hakkında temel sorular</h4>
 
   <ul>
     <li><a href="#WhatDoesGPLStandFor">&ldquo;GPL&rdquo; ne anlama geliyor?</a></li>
@@ -97,7 +148,7 @@ yapabilir miyim?</a></li>
 yazmaya karar verdiniz?</a></li>
   </ul>
 
-  <h4>GNU lisanslarının genel anlayışı</h4>
+  <h4 id="understanding">GNU lisanslarının genel anlayışı</h4>
 
   <ul>
     <li><a href="#WhyDoesTheGPLPermitUsersToPublishTheirModifiedVersions">GPL,
@@ -268,7 +319,7 @@ sunumu sağlayabilirim?</a></li>
 
   </ul>
 
-  <h4>Programlarınız için GNU lisanslarını kullanma</h4>
+  <h4 id="licensing">Programlarınız için GNU lisanslarını kullanma</h4>
 
   <ul>
     <li><a href="#v3HowToUpgrade">(L)GPLv2'den (L)GPLv3'e nasıl yükseltebilirim?</a></li>
@@ -353,7 +404,7 @@ etkileşimli kullanıcı arabirimleri var. GPLv3'teki İlgili Yasal Uyarılar
 [<em>Appropriate Legal Notices</em>] koşuluna nasıl uyabilirim?</a></li>
   </ul>
 
-  <h4>GNU lisansları altında yayımlanan programın dağıtımı</h4>
+  <h4 id="distributing">GNU lisansları altında yayımlanan programın dağıtımı</h4>
 
   <ul>
     <li><a href="#ModifiedJustBinary">GPL kapsamındaki bir programın değiştirilmiş
@@ -482,7 +533,7 @@ hizmeti&rdquo; sağlamaları gerekmez. Ne tür bir &ldquo;destek hizmeti&rdquo;
 demek istiyorsunuz?</a></li>
   </ul>
 
-  <h4>Başka programlar yazarken GNU lisansları altında yayımlanan programları
+  <h4 id="using-programs">Başka programlar yazarken GNU lisansları altında yayımlanan programları
 kullanma</h4>
 
   <ul>
@@ -522,7 +573,7 @@ altında değiştirdiğimde hangi İlgili Kaynak'ın sunulması gerekir?</a></li
 nereden daha fazla bilgi edinebilirim?</a></li>
   </ul>
 
-  <h4>GNU lisansları altında yayımlanmış kodla çalışmayı birleştirme</h4>
+  <h4 id="combining">GNU lisansları altında yayımlanmış kodla çalışmayı birleştirme</h4>
 
   <ul>
     <li><a href="#v2v3Compatibility">GPLv3, GPLv2 ile uyumlu mu?</a></li>
@@ -656,7 +707,7 @@ altında lisanslanan belgelemenin içinde GPL kapsamındaki kaynak kodunun
 parçacıklarını kullanabilir miyim?</a></li>
   </ul>
 
-  <h4>GNU lisanslarının ihlali hakkında sorular</h4>
+  <h4 id="violations">GNU lisanslarının ihlali hakkında sorular</h4>
 
   <ul>
     <li><a href="#ReportingViolation">Olası bir GPL ihlali bulursam ne
@@ -694,9 +745,11 @@ sağlama zorunluluğunu atlatmaya çalıştığını varsayalım. Bu bir GPLv3 i
 midir?</a></li>
   </ul>
 
-<hr />
+<hr class="no-display" />
+</div>
 
-<dl>
+<!--#include virtual="/licenses/fsf-licensing.tr.html" -->
+<dl class="article reduced-width">
 
 <dt id="WhatDoesGPLStandFor">&ldquo;GPL&rdquo; ne anlama geliyor? <span class="anchor-reference-id">(<a
 href="#WhatDoesGPLStandFor">#WhatDoesGPLStandFor</a>)</span></dt>
@@ -1246,7 +1299,7 @@ gerekir. Herkes bağlama niyetinde olduğunuz kütüphaneler için kaynak
 dağıtamazsa süslü ayraçlardaki metni çıkarmalısınız; aksi takdirde süslü
 ayraçları yalnızca kendileri çıkarsın.</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[yıllar]</var> <var>[telif hakkı sahibinin adı]</var></p>
 
 <p>This program is free software; you can redistribute it and/or modify it
@@ -1280,7 +1333,7 @@ gerekir. Herkes bağlama niyetinde olduğunuz kütüphaneler için kaynak
 dağıtamazsa süslü ayraçlardaki metni çıkarmalısınız; aksi takdirde süslü
 ayraçları yalnızca kendileri çıkarsın.</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[yıllar]</var> <var>[telif hakkı sahibinin adı]</var></p>
 
 <p>This program is free software; you can redistribute it and/or modify it
@@ -1809,7 +1862,7 @@ href="#LinkingOverControlledInterface">#LinkingOverControlledInterface</a>)</spa
 Bu metni, dosyanın GNU GPL altında dağıtıldığını söyleyen metnin sonunda,
 paketteki her dosyanın lisans bildirimine ekleyin:</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Linking ABC statically or dynamically with other modules is making a
 combined work based on ABC. Thus, the terms and conditions of the GNU
 General Public License cover the whole combination.</p>
@@ -2523,7 +2576,7 @@ href="mailto:licensing@gnu.org">licensing@gnu.org</a> adresine yazın.</p>
 bildirimine, dosyanın GNU GPL altında yayımlandığını söyleyen metnin sonuna
 (mümkün olduğu ölçüde) ekleyin:</p>
 
-<blockquote><p>
+<blockquote class="emph-box"><p>
 As a special exception, if you create a document which uses this font, and
 embed this font or unaltered portions of this font into the document, this
 font does not by itself cause the resulting document to be covered by the
@@ -2562,7 +2615,8 @@ arasında bir çizgi çizilmelidir.</p>
 
 <p>Bunu yapan JavaScript kodu için bir istisna aşağıdadır:</p>
 
-<blockquote><p>As a special exception to the GPL, any HTML file which merely makes function
+<blockquote class="emph-box"><p>
+As a special exception to the GPL, any HTML file which merely makes function
 calls to this code, and for that purpose includes it by reference shall be
 deemed a separate work for copyright law purposes. In addition, the
 copyright holders of this code give you permission to combine this code with
@@ -2633,7 +2687,7 @@ olarak geçerli ve bağlayıcı olarak onaylamıyoruz.</p>
   <p>Onaylanmamış bir çevirinin hukuki gücü yoktur ve bu açıkça
 söylemelidir. Aşağıdaki gibi işaretlenmelidir:</p>
 
-  <blockquote><p>
+  <blockquote class="emph-box"><p>
     This translation of the GPL is informal, and not officially approved by the
 Free Software Foundation as valid. To be completely sure of what is
 permitted, refer to the original GPL (in English).
@@ -3468,7 +3522,9 @@ bağlayan bağlama, dış alım veya tipik düzeneklerle etkileşime girdiğiniz
 anlamına gelir.</p>
 
 <p>Matristeki GPLv3 için geçerli her yeri, uyumluluk hakkındaki aynı ifade
-AGPLv3 için de geçerlidir.</p>
+AGPLv3 için de geçerlidir.</p></dd>
+
+</dl>
 
 <p><a href="#matrix-skip-target">Uyumluluk matrisini atla</a></p>
 
@@ -3687,9 +3743,7 @@ birleştirmeyi yapabilirsiniz.</p>
 GPLv3'ün koşulları altına taşımalısınız çünkü o, bu birleşime izin
 verecektir.</p>
 
-<div id="matrix-skip-target"></div></dd>
-
-</dl>
+<div id="matrix-skip-target"></div>
 
 <div class="translators-notes">
 
@@ -3809,7 +3863,7 @@ href="mailto:theflossinformation@gmail.com">&lt;theflossinformation@gmail.com&gt
 <p class="unprintable"><!-- timestamp start -->
 Son Güncelleme:
 
-$Date: 2021/11/24 16:01:00 $
+$Date: 2021/12/28 15:00:46 $
 
 <!-- timestamp end -->
 </p>

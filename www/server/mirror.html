@@ -24,8 +24,8 @@ main GNU server.</p>
 
 <h3>Mirroring the GNU FTP server</h3>
 
-<p>Mirroring the GNU FTP server requires approximately 63GB disk space
-(as of February&nbsp;2017).  You can rsync directly from ftp.gnu.org:</p>
+<p>Mirroring the GNU FTP server requires approximately 121GB disk space
+(as of December&nbsp;2021).  You can rsync directly from ftp.gnu.org:</p>
 
 <pre class="emph-box">
 rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
@@ -65,6 +65,9 @@ access them via rsync with the same options as above:</p>
  encoding='none' var='mirror' --> (Canada)</p>
 <p><!--#set var='mirror'
  value='<code>rsync://mirror2.evolution-host.com/gnu</code>' --><!--#echo
+ encoding='none' var='mirror' --> (Canada)</p>
+<p><!--#set var='mirror'
+ value='<code>rsync://mirror.powerfly.ca/gnu</code>' --><!--#echo
  encoding='none' var='mirror' --> (Canada)</p>
 <p><!--#set var='mirror'
  value='<code>rsync://mirrors.sarata.com/gnu/</code>' --><!--#echo
@@ -262,8 +265,8 @@ already have a valid signature, Let's Encrypt is a good place to get it.</p>
 
 <h3>Mirroring the GNU Alpha release server</h3>
 
-<p>ftp.gnu.org and other sites also offer alpha.gnu.org (around 10GB) for
-your mirroring pleasure:</p>
+<p>ftp.gnu.org and other sites also offer alpha.gnu.org (around 55GB in
+January&nbsp;2022) for your mirroring pleasure:</p>
 
 <dl class="compact">
 
@@ -342,8 +345,8 @@ your mirroring pleasure:</p>
 
 <p>We also greatly appreciate additional mirrors of the
 <em>nongnu</em> projects hosted at <a
-href="http://savannah.nongnu.org/">savannah.nongnu.org</a>.  The total is
-currently around 51GB.  To do this, we recommend you retrieve and
+href="http://savannah.nongnu.org/">savannah.nongnu.org</a> (around 62GB
+in January&nbsp;2022).  To do this, we recommend you retrieve and
 update the files using rsync, with the same options as above for
 ftp.gnu.org, namely:</p>
 
@@ -437,7 +440,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -447,7 +450,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/10/25 18:35:42 $
+$Date: 2022/01/28 16:46:09 $
 <!-- timestamp end -->
 </p>
 </div>

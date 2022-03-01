@@ -9,6 +9,7 @@
 Foundation</title>
 <style type="text/css" media="screen">
 <!--
+ul .emph-box { padding-top: .7em; }
 #template-diagram {
    width: 37.5em; max-width: 100%;
    margin: auto;
@@ -20,10 +21,9 @@ table#gpl-compat-matrix td, table#gpl-compat-matrix th {
 }
 table#gpl-compat-matrix {
    display: block;
-   width: 100%;
    overflow: auto;
    padding: .1em;
-   margin: auto;
+   margin: 2.5em auto 1.5em;
    border-collapse: collapse;
    border: 2px solid black;
 }
@@ -37,8 +37,13 @@ table#gpl-compat-matrix td.mok { background-color: #e4ffcc; }
 table#gpl-compat-matrix td.nok { background-color: #dddddd; }
 th.gpl-matrix-license { text-align: right; }
 tr.gpl-matrix-use-type { border-top: 2px solid black; }
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
 -->
-<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--#if expr="$RTL_SCRIPT = yes" -->
 <!--
 th.gpl-matrix-license { text-align: left; }
 -->
@@ -51,12 +56,58 @@ th.gpl-matrix-license { text-align: left; }
 
 <!--#include virtual="/licenses/po/gpl-faq.translist" -->
 <!--#include virtual="/server/banner.fr.html" -->
-<h2>Foire aux questions sur les licences GNU</h2>
+<h2 class="c">Foire aux questions sur les licences GNU</h2>
 
-<!--#include virtual="/licenses/fsf-licensing.fr.html" -->
-<h3>Table des matières</h3>
+<div class="toc">
+<h3 class="no-display">Table des matières</h3>
+<!--#set var='CLOSE' value='</b></a>' -->
+<ul>
+  <li><!--#set var='ANCHOR' value='<a href="#basics"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Questions de base sur le projet GNU, la Fondation pour le logiciel libre et
+ses licences<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#understanding"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Compréhension générale des licences GNU<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#licensing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Utiliser les licences GNU pour vos programmes<!--#echo encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#distributing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Distribution de programmes régis par les licences GNU<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#using-programs"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Utiliser des programmes sous licences GNU pour écrire d'autres programmes<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#combining"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Combiner un travail avec du code sous licence GNU<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#violations"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+Questions sur les violations des licences GNU<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+</ul>
+<hr class="thin" />
 
-  <h4>Questions de base sur le projet GNU, la Fondation pour le logiciel libre et
+  <h4 id="basics">Questions de base sur le projet GNU, la Fondation pour le logiciel libre et
 ses licences</h4>
 
   <ul>
@@ -102,7 +153,7 @@ title="Affero General Public License">AGPL</abbr>v3 comme licence
 distincte ?</a></li>
   </ul>
 
-  <h4>Compréhension générale des licences GNU</h4>
+  <h4 id="understanding">Compréhension générale des licences GNU</h4>
 
   <ul>
     <li><a href="#WhyDoesTheGPLPermitUsersToPublishTheirModifiedVersions">Pourquoi
@@ -284,7 +335,7 @@ code source aux utilisateurs qui interagissent avec ce code ?</a></li>
 
   </ul>
 
-  <h4>Utiliser les licences GNU pour vos programmes</h4>
+  <h4 id="licensing">Utiliser les licences GNU pour vos programmes</h4>
 
   <ul>
     <li><a href="#v3HowToUpgrade">Comment passer de la (L)GPLv2 à la (L)GPLv3 ?</a></li>
@@ -314,12 +365,11 @@ pour économiser de l'espace ?</a></li>
 de façon à le distribuer sous GPL ?</a></li>
   
     <li><a href="#WhatIfSchool">Et si mon école décidait de mettre mon programme
-dans son propre logiciel privateur ? </a><a href="#TransNote1"
-id="TransNote1-rev"><sup>a</sup></a></li>
+dans son propre logiciel privateur ?</a></li>
 
     <li><a href="#ReleaseUnderGPLAndNF">Je voudrais publier sous GNU GPL un
 programme que j'ai écrit, mais j'aimerais utiliser le même code dans un
-programme non libre</a>.</li>
+programme non libre.</a></li>
   
     <li><a href="#CanDeveloperThirdParty">Le développeur d'un programme qui l'a
 distribué sous GPL peut-il ensuite établir avec un tiers une licence pour
@@ -373,7 +423,7 @@ interactives qui ne sont pas de nature visuelle. Comment puis-je me
 conformer à l'exigence de « mentions légales appropriées » de la GPLv3 ?</a></li>
   </ul>
 
-  <h4>Distribution de programmes régis par les licences GNU</h4>
+  <h4 id="distributing">Distribution de programmes régis par les licences GNU</h4>
 
   <ul>
     <li><a href="#ModifiedJustBinary">Puis-je publier une version modifiée d'un
@@ -508,7 +558,7 @@ d'installation définies par la GPLv3 ne sont pas tenus de fournir un
 support » ?</a></li>
   </ul>
 
-  <h4>Utiliser des programmes sous licences GNU pour écrire d'autres programmes</h4>
+  <h4 id="using-programs">Utiliser des programmes sous licences GNU pour écrire d'autres programmes</h4>
 
   <ul>
     <li><a href="#GPLAndNonfreeOnSameMachine">Puis-je avoir un programme régi par la
@@ -548,7 +598,7 @@ offrir ?</a></li>
 la bibliothèque d'exécution <i>(runtime)</i> de GCC ?</a></li>
   </ul>
 
-  <h4>Combiner un travail avec du code sous licence GNU</h4>
+  <h4 id="combining">Combiner un travail avec du code sous licence GNU</h4>
 
   <ul>
     <li><a href="#v2v3Compatibility">La GPLv3 est-elle compatible avec la
@@ -593,7 +643,7 @@ votre programme sous la GPL amoindrie ?</a></li>
     <li><a href="#WillYouMakeAnException">L'utilisation sous GPL d'un certain
 programme GNU ne cadre pas avec notre projet de réalisation d'un logiciel
 privateur. Pourriez-vous faire une exception pour nous? Cela augmenterait le
-nombre d'utilisateurs de ce programme</a>.</li>
+nombre d'utilisateurs de ce programme.</a></li>
   
     <li><a href="#IfInterpreterIsGPL">Si un interpréteur de langage de programmation
 est publié sous GPL, cela veut-il dire que les programmes destinés à être
@@ -684,7 +734,7 @@ code source régi par la GPL dans de la documentation qui est sous une
 licence incompatible avec la GPL ?</a></li>
   </ul>
 
-  <h4>Questions sur les violations des licences GNU</h4>
+  <h4 id="violations">Questions sur les violations des licences GNU</h4>
 
   <ul>
     <li><a href="#ReportingViolation">Que dois-je faire si je découvre une violation
@@ -721,9 +771,11 @@ utilisateur qui n'exécuterait que les logiciels signés de la
 première. Est-ce une violation de la GPLv3 ?</a></li>
   </ul>
 
-<hr />
+<hr class="no-display" />
+</div>
 
-<dl>
+<!--#include virtual="/licenses/fsf-licensing.fr.html" -->
+<dl class="article reduced-width">
 
 <dt id="WhatDoesGPLStandFor">Que veut dire « GPL » ? <span class="anchor-reference-id">(<a
 href="#WhatDoesGPLStandFor" >#WhatDoesGPLStandFor</a>)</span></dt>
@@ -908,8 +960,8 @@ Vous n'êtes pas obligé de revendiquer un copyright sur vos
 modifications. Dans la plupart des pays, cependant, ce copyright vous est
 attribué par défaut, automatiquement. Par conséquent, si vous ne voulez pas
 que vos modifications soient sous copyright, vous devrez les mettre dans le
-domaine public de manière explicite. <a id="TransNote2-rev"
-href="#TransNote2"><sup>b</sup></a></p>
+domaine public de manière explicite. <a id="TransNote1-rev"
+href="#TransNote1"><sup>a</sup></a></p>
 
 <p>Que vous revendiquiez ou non un copyright sur vos modifications, vous devrez
 publier la version modifiée, en entier, sous la GPL (<a
@@ -1305,7 +1357,7 @@ approprié à votre programme. Si tout le monde ne peut pas distribuer le code
 source des bibliothèques que vous voulez lier, vous devrez supprimer le
 texte entre accolades ; sinon, enlevez juste les accolades.</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[years]</var> <var>[name of copyright holder]</var></p>
 
 <p>This program is free software; you can redistribute it and/or modify it
@@ -1330,7 +1382,7 @@ license]</var>, the licensors of this Program grant you additional
 permission to convey the resulting work.  {Corresponding Source for a
 non-source form of such a combination shall include the source code for the
 parts of <var>[name of library]</var> used as well as that of the covered
-work.} <a href="#TransNote3" id="TransNote3-rev"><sup>c</sup></a></p>
+work.} <a href="#TransNote2" id="TransNote2-rev"><sup>b</sup></a></p>
 </blockquote>
 
 <p>Si vous utilisez la GPLv2, vous pouvez ajouter votre propre exception aux
@@ -1340,7 +1392,7 @@ approprié à votre programme. Si tout le monde ne peut pas distribuer le code
 source des bibliothèques que vous voulez lier, vous devrez supprimer le
 texte entre accolades ; sinon, enlevez juste les accolades.</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[years]</var> <var>[name of copyright holder]</var></p>
 
 <p>This program is free software; you can redistribute it and/or modify it
@@ -1377,8 +1429,8 @@ program]</var> are not obligated to grant this special exception for their
 modified versions; it is their choice whether to do so.  The GNU General
 Public License gives permission to release a modified version without this
 exception; this exception also makes it possible to release a modified
-version which carries forward this exception. <a href="#TransNote4"
-id="TransNote4-rev"><sup>d</sup></a></p>
+version which carries forward this exception. <a href="#TransNote3"
+id="TransNote3-rev"><sup>c</sup></a></p>
 </blockquote></dd>
 
 
@@ -1410,7 +1462,8 @@ sont généralement PAS autorisés à signer de telles renonciations).</p></dd>
 
 
 <dt id="WhatIfSchool">Et si mon école décidait de mettre mon programme dans son propre logiciel
-privateur ? <span class="anchor-reference-id">(<a href="#WhatIfSchool"
+privateur ?<a href="#TransNote4" id="TransNote4-rev"><sup>d</sup></a> <span
+class="anchor-reference-id">(<a href="#WhatIfSchool"
 >#WhatIfSchool</a>)</span></dt>
 <dd><p>
 De nombreuses universités essaient aujourd'hui d'attirer des fonds en
@@ -1899,7 +1952,7 @@ class="anchor-reference-id">(<a href="#LinkingOverControlledInterface"
 Ajoutez ce texte à l'avis de licence de chaque fichier du paquet, à la fin
 du texte qui dit que le fichier est distribué sous la licence GNU GPL :</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Linking ABC statically or dynamically with other modules is making a
 combined work based on ABC.  Thus, the terms and conditions of the GNU
 General Public License cover the whole combination.</p>
@@ -2659,7 +2712,7 @@ href="mailto:licensing@gnu.org">licensing@gnu.org</a>&gt;.</p>
 de chaque fichier du paquet (dans la mesure du possible), après le texte qui
 dit que le fichier est distribué sous la GNU GPL :</p>
 
-<blockquote><p>
+<blockquote class="emph-box"><p>
 As a special exception, if you create a document which uses this font, and
 embed this font or unaltered portions of this font into the document, this
 font does not by itself cause the resulting document to be covered by the
@@ -2703,7 +2756,8 @@ termes incompatibles), comme indiqué dans le diagramme ci-dessous.</p>
 
 <p>Voici une exception pour le code JavaScript qui fait cela :</p>
 
-<blockquote><p>As a special exception to the GPL, any HTML file which merely makes function
+<blockquote class="emph-box"><p>
+As a special exception to the GPL, any HTML file which merely makes function
 calls to this code, and for that purpose includes it by reference shall be
 deemed a separate work for copyright law purposes.  In addition, the
 copyright holders of this code give you permission to combine this code with
@@ -2780,7 +2834,7 @@ n'approuvons pas le résultat comme juridiquement valide et contractuel.</p>
   <p>Une traduction non approuvée n'a pas de valeur juridique et doit le déclarer
 explicitement. Cela doit être écrit comme suit :</p>
 
-  <blockquote><p>
+  <blockquote class="emph-box"><p>
     This translation of the GPL is informal, and not officially approved by the
 Free Software Foundation as valid.  To be completely sure of what is
 permitted, refer to the original GPL (in English).<br />
@@ -3692,7 +3746,9 @@ typiques qui relient les sources entre elles au moment de la compilation ou
 de l'exécution du code.</p>
 
 <p>Dans la matrice de compatibilité, chaque affirmation concernant la GPLv3
-s'applique aussi à l'AGPLv3.</p>
+s'applique aussi à l'AGPLv3.</p></dd>
+
+</dl>
 
 <p><a href="#matrix-skip-target">Sauter la matrice de compatibilité</a></p>
 
@@ -3917,9 +3973,7 @@ qui ne concernent pas ce cas.</p>
 devez dans ce cas transmettre le projet sous les termes de la GPLv3 qui,
 elle, permet cette combinaison.</p>
 
-<div id="matrix-skip-target"></div></dd>
-
-</dl>
+<div id="matrix-skip-target"></div>
 
 <div class="translators-notes">
 
@@ -3927,16 +3981,12 @@ elle, permet cette combinaison.</p>
 <hr /><b>Notes de traduction</b><ol id="translator-notes-alpha">
 <li><a id="TransNote1" href="#TransNote1-rev"
 class="nounderline">&#8593;</a> 
-Autre traduction de <i>proprietary</i> : propriétaire.</li>
-
-<li><a id="TransNote2" href="#TransNote2-rev"
-class="nounderline">&#8593;</a> 
 L'équivalent français du copyright est le droit d'auteur, mais il en diffère
 de manière significative. En particulier, le droit d'auteur ne permet pas de
 mettre volontairement une création dans le domaine public ; l'auteur gardera
 entre autres ses droits moraux, qui sont inaliénables.</li>
 
-<li><a id="TransNote3" href="#TransNote3-rev"
+<li><a id="TransNote2" href="#TransNote2-rev"
 class="nounderline">&#8593;</a> 
 Traduction non officielle (le choix des termes est basé sur une <a
 href="https://inno3.fr/sites/default/files/2020-04/gpl-french.pdf">traduction
@@ -3972,7 +4022,7 @@ source, la Source Correspondante devra inclure le code source des parties de
 <var>[nom de la bibliothèque]</var> utilisées ainsi que celui de la création
 régie}.</li>
 
-<li><a id="TransNote4" href="#TransNote4-rev"
+<li><a id="TransNote3" href="#TransNote3-rev"
 class="nounderline">&#8593;</a> 
 Traduction non officielle :<br/>
 &nbsp;&nbsp;&nbsp;
@@ -4004,6 +4054,10 @@ particulière pour leurs versions modifiées ; ils leur appartient de le faire
 ou non. La <i>GNU General Public License</i> donne la permission de publier
 une version modifiée sans cette exception ; cette exception rend également
 possible de publier une version modifiée qui perpétue cette exception.</li>
+
+<li><a id="TransNote4" href="#TransNote4-rev"
+class="nounderline">&#8593;</a> 
+Autre traduction de <i>proprietary</i> : propriétaire.</li>
 
 <li><a id="TransNote5" href="#TransNote5-rev"
 class="nounderline">&#8593;</a> 
@@ -4153,7 +4207,7 @@ href="mailto:trad-gnu@april.org">trad-gnu@april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2021/11/28 10:04:26 $
+$Date: 2021/12/28 21:29:59 $
 
 <!-- timestamp end -->
 </p>

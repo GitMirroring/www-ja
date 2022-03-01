@@ -80,18 +80,32 @@ navigation</span></a> <a id="less-links" href="#content"><b>Skip</b></a>
 <li id="tabSoftware"><a href="/software/software.html">SOFTVER</a></li>
 
 <!--#endif -->
-<!--#if expr="$REQUEST_URI = /^\/(doc|manual)\//" -->
-<li id="tabDoc" class="active">
+<!--#if expr="$REQUEST_URI = /^\/distros\//" -->
+<li id="tabDistros" class="active">
     
     <!--#echo encoding="none" var="MARK_START" -->
-<a href="/doc/doc.html">DOKUMENTACIJA</a>
+<a href="/distros/distros.html">DISTROS</a>
     
     
   <!--#echo encoding="none" var="MARK_END" -->
 </li>
 
   <!--#else -->
-<li id="tabDoc"><a href="/doc/doc.html">DOKUMENTACIJA</a></li>
+<li id="tabDistros"><a href="/distros/distros.html">DISTROS</a></li>
+
+<!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/(doc|manual)\//" -->
+<li id="tabDoc" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/doc/doc.html">DOCS</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabDoc"><a href="/doc/doc.html">DOCS</a></li>
 
 <!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/proprietary\//" -->
@@ -136,6 +150,20 @@ navigation</span></a> <a id="less-links" href="#content"><b>Skip</b></a>
 <li id="tabArt"><a href="/graphics/graphics.html">GNU&nbsp;UMJETNOST</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/(fun|music)\//" -->
+<li id="tabFun" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/fun/humor.html">FUN</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabFun"><a href="/fun/humor.html">FUN</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/people\//" -->
 <li id="tabPeople" class="active">
     
@@ -150,9 +178,9 @@ navigation</span></a> <a id="less-links" href="#content"><b>Skip</b></a>
 <li id="tabPeople"><a href="/people/people.html">GNU&nbsp;TKO&nbsp;JE&nbsp;TKO?</a></li>
 
   <!--#endif -->
-<li><a href="/server/sitemap.html">MAPA</a></li>
-  <li><a href="//directory.fsf.org">DIREKTORIJ&nbsp;SOFTVERA</a></li>
+<li><a href="//directory.fsf.org">DIREKTORIJ&nbsp;SOFTVERA</a></li>
   <li><a href="https://h-node.org/">HARDWARE</a></li>
+  <li><a href="/server/sitemap.html">SITEMAP</a></li>
  </ul>
  <div style="clear: both"></div>
 </div>

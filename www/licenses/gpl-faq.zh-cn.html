@@ -8,6 +8,7 @@
 <title>GNU许可证常见问题 - GNU工程 - 自由软件基金会</title>
 <style type="text/css" media="screen">
 <!--
+ul .emph-box { padding-top: .7em; }
 #template-diagram {
    width: 37.5em; max-width: 100%;
    margin: auto;
@@ -19,10 +20,9 @@ table#gpl-compat-matrix td, table#gpl-compat-matrix th {
 }
 table#gpl-compat-matrix {
    display: block;
-   width: 100%;
    overflow: auto;
    padding: .1em;
-   margin: auto;
+   margin: 2.5em auto 1.5em;
    border-collapse: collapse;
    border: 2px solid black;
 }
@@ -36,8 +36,13 @@ table#gpl-compat-matrix td.mok { background-color: #e4ffcc; }
 table#gpl-compat-matrix td.nok { background-color: #dddddd; }
 th.gpl-matrix-license { text-align: right; }
 tr.gpl-matrix-use-type { border-top: 2px solid black; }
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
 -->
-<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
+<!--#if expr="$RTL_SCRIPT = yes" -->
 <!--
 th.gpl-matrix-license { text-align: left; }
 -->
@@ -50,12 +55,57 @@ th.gpl-matrix-license { text-align: left; }
 
 <!--#include virtual="/licenses/po/gpl-faq.translist" -->
 <!--#include virtual="/server/banner.zh-cn.html" -->
-<h2>GNU许可证常见问题</h2>
+<h2 class="c">GNU许可证常见问题</h2>
 
-<!--#include virtual="/licenses/fsf-licensing.zh-cn.html" -->
-<h3>目录</h3>
+<div class="toc">
+<h3 class="no-display">目录</h3>
+<!--#set var='CLOSE' value='</b></a>' -->
+<ul>
+  <li><!--#set var='ANCHOR' value='<a href="#basics"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+关于GNU工程、自由软件基金会及其许可证的基本问题<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#understanding"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+关于理解GNU许可证的一般性问题<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#licensing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+为你的程序选择GNU许可证<!--#echo encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#distributing"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+发布按照GNU许可证授权的程序<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#using-programs"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+在编写其他程序时，使用GNU许可证的软件<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#combining"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+作品中结合有按照GNU许可证发布的源代码<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+  <li><!--#set var='ANCHOR' value='<a href="#violations"><b>' -->
+<!--#echo
+encoding='none' var='ANCHOR' -->
+违反GNU许可证的相关问题<!--#echo
+encoding='none' var='CLOSE' -->
+</li>
+</ul>
+<hr class="thin" />
 
-  <h4>关于GNU工程、自由软件基金会及其许可证的基本问题</h4>
+  <h4 id="basics">关于GNU工程、自由软件基金会及其许可证的基本问题</h4>
 
   <ul>
     <li><a href="#WhatDoesGPLStandFor">&ldquo;GPL&rdquo;代表什么？</a></li>
@@ -88,7 +138,7 @@ href="#AssignCopyright">为什么FSF要求对FSF有版权软件的贡献者把�
     <li><a href="#SeparateAffero">为什么要专门写一个GNU Affero GPLv3作为单独的许可证？</a></li>
   </ul>
 
-  <h4>关于理解GNU许可证的一般性问题</h4>
+  <h4 id="understanding">关于理解GNU许可证的一般性问题</h4>
 
   <ul>
     <li><a
@@ -208,7 +258,7 @@ href="#AGPLv3ServerAsUser">如果一个网络客户端程序按照AGPLv3发布�
 
   </ul>
 
-  <h4>为你的程序选择GNU许可证</h4>
+  <h4 id="licensing">为你的程序选择GNU许可证</h4>
 
   <ul>
     <li><a href="#v3HowToUpgrade">如何从(L)GPLv2升级到(L)GPLv3？</a></li>
@@ -268,7 +318,7 @@ href="#v3InternationalDisclaimers">GPLv3的免责声明好像专门针对美国�
 href="#NonvisualLegalNotices">我的程序带有天然不可见的用户交互界面。我该如何遵守GPLv3要求的适当的法律声明？</a></li>
   </ul>
 
-  <h4>发布按照GNU许可证授权的程序</h4>
+  <h4 id="distributing">发布按照GNU许可证授权的程序</h4>
 
   <ul>
     <li><a href="#ModifiedJustBinary">我可否只发布GPL程序修改版的二进制形式？</a></li>
@@ -349,7 +399,7 @@ href="#SourceInCVS">如果我在FTP服务器上发布二进制而同时提供了
 href="#SupportService">按照GPLv3提供安装信息的人不需要为产品提供&ldquo;技术支持服务&rdquo;。你是指什么样的&ldquo;技术支持服务&rdquo;？</a></li>
   </ul>
 
-  <h4>在编写其他程序时，使用GNU许可证的软件</h4>
+  <h4 id="using-programs">在编写其他程序时，使用GNU许可证的软件</h4>
 
   <ul>
     <li><a href="#GPLAndNonfreeOnSameMachine">我是否可以在同一个电脑上使用一个GPL程序和另一个无关的非自由程序？</a></li>
@@ -377,7 +427,7 @@ href="#AGPLv3CorrespondingSource">根据AGPLv3，当我修改一个符合第13�
     <li><a href="#LibGCCException">哪里可以了解更多关于GCC运行库例外的详情？</a></li>
   </ul>
 
-  <h4>作品中结合有按照GNU许可证发布的源代码</h4>
+  <h4 id="combining">作品中结合有按照GNU许可证发布的源代码</h4>
 
   <ul>
     <li><a href="#v2v3Compatibility">GPLv3和GPLv2兼容吗？</a></li>
@@ -460,7 +510,7 @@ href="#ManyDifferentLicenses">我写的应用连接了许多不同的部件，�
     <li><a href="#SourceCodeInDocumentation">我是否可以在和GPL不兼容的文档里使用GPL软件源代码的片段？</a></li>
   </ul>
 
-  <h4>违反GNU许可证的相关问题</h4>
+  <h4 id="violations">违反GNU许可证的相关问题</h4>
 
   <ul>
     <li><a href="#ReportingViolation">如果发现可能违反GPL的情况，我应该怎么做？</a></li>
@@ -485,9 +535,11 @@ href="#LaptopLoan">如果有人在电脑上安装了GPL软件，然后把电脑�
 >假定两个公司企图规避安装信息的要求，一个公司发布签名软件，另一个公司发布用户产品，该产品只能运行第一个公司的签名软件。这个是否违反GPLv3？</a></li>
   </ul>
 
-<hr />
+<hr class="no-display" />
+</div>
 
-<dl>
+<!--#include virtual="/licenses/fsf-licensing.zh-cn.html" -->
+<dl class="article reduced-width">
 
 <dt id="WhatDoesGPLStandFor">&ldquo;GPL&rdquo;代表什么？<span class="anchor-reference-id">(<a
 href="#WhatDoesGPLStandFor" >#WhatDoesGPLStandFor</a>)</span></dt>
@@ -800,7 +852,7 @@ href="#GPLIncompatibleLibs" >#GPLIncompatibleLibs</a>)</span></dt>
 
 <p>如果你使用的是GPLv3，那么你可以按照第7节的描述做出额外授权来达到这个目的。以下的许可证声明就是一个例子。你必须把括号里的内容换成适合你的程序的内容。如果不是所有的人都能发布你想要连接的库的源代码，那么你应当删去括号内的文字；否则，你只需去掉括号就行。</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[年份]</var> <var>[版权持有者的名字]</var></p>
 
 <p>本软件是自由软件；你可以按照由自由软件基金会发布的GNU通用公共许可证来再发布该软件或者修改该软件；你可以使用该许可证的第3版，或者（作为可选项）使用该许可证的任何更新版本。</p>
@@ -816,7 +868,7 @@ href="#GPLIncompatibleLibs" >#GPLIncompatibleLibs</a>)</span></dt>
 
 <p>如果你使用的是GPLv2，那么你可以提供你自己的许可证例外。以下的许可证声明就是一个例子。同样地，你必须把括号里的内容换成适合你的程序的内容。如果不是所有的人都能发布你想要连接的库的源代码，那么你应当删去括号内的文字；否则，你只需去掉括号就行。</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>Copyright (C) <var>[年份]</var> <var>[版权持有者的名字]</var></p>
 
 <p>本软件是自由软件；你可以按照由自由软件基金会发布的GNU通用公共许可证来再发布该软件或者修改该软件；你可以使用该许可证的第2版，或者（作为可选项）使用该许可证的任何更新版本。</p>
@@ -1099,7 +1151,7 @@ href="#LinkingOverControlledInterface"
 <dd><p>
 请把以下文字添加到你发布的每个文件的许可证声明里，文字的最后说此文件以GNU GPL发布：</p>
 
-<blockquote>
+<blockquote class="emph-box">
 <p>把其他模块静态或动态地和ABC连接都构成基于ABC的组合作品。因此，整个组合都遵循GNU通用公共许可证的条款。</p>
 
 <p>作为一个特例，ABC的版权持有者允许你将ABC和自由软件或以GNU
@@ -1507,7 +1559,7 @@ href="mailto:licensing@gnu.org">licensing@gnu.org</a>。</p>
 
 <p>要使用该例外，请在软件包（最大的范围内）的每个文件的许可证声明前添加以下文字，在文字的最后说明此文件使用 GNU GPL 授权发布：</p>
 
-<blockquote><p>
+<blockquote class="emph-box"><p>
 作为例外，如果你的文档使用了这个字体，并且将字体或部分字体没有改变地嵌入到文档中，那么，该字体本身并不导致此文档就是要遵循 GNU GPL
 许可证。不过，此例外并不排除该文档可能需要遵循 GNU GPL
 的其他理由。如果你修改了该字体，那么你也可以此例外推广到心版本的字体，但是这并不是强制的。如果你不想这么做，那么你可以把这个例外在你的版本里删掉。
@@ -1531,7 +1583,8 @@ copyleft。因为模板会和用户数据结合在一起，所以模板+用户�
 
 <p>以下是针对此类 JavaScript 代码做的例外示范：</p>
 
-<blockquote><p>作为 GPL 的一个特定例外，任何 HTML
+<blockquote class="emph-box"><p>
+作为 GPL 的一个特定例外，任何 HTML
 文件，如果仅仅是调用了该代码，并因此作为引用包含了该代码，那么该文件就应该按照版权法的考虑作为一个独立的作品。另外，此代码的版权持有者授权你可以将该代码和按照
 GNU GPL 许可证发布的自由软件库组合在一起。你可以按照 GNU GPL 条款复制和发布此代码，可以按照 LGPL
 条款复制和发布自由软件库。如果你修改了该代码，那么你可以将此例外扩展到你的修改版，但是这不是必须的。如果你不想这么做，那么请在修改版中将此例外声明删除。
@@ -1570,7 +1623,7 @@ href="#NonFreeTools" >#NonFreeTools</a>)</span></dt>
 
   <p>未被批准的翻译没有法律效力，而且它必须明确陈述这一点。它可以这样说：</p>
 
-  <blockquote><p>
+  <blockquote class="emph-box"><p>
     本 GPL 翻译文档是非正式的，而且也没有被自由软件基金会正式批准为有效文件。要完全确定授权内容，请参考 GPL （英文）原稿。
   </p></blockquote>
 
@@ -2060,7 +2113,9 @@ href="#AllCompatibility" >#AllCompatibility</a>)</span></dt>
 时，我们是指：你从一个软件取了一部分代码，改或不改都行，然后把它添加到你的程序中构成一个作品。&ldquo;使用库&rdquo;
 是指：你没有直接复制源代码，而是在编译或运行时通过连接、导入或其他典型的机制把软件绑定在一起。</p>
 
-<p>表格中有 GPLv3 的地方, 其兼容性的陈述对 AGPLv3 也适用。</p>
+<p>表格中有 GPLv3 的地方, 其兼容性的陈述对 AGPLv3 也适用。</p></dd>
+
+</dl>
 
 <p><a href="#matrix-skip-target">跳过兼容性表格</a></p>
 
@@ -2234,9 +2289,7 @@ GPLv2 来输送。</p>
 
 <p id="compat-matrix-footnote-9">9: 由于 GPLv2 不允许和 LGPLv3 组合，所以此时你必须按照 GPLv3 的条款输送项目的代码，GPLv3 允许该组合。</p>
 
-<div id="matrix-skip-target"></div></dd>
-
-</dl>
+<div id="matrix-skip-target"></div>
 
 <div class="translators-notes">
 
@@ -2306,7 +2359,7 @@ href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2019-2021�
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2021/11/24 09:34:53 $
+$Date: 2021/12/28 15:00:46 $
 
 <!-- timestamp end -->
 </p>
