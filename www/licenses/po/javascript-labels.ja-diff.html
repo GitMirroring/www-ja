@@ -11,22 +11,22 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.86</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.96</strong></del></span> <span class="inserted"><ins><em>1.97</em></ins></span> --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;title&gt;JavaScript License Web Labels - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/licenses/po/javascript-labels.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-
+<span class="inserted"><ins><em>&lt;div class="reduced-width"&gt;</em></ins></span>
 &lt;h2&gt;JavaScript License Web Labels&lt;/h2&gt;
+<span class="inserted"><ins><em>&lt;div class="thin"&gt;&lt;/div&gt;</em></ins></span>
 
 &lt;p&gt;If you are a webmaster deploying minified JavaScript on a site,
 here's a method for stating their licenses and source code locations
 without altering the minified files themselves.  It's especially helpful in cases where
 the JavaScript is under one of the GNU licenses, but does not include
-the <span class="removed"><del><strong>exception</strong></del></span> <span class="inserted"><ins><em>additional permission</em></ins></span> proposed in <span class="removed"><del><strong>&lt;a href="/philosophy/javascript-trap.html#AppendixA"&gt; Appendix A</strong></del></span> <span class="inserted"><ins><em>Section 3.2</em></ins></span> of
-<span class="removed"><del><strong>&ldquo;The</strong></del></span> <span class="inserted"><ins><em>&lt;em&gt;&lt;a
-href="/software/librejs/free-your-javascript.html"&gt;Setting Your</em></ins></span>
-JavaScript <span class="removed"><del><strong>Trap.&rdquo;&lt;/a&gt;
-&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>Free&lt;/a&gt;&lt;/em&gt;, by Loic Duros.&lt;/p&gt;</em></ins></span>
+the additional permission proposed in Section 3.2 of &lt;em&gt;&lt;a
+href="/software/librejs/free-your-javascript.html"&gt;Setting Your
+JavaScript Free&lt;/a&gt;&lt;/em&gt;, by Loic Duros.&lt;/p&gt;
 
 &lt;p&gt;The JavaScript license web labels method is meant for files of
 minified JavaScript code.  This method complies with the relevant
@@ -46,8 +46,8 @@ license notices.  Omitting those notices creates uncertainty about
 these files legal status.&lt;/p&gt;
 
 &lt;p&gt;The web labels method is not applicable to inline JavaScript
-included directly in HTML pages &mdash; their license information
-should be &lt;a <span class="removed"><del><strong>href="/philosophy/javascript-trap.html#AppendixA"&gt; stated</strong></del></span> <span class="inserted"><ins><em>href="/software/librejs/free-your-javascript.html"&gt;stated</em></ins></span>
+included directly in HTML <span class="removed"><del><strong>pages &mdash; their</strong></del></span> <span class="inserted"><ins><em>pages&mdash;their</em></ins></span> license information
+should be &lt;a href="/software/librejs/free-your-javascript.html"&gt;stated
 directly in those pages&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;For more
@@ -78,7 +78,7 @@ number and whether or not the file is licensed under later versions of
 the license.  Good license identifiers and their associated links
 are:&lt;/p&gt;
 
-&lt;ul&gt;
+&lt;ul class="columns"&gt;
 &lt;li&gt;&lt;a href="/licenses/gpl-2.0.html"&gt;GNU-GPL-2.0-or-later&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="/licenses/gpl-3.0.html"&gt;GNU-GPL-3.0-or-later&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="/licenses/lgpl-2.1.html"&gt;GNU-LGPL-2.1-or-later&lt;/a&gt;&lt;/li&gt;
@@ -88,14 +88,14 @@ are:&lt;/p&gt;
 &lt;li&gt;&lt;a href="http://directory.fsf.org/wiki/License:BSD_3Clause"&gt;Modified-BSD&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="http://creativecommons.org/publicdomain/zero/1.0/legalcode"&gt;CC0-1.0-only&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="http://www.jclark.com/xml/copying.txt"&gt;Expat&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="http://www.mozilla.org/MPL/2.0"&gt;MPL-2.0-or-later&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.mozilla.org/en-US/MPL/2.0/"&gt;MPL-2.0-or-later&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;The third cell provides a link to the JavaScript's source code.
 The source code file can be a single, unminified JavaScript file, a
 &lt;code&gt;.tar.gz&lt;/code&gt; archive, or a &lt;code&gt;.zip&lt;/code&gt; archive.  If a source archive includes
 multiple JavaScript files, the archive must include a file named
-&lt;code&gt;00-INDEX&lt;/code&gt; that lists the order in which <span class="removed"><del><strong>individiual</strong></del></span> <span class="inserted"><ins><em>individual</em></ins></span> source files
+&lt;code&gt;00-INDEX&lt;/code&gt; that lists the order in which individual source files
 should be concatenated to produce a single file that's
 equivalent to what's hosted on the site.  If the JavaScript as it's
 served from the site, and linked from the first cell, is already in
@@ -106,7 +106,7 @@ one JavaScript file: a minified version of jQuery 1.7, distributed
 under the Expat license.  The table lists the file with corresponding
 license information and a link to full source code:&lt;/p&gt;
 
-&lt;pre&gt;&lt;code&gt;&lt;table id=&quot;jslicense-labels1&quot;&gt;
+&lt;pre class="emph-box"&gt;&lt;code&gt;&lt;table id=&quot;jslicense-labels1&quot;&gt;
 
 &lt;tr&gt;
 &lt;td&gt;&lt;a href=&quot;/js/jquery-1.7.min.js&quot;&gt;jquery-1.7.min.js&lt;/a&gt;&lt;/td&gt;
@@ -130,7 +130,7 @@ the labels page described above.  Mark this link with the
 attribute &lt;code&gt;rel=&quot;jslicense&quot;&lt;/code&gt;, so that automated tools can
 find it.  For example, your final link might look like this:&lt;/p&gt;
 
-&lt;pre&gt;&lt;code&gt;&lt;a href=&quot;/about/javascript&quot; rel=&quot;jslicense&quot;&gt;JavaScript license information&lt;/a&gt;
+&lt;pre class="emph-box"&gt;&lt;code&gt;&lt;a href=&quot;/about/javascript&quot; rel=&quot;jslicense&quot;&gt;JavaScript license information&lt;/a&gt;
 &lt;/code&gt;&lt;/pre&gt;
 
 &lt;p&gt;This link can be small, but it should be clearly visible to people
@@ -145,10 +145,11 @@ free software licenses, but we can't say with certainty that they will
 comply with all of them.  As always, please make sure you understand
 and follow the license conditions of any free software you
 distribute.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -166,19 +167,19 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND <span class="removed"><del><strong>3.0 US.</strong></del></span> <span class="inserted"><ins><em>4.0.</em></ins></span>  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -193,23 +194,21 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2015</strong></del></span> <span class="inserted"><ins><em>2015, 2017, 2018, 2019</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2012, 2015, <span class="removed"><del><strong>2021</strong></del></span> <span class="inserted"><ins><em>2022</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
-<span class="inserted"><ins><em>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
-Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
+href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2019/08/17 07:59:07 $
+$Date: 2022/03/13 15:01:23 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

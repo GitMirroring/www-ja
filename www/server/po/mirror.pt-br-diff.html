@@ -11,13 +11,15 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.87 --&gt;
+&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;title&gt;Using and Running Mirrors
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/server/po/mirror.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-
+&lt;div class="reduced-width" style="width:55em"&gt;
 &lt;h2&gt;Using and running mirrors&lt;/h2&gt;
+&lt;div class="thin"&gt;&lt;/div&gt;
 
 &lt;h3&gt;Downloading from mirrors&lt;/h3&gt;
 
@@ -34,8 +36,8 @@ main GNU server.&lt;/p&gt;
 
 &lt;h3&gt;Mirroring the GNU FTP server&lt;/h3&gt;
 
-&lt;p&gt;Mirroring the GNU FTP server requires approximately 63GB disk space
-(as of February&nbsp;2017).  You can rsync directly from ftp.gnu.org:&lt;/p&gt;
+&lt;p&gt;Mirroring the GNU FTP server requires approximately 121GB disk space
+(as of December&nbsp;2021).  You can rsync directly from ftp.gnu.org:&lt;/p&gt;
 
 &lt;pre class="emph-box"&gt;
 rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
@@ -49,80 +51,175 @@ access them via rsync with the same options as above:&lt;/p&gt;
 &lt;dl class="compact"&gt;
 &lt;dt&gt;Africa&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.ufs.ac.za/gnu&lt;/code&gt; (South Africa)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.marwan.ma/gnu/&lt;/code&gt; (Morocco)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.ufs.ac.za/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (South Africa)&lt;/p&gt;
 &lt;/dd&gt;
-
 &lt;dt&gt;North America&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;&lt;code&gt;rsync://gnu.mirror.iweb.com/gnu&lt;/code&gt; (Canada)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.sergal.org/gnu&lt;/code&gt; (Canada)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.its.dal.ca/gnu&lt;/code&gt; (Canada)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.csclub.uwaterloo.ca/gnu/&lt;/code&gt; (Canada)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://gnu.freemirror.org/gnu&lt;/code&gt; (Canada)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror2.evolution-host.com/gnu&lt;/code&gt; (Canada)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.sarata.com/gnu/&lt;/code&gt; (Arizona, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.keystealth.org/gnu/&lt;/code&gt; (California, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.ocf.berkeley.edu/gnu/&lt;/code&gt; (California, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.syringanetworks.net/gnu/&lt;/code&gt; (Idaho, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.team-cymru.com/gnu/&lt;/code&gt; (Illinois, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.leifrogers.com/gnu/gnu/&lt;/code&gt; (Indiana, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.tripadvisor.com/gnu/&lt;/code&gt; (Massachusetts, USA)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.clarkson.edu/gnu/&lt;/code&gt; (New York, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://rsync://mirror.0xem.ma/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://gnu.mirror.iweb.com/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.sergal.org/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.its.dal.ca/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.csclub.uwaterloo.ca/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://gnu.freemirror.org/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror2.evolution-host.com/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ <span class="inserted"><ins><em>value='&lt;code&gt;rsync://mirror.powerfly.ca/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'</em></ins></span>
+ value='&lt;code&gt;rsync://mirrors.sarata.com/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Arizona, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.keystealth.org/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (California, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirrors.ocf.berkeley.edu/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (California, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirrors.syringanetworks.net/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Idaho, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.team-cymru.com/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Illinois, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirror.leifrogers.com/gnu/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Indiana, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+ value='&lt;code&gt;rsync://mirrors.tripadvisor.com/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+ encoding='none' var='mirror' --&gt; (Massachusetts, USA)&lt;/p&gt;
 &lt;/dd&gt;
-
 &lt;dt&gt;South America&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.nbtelecom.com.br/gnu/&lt;/code&gt; (Brazil)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://gnu.c3sl.ufpr.br/gnu/ftp/&lt;/code&gt; (Brazil)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.cedia.org.ec/gnu&lt;/code&gt; (Ecuador)&lt;/p&gt;
-<span class="removed"><del><strong>&lt;p&gt;&lt;code&gt;rsync://espejito.fder.edu.uy/gnu&lt;/code&gt; (Uruguay)&lt;/p&gt;</strong></del></span>
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.nbtelecom.com.br/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Brazil)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://gnu.c3sl.ufpr.br/gnu/ftp/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Brazil)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.cedia.org.ec/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Ecuador)&lt;/p&gt;
 &lt;/dd&gt;
-
+&lt;dt&gt;Africa&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.marwan.ma/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Morocco)&lt;/p&gt;
+&lt;/dd&gt;
 &lt;dt&gt;Asia&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.ustc.edu.cn/gnu/&lt;/code&gt; (China)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.tuna.tsinghua.edu.cn/gnu/&lt;/code&gt; (China)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror-hk.koddos.net/gnu/&lt;/code&gt; (Hong Kong)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp.jaist.ac.jp/pub/GNU/&lt;/code&gt; (Japan)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.jre655.com/GNU&lt;/code&gt; (Japan)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp.kaist.ac.kr/gnu/&lt;/code&gt; (Korea)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.ossplanet.net/gnu&lt;/code&gt; (Taiwan)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.ustc.edu.cn/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (China)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.tuna.tsinghua.edu.cn/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (China)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror-hk.koddos.net/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Hong Kong)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.jaist.ac.jp/pub/GNU/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Japan)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.kaist.ac.kr/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Korea)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.ossplanet.net/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Taiwan)&lt;/p&gt;
 &lt;/dd&gt;
-
 &lt;dt&gt;Europe&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.kumi.systems/gnu/&lt;/code&gt; (Austria)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp.funet.fi/ftp/pub/gnu/prep/&lt;/code&gt; (Finland)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://rsync.cyberbits.eu/gnu/&lt;/code&gt; (France)&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;p&gt;&lt;code&gt;rsync://mirror.clientvps.com/gnu&lt;/code&gt; (Germany)&lt;/p&gt;</em></ins></span>
-&lt;p&gt;&lt;code&gt;rsync://de.freedif.org/gnu/&lt;/code&gt; (Germany)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp.fau.de/gnu&lt;/code&gt; (Germany)&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;p&gt;&lt;code&gt;rsync://ftp.halifax.rwth-aachen.de/gnu/&lt;/code&gt; (Germany)&lt;/p&gt;</em></ins></span>
-&lt;p&gt;&lt;code&gt;rsync://mirror.netcologne.de/gnu&lt;/code&gt; (Germany)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp.wrz.de/pub/gnu/&lt;/code&gt; (Germany)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://quantum-mirror.hu/gnu/&lt;/code&gt; (Hungary)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.mivocloud.com/gnu/&lt;/code&gt; (Moldova)&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;p&gt;&lt;code&gt;rsync://mirror.serverion.com/gnu&lt;/code&gt; (Netherlands)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.lyrahosting.com/gnu&lt;/code&gt; (Netherlands)&lt;/p&gt;</em></ins></span>
-&lt;p&gt;&lt;code&gt;rsync://ftp.snt.utwente.nl/gnu/&lt;/code&gt; (Netherlands)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.koddos.net/gnu&lt;/code&gt; (Netherlands)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://gnuftp.uib.no/gnuftp/&lt;/code&gt; (Norway)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.up.pt/pub/gnu/&lt;/code&gt; (Portugal)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.nav.ro/gnu&lt;/code&gt; (Romania)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.sbb.rs/gnu/&lt;/code&gt; (Serbia)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/&lt;/code&gt; (Sweden)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirrors.gethosted.online/gnu&lt;/code&gt; (UK)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/&lt;/code&gt; (UK)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/&lt;/code&gt; (Ukraine)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.kumi.systems/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Austria)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.funet.fi/ftp/pub/gnu/prep/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Finland)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://rsync.cyberbits.eu/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (France)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://de.freedif.org/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Germany)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.fau.de/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Germany)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.halifax.rwth-aachen.de/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Germany)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.netcologne.de/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Germany)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.wrz.de/pub/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Germany)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://quantum-mirror.hu/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Hungary)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.ihost.md/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Moldova)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.mivocloud.com/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Moldova)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.lyrahosting.com/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Netherlands)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.snt.utwente.nl/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Netherlands)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.koddos.net/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Netherlands)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://gnuftp.uib.no/gnuftp/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Norway)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.up.pt/pub/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Portugal)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.nav.ro/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Romania)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.sbb.rs/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Serbia)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Sweden)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  <span class="inserted"><ins><em>value='&lt;code&gt;rsync://depo.turkiye.linux.web.tr/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Turkey)&lt;/p&gt;    
+&lt;p&gt;&lt;!--#set var='mirror'</em></ins></span>
+  value='&lt;code&gt;rsync://mirrors.gethosted.online/gnu&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (UK)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (UK)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp-gnu-org.ip-connect.vn.ua/ftp.gnu.org/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Ukraine)&lt;/p&gt;
 &lt;/dd&gt;
-
-<span class="inserted"><ins><em>&lt;dt&gt;Oceania&lt;/dt&gt;
+&lt;dt&gt;Oceania&lt;/dt&gt;
 &lt;dd&gt;
-&lt;p&gt;&lt;code&gt;rsync://mirror.lagoon.nc/gnu/&lt;/code&gt; (New Caledonia)&lt;/p&gt;
-&lt;/dd&gt;</em></ins></span>
-
-
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.lagoon.nc/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (New Caledonia)&lt;/p&gt;
+&lt;/dd&gt;
 &lt;/dl&gt;
 
 &lt;h3 id="mirror-guidelines"&gt;Making your mirror public&lt;/h3&gt;
@@ -183,30 +280,77 @@ already have a valid signature, Let's Encrypt is a good place to get it.&lt;/p&g
 
 &lt;h3&gt;Mirroring the GNU Alpha release server&lt;/h3&gt;
 
-&lt;p&gt;ftp.gnu.org and other sites also offer alpha.gnu.org (around 10GB) for
-your mirroring pleasure:&lt;/p&gt;
+&lt;p&gt;ftp.gnu.org and other sites also offer alpha.gnu.org (around <span class="removed"><del><strong>10GB)</strong></del></span> <span class="inserted"><ins><em>55GB in
+January&nbsp;2022)</em></ins></span> for your mirroring pleasure:&lt;/p&gt;
 
 &lt;dl class="compact"&gt;
+
 &lt;dt&gt;North America&lt;/dt&gt;
-&lt;dd&gt;&lt;code&gt;rsync://ftp.gnu.org/alpha/&lt;/code&gt; (USA - primary site)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://mirrors.sarata.com/gnu-alpha/&lt;/code&gt; (USA - Arizona)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://gnualpha.freemirror.org/gnualpha&lt;/code&gt; (Canada)&lt;/dd&gt;
-
+&lt;dd&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.gnu.org/alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (USA - primary site)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.sarata.com/gnu-alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Arizona, USA)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://gnualpha.freemirror.org/gnualpha&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Canada)&lt;/p&gt;
+&lt;/dd&gt;
 &lt;dt&gt;South America&lt;/dt&gt;
-&lt;dd&gt;&lt;code&gt;rsync://gnu.c3sl.ufpr.br/gnu/alpha/&lt;/code&gt; (Brazil)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://mirror.cedia.org.ec/gnualpha&lt;/code&gt; (Ecuador)&lt;/dd&gt;
-
+&lt;dd&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://gnu.c3sl.ufpr.br/gnu/alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Brazil)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.cedia.org.ec/gnualpha&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Ecuador)&lt;/p&gt;
+&lt;/dd&gt;
+&lt;dt&gt;Africa&lt;/dt&gt;
+&lt;dd&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.marwan.ma/gnualpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Morocco)&lt;/p&gt;
+&lt;/dd&gt;
 &lt;dt&gt;Europe&lt;/dt&gt;
-&lt;dd&gt;&lt;code&gt;rsync://mirror.kumi.systems/gnualpha/&lt;/code&gt; (Austria)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/&lt;/code&gt; (Finland)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://rsync.cyberbits.eu/gnu/alpha/&lt;/code&gt; (France)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://de.freedif.org/alpha/&lt;/code&gt; (Germany)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://quantum-mirror.hu/gnualpha/&lt;/code&gt; (Hungary)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://gnualpha.uib.no/gnualpha/&lt;/code&gt; (Norway)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://mirrors.up.pt/pub/gnu-alpha/&lt;/code&gt; (Portugal)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/&lt;/code&gt; (Sweden)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/&lt;/code&gt; (UK)&lt;/dd&gt;
-&lt;dd&gt;&lt;code&gt;rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/&lt;/code&gt; (Ukraine)&lt;/dd&gt;
+&lt;dd&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.kumi.systems/gnualpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Austria)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.funet.fi/ftp/pub/mirrors/alpha.gnu.org/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Finland)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://rsync.cyberbits.eu/gnu/alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (France)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://de.freedif.org/alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Germany)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://quantum-mirror.hu/gnualpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Hungary)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirror.ihost.md/gnu-alpha&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Moldova)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://gnualpha.uib.no/gnualpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Norway)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.up.pt/pub/gnu-alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Portugal)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Sweden)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://mirrors.gethosted.online/gnu-alpha&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (UK)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (UK)&lt;/p&gt;
+&lt;p&gt;&lt;!--#set var='mirror'
+  value='&lt;code&gt;rsync://alpha-gnu-org.ip-connect.vn.ua/alpha.gnu.org/&lt;/code&gt;' --&gt;&lt;!--#echo
+  encoding='none' var='mirror' --&gt; (Ukraine)&lt;/p&gt;
+&lt;/dd&gt;
 &lt;/dl&gt;
 
 &lt;p&gt;Nightly updates are sufficient for GNU FTP and Alpha material.&lt;/p&gt;
@@ -216,8 +360,10 @@ your mirroring pleasure:&lt;/p&gt;
 
 &lt;p&gt;We also greatly appreciate additional mirrors of the
 &lt;em&gt;nongnu&lt;/em&gt; projects hosted at &lt;a
-href="http://savannah.nongnu.org/"&gt;savannah.nongnu.org&lt;/a&gt;.  The total is
-currently around 51GB.  To do this, we recommend you retrieve and
+<span class="removed"><del><strong>href="http://savannah.nongnu.org/"&gt;savannah.nongnu.org&lt;/a&gt;.  The total is
+currently around 51GB.</strong></del></span>
+<span class="inserted"><ins><em>href="http://savannah.nongnu.org/"&gt;savannah.nongnu.org&lt;/a&gt; (around 62GB
+in January&nbsp;2022).</em></ins></span>  To do this, we recommend you retrieve and
 update the files using rsync, with the same options as above for
 ftp.gnu.org, namely:&lt;/p&gt;
 
@@ -262,10 +408,11 @@ CacheEnable disk /
 &lt;/pre&gt;
 
 &lt;p&gt;(Thanks to Juri Hoerner for providing this Apache information.)&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -283,13 +430,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -310,7 +457,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, <span class="removed"><del><strong>2021</strong></del></span> <span class="inserted"><ins><em>2021, 2022</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -320,7 +467,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/11/01 08:29:35 $
+$Date: 2022/03/25 19:30:08 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

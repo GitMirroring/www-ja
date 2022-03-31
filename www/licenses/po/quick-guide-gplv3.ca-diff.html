@@ -11,42 +11,55 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.77</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.97 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
 &lt;title&gt;A Quick Guide to GPLv3
 - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;style type="text/css" media="screen"&gt;&lt;!--
+@media (max-width:30em) { #content img.imgright { display: none; }}
+--&gt;&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/licenses/po/quick-guide-gplv3.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+<span class="inserted"><ins><em>&lt;div class="article reduced-width"&gt;</em></ins></span>
 &lt;h2&gt;A Quick Guide to GPLv3&lt;/h2&gt;
 
-&lt;img src="/graphics/gplv3-127x51.png" alt="" style="float: right;" /&gt;
+&lt;img class="imgright" src="/graphics/gplv3-127x51.png" alt=" [GPLv3 Logo] " /&gt;
 
-&lt;p&gt;by &lt;strong&gt;Brett Smith&lt;/strong&gt;&lt;/p&gt;
+<span class="removed"><del><strong>&lt;p&gt;by &lt;strong&gt;Brett Smith&lt;/strong&gt;&lt;/p&gt;</strong></del></span>
 
+<span class="inserted"><ins><em>&lt;address class="byline"&gt;by Brett Smith&lt;/address&gt;
+
+&lt;div class="infobox extra"&gt;</em></ins></span>
 &lt;p&gt;[This article is also available in &lt;a
 href="/licenses/quick-guide-gplv3.pdf"&gt;PDF&lt;/a&gt; and &lt;a
 href="/licenses/quick-guide-gplv3.tar.gz"&gt;reStructuredText&lt;/a&gt;
 formats.]&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;
+&lt;hr class="thin" /&gt;</em></ins></span>
 
 &lt;p&gt;After a year and a half of public consultation, thousands of comments, and
-four drafts, version 3 of the GNU General Public License (&lt;a class="reference external" href="/licenses/gpl-3.0.html"&gt;GPLv3&lt;/a&gt;) was
+four drafts, version 3 of the GNU General Public License (&lt;a <span class="removed"><del><strong>class="reference external"</strong></del></span> href="/licenses/gpl-3.0.html"&gt;GPLv3&lt;/a&gt;) was
 finally published on June&nbsp;29, 2007.  While there's been a lot of discussion about
 the license since the first draft appeared, not many people have talked
 about the benefits that it provides developers.  We've published this guide
 to fill that gap.  We'll start with a brief refresher on free software,
 copyleft, and the goals of the GPL.  We'll then review the major changes in
 the license to see how they advance those goals and benefit developers.&lt;/p&gt;
-&lt;div class="section" id="the-foundations-of-the-gpl"&gt;
-&lt;h3&gt;The Foundations of the GPL&lt;/h3&gt;
+<span class="removed"><del><strong>&lt;div class="section" id="the-foundations-of-the-gpl"&gt;
+&lt;h3&gt;The</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="the-foundations-of-the-gpl"&gt;The</em></ins></span> Foundations of the GPL&lt;/h3&gt;
 &lt;p&gt;Nobody should be restricted by the software they use.  There are four
 freedoms that every user should have:&lt;/p&gt;
-&lt;ul class="simple"&gt;
+<span class="removed"><del><strong>&lt;ul class="simple"&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;ul&gt;</em></ins></span>
 &lt;li&gt;the freedom to use the software for any purpose,&lt;/li&gt;
 &lt;li&gt;the freedom to change the software to suit your needs,&lt;/li&gt;
 &lt;li&gt;the freedom to share the software with your friends and neighbors, and&lt;/li&gt;
 &lt;li&gt;the freedom to share the changes you make.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;When a program offers users all of these freedoms, we call it &lt;a class="reference external" href="/philosophy/free-sw.html"&gt;free
-software&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;When a program offers users all of these freedoms, we call it &lt;a <span class="removed"><del><strong>class="reference external"</strong></del></span>
+href="/philosophy/free-sw.html"&gt;free software&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Developers who write software can release it under the terms of the GNU
 GPL.  When they do, it will be free software and stay free software, no
 matter who changes or distributes the program.  We call this copyleft: the
@@ -56,7 +69,8 @@ every user has freedom.&lt;/p&gt;
 &lt;p&gt;We update the GPL to protect its copyleft from being undermined by legal or
 technological developments.  The most recent version protects users from
 three recent threats:&lt;/p&gt;
-&lt;ul class="simple"&gt;
+<span class="removed"><del><strong>&lt;ul class="simple"&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;ul&gt;</em></ins></span>
 &lt;li&gt;Tivoization: Some companies have created various different kinds of
 devices that run GPLed software, and then rigged the hardware so that
 they can change the software that's running, but you cannot.  If a device
@@ -66,9 +80,9 @@ that, we call that tivoization.&lt;/li&gt;
 &lt;li&gt;Laws prohibiting free software: Legislation like the Digital Millennium
 Copyright Act and the European Union Copyright Directive make it a crime
 to write or share software that can break DRM (Digital Restrictions
-Management; see 
-&lt;a href="#neutralizing-laws-that-prohibit-free-software-but-not-forbidding-drm"&gt;below&lt;/a&gt;).  These laws should not
-interfere with the rights the GPL grants you.&lt;/li&gt;
+Management; see &lt;a <span class="removed"><del><strong>href="#neutralizing-laws-that-prohibit-free-software-but-not-forbidding-drm"&gt;below&lt;/a&gt;).</strong></del></span>
+<span class="inserted"><ins><em>href="#neutralizing-laws-that-prohibit-free-software-but-not-forbidding-drm"&gt;
+below&lt;/a&gt;).</em></ins></span>  These laws should not interfere with the rights the GPL grants you.&lt;/li&gt;
 &lt;li&gt;Discriminatory patent deals: Microsoft has recently started
 telling people that they will not sue free software users for patent
 infringement&mdash;as long as you get the software from a vendor
@@ -84,9 +98,12 @@ version.  Though a lot of text has changed, much of it simply clarifies
 what GPLv2 said.  With that in mind, let's review the major changes in
 GPLv3, and talk about how they improve the license for users and
 developers.&lt;/p&gt;
-&lt;/div&gt;
-&lt;div class="section" id="neutralizing-laws-that-prohibit-free-software-but-not-forbidding-drm"&gt;
-&lt;h3&gt;Neutralizing Laws That Prohibit Free Software &mdash; But Not
+<span class="removed"><del><strong>&lt;/div&gt;
+&lt;div class="section"</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3</em></ins></span> id="neutralizing-laws-that-prohibit-free-software-but-not-forbidding-drm"&gt;
+<span class="removed"><del><strong>&lt;h3&gt;Neutralizing</strong></del></span>
+<span class="inserted"><ins><em>Neutralizing</em></ins></span> Laws That Prohibit Free <span class="removed"><del><strong>Software &mdash; But</strong></del></span> <span class="inserted"><ins><em>Software&mdash;But</em></ins></span> Not
 Forbidding DRM&lt;/h3&gt;
 &lt;p&gt;You're probably familiar with the Digital Restrictions Management
 (DRM) on
@@ -98,14 +115,17 @@ you want, and GPLv3 protects this right for you.&lt;/p&gt;
 &lt;p&gt;It's always possible to use GPLed code to write software that implements
 DRM.  However, if someone does that with code protected by GPLv3, section 3
 says that the system will not count as an effective technological
-&quot;protection&quot; measure.  This means that if you break the DRM, you'll be free
+<span class="removed"><del><strong>&quot;protection&quot;</strong></del></span>
+<span class="inserted"><ins><em>&ldquo;protection&rdquo;</em></ins></span> measure.  This means that if you break the DRM, you'll be free
 to distribute your own software that does that, and you won't be threatened
 by the DMCA or similar laws.&lt;/p&gt;
 &lt;p&gt;As usual, the GNU GPL does not restrict what people do in software; it just
 stops them from restricting others.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="protecting-your-right-to-tinker"&gt;
-&lt;h3&gt;Protecting Your Right to Tinker&lt;/h3&gt;
+&lt;h3&gt;Protecting</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="protecting-your-right-to-tinker"&gt;Protecting</em></ins></span> Your Right to Tinker&lt;/h3&gt;
 &lt;p&gt;Tivoization is a dangerous attempt to curtail users' freedom: the
 right to modify your software will become meaningless if none of your
 computers let you do it.  GPLv3 stops tivoization by requiring the
@@ -125,9 +145,12 @@ users.  GPLv3 does not stop people from using cryptography; we wouldn't
 want it to.  It only stops people from taking away the rights that the
 license provides you&mdash;whether through patent law, technology, or any
 other means.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="stronger-protection-against-patent-threats"&gt;
-&lt;h3&gt;Stronger Protection Against Patent Threats&lt;/h3&gt;
+&lt;h3&gt;Stronger</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="stronger-protection-against-patent-threats"&gt;Stronger</em></ins></span> Protection
+Against Patent Threats&lt;/h3&gt;
 &lt;p&gt;In the 17 years since GPLv2 was published, the software patent landscape
 has changed considerably, and free software licenses have developed new
 strategies to address them.  GPLv3 reflects these changes too.  Whenever
@@ -141,9 +164,11 @@ with GPLv3-covered software without worrying that a desperate contributor
 will try to sue them for patent infringement later.  With these changes,
 GPLv3 affords its users more defenses against patent aggression than any
 other free software license.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="clarifying-license-compatibility"&gt;
-&lt;h3&gt;Clarifying License Compatibility&lt;/h3&gt;
+&lt;h3&gt;Clarifying</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="clarifying-license-compatibility"&gt;Clarifying</em></ins></span> License Compatibility&lt;/h3&gt;
 &lt;p&gt;If you found some code and wanted to incorporate it into a GPLed project,
 GPLv2 said that the license on the other code was not allowed to have any
 restrictions that were not already in GPLv2.  As long as that was the case,
@@ -158,9 +183,11 @@ licenses were compatible with GPLv2, too.&lt;/p&gt;
 requirements like this.  These new terms should help clear up
 misunderstandings about which licenses are GPL-compatible, why that is, and
 what you can do with GPL-compatible code.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="new-compatible-licenses"&gt;
-&lt;h3&gt;New Compatible Licenses&lt;/h3&gt;
+&lt;h3&gt;New</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="new-compatible-licenses"&gt;New</em></ins></span> Compatible Licenses&lt;/h3&gt;
 &lt;p&gt;In addition to clarifying the rules about licenses that are already
 GPL-compatible, GPLv3 is also newly compatible with a few other licenses.
 The Apache License 2.0 is a prime example.  Lots of great free software is
@@ -170,14 +197,17 @@ within the free software community.  The chart below helps illustrate some
 common compatibility relationships between different free software
 licenses:&lt;/p&gt;
 &lt;!-- GNUN: localize URL /licenses/quick-guide-gplv3-compatibility.png --&gt;
-&lt;img alt="A chart illustrating compatibility relationships between different free software licenses.  For details, see the FSF's license list page." class="align-center" src="/licenses/quick-guide-gplv3-compatibility.png" style="width: 594px; height: 498px;" /&gt;
+<span class="inserted"><ins><em>&lt;div class="pict" style="width: 37.125em; height: auto"&gt;</em></ins></span>
+&lt;img alt="A chart illustrating compatibility relationships between different free software licenses.  For details, see the FSF's license list page." <span class="removed"><del><strong>class="align-center"</strong></del></span> src="/licenses/quick-guide-gplv3-compatibility.png" <span class="removed"><del><strong>style="width: 594px; height: 498px;"</strong></del></span> /&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 &lt;p&gt;Arrows pointing from one license to another indicate that the first license
 is compatible with the second.  This is true even if you follow multiple
 arrows to get from one license to the other; so, for example, the ISC
 license is compatible with GPLv3.  GPLv2 is compatible with GPLv3 if the
-program allows you to choose &quot;any later version&quot; of the GPL, which is the
+program allows you to choose <span class="removed"><del><strong>&quot;any</strong></del></span> <span class="inserted"><ins><em>&ldquo;any</em></ins></span> later <span class="removed"><del><strong>version&quot;</strong></del></span> <span class="inserted"><ins><em>version&rdquo;</em></ins></span> of the GPL, which is the
 case for most software released under this license.  This diagram is not
-comprehensive (see &lt;a class="reference external" href="/licenses/license-list.html"&gt;our licenses page&lt;/a&gt; for a more complete list of licenses
+comprehensive (see &lt;a <span class="removed"><del><strong>class="reference external"</strong></del></span> href="/licenses/license-list.html"&gt;our licenses page&lt;/a&gt;
+for a more complete list of licenses
 compatible with GPLv2 and GPLv3), but plainly illustrates that GPLv3
 is compatible with just about everything GPLv2 is, and then some.&lt;/p&gt;
 &lt;p&gt;The GNU Affero GPL version 3 has also been brought into the fold.  The
@@ -191,9 +221,12 @@ provide source in the same sort of way the GPL has always required.
 By making these two licenses compatible, developers of network-interactive
 software will be able to strengthen their copyleft while still building on
 top of the mature body of GPLed code available to them.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="more-ways-for-developers-to-provide-source"&gt;
-&lt;h3&gt;More Ways for Developers to Provide Source&lt;/h3&gt;
+&lt;h3&gt;More</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="more-ways-for-developers-to-provide-source"&gt;More</em></ins></span> Ways for Developers
+to Provide Source&lt;/h3&gt;
 &lt;p&gt;One of the fundamental requirements of the GPL is that when you distribute
 object code to users, you must also provide them with a way to get the
 source.  GPLv2 gave you a few ways to do this, and GPLv3 keeps those intact
@@ -211,9 +244,12 @@ telling other torrent users where it is available on a public network
 server.&lt;/p&gt;
 &lt;p&gt;These new options help keep the GPL in line with community standards for
 offering source, without making it harder for users to get.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="less-source-to-distribute-new-system-libraries-exception"&gt;
-&lt;h3&gt;Less Source to Distribute: New System Libraries Exception&lt;/h3&gt;
+&lt;h3&gt;Less</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="less-source-to-distribute-new-system-libraries-exception"&gt;Less</em></ins></span> Source
+to Distribute: New System Libraries Exception&lt;/h3&gt;
 &lt;p&gt;Both versions of the GPL require you to provide all the source necessary to
 build the software, including supporting libraries, compilation scripts,
 and so on.  They also draw the line at System Libraries: you're not
@@ -229,10 +265,12 @@ with GPL-incompatible System Libraries, such as OpenSolaris' C library, and
 distribute them both together.  These changes will make life easier for
 free software distributors who want to provide these combinations to their
 users.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="a-global-license"&gt;
-&lt;h3&gt;A Global License&lt;/h3&gt;
-&lt;p&gt;GPLv2 talks about &quot;distribution&quot; a lot&mdash;when you
+&lt;h3&gt;A</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="a-global-license"&gt;A</em></ins></span> Global License&lt;/h3&gt;
+&lt;p&gt;GPLv2 talks about <span class="removed"><del><strong>&quot;distribution&quot;</strong></del></span> <span class="inserted"><ins><em>&ldquo;distribution&rdquo;</em></ins></span> a lot&mdash;when you
 share the program with someone else, you're distributing it.  The
 license never says what distribution is, because the term was borrowed
 from United States copyright law.  We expected that judges would look
@@ -240,15 +278,19 @@ there for the definition.  However, we later found out that copyright
 laws in other countries use the same word, but give it different
 meanings.  Because of this, a judge in such a country might analyze
 GPLv2 differently than a judge in the United States.&lt;/p&gt;
-&lt;p&gt;GPLv3 uses a new term, &quot;convey,&quot; and provides a definition for that term.
-&quot;Convey&quot; has the same meaning we intended for &quot;distribute,&quot; but now that
+&lt;p&gt;GPLv3 uses a new term, <span class="removed"><del><strong>&quot;convey,&quot;</strong></del></span> <span class="inserted"><ins><em>&ldquo;convey,&rdquo;</em></ins></span> and provides a definition for that term.
+<span class="removed"><del><strong>&quot;Convey&quot;</strong></del></span>
+<span class="inserted"><ins><em>&ldquo;Convey&rdquo;</em></ins></span> has the same meaning we intended for <span class="removed"><del><strong>&quot;distribute,&quot;</strong></del></span> <span class="inserted"><ins><em>&ldquo;distribute,&rdquo;</em></ins></span> but now that
 this is explained directly in the license, it should be easy for people
 everywhere to understand what we meant.  There are other minor changes
 throughout the license that will also help ensure it is applied
 consistently worldwide.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="when-the-rules-are-broken-a-smooth-path-to-compliance"&gt;
-&lt;h3&gt;When the Rules Are Broken: A Smooth Path to Compliance&lt;/h3&gt;
+&lt;h3&gt;When</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="when-the-rules-are-broken-a-smooth-path-to-compliance"&gt;When</em></ins></span> the
+Rules Are Broken: A Smooth Path to Compliance&lt;/h3&gt;
 &lt;p&gt;Under GPLv2, if you violated the license in any way, your rights were
 automatically and permanently lost.  The only way to get them back was to
 petition the copyright holder.  While a strong defense against violations
@@ -267,9 +309,11 @@ and your rights will be restored afterward.&lt;/p&gt;
 Compliance Lab and other groups enforcing the license worldwide.  These
 changes ensure that compliance remains the top priority for enforcers, and
 gives violators incentive to comply.&lt;/p&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;
 &lt;div class="section" id="the-latest-and-greatest"&gt;
-&lt;h3&gt;The Latest and Greatest&lt;/h3&gt;
+&lt;h3&gt;The</strong></del></span>
+
+<span class="inserted"><ins><em>&lt;h3 id="the-latest-and-greatest"&gt;The</em></ins></span> Latest and Greatest&lt;/h3&gt;
 &lt;p&gt;Some of these changes probably seem less important to you than others.
 That's okay.  Every project is different, and needs different things from
 its license.  But odds are that a number of these improvements will help
@@ -284,17 +328,21 @@ everyone who deals with it&mdash;users, other developers,
 distributors, even lawyers&mdash;will benefit.  We hope you'll use
 GPLv3 for your next release.&lt;/p&gt;
 &lt;p&gt;If you'd like to learn more about upgrading your project to GPLv3, the FSF
-Compliance Lab would be happy to assist you.  On &lt;a class="reference external" href="http://www.fsf.org/licensing/"&gt;our web site&lt;/a&gt;, you can
-find &lt;a class="reference external" href="http://www.fsf.org/licensing/licenses/gpl-howto.html"&gt;basic instructions for using the license&lt;/a&gt;, and an &lt;a class="reference external" href="http://www.fsf.org/licensing/licenses/gpl-faq.html"&gt;FAQ addressing
+Compliance Lab would be happy to assist you.  <span class="removed"><del><strong>On</strong></del></span>  <span class="inserted"><ins><em>Both on</em></ins></span> &lt;a <span class="removed"><del><strong>class="reference external" href="http://www.fsf.org/licensing/"&gt;our web site&lt;/a&gt;,</strong></del></span>
+<span class="inserted"><ins><em>href="/licenses/licenses.html"&gt;gnu.org&lt;/a&gt; and &lt;a
+href="https://www.fsf.org/licensing/"&gt;fsf.org&lt;/a&gt;,</em></ins></span> you can
+find &lt;a <span class="removed"><del><strong>class="reference external" href="http://www.fsf.org/licensing/licenses/gpl-howto.html"&gt;basic</strong></del></span> <span class="inserted"><ins><em>href="/licenses/gpl-howto.html"&gt;basic</em></ins></span> instructions for using the
+license&lt;/a&gt;, and <span class="removed"><del><strong>an</strong></del></span> <span class="inserted"><ins><em>a</em></ins></span> &lt;a <span class="removed"><del><strong>class="reference external" href="http://www.fsf.org/licensing/licenses/gpl-faq.html"&gt;FAQ</strong></del></span> <span class="inserted"><ins><em>href="/licenses/gpl-faq.html"&gt;FAQ</em></ins></span> addressing
 common concerns&lt;/a&gt; that people have about it.  If your situation is more
-complicated than that, please &lt;a class="reference external" href="mailto:licensing&#64;fsf.org"&gt;contact us&lt;/a&gt; and we'll do what we can to
+complicated than that, please &lt;a <span class="removed"><del><strong>class="reference external" href="mailto:licensing&#64;fsf.org"&gt;contact</strong></del></span>
+<span class="inserted"><ins><em>href="mailto:licensing@fsf.org"&gt;contact</em></ins></span> us&lt;/a&gt; and we'll do what we can to
 help you with your transition.  Together, we can help protect freedom for
 all users.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -312,19 +360,19 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND <span class="removed"><del><strong>3.0 US.</strong></del></span> <span class="inserted"><ins><em>4.0.</em></ins></span>  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -339,24 +387,23 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2007, 2008, 2010, <span class="removed"><del><strong>2013</strong></del></span> <span class="inserted"><ins><em>2013, 2014</em></ins></span>
-Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2007, 2008, 2010, <span class="removed"><del><strong>2013, 2014</strong></del></span> <span class="inserted"><ins><em>2022</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative
-Commons Attribution-NoDerivs 3.0 United States License&lt;/a&gt;.&lt;/p&gt;
+<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
+<span class="inserted"><ins><em>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
+Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
-<span class="removed"><del><strong>&lt;p&gt;&lt;/p&gt;&lt;p</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;p</em></ins></span> class="unprintable"&gt;Updated:
+&lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2014/06/04 00:29:30 $
+$Date: 2022/03/03 17:31:41 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

@@ -805,7 +805,9 @@ test it yourself to make sure this is the case (Mirmon may have configuration
 issues, or the mirror may have been updated since the last probe).  Then
 contact its maintainers and let them know about the problem, so that they
 can fix it.  For examples on how to do this, search the RT system for
-tickets with subjects containing &ldquo;[Mirror Status].&rdquo;</p>
+tickets with subjects containing &ldquo;[Mirror Status].&rdquo;
+RT #1817699 has an example of how to test if a mirror can be accessed by 
+rsync.</p>
 
 <p>If a mirror needs to be removed, please check to see if it is referenced
 on <code>/server/mirror.html</code> and remove that entry as well.</p>
@@ -848,33 +850,36 @@ errors, or problems in HTML formatting&mdash;are not documented here.</p>
 <h4 id="thankgnu">ThankGNU/ThankCRM</h4>
 
 <ul class="para">
+  <li>Add donors to the appropriate <code>/thankgnus/<var>yyyy</var>supporters.html</code> 
+  file under the correct category, with a commit message such as 
+  &ldquo;Add John Doe to sustaining contributors (RT #<var>1234</var>),&rdquo; 
+  and comment the ticket with something simple like &ldquo;Done.&rdquo;</li>
+
   <li>For a corporation, confirm that they are not a <a
       href="//fsf.org/patrons">current patron</a>.  Occasionally, a
   patron may accidentally donate via the standard FSF donation form.</li>
-
-  <li>For an individual, add it to the
-  appropriate <code>/thankgnus/<var>yyyy</var>supporters.html</code> file in the
-  correct place, with a commit message such as &ldquo;Add John Doe to
-  sustaining contributors (RT #<var>1234</var>),&rdquo; and comment the ticket with
-  something simple like &ldquo;Done.&rdquo;</li>
-
-  <li>Mention in a RT comment whether you added an entry or not.  The
-  script sending out the messages has bugs. The occasional case of a
-  person donating the same amount twice is handled by FSF staff.</li>
-
+  
   <li>If for any reason you must use a different name for the entry
   than the one originally requested, state it clearly in the ticket
   comment: &ldquo;Using &lsquo;x&rsquo; instead of &lsquo;y&rsquo;
   because &lsquo;z&rsquo;.&rdquo;</li>
+  
+  <li>If you have any doubts, ask what to do in a comment. For example,
+  you may see that a donor is already on the list, either for the same 
+  amount or a different amount. Here's an example of a comment for one 
+  of these cases: &ldquo;John Doe is already listed for the same amount 
+  this year. Do you confirm that John Doe should be listed as a new 
+  donation in addition to the one that already exists?&rdquo;</li>
 
-  <li>Finally, move the ticket to the <i>campaigns</i> queue.</li>
+  <li>Finally, move the ticket to the <i>campaigns</i> queue,
+  <strong>un-resolved</strong>.</li>
 </ul>
 
 <p>Things to watch out for:</p>
 
 <ul class="para">
   <li>Do not quote the dollar amount in the commit message or
-    anywhere else, just the name, ticket number and category.</li>
+    anywhere else, just the name, category, and ticket number.</li>
 
   <li>Do not &ldquo;Reply&rdquo; to sysadmin on these messages; they
     are automatically generated.</li>
@@ -1113,7 +1118,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/01/04 14:55:22 $
+$Date: 2022/03/26 11:28:09 $
 <!-- timestamp end -->
 </p>
 </div>

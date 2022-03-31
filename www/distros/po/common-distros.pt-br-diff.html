@@ -11,28 +11,39 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.83</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.96</strong></del></span> <span class="inserted"><ins><em>1.97</em></ins></span> --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;title&gt;Explaining Why We Don't Endorse Other Systems - GNU Project - Free Software Foundation&lt;/title&gt;
+<span class="inserted"><ins><em>&lt;style type="text/css" media="screen"&gt;&lt;!--
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
+--&gt;&lt;/style&gt;</em></ins></span>
 &lt;link rel="alternate" title="Free GNU/Linux distributions"
       href="http://www.gnu.org/distros/distros.rss"
       type="application/rss+xml" /&gt;
 &lt;!--#include virtual="/distros/po/common-distros.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+<span class="inserted"><ins><em>&lt;div class="article reduced-width"&gt;</em></ins></span>
 &lt;h2&gt;Explaining Why We Don't Endorse Other Systems&lt;/h2&gt;
-&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
+<span class="inserted"><ins><em>&lt;div class="thin"&gt;&lt;/div&gt;</em></ins></span>
 
 &lt;p&gt;We're often asked why we don't endorse a particular
 system&mdash;usually a popular GNU/Linux distribution.  The short
 answer to that question is that they don't follow
 the &lt;a href="/distros/free-system-distribution-guidelines.html"&gt;free
 system distribution guidelines&lt;/a&gt;.  But since it isn't always obvious
-how a particular system fails to follow the guidelines, this list
+how a particular distro fails to follow the guidelines, this list
 gives more information about the problems of certain well-known
 nonfree system distros.&lt;/p&gt;
 
 &lt;p&gt;To learn more about the GNU/Linux systems that we do endorse, check
 out our list of &lt;a href="/distros/free-distros.html"&gt;free GNU/Linux
 distributions&lt;/a&gt;.&lt;/p&gt;
+
+&lt;!--#include virtual="/licenses/fsf-licensing.html" --&gt;
 
 &lt;p&gt;Except where noted, all of the distributions listed on this page
 fail to follow the guidelines in at least two important ways:&lt;/p&gt;
@@ -65,11 +76,15 @@ for our endorsement.&lt;/p&gt;
 
 &lt;h3 id="Arch"&gt;Arch GNU/Linux&lt;/h3&gt;
 
-&lt;p&gt;Arch has the two usual problems: there's no clear policy
-about what software can be included, and nonfree blobs are shipped with
-their kernel, Linux.  Arch also has no policy about not distributing
-nonfree software through their normal channels.&lt;/p&gt;
-
+&lt;p&gt;Arch has no policy against distributing nonfree software through
+their normal channels, and nonfree blobs are shipped with their kernel,
+Linux.&lt;/p&gt;
+&lt;!--
+&lt;p&gt;Instead of this nonfree distribution, use &lt;a
+href="/distros/free-distros.html#for-pc"&gt;Parabola&lt;/a&gt; or &lt;a
+href="https://www.hyperbola.info/?gnu-free-stros-page"&gt;Hyperbola&lt;/a&gt;,
+free distros which are made from it.&lt;/p&gt;
+--&gt;
 &lt;h3 id="Canaima"&gt;Canaima&lt;/h3&gt;
 
 &lt;p&gt;Canaima GNU/Linux is a distribution made by Venezuela's government
@@ -77,8 +92,9 @@ to distribute computers with GNU/Linux.  While the overall plan is
 admirable, Canaima is flawed by the inclusion of nonfree software.&lt;/p&gt;
 
 &lt;p&gt;Its main menu has an option, &ldquo;Install nonfree
-software&rdquo;, which installs all the nonfree drivers (even the
-ones that are not necessary). The distro also provides blobs for the
+<span class="removed"><del><strong>software&rdquo;,</strong></del></span>
+<span class="inserted"><ins><em>software,&rdquo;</em></ins></span> which installs all the nonfree drivers (even the
+ones that are not necessary). The distro also ships blobs for the
 kernel, Linux, and invites installing nonfree applications including
 Flash Player.&lt;/p&gt;
 
@@ -94,7 +110,7 @@ included that we missed.&lt;/p&gt;
 
 &lt;p&gt;Debian's Social Contract states the goal of making Debian entirely
 free software, and Debian conscientiously keeps nonfree software out
-of the official Debian system.  However, Debian also provides a
+of the official Debian system.  However, Debian also maintains a
 repository of nonfree software.  According to the project, this
 software is &ldquo;not part of the Debian system,&rdquo; but the
 repository is hosted on many of the project's main servers, and people
@@ -106,16 +122,26 @@ free, but some of them exist to load separately distributed
 proprietary programs.  This too is not thoroughly separated from the
 main Debian distribution.&lt;/p&gt;
 
-&lt;p&gt;Previous releases of Debian included nonfree blobs with Linux, the
-kernel.  With the release of Debian 6.0 (&ldquo;squeeze&rdquo;) in
-February 2011, these blobs have been moved out of the main
-distribution to separate packages in the nonfree repository.  However,
-the problem partly remains: the installer in some cases recommends
-these nonfree firmware files for the peripherals on the machine.&lt;/p&gt;
+&lt;p&gt;Debian is the only common non-endorsed distribution to keep nonfree
+blobs out of its main distribution. However, the problem partly remains.
+The nonfree firmware files live in Debian's nonfree repository, which
+is referenced in the documentation on debian.org, and the installer in
+some cases recommends them for the peripherals on the machine.&lt;/p&gt;
 
-&lt;p&gt;Debian's wiki includes pages about installing nonfree firmware.&lt;/p&gt;
+&lt;p&gt;In addition, some of the free programs that are officially part of
+Debian invite the user to install some nonfree programs.
+Specifically, the Debian versions of Firefox and Chromium suggest
+nonfree plug-ins to install into them.&lt;/p&gt;
+
+&lt;p&gt;Debian's wiki also includes pages about installing nonfree
+firmware.&lt;/p&gt;
 &lt;!-- https://wiki.debian.org/ATIProprietary --&gt;
-
+&lt;!--
+&lt;p&gt;Instead of this nonfree distribution, use one of the free distros
+which are made from it: &lt;a
+href="/distros/free-distros.html#for-pc"&gt;gNewSense&lt;/a&gt;, and &lt;a
+href="/distros/free-distros.html#for-pc"&gt;PureOS&lt;/a&gt;.&lt;/p&gt;
+--&gt;
 &lt;h3 id="Fedora"&gt;Fedora&lt;/h3&gt;
 
 &lt;p&gt;Fedora does have a clear policy about what can be included in the
@@ -138,8 +164,15 @@ certain kinds of nonfree firmware to be included.  On top of that, it
 permits software released under the original Artistic License to be
 included, even though that's a nonfree license.&lt;/p&gt;
 
-&lt;p&gt;Mandriva also provides nonfree software through dedicated
+&lt;p&gt;Mandriva also ships nonfree software through dedicated
 repositories.&lt;/p&gt;
+
+&lt;h3 id="Manjaro"&gt;Manjaro GNU/Linux&lt;/h3&gt;
+
+&lt;p&gt;Manjaro includes nonfree software through its normal channels, and ships
+nonfree blobs with its kernel, Linux. It includes a proprietary office
+suite and proprietary games with DRM. The distro also recommends the
+installation of nonfree drivers.&lt;/p&gt;
 
 &lt;h3 id="Mint"&gt;Mint GNU/Linux&lt;/h3&gt;
 
@@ -178,7 +211,7 @@ in Slackware.&lt;/p&gt;
 &lt;p&gt;SteamOS, a version of GNU/Linux to be distributed by Valve. It
 contains proprietary software, including the Steam client and
 proprietary drivers. Steam uses &lt;a
-href="https://www.defectivebydesign.org/what_is_drm"&gt;Digital
+href="https://www.defectivebydesign.org/what_is_drm_digital_restrictions_management"&gt;Digital
 Restrictions Management (DRM)&lt;/a&gt; to impose restrictions on the
 software it distributes, as well as on the proprietary software it
 promotes via the Steam store.&lt;/p&gt;
@@ -195,40 +228,50 @@ firmware blobs.&lt;/p&gt;
 
 &lt;h3 id="Ubuntu"&gt;Ubuntu GNU/Linux&lt;/h3&gt;
 
-&lt;p&gt;Ubuntu provides specific repositories of nonfree software, and
+&lt;p&gt;Ubuntu maintains specific repositories of nonfree software, and
 Canonical expressly promotes and recommends nonfree software under the
 Ubuntu name in some of their distribution channels.  Ubuntu offers the
 option to install only free packages, which means it also offers the
 option to install nonfree packages too.  In addition, the version of
 Linux, the kernel, included in Ubuntu contains firmware blobs.&lt;/p&gt;
 
-&lt;p&gt;The &ldquo;Ubuntu Software Center&rdquo; lists proprietary programs
-and free programs jumbled together.  It
-is &lt;a href="http://www.freesoftwaremagazine.com/articles/ubuntu_software_center_proprietary_and_free_software_mixed_confusing_ui"&gt;hard
-to tell which ones are free&lt;/a&gt; since proprietary programs for
-download at no charge are labelled &ldquo;free&rdquo;.&lt;/p&gt;
-
-&lt;p&gt;Ubuntu &lt;a href="http://www.ubuntu.com/legal/terms-and-policies/intellectual-property-policy#your-use-of-ubuntu"&gt;appears
+&lt;p&gt;Ubuntu &lt;a href="https://www.ubuntu.com/legal/intellectual-property-policy#your-use-of-ubuntu"&gt;appears
 to permit commercial redistribution of exact copies with the
 trademarks&lt;/a&gt;; removal of the trademarks is required only for
-modified versions.  That is an acceptable policy for trademarks.  The
-same page, further down, makes a vague and ominous statement about
-&ldquo;Ubuntu patents,&rdquo; without giving enough details to show
-whether that constitutes aggression or not.&lt;/p&gt;
+modified versions.  That is an acceptable policy for trademarks.
+However, the same page, further down, makes a vague and ominous
+statement about &ldquo;Ubuntu patents,&rdquo; without giving enough
+details to show whether that constitutes aggression or not.&lt;/p&gt;
 
 &lt;p&gt;That page spreads confusion by using the misleading
-term &lt;a href="/philosophy/not-ipr.html"&gt;&ldquo;intellectual property
-rights&rdquo;&lt;/a&gt;, which falsely presumes that trademark law and patent law
+term <span class="removed"><del><strong>&lt;a href="/philosophy/not-ipr.html"&gt;&ldquo;intellectual</strong></del></span> <span class="inserted"><ins><em>&ldquo;&lt;a href="/philosophy/not-ipr.html"&gt;intellectual</em></ins></span> property
+<span class="removed"><del><strong>rights&rdquo;&lt;/a&gt;,</strong></del></span>
+<span class="inserted"><ins><em>rights&lt;/a&gt;,&rdquo;</em></ins></span> which falsely presumes that trademark law and patent law
 and several other laws belong in one single conceptual framework.  Use
 of that term is harmful, without exception, so after making a
 reference to someone else's use of the term, we should always reject
 it.  However, that is not a substantive issue about Ubuntu as a
 GNU/Linux distribution.&lt;/p&gt;
-
+&lt;!--
+&lt;p&gt;Instead of this nonfree distribution, use one of the free distros
+which are made from it: &lt;a
+href="/distros/free-distros.html#for-pc"&gt;Dyne:bolic&lt;/a&gt;, &lt;a
+href="/distros/free-distros.html#for-pc"&gt;Trisquel&lt;/a&gt;, and &lt;a
+href="/distros/free-distros.html#for-pc"&gt;Ututo S&lt;/a&gt;.&lt;/p&gt;
+--&gt;
 &lt;h2&gt;Some Other Distros&lt;/h2&gt;
 
 &lt;p&gt;Here we discuss some well-known or significant non-GNU/Linux system
 distros that do not qualify as free.&lt;/p&gt;
+
+&lt;h3 id="Android"&gt;Android&lt;/h3&gt;
+
+&lt;p&gt;&lt;a href="/philosophy/android-and-users-freedom.html"&gt;Android&lt;/a&gt; as
+released by Google contains many nonfree parts as well as many free
+parts.  Most of the free parts are covered by a pushover license (not
+&lt;a href="/licenses/copyleft.html"&gt;copyleft&lt;/a&gt;), so manufacturers that
+distribute Android in a product sometimes make those parts nonfree as
+well.&lt;/p&gt;
 
 &lt;h3 id="BSD"&gt;BSD systems&lt;/h3&gt;
 
@@ -237,37 +280,53 @@ nonfree programs in their ports system.  In addition, their kernels
 include nonfree firmware blobs.&lt;/p&gt;
 
 &lt;p&gt;Nonfree firmware programs used with Linux, the kernel, are called
-&ldquo;blobs&rdquo;, and that's how we use the term.  In BSD parlance,
+<span class="removed"><del><strong>&ldquo;blobs&rdquo;,</strong></del></span>
+<span class="inserted"><ins><em>&ldquo;blobs,&rdquo;</em></ins></span> and that's how we use the term.  In BSD parlance,
 the term &ldquo;blob&rdquo; means something else: a nonfree driver.
 OpenBSD and perhaps other BSD distributions (called &ldquo;projects&rdquo; by BSD
 developers) have the policy of not including those.  That is the right 
 policy, as regards drivers; but when the developers say these distributions 
-&ldquo;contain no blobs&rdquo;, it causes a misunderstanding.  They are not 
+&ldquo;contain no <span class="removed"><del><strong>blobs&rdquo;,</strong></del></span> <span class="inserted"><ins><em>blobs,&rdquo;</em></ins></span> it causes a misunderstanding.  They are not 
 talking about firmware blobs.&lt;/p&gt;
 
-&lt;p&gt;No BSD distribution has policies against proprietary binary-only
-firmware that might be loaded even by free drivers.&lt;/p&gt;
+&lt;p&gt;None of those BSD distributions has policies against proprietary
+binary-only firmware that might be loaded even by free drivers.&lt;/p&gt;
+
+&lt;h3 id="ChromeOS"&gt;Chrome OS&lt;/h3&gt;
+
+&lt;p&gt;The central part of Chrome OS is the nonfree Chrome browser.
+It may contain other nonfree software as well.&lt;/p&gt;
+
+&lt;p&gt;The rest of it is based on &lt;a href="#ChromiumOS"&gt;ChromiumOS&lt;/a&gt;,
+so it also has the problems of Chromium OS, plus the nonfree parts of
+Android.&lt;/p&gt;
+
+&lt;h3 id="ChromiumOS"&gt;Chromium OS&lt;/h3&gt;
+
+&lt;p&gt;Chromium OS contains proprietary software, including firmware blobs and
+nonfree user-space binaries to support specific hardware on
+some computers.&lt;/p&gt;
+
+&lt;p&gt;In addition, the login system surveils users, as it requires a Google
+account (Chromium OS does not support local accounts).  The
+&ldquo;guest&rdquo; session feature is not a real alternative to
+logging in with a Google account, because it doesn't allow persistent
+storage and limits the system's features.&lt;/p&gt;
+
+&lt;h3 id="e"&gt;/e/&lt;/h3&gt;
+
+&lt;p&gt;/e/ (formerly eelo) is a modified version of Android,
+which contains nonfree libraries.&lt;/p&gt;
 
 &lt;h3 id="Haiku"&gt;Haiku&lt;/h3&gt;
 
 &lt;p&gt;Haiku includes some software that you're not allowed to modify.  It
 also includes nonfree firmware blobs.&lt;/p&gt;
 
-&lt;h3 id="Android"&gt;Android&lt;/h3&gt;
+&lt;h3 id="LineageOS"&gt;LineageOS&lt;/h3&gt;
 
-&lt;p&gt;&lt;a href="/philosophy/android-and-users-freedom.html"&gt;Android&lt;/a&gt; as
-released by Google contains many nonfree parts as well as many free
-parts.  Most of the free parts are covered by a pushover license (not
-&lt;a <span class="removed"><del><strong>href="/copyleft/copyleft.html"&gt;copyleft&lt;/a&gt;),</strong></del></span> <span class="inserted"><ins><em>href="/licenses/copyleft.html"&gt;copyleft&lt;/a&gt;),</em></ins></span> so manufacturers that
-distribute Android in a product sometimes make those parts nonfree as
-well.&lt;/p&gt;
-
-&lt;h3 <span class="removed"><del><strong>id="CyanogenMod"&gt;CyanogenMod&lt;/h3&gt;
-
-&lt;p&gt;This</strong></del></span> <span class="inserted"><ins><em>id="LineageOS"&gt;LineageOS&lt;/h3&gt;
-
-&lt;p&gt;LineageOS (formerly CyanogenMod) is a</em></ins></span> modified version of <span class="removed"><del><strong>Android</strong></del></span> <span class="inserted"><ins><em>Android,
-which</em></ins></span> contains nonfree libraries. It also explains how to install the
+&lt;p&gt;LineageOS (formerly CyanogenMod) is a modified version of Android,
+which contains nonfree libraries. It also explains how to install the
 nonfree applications that Google distributes with Android.&lt;/p&gt;
 
 &lt;h3 id="ReactOS"&gt;ReactOS&lt;/h3&gt;
@@ -275,10 +334,11 @@ nonfree applications that Google distributes with Android.&lt;/p&gt;
 &lt;p&gt;ReactOS is meant as a free binary compatible replacement for
 Windows.  Use with proprietary software and drivers meant for Windows
 is one of the stated goals of the project.&lt;/p&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -296,13 +356,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -323,7 +383,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014, 2015, 2016, 2017 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2014-2021</strong></del></span> <span class="inserted"><ins><em>2009-2019, 2021, 2022</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -333,11 +393,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2017/08/31 09:29:54 $
+$Date: 2022/03/20 14:00:58 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>
