@@ -1,9 +1,4 @@
-<!--#set var="PO_FILE"
- value='<a href="/server/po/mirror.ja.po">
- https://www.gnu.org/server/po/mirror.ja.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/server/mirror.html"
- --><!--#set var="DIFF_FILE" value="/server/po/mirror.ja-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2021-12-13" -->
+<!--#set var="ENGLISH_PAGE" value="/server/mirror.en.html" -->
 
 <!--#include virtual="/server/header.ja.html" -->
 <!-- Parent-Version: 1.96 -->
@@ -14,7 +9,6 @@
 
 <!--#include virtual="/server/po/mirror.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
-<!--#include virtual="/server/outdated.ja.html" -->
 <div class="reduced-width" style="width:55em">
 <h2>ミラーサイトの利用と運営</h2>
 <div class="thin"></div>
@@ -31,7 +25,7 @@ Emacs</a>ディレクトリに行きます。わたしたちは、この一般�
 <h3>GNU FTPサーバをミラーする</h3>
 
 <p>GNU
-FTPサーバをミラーするにはだいたい63GBのディスク容量を必要とします(2017年2月現在)。ftp.gnu.orgから直接rsyncできます:</p>
+FTPサーバをミラーするにはだいたい121GBのディスク容量を必要とします(2021年12月現在)。ftp.gnu.orgから直接rsyncできます:</p>
 
 <pre class="emph-box">
 rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
@@ -82,6 +76,11 @@ rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
 (カナダ)</p>
 <p> <!--#set var='mirror'
  value='<code>rsync://mirror2.evolution-host.com/gnu</code>' -->
+<!--#echo
+ encoding='none' var='mirror' -->
+(カナダ)</p>
+<p> <!--#set var='mirror'
+ value='<code>rsync://mirror.powerfly.ca/gnu</code>' -->
 <!--#echo
  encoding='none' var='mirror' -->
 (カナダ)</p>
@@ -278,6 +277,11 @@ rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
   encoding='none' var='mirror' -->
 (スウェーデン)</p>
 <p> <!--#set var='mirror'
+  value='<code>rsync://depo.turkiye.linux.web.tr/gnu/</code>' -->
+<!--#echo
+  encoding='none' var='mirror' -->
+(トルコ)</p>    
+<p> <!--#set var='mirror'
   value='<code>rsync://mirrors.gethosted.online/gnu</code>' -->
 <!--#echo
   encoding='none' var='mirror' -->
@@ -342,7 +346,7 @@ Encryptはそれを取得できる良い場所です。</p>
 
 <h3>GNU Alphaリリース・サーバをミラーする</h3>
 
-<p>ftp.gnu.orgと他のサイトはalpha.gnu.org (約10GB)もあなたのミラーリングの好きなように提供します:</p>
+<p>ftp.gnu.orgと他のサイトはalpha.gnu.org (2022年1月で約55GB)もあなたのミラーリングの好きなように提供します:</p>
 
 <dl class="compact">
 
@@ -456,7 +460,8 @@ Encryptはそれを取得できる良い場所です。</p>
 <h3 id="nongnu">Savannahのnongnuリリースをミラーする</h3>
 
 <p><a
-href="http://savannah.nongnu.org/">savannah.nongnu.org</a>にホストされる<em>nongnu</em>プロジェクトについても、追加的なミラーをお願いできれば大変ありがたく存じます。全体は現在だいたい51GBです。このために、わたしたちは、rsyncでデータを取得、あるいは更新することを推奨します。上述のftp.gnu.orgと同じオプション、すなわち:</p>
+href="http://savannah.nongnu.org/">savannah.nongnu.org</a>にホストされる<em>nongnu</em>プロジェクトについても、追加的なミラーをお願いできれば大変ありがたく存じます。(2022年1月現在、だいたい62GBです。)
+このために、わたしたちは、rsyncでデータを取得、あるいは更新することを推奨します。上述のftp.gnu.orgと同じオプション、すなわち:</p>
 
 <pre class="emph-box">
 rsync -rltpHS --delete-excluded rsync://dl.sv.gnu.org/releases/ /your/dir
@@ -539,7 +544,7 @@ href="/server/standards/README.translations.html">翻訳 README</a>をご覧く�
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021 Free
+<p>Copyright &copy; 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022 Free
 Software Foundation, Inc.</p>
 
 <p>このページは<a rel="license"
@@ -555,7 +560,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>の条件で許�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2022/03/15 20:59:57 $
+$Date: 2022/04/01 01:30:12 $
 
 <!-- timestamp end -->
 </p>
