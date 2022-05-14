@@ -7,7 +7,7 @@ mailing list: <https://lists.gnu.org/mailman/listinfo/info-gnu>.
 
 To download: nearly all GNU software is available from
 <https://ftp.gnu.org/gnu/>, or preferably one of its mirrors from
-<https://www.gnu.org/prep/ftp.html>.  You can use the url
+<https://www.gnu.org/prep/ftp.html>.  You can use the URL
 <https://ftpmirror.gnu.org/> to be automatically redirected to a
 (hopefully) nearby and up-to-date mirror.
 
@@ -23,5 +23,5 @@ If you have a working or partly working program that you'd like
 to offer to the GNU project as a GNU package, see
 <https://www.gnu.org/help/evaluation.html>.
 
-As always, please feel free to write to us at <maintainers@gnu.org>
+As always, please feel free to write to me, <bandali@gnu.org>,
 with any GNUish questions or suggestions for future installments.

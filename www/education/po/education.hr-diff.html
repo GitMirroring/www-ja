@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include <span class="removed"><del><strong>virtual="/server/html5-header.html"</strong></del></span> <span class="inserted"><ins><em>virtual="/server/header.html"</em></ins></span> --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.76</strong></del></span> <span class="inserted"><ins><em>1.97 --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html</em></ins></span> --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;title&gt;Free Software and Education 
@@ -30,16 +30,17 @@ span.inserted { background-color: #2f2; color: #000; }
 #rms-movie { width: 100%; }
 .edu-note { width: 37.7em; }
 .table { text-align: center; }
-.table ul { display: inline-block; margin: auto; text-align: left; }
-.table ul, .edu-note { text-align: left; }
+.table ul { display: inline-block; margin: auto; text-align: initial; }
+.table ul, .edu-note { text-align: initial; }
 .table ul, .table ul li:first-child { margin-top: 0; }
 @media (min-width: 48em) {
    .table { display: table; margin-bottom: 1.5em; }
    .table ul, .edu-note {
       display: table-cell;
       vertical-align: middle;
+      padding: 0 1em;
    }
-   .edu-note { width: 45%; max-width: 45%; padding-left: 2em; }
+   .edu-note { width: 45%; max-width: 45%; }
 }
 --&gt;&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/education/po/education.translist" --&gt;
@@ -55,16 +56,16 @@ span.inserted { background-color: #2f2; color: #000; }
   &lt;li&gt;&lt;a href="/education/edu-faq.html"&gt;FAQ&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href="/education/edu-team.html"&gt;The Education Team&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;!-- end edu navigation bar --&gt;</strong></del></span> <span class="inserted"><ins><em>class="nav"&gt;
+&lt;!-- end edu navigation bar --&gt;</strong></del></span> <span class="inserted"><ins><em>class="nav" role="navigation"&gt;
 &lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
- &lt;img id="side-menu-icon" height="32"
+ &lt;img id="side-menu-icon" height="25" width="31"
       src="/graphics/icons/side-menu.png"
       title="Education Contents"
       alt="&nbsp;[Education Contents]&nbsp;" /&gt;
 &lt;/a&gt;
 
 &lt;p class="breadcrumb"&gt;
- &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png"
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="26" width="26"
     alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
 &lt;/p&gt;</em></ins></span>
 &lt;/div&gt; <span class="removed"><del><strong>&lt;!-- id="education-content" --&gt;</strong></del></span>
@@ -78,24 +79,24 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;div <span class="removed"><del><strong>style="text-align: center; margin-top: 0.5em; margin-bottom: 0.5em; 
 background-color: #fcc76f; color: #000000; padding: 0.5em;"&gt;We are 
 looking for free educational games, or free games that can be used for 
-educational purposes. Contact &lt;a 
-href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;&lt;/div&gt;</strong></del></span> <span class="inserted"><ins><em>style="clear: both"&gt;&lt;/div&gt;</em></ins></span>
-&lt;div <span class="removed"><del><strong>class="center"&gt;</strong></del></span> <span class="inserted"><ins><em>id="last-div" class="reduced-width"&gt;
+educational purposes. Contact</strong></del></span> <span class="inserted"><ins><em>style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;
 
-&lt;div class="important"&gt;
+&lt;div class="important comment" role="complementary"&gt;
 &lt;p&gt;The GNU Education Team welcomes the Free Software Foundation's 
 petition to call on school administrators around the world to stop 
-requiring students to run nonfree software. &lt;a
-href="https://my.fsf.org/give-students-userfreedom"&gt;Sign the petition
+requiring students to run nonfree software.</em></ins></span> &lt;a 
+<span class="removed"><del><strong>href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;&lt;/div&gt;</strong></del></span>
+<span class="inserted"><ins><em>href="https://my.fsf.org/give-students-userfreedom"&gt;Sign the petition
 for freedom in the classroom&lt;/a&gt;.&lt;/p&gt;
 &lt;/div&gt;</em></ins></span>
 
-
+&lt;div <span class="removed"><del><strong>class="center"&gt;</strong></del></span> <span class="inserted"><ins><em>class="article"&gt;</em></ins></span>
 &lt;h2&gt;Free Software and Education&lt;/h2&gt;
 
 <span class="removed"><del><strong>&lt;h3&gt;What</strong></del></span>
+<span class="inserted"><ins><em>&lt;div class="thin"&gt;&lt;/div&gt;
 
-<span class="inserted"><ins><em>&lt;div class=" article"&gt;
 &lt;h3&gt;How</em></ins></span> Does Free Software <span class="removed"><del><strong>Have To Do With</strong></del></span> <span class="inserted"><ins><em>Relate to</em></ins></span> Education?&lt;/h3&gt;
 
 <span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
@@ -181,22 +182,21 @@ SubRip subtitle files are also available for download in
 &lt;a href="/education/misc/rms-education-es-sub.es.srt"&gt;Spanish&lt;/a&gt;, and
 &lt;a href="/education/misc/edu-misc.html#subtitles-rms-education"&gt;other 
    languages&lt;/a&gt;. 
-<span class="removed"><del><strong>&lt;/p&gt;
+<span class="removed"><del><strong>&lt;/p&gt;</strong></del></span> 
+<span class="inserted"><ins><em>&lt;/p&gt;&lt;/div&gt;</em></ins></span> &lt;!-- <span class="removed"><del><strong>GNUN: localize URL /education/rms-education-es.ogv</strong></del></span> <span class="inserted"><ins><em>/.emph-box</em></ins></span> --&gt;
 
-&lt;!-- GNUN: localize URL /education/rms-education-es.ogv --&gt;
-
-&lt;video id="rms-movie" width="512" height="288" controls="controls"&gt;
+<span class="removed"><del><strong>&lt;video id="rms-movie" width="512" height="288" controls="controls"&gt;
   &lt;source
     src="/education/rms-education-es.ogv"
     type='video/ogg; codecs="theora, vorbis"' /&gt;
 &lt;/video&gt;
 
-&lt;p&gt;</strong></del></span> 
-<span class="inserted"><ins><em>&lt;/p&gt;&lt;/div&gt;</em></ins></span> &lt;!-- <span class="removed"><del><strong>TRANSLATORS: Please replace the link to the video with subtitles in
+&lt;p&gt;
+&lt;!-- TRANSLATORS: Please replace the link to the video with subtitles in
      English with a link to the video with subtitles in your language, 
-     if it exists.</strong></del></span> <span class="inserted"><ins><em>/.emph-box</em></ins></span> --&gt; 
+     if it exists. --&gt; 
 
-<span class="removed"><del><strong>&lt;a 
+&lt;a 
 href="http://audio-video.gnu.org/video/rms-education-es-high-sub.en.ogv"&gt;
 Download and watch the video&lt;/a&gt; at a higher definition in the Ogg Theora 
 (ogv) free format.&lt;/p&gt;
@@ -231,7 +231,7 @@ Free <span class="removed"><del><strong>Software&lt;/a&gt;&lt;/p&gt;
 &lt;a href="/education/edu-system-india.html"&gt;education system in <span class="removed"><del><strong>India.&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>India&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;div class="edu-note"&gt;&lt;p&gt;
+&lt;div class="edu-note" role="complementary"&gt;&lt;p&gt;
 We are looking for free educational games, or information about free games 
 that can be used for educational purposes. Contact 
 &lt;a href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;.
@@ -270,7 +270,24 @@ README&lt;/a&gt; for information on coordinating and <span class="removed"><del>
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2011, <span class="removed"><del><strong>2012</strong></del></span> <span class="inserted"><ins><em>2012, 2014, 2016, 2020, 2021</em></ins></span> Free Software Foundation,
+<span class="inserted"><ins><em>&lt;!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. --&gt;</em></ins></span>
+
+&lt;p&gt;Copyright &copy; 2011, <span class="removed"><del><strong>2012</strong></del></span> <span class="inserted"><ins><em>2012, 2014, 2020, 2022</em></ins></span> Free Software Foundation,
 Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
@@ -284,7 +301,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United State
 
 <span class="inserted"><ins><em>&lt;p</em></ins></span> class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/06/01 09:43:41 $
+$Date: 2022/05/09 06:42:20 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

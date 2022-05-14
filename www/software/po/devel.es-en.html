@@ -1,10 +1,13 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.77 -->
+<!-- Parent-Version: 1.97 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <title>GNU Development Resources
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/software/po/devel.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<div class="reduced-width">
 <h2>GNU Development Resources</h2>
+<div class="thin"></div>
 
 <p>This page describes many of the development resources available for
 GNU developers on GNU Project machines.  For full details of the
@@ -34,11 +37,11 @@ together for the benefit of everyone.</p>
 
 <p>If you are developing an official GNU package, we strongly recommend
 using a public source control repository on <a
-href="http://savannah.gnu.org/">Savannah</a>, the GNU hosting server.
+href="https://savannah.gnu.org/">Savannah</a>, the GNU hosting server.
 To do this, first <a
 href="https://savannah.gnu.org/account/register.php">create yourself an
 account</a> and then <a
-href="http://savannah.gnu.org/register/">register your GNU package</a>.
+href="https://savannah.gnu.org/account/login.php">register your GNU package</a>.
 After it is created, you will be able to choose a version control
 system, create web pages for your package, manage permissions for
 contributors to the pages, and many other features.</p>
@@ -49,8 +52,7 @@ contributors to the pages, and many other features.</p>
 <p>We operate mailing lists for GNU software packages as needed,
 including both hand-managed lists and automatically managed lists.</p>
 
-<p>When a GNU package is registered on <a
-href="http://savannah.gnu.org/">Savannah</a>, a web interface allows
+<p>When a GNU package is registered on Savannah, a web interface allows
 developers to create and manage mailing lists dedicated to their
 package.</p>
 
@@ -81,13 +83,13 @@ list.</p>
 <h3 id="WebServer">Web pages</h3>
 
 <p>The master GNU web server is <a
-href="/home.html">http://www.gnu.org/</a>.  We very strongly
+href="/home.html">www.gnu.org</a>.  We very strongly
 recommend that GNU packages use
-<code>http://www.gnu.org/software/<var>pkgname</var></code> as their primary
+<code>https://www.gnu.org/software/<var>pkgname</var></code> as their primary
 home page.</p>
 
 <p>Using Savannah, developers can create and maintain their own pages at
-that url via a CVS &ldquo;web repository&rdquo;, separate from the
+that url via a CVS &ldquo;web repository,&rdquo; separate from the
 package's main source repository (which can use any supported version
 control system).  <a href="/prep/maintain/maintain.html#Web-Pages">More
 information on maintaining GNU web pages</a>.</p>
@@ -96,14 +98,14 @@ information on maintaining GNU web pages</a>.</p>
 <h3 id="FTP">FTP</h3>
 
 <p>The primary ftp site for GNU software on <a
-href="http://ftp.gnu.org/gnu"><code>http://ftp.gnu.org/</code></a>,
+href="https://ftp.gnu.org/gnu"><code>https://ftp.gnu.org/gnu</code></a>,
 which is <a href="/prep/ftp.html">mirrored worldwide</a>.  We very
 strongly recommend that all GNU packages upload their releases here (in
 addition to any other location you find convenient).</p>
 
 <p>We use a different server for test releases, so that people won't
 install them thinking they are ready for prime time. This server is <a
-href="ftp://alpha.gnu.org/"><code>ftp://alpha.gnu.org/</code></a>.</p>
+href="https://alpha.gnu.org/gnu"><code>https://alpha.gnu.org/gnu</code></a>.</p>
 
 <p>The <a
 href="/prep/maintain/maintain.html#Automated-FTP-Uploads">Information
@@ -116,7 +118,7 @@ process, which is the same for both servers.</p>
 <p>We provide shell login access to GNU machines to people who need them
 for work on GNU software.  Having a login account is both a privilege and
 a responsibility, and they should be used only for your work on GNU.
-<a href="README.accounts.html">Instructions for obtaining an account
+<a href="/software/README.accounts.html">Instructions for obtaining an account
 machines</a> are written separately.</p>
 
 <p>On the general login machine, the <a href="/software/gsrc/">gsrc</a>
@@ -125,7 +127,7 @@ releases (<code>/gd/gnu/gnusys/live</code>), compiled from the original
 sources.  To use it, source <code>/gd/gnu/gnusys/live/setup</code>.</p>
 
 <p>You can also <a
-href="http://www.fsf.org/about/systems/sending-mail-via-fencepost">use a
+href="https://www.fsf.org/about/systems/sending-mail-via-fencepost">use a
 GNU account for email</a>.</p>
 
 
@@ -136,11 +138,11 @@ tools) allow programming errors to be spotted soon after they are
 introduced in a software project, which is particularly useful for
 cooperatively developed software.</p>
 
-<p><a href="http://nixos.org/hydra/">Hydra</a> is a free continuous
-build tool based on the <a href="http://nixos.org/nix/">Nix</a> package
-manager.  Administrators of the <a href="http://hydra.nixos.org/">Hydra
+<p><a href="https://github.com/NixOS/hydra">Hydra</a> is a free continuous
+build tool based on the <a href="https://nixos.org/">Nix</a> package
+manager.  Administrators of the <a href="https://hydra.nixos.org/">Hydra
 instance at the Delft University of Technology</a> have generously
-offered <a href="http://hydra.nixos.org/project/gnu">slots for the GNU
+offered <a href="https://hydra.nixos.org/project/gnu">slots for the GNU
 Project</a>.  Projects on Hydra get re-built <em>at each commit</em>
 or change in their dependencies, whichever comes first (dependencies
 <em>include</em> the standard build environment being used, which
@@ -157,7 +159,7 @@ can be built against the latest versions of their dependencies; for
 instance, GnuTLS is built using GNU&nbsp;libtasn1 and GNU&nbsp;libgcrypt
 builds corresponding to their latest revision.</p>
 
-<p>In addition to the <a href="http://hydra.nixos.org/project/gnu">web
+<p>In addition to the <a href="https://hydra.nixos.org/project/gnu">web
 interface</a>, Hydra can send notifications by email when the build
 status of a project changes&mdash;e.g., from <code>SUCCEEDED</code> to
 <code>FAILED</code>.  When a build fails, its log and build tree are
@@ -168,16 +170,16 @@ be inspected, which provides debugging hints.</p>
 <p>Any GNU software package can request a slot on Hydra.  Each package
 must provide its own &ldquo;build recipe&rdquo; written in the Nix
 language (a <em>Nix expression</em>, in Nix parlance).  <a
-href="http://git.savannah.gnu.org/cgit/hydra-recipes.git">Nix
+href="https://git.savannah.gnu.org/cgit/hydra-recipes.git">Nix
 expressions for GNU projects</a> are available via Git.  For simple
 projects using standard GNU build tools such as Automake and Autoconf,
 the recipe is usually fairly simple.  For example, see the <a
-href="http://git.savannah.gnu.org/cgit/hydra-recipes.git/tree/patch/release.nix">recipe
-for GNU&nbsp;Patch</a>.  You are welcome to ask for guidance on <a
-href="mailto:hydra-users@gnu.org">hydra-users@gnu.org</a>.</p>
+href="https://git.savannah.gnu.org/cgit/hydra-recipes.git/tree/patch/release.nix">recipe
+for GNU&nbsp;Patch</a>.  You are welcome to ask for guidance on &lt;<a
+href="mailto:hydra-users@gnu.org">hydra-users@gnu.org</a>&gt;.</p>
 
 <p>After constructing your build recipe, email <a
-href="http://lists.gnu.org/mailman/listinfo/hydra-users">hydra-users@gnu.org</a>
+href="https://lists.gnu.org/mailman/listinfo/hydra-users">hydra-users@gnu.org</a>
 and ask to be included in Hydra.  Also make sure to become a member of
 the <a
 href="https://savannah.gnu.org/projects/hydra-recipes/"><code>hydra-recipes</code>
@@ -188,14 +190,14 @@ project's build job directly.</p>
 href="https://hydra.nixos.org/job/hydra/master/manual/latest/download-by-type/doc/manual">
 manual of Hydra</a>.
 For more details, please refer to the <a
-href="http://hydra.nixos.org/job/nix/trunk/tarball/latest/download/1/nix/manual.html">Nix
+href="https://hydra.nixos.org/job/nix/trunk/tarball/latest/download/1/nix/manual.html">Nix
 manual</a>.</p>
 
 
 <h3 id="platform-testers">platform-testers: Manual portability testing</h3>
 
 <p>Another useful option for pre-release testing is the <a
-href="http://lists.gnu.org/mailman/listinfo/platform-testers">platform-testers
+href="https://lists.gnu.org/mailman/listinfo/platform-testers">platform-testers
 mailing list</a>.  Time permitting, the people on this list build
 pre-releases on a wide variety of platforms upon request.  (Volunteers
 to handle testing requests are needed!  Just subscribe to the list and
@@ -211,6 +213,7 @@ providing (1)&nbsp;the url to the tarball, (2)&nbsp;the planned date of
 the release, and (3)&nbsp;the email address to which build reports
 should be sent.  The builds and reports are made by hand by the
 volunteers on the list.</p>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -232,13 +235,13 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
@@ -259,7 +262,8 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2014, 2019, 2020 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2000-2002, 2007, 2009-2012, 2014, 2022 Free Software
+Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -269,10 +273,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/07/08 22:30:14 $
+$Date: 2022/05/11 10:37:55 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

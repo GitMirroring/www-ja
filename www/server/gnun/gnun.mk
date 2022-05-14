@@ -1,5 +1,5 @@
-# Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014,
-#   2015, 2016, 2017, 2018, 2019, 2020, 2021 Free Software Foundation, Inc.
+# Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015,
+#   2016, 2017, 2018, 2019, 2020, 2021, 2022 Free Software Foundation, Inc.
 
 # This file is input for GNUnited Nations.
 
@@ -155,8 +155,9 @@ distros :=	common-distros \
 doc :=	doc \
 	other-free-books
 
-education :=	dangers-of-proprietary-systems-in-online-teaching \
-                drm-in-school-ebooks-when-life-imitates-dystopian-stories \
+education :=	bigtech-threats-to-education-and-society \
+		dangers-of-proprietary-systems-in-online-teaching \
+		drm-in-school-ebooks-when-life-imitates-dystopian-stories \
 		edu-cases-argentina-ecen \
 		edu-cases-argentina \
 		edu-cases-india-ambedkar \
@@ -176,6 +177,7 @@ education :=	dangers-of-proprietary-systems-in-online-teaching \
 		edu-team \
 		edu-why \
 		education \
+		educational-malware-app-along \
 		how-i-fought-to-graduate-without-using-non-free-software \
 		remote-education-children-freedom-privacy-at-stake \
 		resisting-proprietary-software \
@@ -385,6 +387,7 @@ help :=		evaluation \
 		help-hardware \
 		help-javascript \
 		linking-gnu \
+		music-subtraction \
 		priority-projects
 
 licenses :=	200104_seminar \
@@ -690,7 +693,7 @@ proprietary :=	all \
 		malware-apple \
 		malware-appliances \
 		malware-cars \
-                malware-edtech \
+		malware-edtech \
 		malware-games \
 		malware-google \
 		malware-in-online-conferencing \

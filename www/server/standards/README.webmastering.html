@@ -851,13 +851,17 @@ errors, or problems in HTML formatting&mdash;are not documented here.</p>
 
 <ul class="para">
   <li>Add donors to the appropriate <code>/thankgnus/<var>yyyy</var>supporters.html</code> 
-  file under the correct category, with a commit message such as 
-  &ldquo;Add John Doe to sustaining contributors (RT #<var>1234</var>),&rdquo; 
-  and comment the ticket with something simple like &ldquo;Done.&rdquo;</li>
-
+  file under the correct category and <kbd>cvs commit</kbd> it. In the commit 
+  log message, include all the names and the categories under which they were 
+  listed. For example: &ldquo;Added: contributors John Doe, Jane Doe,
+  Mr. Regular Donor; sustaining contributor Great Doe; patron Generous Company   
+  (RT #<var>1234</var>).&rdquo;</li> 
+  
   <li>For a corporation, confirm that they are not a <a
       href="//fsf.org/patrons">current patron</a>.  Occasionally, a
   patron may accidentally donate via the standard FSF donation form.</li>
+  
+  <li>Comment the ticket with something simple like &ldquo;Done.&rdquo;</li>
   
   <li>If for any reason you must use a different name for the entry
   than the one originally requested, state it clearly in the ticket
@@ -1058,14 +1062,17 @@ policies</a>.</p>
 as adding or removing feeds, is done by making changes in 
 the appropriate git repository:</p>
 
-<p>Planet GNU configuration files:</p>
-<p><code>git clone <membername>@git.savannah.gnu.org:/srv/git/www/planet-config.git</code></p>
+<ul>
+<li>Planet GNU configuration files:
+<p class="emph-box"><kbd>git clone <var>membername</var>@git.savannah.gnu.org:/srv/git/www/planet-config.git</kbd></p>
 <p><a href="//git.savannah.gnu.org/cgit/www/planet-config.git">https://git.savannah.gnu.org/cgit/www/planet-config.git</a></p>
-
-<p>Planet GNU-specific code parts (templates, cron scripts, etc.)</p>
-<p><code>git clone 
-<membername>@git.savannah.gnu.org:/srv/git/www/planet-infra.git</code></p>
+</li>
+<li>Planet GNU-specific code parts (templates, cron scripts, etc.):
+<p class="emph-box"><kbd>git clone 
+<var>membername</var>@git.savannah.gnu.org:/srv/git/www/planet-infra.git</kbd></p>
 <p><a href="//git.savannah.gnu.org/cgit/www/planet-infra.git">https://git.savannah.gnu.org/cgit/www/planet-infra.git</a></p>
+</li>
+</ul>
 
 <p>Changes are not made live immediately but after the cron job is 
 run, which starts at minute 25 of every hour.</p>
@@ -1118,7 +1125,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/03/26 11:28:09 $
+$Date: 2022/04/30 13:02:21 $
 <!-- timestamp end -->
 </p>
 </div>

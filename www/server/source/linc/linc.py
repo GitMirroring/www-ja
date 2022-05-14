@@ -3,7 +3,7 @@
 #
 # LINC - LINC Is Not Checklink
 # Copyright © 2011, 2012 Wacław Jacek
-# Copyright © 2013, 2014, 2015, 2016, 2021 Free Software Foundation, Inc.
+# Copyright © 2013, 2014, 2015, 2016, 2021, 2022 Free Software Foundation, Inc.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -20,13 +20,13 @@
 
 from __future__ import print_function
 
-LINC_VERSION = 'LINC 0.30'
+LINC_VERSION = 'LINC 0.34'
 USAGE = \
 '''Usage: %prog [options] [BASE_DIRECTORY]
 Check links in HTML files from BASE_DIRECTORY.'''
 COPYRIGHT= \
 '''Copyright (C) 2011, 2012 Waclaw Jacek
-Copyright (C) 2013, 2014, 2015, 2016, 2021 Free Software Foundation, Inc.
+Copyright (C) 2013, 2014, 2015, 2016, 2021, 2022 Free Software Foundation, Inc.
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
@@ -172,9 +172,9 @@ def get_ftp_link_error(link):
 	if socketfd == None:
 		return None
 
-	if socket_connect(socketfd, hostname, port) == False:
-		socketfd.close()
-		return 'couldn\'t connect to host'
+	[res, msg] = socket_connect (socketfd, hostname, port)
+	if res:
+		return msg
 
 	socketfd.close()
 	return None
@@ -244,11 +244,13 @@ def get_http_link_error(link, link_type, forwarded_from = None):
 			return None
 
 	if link_type == 'https':
-		socketfd = ssl.wrap_socket (socketfd)
+		context = ssl.create_default_context()
+		socketfd = \
+		    context.wrap_socket (socketfd, server_hostname = hostname)
 
-	if socket_connect (socketfd, hostname, port) == False:
-		socketfd.close()
-		return 'couldn\'t connect to host'
+	[res, msg] = socket_connect (socketfd, hostname, port)
+	if res:
+		return msg
 
 	if resource == None:
 		resource = '/'
@@ -367,7 +369,7 @@ def classify_link(filename, link, symlink = None, remote_site = None):
 	dir_name = symlink if (symlink != None) else filename
 	if remote_site == None:
 		remote_site = remote_site_root
-	if re.search('^(mailto:|irc://|rsync://)', link):
+	if re.search('^(mailto:|((irc(s?)|rsync)://))', link):
 		link_type = 'unsupported'
 	elif link.find('http://') == 0:
 		link_type = 'http'
@@ -384,9 +386,9 @@ def classify_link(filename, link, symlink = None, remote_site = None):
 	elif link[0] == '/':
 		link = remote_site + link[1:]
 	else:
-		subdir = os.path.join (remote_base_directory, \
-				       os.path.dirname (dir_name))
-		link = subdir + link
+		link = os.path.join (remote_base_directory, \
+				     os.path.dirname (dir_name), \
+				     link)
 	return [link_type, link]
 
 def scan_file(root, file_to_check, symlink = None):
@@ -413,8 +415,8 @@ def scan_file(root, file_to_check, symlink = None):
 				break
 		if not match:
 			continue
-		[link_type, url] = classify_link(file_to_check, \
-						  match.group('link'), symlink)
+		link = re.sub ('&amp;', '&', match.group ('link'))
+		[link_type, url] = classify_link (file_to_check, link, symlink)
 		if link_type == 'unsupported':
 			continue
 		links_to_check.append({'symlink': symlink, 'URL': url,
@@ -537,11 +539,22 @@ def process_symlinks(root):
 			scan_file(root, destination, os.path.join(directory, source))
 
 def socket_connect(socketfd, hostname, port):
+	res = False
+	msg = ''
 	try:
 		socketfd.connect((hostname, int(port)))
-	except socket.error:
-		return False
-	return True
+	except ssl.CertificateError as err:
+		res = True
+		msg = 'CertificateError, ' + str (err)
+	except ssl.SSLError as err:
+		res = True
+		msg = 'SSLError, ' + str (err)
+	except socket.error as err:
+		res = True
+		msg = 'couldn\'t connect to host, ' + str (err)
+	if res:
+		socketfd.close ()
+	return [res, msg]
 
 def socket_create():
 	try:
