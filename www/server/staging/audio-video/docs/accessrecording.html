@@ -1,0 +1,121 @@
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.97 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<title>Audio/Video - GNU Project - Free-Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
+<style type="text/css" media="screen"><!--
+.reduced-width li a { font-size: 1.06em; }
+.reduced-width h4 span { font-weight: normal; }
+.reduced-width ol li { margin-top: .3em; }
+.lang { background: #ffa; }
+--></style>
+<!--#include virtual="/server/staging/audio-video/banner.en.html" -->
+<div class="nav">
+<a id="side-menu-button" class="switch" href="#navlinks">
+ <img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Audio/video menu"
+      alt="&nbsp;[Audio-video menu]&nbsp;" />
+</a>
+
+<p class="breadcrumb">
+ <a href="/"><img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/audio-video/audio-video.html">Audio&nbsp;&amp;&nbsp;video</a>&nbsp;/
+ <a href="/audio-video/audio-video.html">Documentation</a>&nbsp;/
+</p>
+</div>
+<p class="highlight-para c"><b>This needs updating.</b></p>
+<div id="last-div" class="reduced-width">
+<h2>Accessing Recordings</h2>
+
+<h3>Streaming Audio and Video</h3>
+
+<p>By streaming, you can enjoy a recording without first waiting for the
+file to download.</p>
+
+<p>Most of the ogg files have been encoded in a stream of 20Kbit. Most
+Internet users, including those with older modems, should be able to listen
+to the files streaming from our server.</p>
+
+<p>You can 'stream' by either (1) playing the file while it is downloading
+(recommended) or (2) putting the file URL directly into your media player.</p>
+<p>For example:</p>
+<p>(1)</p>
+<p class="emph-box"><code>wget -q //audio-video.gnu.org/audio/file.ogg&amp;ogg123 file.ogg</code></p>
+
+<p>(2)</p>
+<p class="emph-box"><code>ogg123 //audio-video.gnu.org/audio/file.ogg</code></p>
+
+
+<h3>Resuming Downloads</h3>
+
+<p>Files on this page are served via http through the Apache web server.
+Apache supports the range header. Clients can therefore resume transfers by
+specifying where, in a stream, the download must resume.</p>
+
+<p>wget with the -c switch will continue a transfer if a smaller file of
+the same name exists in the download location.</p>
+
+<p>For example:</p>
+<p class="emph-box"><code>wget -c //audio-video.gnu.org/video/&lt;filename&gt;</code></p>
+
+
+<h3>Peer-to-Peer access</h3>
+
+<p>Many of the speeches are available via peer-to-peer sharing services
+such as Gnutella. SHA1 hashes are available for all the current audio files,
+to assist finding them on P2P networks and verifying once downloaded.<br />
+<a href="/audio/sha1hash.txt">http://audio-video.gnu.org/audio/sha1hash.txt</a>
+</p>
+
+<p>Command to create SHA1 hash using GNU privacy guard:</p>
+<p class="emph-box"><code>gpg --print-md sha1 some_file.ogg</code></p>
+</div>
+
+<!--#include virtual="/server/staging/audio-video/av-menu.en.html" -->
+<!--#include virtual="/server/footer.html" -->
+<div id="footer" role="contentinfo">
+<div class="unprintable">
+
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+</div>
+
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p><i>Copyright</i> &copy; 2022 Free Software Foundation, Inc.</p>
+
+<p>This page is licensed under a <a rel="license"
+href="https://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+
+<!--#include virtual="/server/bottom-notes.html" -->
+
+<p class="unprintable">Updated:
+<!-- timestamp start -->
+$<i>Date:</i>&nbsp; 2022/06/20 15:36:14 $
+<!-- timestamp end -->
+</p>
+</div>
+</div><!-- for class="inner", starts in the banner include -->
+</body>
+</html>

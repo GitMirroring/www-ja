@@ -178,6 +178,7 @@ education :=	bigtech-threats-to-education-and-society \
 		edu-why \
 		education \
 		educational-malware-app-along \
+		governments-let-companies-snoop-on-students \
 		how-i-fought-to-graduate-without-using-non-free-software \
 		remote-education-children-freedom-privacy-at-stake \
 		resisting-proprietary-software \
@@ -258,6 +259,7 @@ fun/jokes :=	10-kinds-of-people \
 gnu :=		2020-announcement-1 \
 		about-gnu \
 		byte-interview \
+		first-hackers-conference-1984 \
 		gnu \
 		gnu-history \
 		gnu-linux-faq \
@@ -607,6 +609,7 @@ philosophy := 	15-years-of-free-software \
 		rms-nyu-2001-transcript \
 		rms-on-radio-nz \
 		rms-patents \
+		rms-pavia-doctoral-address \
 		rtlinux-patent \
 		savingeurope \
 		saying-no-even-once \
@@ -619,7 +622,7 @@ philosophy := 	15-years-of-free-software \
 		software-libre-commercial-viability \
 		software-literary-patents \
 		software-patents \
-		speeches-and-interview \
+		speeches-and-interviews \
 		stallman-kth \
 		stallman-mec-india \
 		stallmans-law \

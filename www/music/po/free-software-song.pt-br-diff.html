@@ -11,24 +11,38 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.79 --&gt;
+&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;title&gt;The Free Software Song
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/music/po/free-software-song.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;div class="breadcrumb" role="navigation"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="26" width="26"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/fun/humor.html#content"&gt;GNU&nbsp;humor&lt;/a&gt;&nbsp;/
+ &lt;a href="/music/music.html#content"&gt;Music&lt;/a&gt;&nbsp;/
+&lt;/div&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;div class="reduced-width"&gt;
 &lt;h2&gt;The Free Software Song&lt;/h2&gt;
-&lt;p&gt;by Richard Stallman&lt;/p&gt;
 
-&lt;p&gt;You can read the story of &lt;a href="/music/writing-fs-song.html"&gt;the writing of the song&lt;/a&gt;,
+&lt;address class="byline"&gt;by &lt;a href="https://www.stallman.org/"&gt;Richard
+Stallman&lt;/a&gt;&lt;/address&gt;
+
+&lt;p class="announcement"&gt;
+You can read the story of &lt;a href="/music/writing-fs-song.html"&gt;the writing of the song&lt;/a&gt;,
 too.&lt;/p&gt;
 
-&lt;p&gt;The lyrics of the &ldquo;Free Software Song&rdquo; are sung to the melody of the Bulgarian folk 
-song &ldquo;&lt;a href="#SadiMoma" id="REFSadiMoma"&gt;Sadi moma bela loza&lt;/a&gt;&rdquo; &lt;!-- :] --&gt;&lt;/p&gt;
+&lt;p&gt;The lyrics of the &lt;cite&gt;Free Software Song&lt;/cite&gt; are sung to the melody of the Bulgarian folk 
+song &lt;a href="#SadiMoma" id="REFSadiMoma"&gt;&lt;cite&gt;Sadi moma bela loza&lt;/cite&gt;&lt;/a&gt; &lt;!-- :] --&gt;&lt;/p&gt;
 
 &lt;div class="lyrics"&gt;
      &lt;p&gt;Join us now and share the software;&lt;br /&gt;
      You'll be
-     free, &lt;a href="http://stallman.org/articles/on-hacking.html"&gt;hackers&lt;/a&gt;,
+     free, &lt;a href="https://stallman.org/articles/on-hacking.html"&gt;hackers&lt;/a&gt;,
      you'll be free.&lt;br /&gt;
      Join us now and share the software;&lt;br /&gt;
      You'll be free, hackers, you'll be free.&lt;/p&gt;
@@ -40,7 +54,7 @@ song &ldquo;&lt;a href="#SadiMoma" id="REFSadiMoma"&gt;Sadi moma bela loza&lt;/a
 
      &lt;p&gt;When we have enough free software&lt;br /&gt;
      At our call, hackers, at our call,&lt;br /&gt;
-     We'll kick out those dirty licenses&lt;br /&gt;
+     We'll kick out those <span class="removed"><del><strong>dirty licenses&lt;br</strong></del></span> <span class="inserted"><ins><em>&lt;a href="/music/writing-fs-song.html#dirtylicenses"&gt;dirty licenses&lt;/a&gt;&lt;br</em></ins></span> /&gt;
      Ever more, hackers, ever more.&lt;/p&gt;
 
      &lt;p&gt;Join us now and share the software;&lt;br /&gt;
@@ -56,95 +70,104 @@ Bulgarian music can often be stretched, and some musicians analyze
 this song as 3-2-3 instead; however, Yves Moreau, who collected and
 taught the dance, endorses the rhythm of 7.&lt;/p&gt;
 
-&lt;h3 id="download"&gt;Downloads&lt;/h3&gt;&lt;!-- ## added by www-de ## --&gt;
+&lt;h3 id="download"&gt;Downloads&lt;/h3&gt;
 
 &lt;h4&gt;Performances&lt;/h4&gt;
 
 &lt;ul&gt;
-  &lt;li&gt;A &lt;a href="/music/free-software-song.au"&gt;recording (.au format)&lt;/a&gt; of &lt;a
-    href="http://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt; singing this song, also available in &lt;a
-    href="/music/free-software-song.ogg"&gt;Ogg Vorbis format&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;A &lt;a href="/music/FreeSWSong.ogg"&gt;recording (.ogg)&lt;/a&gt; of the piece accompanied by Bulgarian
-    instruments played in traditional style.&lt;/li&gt;
-  &lt;li&gt;A &lt;a href="http://audio-video.gnu.org/video/stallman_free_software_song_320x240.ogv"&gt;video of
-    RMS performing the song (ogg)&lt;/a&gt;, released under GFDLv1.3+ by the videographer, Julian
-  Coccia.&lt;/li&gt;
-  &lt;li&gt;A &lt;a href="/music/free-software-song-herzog.ogg"&gt;recording (.ogg)&lt;/a&gt; of Katie Herzog performing
-    the Free Software Song, released under &lt;a
-    href="http://creativecommons.org/licenses/by-nc-nd/3.0/"&gt;CC BY-NC-ND&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;A &lt;a href="/music/free-software-song.au"&gt;recording (.au format)&lt;/a&gt; of
+    Richard Stallman singing this song, also available in &lt;a
+    href="/music/free-software-song.ogg"&gt;Ogg Vorbis format&lt;/a&gt;. (If you are
+    not used to a meter of 7/8, you may perceive it as inability to keep time.)&lt;/li&gt;
+  &lt;li&gt;A &lt;a href="/music/FreeSWSong.ogg"&gt;recording (.ogg)&lt;/a&gt; of the piece
+    accompanied by Bulgarian instruments played in traditional style.&lt;/li&gt;
+  &lt;li&gt;A &lt;a
+    href="https://audio-video.gnu.org/video/stallman_free_software_song_320x240.ogv"&gt;
+    video of RMS performing the song (ogg)&lt;/a&gt;, released under GFDLv1.3+ by
+    the videographer, Julian Coccia.&lt;/li&gt;
+  &lt;li&gt;A &lt;a href="/music/free-software-song-herzog.ogg"&gt;recording (.ogg)&lt;/a&gt; of
+    Katie Herzog  performing the Free Software Song, released under &lt;a
+    href="https://creativecommons.org/licenses/by-nc-nd/3.0/"&gt;CC BY-NC-ND&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h4&gt;Alternate versions&lt;/h4&gt;
 
 &lt;ul&gt;
-  &lt;li&gt;&lt;a href="http://audio-video.gnu.org/audio/Fenster-Free-Software-Song.ogg"&gt;Another song&lt;/a&gt;,
-    inspired by this one but mostly different, sung by the band Fenster (4.5M).&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://audio-video.gnu.org/audio/Fenster-Free-Software-Song.ogg"&gt;
+    Another song&lt;/a&gt;, inspired by this one but mostly different, sung by the
+    band Fenster (4.5MB).&lt;/li&gt;
   &lt;li&gt;A rhythmic version of free software song in &lt;a
     href="/music/free-software-song-rhythmic.ogg"&gt;Ogg Vorbis&lt;/a&gt; format by
-     Thor.&lt;/li&gt;
+    Thor.&lt;/li&gt;
   &lt;li&gt;An improvised piano version by Markus Haist in &lt;a
-    href="/music/markushaist-free-software-song.ogg"&gt;Ogg Vorbis&lt;/a&gt; format (1.2 MB), released under
-    &lt;a href="/licenses/gpl-3.0.html"&gt;GPLv3&lt;/a&gt;.&lt;/li&gt;
+    href="/music/markushaist-free-software-song.ogg"&gt;Ogg Vorbis&lt;/a&gt; format
+    (1.2MB), released under &lt;a href="/licenses/gpl-3.0.html"&gt;GPLv3&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;Another rock-like version by Pjj &amp; Hairyone in &lt;a
-    href="/music/pjj-and-hairyone-freesoftwaresong.ogg"&gt;Ogg Vorbis&lt;/a&gt; format (1.6 MB).&lt;/li&gt;
+    href="/music/pjj-and-hairyone-freesoftwaresong.ogg"&gt;Ogg Vorbis&lt;/a&gt; format
+    (1.6MB).&lt;/li&gt;
   &lt;li&gt;A Spanish punk variant by ALEC in &lt;a
-    href="http://www.pc-freak.net/files/free-software-songs/Free_Software_Song_en_espa%c3%b1ol.ogv"&gt;Ogg
-    Vorbis&lt;/a&gt; format (1.7 MB).&lt;/li&gt;
+    href="https://www.pc-freak.net/files/free-software-songs/Free_Software_Song_en_espa%c3%b1ol.ogv"&gt;
+    Ogg Vorbis&lt;/a&gt; format (1.7MB).&lt;/li&gt;
   &lt;li&gt;A version with a different structure in &lt;a href="/music/freesoft.ogg"&gt;
-    Ogg Vorbis&lt;/a&gt; format (3.7 MB) by Robert Kay, released under &lt;a
-    href="http://creativecommons.org/licenses/by-nc-sa/3.0/legalcode"&gt;CC-BY-NC-SA&lt;/a&gt;.&lt;/li&gt;
+    Ogg Vorbis&lt;/a&gt; format (3.7MB) by Robert Kay, released under &lt;a
+    href="https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode"&gt;
+    CC-BY-NC-SA&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;A version by the band Zweitgolf: &lt;a
-    href="free_software_song_sunnata.ogg"&gt;free_software_song_sunnata.ogg&lt;/a&gt;, released under the
-  GPL&lt;/li&gt;
+    href="/music/free_software_song_sunnata.ogg"&gt;free_software_song_sunnata.ogg&lt;/a&gt;,
+    released under the GPL.&lt;/li&gt;
   &lt;li&gt;Here is a metal version by Jono Bacon in &lt;a
-    href="http://www.pc-freak.net/files/free-software-songs/jonobacon-freesoftwaresong2.ogg"&gt;Ogg
-    Vorbis&lt;/a&gt; format (3.9 MB), released under &lt;a href="http://creativecommons.org/licenses/by-sa/2.0/"&gt;
-    CC BY-SA&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;This rock/metal version is put out by &lt;a <span class="removed"><del><strong>href="http://freesoftwaresong.altervista.org/"&gt;</strong></del></span>
-    <span class="inserted"><ins><em>href="https://web.archive.org/web/20150719082345/http://freesoftwaresong.altervista.org/"&gt;</em></ins></span>
-    Loneload&lt;/a&gt; available in &lt;a href="/music/loneload-free-software-song.ogg"&gt;Ogg Vorbis&lt;/a&gt; format
-    (2.2 MB), released under &lt;a href="http://creativecommons.org/licenses/by/3.0/"&gt;CC BY&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;a href="http://archive.org/details/M00GNU"&gt;MooGNU&lt;/a&gt;
+    href="https://www.pc-freak.net/files/free-software-songs/jonobacon-freesoftwaresong2.ogg"&gt;
+    Ogg Vorbis&lt;/a&gt; format (3.9MB), released under &lt;a
+    href="https://creativecommons.org/licenses/by-sa/2.0/"&gt;CC BY-SA&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;This rock/metal version is put out by &lt;a
+    href="https://web.archive.org/web/20150719082345/http://freesoftwaresong.altervista.org/"&gt;
+    Loneload&lt;/a&gt; available in &lt;a href="/music/loneload-free-software-song.ogg"&gt;
+    Ogg Vorbis&lt;/a&gt; format (2.2MB), released under &lt;a
+    href="https://creativecommons.org/licenses/by/3.0/"&gt;CC BY&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://archive.org/details/M00GNU"&gt;MooGNU&lt;/a&gt;
     by the anonymous posters on the 4chan technology image board /g/
     is licensed under the 
-    &lt;a href="http://creativecommons.org/licenses/by-sa/3.0/legalcode"&gt;Creative
-      Commons Attribution-ShareAlike 3.0 Unported License&lt;/a&gt;.
+    &lt;a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode"&gt;Creative
+    Commons Attribution-ShareAlike 3.0 Unported License&lt;/a&gt;.
     Available
-    in &lt;a href="http://archive.org/download/M00GNU/Freedom-catmoognu.ogv"&gt;
-      Ogg Video&lt;/a&gt; format (4.5 MB).&lt;/li&gt;
-      &lt;li&gt;In 2012, the band Sebkha-Chott
-released a &lt;em&gt;matricide&lt;/em&gt; of the Free Software Song to
-celebrate the death of &lt;a
-href="http://www.laquadrature.net/en/ACTA"&gt;ACTA&lt;/a&gt;. It's available in
-&lt;a
-href="http://archive.org/download/Sebkha-Chott_FSFSongIsHip_2012/SC_FSF.ogg"&gt;Ogg
-vorbis&lt;/a&gt; (2.3MB), or in &lt;a
-href="http://archive.org/download/Sebkha-Chott_FSFSongIsHip_2012/SC_FSF.flac"&gt;FLAC&lt;/a&gt;
-(10.1MB), under the &lt;a
-href="//directory.fsf.org/wiki/License:Free-Art-L-v1.3"&gt;Free Art
-License, version 1.3&lt;/a&gt;.&lt;/li&gt;
+    in &lt;a href="https://archive.org/download/M00GNU/Freedom-catmoognu.ogv"&gt;
+    Ogg Video&lt;/a&gt; format (4.5MB).&lt;/li&gt;
+  &lt;li&gt;In 2012, the band Sebkha-Chott released a &lt;em&gt;matricide&lt;/em&gt; of the
+    Free Software Song to celebrate the death of &lt;a
+    href="https://www.laquadrature.net/en/ACTA"&gt;ACTA&lt;/a&gt;. It's available in &lt;a
+    href="https://ia800207.us.archive.org/14/items/Sebkha-Chott_FSFSongIsHip_2012/SC_FSF.ogg"&gt;
+    Ogg Vorbis&lt;/a&gt; (2.3MB), or in &lt;a
+    href="https://ia800207.us.archive.org/14/items/Sebkha-Chott_FSFSongIsHip_2012/SC_FSF.flac"&gt;
+    FLAC&lt;/a&gt; (10.1MB), under the &lt;a
+    href="https://directory.fsf.org/wiki/License:Free-Art-L-v1.3"&gt;Free Art
+    License, version 1.3&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;The &lt;strong&gt;ecantorix&lt;/strong&gt; program, 
-      a singing synthesis frontend for espeak, released under the GPLv3+, features the
-      &lt;a href="http://cloud.github.com/downloads/divVerent/ecantorix/song.ogg"&gt;Free Software Song as an example output&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a
-href="https://commons.wikimedia.org/wiki/File%3AFreesoftwaresong_126_mix.ogg"&gt;
-Yet another version from Wikimedia Commons&lt;/a&gt; (967 KB) is licensed under
-CC0.&lt;/li&gt;
+    a singing synthesis frontend for espeak, released under the GPLv3+,
+    features the &lt;a href="/music/free-software-song-ecantorix.ogg"&gt;Free
+    Software Song as an example output&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;a
+    href="https://commons.wikimedia.org/wiki/File%3AFreesoftwaresong_126_mix.ogg"&gt;
+    Yet another version from Wikimedia Commons&lt;/a&gt; (967kB) is licensed under
+    CC0.&lt;/li&gt;
+  &lt;li&gt;A &lt;a
+    href="https://anonfile.com/93uaA2j5b1/freesoftwaresong_organ-kalimba_ogg"&gt;
+    Kalimba version&lt;/a&gt; (Ogg Vorbis format, 690kB) is offered by Vaba
+    &lt;vaba@riseup.net&gt; under the &lt;a href="http://www.wtfpl.net/about/"&gt;
+    WTFPL&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;p&gt;You can get a &lt;a href="/music/free-software-song.pdf"&gt;typeset score&lt;/a&gt; of the song made with &lt;a
-href="http://lilypond.org"&gt;GNU LilyPond&lt;/a&gt;. The LilyPond &lt;a
-href="/music/free-software-song.ly"&gt;source&lt;/a&gt; for the typeset score is also available.&lt;/p&gt;
+&lt;p&gt;You can get a &lt;a href="/music/free-software-song.pdf"&gt;typeset score&lt;/a&gt; of
+the song made with &lt;a
+href="https://lilypond.org/"&gt;GNU LilyPond&lt;/a&gt;. The LilyPond &lt;a
+href="/music/free-software-song.ly"&gt;source&lt;/a&gt; for the typeset score is also
+available.&lt;/p&gt;
 
-&lt;p&gt;Natty Traywick has &lt;a
-href="https://musescore.com/user/1102686/scores/2429346"&gt;typeset it
-with MuseScore&lt;/a&gt;, the &ldquo;other&rdquo; free scorewriter.&lt;/p&gt;
+&lt;h4 id="SadiMoma"&gt;&lt;cite&gt;Sadi moma bela loza&lt;/cite&gt;&lt;/h4&gt;
 
-&lt;h4 id="SadiMoma"&gt;&ldquo;Sadi moma bela loza&rdquo;&lt;/h4&gt;
-
-&lt;p&gt;Here is a description of the tune of &ldquo;Sadi moma bela
-loza,&rdquo; a Bulgarian dance tune, in an ad-hoc
-form of notation using letters for notes. A dash means the previous note continues. There are seven
+&lt;p&gt;Here is a description of the tune of &lt;cite&gt;Sadi moma bela
+loza&lt;/cite&gt;, a Bulgarian dance tune, in an ad-hoc
+form of notation using letters for notes. A dash means the previous note
+continues. There are seven
 beats per measure, thus seven characters in each group.&lt;/p&gt;
 &lt;pre&gt;
     D-CB-A- B-CBAG- G--A--B C--B-BD A--A--- D-CB---
@@ -152,13 +175,17 @@ beats per measure, thus seven characters in each group.&lt;/p&gt;
 
 &lt;p&gt;It is also available as an &lt;a href="/music/sadi-moma.abc"&gt;ABC file&lt;/a&gt;.&lt;/p&gt;
 
-&lt;h3 id="license"&gt;Licensing&lt;/h3&gt;
-
+&lt;div class="infobox" role="contentinfo"&gt;
+&lt;hr /&gt;
+&lt;h3 id="Disclaimer"&gt;Disclaimer&lt;/h3&gt;
 &lt;p&gt;Richard Stallman and the Free Software Foundation claim no
 copyright on this song.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to &lt;a
@@ -176,17 +203,16 @@ href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;.&lt;/p&
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations README&lt;/a&gt; for
-information on coordinating and submitting translations of this article.&lt;/p&gt;
+information on coordinating and contributing translations of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 1993, 2001, 2002, 2003, 2004, 2005, 2006, 2010, 2011, 2014, 2015,
-2016, 2017 Richard Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 1993, 2001-2006, 2010, 2011, <span class="removed"><del><strong>2014-2018, 2021</strong></del></span> <span class="inserted"><ins><em>2016, 2018, 2022</em></ins></span> Richard Stallman&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -196,12 +222,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2017/10/06 15:28:24 $
+$Date: 2022/06/03 23:30:30 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

@@ -1,62 +1,68 @@
-<!--#include virtual="/server/html5-header.html" -->
-<!-- Parent-Version: 1.92 -->
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.97 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>Free Software and Education 
 - GNU Project - Free Software Foundation</title>
 <link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
-<style type="text/css" media="screen">
-<!--
+<style type="text/css" media="screen"><!--
 #video-container {
-   width: 40em; max-width: 100%;
-   margin: 1.5em auto;
+   width: 37.7em; max-width: 100%;
+   margin: 2em auto;
 }
 #video-container p { text-align: justify; }
+#video-container .emph-box {
+   font-size: smaller;
+   margin-top: 0;
+}
 #rms-movie { width: 100%; }
+.edu-note { width: 37.7em; }
+.table { text-align: center; }
+.table ul { display: inline-block; margin: auto; text-align: initial; }
+.table ul, .edu-note { text-align: initial; }
+.table ul, .table ul li:first-child { margin-top: 0; }
 @media (min-width: 48em) {
-   #content .edu-note {
-      float: right;
-      max-width: 40%;
-      margin: 3.2em 0 2.5em 1.5em;
+   .table { display: table; margin-bottom: 1.5em; }
+   .table ul, .edu-note {
+      display: table-cell;
+      vertical-align: middle;
+      padding: 0 1em;
    }
-}-->
-<!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" -->
-<!--
-@media (min-width: 48em) {
-   #content .edu-note {
-      float: left;
-      margin: 3.4em 1.5em 2.5em 0;
-   }
-}-->
-<!--#endif -->
-</style>
+   .edu-note { width: 45%; max-width: 45%; }
+}
+--></style>
 <!--#include virtual="/education/po/education.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<div class="nav">
+<div class="nav" role="navigation">
 <a id="side-menu-button" class="switch" href="#navlinks">
- <img id="side-menu-icon" height="32"
+ <img id="side-menu-icon" height="25" width="31"
       src="/graphics/icons/side-menu.png"
       title="Education Contents"
       alt="&nbsp;[Education Contents]&nbsp;" />
 </a>
 
 <p class="breadcrumb">
- <a href="/"><img src="/graphics/icons/home.png"
+ <a href="/"><img src="/graphics/icons/home.png" height="26" width="26"
     alt="GNU Home" title="GNU Home" /></a>&nbsp;/
 </p>
 </div>
 <!--GNUN: OUT-OF-DATE NOTICE-->
-<!--#if expr="$OUTDATED_SINCE" --><!--#else -->
-<!--#if expr="$LANGUAGE_SUFFIX" -->
-<!--#set var="DISABLE_TOP_ADDENDUM" value="no" -->
 <!--#include virtual="/server/top-addendum.html" -->
-<!--#endif -->
-<!--#endif -->
 <div style="clear: both"></div>
 <div id="last-div" class="reduced-width">
-<h2>Free Software and Education</h2>
 
-<div class=" article">
+<div class="important comment" role="complementary">
+<p>The GNU Education Team welcomes the Free Software Foundation's 
+petition to call on school administrators around the world to stop 
+requiring students to run nonfree software. <a
+href="https://my.fsf.org/give-students-userfreedom">Sign the petition
+for freedom in the classroom</a>.</p>
+</div>
+
+<div class="article">
+<h2>Free Software and Education</h2>
+<div class="thin"></div>
+
 <h3>How Does Free Software Relate to Education?</h3>
 
 <p>Software freedom plays a fundamental role in education. 
@@ -132,13 +138,8 @@ SubRip subtitle files are also available for download in
 </p></div> <!-- /.emph-box -->
 </div>
 
-<div class="edu-note"><p>
-We are looking for free educational games, or information about free games 
-that can be used for educational purposes. Contact 
-<a href="mailto:education@gnu.org">&lt;education@gnu.org&gt;</a>.
-</p></div>
-
 <h3 id="indepth">In Depth</h3>
+<div class="table">
 <ul>
 <li>Learn about the <a href="/education/edu-why.html">Reasons Why</a> 
 educational institutions should use and teach exclusively Free Software.</li>
@@ -150,12 +151,19 @@ Free Software</a>.</li>
 <li>An article by Dr. V. Sasi Kumar on the
 <a href="/education/edu-system-india.html">education system in India</a>.</li>
 </ul>
+
+<div class="edu-note" role="complementary"><p>
+We are looking for free educational games, or information about free games 
+that can be used for educational purposes. Contact 
+<a href="mailto:education@gnu.org">&lt;education@gnu.org&gt;</a>.
+</p></div>
+</div>
 </div>
 
 </div>
 <!--#include virtual="/education/education-menu.html" -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -183,7 +191,24 @@ README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
-<p>Copyright &copy; 2011, 2012, 2014, 2016, 2020 Free Software Foundation,
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2011, 2012, 2014, 2020, 2022 Free Software Foundation,
 Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -194,10 +219,10 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2020/07/13 11:30:33 $
+$Date: 2022/06/21 08:32:00 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

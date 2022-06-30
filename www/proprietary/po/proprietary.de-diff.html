@@ -29,9 +29,9 @@ span.inserted { background-color: #2f2; color: #000; }
 #skiplinks .button</em></ins></span> { float: <span class="removed"><del><strong>right; margin-bottom:</strong></del></span> <span class="inserted"><ins><em>left; margin:</em></ins></span> .5em; }
 <span class="removed"><del><strong>div.malfunctions</strong></del></span>
 <span class="inserted"><ins><em>#skiplinks .button a { display: inline-block; }
-#about-section { font-size: 1.1em; font-style: italic; }
-table#TOC</em></ins></span> {
-   <span class="inserted"><ins><em>display: block;</em></ins></span>
+#about-section</em></ins></span> { <span class="inserted"><ins><em>font-size: 1.1em; font-style: italic; }
+table#TOC {
+   display: block;</em></ins></span>
    max-width: <span class="removed"><del><strong>27em;</strong></del></span> <span class="inserted"><ins><em>100%; width: max-content;
    overflow: auto;
    border: .2em solid #e0dfda;
@@ -58,10 +58,9 @@ div.toc h3</strong></del></span>
 <span class="removed"><del><strong>div.toc</strong></del></span>
 <span class="inserted"><ins><em>#TOC ul</em></ins></span> li { <span class="inserted"><ins><em>padding-bottom: .5em; margin: 0;</em></ins></span> list-style: none; <span class="removed"><del><strong>margin-bottom: 1em;</strong></del></span> }
 <span class="removed"><del><strong>div.toc</strong></del></span>
-<span class="inserted"><ins><em>#TOC ol</em></ins></span> { <span class="removed"><del><strong>margin-top: 1em;</strong></del></span> <span class="inserted"><ins><em>text-align: left; margin: 0; }
-#TOC ol li { margin: .5em 5%;</em></ins></span> }
-<span class="removed"><del><strong>--&gt;&lt;/style&gt;</strong></del></span>
-<span class="inserted"><ins><em>#TOC a, #TOC a:visited,
+<span class="inserted"><ins><em>#TOC ol { text-align: left; margin: 0; }
+#TOC ol li { margin: .5em 5%; }
+#TOC a, #TOC a:visited,
  #skiplinks a, #skiplinks a:visited {
    color: #004caa;
    text-decoration: none;
@@ -71,8 +70,9 @@ div.toc h3</strong></del></span>
 --&gt;
 &lt;/style&gt;
 &lt;style type="text/css" media="print,screen"&gt;
-  .reduced-width { width: 55em; }
-&lt;/style&gt;</em></ins></span>
+  .reduced-width</em></ins></span> { <span class="removed"><del><strong>margin-top: 1em;</strong></del></span> <span class="inserted"><ins><em>width: 55em;</em></ins></span> }
+<span class="removed"><del><strong>--&gt;&lt;/style&gt;</strong></del></span>
+<span class="inserted"><ins><em>&lt;/style&gt;</em></ins></span>
 &lt;!--#include virtual="/server/banner.html" --&gt;
 <span class="inserted"><ins><em>&lt;div class="reduced-width"&gt;</em></ins></span>
 
@@ -226,6 +226,30 @@ software functionality.&lt;/p&gt;
 <span class="inserted"><ins><em>&lt;h3 id="latest"&gt;Latest additions&lt;/h3&gt;
 
 &lt;ul class="blurbs"&gt;
+  &lt;li id="M202206020"&gt;
+    &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2022-06&lt;/small&gt;'
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    &lt;p&gt;Canada has fined the company Tim Hortons for making &lt;a
+    href="https://arstechnica.com/tech-policy/2022/06/tim-hortons-coffee-app-broke-law-by-constantly-recording-users-movements/"&gt;
+    an app that tracks people's movements&lt;/a&gt; to learn things such as
+    where they live, where they work, and when they visit competitors'
+    stores.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li id="M202205240"&gt;
+    &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2022-05&lt;/small&gt;'
+    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
+    &lt;p&gt;A worldwide investigation found that
+    most of the applications that school districts
+    recommended for remote education during the COVID-19 pandemic &lt;a
+    href="https://web.archive.org/web/20220525011540/https://www.washingtonpost.com/technology/2022/05/24/remote-school-app-tracking-privacy/"&gt;track
+    and collect personal data from children as young as below the age of
+    five&lt;/a&gt;. These applications, and their websites,  send the collected
+    information to ad giants such as Facebook and Google, and they are
+    still being used in the classrooms even after some of the schools
+    reopened.&lt;/p&gt;
+  &lt;/li&gt;
+
   &lt;li id="M202204280"&gt;
     &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2022-04&lt;/small&gt;'
     --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
@@ -263,27 +287,6 @@ software functionality.&lt;/p&gt;
     &ldquo;union&rdquo;, &ldquo;restrooms&rdquo;, and &ldquo;pay
     raise&rdquo;. If the app was free, workers could modify the program
     so it acts as they wish, not how Amazon wants it.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M202203010"&gt;
-    &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2022-03&lt;/small&gt;'
-    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
-    &lt;p&gt;The nonfree app &ldquo;Along,&rdquo;
-    developed by a company controlled by Zuckerberg, &lt;a
-    href="https://kappanonline.org/dont-go-along-with-corporate-schemes-to-gather-up-student-data/"&gt;
-    leads students to reveal to their teacher personal information&lt;/a&gt;
-    about themselves and their families. Conversations are recorded 
-    and the collected data sent to the company, which grants itself the
-    right to sell it. See also &lt;a
-    href="/education/educational-malware-app-along.html#content"&gt;Educational Malware App &ldquo;Along&rdquo;&lt;/a&gt;.&lt;/p&gt;
-  &lt;/li&gt;
-
-  &lt;li id="M202203210"&gt;
-    &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2022-03&lt;/small&gt;'
-    --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
-    &lt;p&gt;Apple prevents people from upgrading their Mac hardware &lt;a
-    href="https://www.theverge.com/2022/3/21/22989226/apple-mac-studios-removable-ssd-blocked-software-replacement"&gt;by
-    imposing DRM on its removable SSD storage&lt;/a&gt;.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p class="button right-align"&gt;
@@ -348,7 +351,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2022/05/10 18:03:04 $
+$Date: 2022/06/14 14:03:04 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

@@ -133,9 +133,8 @@ me how to handle messages like this?&rdquo;</p>
 <ul>
   <li>Fix typos, misspellings, <a href="#deadlink">broken links</a>, and
        the like in the www repository (English pages only).</li>
-  <li>Requests from Richard Stallman (RMS)
-       <a href="mailto:rms@gnu.org">&lt;rms@gnu.org&gt;</a>,
-       John Sullivan <a href="mailto:johns@gnu.org">&lt;johns@gnu.org&gt;</a>,
+  <li>Requests from Richard Stallman (RMS) &lt;rms@gnu.org&gt;,
+       John Sullivan &lt;johns@gnu.org&gt;,
        or anyone else at the FSF Distribution Office.</li>
   <li>Requests from one of the maintainers of a software package to change
        something on web pages about that software package, if it does not
@@ -280,7 +279,7 @@ ticket.</li>
 
 <li>If the message needs to be dealt with by another group, such as
 <i>web-translators</i>, <i>sysadmin</i>, <i>licensing</i> or
-&lt;audio-video@gnu.org&gt;, move it to the
+<i>audio-video</i>, move it to the
 corresponding queue or otherwise forward it (check the <a
 href="#rtmisdirected">specific directions for redirecting tickets</a>).</li>
 </ul>
@@ -1006,6 +1005,7 @@ entries in GNU package lists:</p>
 <li><code>/manual/allgnupgks.html</code></li>
 <li><code>/server/home-pkgblurbs.html</code></li>
 <li><code>/software/allgnupkgs.html</code></li>
+<li><code>/software/oldgnupkgs.html</code></li>
 </ul>
 
 <p>The sources of those files are maintained in <code>/prep/gnumaint/</code>.</p>
@@ -1017,12 +1017,12 @@ entries in GNU package lists:</p>
 <pre class="emph-box">
  <kbd>torsocks wget \
    -O htmlxref.cnf \
-   https://svn.savannah.gnu.org/viewvc/*checkout*/texinfo/trunk/util/htmlxref.cnf</kbd>
+   https://ftpmirror.gnu.org/texinfo/htmlxref.cnf</kbd>
 </pre>
 </li>
 <li>
-Edit <code>rec/gnupackages.rec</code> and
-<code>rec/pkgblurbs.rec</code></li>
+Edit <code>rec/gnupackages.rec</code>, <code>rec/oldpackages.rec</code>, and
+<code>rec/pkgblurbs.rec</code>.</li>
 
 <li>
 <p>Regenerate the files.  You may want to add <code>./</code> to your
@@ -1038,6 +1038,7 @@ Edit <code>rec/gnupackages.rec</code> and
 
 <pre class="emph-box">
  <kbd>cvs diff ../../{graphics,manual,software}/allgnupkgs.html \
+     ../../software/oldgnupkgs.html \
      ../../server/home-pkgblurbs.html | less</kbd>
 </pre>
 </li>
@@ -1125,7 +1126,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/04/30 13:02:21 $
+$Date: 2022/06/08 14:17:35 $
 <!-- timestamp end -->
 </p>
 </div>

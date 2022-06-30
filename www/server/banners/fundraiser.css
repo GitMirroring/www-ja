@@ -4,10 +4,8 @@
 }
 
 #fundraiser {
-  background: #0cf;
-  background: linear-gradient(to right, #0cf, #ff2f82),
-              #0cf;
-
+  background: #e2dbe3;
+  background: linear-gradient(to right, #e2dbe3, #d6c8c8), #d6c8c8;
   position  : relative;
   height    : 150px;
   overflow  : hidden;
@@ -21,14 +19,7 @@
 }
 
 .progress-bar {
-  background: #9385c6;
-  background: repeating-linear-gradient(
-    -55deg,
-    #e24190,
-    #b25ea8 15px,
-    #9471b6 10px,
-    #9385c6 25px
-  );
+  background: #3e3748;
 
   position        : absolute;
   min-width       : 40px;
@@ -45,26 +36,18 @@
   right: 1em;
 }
 
-.fence {
-  position: absolute;
-  left: 0;
-  bottom: 15px;
-  width: 100%;
-  height: 135px;
-}
-
 .message {
-  max-height    : 132px;
-  padding-right : .7em;
-  padding-left  : .7em;
-  padding-top   : 0;
-  margin-top    : 0;
+  max-height: 132px;
+  padding-right: .7em;
+  padding-left: .7em;
+  padding-top: 0;
+  margin-top: 0;
+  margin-left: 230px;
 }
 
 .message p {
-  position: relative;
-  padding-top : 0;
-  margin-top  : 0;
+  margin-bottom: .5em;
+  margin-top: .5em;
 }
 
 .progresswidget {
@@ -79,7 +62,7 @@
 .progress {
   font-weight  : bold;
   height       : 18px;
-  background   : #0cf;
+  background: #bec0c1;
 }
 
 .goal {
@@ -90,13 +73,44 @@
   right      : 0;
 }
 
-@media (max-width:320px) {
+#fundraiser .bg-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 132px;
+}
+
+#fundraiser .bg-right {
+    float: right;
+    height: 132px;
+}
+
+#fundraiser .cat {
+    position: absolute;
+    top: 100px;
+    right: 47px;
+    height: 30px;
+}
+
+@media (max-width: 320px) {
 /* We don't need to display a banner at this size! */
   #fundraiser {
     display: none;
   }
 }
-
+@media (max-width: 450px) {
+  #fundraiser .message {
+    font-size: 10px;
+  }
+}
+@media (max-width: 550px) {
+  #fundraiser .bg-left {
+    display: none;
+  }
+  #fundraiser .message {
+    margin-left: 1em;
+  }
+}
 @media (min-width: 684px) {
 .message p {
     font-size  : 12px;
@@ -104,13 +118,19 @@
 }
 
 @media (min-width: 896px) {
-  .message p {
-    font-size  : 14px;
+  .cat {
+    display: none;
+  }
+}
+
+@media (max-width: 895px) {
+  #fundraiser div.bg-right {
+    display: none;
   }
 }
 
 @media (min-width: 1098px) {
   .message p {
-    font-size  : 16px;
+    font-size  : 14px;
   }
 }

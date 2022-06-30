@@ -1,4 +1,4 @@
-# $Id: gm-generate.pl,v 1.27 2021/05/15 19:18:30 th_g Exp $
+# $Id: gm-generate.pl,v 1.29 2022/06/23 16:22:13 th_g Exp $
 # The generate actions for the gm script (see --help message).
 # 
 # Copyright 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2020
@@ -27,7 +27,7 @@
 # 
 sub generate_logos_html {
   my $autostamp = &generated_by_us ();
-  my @ret = ("<!-- File $autostamp -->\n<dl>\n");
+  my @ret = ("<!-- File $autostamp -->\n<ul>\n");
   
   my %pkgs = &read_gnupackages ();
   for my $pkgname (sort keys %pkgs) {
@@ -35,13 +35,13 @@ sub generate_logos_html {
     my $logo = $pkgs{$pkgname}->{"logo"};
     next unless $logo;
     
-    push (@ret, qq!<dt><a href="/software/$pkgname/">$pkgname</a></dt>!);
-    push (@ret, qq!<dd><img alt="$pkgname" !
-                . qq!src="/graphics/pkg-logos-250x100/$pkgname.250x100.png" />!
-                . qq!\n</dd>\n!);
+    push (@ret, qq!<li><a href="/software/$pkgname/">$pkgname</a><br />!);
+    push (@ret, qq!<a href="$logo"><img alt="$pkgname" !
+                . qq!src="/graphics/pkg-logos-250x100/$pkgname.250x100.png" /></a>!
+                . qq!\n</li>\n!);
   }
 
-  push (@ret, "</dl>\n<!-- End file $autostamp -->");
+  push (@ret, "</ul>\n<!-- End file $autostamp -->");
 
   return @ret;
 }  
@@ -199,7 +199,7 @@ sub generate_manual_html {
   # 
   sub output_cat {
     my ($short_cat,$full_cat,$cat_url) = @_;
-    my $ret = qq!\n<div class='cat'>\n<h3 id="$short_cat">!;
+    my $ret = qq!\n<div class='category'>\n<h3 id="$short_cat">!;
     $cat_url =~ s,^http(s?)://,//,;
     $ret .= qq!<a href="$cat_url">! if $cat_url;
     $ret .= "$full_cat";

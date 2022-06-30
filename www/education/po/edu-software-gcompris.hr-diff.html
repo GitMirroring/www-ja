@@ -11,54 +11,44 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.79</em></ins></span> --&gt;
+&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
-
 &lt;title&gt;GCompris
 - GNU Project - Free Software Foundation&lt;/title&gt;
-
+&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" /&gt;
+&lt;style type="text/css" media="screen"&gt;&lt;!--
+#content h2 { text-align: center; }
+.pict {
+   width: 25em;
+   margin: 1.5em auto;
+}
+--&gt;&lt;/style&gt;
 &lt;!--#include virtual="/education/po/edu-software-gcompris.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;div class="nav"&gt;
+&lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
+ &lt;img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Education Contents"
+      alt="&nbsp;[Education Contents]&nbsp;" /&gt;
+&lt;/a&gt;
 
-<span class="removed"><del><strong>&lt;div id="education-content"&gt;
-
-&lt;!-- begin edu navigation bar --&gt;
-&lt;ul id="edu-navigation"&gt;
- &lt;li&gt;&lt;a href="/education/edu-contents.html"&gt;Education Contents&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="/education/edu-cases.html"&gt;Case Studies&lt;/a&gt;&lt;/li&gt;
- &lt;li  class="active"&gt;&lt;a href="/education/edu-resources.html"&gt;Educational Resources&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="/education/edu-projects.html"&gt;Education Projects&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="/education/edu-faq.html"&gt;FAQ&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="/education/edu-team.html"&gt;The Education Team&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;!-- end edu navigation bar --&gt;
-
-&lt;/div&gt; &lt;!-- id="edu-content"</strong></del></span>
-<span class="inserted"><ins><em>&lt;!--#include virtual="/education/education-menu.html"</em></ins></span> --&gt;
-&lt;p class="edu-breadcrumb"&gt;&lt;a href="/education/education.html"&gt;Education&lt;/a&gt; &rarr; 
-&lt;a href="/education/edu-resources.html"&gt;Educational Resources&lt;/a&gt; &rarr; 
-&lt;a href="/education/edu-software.html"&gt;Educational Free Software&lt;/a&gt; &rarr;
-GCompris&lt;/p&gt;
-
-&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
-&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
-&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
-&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
-&lt;!--#include virtual="/server/top-addendum.html" --&gt;
-&lt;!--#endif --&gt;
-&lt;!--#endif --&gt;
-<span class="removed"><del><strong>&lt;h2&gt;GCompris&lt;/h2&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h2 class="c"&gt;GCompris&lt;/h2&gt;</em></ins></span>
-
-&lt;h3&gt;Description&lt;/h3&gt;
-
-&lt;div <span class="removed"><del><strong>style="width: 300px; margin: 0px 0px 0px 30px; float: right;"&gt;</strong></del></span> <span class="inserted"><ins><em>class="pict wide"&gt;</em></ins></span>
-
-&lt;a href="/education/misc/gcompris.jpg"&gt;
-&lt;img src="/education/misc/gcompris-sm.jpg" 
-alt="Screenshot of the GCompris interface showing the various <span class="removed"><del><strong>boards."/&gt;&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>activities."/&gt;&lt;/a&gt;</em></ins></span>
+&lt;p class="breadcrumb"&gt;
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
+ &lt;a href="/education/education.html"&gt;Education&lt;/a&gt;&nbsp;/
+ &lt;a href="/education/edu-resources.html"&gt;Resources&lt;/a&gt;&nbsp;/
+ &lt;a href="/education/edu-software.html"&gt;Educational&nbsp;software&lt;/a&gt;&nbsp;/&lt;/p&gt;
 &lt;/div&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;div style="clear: both"&gt;&lt;/div&gt;
+&lt;div id="last-div" class="reduced-width"&gt;
+&lt;h2&gt;GCompris&lt;/h2&gt;
+
+&lt;div class="article"&gt;
+&lt;h3&gt;Description&lt;/h3&gt;
 
 &lt;p&gt;GCompris is a cross-platform complete educational suite for children 
 from 2 to 10 years old, and it is part of the GNU project. It includes 
@@ -71,6 +61,13 @@ style. Another feature is the animation tool, which can be employed as a
 simple and effective method to support story telling, thus improving 
 communication with children and helping them to express themselves.&lt;/p&gt; 
 
+&lt;div class="pict"&gt;
+&lt;!-- GNUN: localize URL /education/misc/gcompris-sm.png, /education/misc/gcompris.png --&gt;
+&lt;a href="/education/misc/gcompris.png"&gt;
+&lt;img src="/education/misc/gcompris-sm.png" 
+alt="Screenshot of the GCompris interface showing the various activities."/&gt;&lt;/a&gt;
+&lt;/div&gt;
+
 &lt;p&gt;GCompris includes several activities grouped on a yellow bar to the
 left of the screen, from which the child can choose as soon as the 
 program is started. Such a design makes it easy to add new activities or 
@@ -78,19 +75,20 @@ to adapt the program to specific needs. The program itself and all the
 activities are available in many different languages.&lt;/p&gt;
 
 &lt;p&gt;To learn more: &lt;a href="http://directory.fsf.org/project/gcompris/"&gt;
-FSF Directory&lt;/a&gt;, &lt;a href="http://gcompris.net/"&gt;
-GCompris Official Website&lt;/a&gt;&lt;/p&gt;                                                            
+FSF Directory&lt;/a&gt;, &lt;a <span class="removed"><del><strong>href="http://gcompris.net/"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://gcompris.net/"&gt;</em></ins></span>
+GCompris Official Website&lt;/a&gt;&lt;/p&gt;
 
 &lt;h3&gt;Who's Using It and How&lt;/h3&gt;
 &lt;p&gt;Gcompris activity-based design makes it highly and easily adaptable to 
 particular environments. One example of innovative use of the program is 
-in the work done by the
-&lt;a href="http://insight.kerala.gov.in/"&gt;Insight Project&lt;/a&gt; of Kerala, 
-in India. The project aims to bring the benefits of Free Software to 
-differently abled people in the State. They found that GCompris is a 
-powerful tool to improve the communicative and motor skills of mentally 
-challenged persons like children with autism. The project is using and 
-adapting the program for the particular needs of its target community.&lt;/p&gt;
+in the work done by the &lt;a <span class="removed"><del><strong>href="http://insight.kerala.gov.in/"&gt;Insight</strong></del></span> 
+<span class="inserted"><ins><em>href="https://web.archive.org/web/20110712141510/http://insight.kerala.gov.in/wp-content/uploads/breakingfree.pdf"&gt;
+Insight</em></ins></span> Project&lt;/a&gt; of Kerala, in India. The project aims to bring the 
+benefits of Free Software to differently abled people in the State. They 
+found that GCompris is a powerful tool to improve the communicative and 
+motor skills of mentally challenged persons like children with autism. 
+The project is using and adapting the program for the particular needs 
+of its target community.&lt;/p&gt;
 
 &lt;p&gt;The Insight team implemented a training module for teachers that 
 provides instructions on how to use the different activities of GCompris 
@@ -134,11 +132,12 @@ modified version to teachers and parents, who can use the program at
 home without restrictions. The modified version has proved effective in 
 improving the academic and functional flair of intellectually 
 challenged children.&lt;/p&gt;
+&lt;/div&gt;
 
-&lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
-
+&lt;/div&gt;
+&lt;!--#include virtual="/education/education-menu.html" --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -156,32 +155,32 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2011, <span class="removed"><del><strong>2012</strong></del></span> <span class="inserted"><ins><em>2012, 2014, 2016</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2011, <span class="removed"><del><strong>2012, 2014, 2016, 2020, 2021</strong></del></span> <span class="inserted"><ins><em>2022</em></ins></span> Free Software Foundation,
+Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
-<span class="inserted"><ins><em>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
-Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
+href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2016/11/18 07:32:26 $
+$Date: 2022/06/15 11:06:51 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>
