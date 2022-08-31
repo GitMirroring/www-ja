@@ -38,11 +38,6 @@ form#select div {
     opacity: 0.7;
     filter: alpha(opacity=70); /* For IE8 and earlier */
 }
-/* Suppress arrows after thumbnails in German translation. */
-.gnu-art td:first-child a[href^="http://"]:after,
-.gnu-art td:first-child a[href^="https://"]:after {
-   content:"";
-}
 @media (min-width: 22em) {
     .gnu-art {
         width: 20.5em;
@@ -1024,13 +1019,22 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
          alt="&nbsp;['Powered by GNU' button]&nbsp;" /></a></td>
     <td>Favicon and buttons <small>(archived)<br />
     by Edward Alfert</small></td></tr><!--#endif
+--><!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|tux|),(button|cartoon|icon|banner|poster|svg|))$/" -->
+<tr><td><a href="https://openclipart.org/search/?query=gnu">
+    <img src="/graphics/icons/gnu-wizard.80.png"
+         alt="&nbsp;[GNU as wizard]&nbsp;" /></a></td>
+    <td>GNU-related public-domain graphics<br />
+    <small>at openclipart.org</small></td></tr><!--#endif
+--><!--#if expr="$THEME,$TYPE = /^((rms|),(icon|poster|wallpaper|))$/" -->
+<tr><td><a href="https://openclipart.org/search/?query=stallman">
+    <img src="/graphics/icons/stallman-head.80.png"
+         alt="&nbsp;[Stallman head]&nbsp;" /></a></td>
+    <td>Stallman-related public-domain graphics<br />
+    <small>at openclipart.org</small></td></tr><!--#endif
 -->
 </table>
 
 <p class="button"><a href="#select">Back to selection form</a></p>
-
-<p id="openclipart">You can also find GNU-related public domain graphics at
-<a href="https://openclipart.org/search/?query=GNU">openclipart.org</a>.</p>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
@@ -1089,7 +1093,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/04/30 17:21:32 $
+$Date: 2022/08/24 09:47:04 $
 <!-- timestamp end -->
 </p>
 </div>

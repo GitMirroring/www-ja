@@ -11,13 +11,32 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.86</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.86</strong></del></span> <span class="inserted"><ins><em>1.97</em></ins></span> --&gt;
 &lt;title&gt;Logos of GNU packages
 - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;style type="text/css" media="print,screen"&gt;&lt;!--
-#content table { margin: 2em 0; }
-#content table img { max-width: 100%; }
---&gt;&lt;/style&gt;</em></ins></span>
+&lt;style type="text/css" media="print,screen"&gt;&lt;!--
+<span class="removed"><del><strong>#content table</strong></del></span>
+<span class="inserted"><ins><em>#logo-list</em></ins></span> { <span class="inserted"><ins><em>text-align: center; }
+#logo-list ul { display: inline-block;</em></ins></span> margin: 2em 0; }
+<span class="removed"><del><strong>#content table</strong></del></span>
+<span class="inserted"><ins><em>#logo-list li {
+  display: inline-block;
+  width: 250px;
+  padding: .5em 1em;
+  border: 1px solid #bbb;
+  background: #f6f6f6;
+  margin: .15em 0;
+}
+#logo-list li a:first-child {
+  display: block;
+  text-align: initial;
+}
+#logo-list li br { display: none; }
+#logo-list</em></ins></span> img {
+  max-width: <span class="removed"><del><strong>100%;</strong></del></span> <span class="inserted"><ins><em>90%;
+  padding: .5em 0 1em;</em></ins></span>
+}
+--&gt;&lt;/style&gt;
 &lt;!--#include virtual="/graphics/po/package-logos.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 &lt;h2&gt;Logos of GNU packages&lt;/h2&gt;
@@ -25,15 +44,14 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;p&gt;This page is a collection of official and semi-official logos of
 GNU packages, sorted in alphabetical order.&lt;/p&gt;
 
+<span class="inserted"><ins><em>&lt;div id="logo-list"&gt;</em></ins></span>
 &lt;!-- regenerate when official list changes, via
        gm generate logos html
-     in the <span class="removed"><del><strong>womb/gnumaint CVS source directory on savannah.</strong></del></span> <span class="inserted"><ins><em>/prep/gnumaint/ directory.</em></ins></span>  --&gt;    
+     in the /prep/gnumaint/ directory.  --&gt;    
 &lt;!--#include virtual="/graphics/allgnupkgs.html" --&gt;
+<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
 
-
-<span class="removed"><del><strong>&lt;h4&gt;Help</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3 style="font-size: 1.2em"&gt;Help</em></ins></span> us complete the <span class="removed"><del><strong>list&lt;/h4&gt;</strong></del></span> <span class="inserted"><ins><em>list&lt;/h3&gt;</em></ins></span>
+&lt;h3 <span class="removed"><del><strong>style="font-size: 1.2em"&gt;Help</strong></del></span> <span class="inserted"><ins><em>class="footnote"&gt;Help</em></ins></span> us complete the list&lt;/h3&gt;
 
 &lt;p&gt;Many GNU packages don't have logos&mdash;if you are skilled enough
 and willing to contribute logo for a package, please contact the package
@@ -45,7 +63,7 @@ is available.&lt;/p&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -63,19 +81,19 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND <span class="removed"><del><strong>3.0 US.</strong></del></span> <span class="inserted"><ins><em>4.0.</em></ins></span>  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -90,23 +108,21 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2014</strong></del></span> <span class="inserted"><ins><em>2018, 2019, 2020</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2018, 2019, 2020</strong></del></span> <span class="inserted"><ins><em>2018-2022</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
-<span class="inserted"><ins><em>href="https://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
-Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
+href="https://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/30 11:18:32 $
+$Date: 2022/08/11 08:31:23 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;</em></ins></span>
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

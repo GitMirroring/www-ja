@@ -10,90 +10,71 @@ span.removed { background-color: #f22; color: #000; }
 span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
-&lt;!--#include virtual="/server/html5-header.html" --&gt;
-&lt;!-- Parent-Version: 1.92 --&gt;
+&lt;!--#include virtual="/server/header.html" --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.96</strong></del></span> <span class="inserted"><ins><em>1.97</em></ins></span> --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;title&gt;Free Software and Education 
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" /&gt;
-&lt;style type="text/css" <span class="removed"><del><strong>media="screen"&gt;
-&lt;!--</strong></del></span> <span class="inserted"><ins><em>media="screen"&gt;&lt;!--</em></ins></span>
+&lt;style type="text/css" media="screen"&gt;&lt;!--
 #video-container {
-   width: <span class="removed"><del><strong>40em;</strong></del></span> <span class="inserted"><ins><em>37.7em;</em></ins></span> max-width: 100%;
-   margin: <span class="removed"><del><strong>1.5em</strong></del></span> <span class="inserted"><ins><em>2em auto;
-   margin: 2em</em></ins></span> auto;
+   width: 37.7em; max-width: 100%;
+   margin: 2em auto;
 }
 #video-container p { text-align: justify; }
-<span class="inserted"><ins><em>#video-container .emph-box {
+#video-container .emph-box {
    font-size: smaller;
    margin-top: 0;
-}</em></ins></span>
-#rms-movie { width: 100%; }
-<span class="removed"><del><strong>@media (min-width: 48em) {
-   #content</strong></del></span>
-.edu-note {
-      <span class="removed"><del><strong>float: right;
-      max-width: 40%;</strong></del></span> <span class="inserted"><ins><em>width: 37.7em; }
-.table { text-align: center; }
-.table ul { display: inline-block;</em></ins></span> margin: <span class="removed"><del><strong>3.2em 0 2.5em 1.5em;</strong></del></span> <span class="inserted"><ins><em>auto; text-align: left; }
-.table ul, .edu-note { text-align: left; }
-.table ul, .table ul li:first-child { margin-top: 0;</em></ins></span> }
-<span class="removed"><del><strong>}--&gt;
-&lt;!--#if expr="$LANGUAGE_SUFFIX = /[.](ar|fa|he)/" --&gt;
-&lt;!--</strong></del></span>
-@media (min-width: 48em) {
-   <span class="removed"><del><strong>#content</strong></del></span>
-   <span class="inserted"><ins><em>.table { display: table; margin-bottom: 1.5em; }
-   .table ul,</em></ins></span> .edu-note {
-      <span class="removed"><del><strong>float: left;
-      margin: 3.4em 1.5em 2.5em 0;</strong></del></span>
-      <span class="inserted"><ins><em>display: table-cell;
-      vertical-align: middle;</em></ins></span>
-   }
-<span class="removed"><del><strong>}--&gt;
-&lt;!--#endif --&gt;
-&lt;/style&gt;</strong></del></span>
-   <span class="inserted"><ins><em>.edu-note { width: 45%; max-width: 45%; padding-left: 2em; }
 }
---&gt;&lt;/style&gt;</em></ins></span>
+#rms-movie { width: 100%; }
+.edu-note { width: 37.7em; }
+.table { text-align: center; }
+.table ul { display: inline-block; margin: auto; text-align: <span class="removed"><del><strong>left;</strong></del></span> <span class="inserted"><ins><em>initial;</em></ins></span> }
+.table ul, .edu-note { text-align: <span class="removed"><del><strong>left;</strong></del></span> <span class="inserted"><ins><em>initial;</em></ins></span> }
+.table ul, .table ul li:first-child { margin-top: 0; }
+@media (min-width: 48em) {
+   .table { display: table; margin-bottom: 1.5em; }
+   .table ul, .edu-note {
+      display: table-cell;
+      vertical-align: middle;
+      <span class="inserted"><ins><em>padding: 0 1em;</em></ins></span>
+   }
+   .edu-note { width: 45%; max-width: 45%; <span class="removed"><del><strong>padding-left: 2em;</strong></del></span> }
+}
+--&gt;&lt;/style&gt;
 &lt;!--#include virtual="/education/po/education.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-&lt;div class="nav"&gt;
+&lt;div <span class="removed"><del><strong>class="nav"&gt;</strong></del></span> <span class="inserted"><ins><em>class="nav" role="navigation"&gt;</em></ins></span>
 &lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
- &lt;img id="side-menu-icon" height="32"
+ &lt;img id="side-menu-icon" <span class="removed"><del><strong>height="32"</strong></del></span> <span class="inserted"><ins><em>height="25" width="31"</em></ins></span>
       src="/graphics/icons/side-menu.png"
       title="Education Contents"
       alt="&nbsp;[Education Contents]&nbsp;" /&gt;
 &lt;/a&gt;
 
 &lt;p class="breadcrumb"&gt;
- &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png"
+ &lt;a href="/"&gt;&lt;img src="/graphics/icons/home.png" <span class="inserted"><ins><em>height="26" width="26"</em></ins></span>
     alt="GNU Home" title="GNU Home" /&gt;&lt;/a&gt;&nbsp;/
 &lt;/p&gt;
 &lt;/div&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
-&lt;!--#if expr="$OUTDATED_SINCE" --&gt;&lt;!--#else --&gt;
-&lt;!--#if expr="$LANGUAGE_SUFFIX" --&gt;
-&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="no" --&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
-&lt;!--#endif --&gt;
-&lt;!--#endif --&gt;
 &lt;div style="clear: both"&gt;&lt;/div&gt;
 &lt;div id="last-div" class="reduced-width"&gt;
 
-<span class="inserted"><ins><em>&lt;div class="important"&gt;
+&lt;div <span class="removed"><del><strong>class="important"&gt;</strong></del></span> <span class="inserted"><ins><em>class="important comment" role="complementary"&gt;</em></ins></span>
 &lt;p&gt;The GNU Education Team welcomes the Free Software Foundation's 
 petition to call on school administrators around the world to stop 
 requiring students to run nonfree software. &lt;a
 href="https://my.fsf.org/give-students-userfreedom"&gt;Sign the petition
 for freedom in the classroom&lt;/a&gt;.&lt;/p&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 
-
+<span class="inserted"><ins><em>&lt;div class="article"&gt;</em></ins></span>
 &lt;h2&gt;Free Software and Education&lt;/h2&gt;
+&lt;div <span class="removed"><del><strong>class=" article"&gt;</strong></del></span> <span class="inserted"><ins><em>class="thin"&gt;&lt;/div&gt;</em></ins></span>
 
-&lt;div class=" article"&gt;
 &lt;h3&gt;How Does Free Software Relate to Education?&lt;/h3&gt;
 
 &lt;p&gt;Software freedom plays a fundamental role in education. 
@@ -169,14 +150,8 @@ SubRip subtitle files are also available for download in
 &lt;/p&gt;&lt;/div&gt; &lt;!-- /.emph-box --&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;div class="edu-note"&gt;&lt;p&gt;
-We are looking for free educational games, or information about free games 
-that can be used for educational purposes. Contact 
-&lt;a href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;.
-&lt;/p&gt;&lt;/div&gt;</strong></del></span>
-
 &lt;h3 id="indepth"&gt;In Depth&lt;/h3&gt;
-<span class="inserted"><ins><em>&lt;div class="table"&gt;</em></ins></span>
+&lt;div class="table"&gt;
 &lt;ul&gt;
 &lt;li&gt;Learn about the &lt;a href="/education/edu-why.html"&gt;Reasons Why&lt;/a&gt; 
 educational institutions should use and teach exclusively Free Software.&lt;/li&gt;
@@ -189,18 +164,18 @@ Free Software&lt;/a&gt;.&lt;/li&gt;
 &lt;a href="/education/edu-system-india.html"&gt;education system in India&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 
-<span class="inserted"><ins><em>&lt;div class="edu-note"&gt;&lt;p&gt;
+&lt;div <span class="removed"><del><strong>class="edu-note"&gt;&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>class="edu-note" role="complementary"&gt;&lt;p&gt;</em></ins></span>
 We are looking for free educational games, or information about free games 
 that can be used for educational purposes. Contact 
 &lt;a href="mailto:education@gnu.org"&gt;&lt;education@gnu.org&gt;&lt;/a&gt;.
 &lt;/p&gt;&lt;/div&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 &lt;/div&gt;
 
 &lt;/div&gt;
 &lt;!--#include virtual="/education/education-menu.html" --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -228,7 +203,24 @@ README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Copyright &copy; 2011, 2012, 2014, 2016, <span class="removed"><del><strong>2020</strong></del></span> <span class="inserted"><ins><em>2020, 2021</em></ins></span> Free Software Foundation,
+<span class="inserted"><ins><em>&lt;!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. --&gt;</em></ins></span>
+
+&lt;p&gt;Copyright &copy; 2011, 2012, 2014, <span class="removed"><del><strong>2016,</strong></del></span> 2020, <span class="removed"><del><strong>2021</strong></del></span> <span class="inserted"><ins><em>2022</em></ins></span> Free Software Foundation,
 Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
@@ -239,11 +231,11 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/04/17 15:59:45 $
+$Date: 2022/07/08 06:37:07 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

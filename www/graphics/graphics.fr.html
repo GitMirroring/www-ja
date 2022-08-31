@@ -46,11 +46,6 @@ form#select div {
     opacity: 0.7;
     filter: alpha(opacity=70); /* For IE8 and earlier */
 }
-/* Suppress arrows after thumbnails in German translation. */
-.gnu-art td:first-child a[href^="http://"]:after,
-.gnu-art td:first-child a[href^="https://"]:after {
-   content:"";
-}
 @media (min-width: 22em) {
     .gnu-art {
         width: 20.5em;
@@ -1382,13 +1377,25 @@ href="https://web.archive.org/web/20110513011151/http://graphics.rootmode.com/">
     par Edward Alfert</small></td></tr>
 <!--#endif
 -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|tux|),(button|cartoon|icon|banner|poster|svg|))$/" -->
+<tr><td><a href="https://openclipart.org/search/?query=gnu">
+    <img src="/graphics/icons/gnu-wizard.80.png"
+         alt=" [GNU avec un chapeau de sorcier] " /></a></td>
+    <td>Images du domaine public sur le thème de GNU<br />
+    <small>sur openclipart.org</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME,$TYPE = /^((rms|),(icon|poster|wallpaper|))$/" -->
+<tr><td><a href="https://openclipart.org/search/?query=stallman">
+    <img src="/graphics/icons/stallman-head.80.png"
+         alt=" [Tête de Stallman] " /></a></td>
+    <td>Images du domaine public sur le thème de Stallman<br />
+    <small>sur openclipart.org</small></td></tr>
+<!--#endif
+-->
 </table>
 
 <p class="button"><a href="#select">Retour au formulaire de sélection</a></p>
-
-<p id="openclipart">On peut aussi trouver sur <a
-href="https://openclipart.org/search/?query=GNU">openclipart.org</a> des
-illustrations sur le thème de GNU appartenant au domaine public.</p>
 
 <div class="translators-notes">
 
@@ -1465,7 +1472,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2022/05/01 07:07:08 $
+$Date: 2022/08/24 13:31:41 $
 
 <!-- timestamp end -->
 </p>

@@ -5,9 +5,11 @@ RELEASES
 For announcements of most new GNU releases, subscribe to the info-gnu
 mailing list: <https://lists.gnu.org/mailman/listinfo/info-gnu>.
 
-To download: nearly all GNU software is available from
-<https://ftp.gnu.org/gnu/>, or preferably one of its mirrors from
-<https://www.gnu.org/prep/ftp.html>.  You can use the URL
+To download: nearly all GNU software is available most reliably from
+<https://ftp.gnu.org/gnu/>.  Optionally, you may find faster download
+speeds at a mirror located geographically closer to you by choosing
+from the list of mirrors published at
+<https://www.gnu.org/prep/ftp.html>, or using
 <https://ftpmirror.gnu.org/> to be automatically redirected to a
 (hopefully) nearby and up-to-date mirror.
 

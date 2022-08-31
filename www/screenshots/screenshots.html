@@ -16,74 +16,6 @@
   <div id="screenshot-carousel"></div>
 </div>
 
-<script type="text/javascript" src="jquery-1.8.3.js"></script>
-<script type="text/javascript">
-var screenshots = [
-  [ 'blag0.png', 'This\ file\,\ blag0.png\,\ needs\ a\ caption\\\!' ],
-  [ 'blag1.png', 'This\ file\,\ blag1.png\,\ needs\ a\ caption\\\!' ],
-  [ 'blag2.png', 'This\ file\,\ blag2.png\,\ needs\ a\ caption\\\!' ],
-  [ 'blag.png', 'Yeah\,\ all\ of\ these\ need\ captions\,\ and\ I\ have\ no\ idea\ what\ to\ give\ them.' ],
-  [ 'dragora0.png', 'This\ file\,\ dragora0.png\,\ needs\ a\ caption\\\!' ],
-  [ 'dragora1.png', 'This\ file\,\ dragora1.png\,\ needs\ a\ caption\\\!' ],
-  [ 'dragora2.png', 'This\ file\,\ dragora2.png\,\ needs\ a\ caption\\\!' ],
-  [ 'dragora.png', 'This\ file\,\ dragora.png\,\ needs\ a\ caption\\\!' ],
-  [ 'gnewsense0.png', 'This\ file\,\ gnewsense0.png\,\ needs\ a\ caption\\\!' ],
-  [ 'gnewsense1.png', 'This\ file\,\ gnewsense1.png\,\ needs\ a\ caption\\\!' ],
-  [ 'gnewsense2.png', 'This\ file\,\ gnewsense2.png\,\ needs\ a\ caption\\\!' ],
-  [ 'gnewsense.png', 'This\ file\,\ gnewsense.png\,\ needs\ a\ caption\\\!' ],
-  [ 'musix0.png', 'This\ file\,\ musix0.png\,\ needs\ a\ caption\\\!' ],
-  [ 'musix1.png', 'This\ file\,\ musix1.png\,\ needs\ a\ caption\\\!' ],
-  [ 'musix2.png', 'This\ file\,\ musix2.png\,\ needs\ a\ caption\\\!' ],
-  [ 'musix.png', 'This\ file\,\ musix.png\,\ needs\ a\ caption\\\!' ],
-  [ 'parabola0.png', 'This\ file\,\ parabola0.png\,\ needs\ a\ caption\\\!' ],
-  [ 'parabola.png', 'This\ file\,\ parabola.png\,\ needs\ a\ caption\\\!' ],];
-
-function get_good_width() {
-  var width = $(document).width() - 80; // 80 = padding
-
-  if (width < 600) {
-    return width;
-  }
-
-  return 600;
-}
-
-function create_carousel() {
-  var result = '';
-
-  for (var screenshot in screenshots) {
-    result += '<a href="javascript:select_shot(' + screenshot + ');">';
-    result += '<img src="thumbnails/' + screenshots[screenshot][0] + '" />';
-    result += '</a>';
-  }
-
-  $('#screenshot-carousel').html(result);
-}
-
-function select_shot(id) {
-  var result = '';
-  var width = get_good_width();
-  var image = screenshots[id][0];
-  var caption = screenshots[id][1];
-
-  result += '<a href="images/' + image + '" target="_blank">';
-  result += '<img id="screenshot" style="width:' + width + 'px;" src="images/' + image + '" />';
-  result += '</a>';
-
-  result += '<p>' + caption + '</p>';
-
-  $('#screenshot-box').html(result);
-}
-
-$(document).ready(function() {
-  create_carousel();
-  select_shot(0);
-});
-
-$(window).resize(function() {
-  $('#screenshot').width(get_good_width());
-});
-</script>
 <noscript><hr />
 <div id="screenshot-grid">
   <div>
@@ -194,7 +126,6 @@ $(window).resize(function() {
       <p>This file, parabola.png, needs a caption\!</p>
     </a>
   </div></div>
-</noscript>
 <!--#include virtual="/server/bottom-notes.html" -->
 
 </div>

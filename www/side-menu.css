@@ -34,13 +34,13 @@ This file is in the public domain. */
 
 #navlinks h3 {
    font-size: 1.06em;
-   padding: 0 .6em;
-   padding: 0 .6rem;
+   padding: 0 .5em;
    margin: .7em 0;
 }
-#navlinks dl, #navlinks > ul {
+#navlinks .nolink, #navlinks .reduced-width a {
    font-size: .94em;
    line-height: 1.2em;
+   padding: .25em .6em;
 }
 #navlinks dl {
    margin: .7em 0 0;
@@ -53,17 +53,8 @@ This file is in the public domain. */
    margin: .2em 0;
 }
 #navlinks li { list-style: none; }
-#navlinks ul.inline-list li { display: inline-block; }
-#navlinks dl a {
-   display: inline-block;
-   line-height: 1.2em;
-   padding: .25em .5em;
-   padding: .25em .5rem;
-}
-#navlinks dl dt.nolink {
-   padding: .25em .6em;
-   padding: .25em .6rem;
-}
+#navlinks ul.inline-list li { display: inline-block; width: 100%; }
+#navlinks dl a { display: block; }
 
 
 /*******************/
@@ -73,13 +64,13 @@ This file is in the public domain. */
 @media (min-width: 57em) {
    #content {
        position: relative;
-       margin-left: 14.1rem;
+       margin-left: 14.1em;
    }
    #navlinks {
       position: absolute;
       top: 0; right: 100%;
       display: inline-block;
-      width: 14rem;
+      width: 14em;
       height: 100%;
       overflow: auto;
       padding: 0;
@@ -91,19 +82,21 @@ This file is in the public domain. */
       text-align: center;
       margin: 1em 0 .45em;
    }
-   #navlinks ul.inline-list li, #navlinks dl a { display: block; }
+   #navlinks .nolink, #navlinks .reduced-width dt a {
+      padding: .25em 1.2em;
+   }
+   #navlinks ul.inline-list li { display: block; }
    #navlinks .backtotop { display: none; }
-   #navlinks dt a { padding-left: 1.1rem; }
-   #navlinks dl dt.nolink  { padding-left: 1.2rem; }
    a#side-menu-button { display: none; }
 }
 @media (min-width: 65em) {
    #content {
        position: relative;
-       margin-left: 17.1rem;
+       margin-left: 17.1em;
    }
-   #navlinks { width: 17rem; }
+   #navlinks { width: 17em; }
 }
+
 
 /***********/
 /*  Style  */
@@ -123,6 +116,8 @@ This file is in the public domain. */
    color: #333;
    background: #eee;
 }
+#navlinks dt.current { font-style: italic; }
+
 #navlinks .reduced-width, #navlinks .reduced-width a[href] {
    font-family: "Noto Sans Display", "Noto Sans", "Liberation Sans",
                 sans-serif;

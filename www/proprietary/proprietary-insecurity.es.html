@@ -16,6 +16,14 @@
 <title>Inseguridad en el software privativo - Proyecto GNU - Free Software
 Foundation</title>
 <link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" />
+<style type="text/css" media="screen,print"><!--
+#uefi-rootkit {
+    padding: 0 2em 1.5em;
+    border-radius: 1em;
+    margin: 2em 0;
+}
+-->
+</style>
 
 <!--#include virtual="/proprietary/po/proprietary-insecurity.translist" -->
 <!--#include virtual="/server/banner.es.html" -->
@@ -82,6 +90,34 @@ arreglo de los fallos esta puede contener nuevas funcionalidades maliciosas.</p>
 escríbanos por favor a <a
 href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>. Incluya la
 URL de una o más referencias confiables que justifiquen su inclusión.</p>
+</div>
+
+<div id="uefi-rootkit" class="emph-box">
+<h3>Vulnerabilidad inducida por la UEFI</h3>
+
+<p>La UEFI hace que los ordenadores sean <a
+href="https://arstechnica.com/information-technology/2022/07/researchers-unpack-unkillable-uefi-rootkit-that-survives-os-reinstalls/">vulnerables
+a amenazas sofisticadas persistentes</a> que es casi imposible detectar una
+vez instaladas. Véanse los <a
+href="https://securelist.com/cosmicstrand-uefi-firmware-rootkit/106973/">detalles
+técnicos</a>.</p>
+
+<p>Kaspersky descubrió este ejemplo por casualidad, y no dispone de un método
+general para comprobar si ese tipo de <cite>rootkits</cite> están presentes
+en un ordenador.</p>
+
+<p>El software que no es libre no hace que nuestros ordenadores sean seguros,
+sino todo lo contrario: nos impide tratar de hacerlos seguros. La UEFI es un
+programa privativo necesario para que el ordenador arranque e imposible de
+sustituir; es de hecho un <cite>rootkit</cite> de bajo nivel. Todo lo que
+Intel ha hecho para asegurar su poder sobre los usuarios protege igualmente
+los <cite>rootkits</cite> que infectan la UEFI.</p>
+
+<p>En lugar de permitir a Intel, AMD, Apple y quizás ARM imponer la seguridad
+mediante la tiranía, debemos legislar para obligarles a que permitan a los
+usuarios instalar el software de arranque de su elección, y a que hagan
+pública la información necesaria para desarrollarlo. Es el derecho a reparar
+aplicado a la fase de inicialización.</p>
 </div>
 
 <div class="column-limit" id="proprietary-insecurity"></div>
@@ -1595,7 +1631,7 @@ Commons Reconocimiento 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2022/04/15 18:01:36 $
+$Date: 2022/08/25 09:30:43 $
 
 <!-- timestamp end -->
 </p>

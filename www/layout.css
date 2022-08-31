@@ -891,9 +891,9 @@ h5, h6 { font-weight: normal; font-style: italic; }
 ul, ol, li, dl, dd, dt { padding: 0; }
 li, dt, dd { line-height: 1.5em; }
 
-ol li { list-style: decimal outside; }
 ul li { list-style: square outside; }
 ul ul li, ol ul li { list-style: circle; }
+ol li, #content ul li ol li { list-style: decimal outside; }
 
 ul, ol { margin: 1em 1.5%; }
 
@@ -1519,9 +1519,8 @@ input, button, textarea, select, optgroup, option {
    font-style: normal;
    font-weight: normal;
 }
-button, input[type="checkbox"], input[type="radio"],
-input[type="reset"], input[type="submit"] {
-   padding: 1px;
+button, select, input {
+   padding: .2em .3em;
 }
 #fssbox input, .button a {
    line-height: 1.1em;

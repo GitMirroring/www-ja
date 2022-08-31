@@ -22,8 +22,15 @@ span.inserted { background-color: #2f2; color: #000; }
 --&gt;
 &lt;title&gt;Proprietary Insecurity
 - GNU Project - Free Software Foundation&lt;/title&gt;
-<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;</em></ins></span>
- &lt;!--#include virtual="/proprietary/po/proprietary-insecurity.translist" --&gt;
+<span class="inserted"><ins><em>&lt;link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" /&gt;
+&lt;style type="text/css" media="screen,print"&gt;&lt;!--
+#uefi-rootkit {
+    padding: 0 2em 1.5em;
+    border-radius: 1em;
+    margin: 2em 0;
+}
+--&gt;&lt;/style&gt;</em></ins></span>
+&lt;!--#include virtual="/proprietary/po/proprietary-insecurity.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
 <span class="inserted"><ins><em>&lt;div class="nav"&gt;
 &lt;a id="side-menu-button" class="switch" href="#navlinks"&gt;
@@ -92,6 +99,33 @@ here, please write
 to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div id="uefi-rootkit" class="emph-box"&gt;
+&lt;h3&gt;UEFI-induced vulnerability&lt;/h3&gt;
+
+&lt;p&gt;UEFI makes computers &lt;a
+href="https://arstechnica.com/information-technology/2022/07/researchers-unpack-unkillable-uefi-rootkit-that-survives-os-reinstalls/"&gt;
+vulnerable to advanced persistent threats&lt;/a&gt;
+that are almost impossible to detect once installed. Here are &lt;a
+href="https://securelist.com/cosmicstrand-uefi-firmware-rootkit/106973/"&gt;
+technical details&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Kaspersky discovered this example by chance, but is unable to
+check in general for the presence of such rootkits in computers.&lt;/p&gt;
+
+&lt;p&gt;Nonfree software does not make your computer secure&mdash;it does the
+opposite: it prevents you from trying to secure it. UEFI is a nonfree
+program required for booting which is impossible to replace; in
+effect, a low-level rootkit. All the things that Intel has done to
+make its power over you secure against you also protect UEFI-level
+rootkits against you.&lt;/p&gt;
+
+&lt;p&gt;Instead of allowing Intel, AMD, Apple and perhaps ARM to impose
+security through tyranny, we should legislate to require them to allow
+users to install their choice of startup software, and make available
+the information needed to develop such. Think of this as
+right-to-repair at the initialization stage.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;div class="column-limit" id="proprietary-insecurity"&gt;&lt;/div&gt;
@@ -275,9 +309,9 @@ to serve as specific substantiation.&lt;/p&gt;
     in the United States are newly &ldquo;&lt;a
     href="/philosophy/words-to-avoid.html#Hacker"&gt;cracked&lt;/a&gt;&rdquo; via &lt;a
     href="https://krebsonsecurity.com/2021/03/at-least-30000-u-s-organizations-newly-hacked-via-holes-in-microsofts-email-software/"&gt;holes
-    in Microsoft's proprietary email software, named Microsoft 365&lt;/a&gt;. It
-    is unclear whether there are other holes and vulnerabilities in the
-    program or not but history and experience tells us it wouldn't be
+    in Microsoft's proprietary email software, named Microsoft 365&lt;/a&gt;. It</em></ins></span>
+    is <span class="inserted"><ins><em>unclear whether there are other holes and vulnerabilities in the
+    program or</em></ins></span> not <span class="removed"><del><strong>culpable.</strong></del></span> <span class="inserted"><ins><em>but history and experience tells us it wouldn't be
     the last disaster with proprietary programs.&lt;/p&gt;
   &lt;/li&gt;
 
@@ -324,7 +358,7 @@ to serve as specific substantiation.&lt;/p&gt;
     China&lt;/a&gt;.&lt;/p&gt;
 
     &lt;p&gt;This abuse of Zoom's power shows how dangerous that power is. The
-    root problem</em></ins></span> is not <span class="removed"><del><strong>culpable.</strong></del></span> <span class="inserted"><ins><em>the surveillance and censorship, but rather the
+    root problem is not the surveillance and censorship, but rather the
     power that Zoom has. It gets that power partly from the use of its
     server, but also partly from the nonfree client program.&lt;/p&gt;
   &lt;/li&gt;
@@ -1069,19 +1103,19 @@ FitBit</strong></del></span>
     can't trust it.  Western Digital's &ldquo;My Passport&rdquo; drives &lt;a <span class="removed"><del><strong>href="https://motherboard.vice.com/en_uk/read/some-popular-self-encrypting-hard-drives-have-really-bad-encryption"&gt;have</strong></del></span>
     <span class="inserted"><ins><em>href="https://www.vice.com/en/article/mgbmma/some-popular-self-encrypting-hard-drives-have-really-bad-encryption"&gt;
     have</em></ins></span> a back <span class="removed"><del><strong>door&lt;/a&gt;.
-&lt;/p&gt;
-&lt;/li&gt;
+&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>door&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+  &lt;/li&gt;
 
-&lt;li&gt;
+<span class="removed"><del><strong>&lt;li&gt;
 &lt;p&gt;
 Mac OS X had an
 &lt;a href="https://truesecdev.wordpress.com/2015/04/09/hidden-backdoor-api-to-root-privileges-in-apple-os-x/"&gt;
 intentional local back door for 4 years&lt;/a&gt;, which could be
 exploited by attackers to gain root privileges.
-&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>door&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
-  &lt;/li&gt;
+&lt;/p&gt;
+&lt;/li&gt;
 
-<span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
+&lt;li&gt;</strong></del></span>
 
   <span class="inserted"><ins><em>&lt;li id="M201508120"&gt;
     &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2015-08&lt;/small&gt;'
@@ -1260,12 +1294,10 @@ That</strong></del></span>
     from the state.  Quite the contrary: confiding your data to someone
     else's server, if not first encrypted by you with free software,
     undermines your <span class="removed"><del><strong>rights.
-&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>rights.&lt;/p&gt;</em></ins></span>
+&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>rights.&lt;/p&gt;
   &lt;/li&gt;
 
-<span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
-
-  <span class="inserted"><ins><em>&lt;li id="M201404250"&gt;
+  &lt;li id="M201404250"&gt;
     &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2014-04&lt;/small&gt;'
     --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
     &lt;p&gt;Lots of &lt;a
@@ -1278,10 +1310,12 @@ That</strong></del></span>
     --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;
     &lt;p&gt;The &lt;a
     href="https://arstechnica.com/information-technology/2014/02/crypto-weaknesses-in-whatsapp-the-kind-of-stuff-the-nsa-would-love/"&gt;insecurity
-    of WhatsApp&lt;/a&gt; makes eavesdropping a snap.&lt;/p&gt;
+    of WhatsApp&lt;/a&gt; makes eavesdropping a snap.&lt;/p&gt;</em></ins></span>
   &lt;/li&gt;
 
-  &lt;li id="M201312290"&gt;
+<span class="removed"><del><strong>&lt;li&gt;</strong></del></span>
+
+  <span class="inserted"><ins><em>&lt;li id="M201312290"&gt;
     &lt;!--#set var="DATE" value='&lt;small class="date-tag"&gt;2013-12&lt;/small&gt;'
     --&gt;&lt;!--#echo encoding="none" var="DATE" --&gt;</em></ins></span>
     &lt;p&gt;&lt;a <span class="removed"><del><strong>href="http://www.bunniestudios.com/blog/?p=3554"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://www.bunniestudios.com/blog/?p=3554"&gt;</em></ins></span> Some flash
@@ -1466,7 +1500,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivatives</strong></d
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2022/04/17 08:38:52 $
+$Date: 2022/08/22 15:33:57 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

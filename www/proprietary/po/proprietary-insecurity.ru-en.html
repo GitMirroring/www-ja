@@ -11,7 +11,14 @@
 <title>Proprietary Insecurity
 - GNU Project - Free Software Foundation</title>
 <link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen,print" />
- <!--#include virtual="/proprietary/po/proprietary-insecurity.translist" -->
+<style type="text/css" media="screen,print"><!--
+#uefi-rootkit {
+    padding: 0 2em 1.5em;
+    border-radius: 1em;
+    margin: 2em 0;
+}
+--></style>
+<!--#include virtual="/proprietary/po/proprietary-insecurity.translist" -->
 <!--#include virtual="/server/banner.html" -->
 <div class="nav">
 <a id="side-menu-button" class="switch" href="#navlinks">
@@ -74,6 +81,33 @@ here, please write
 to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>
 to inform us. Please include the URL of a trustworthy reference or two
 to serve as specific substantiation.</p>
+</div>
+
+<div id="uefi-rootkit" class="emph-box">
+<h3>UEFI-induced vulnerability</h3>
+
+<p>UEFI makes computers <a
+href="https://arstechnica.com/information-technology/2022/07/researchers-unpack-unkillable-uefi-rootkit-that-survives-os-reinstalls/">
+vulnerable to advanced persistent threats</a>
+that are almost impossible to detect once installed. Here are <a
+href="https://securelist.com/cosmicstrand-uefi-firmware-rootkit/106973/">
+technical details</a>.</p>
+
+<p>Kaspersky discovered this example by chance, but is unable to
+check in general for the presence of such rootkits in computers.</p>
+
+<p>Nonfree software does not make your computer secure&mdash;it does the
+opposite: it prevents you from trying to secure it. UEFI is a nonfree
+program required for booting which is impossible to replace; in
+effect, a low-level rootkit. All the things that Intel has done to
+make its power over you secure against you also protect UEFI-level
+rootkits against you.</p>
+
+<p>Instead of allowing Intel, AMD, Apple and perhaps ARM to impose
+security through tyranny, we should legislate to require them to allow
+users to install their choice of startup software, and make available
+the information needed to develop such. Think of this as
+right-to-repair at the initialization stage.</p>
 </div>
 
 <div class="column-limit" id="proprietary-insecurity"></div>
@@ -1252,7 +1286,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/04/17 15:31:34 $
+$Date: 2022/08/22 19:07:12 $
 <!-- timestamp end -->
 </p>
 </div>

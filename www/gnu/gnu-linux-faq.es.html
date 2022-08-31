@@ -140,6 +140,8 @@ GNU/Red&nbsp;Hat/Novell/Linux?</a></li>
 <li><a href="#whyslash">¿Por qué escriben «GNU/Linux» en lugar de «GNU
 Linux»?</a></li>
 
+<li><a href="#linuxlibre">¿Tiene GNU su propia versión de Linux, el kernel?</a></li>
+
 <li><a href="#pronounce">¿Cómo se pronuncia «GNU/Linux»?</a></li>
 
 <li><a href="#whynoslash">¿Por qué escriben «GNU Emacs» en lugar de
@@ -913,19 +915,36 @@ correcto.</p>
 No estamos hablando de una versión particular del núcleo Linux para GNU. Las
 distribuciones GNU/Linux libres sí tienen una <a
 href="https://directory.fsf.org/wiki/Linux-libre">versión diferente de
-Linux</a>, ya que la versión «estándar» contiene <cite>firmware</cite> que
-no es libre. Si esta versión fuera parte del Proyecto GNU, podría tomarse en
-consideración el nombre «GNU Linux»; pero no queremos llamarlo así porque
-sería demasiado confuso.</p>
+Linux</a>, ya que la versión «estándar» contiene <cite>firmware</cite>
+(<cite>blobs</cite>)que no es libre. Si esta versión fuera parte del
+Proyecto GNU, podría tomarse en consideración el nombre «GNU Linux»; pero no
+queremos llamarlo así porque sería demasiado confuso.</p>
 <p>
 Hablamos de una versión de GNU, el sistema operativo, que se distingue por
 tener como núcleo a Linux. Una barra se adecúa a esta situación, pues
-significa «combinación» (piense en «Entrada/Salida»). Este sistema es la
-combinación de GNU con Linux, por eso «GNU/Linux».</p>
+significa «combinación» (piense en «Entrada/Salida»). Es el sistema GNU con
+el kernel de Linux por debajo, por eso «GNU/Linux».</p>
 <p>
 Existen otras maneras de expresar «combinación». Si cree que un signo de
 suma es más claro, úselo. En francés, el guión lo expresa con claridad:
 «GNU-Linux». En español a veces decimos «GNU con Linux».</p>
+</dd>
+
+<dt id="linuxlibre">¿Tiene GNU su propia versión de Linux, el kernel? <span
+class="anchor-reference-id">(<a href="#linuxlibre">#linuxlibre</a>)</span></dt>
+
+<dd>
+Sí y no. Las distribuciones libres de GNU/Linux utilizan versiones de Linux
+ligeramente modificadas para eliminar los paquetes binarios de
+<cite>firmware</cite> (<cite>blobs</cite>) que no son libres contenidos en
+la edición «estándar» de Linux. Algunas de ellas utilizan <a
+href="https://directory.fsf.org/wiki/Linux-libre">GNU Linux-Libre</a>, que
+es la versión liberada de Linux del Proyecto GNU. Pero no es una
+bifurcación, sino una versión de Linux: tomamos las fuentes de cada edición
+estándar de Linux y le quitamos los <cite>blobs</cite>.
+<p>
+Otras distribuciones libres hacen sus propios arreglos para eliminar los
+paquetes binarios de Linux.</p>
 </dd>
 
 <dt id="pronounce">¿Cómo se pronuncia «GNU/Linux»? <span class="anchor-reference-id">(<a
@@ -1432,8 +1451,8 @@ independientemente del núcleo que se utilice con él.
 <p>Hacer que el Hurd de GNU funcionara lo suficientemente bien como para
 competir con Linux requeriría mucho trabajo, y no es evidente que sea
 necesario. Lo único éticamente incorrecto de utilizar Linux como núcleo es
-el hecho de que incluye <cite>firmware</cite> que no es libre, y la mejor
-forma de resolver este problema es <a
+el hecho de que incluye <cite>firmware</cite> (<cite>blobs</cite>) que no es
+libre, y la mejor forma de resolver este problema es <a
 href="https://www.fsf.org/campaigns/priority-projects">desarrollar
 reemplazos libres para ese <cite>firmware</cite></a>.</p>
 </dd>
@@ -1724,7 +1743,7 @@ el envío de traducciones de las páginas de este sitio web.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2001-2011, 2013-2018, 2020, 2021 Free Software Foundation,
+<p>Copyright &copy; 2001-2011, 2013-2018, 2020, 2022 Free Software Foundation,
 Inc.</p>
 
 <p>Esta página está bajo licencia <a rel="license"
@@ -1741,7 +1760,7 @@ GNU.</strong></div>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2021/11/03 16:00:55 $
+$Date: 2022/07/30 00:30:14 $
 
 <!-- timestamp end -->
 </p>

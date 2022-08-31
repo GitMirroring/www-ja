@@ -458,6 +458,7 @@ music :=	blues-song \
 		free-birthday-song \
 		free-firmware-song \
 		free-software-song \
+		gnu-is-not-unix-song \
 		gdb-song \
 		music \
 		till_there_was_gnu \

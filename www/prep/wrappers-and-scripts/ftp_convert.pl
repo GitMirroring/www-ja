@@ -1,5 +1,5 @@
 #!/usr/local/bin/perl -w
-# $Id: ftp_convert.pl,v 1.20 2015/07/15 09:31:03 fabiop Exp $
+# $Id: ftp_convert.pl,v 1.21 2022/07/18 15:55:39 th_g Exp $
 #
 # Converts the FTP file to a html file - just prints on the standard out
 # and it is the responsibility of who ever running this to redirect to a
@@ -85,8 +85,8 @@ while (<>) {
       $start_of_ftp_list = 0;
     }
     (my $anchor_id = $printstr) =~ tr/ A-Z/_a-z/;
-    print qq!\n<a id="$anchor_id"></a>\n!;
-    print "<h$headlvl>$printstr</h$headlvl>\n";
+    print "\n\n";
+    print "<h$headlvl id=\"$anchor_id\">$printstr</h$headlvl>\n";
     if ($start_of_ftp_list) {
       print "<!-- start of ftp -->\n";
     }
