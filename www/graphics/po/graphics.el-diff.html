@@ -181,6 +181,9 @@ graphic</em></ins></span> style guidelines&lt;/a&gt; used in designing and illus
 &lt;select name="type" id="type" title="Type"&gt;
 &lt;option value=""&gt;all&lt;/option&gt;
 &lt;!--#if expr="$TYPE = ascii"
+--&gt;&lt;option value="ai" selected="selected"&gt;AI art&lt;/option&gt;&lt;!--#else
+--&gt;&lt;option value="ai"&gt;AI art&lt;/option&gt;&lt;!--#endif --&gt;
+&lt;!--#if expr="$TYPE = ascii"
 --&gt;&lt;option value="ascii" selected="selected"&gt;ASCII / TTY art&lt;/option&gt;&lt;!--#else
 --&gt;&lt;option value="ascii"&gt;ASCII / TTY art&lt;/option&gt;&lt;!--#endif --&gt;
 &lt;!--#if expr="$TYPE = banner"
@@ -220,7 +223,18 @@ graphic</em></ins></span> style guidelines&lt;/a&gt; used in designing and illus
 
 &lt;table class="gnu-art"&gt;
 &lt;tr style="display:none"&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!-- Dummy entry for xhtml validation.
---&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallaper|))$/" --&gt;
+--&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/chan-i-love-fs-banner.html"&gt;
+    &lt;img src="/graphics/icons/chan-i-love-fs-banner.80.png"
+         alt="&nbsp;[Banner in cartoon style promoting free software]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;October 2022: I Love Free Software&lt;br /&gt;
+    &lt;small&gt;by Carlos Chan&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/ai-art.html"&gt;
+    &lt;img src="/graphics/icons/ai-gnu-news.80.png"
+         alt="&nbsp;[Gnu with wood-like hair structure]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;September 2022: GNU-themed AI art&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallpaper|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/techy-gnu-tux-bivouac.html"&gt;
     &lt;img src="/graphics/icons/techy-gnu-tux-bivouac.80.png"
          alt="&nbsp;[Gnu and Tux bivouac in the desert]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
@@ -272,37 +286,6 @@ graphic</em></ins></span> style guidelines&lt;/a&gt; used in designing and illus
          alt="&nbsp;[Smiling GNU head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;March 2020: GNU Smiling&lt;br /&gt;
     &lt;small&gt;by Las&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/holiday_deliveries.html"&gt;
-    &lt;img src="/graphics/icons/holiday_deliveries.80.png"
-         alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver software freedom]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;September 2019: Holiday Deliveries&lt;br /&gt;
-    &lt;small&gt;by Jason Self&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/happy_gnu_year_2019.html"&gt;
-    &lt;img src="/graphics/icons/happy_gnu_year_2019.80.png"
-         alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
-         is holding the 9.]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;September 2019: Happy GNU Year 2019!&lt;br /&gt;
-    &lt;small&gt;by Jason Self&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME,$TYPE = /^((tux|),(banner|))$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/freedo_on_the_beach.html"&gt;
-    &lt;img src="/graphics/icons/freedo_on_the_beach.80.png"
-         alt="&nbsp;[Freedo taking a vacation on the beach]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;September 2019: Freedo on the beach&lt;br /&gt;
-    &lt;small&gt;by Jason Self&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME,$TYPE = /^((tux|),(logo|))$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/freedo.html"&gt;
-    &lt;img src="/graphics/icons/freedo_improved.80.png"
-         alt="&nbsp;[A penguin getting out of the shower]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;September 2019: Freedo, the GNU Linux-libre mascot&lt;br /&gt;
-    &lt;small&gt;by Rub&eacute;n Rodr&iacute;guez P&eacute;rez&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
---&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|logo|))$/" --&gt;
-&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/modern_art_gnu.html"&gt;
-    &lt;img src="/graphics/icons/modern_art_gnu.80.png"
-         alt="&nbsp;[Modern-style GNU head]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;September 2019: a representation of GNU head in modern art style&lt;br /&gt;
-    &lt;small&gt;by Angelo A.&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;
 &lt;/table&gt;
 
@@ -351,6 +334,11 @@ graphic</em></ins></span> style guidelines&lt;/a&gt; used in designing and illus
          alt="&nbsp;[Spherical Hurd Logo]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;Spherical Hurd Logo&lt;br /&gt;
     &lt;small&gt;by Teddy Hogeborn&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/ai-art.html"&gt;
+    &lt;img src="/graphics/icons/ai-gnu-news.80.png"
+         alt="&nbsp;[Gnu with wood-like hair structure]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;GNU-themed AI art&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnuhead|),(ascii|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/alternative-ascii.html"&gt;
     &lt;img src="/graphics/icons/alternative-ascii.80.png"
@@ -439,7 +427,13 @@ graphic</em></ins></span> style guidelines&lt;/a&gt; used in designing and illus
     &lt;td&gt;The</em></ins></span> Dynamic Duo: The <span class="removed"><del><strong>GNU</strong></del></span> <span class="inserted"><ins><em>Gnu</em></ins></span> and the Penguin in <span class="removed"><del><strong>flight&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="/graphics/copyleft-sticker.html"&gt;Don Hopkins's
 &quot;Copyleft</strong></del></span> <span class="inserted"><ins><em>flight&lt;br /&gt;
-    &lt;small&gt;by an anonymous artist&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+    &lt;small&gt;by Lissanne Lake&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+--&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" --&gt;
+&lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/chan-i-love-fs-banner.html"&gt;
+    &lt;img src="/graphics/icons/chan-i-love-fs-banner.80.png"
+         alt="&nbsp;[Banner in cartoon style promoting free software]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;I Love Free Software&lt;br /&gt;
+    &lt;small&gt;by Carlos Chan&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((license|),(button|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/copyleft-sticker.html"&gt;
     &lt;img src="/graphics/icons/copyleft-sticker.80.png"
@@ -450,17 +444,18 @@ graphic</em></ins></span> style guidelines&lt;/a&gt; used in designing and illus
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((drm|),(banner|svg|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/digital-restrictions-management.html"&gt;
     &lt;img src="/graphics/icons/ichain.80.png"
-         alt="&nbsp;[The chains of Digital Restrictions
-           Management]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;GNU Art &mdash; Digital</em></ins></span> Restrictions <span class="removed"><del><strong>Management&lt;/a&gt;&lt;/li&gt;
+         alt="&nbsp;[The chains of Digital</em></ins></span> Restrictions <span class="removed"><del><strong>Management&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="/graphics/distros-dragora.html"&gt;Dragora&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/graphics/emacs-ref.html"&gt;GNU</strong></del></span> <span class="inserted"><ins><em>Management&lt;br /&gt;
+&lt;li&gt;&lt;a href="/graphics/emacs-ref.html"&gt;GNU</strong></del></span>
+           <span class="inserted"><ins><em>Management]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;GNU Art &mdash; Digital Restrictions Management&lt;br /&gt;
     &lt;small&gt;by Chris Hayes&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((fs|),(logo|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/distros-dragora.html"&gt;
     &lt;img src="/graphics/icons/distros-dragora.80.png"
          alt="&nbsp;[Dragora Logo]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;Dragora Logo&lt;br /&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+    &lt;td&gt;Dragora Logo&lt;br /&gt;
+    &lt;small&gt;by Claudio Santillan&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|),(wallpaper|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/dittberner-gnu.html"&gt;
     &lt;img src="/graphics/icons/dittberner_gnu.80.png"
@@ -587,7 +582,7 @@ Liberty&lt;/a&gt;&lt;/li&gt;
     &lt;img src="/graphics/icons/gnu-alternative.80.png"
          alt="&nbsp;[Stylized gnu mask]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
     &lt;td&gt;GNU Alternative&lt;br /&gt;
-    &lt;small&gt;by an anonymous artist&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+    &lt;small&gt;by Martin R. Peck&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnuhead|tux|),(icon|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/gnu-and-tux-icon.html"&gt;
     &lt;img src="/graphics/icons/gnu-and-tux-icon.80.png"
@@ -917,9 +912,9 @@ Liberty&lt;/a&gt;&lt;/li&gt;
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(poster|wallpaper|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/spiritoffreedom.html"&gt;
     &lt;img src="/graphics/icons/o_espirito_da_liberdade.fondo.80.png"
-         alt="&nbsp;[The Spirit of Freedom]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;The</em></ins></span> Spirit of <span class="removed"><del><strong>Freedom&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="/graphics/stark-gnuherd.html"&gt;Jochen St&auml;rk's</strong></del></span> <span class="inserted"><ins><em>Freedom&lt;br /&gt;
+         alt="&nbsp;[The</em></ins></span> Spirit of <span class="removed"><del><strong>Freedom&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/graphics/stark-gnuherd.html"&gt;Jochen St&auml;rk's</strong></del></span> <span class="inserted"><ins><em>Freedom]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;The Spirit of Freedom&lt;br /&gt;
     &lt;small&gt;by Denís Fernández Cabrera&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((rms|),(poster|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/stallman-as-saint-ignucius.html"&gt;
@@ -979,7 +974,8 @@ Liberty&lt;/a&gt;&lt;/li&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/Trisquel.html"&gt;
     &lt;img src="/graphics/icons/trisquel.80.png"
          alt="&nbsp;[Trisquel Logo]&nbsp;" /&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;Trisquel Logo&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
+    &lt;td&gt;Trisquel Logo&lt;br /&gt;
+    &lt;small&gt;by Rub&eacute;n Rodr&iacute;guez P&eacute;rez&lt;/small&gt;&lt;/td&gt;&lt;/tr&gt;&lt;!--#endif
 --&gt;&lt;!--#if expr="$THEME,$TYPE = /^((gnu|),(badge|banner|))$/" --&gt;
 &lt;tr&gt;&lt;td&gt;&lt;a href="/graphics/usegnu.html"&gt;
     &lt;img src="/graphics/icons/use-gnu.80.png"
@@ -1265,7 +1261,7 @@ Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United State
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2022/08/24 10:01:02 $
+$Date: 2022/10/24 12:01:32 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

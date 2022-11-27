@@ -73,32 +73,60 @@ community</a>.  A proprietary program puts its developer or owner
 in a position of power over its users.</a>
 This power is in itself an injustice.</p>
 
-<p>The point of this page is that the initial injustice of proprietary
-software often leads to further injustices: malicious
-functionalities.</p>
-
-<p>In this section, we also list <a
-href="/proprietary/malware-mobiles.html#phone-communications">one
-other malicious characteristic of mobile phones, location tracking</a>
-which is caused by the underlying radio system rather than by the
-specific software in them.</p>
+<p>The point of this directory is to show by examples that the initial
+injustice of proprietary software often leads to further injustices:
+malicious functionalities.</p>
 
 <p>Power corrupts; the proprietary program's developer is tempted to
-design the program to mistreat its users.  (Software whose functioning
-mistreats the user is called <em>malware</em>.)  Of course, the
-developer usually does not do this out of malice, but rather to profit
-more at the users' expense.  That does not make it any less nasty or
-more legitimate.</p>
+design the program to mistreat its users.  (Software designed to
+function in a way that mistreats the user is called <em>malware</em>.)
+Of course, the developer usually does not do this out of malice, but
+rather to profit more at the users' expense.  That does not make it
+any less nasty or more legitimate.</p>
 
 <p>Yielding to that temptation has become ever more frequent; nowadays
 it is standard practice.  Modern proprietary software is typically
-a way to be had.</p>
-<hr class="thin" />
+an opportunity to be tricked, harmed, bullied or swindled.</p>
+
+<p>Online services are not released software, but in regard to all the
+bad aspects, using a service is equivalent to using a copy of released
+software.  In particular, a service can be designed to mistreat the
+user, and many services do that.  However, we do not list instances of
+malicious dis-services here, for two reasons.  First, a service
+(whether malicious or not) is not a program that one could install a
+copy of, and there is no way at all for users to change it.  Second,
+it is so obvious that a service can mistreat users if the owner wishes
+that we hardly need to prove it.</p>
+
+<p>However, most online services require the user to run a nonfree
+app.  The app <em>is</em> released software, so we do list malicious
+functionalities of these apps.  Mistreatment by the service itself is
+imposed by use of the app, so sometimes we mention those mistreatments
+too&mdash;but we try to state explicitly what is done by the app and
+what is done by the dis-service.</p>
+
+<p>When a web site provides access to a service, it very likely sends
+nonfree JavaScript software to execute in the user's browser.  Such
+JavaScript code is released software, and it's morally equivalent to
+other nonfree apps.  If it does malicious things, we want to mention
+them here.</p>
+
+<p>When talking about mobile phones, we do
+list <a href="/proprietary/malware-mobiles.html#phone-communications">one
+other malicious characteristic, location tracking</a> which is caused
+by the underlying radio system rather than by the specific software in
+them.</p>
 </div>
 
-<p>As of April, 2022, the pages in this directory list around 550
-instances of malicious functionalities (with more than 650 references to
+<p>As of September, 2022, the pages in this directory list around 550
+instances of malicious functionalities (with more than 670 references to
 back them up), but there are surely thousands more we don't know about.</p>
+
+<p>Ideally we would list every instance.  If you come across an
+instance which we do not list, please write to webmasters@gnu.org to
+tell us about it.  Please include a reference to a reputable article
+that describes the malicious behavior clearly; we won't list an item
+without documentation to point to.</p>
 
 <p>If you want to be notified when we add new items or make other changes,
 subscribe to the <a
@@ -188,68 +216,162 @@ software functionality.</p>
 
 <h3 id="latest">Latest additions</h3>
 
+<p style="margin-bottom: .5em">
+  <!--#set var="DATE" value='<small class="date-tag">2022-07</small>'
+  --><!--#echo encoding="none" var="DATE" --></p>
+<p id="uefi-rootkit" class="important" style="margin-top: 0">
+  <strong><a href="/proprietary/proprietary-insecurity.html#uefi-rootkit">
+  UEFI makes computers vulnerable to advanced persistent threats that are almost impossible
+  to detect once installed...</a></strong></p>
+
 <ul class="blurbs">
-  <li id="M202206020">
-    <!--#set var="DATE" value='<small class="date-tag">2022-06</small>'
+  <li id="M202209000">
+    <!--#set var="DATE" value='<small class="date-tag">2022-09</small>'
     --><!--#echo encoding="none" var="DATE" -->
-    <p>Canada has fined the company Tim Hortons for making <a
-    href="https://arstechnica.com/tech-policy/2022/06/tim-hortons-coffee-app-broke-law-by-constantly-recording-users-movements/">
-    an app that tracks people's movements</a> to learn things such as
-    where they live, where they work, and when they visit competitors'
-    stores.</p>
+    <p><a hreflang="ja"
+    href="https://ja.wikipedia.org/wiki/B-CAS">B-CAS</a> <a
+    href="#m1">[1]</a> is the digital restrictions management (DRM) system
+    used by Japanese TV broadcasters, including state-run TV. It is sold
+    by the B-CAS company, which has a de-facto monopoly on it. Initially
+    intended for pay-TV, its use was extended to digital free-to-air
+    broadcasting as a means to enforce restrictions on copyrighted
+    works. The system encrypts works that permit free redistribution
+    just like other works, thus denying users their nominal rights.</p>
+
+    <p>On the client side, B-CAS is typically implemented by a card
+    that plugs into a compatible receiver, or alternatively by a tuner
+    card that plugs into a computer. Beside implementing drastic copying
+    and viewing restrictions, this system gives broadcasters full power
+    over users, through back doors among other means. For example:</p>
+
+    <ul>
+      <li>It can force messages to the user's TV screen, and the user
+      can't turn them off.</li>
+
+      <li>It can collect viewing information and share it with other
+      companies to take surveys. Until 2011, user registration was
+      required, so the viewing habits of each customer were recorded. We
+      don't know whether this personal information was deleted from the
+      company's servers after 2011.</li>
+
+      <li>Each card has an ID, which enables broadcasters to force
+      customer-specific updates via the back door normally used to update
+      the decryption key. Thus pay-TV broadcasters can disable decryption
+      of the broadcast wave if subscription fees are not paid on time.
+      This feature could also be used by any broadcaster (possibly
+      instructed by the government) to stop certain persons from watching
+      TV.</li>
+
+      <li>Since the software in receivers is nonfree, and tuner cards are
+      designed for either Windows or MacOS, it is impossible to legally
+      watch Japanese TV from the Free World.</li>
+
+      <li>As the export of B-CAS cards is illegal, people outside Japan
+      can't (officially) decrypt the satellite broadcast signal that may
+      spill over to their location. They are thus deprived of a valuable
+      source of information about what happens in Japan.</li>
+    </ul>
+
+    <p>These unacceptable restrictions led to a sort of cat-and-mouse
+    game, with some users doing their best to bypass the system, and
+    broadcasters trying to stop them without much success: cryptographic
+    keys were retrieved through the back door of the B-CAS card, illegal
+    cards were made and sold on the black market, as well as a tuner for
+    PC that disables the copy control signal.</p>
+
+    <p>While B-CAS cards are still in use with older equipment, modern
+    high definition TVs have an even nastier version of this DRM (called
+    ACAS) in a special chip that is built into the receiver. The chip
+    can update its own software from the company's servers, even when
+    the receiver is turned off (but still plugged into an outlet). This
+    feature could be abused to disable stored TV programs that the power
+    in place doesn't agree with, thus interfering with free speech.</p>
+
+    <p>Being part of the receiver, the ACAS chip is supposed to be
+    tamper-resistant. Time will tell&hellip;</p>
+
+    <p id="m1"><small>[1] We thank the free software supporter who
+    translated this article from Japanese, and shared his experience of
+    B-CAS with us. (Unfortunately, the article presents DRM as a good
+    thing.)</small></p>
   </li>
 
-  <li id="M202205240">
-    <!--#set var="DATE" value='<small class="date-tag">2022-05</small>'
+  <li id="M202208240">
+    <!--#set var="DATE" value='<small class="date-tag">2022-08</small>'
     --><!--#echo encoding="none" var="DATE" -->
-    <p>A worldwide investigation found that
-    most of the applications that school districts
-    recommended for remote education during the COVID-19 pandemic <a
-    href="https://web.archive.org/web/20220525011540/https://www.washingtonpost.com/technology/2022/05/24/remote-school-app-tracking-privacy/">track
-    and collect personal data from children as young as below the age of
-    five</a>. These applications, and their websites,  send the collected
-    information to ad giants such as Facebook and Google, and they are
-    still being used in the classrooms even after some of the schools
-    reopened.</p>
+    <p>A security researcher found that the iOS in-app browser of TikTok <a
+    href="https://www.theguardian.com/technology/2022/aug/24/tiktok-can-track-users-every-tap-as-they-visit-other-sites-through-ios-app-new-research-shows">
+    injects keylogger-like JavaScript code into outside web pages</a>. This
+    code has the ability to track all users' activities, and to
+    retrieve any personal data that is entered on the pages. We have
+    no way of verifying TikTok's claim that the keylogger-like code
+    only serves purely technical functions. Some of the accessed data
+    could well be saved to the company's servers, and even shared with
+    third parties. This would open the door to extensive surveillance,
+    including by the Chinese government (to which TikTok has indirect
+    ties). There is also a risk that the data would be stolen by crackers,
+    and used to launch malware attacks.</p>
+
+    <p>The iOS in-app browsers of Instagram and Facebook
+    behave essentially the same way as TikTok's. The main
+    difference is that Instagram and Facebook allow users
+    to access third-party sites with their default browser, whereas <a
+    href="https://www.reddit.com/r/Tiktokhelp/comments/jlep5d/how_do_i_make_urls_open_in_my_browser_instead_of/">
+    TikTok makes it nearly impossible</a>.</p>
+
+    <p>The researcher didn't study the Android versions of in-app
+    browsers, but we have no reason to assume they are safer than the
+    iOS versions.</p>
+
+    <p><small>Please note that the article wrongly refers
+    to crackers as &ldquo;hackers.&rdquo;</small></p>
   </li>
 
-  <li id="M202204280">
+  <li id="M202208070">
+    <!--#set var="DATE" value='<small class="date-tag">2022-08</small>'
+    --><!--#echo encoding="none" var="DATE" -->
+    <p>Some Epson printers are programmed to <a
+    href="https://hardware.slashdot.org/story/22/08/07/0350244/epson-programs-some-printers-to-stop-operating-claiming-danger-of-ink-spills">
+    stop working after they have printed a predetermined number
+    of pages</a>, on the pretext that ink pads become saturated
+    with ink. This constitutes an unacceptable infringement on
+    users' freedom to use their printers as they wish, and on their <a
+    href="https://fighttorepair.substack.com/p/citing-danger-of-ink-spills-epson">
+    right to repair them</a>.</p>
+  </li>
+
+  <li id="M202204140">
     <!--#set var="DATE" value='<small class="date-tag">2022-04</small>'
     --><!--#echo encoding="none" var="DATE" -->
-    <p>The US government <a
-    href="https://themarkup.org/pixel-hunt/2022/04/28/applied-for-student-aid-online-facebook-saw-you">sent
-    personal data to Facebook</a> for every college student that applied
-    for US government student aid. It justified this as being for a
-    &ldquo;campaign.&rdquo;</p>
-
-    <p>The data included name, phone number and email address.  This shows
-    the agency didn't even make a handwaving attempt to anonymize the
-    student.  Not that anonymization usually does much good&mdash;but
-    the failure to even try shows that the agency was completely blind
-    to the issue of respecting students' privacy.</p>
+    <p>Today's &ldquo;smart&rdquo; TVs <a
+    href="https://www.techdirt.com/2022/04/14/its-still-stupidly-ridiculously-difficult-to-buy-a-dumb-tv/">
+    push people to surrender to tracking via internet</a>. Some won't work
+    unless they have a chance to download nonfree software. And they are
+    designed for programmed obsolescence.</p>
   </li>
 
-  <li id="M201603060">
-    <!--#set var="DATE" value='<small class="date-tag">2016-03</small>'
+  <li id="M202208290">
+    <!--#set var="DATE" value='<small class="date-tag">2022-08</small>'
     --><!--#echo encoding="none" var="DATE" -->
-    <p>Electronic Arts <a
-    href="https://techraptor.net/gaming/news/darkspore-servers-shut-down">made
-    one of its games permanently unplayable</a> by shutting down its
-    servers. This game was heavily reliant on the company's servers,
-    and because the software is proprietary, users can't modify it to
-    make it connect to some other server. If the game were free, people
-    could still play what they purchased.</p>
-  </li>
+    <p>US states that ban abortion talk about making it a
+    crime to go to another state to get an abortion.  They could <a
+    href="https://www.cnn.com/2022/08/29/tech/wireless-carriers-locations-fcc/index.html">
+    use various forms of location tracking, including the network,
+    to prosecute abortion-seekers</a>.  The state could subpoena the
+    data, so that the network's &ldquo;privacy&rdquo; policy would be
+    irrelevant.</p>
 
-  <li id="M202204040">
-    <!--#set var="DATE" value='<small class="date-tag">2022-04</small>'
-    --><!--#echo encoding="none" var="DATE" -->
-    <p>New Amazon worker chat app <a
-    href="https://theintercept.com/2022/04/04/amazon-union-living-wage-restrooms-chat-app/">would
-    ban specific words Amazon doesn't like</a>, such as
-    &ldquo;union&rdquo;, &ldquo;restrooms&rdquo;, and &ldquo;pay
-    raise&rdquo;. If the app was free, workers could modify the program
-    so it acts as they wish, not how Amazon wants it.</p>
+    <p>That article explains why wireless networks collect location
+    data, one unavoidable reason and one avoidable (emergency calls).
+    It also explains some of the many ways the location data are
+    used.</p>
+
+    <p>Networks should never do localization for emergency calls
+    except when you make an emergency call, or when there is a court order
+    to do so. It should be illegal for a network to do precise localization
+    (the kind needed for emergency calls) except to handle an emergency
+    call, and if a network does so illegally, it should be required to
+    inform the owner of the phone in writing on paper, with an apology.</p>
   </li>
 </ul>
 <p class="button right-align">
@@ -313,7 +435,7 @@ Commons Attribution 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/06/16 06:08:41 $
+$Date: 2022/10/11 03:00:09 $
 <!-- timestamp end -->
 </p>
 </div>

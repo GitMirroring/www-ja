@@ -136,6 +136,20 @@ navigation</span></a> <a id="less-links" href="#content"><b>跳过</b></a>
 <li id="tabHelp"><a href="/help/help.html">帮助&nbsp;GNU</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/audio-video\//" -->
+<li id="tabAV" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/audio-video/audio-video.html">音视频</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabAV"><a href="/audio-video/audio-video.html">音视频</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/graphics\//" -->
 <li id="tabArt" class="active">
     

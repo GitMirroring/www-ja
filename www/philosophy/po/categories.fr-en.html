@@ -6,9 +6,15 @@
 <title>Categories of Free and Nonfree Software
 - GNU Project - Free Software Foundation</title>
 <style type="text/css" media="screen"><!--
-#diagram { width: 32em; max-width: 100%; margin: 2.5em auto 2em; }
-#diagram img { width: 29.9em; height: auto; overflow: auto; }
-#diagram p { font-size: .88em; text-align: justify; }
+#diagram { width: 40em; margin-top: 2.5em; }
+#diagram object { width: 100%; height: auto; }
+#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
+  #diagram p { text-align: initial; }
+}
 --></style>
 <!--#include virtual="/philosophy/po/categories.translist" -->
 <!--#include virtual="/server/banner.html" -->
@@ -16,24 +22,24 @@
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.html" -->
 <div class="article reduced-width">
-<h2>Categories of Free and Nonfree Software</h2>
+<h2 class="c">Categories of Free and Nonfree Software</h2>
 
-<!-- GNUN: localize URL /philosophy/category.png -->
-<div id="diagram" class="c" role="figure" aria-labelledby="caption">
-<img src="/philosophy/category.png" alt=" [Categories of software] " />
-      <p id="caption">
-      This diagram, originally by Chao-Kuei and updated by several
-      others since, explains the different categories of software. It's
-      available as a <a href="/philosophy/category.svg">Scalable Vector
-      Graphic</a> and as an <a href="/philosophy/category.fig">XFig
-      document</a>, under the terms of any of the GNU GPL v2 or later,
-      the GNU FDL v1.2 or later, or the Creative Commons
-      Attribution-Share Alike v2.0 or later.</p>
+<!-- GNUN: localize URL /philosophy/category.svg -->
+<div id="diagram" class="pict" role="figure" aria-labelledby="caption">
+	<object type="image/svg+xml" data="/philosophy/category.svg"
+	title=" [Categories of software] " width="680px" height="auto"></object>
+	<p id="caption">This clickable diagram explains the different
+	categories of software. It is available as <a
+	href="/philosophy/category.svg">SVG</a> and <a
+	href="/philosophy/category.png">PNG</a> images, under the terms
+	of the <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+	rel="license">Creative Commons Attribution-ShareAlike 4.0
+	International</a> license.</p>
 </div>
 
-<div class="announcement" role="complementary">
-<p>Also see <a href="/philosophy/words-to-avoid.html">Confusing
-	Words which You Might Want to Avoid</a>.</p>
+<div id="also-read" role="complementary">
+	<p class="announcement">Also see <a href="/philosophy/words-to-avoid.html">
+	Confusing Words which You Might Want to Avoid</a>.</p>
 </div>
 
 <h3 id="FreeSoftware">Free software</h3>
@@ -91,8 +97,7 @@
 
 <h3 id="OpenSource">Open source software</h3>
 
-	<p>
-	The term &ldquo;open source&rdquo; software is used by some
+	<p>The term &ldquo;open source&rdquo; software is used by some
 	people to mean more or less the same category as free
 	software. It is not exactly the same class of software: they
 	accept some licenses that we consider too restrictive, and
@@ -102,8 +107,9 @@
 	is open source but not free.  In principle it could happen
 	that some free programs are rejected as open source, but
 	we don't know if that has ever happened.</p>
+
 	<p>We prefer the term &ldquo;<a
-        href="/philosophy/open-source-misses-the-point.html">free
+	href="/philosophy/open-source-misses-the-point.html">free
 	software</a>&rdquo; because it refers to
 	freedom&mdash;something that the term &ldquo;open
 	source&ldquo; does not do.</p>
@@ -153,14 +159,14 @@
 	modified versions, from some of the common ways of making a
 	program proprietary.</p>
 
-        <p>Some copyleft licenses, such as GPL version&nbsp;3, block
+	<p>Some copyleft licenses, such as GPL version&nbsp;3, block
 	other means of turning software proprietary, such as <a
-    href="/licenses/rms-why-gplv3.html">tivoization</a>.</p> 
+	href="/licenses/rms-why-gplv3.html">tivoization</a>.</p> 
 
 	<p>In the GNU Project, we copyleft almost all the software we
 	write, because our goal is to give <em>every</em> user the freedoms
 	implied by the term &ldquo;free software.&rdquo; See our <a
-        href="/licenses/copyleft.html">copyleft article</a> for more explanation of
+	href="/licenses/copyleft.html">copyleft article</a> for more explanation of
 	how copyleft works and why we use it.</p>
 
 	<p>Copyleft is a general concept; to copyleft an actual program,
@@ -240,9 +246,9 @@
 	an offshoot of the GNU operating system which uses Linux as
 	the kernel instead of the GNU Hurd, has been a great success
 	since the 90s.  As this shows, the GNU system is not a single
-        static set of programs; users and distributors may select
-        different packages according to their needs and desires.  The
-        result is still a variant of the GNU system.</p>
+	static set of programs; users and distributors may select
+	different packages according to their needs and desires.  The
+	result is still a variant of the GNU system.</p>
 
 	<p>Since the purpose of GNU is to be free, every single
 	component in the GNU operating system is free
@@ -284,10 +290,10 @@
 
 <h3 id="FSF-CopyrightedGNUSoftware">FSF-copyrighted GNU software</h3>
 
-        <p>The developers of GNU packages can transfer the copyright
-        to the FSF, or they can keep it.  The choice is theirs.</p>
+	<p>The developers of GNU packages can transfer the copyright
+	to the FSF, or they can keep it.  The choice is theirs.</p>
 
-        <p>If they have transferred the copyright to the FSF, the program
+	<p>If they have transferred the copyright to the FSF, the program
 	is FSF-copyrighted GNU software, and the FSF can enforce
 	its license.  If they have kept the copyright, enforcing the license
 	is their responsibility.</p>
@@ -458,7 +464,7 @@ information on coordinating and contributing translations of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2021 Free
+<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2022 Free
 Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -469,7 +475,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/09/11 11:35:44 $
+$Date: 2022/11/23 22:03:06 $
 <!-- timestamp end -->
 </p>
 </div>

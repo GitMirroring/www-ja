@@ -11,43 +11,36 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.90</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- Parent-Version: 1.97 --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="TAGS" value="essays cultural evils" --&gt;
-&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes"</em></ins></span> --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;title&gt;How Much Surveillance Can Democracy Withstand?
 - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;style type="text/css" media="print,screen"&gt;&lt;!--
 #intro { margin: 2em auto 1.5em; }
+.toc { width: auto; }
 .pict.wide { width: 23em; }
 .pict p { margin-bottom: 0; }
+#conclusion { visibility: hidden; margin-top: 0; }
 @media (min-width: 55em) {
    #intro { max-width: 55em; }
+   .toc { max-width: 51em; }
+   .toc li { display: inline-block; width: 90%; }
 }
 --&gt;
 &lt;/style&gt;
 &lt;!-- GNUN: localize URL /graphics/dog.small.jpg --&gt;
 &lt;!--#include virtual="/philosophy/po/surveillance-vs-democracy.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-<span class="inserted"><ins><em>&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
+&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
-&lt;div class="article"&gt;</em></ins></span>
+&lt;div class="article"&gt;
 &lt;h2 class="center"&gt;How Much Surveillance Can Democracy Withstand?&lt;/h2&gt;
 
 &lt;address class="byline center"&gt;by
-&lt;a <span class="removed"><del><strong>href="http://www.stallman.org/"&gt;Richard</strong></del></span> <span class="inserted"><ins><em>href="https://www.stallman.org/"&gt;Richard</em></ins></span> Stallman&lt;/a&gt;&lt;/address&gt;
-
-<span class="removed"><del><strong>&lt;!-- rms: I deleted the link because of Wired's announced
-     anti-ad-block system --&gt;
-&lt;blockquote class="center"&gt;&lt;p&gt;&lt;em&gt;A version of this article was first published in
-&lt;cite&gt;Wired&lt;/cite&gt; in October&nbsp;2013.&lt;br /&gt;
-Also consider reading &ldquo;&lt;a
-href="https://www.theguardian.com/commentisfree/2018/apr/03/facebook-abusing-data-law-privacy-big-tech-surveillance"&gt;A
-radical proposal to keep your personal data safe&lt;/a&gt;,&rdquo; published in
-&lt;cite&gt;The Guardian&lt;/cite&gt; in April&nbsp;2018.&lt;/em&gt;&lt;/p&gt;&lt;/blockquote&gt;
-
-&lt;div class="article"&gt;</strong></del></span>
+&lt;a href="https://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt;&lt;/address&gt;
 
 &lt;div id="intro"&gt;
 &lt;div class="pict wide"&gt;
@@ -89,15 +82,14 @@ of our digital lives, and that includes preventing surveillance.  We
 can't trust nonfree software; the NSA
 &lt;a href="https://web.archive.org/web/20130622044225/http://blogs.computerworlduk.com/open-enterprise/2013/06/how-can-any-company-ever-trust-microsoft-again/index.htm"&gt;uses&lt;/a&gt;
 and
-even &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security"&gt;creates&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security"&gt;creates&lt;/a&gt;</em></ins></span>
+even &lt;a href="https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security"&gt;creates&lt;/a&gt;
 security weaknesses in nonfree software to invade our own computers
 and routers.  Free software gives us control of our own computers,
-but &lt;a <span class="removed"><del><strong>href="http://www.wired.com/opinion/2013/10/149481/"&gt;that</strong></del></span> <span class="inserted"><ins><em>href="https://www.wired.com/opinion/2013/10/149481/"&gt;that</em></ins></span> won't
+but &lt;a href="https://www.wired.com/opinion/2013/10/149481/"&gt;that won't
 protect our privacy once we set foot on the Internet&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;&lt;a
-<span class="removed"><del><strong>href="http://www.theguardian.com/world/2013/oct/10/nsa-surveillance-patriot-act-author-bill"&gt;Bipartisan</strong></del></span>
-<span class="inserted"><ins><em>href="https://www.theguardian.com/world/2013/oct/10/nsa-surveillance-patriot-act-author-bill"&gt;Bipartisan</em></ins></span>
+href="https://www.theguardian.com/world/2013/oct/10/nsa-surveillance-patriot-act-author-bill"&gt;Bipartisan
 legislation to &ldquo;curtail the domestic surveillance
 powers&rdquo;&lt;/a&gt; in the U.S. is being drawn up, but it relies on
 limiting the government's use of our virtual dossiers.  That won't
@@ -106,7 +98,26 @@ whistleblower&rdquo; is grounds for access sufficient to identify him
 or her.  We need to go further.&lt;/p&gt;
 &lt;/div&gt;
 
-&lt;h3 <span class="removed"><del><strong>class="subheader"</strong></del></span> style="clear: both"&gt;The Upper Limit on Surveillance in a Democracy&lt;/h3&gt;
+&lt;div class="toc" style="clear: both"&gt;
+&lt;hr class="no-display" /&gt;
+&lt;h3 class="no-display"&gt;Table of contents&lt;/h3&gt;
+&lt;ul class="columns"&gt;
+ &lt;li&gt;&lt;a href="#upperlimit"&gt;The Upper Limit on Surveillance in a Democracy&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#willbemisused"&gt;Information, Once Collected, Will Be Misused&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#technical"&gt;Robust Protection for Privacy Must Be Technical&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#commonsense"&gt;First, Don't Be Foolish&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#privacybydesign"&gt;We Must Design Every System for Privacy&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#dispersal"&gt;Remedy for Collecting Data: Leaving It Dispersed&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#digitalcash"&gt;Remedy for Internet Commerce Surveillance&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#travel"&gt;Remedy for Travel Surveillance&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#communications"&gt;Remedy for Communications Dossiers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#necessary"&gt;But Some Surveillance Is Necessary&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#conclusion"&gt;Conclusion&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr class="no-display" /&gt;
+&lt;/div&gt;
+
+&lt;h3 id="upperlimit"&gt;The Upper Limit on Surveillance in a Democracy&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;If whistleblowers don't dare reveal crimes and lies, we lose the
@@ -117,41 +128,38 @@ democracy to endure.&lt;/p&gt;
 
 &lt;p&gt;An unnamed U.S. government official ominously told journalists in
 2011 that
-the &lt;a <span class="removed"><del><strong>href="http://www.rcfp.org/browse-media-law-resources/news-media-law/news-media-and-law-summer-2011/lessons-wye-river"&gt;U.S.</strong></del></span> <span class="inserted"><ins><em>href="https://www.rcfp.org/journals/news-media-and-law-summer-2011/lessons-wye-river/"&gt;U.S.</em></ins></span> would
+the &lt;a href="https://www.rcfp.org/journals/news-media-and-law-summer-2011/lessons-wye-river/"&gt;U.S. would
 not subpoena reporters because &ldquo;We know who you're talking
 to.&rdquo;&lt;/a&gt;
-Sometimes &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/media/2013/sep/24/yemen-leak-sachtleben-guilty-associated-press"&gt;journalists'</strong></del></span> <span class="inserted"><ins><em>href="https://www.theguardian.com/media/2013/sep/24/yemen-leak-sachtleben-guilty-associated-press"&gt;journalists'</em></ins></span>
+Sometimes &lt;a href="https://www.theguardian.com/media/2013/sep/24/yemen-leak-sachtleben-guilty-associated-press"&gt;journalists'
 phone call records are subpoenaed&lt;/a&gt; to find this out, but Snowden
 has shown us that in effect they subpoena all the phone call records
 of everyone in the U.S., all the
 time, &lt;a href="https://www.theguardian.com/world/interactive/2013/jun/06/verizon-telephone-data-court-order"&gt;from
 Verizon&lt;/a&gt;
-and &lt;a <span class="removed"><del><strong>href="http://www.marketwatch.com/story/nsa-data-mining-digs-into-networks-beyond-verizon-2013-06-07"&gt;from</strong></del></span> <span class="inserted"><ins><em>href="https://www.marketwatch.com/story/nsa-data-mining-digs-into-networks-beyond-verizon-2013-06-07"&gt;from</em></ins></span>
+and &lt;a href="https://www.marketwatch.com/story/nsa-data-mining-digs-into-networks-beyond-verizon-2013-06-07"&gt;from
 other companies too&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Opposition and dissident activities need to keep secrets from
 states that are willing to play dirty tricks on them.  The ACLU has
 demonstrated the U.S. government's &lt;a
-<span class="removed"><del><strong>href="http://www.aclu.org/files/assets/Spyfiles_2_0.pdf"&gt;systematic</strong></del></span>
-<span class="inserted"><ins><em>href="https://www.aclu.org/files/assets/Spyfiles_2_0.pdf"&gt;systematic</em></ins></span>
+href="https://www.aclu.org/files/assets/Spyfiles_2_0.pdf"&gt;systematic
 practice of infiltrating peaceful dissident groups&lt;/a&gt; on the pretext
 that there might be terrorists among them.  The point at which
 surveillance is too much is the point at which the state can find who
 spoke to a known journalist or a known dissident.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;Information,</strong></del></span>
+&lt;h3 id="willbemisused"&gt;Information, Once Collected, Will Be Misused&lt;/h3&gt;
 
-<span class="inserted"><ins><em>&lt;h3&gt;Information,</em></ins></span> Once Collected, Will Be Misused&lt;/h3&gt;
-
-&lt;div  class="columns"&gt;
-&lt;p id="willbemisused"&gt;When people recognize
+&lt;div class="columns"&gt;
+&lt;p&gt;When people recognize
 that the level of general surveillance is too
 high, the first response is to propose limits on access to the
 accumulated data.  That sounds nice, but it won't fix the problem, not
 even slightly, even supposing that the government obeys the rules.
 (The NSA has misled the FISA court, which said it
-was &lt;a <span class="removed"><del><strong>href="http://www.wired.com/threatlevel/2013/09/nsa-violations/"&gt;unable</strong></del></span> <span class="inserted"><ins><em>href="https://www.wired.com/threatlevel/2013/09/nsa-violations/"&gt;unable</em></ins></span>
+was &lt;a href="https://www.wired.com/threatlevel/2013/09/nsa-violations/"&gt;unable
 to effectively hold the NSA accountable&lt;/a&gt;.) Suspicion of a crime
 will be grounds for access, so once a whistleblower is accused of
 &ldquo;espionage,&rdquo; finding the &ldquo;spy&rdquo; will provide an
@@ -167,7 +175,7 @@ like.&lt;/p&gt;
 
 &lt;p&gt;In addition, the state's surveillance staff will misuse the data
 for personal reasons.  Some NSA
-agents &lt;a <span class="removed"><del><strong>href="http://www.theguardian.com/world/2013/aug/24/nsa-analysts-abused-surveillance-systems"&gt;used</strong></del></span> <span class="inserted"><ins><em>href="https://www.theguardian.com/world/2013/aug/24/nsa-analysts-abused-surveillance-systems"&gt;used</em></ins></span>
+agents &lt;a href="https://www.theguardian.com/world/2013/aug/24/nsa-analysts-abused-surveillance-systems"&gt;used
 U.S. surveillance systems to track their lovers&lt;/a&gt;&mdash;past,
 present, or wished-for&mdash;in a practice called
 &ldquo;LOVEINT.&rdquo; The NSA says it has caught and punished this a
@@ -180,7 +188,7 @@ date.&rdquo; This practice has expanded
 with &lt;a href="https://theyarewatching.org/issues/risks-increase-once-data-shared"&gt;new
 digital systems&lt;/a&gt;.  In 2016, a prosecutor was accused of forging
 judges' signatures to get authorization
-to &lt;a <span class="removed"><del><strong>href="http://gizmodo.com/government-officials-cant-stop-spying-on-their-crushes-1789490933"&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://gizmodo.com/government-officials-cant-stop-spying-on-their-crushes-1789490933"&gt;</em></ins></span>
+to &lt;a href="https://gizmodo.com/government-officials-cant-stop-spying-on-their-crushes-1789490933"&gt;
 wiretap someone who was the object of a romantic obsession&lt;/a&gt;. The AP
 knows
 of &lt;a href="https://apnews.com/699236946e3140659fff8a2362e16f43"&gt;many
@@ -191,16 +199,16 @@ other instances in the US&lt;/a&gt;.
 this is prohibited.  Once the data has been accumulated and the state
 has the possibility of access to it, it can misuse that data in
 dreadful ways, as shown by examples
-from &lt;a href="http://falkvinge.net/2012/03/17/collected-personal-data-will-always-be-used-against-the-citizens/"&gt;Europe&lt;/a&gt;,
+from &lt;a <span class="removed"><del><strong>href="http://falkvinge.net/2012/03/17/collected-personal-data-will-always-be-used-against-the-citizens/"&gt;Europe&lt;/a&gt;,</strong></del></span> <span class="inserted"><ins><em>href="https://web.archive.org/web/20220619175619/http://falkvinge.net/2012/03/17/collected-personal-data-will-always-be-used-against-the-citizens/"&gt;Europe&lt;/a&gt;,</em></ins></span>
 &lt;a href="https://en.wikipedia.org/wiki/Japanese_American_internment"&gt;the
 US&lt;/a&gt;, and most
-recently &lt;a <span class="removed"><del><strong>href="http://www.cbc.ca/news/world/terrifying-how-a-single-line-of-computer-code-put-thousands-of-innocent-turks-in-jail-1.4495021"&gt;Turkey&lt;/a&gt;.</strong></del></span> <span class="inserted"><ins><em>href="https://www.cbc.ca/news/world/terrifying-how-a-single-line-of-computer-code-put-thousands-of-innocent-turks-in-jail-1.4495021"&gt;Turkey&lt;/a&gt;.</em></ins></span>
+recently &lt;a href="https://www.cbc.ca/news/world/terrifying-how-a-single-line-of-computer-code-put-thousands-of-innocent-turks-in-jail-1.4495021"&gt;Turkey&lt;/a&gt;.
 (Turkey's confusion about who had really used the Bylock program only
 exacerbated the basic deliberate injustice of arbitrarily punishing
 people for having used it.)
 &lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;You may feel your government won't use your personal data for
+&lt;p&gt;You may feel your government won't use your personal data for
 repression, but you can't rely on that feeling, because governments do
 change.  As of 2021, many ostensibly democratic states
 are &lt;a href="https://www.theguardian.com/commentisfree/2021/aug/21/beware-state-surveillance-of-your-lives-governments-can-change-afghanistan"&gt;ruled
@@ -211,15 +219,15 @@ to &lt;a href="https://www.theguardian.com/commentisfree/2021/aug/09/police-bill
 nonviolent protests that might be described as causing &ldquo;serious
 disruption.&rdquo;&lt;/a&gt;  The US could become permanently repressive in
 2025, for all we know.
-&lt;/p&gt;</em></ins></span>
+&lt;/p&gt;
 
 &lt;p&gt;Personal data collected by the state is also likely to be obtained
 by outside crackers that break the security of the servers, even
-by &lt;a href="https://www.techdirt.com/articles/20150612/16334231330/second-opm-hack-revealed-even-worse-than-first.shtml"&gt;crackers
+by &lt;a href="https://www.techdirt.com/2015/06/12/second-opm-hack-revealed-even-worse-than-first/"&gt;crackers
 working for hostile states&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Governments can easily use massive surveillance capability
-to &lt;a <span class="removed"><del><strong>href="http://www.nytimes.com/2015/06/22/world/europe/macedonia-government-is-blamed-for-wiretapping-scandal.html"&gt;subvert</strong></del></span> <span class="inserted"><ins><em>href="https://www.nytimes.com/2015/06/22/world/europe/macedonia-government-is-blamed-for-wiretapping-scandal.html"&gt;subvert</em></ins></span>
+to &lt;a href="https://www.nytimes.com/2015/06/22/world/europe/macedonia-government-is-blamed-for-wiretapping-scandal.html"&gt;subvert
 democracy directly&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Total surveillance accessible to the state enables the state to
@@ -228,9 +236,7 @@ journalism and democracy safe, we must limit the accumulation of data
 that is easily accessible to the state.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;Robust</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;Robust</em></ins></span> Protection for Privacy Must Be Technical&lt;/h3&gt;
+&lt;h3 id="technical"&gt;Robust Protection for Privacy Must Be Technical&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;The Electronic Frontier Foundation and other organizations propose
@@ -245,8 +251,7 @@ forever.&lt;/p&gt;
 &lt;p&gt;However, such legal protections are precarious: as recent history
 shows, they can be repealed (as in the FISA Amendments Act),
 suspended, or &lt;a
-<span class="removed"><del><strong>href="http://www.nytimes.com/2009/04/16/us/16nsa.html"&gt;ignored&lt;/a&gt;.&lt;/p&gt;</strong></del></span>
-<span class="inserted"><ins><em>href="https://www.nytimes.com/2009/04/16/us/16nsa.html"&gt;ignored&lt;/a&gt;.&lt;/p&gt;</em></ins></span>
+href="https://www.nytimes.com/2009/04/16/us/16nsa.html"&gt;ignored&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;Meanwhile, demagogues will cite the usual excuses as grounds for
 total surveillance; any terrorist attack, even one that kills just a
@@ -263,9 +268,7 @@ collect data starting at that date.  As for suspending or momentarily
 ignoring this law, the idea would hardly make sense.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;First,</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;First,</em></ins></span> Don't Be Foolish&lt;/h3&gt;
+&lt;h3 id="commonsense"&gt;First, Don't Be Foolish&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;To have privacy, you must not throw it away: the first one who has
@@ -291,7 +294,7 @@ how your computing is done, it requires you to hand over all the
 pertinent data to the company's server.&lt;/p&gt;
 
 &lt;p&gt;Protect your friends' and acquaintances' privacy,
-too.  &lt;a <span class="removed"><del><strong>href="http://bits.blogs.nytimes.com/2014/05/21/in-cybersecurity-sometimes-the-weakest-link-is-a-family-member/"&gt;Don't</strong></del></span> <span class="inserted"><ins><em>href="https://bits.blogs.nytimes.com/2014/05/21/in-cybersecurity-sometimes-the-weakest-link-is-a-family-member/"&gt;Don't</em></ins></span>
+too.  &lt;a href="https://bits.blogs.nytimes.com/2014/05/21/in-cybersecurity-sometimes-the-weakest-link-is-a-family-member/"&gt;Don't
 give out their personal information&lt;/a&gt; except how to contact them,
 and never give any web site your list of email or phone contacts.
 Don't tell a company such as Facebook anything about your friends that
@@ -310,9 +313,7 @@ make all these systems stop surveilling people other than legitimate
 suspects.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;We</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;We</em></ins></span> Must Design Every System for Privacy&lt;/h3&gt;
+&lt;h3 id="privacybydesign"&gt;We Must Design Every System for Privacy&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;If we don't want a total surveillance society, we must consider
@@ -335,12 +336,10 @@ period.  The same benefit, with no surveillance!&lt;/p&gt;
 systems&nbsp;[&lt;a href="#ambientprivacy"&gt;1&lt;/a&gt;].&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;Remedy</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;Remedy</em></ins></span> for Collecting Data: Leaving It Dispersed&lt;/h3&gt;
+&lt;h3 id="dispersal"&gt;Remedy for Collecting Data: Leaving It Dispersed&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
-&lt;p id="dispersal"&gt;One way to make monitoring safe for privacy is
+&lt;p&gt;One way to make monitoring safe for privacy is
 to keep the data dispersed and inconvenient to
 access.  Old-fashioned security cameras were no threat to privacy(&lt;a href="#privatespace"&gt;*&lt;/a&gt;).
 The recording was stored on the premises, and kept for a few weeks at
@@ -355,10 +354,10 @@ center and saved forever.  In Detroit, the cops pressure businesses to
 give them &lt;a
 href="https://eu.detroitnews.com/story/news/local/detroit-city/2018/01/23/detroit-green-light/109524794/"&gt;unlimited
 access to their surveillance cameras&lt;/a&gt; so that they can look through
-them at any and all times.  This is already dangerous, but it is going
-to get worse.  Advances in face recognition may bring the day when
-suspected journalists can be tracked on the street all the time to see
-who they talk with.&lt;/p&gt;
+them at any and all times.  This is already dangerous, but it
+is  going to get worse.  Advances in <span class="removed"><del><strong>face recognition</strong></del></span> <span class="inserted"><ins><em>&lt;a href="#facial-recognition"&gt;facial
+recognition&lt;/a&gt;</em></ins></span> may bring the day when suspected journalists can
+be tracked on the street all the time to see who they talk with.&lt;/p&gt;
 
 &lt;p&gt;Internet-connected cameras often have lousy digital security
 themselves, which means &lt;a
@@ -371,13 +370,13 @@ Everyone must be free to post photos and video recordings
 occasionally, but the systematic accumulation of such data on the
 Internet must be limited.&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;div class="infobox" style="margin-top: 1.5em"&gt;</em></ins></span>
+&lt;div class="infobox" style="margin-top: 1.5em"&gt;
 &lt;p id="privatespace"&gt;(*) I assume here that the security
 camera points at the inside of a store, or at the street.  Any camera
 pointed at someone's private space by someone else violates privacy,
 but that is another issue.&lt;/p&gt;
 &lt;/div&gt;
-<span class="inserted"><ins><em>&lt;/div&gt;
+&lt;/div&gt;
 
 &lt;div class="announcement comment" role="complementary"&gt;
 &lt;hr class="no-display" /&gt;
@@ -386,9 +385,9 @@ href="https://www.theguardian.com/commentisfree/2018/apr/03/facebook-abusing-dat
 radical proposal to keep your personal data safe&lt;/a&gt;,&rdquo; published in
 &lt;cite&gt;The Guardian&lt;/cite&gt; in April&nbsp;2018.&lt;/p&gt;
 &lt;hr class="no-display" /&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 
-&lt;h3 <span class="removed"><del><strong>id="digitalcash" class="subheader"&gt;Remedy</strong></del></span> <span class="inserted"><ins><em>id="digitalcash"&gt;Remedy</em></ins></span> for Internet Commerce Surveillance&lt;/h3&gt;
+&lt;h3 id="digitalcash"&gt;Remedy for Internet Commerce Surveillance&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;Most data collection comes from people's own digital activities.
@@ -399,10 +398,10 @@ business, because the data that the companies collect is
 systematically available to the state.&lt;/p&gt;
 
 &lt;p&gt;The NSA, through PRISM,
-has &lt;a <span class="removed"><del><strong>href="https://www.commondreams.org/headline/2013/08/23-2"&gt;gotten</strong></del></span> <span class="inserted"><ins><em>href="https://www.commondreams.org/news/2013/08/23/latest-docs-show-financial-ties-between-nsa-and-internet-companies"&gt;gotten</em></ins></span>
+has &lt;a href="https://www.commondreams.org/news/2013/08/23/latest-docs-show-financial-ties-between-nsa-and-internet-companies"&gt;gotten
 into the databases of many large Internet corporations&lt;/a&gt;.  AT&amp;T
 has saved all its phone call records since 1987
-and &lt;a <span class="removed"><del><strong>href="http://www.nytimes.com/2013/09/02/us/drug-agents-use-vast-phone-trove-eclipsing-nsas.html?_r=0"&gt;makes</strong></del></span> <span class="inserted"><ins><em>href="https://www.nytimes.com/2013/09/02/us/drug-agents-use-vast-phone-trove-eclipsing-nsas.html?_r=0"&gt;makes</em></ins></span>
+and &lt;a href="https://www.nytimes.com/2013/09/02/us/drug-agents-use-vast-phone-trove-eclipsing-nsas.html?_r=0"&gt;makes
 them available to the DEA&lt;/a&gt; to search on request.  Strictly
 speaking, the U.S.  government does not possess that data, but in
 practical terms it may as well possess it.  Some companies are praised
@@ -432,17 +431,17 @@ privacy than commitments to uphold it.&lt;/p&gt;
 &lt;p&gt;We could correct both problems by adopting a system of anonymous
 payments&mdash;anonymous for the payer, that is.  (We don't want to
 help the payee dodge
-taxes.)  &lt;a <span class="removed"><del><strong>href="http://www.wired.com/opinion/2013/05/lets-cut-through-the-bitcoin-hype/"&gt;Bitcoin</strong></del></span> <span class="inserted"><ins><em>href="https://www.wired.com/opinion/2013/05/lets-cut-through-the-bitcoin-hype/"&gt;Bitcoin</em></ins></span>
+taxes.)  &lt;a href="https://www.wired.com/opinion/2013/05/lets-cut-through-the-bitcoin-hype/"&gt;Bitcoin
 is not anonymous&lt;/a&gt;, though there are efforts to develop ways to pay
 anonymously with Bitcoin.  However, technology
-for &lt;a <span class="removed"><del><strong>href="http://www.wired.com/wired/archive/2.12/emoney_pr.html"&gt;digital</strong></del></span> <span class="inserted"><ins><em>href="https://www.wired.com/wired/archive/2.12/emoney_pr.html"&gt;digital</em></ins></span>
+for &lt;a href="https://www.wired.com/wired/archive/2.12/emoney_pr.html"&gt;digital
 cash was first developed in the 1980s&lt;/a&gt;; the GNU software for doing
-this is called &lt;a <span class="removed"><del><strong>href="http://taler.net/"&gt;GNU</strong></del></span> <span class="inserted"><ins><em>href="https://taler.net/"&gt;GNU</em></ins></span> Taler&lt;/a&gt;.  Now we need
+this is called &lt;a href="https://taler.net/"&gt;GNU Taler&lt;/a&gt;.  Now we need
 only suitable business arrangements, and for the state not to obstruct
 them.&lt;/p&gt;
 
 &lt;p&gt;Another possible method for anonymous payments would
-use &lt;a <span class="removed"><del><strong>href="https://stallman.org/articles/anonymous-payments-thru-phones.html"&gt;prepaid</strong></del></span> <span class="inserted"><ins><em>href="/philosophy/phone-anonymous-payment.html"&gt;prepaid</em></ins></span>
+use &lt;a href="/philosophy/phone-anonymous-payment.html"&gt;prepaid
 phone cards&lt;/a&gt;.  It is less convenient, but very easy to
 implement.&lt;/p&gt;
 
@@ -453,9 +452,7 @@ this danger: a security hole in the site can't hurt you if the site
 knows nothing about you.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;Remedy</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;Remedy</em></ins></span> for Travel Surveillance&lt;/h3&gt;
+&lt;h3 id="travel"&gt;Remedy for Travel Surveillance&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;We must convert digital toll collection to anonymous payment (using
@@ -471,7 +468,7 @@ available over the Internet; access to the data should be limited to
 searching for a list of court-ordered license-numbers.&lt;/p&gt;
 
 &lt;p&gt;The U.S. &ldquo;no-fly&rdquo; list must be abolished because it is
-&lt;a href="https://www.aclu.org/blog/national-security-technology-and-liberty-racial-justice/victory-federal-court-recognizes"&gt;punishment
+&lt;a <span class="removed"><del><strong>href="https://www.aclu.org/blog/national-security-technology-and-liberty-racial-justice/victory-federal-court-recognizes"&gt;punishment</strong></del></span> <span class="inserted"><ins><em>href="https://www.aclu.org/news/national-security/victory-federal-court-recognizes-constitutional"&gt;punishment</em></ins></span>
 without trial&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;It is acceptable to have a list of people whose person and luggage
@@ -515,20 +512,18 @@ borrowed can inform headquarters; in that case, it could send the
 borrower's identity immediately.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;Remedy</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;Remedy</em></ins></span> for Communications Dossiers&lt;/h3&gt;
+&lt;h3 id="communications"&gt;Remedy for Communications Dossiers&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;Internet service providers and telephone companies keep extensive
 data on their users' contacts (browsing, phone calls, etc).  With
 mobile phones, they
-also &lt;a <span class="removed"><del><strong>href="http://www.zeit.de/digital/datenschutz/2011-03/data-protection-malte-spitz"&gt;record</strong></del></span> <span class="inserted"><ins><em>href="https://web.archive.org/web/20210312235125/http://www.zeit.de/digital/datenschutz/2011-03/data-protection-malte-spitz"&gt;record</em></ins></span>
+also &lt;a href="https://web.archive.org/web/20210312235125/http://www.zeit.de/digital/datenschutz/2011-03/data-protection-malte-spitz"&gt;record
 the user's physical location&lt;/a&gt;.  They keep these dossiers for a long
 time: over 30 years, in the case of AT&amp;T.  Soon they will
-even &lt;a <span class="removed"><del><strong>href="http://www.wired.com/opinion/2013/10/the-trojan-horse-of-the-latest-iphone-with-the-m7-coprocessor-we-all-become-qs-activity-trackers/"&gt;record</strong></del></span> <span class="inserted"><ins><em>href="https://www.wired.com/opinion/2013/10/the-trojan-horse-of-the-latest-iphone-with-the-m7-coprocessor-we-all-become-qs-activity-trackers/"&gt;record</em></ins></span>
+even &lt;a href="https://www.wired.com/opinion/2013/10/the-trojan-horse-of-the-latest-iphone-with-the-m7-coprocessor-we-all-become-qs-activity-trackers/"&gt;record
 the user's body activities&lt;/a&gt;.  It appears that
-the &lt;a href="https://www.aclu.org/blog/national-security-technology-and-liberty/it-sure-sounds-nsa-tracking-your-location"&gt;NSA
+the &lt;a <span class="removed"><del><strong>href="https://www.aclu.org/blog/national-security-technology-and-liberty/it-sure-sounds-nsa-tracking-your-location"&gt;NSA</strong></del></span> <span class="inserted"><ins><em>href="https://www.aclu.org/news/national-security/it-sure-sounds-nsa-tracking-our-locations"&gt;NSA</em></ins></span>
 collects cell phone location data&lt;/a&gt; in bulk.&lt;/p&gt;
 
 &lt;p&gt;Unmonitored communication is impossible where systems create such
@@ -539,7 +534,7 @@ long, in the absence of a court order to surveil a certain party.&lt;/p&gt;
 &lt;p&gt;This solution is not entirely satisfactory, because it won't
 physically stop the government from collecting all the information
 immediately as it is generated&mdash;which is what
-the &lt;a <span class="removed"><del><strong>href="http://www.guardian.co.uk/world/2013/jun/06/nsa-phone-records-verizon-court-order"&gt;U.S.</strong></del></span> <span class="inserted"><ins><em>href="https://www.guardian.co.uk/world/2013/jun/06/nsa-phone-records-verizon-court-order"&gt;U.S.</em></ins></span> does
+the &lt;a href="https://www.guardian.co.uk/world/2013/jun/06/nsa-phone-records-verizon-court-order"&gt;U.S. does
 with some or all phone companies&lt;/a&gt;.  We would have to rely on
 prohibiting that by law.  However, that would be better than the
 current situation, where the relevant law (the PAT RIOT Act) does not
@@ -559,9 +554,7 @@ that I received mail from some user of your email service, but it
 would be hard to determine that you had sent mail to me.&lt;/p&gt;
 &lt;/div&gt;
 
-<span class="removed"><del><strong>&lt;h3 class="subheader"&gt;But</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;h3&gt;But</em></ins></span> Some Surveillance Is Necessary&lt;/h3&gt;
+&lt;h3 id="necessary"&gt;But Some Surveillance Is Necessary&lt;/h3&gt;
 
 &lt;div class="columns"&gt;
 &lt;p&gt;For the state to find criminals, it needs to be able to investigate
@@ -582,7 +575,7 @@ and &lt;a href="https://web.archive.org/web/20131025014556/http://photographyisn
 photographers&lt;/a&gt;.)
 One city in California that required police to wear video cameras all
 the time
-found &lt;a <span class="removed"><del><strong>href="http://www.motherjones.com/kevin-drum/2013/08/ubiquitous-surveillance-police-edition"&gt;their</strong></del></span> <span class="inserted"><ins><em>href="https://www.motherjones.com/kevin-drum/2013/08/ubiquitous-surveillance-police-edition"&gt;their</em></ins></span>
+found &lt;a href="https://www.motherjones.com/kevin-drum/2013/08/ubiquitous-surveillance-police-edition"&gt;their
 use of force fell by 60%&lt;/a&gt;.  The ACLU is in favor of this.&lt;/p&gt;
 
 &lt;p&gt;&lt;a
@@ -590,7 +583,7 @@ href="https://web.archive.org/web/20171019220057/http://action.citizen.org/p/dia
 are not people, and not entitled to human rights&lt;/a&gt;.  It is
 legitimate to require businesses to publish the details of processes
 that might cause chemical, biological, nuclear, fiscal, computational
-(e.g., &lt;a <span class="removed"><del><strong>href="http://DefectiveByDesign.org"&gt;DRM&lt;/a&gt;)</strong></del></span> <span class="inserted"><ins><em>href="https://DefectiveByDesign.org"&gt;DRM&lt;/a&gt;)</em></ins></span> or political
+(e.g., &lt;a href="https://DefectiveByDesign.org"&gt;DRM&lt;/a&gt;) or political
 (e.g., lobbying) hazards to society, to whatever level is needed for
 public well-being.  The danger of these operations (consider the BP
 oil spill, the Fukushima meltdowns, and the 2008 fiscal crisis) dwarfs
@@ -599,7 +592,8 @@ that of terrorism.&lt;/p&gt;
 &lt;p&gt;However, journalism must be protected from surveillance even when
 it is carried out as part of a business.&lt;/p&gt;
 &lt;/div&gt;
-&lt;div class="column-limit"&gt;&lt;/div&gt;
+
+&lt;h3 id="conclusion"&gt;Conclusion&lt;/h3&gt;
 
 &lt;div class="reduced-width"&gt;
 &lt;p&gt;Digital technology has brought about a tremendous increase in the
@@ -621,7 +615,6 @@ to democracy is not speculation.  It exists and is visible today.&lt;/p&gt;
 a grave surveillance deficit, and ought to be surveilled more than the
 Soviet Union and East Germany were, we must reverse this increase.
 That requires stopping the accumulation of big data about people.&lt;/p&gt;
-<span class="removed"><del><strong>&lt;/div&gt;</strong></del></span>
 &lt;div class="column-limit"&gt;&lt;/div&gt;
 
 &lt;h3 class="footnote"&gt;End Note&lt;/h3&gt;
@@ -630,21 +623,28 @@ That requires stopping the accumulation of big data about people.&lt;/p&gt;
 has been referred to as &lt;a
 href="https://idlewords.com/2019/06/the_new_wilderness.htm"&gt;ambient
 privacy&lt;/a&gt;.&lt;/li&gt;
+
+<span class="inserted"><ins><em>&lt;li id="facial-recognition"&gt;In the 2020s, facial recognition deepens
+the danger of surveillance cameras.  China already identifies people
+by their faces so as to punish them,
+and &lt;a href="https://www.theguardian.com/global-development/2022/sep/05/iran-government-facial-recognition-technology-hijab-law-crackdown"&gt;Iran
+is planning to use it to punish women who violate religion-imposed
+dress codes&lt;/a&gt;.&lt;/li&gt;</em></ins></span>
 &lt;/ol&gt;
 
-<span class="inserted"><ins><em>&lt;div class="infobox extra" role="complementary"&gt;
+&lt;div class="infobox extra" role="complementary"&gt;
 &lt;hr /&gt;
 &lt;!-- rms: I deleted the link because of Wired's announced
      anti-ad-block system --&gt;
 &lt;p&gt;A version of this article was first published in
 &lt;cite&gt;Wired&lt;/cite&gt; in October&nbsp;2013.&lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 &lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -662,13 +662,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -689,7 +689,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>2015, 2016, 2017, 2018, 2019, 2020</strong></del></span> <span class="inserted"><ins><em>2013-2019, 2021</em></ins></span> Richard Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2013-2019, 2021, 2022 Richard Stallman&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -699,7 +699,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/10/01 05:32:42 $
+$Date: 2022/11/05 20:29:39 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

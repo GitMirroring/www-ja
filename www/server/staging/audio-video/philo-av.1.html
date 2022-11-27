@@ -72,58 +72,7 @@ They are in reverse chronological order, together with associated resources
 <!--#set var="TYPE" decoding="urlencoded" value="$1" -->
 <!--#endif -->
 
-<form class="c">
-<select name="type">
-<option value="">All types</option>
-<!--#if expr="$TYPE = historical" --><option value="historical" selected="selected">Historical</option>
-<!--#else                         --><option value="historical">Historical</option>
-<!--#endif -->
-<!--#if expr="$TYPE = short" --><option value="short" selected="selected">Short</option>
-<!--#else                    --><option value="short">Short</option>
-<!--#endif -->
-<!--#if expr="$TYPE = movie" --><option value="movie" selected="selected">Movie</option>
-<!--#else                    --><option value="movie">Movie</option>
-<!--#endif -->
-<!--#if expr="$TYPE = speech" --><option value="speech" selected="selected">Speech</option>
-<!--#else                     --><option value="speech">Speech</option>
-<!--#endif -->
-<!--#if expr="$TYPE = interview" --><option value="interview" selected="selected">Interview</option>
-<!--#else                        --><option value="interview">Interview</option>
-<!--#endif -->
-<!--#if expr="$TYPE = round-table" --><option value="round-table" selected="selected">Round Table</option>
-<!--#else                          --><option value="round-table">Round Table</option>
-<!--#endif -->
-<!--#if expr="$TYPE = extra" --><option value="extra" selected="selected">Extra</option>
-<!--#else                    --><option value="extra">Extra</option>
-<!--#endif -->
-</select>
-<select name="media">
-<option value="">All medias</option>
-<!--#if expr="$MEDIA = audio" --><option value="audio" selected="selected">Audio</option>
-<!--#else                     --><option value="audio">Audio</option>
-<!--#endif -->
-<!--#if expr="$MEDIA = video" --><option value="video" selected="selected">Video</option>
-<!--#else                     --><option value="video">Video</option>
-<!--#endif -->
-<!--#if expr="$MEDIA = transcript" --><option value="transcript" selected="selected">Transcript</option>
-<!--#else                          --><option value="transcript">Transcript</option>
-<!--#endif -->
-</select>
-<select name="lang">
-<option value="">All languages</option>
-<!--#if expr="$LANG = en" --><option value="en" selected="selected">English</option>
-<!--#else                 --><option value="en">English</option>
-<!--#endif -->
-<!--#if expr="$LANG = fr" --><option value="fr" selected="selected">French</option>
-<!--#else                 --><option value="fr">French</option>
-<!--#endif -->
-<!--#if expr="$LANG = es" --><option value="es" selected="selected">Spanish</option>
-<!--#else                 --><option value="es">Spanish</option>
-<!--#endif -->
-<!--#if expr="$LANG = ml" --><option value="ml" selected="selected">Malayalam</option>
-<!--#else                 --><option value="ml">Malayalam</option>
-<!--#endif -->
-</select>
+<form  action="#results" class="c">
 <select name="from">
 <option value="">All years</option>
 <!--#if expr="$FROM = 2022" --><option value="2022" selected="selected">2022</option>
@@ -202,11 +151,62 @@ They are in reverse chronological order, together with associated resources
 <!--#else                   --><option value="1984">1984</option>
 <!--#endif -->
 </select>
+<select name="lang">
+<option value="">All languages</option>
+<!--#if expr="$LANG = en" --><option value="en" selected="selected">English</option>
+<!--#else                 --><option value="en">English</option>
+<!--#endif -->
+<!--#if expr="$LANG = es" --><option value="es" selected="selected">Spanish</option>
+<!--#else                 --><option value="es">Spanish</option>
+<!--#endif -->
+<!--#if expr="$LANG = fr" --><option value="fr" selected="selected">French</option>
+<!--#else                 --><option value="fr">French</option>
+<!--#endif -->
+<!--#if expr="$LANG = ml" --><option value="ml" selected="selected">Malayalam</option>
+<!--#else                 --><option value="ml">Malayalam</option>
+<!--#endif -->
+</select>
+<select name="type">
+<option value="">All types</option>
+<!--#if expr="$TYPE == short" --><option value="short" selected="selected">Short</option>
+<!--#else                    --><option value="short">Short</option>
+<!--#endif -->
+<!--#if expr="$TYPE == speech" --><option value="speech" selected="selected">Speech</option>
+<!--#else                     --><option value="speech">Speech</option>
+<!--#endif -->
+<!--#if expr="$TYPE == interview" --><option value="interview" selected="selected">Interview</option>
+<!--#else                        --><option value="interview">Interview</option>
+<!--#endif -->
+<!--#if expr="$TYPE == round-table" --><option value="round-table" selected="selected">Round Table</option>
+<!--#else                          --><option value="round-table">Round Table</option>
+<!--#endif -->
+<!--#if expr="$TYPE == historical" --><option value="historical" selected="selected">Historical</option>
+<!--#else                         --><option value="historical">Historical</option>
+<!--#endif -->
+<!--#if expr="$TYPE == movie" --><option value="movie" selected="selected">Movie</option>
+<!--#else                    --><option value="movie">Movie</option>
+<!--#endif -->
+<!--#if expr="$TYPE == extra" --><option value="extra" selected="selected">Extra</option>
+<!--#else                    --><option value="extra">Extra</option>
+<!--#endif -->
+</select>
+<select name="media">
+<option value="">All medias</option>
+<!--#if expr="$MEDIA == video" --><option value="video" selected="selected">Video</option>
+<!--#else                     --><option value="video">Video</option>
+<!--#endif -->
+<!--#if expr="$MEDIA == audio" --><option value="audio" selected="selected">Audio</option>
+<!--#else                     --><option value="audio">Audio</option>
+<!--#endif -->
+<!--#if expr="$MEDIA == transcript" --><option value="transcript" selected="selected">Transcript</option>
+<!--#else                          --><option value="transcript">Transcript</option>
+<!--#endif -->
+</select>
 <input type="text" name="search" placeholder="Search term" />
 <input type="submit" value="Search" />
 </form>
 
-<hr />
+<hr id="results" />
 
 <!--#if expr="$SEARCH" -->
 <h2>Showing results for &quot;<!--#echo var="SEARCH" -->&quot;</h2>
@@ -254,7 +254,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/08/29 13:07:29 $
+$Date: 2022/09/24 08:55:41 $
 <!-- timestamp end -->
 </p>
 </div>

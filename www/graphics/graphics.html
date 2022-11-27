@@ -121,6 +121,9 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 <select name="type" id="type" title="Type">
 <option value="">all</option>
 <!--#if expr="$TYPE = ascii"
+--><option value="ai" selected="selected">AI art</option><!--#else
+--><option value="ai">AI art</option><!--#endif -->
+<!--#if expr="$TYPE = ascii"
 --><option value="ascii" selected="selected">ASCII / TTY art</option><!--#else
 --><option value="ascii">ASCII / TTY art</option><!--#endif -->
 <!--#if expr="$TYPE = banner"
@@ -160,7 +163,18 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 
 <table class="gnu-art">
 <tr style="display:none"><td></td></tr><!-- Dummy entry for xhtml validation.
---><!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallaper|))$/" -->
+--><!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" -->
+<tr><td><a href="/graphics/chan-i-love-fs-banner.html">
+    <img src="/graphics/icons/chan-i-love-fs-banner.80.png"
+         alt="&nbsp;[Banner in cartoon style promoting free software]&nbsp;" /></a></td>
+    <td>October 2022: I Love Free Software<br />
+    <small>by Carlos Chan</small></td></tr><!--#endif
+--><!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" -->
+<tr><td><a href="/graphics/ai-art.html">
+    <img src="/graphics/icons/ai-gnu-news.80.png"
+         alt="&nbsp;[Gnu with wood-like hair structure]&nbsp;" /></a></td>
+    <td>September 2022: GNU-themed AI art</td></tr><!--#endif
+--><!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallpaper|))$/" -->
 <tr><td><a href="/graphics/techy-gnu-tux-bivouac.html">
     <img src="/graphics/icons/techy-gnu-tux-bivouac.80.png"
          alt="&nbsp;[Gnu and Tux bivouac in the desert]&nbsp;" /></a></td>
@@ -208,37 +222,6 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
          alt="&nbsp;[Smiling GNU head]&nbsp;" /></a></td>
     <td>March 2020: GNU Smiling<br />
     <small>by Las</small></td></tr><!--#endif
---><!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" -->
-<tr><td><a href="/graphics/holiday_deliveries.html">
-    <img src="/graphics/icons/holiday_deliveries.80.png"
-         alt="&nbsp;[Freedo, the gnu and the Libreboot deer deliver software freedom]&nbsp;" /></a></td>
-    <td>September 2019: Holiday Deliveries<br />
-    <small>by Jason Self</small></td></tr><!--#endif
---><!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" -->
-<tr><td><a href="/graphics/happy_gnu_year_2019.html">
-    <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-         alt="&nbsp;[Freedo stands in place of the 0 of 2019, and the gnu
-         is holding the 9.]&nbsp;" /></a></td>
-    <td>September 2019: Happy GNU Year 2019!<br />
-    <small>by Jason Self</small></td></tr><!--#endif
---><!--#if expr="$THEME,$TYPE = /^((tux|),(banner|))$/" -->
-<tr><td><a href="/graphics/freedo_on_the_beach.html">
-    <img src="/graphics/icons/freedo_on_the_beach.80.png"
-         alt="&nbsp;[Freedo taking a vacation on the beach]&nbsp;" /></a></td>
-    <td>September 2019: Freedo on the beach<br />
-    <small>by Jason Self</small></td></tr><!--#endif
---><!--#if expr="$THEME,$TYPE = /^((tux|),(logo|))$/" -->
-<tr><td><a href="/graphics/freedo.html">
-    <img src="/graphics/icons/freedo_improved.80.png"
-         alt="&nbsp;[A penguin getting out of the shower]&nbsp;" /></a></td>
-    <td>September 2019: Freedo, the GNU Linux-libre mascot<br />
-    <small>by Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr><!--#endif
---><!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|logo|))$/" -->
-<tr><td><a href="/graphics/modern_art_gnu.html">
-    <img src="/graphics/icons/modern_art_gnu.80.png"
-         alt="&nbsp;[Modern-style GNU head]&nbsp;" /></a></td>
-    <td>September 2019: a representation of GNU head in modern art style<br />
-    <small>by Angelo A.</small></td></tr><!--#endif
 -->
 </table>
 
@@ -285,6 +268,11 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
          alt="&nbsp;[Spherical Hurd Logo]&nbsp;" /></a></td>
     <td>Spherical Hurd Logo<br />
     <small>by Teddy Hogeborn</small></td></tr><!--#endif
+--><!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" -->
+<tr><td><a href="/graphics/ai-art.html">
+    <img src="/graphics/icons/ai-gnu-news.80.png"
+         alt="&nbsp;[Gnu with wood-like hair structure]&nbsp;" /></a></td>
+    <td>GNU-themed AI art</td></tr><!--#endif
 --><!--#if expr="$THEME,$TYPE = /^((gnuhead|),(ascii|))$/" -->
 <tr><td><a href="/graphics/alternative-ascii.html">
     <img src="/graphics/icons/alternative-ascii.80.png"
@@ -362,7 +350,13 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
     <img src="/graphics/icons/gnu-and-penguin-color.80.png"
          alt="&nbsp;[The Gnu and the Penguin in flight]&nbsp;" /></a></td>
     <td>The Dynamic Duo: The Gnu and the Penguin in flight<br />
-    <small>by an anonymous artist</small></td></tr><!--#endif
+    <small>by Lissanne Lake</small></td></tr><!--#endif
+--><!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" -->
+<tr><td><a href="/graphics/chan-i-love-fs-banner.html">
+    <img src="/graphics/icons/chan-i-love-fs-banner.80.png"
+         alt="&nbsp;[Banner in cartoon style promoting free software]&nbsp;" /></a></td>
+    <td>I Love Free Software<br />
+    <small>by Carlos Chan</small></td></tr><!--#endif
 --><!--#if expr="$THEME,$TYPE = /^((license|),(button|))$/" -->
 <tr><td><a href="/graphics/copyleft-sticker.html">
     <img src="/graphics/icons/copyleft-sticker.80.png"
@@ -380,7 +374,8 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 <tr><td><a href="/graphics/distros-dragora.html">
     <img src="/graphics/icons/distros-dragora.80.png"
          alt="&nbsp;[Dragora Logo]&nbsp;" /></a></td>
-    <td>Dragora Logo<br /></td></tr><!--#endif
+    <td>Dragora Logo<br />
+    <small>by Claudio Santillan</small></td></tr><!--#endif
 --><!--#if expr="$THEME,$TYPE = /^((gnu|),(wallpaper|))$/" -->
 <tr><td><a href="/graphics/dittberner-gnu.html">
     <img src="/graphics/icons/dittberner_gnu.80.png"
@@ -494,7 +489,7 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
     <img src="/graphics/icons/gnu-alternative.80.png"
          alt="&nbsp;[Stylized gnu mask]&nbsp;" /></a></td>
     <td>GNU Alternative<br />
-    <small>by an anonymous artist</small></td></tr><!--#endif
+    <small>by Martin R. Peck</small></td></tr><!--#endif
 --><!--#if expr="$THEME,$TYPE = /^((gnuhead|tux|),(icon|))$/" -->
 <tr><td><a href="/graphics/gnu-and-tux-icon.html">
     <img src="/graphics/icons/gnu-and-tux-icon.80.png"
@@ -837,7 +832,8 @@ graphic style guidelines</a> used in designing and illustrating this site.</p>
 <tr><td><a href="/graphics/Trisquel.html">
     <img src="/graphics/icons/trisquel.80.png"
          alt="&nbsp;[Trisquel Logo]&nbsp;" /></a></td>
-    <td>Trisquel Logo</td></tr><!--#endif
+    <td>Trisquel Logo<br />
+    <small>by Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr><!--#endif
 --><!--#if expr="$THEME,$TYPE = /^((gnu|),(badge|banner|))$/" -->
 <tr><td><a href="/graphics/usegnu.html">
     <img src="/graphics/icons/use-gnu.80.png"
@@ -1093,7 +1089,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/08/24 09:47:04 $
+$Date: 2022/10/24 11:26:05 $
 <!-- timestamp end -->
 </p>
 </div>

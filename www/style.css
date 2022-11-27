@@ -20,7 +20,6 @@ body {
    border: .1em solid #c0c0c0;
 }
 
-
 /*** BASIC ELEMENTS ***/
 
 /* Size and positioning */
@@ -137,8 +136,10 @@ img { max-width: 100%}
 .header, .node { margin: 0 -1em; padding: 0 1em; }
 .header p, .node p { line-height: 2em; }
 
-/* For navigation links */
-.node a, .header a { display: inline-block; line-height: 2em; }
+/* For navigation links. We can't use inline-block display to avoid wrapping
+   because this makes the links appear much smaller than normal text on 
+   phones with Chromium (RT #1872370). */
+.node a, .header a { /*display: inline-block;*/ line-height: 2em; }
 .node a:hover, .header a:hover { background: #f2efe4; }
 
 /* Inserts */

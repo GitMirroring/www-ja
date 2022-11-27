@@ -1,0 +1,108 @@
+#!/bin/bash
+
+# Generate a formatted item for www.gnu.org/audio-video/philosophy-recordings.html
+# from av-source.
+# Public domain
+# Report bugs to thg@gnu.org.
+
+export LANG=en_US.UTF-8
+
+sed 's,[[:space:]]*##.*,,; s,\([[:print:]]\)  *\([[:print:]]\),\1 \2,g; /^$/d
+    ' av-source > av-item.txt
+media=""
+if grep -q '<b>Video</b>' av-item.txt; then media="$media|video"; fi
+if grep -q '<b>Audio</b>' av-item.txt; then media="$media|audio"; fi
+if grep -q '<b>Transcript</b>' av-item.txt; then media="$media|transcript"; fi
+if grep -q '<b>Subtitles</b>' av-item.txt; then media="$media|subtitles"; fi
+media="(${media})"; media=${media/(|/(}; 
+
+awk -v media=$media '
+  /Id:/ {
+    id = $2;
+    prefix = gensub (/^([a-z]+)-[0-9]+/, "\\1", "1", id)
+    date = gensub (/^[a-z]+-([0-9]{4})([0-9]{2})([0-9]{2})[0-9]/, "\\1 \\2 \\3 00 00 00", "1", id)
+    from = gensub (/^([0-9]{4}) .+/, "\\1", "1", date)
+    timestamp = mktime( date )
+    fdate = strftime(format "%B %e, %Y", timestamp)
+  }
+  /Type:/ { type = $2 }
+  /^TITLE/ { gsub (/TITLE/, "<!--#set var=\"TITLE\" value=\"") }
+  /SUBTITLE/ { gsub (/SUBTITLE/, "\" --><!--#set var=\"SUBTITLE\" value=\"") }
+  /METADATA/ { gsub (/METADATA/, "\" --><!--#set var=\"METADATA\" value=\"") }
+  /By:/ { if (prefix == "rms") { $0 = "By: Richard Stallman" } }
+  /Date:/ { $2 = fdate }
+  /Language:/ { language = $2 }
+  /Duration:/ {
+    hours =   gensub (/^([0-9]+):[0-9]+/, "\\1", "1", $2)
+    minutes = gensub (/^[0-9]+:([0-9]+)/, "\\1", "1", $2)
+    duration = (hours * 60) + minutes
+    if (duration > 45) { tlength = "long" }
+    else if (duration < 10) { tlength = "short" }
+    else { tlength = "medium" }
+    if ( hours != "0" && hours != "00" ) {
+      hours = hours"h"
+    } else {
+      hours = ""
+    }
+    if ( minutes != "0" && minutes != "00" ) {
+      minutes = minutes"min"
+    } else {
+      minutes = ""
+    }
+    $2 = hours " " minutes
+  }
+  /LICENSING/ { gsub (/LICENSING/, "\" --><!--#set var=\"LICENSING\" value=\"") }
+  /FILES/ { gsub (/FILES/, "\" --><!--#set var=\"FILES\" value=\"") }
+  /DESCRIPTION/ { ndescr = NR; gsub (/DESCRIPTION/, "\" --><!--#set var=\"DESCRIPTION\" value=\"") }
+  !/Id:/ && !/Type:/ { print }
+
+END {
+  if (language == "English") { lang="en" }
+    else if (language == "Spanish") { lang="es" }
+    else if (language == "French") { lang="fr" }
+    else if (language == "Malayalam") { lang="ml" }
+    else  { lang="other" }
+  if (tlength == "long") { Length="&gt;45min" }
+    else if (tlength == "medium") { Length="10-45min" }
+    else if (tlength == "short") { Length="&lt;10min" }
+    else  { Length="unknown" }
+  print "\" --><!--#if expr=\"!$FROM || $FROM = " from "\"\n\
+  --><!--#if expr=\"!$LANG || $LANG = " lang "\"\n\
+  --><!--#if expr=\"!$TYPE || $TYPE = " type "\"\n\
+  --><!--#if expr=\"!$LENGTH || $LENGTH = " tlength "\"\n\
+  --><!--#if expr=\"!$MEDIA || $MEDIA = " media "\"\n\
+  --><!--#if expr=\"!$SEARCH || $TITLE = /(?i)$SEARCH/ || $METADATA = /(?i)$SEARCH/ || \
+$DESCRIPTION = /(?i)$SEARCH/\" -->\n\
+<div class=\"item\" id=\"" id "\">\n<details>\n <summary><span>\n\
+  <a href=\"?from=" from "\">" from "</a>\n\
+  <a href=\"?lang=" lang "\">" language "</a>\n\
+  <a href=\"?type=" type "\">" type "</a>\n\
+  <a href=\"?length=" tlength "\">" Length "</a>"
+  if (media ~ "video") { print "  <a href=\"?media=video\">video</a>" }
+  if (media ~ "audio") { print "  <a href=\"?media=audio\">audio</a>" }
+  if (media ~ "transcript") { print "  <a href=\"?media=transcript\">transcript</a>" }
+  if (media ~ "subtitles") { print "  <a href=\"?media=subtitles\">subtitles</a>" }
+  print " <br /><b><!--#echo encoding=\"none\" var=\"TITLE\" --></b>\n\
+  <span><!--#echo encoding=\"none\" var=\"SUBTITLE\" --></span></span></summary>\n\
+ <p class=\"metadata\"><!--#echo encoding=\"none\" var=\"METADATA\" --></p>\n\
+ <p class=\"licensing\"><!--#echo encoding=\"none\" var=\"LICENSING\" --></p>\n\
+ <!--#echo encoding=\"none\" var=\"FILES\" -->"
+  if (ndescr < NR) {
+    print " <div class=\"emph-box\"><!--#echo encoding=\"none\" var=\"DESCRIPTION\" --></div>"
+  }
+  print "<hr class=\"thin\" />\n</details>\n</div>\n\
+<!--#endif --><!--#endif --><!--#endif --><!--#endif --><!--#endif --><!--#endif -->"
+  }' av-item.txt > av-item.html
+
+sed -i "
+  /METADATA/,/License:/ {
+    /^[^:]\+:$/d
+    s,^[[:space:]]*\([^:]\+:\)\(.*\),  <i>\1</i>\&nbsp;\2,
+    /Language:/ { /nbsp; English/! s,\(<i>Language:[^ ]\+ [^ ]\+\),<span class='lang'>\1</span>, }
+    /Duration:/ s,  \(.*\),  <span class='duration'>\1</span>,
+    /<i>/ { /\(Duration:\|License:\)/! s,^\(.*\)$,\1<br />, }
+  }
+  s,Thanks_to:,Thanks to:,
+  s,Recorded_by:,Recorded by:,
+  s,>round-table</a>,>round table</a>,
+" av-item.html

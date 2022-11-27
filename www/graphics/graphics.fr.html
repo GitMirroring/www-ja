@@ -161,6 +161,12 @@ pour le design et l'illustration de ce site</a>.</p>
 <option value="">tout</option>
 <!--#if expr="$TYPE = ascii"
 -->
+<option value="ai" selected="selected">Images générées par IA</option><!--#else
+-->
+<option value="ai">Images générées par IA</option>
+<!--#endif -->
+<!--#if expr="$TYPE = ascii"
+-->
 <option value="ascii" selected="selected">Format ASCII ou TTY</option><!--#else
 -->
 <option value="ascii">Format ASCII ou TTY</option>
@@ -231,7 +237,22 @@ pour le design et l'illustration de ce site</a>.</p>
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallaper|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" -->
+<tr><td><a href="/graphics/chan-i-love-fs-banner.html">
+    <img src="/graphics/icons/chan-i-love-fs-banner.80.png"
+         alt=" [Bannière de promotion du logiciel libre en style BD] " /></a></td>
+    <td>Octobre 2022: J'aime le logiciel libre<br />
+    <small>par Carlos Chan</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" -->
+<tr><td><a href="/graphics/ai-art.html">
+    <img src="/graphics/icons/ai-gnu-news.80.png"
+         alt=" [Gnou avec un pelage en veines de bois] " /></a></td>
+    <td>Septembre 2022 : Images générées par IA sur le thème de GNU</td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallpaper|))$/" -->
 <tr><td><a href="/graphics/techy-gnu-tux-bivouac.html">
     <img src="/graphics/icons/techy-gnu-tux-bivouac.80.png"
          alt=" [Gnu et Tux bivouaquent dans le désert] " /></a></td>
@@ -295,46 +316,6 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Las</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" -->
-<tr><td><a href="/graphics/holiday_deliveries.html">
-    <img src="/graphics/icons/holiday_deliveries.80.png"
-         alt=" [Freedo, le gnou et le renne de Libreboot livrent des logiciels libres] " /></a></td>
-    <td>Septembre 2019 : Livraison de cadeaux<br />
-    <small>par Jason Self</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" -->
-<tr><td><a href="/graphics/happy_gnu_year_2019.html">
-    <img src="/graphics/icons/happy_gnu_year_2019.80.png"
-         alt=" [Freedo prend la place du 0 de 2019 et le gnou soutient le 9] " /></a></td>
-    <td>Septembre 2019 : Bonne année GNU 2019<br />
-    <small>par Jason Self</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((tux|),(banner|))$/" -->
-<tr><td><a href="/graphics/freedo_on_the_beach.html">
-    <img src="/graphics/icons/freedo_on_the_beach.80.png"
-         alt=" [Freedo prend des vacances à la plage] " /></a></td>
-    <td>Septembre 2019: Freedo à la plage<br />
-    <small>par Jason Self</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((tux|),(logo|))$/" -->
-<tr><td><a href="/graphics/freedo.html">
-    <img src="/graphics/icons/freedo_improved.80.png"
-         alt=" [Un manchot qui sort de la douche] " /></a></td>
-    <td>Septembre 2019: Freedo, la mascotte de GNU Linux-libre<br />
-    <small>par Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|logo|))$/" -->
-<tr><td><a href="/graphics/modern_art_gnu.html">
-    <img src="/graphics/icons/modern_art_gnu.80.png"
-         alt=" [Tête de GNU en style moderne] " /></a></td>
-    <td>Septembre 2019: Tête de GNU en style moderne<br />
-    <small>par Angelo A.</small></td></tr>
-<!--#endif
--->
 </table>
 
 <h3 id="this-site">Illustrations GNU sur ce site</h3>
@@ -392,6 +373,13 @@ pour le design et l'illustration de ce site</a>.</p>
          alt=" [Logo de HURD au-dessus d'une sphère] " /></a></td>
     <td>Logo sphérique pour Hurd<br />
     <small>de Teddy Hogeborn</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" -->
+<tr><td><a href="/graphics/ai-art.html">
+    <img src="/graphics/icons/ai-gnu-news.80.png"
+         alt=" [Gnou avec un pelage en veines de bois] " /></a></td>
+    <td>Images générées par IA sur le thème de GNU</td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnuhead|),(ascii|))$/" -->
@@ -495,7 +483,15 @@ pour le design et l'illustration de ce site</a>.</p>
     <img src="/graphics/icons/gnu-and-penguin-color.80.png"
          alt=" [Le Gnou et le Manchot en vol] " /></a></td>
     <td>Le duo dynamique : le Gnou et le Manchot en vol<br />
-    <small>par un artiste anonyme</small></td></tr>
+    <small>par Lissanne Lake</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" -->
+<tr><td><a href="/graphics/chan-i-love-fs-banner.html">
+    <img src="/graphics/icons/chan-i-love-fs-banner.80.png"
+         alt=" [Bannière de promotion du logiciel libre en style BD] " /></a></td>
+    <td>J'aime le logiciel libre<br />
+    <small>par Carlos Chan</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((license|),(button|))$/" -->
@@ -518,7 +514,8 @@ pour le design et l'illustration de ce site</a>.</p>
 <tr><td><a href="/graphics/distros-dragora.html">
     <img src="/graphics/icons/distros-dragora.80.png"
          alt=" [Logo de Dragora] " /></a></td>
-    <td>Logo de Dragora<br /></td></tr>
+    <td>Logo de Dragora<br />
+    <small>par Claudio Santillan</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnu|),(wallpaper|))$/" -->
@@ -671,7 +668,7 @@ privateur] " /></a></td>
     <img src="/graphics/icons/gnu-alternative.80.png"
          alt=" [Masque de gnou stylisé] " /></a></td>
     <td>Tête de GNU alternative<br />
-    <small>par un artiste anonyme</small></td></tr>
+    <small>par Martin R. Peck</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnuhead|tux|),(icon|))$/" -->
@@ -687,7 +684,7 @@ privateur] " /></a></td>
     <img src="/graphics/icons/gnu-ascii.80.png"
          alt=" [Tête de gnou en ASCII] " /></a></td>
     <td>Tête de gnou en ASCII<br />
-    <small>by Przemysław Borys</small></td></tr>
+    <small>par Przemysław Borys</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnuhead|),(ascii|button|icon|))$/" -->
@@ -919,7 +916,7 @@ privateur] " /></a></td>
     <img src="/graphics/icons/gnu_head_colour.80.png"
          alt=" [Tête de GNU en couleur] " /></a></td>
     <td>Tête de GNU en couleur<br />
-    <small>by Lisa J. Lovchik</small></td></tr>
+    <small>par Lisa J. Lovchik</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnu|),(badge|button|icon|svg|))$/" -->
@@ -1126,7 +1123,8 @@ privateur] " /></a></td>
 <tr><td><a href="/graphics/Trisquel.html">
     <img src="/graphics/icons/trisquel.80.png"
          alt=" [Logo de Trisquel] " /></a></td>
-    <td>Logo de Trisquel</td></tr>
+    <td>Logo de Trisquel<br />
+    <small>par Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnu|),(badge|banner|))$/" -->
@@ -1472,7 +1470,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2022/08/24 13:31:41 $
+$Date: 2022/10/24 12:31:38 $
 
 <!-- timestamp end -->
 </p>

@@ -52,7 +52,8 @@ extra-templates :=	server/body-include-1 \
 
 # List of templates that are translated or not on the discretion
 # of the respective team (the PO files are merged, but are not created).
-optional-templates :=	education/education-menu \
+optional-templates :=	audio-video/audio-video-menu \
+			education/education-menu \
 			gnu/gnu-breadcrumb \
 			licenses/fsf-licensing \
 			manual/allgnupkgs \
@@ -65,6 +66,7 @@ optional-templates :=	education/education-menu \
 			software/recent-releases-include
 
 ALL_DIRS :=	accessibility \
+		audio-video \
 		award \
 		award/1998 \
 		award/1999 \
@@ -118,6 +120,10 @@ ROOT :=	gnu-404 \
 	keepingup
 
 accessibility :=	accessibility
+
+audio-video := 	audio-video \
+		audio-video-docs \
+		individual-projects
 
 award :=	award \
 		award-1998 \
@@ -662,6 +668,7 @@ philosophy := 	15-years-of-free-software \
 		wsis-2003 \
 		wwworst-app-store \
 		x \
+		you-the-problem-tpm2-solves \
 		your-freedom-needs-free-software
 
 philosophy/economics_frank :=	frank

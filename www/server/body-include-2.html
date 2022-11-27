@@ -98,6 +98,16 @@
 <!--#else -->
   <li id="tabHelp"><a href="/help/help.html">HELP&nbsp;GNU</a></li>
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/audio-video\//" -->
+  <li id="tabAV" class="active">
+    <!--#echo encoding="none" var="MARK_START" -->
+    <a href="/audio-video/audio-video.html">AUDIO&nbsp;&amp;&nbsp;VIDEO</a>
+    <span class="gnun-split"></span>
+    <!--#echo encoding="none" var="MARK_END" -->
+  </li>
+<!--#else -->
+  <li id="tabAV"><a href="/audio-video/audio-video.html">AUDIO&nbsp;&amp;&nbsp;VIDEO</a></li>
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/graphics\//" -->
   <li id="tabArt" class="active">
     <!--#echo encoding="none" var="MARK_START" -->

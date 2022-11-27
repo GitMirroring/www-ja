@@ -1,0 +1,311 @@
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.97 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<title>Recordings about GNU Philosophy and History
+- GNU Project - Free-Software Foundation</title>
+<link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
+<style type="text/css" media="screen"><!--
+.reduced-width legend { display: block; width: auto; margin: 0 auto; }
+.reduced-width form div { display: inline-block; margin: .5em .3em 0; }
+.reduced-width input[type="submit"] { padding: .3em .6em; color: #055;
+  font-weight: bold; border: .1em solid #088; border-radius: .4em;
+  background: none; cursor: pointer; }
+.reduced-width input[type="submit"]:hover { background: #dff; }
+div.item { margin: 1em 0; }
+div.item:target summary { color: brown; }
+details[open] summary {margin-left: -1em}
+details[open] {padding-left: 1em}
+details[open] summary ~ * { animation: .65s open forwards; }
+@keyframes open {
+  from { opacity: 0; margin-left: -1em; }
+  to { opacity: 1; margin-left: 0; }
+}
+summary { line-height: 1.5em; margin-top: .8em; font-size: 1.06em; color: #505050;
+ cursor: pointer; white-space: nowrap; }
+summary > span { white-space: normal; display: inline-block; vertical-align: middle;
+ border-left: 2px solid #bbb; padding-left: .3em; }
+summary > span:hover { border-color: #ddd }
+summary .introductory { color: brown; font-weight: bold; font-size: larger; }
+summary a {margin-right: .4em; background: #f2f2f2; border: .1em solid #bbb;
+ padding: .1em .4em; text-decoration: none; font-size: .88em;}
+summary a:hover {background: white}
+summary a[href]:visited { color: #049; }
+details ul {clear: both}
+details ul ol, details ol li { margin-top: .3em; }
+details blockquote { font-style: italic; }
+details img {float: left; margin: 1.5em 1em 0 0}
+details .metadata { margin-bottom: 0; overflow: hidden; }
+details .licensing { margin-top: 0; }
+details .lang { background: #aff; }
+details .duration { background: #fbf; }
+details .signature { font-style: normal; }
+.emph-box h5 { margin-top: .8em; }
+--></style>
+<!--#include virtual="/server/banner.html" -->
+<div class="nav">
+<a id="side-menu-button" class="switch" href="#navlinks">
+ <img id="side-menu-icon" height="32"
+      src="/graphics/icons/side-menu.png"
+      title="Audio/video menu"
+      alt="&nbsp;[Audio-video menu]&nbsp;" />
+</a>
+
+<p class="breadcrumb">
+ <a href="/"><img src="/graphics/icons/home.png" height="24"
+    alt="GNU Home" title="GNU Home" /></a>&nbsp;/
+ <a href="/audio-video/audio-video.html">Audio&nbsp;&amp;&nbsp;video</a>&nbsp;/
+</p>
+</div>
+<div id="last-div" class="reduced-width">
+<h2 class="c">Recordings about GNU Philosophy and History</h2>
+
+<div class="introduction">
+<p>We only list here recordings that are hosted on audio-video.gnu.org.
+Introductory videos explaining basic notions come first, and are marked
+with an asterisk. The other recordings are in reverse chronological order.
+Associated resources (transcripts, subtitles, etc., if any) are also listed.</p>
+</div>
+
+<!--#if expr="$QUERY_STRING = /search=([^\\&#]+)/" -->
+<!--#set var="SEARCH" decoding="urlencoded" value="$1" -->
+<!--#endif -->
+<!--#if expr="$QUERY_STRING = /year=([^\\&#]+)/" -->
+<!--#set var="YEAR" decoding="urlencoded" value="$1" -->
+<!--#endif -->
+<!--#if expr="$QUERY_STRING = /lang=([^\\&#]+)/" -->
+<!--#set var="LANG" decoding="urlencoded" value="$1" -->
+<!--#endif -->
+<!--#if expr="$QUERY_STRING = /type=([^\\&#]+)/" -->
+<!--#set var="TYPE" decoding="urlencoded" value="$1" -->
+<!--#endif -->
+<!--#if expr="$QUERY_STRING = /length=([^\\&#]+)/" -->
+<!--#set var="LENGTH" decoding="urlencoded" value="$1" -->
+<!--#endif -->
+<!--#if expr="$QUERY_STRING = /media=([^\\&#]+)/" -->
+<!--#set var="MEDIA" decoding="urlencoded" value="$1" -->
+<!--#endif -->
+
+<form action="#results">
+<fieldset class="c">
+<legend><strong>Select recordings</strong></legend>
+<div>
+<label for="year">by year:</label><br />
+<select name="year" id="year" title="Year">
+<option value="">all</option>
+<!--#if expr="$YEAR = 2022" --><option value="2022" selected="selected">2022</option>
+<!--#else                   --><option value="2022">2022</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2021" --><option value="2021" selected="selected">2021</option>
+<!--#else                   --><option value="2021">2021</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2020" --><option value="2020" selected="selected">2020</option>
+<!--#else                   --><option value="2020">2020</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2019" --><option value="2019" selected="selected">2019</option>
+<!--#else                   --><option value="2019">2019</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2018" --><option value="2018" selected="selected">2018</option>
+<!--#else                   --><option value="2018">2018</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2017" --><option value="2017" selected="selected">2017</option>
+<!--#else                   --><option value="2017">2017</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2016" --><option value="2016" selected="selected">2016</option>
+<!--#else                   --><option value="2016">2016</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2015" --><option value="2015" selected="selected">2015</option>
+<!--#else                   --><option value="2015">2015</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2014" --><option value="2014" selected="selected">2014</option>
+<!--#else                   --><option value="2014">2014</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2013" --><option value="2013" selected="selected">2013</option>
+<!--#else                   --><option value="2013">2013</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2012" --><option value="2012" selected="selected">2012</option>
+<!--#else                   --><option value="2012">2012</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2011" --><option value="2011" selected="selected">2011</option>
+<!--#else                   --><option value="2011">2011</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2010" --><option value="2010" selected="selected">2010</option>
+<!--#else                   --><option value="2010">2010</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2009" --><option value="2009" selected="selected">2009</option>
+<!--#else                   --><option value="2009">2009</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2008" --><option value="2008" selected="selected">2008</option>
+<!--#else                   --><option value="2008">2008</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2007" --><option value="2007" selected="selected">2007</option>
+<!--#else                   --><option value="2007">2007</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2006" --><option value="2006" selected="selected">2006</option>
+<!--#else                   --><option value="2006">2006</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2005" --><option value="2005" selected="selected">2005</option>
+<!--#else                   --><option value="2005">2005</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2004" --><option value="2004" selected="selected">2004</option>
+<!--#else                   --><option value="2004">2004</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2003" --><option value="2003" selected="selected">2003</option>
+<!--#else                   --><option value="2003">2003</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2002" --><option value="2002" selected="selected">2002</option>
+<!--#else                   --><option value="2002">2002</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2001" --><option value="2001" selected="selected">2001</option>
+<!--#else                   --><option value="2001">2001</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2000" --><option value="2000" selected="selected">2000</option>
+<!--#else                   --><option value="2000">2000</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 1999" --><option value="1999" selected="selected">1999</option>
+<!--#else                   --><option value="1999">1999</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 1984" --><option value="1984" selected="selected">1984</option>
+<!--#else                   --><option value="1984">1984</option>
+<!--#endif -->
+</select>
+</div>
+<div><label for="type">by language:</label><br />
+<select name="lang" id="lang" title="Language">
+<option value="">all</option>
+<!--#if expr="$LANG = en" --><option value="en" selected="selected">English</option>
+<!--#else                 --><option value="en">English</option>
+<!--#endif -->
+<!--#if expr="$LANG = es" --><option value="es" selected="selected">Spanish</option>
+<!--#else                 --><option value="es">Spanish</option>
+<!--#endif -->
+<!--#if expr="$LANG = fr" --><option value="fr" selected="selected">French</option>
+<!--#else                 --><option value="fr">French</option>
+<!--#endif -->
+<!--#if expr="$LANG = ml" --><option value="ml" selected="selected">Malayalam</option>
+<!--#else                 --><option value="ml">Malayalam</option>
+<!--#endif -->
+<!--#if expr="$LANG = other" --><option value="other" selected="selected">other</option>
+<!--#else                    --><option value="other">other</option>
+<!--#endif -->
+</select>
+</div>
+<div><label for="type">by type:</label><br />
+<select name="type" id="type" title="Type">
+<option value="">all</option>
+<!--#endif -->
+<!--#if expr="$TYPE == speech" --><option value="speech" selected="selected">speech</option>
+<!--#else                     --><option value="speech">speech</option>
+<!--#endif -->
+<!--#if expr="$TYPE == interview" --><option value="interview" selected="selected">interview</option>
+<!--#else                        --><option value="interview">interview</option>
+<!--#endif -->
+<!--#if expr="$TYPE == round-table" --><option value="round-table" selected="selected">round table</option>
+<!--#else                          --><option value="round-table">round table</option>
+<!--#endif -->
+<!--#if expr="$TYPE == historical" --><option value="historical" selected="selected">historical</option>
+<!--#else                         --><option value="historical">historical</option>
+<!--#endif -->
+<!--#if expr="$TYPE == movie" --><option value="movie" selected="selected">movie</option>
+<!--#else                    --><option value="movie">movie</option>
+<!--#endif -->
+<!--#if expr="$TYPE == extra" --><option value="extra" selected="selected">extra</option>
+<!--#else                    --><option value="extra">extra</option>
+<!--#endif -->
+</select>
+</div>
+<div><label for="length">by length:</label><br />
+<select name="length" id="length" title="Length">
+<option value="">all</option>
+<!--#if expr="$LENGTH == long" --><option value="long" selected="selected">&gt; 45min</option>
+<!--#else                     --><option value="long">&gt; 45min</option>
+<!--#endif -->
+<!--#if expr="$LENGTH == medium" --><option value="medium" selected="selected">10-45min</option>
+<!--#else                     --><option value="medium">10-45min</option>
+<!--#endif -->
+<!--#if expr="$LENGTH == short" --><option value="short" selected="selected">&lt; 10min</option>
+<!--#else                          --><option value="short">&lt; 10min</option>
+<!--#endif -->
+<!--#if expr="$LENGTH == unknown" --><option value="unknown" selected="selected">unknown</option>
+<!--#else                         --><option value="unknown">unknown</option>
+<!--#endif -->
+</select>
+</div>
+<div><label for="media">by media:</label><br />
+<select name="media" id="media" title="Media">
+<option value="">all</option>
+<!--#if expr="$MEDIA == video" --><option value="video" selected="selected">video</option>
+<!--#else                     --><option value="video">video</option>
+<!--#endif -->
+<!--#if expr="$MEDIA == audio" --><option value="audio" selected="selected">audio</option>
+<!--#else                     --><option value="audio">audio</option>
+<!--#endif -->
+<!--#if expr="$MEDIA == transcript" --><option value="transcript" selected="selected">transcript</option>
+<!--#else                          --><option value="transcript">transcript</option>
+<!--#endif -->
+<!--#if expr="$MEDIA == subtitles" --><option value="subtitles" selected="selected">subtitles</option>
+<!--#else                          --><option value="subtitles">subtitles</option>
+<!--#endif -->
+</select>
+</div>
+<div><label for="search">by keyword <em>(case-sensitive)</em>:</label><br />
+<input type="text" name="search" id="search" title="Search" placeholder="Search term" />
+</div>
+<div><input type="submit" value="Submit" /></div>
+</fieldset>
+</form>
+
+<hr id="results" class="thin" />
+
+<!--#if expr="$SEARCH" -->
+<h3>Showing results for &ldquo;<!--#echo var="SEARCH" -->&rdquo;</h3>
+<!--#endif -->
+
+<!--#include virtual="/audio-video/media.html" -->
+
+</div>
+<!--#include virtual="/audio-video/audio-video-menu.html" -->
+<!--#include virtual="/server/footer.html" -->
+<div id="footer" role="contentinfo">
+<div class="unprintable">
+
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+</div>
+
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2022 Free Software Foundation, Inc.</p>
+
+<p>This page is licensed under a <a rel="license"
+href="https://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+
+<!--#include virtual="/server/bottom-notes.html" -->
+
+<p class="unprintable">Updated:
+<!-- timestamp start -->
+$Date: 2022/11/11 21:55:21 $
+<!-- timestamp end -->
+</p>
+</div>
+</div><!-- for class="inner", starts in the banner include -->
+</body>
+</html>

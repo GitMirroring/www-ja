@@ -10,9 +10,15 @@
 <title>Catégories de logiciels libres et non libres - Projet GNU - Free Software
 Foundation</title>
 <style type="text/css" media="screen"><!--
-#diagram { width: 32em; max-width: 100%; margin: 2.5em auto 2em; }
-#diagram img { width: 29.9em; height: auto; overflow: auto; }
-#diagram p { font-size: .88em; text-align: justify; }
+#diagram { width: 40em; margin-top: 2.5em; }
+#diagram object { width: 100%; height: auto; }
+#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
+  #diagram p { text-align: initial; }
+}
 -->
 </style>
 
@@ -22,23 +28,22 @@ Foundation</title>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.fr.html" -->
 <div class="article reduced-width">
-<h2>Catégories de logiciels libres et non libres</h2>
+<h2 class="c">Catégories de logiciels libres et non libres</h2>
 
-<!-- GNUN: localize URL /philosophy/category.fr.png -->
-<div id="diagram" class="c" role="figure" aria-labelledby="caption">
-<img src="/philosophy/category.fr.png" alt=" [Catégories de logiciels]" />
-      <p id="caption">
-      Ce diagramme, créé initialement par Chao-Kuei et mis à jour par plusieurs
-autres depuis, explique les différentes catégories de logiciels. Il est
-disponible sous forme de <a href="/philosophy/category.fr.svg">fichier
-SVG</a> et de <a href="/philosophy/category.fr.fig">fichier XFig</a>, sous
-les termes de la GNU GPL v2 ou supérieure, de la GNU FDL v1.2 ou supérieure
-ou de la Creative Commons attribution, partage dans les mêmes conditions (CC
-BY-SA), v2.0 ou supérieure.</p>
+<!-- GNUN: localize URL /philosophy/category.fr.svg -->
+<div id="diagram" class="pict" role="figure" aria-labelledby="caption">
+	<object type="image/svg+xml" data="/philosophy/category.fr.svg"
+title=" [Categories de logiciels] " width="680px" height="auto"></object>
+	<p id="caption">Ce diagramme cliquable explique les différentes catégories de logiciels. Il
+est disponible aux formats <a href="/philosophy/category.fr.svg">SVG</a> et
+<a href="/philosophy/category.fr.png">PNG</a>, sous les termes de la licence
+<a href="https://creativecommons.org/licenses/by-sa/4.0/"
+rel="license">Creative Commons attribution, partage dans les mêmes
+conditions, 4.O internationale</a> (CC BY-SA).</p>
 </div>
 
-<div class="announcement" role="complementary">
-<p>À lire également : <a href="/philosophy/words-to-avoid.html">Mots à éviter
+<div id="also-read" role="complementary">
+	<p class="announcement">À lire également : <a href="/philosophy/words-to-avoid.html">Mots à éviter
 (ou à utiliser avec précaution), car connotés ou prêtant à confusion</a>.</p>
 </div>
 
@@ -93,8 +98,7 @@ fiable</a> que le logiciel non libre.</p>
 
 <h3 id="OpenSource">Logiciel open source</h3>
 
-	<p>
-	Le terme « open source » (littéralement, à code source ouvert) est utilisé
+	<p>Le terme « open source » (littéralement, à code source ouvert) est utilisé
 par certains pour qualifier plus ou moins la même catégorie que le logiciel
 libre. Il ne s'agit pas exactement de la même classe de logiciel : ils
 acceptent certaines licences que nous considérons comme trop restrictives et
@@ -104,6 +108,7 @@ que très peu de cas de code source open source mais non libre. En théorie,
 il pourrait arriver que certains programmes libres ne répondent pas aux
 critères de l'open source, mais nous ne savons pas si cela s'est déjà
 produit.</p>
+
 	<p>Nous préférons le terme « <a
 href="/philosophy/open-source-misses-the-point.html">logiciel libre</a> »
 car il se réfère à la liberté, ce que ne fait pas le terme « open source ».</p>
@@ -150,7 +155,7 @@ code source soit disponible. Ceci protège le programme et ses versions
 modifiées de quelques-uns des moyens courants de rendre le logiciel
 privateur.</p>
 
-        <p>Certaines licences avec copyleft, comme la version 3 de la licence publique
+	<p>Certaines licences avec copyleft, comme la version 3 de la licence publique
 générale GNU (<abbr title="General Public License">GPL</abbr>), bloquent
 d'autres moyens de rendre les logiciels privateurs tels que la <a
 href="/licenses/rms-why-gplv3.html">tivoïsation</a>.</p> 
@@ -274,10 +279,10 @@ d'autres sous copyright de leurs auteurs.</p>
 
 <h3 id="FSF-CopyrightedGNUSoftware">Logiciel GNU sous copyright de la FSF</h3>
 
-        <p>Les développeurs de paquets GNU peuvent en transférer le copyright à la FSF,
+	<p>Les développeurs de paquets GNU peuvent en transférer le copyright à la FSF,
 ou bien le garder. C'est leur choix.</p>
 
-        <p>S'ils ont transféré le copyright à la FSF, le programme est un logiciel GNU
+	<p>S'ils ont transféré le copyright à la FSF, le programme est un logiciel GNU
 sous copyright de la FSF, et cette dernière peut faire appliquer sa
 licence. S'ils ont gardé le copyright, faire appliquer la licence est de
 leur responsabilité.</p>
@@ -466,7 +471,7 @@ les infos nécessaires.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2021
+<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2022
 Free Software Foundation, Inc.</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
@@ -486,7 +491,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2021/11/05 15:00:47 $
+$Date: 2022/11/24 15:29:54 $
 
 <!-- timestamp end -->
 </p>

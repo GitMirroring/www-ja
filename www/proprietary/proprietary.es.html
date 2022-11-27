@@ -79,31 +79,62 @@ desarrollador o propietario <a
 href="/philosophy/free-software-even-more-important.html"> en una posición
 de poder sobre sus usuarios</a>. Tal poder es en sí mismo una injusticia.</p>
 
-<p>El objetivo de esta página es mostrar que la injusticia primordial del
-software privativo a menudo conduce a otra injusticia: las funcionalidades
-maliciosas.</p>
-
-<p>En esta sección mencionamos también <a
-href="/proprietary/malware-mobiles.html#phone-communications">otra
-característica maliciosa de los teléfonos móviles, el rastreo de la
-localización</a>, que se debe al sistema de radiocomunicaciones antes que al
-software concreto que utilizan.</p>
+<p>El objetivo de este listado es mostrar con ejemplos que la injusticia
+primordial del software privativo a menudo conduce a otra injusticia: las
+funcionalidades maliciosas.</p>
 
 <p>El poder corrompe. El desarrollador del programa privativo se ve tentado a
-diseñar el programa de un modo que maltrata a los usuarios (el software que
-maltrata a los usuarios se llama <cite>malware</cite>). Por supuesto, el
-desarrollador no suele hacer esto por maldad, sino más bien para obtener más
-beneficio a costa de los usuarios. Eso no lo hace menos ruin o más legítimo.</p>
+diseñar el programa de un modo que maltrata a los usuarios. El software
+diseñado para funcionar de una manera que maltrata a los usuarios se llama
+<cite>malware</cite>). Por supuesto, el desarrollador no suele hacer esto
+por maldad, sino más bien para obtener más beneficio a costa de los
+usuarios. Eso no lo hace menos ruin o más legítimo.</p>
 
 <p>Ceder a esta tentación se ha vuelto cada vez más frecuente, y es hoy en día
-una práctica habitual. El software privativo moderno es una manera habitual
-de ser engañado.</p>
-<hr class="thin" />
+una práctica habitual. El software privativo moderno habitualmente supone
+una ocasión para ser engañado, dañado, acosado o timado.</p>
+
+<p>Los servicios en línea no son programas de software publicados, pero con
+respecto a todos los aspectos negativos utilizar un servicio equivale a
+utilizar un programa de software publicado. En concreto, un servicio puede
+estar diseñado para maltratar al usuario, y muchos lo hacen. No obstante,
+aquí no mencionamos ejemplos de antiservicios maliciosos por dos razones. En
+primer lugar, porque un servicio (malicioso o no) no es un programa del que
+se pueda instalar una copia y no hay manera de que los usuarios puedan
+modificarlo. En segundo lugar, es tan obvio que un servicio puede maltratar
+a los usuarios si su propietario lo desea que en realidad no hay necesidad
+de probarlo.</p>
+
+<p>Sin embargo, la mayoría de los servicios en línea exigen que el usuario
+ejecute una aplicación privativa.  La aplicación <em>es</em> un programa de
+software publicado, de modo que sí mencionamos las funcionalidades
+maliciosas de esas aplicaciones. El maltrato del servicio se produce
+mediante el uso de esa aplicación, por lo que a veces también mencionamos
+esas formas de maltrato, pero tratamos de señalar explícitamente qué es
+debido a la aplicación y qué al antiservicio.</p>
+
+<p>Cuando una página web proporciona acceso a un servicio es muy probable que
+envíe software JavaScript no libre que se ejecuta en el navegador del
+usuario. Ese código JavaScript es software publicado, y es moralmente
+equivalente a otras aplicaciones privativas. Si hace algo malicioso, nuestro
+propósito es mencionarlo aquí.</p>
+
+<p>Al referirnos a los teléfonos móviles <a
+href="/proprietary/malware-mobiles.html#phone-communications">mencionamos
+otra característica maliciosa, el rastreo de la localización</a>, que se
+debe al sistema de radiocomunicaciones antes que al software concreto que
+utilizan.</p>
 </div>
 
-<p>En agosto de 2022, las páginas de este directorio ofrecen una lista de
-alrededor de 550 ejemplos de funcionalidades maliciosas (con más de 660
+<p>En septiembre de 2022, las páginas de este directorio ofrecen una lista de
+alrededor de 550 ejemplos de funcionalidades maliciosas (con más de 670
 referencias de apoyo), pero seguramente hay miles más que desconocemos.</p>
+
+<p>Lo ideal sería citar todos los casos. Si conoce algún caso que no hayamos
+mencionado, escriba a webmasters@gnu.org para decírnoslo. Incluya por favor
+una referencia a algún artículo fidedigno que describa con claridad el
+comportamiento malicioso, pues no mencionamos casos que no vengan
+documentados.</p>
 
 <p>Si quiere recibir un aviso cuando añadamos nuevos puntos o hagamos algún
 cambio, suscríbase a la <a
@@ -212,82 +243,174 @@ persistentes que es casi imposible detectar una vez
 instaladas...</a></strong></p>
 
 <ul class="blurbs">
-  <li id="M202208220">
+  <li id="M202209000">
+    
+    <!--#set var="DATE" value='<small class="date-tag">
+2022-09</small>'
+    -->
+<!--#echo encoding="none" var="DATE" -->
+<p><a hreflang="ja" href="https://ja.wikipedia.org/wiki/B-CAS">B-CAS</a> <a
+href="#m1">[1]</a> es el sistema de gestión digital de restricciones (DRM)
+utilizado por las emisoras de televisión japonesas, incluida la televisión
+estatal. Lo vende la compañía B-CAS, que tiene el monopolio <cite>de
+facto</cite> de ese sistema. Al principio estaba pensado para la televisión
+de pago, pero su uso se ha extendido a las emisiones digitales abiertas como
+medio para hacer efectivas las restricciones impuestas a las obras con
+copyright. El sistema encripta las obras que permiten su libre distribución
+al igual que cualquier otra obra, negando así a los usuarios sus teóricos
+derechos.</p>
+
+    <p>En la parte cliente, B-CAS está habitualmente implementado mediante una
+tarjeta que se inserta en un receptor compatible, o bien mediante una
+tarjeta sintonizadora que se inserta en un ordenador. Además de aplicar
+drásticas restricciones de copia y visionado, este sistema otorga a las
+emisoras un poder total sobre los usuarios, mediante puertas traseras, entre
+otras cosas. Por ejemplo:</p>
+
+    <ul>
+      <li>Puede introducir mensajes en la pantalla del televisor del usuario, y este
+no puede desactivarlos.</li>
+
+      <li>Puede recoger información sobre los programas vistos y compartirla con otras
+compañías para realizar estudios. Hasta 2011 se requería el registro del
+usuario, de modo que se registraban los hábitos televisivos de cada
+cliente. No sabemos si después de 2011 se borró de los servidores de la
+compañía toda esta información personal.</li>
+
+      <li>Cada tarjeta tiene un identificador que permite a las emisoras forzar
+actualizaciones específicas para el cliente mediante la puerta trasera
+normalmente utilizada para actualizar la clave de descifrado. De este modo,
+las emisoras de televisión de pago pueden desactivar el descifrado de la
+emisión si no se abona la suscripción a tiempo. Esta facultad podría ser
+utilizada por cualquier emisora (probablemente siguiendo instrucciones del
+gobierno) para impedir a determinadas personas ver la televisión.</li>
+
+      <li>Dado que el software de los receptores no es libre y las tarjetas de
+sintonización están diseñadas para Windows o MacOS, es imposible ver
+legalmente la televisión japonesa desde el mundo libre.</li>
+
+      <li>Dado que es ilegal la exportación de las tarjetas B-CAS, las personas en el
+extranjero no pueden desencriptar (oficialmente) la señal de satélite que
+puedan llegar hasta ellos. Se ven así privados de una valiosa fuente de
+información acerca de lo que sucede en Japón.</li>
+    </ul>
+
+    <p>Estas inaceptables restricciones llevan a una especie de juego del gato y el
+ratón en el que algunos usuarios tratan de sortear el sistema mientras que
+las emisoras tratan de impedírselo, sin mucho éxito: las claves
+criptográficas se han podido extraer mediante la puerta trasera de la
+tarjeta B-CAS y se han confeccionado tarjetas ilegales, además de un
+sintonizador para ordenadores que desactiva la señal de control de copia,
+que luego se han puesto en venta en el mercado negro.</p>
+
+    <p>Mientras que las tarjetas B-CAS se siguen utilizando en los equipos viejos,
+los modernos televisores de alta definición tienen una versión aún peor de
+este DRM (llamada ACAS) implementada en un chip especial incorporado al
+receptor. El chip puede actualizar su software desde los servidores de la
+compañía, incluso si el televisor está desconectado de internet o apagado
+(pero enchufado a la red eléctrica). Esto se puede utilizar para desactivar
+programas de televisión guardados con las que las autoridades no estén de
+acuerdo, vulnerando así la libertad de expresión.</p>
+
+    <p>Al ser parte del receptor, se supone que el chip ACAS está a salvo de
+manipulaciones. El tiempo lo dirá...</p>
+
+    <p id="m1"><small>[1] Queremos dar las gracias al defensor del software libre que ha
+traducido este artículo del japonés y ha compartido con nosotros su
+experiencia con B-CAS. (Lamentablemente el artículo presenta el DRM como
+algo bueno.)</small></p>
+  </li>
+
+  <li id="M202208240">
     
     <!--#set var="DATE" value='<small class="date-tag">
 2022-08</small>'
     -->
 <!--#echo encoding="none" var="DATE" -->
-<p>Tesla <a
-href="https://www.cnn.com/2022/08/22/business/tesla-fsd-price-increase/index.html">vende
-un accesorio de software que a los conductores no se les permite
-utilizar</a>.</p>
+<p>Un experto en seguridad descubrió que el navegador integrado en TikTok para
+iOS <a
+href="https://www.theguardian.com/technology/2022/aug/24/tiktok-can-track-users-every-tap-as-they-visit-other-sites-through-ios-app-new-research-shows">inyecta
+en las páginas web externas código JavaScript capaz de registrar las
+pulsaciones del teclado</a>. Ese código tiene la capacidad de rastrear todas
+las actividades del usuario y extraer cualquier dato personal introducido en
+las páginas. No hay forma de verificar la alegación de TikTok de que la
+inclusión de ese código obedece a propósitos exclusivamente
+técnicos. Algunos de los datos obtenidos bien podrían quedar guardados en
+los servidores de la compañía, e incluso compartirse con terceras
+partes. Esto abriría la puerta a una vigilancia extensiva, incluso por parte
+del Gobierno chino (con el que TikTok tiene vínculos indirectos). Existe
+también el riesgo de que los datos sean robados por delincuentes
+informáticos y utilizados para lanzar ataques con <cite>malware</cite>.</p>
 
-    <p>Esta práctica depende de una puerta trasera, lo cual es injusto en sí
-mismo. Pedir a los conductores que compren algo con años de antelación para
-evitar pagar un precio aún más alto después es manipulador.</p>
+    <p>Los navegadores integrados en Instagram y Facebook para iOS se comportan
+esencialmente de la misma forma que el de TikTok. La diferencia principal es
+que Instagram y Facebook permiten al usuario acceder a las páginas de
+terceros con su navegador predeterminado, mientras que <a
+href="https://www.reddit.com/r/Tiktokhelp/comments/jlep5d/how_do_i_make_urls_open_in_my_browser_instead_of/">TikTok
+lo hace casi imposible</a>.</p>
+
+    <p>El experto no investigó las versiones para Android de los navegadores
+integrados, pero no hay razones para suponer que sean más seguros que las
+versiones para iOS.</p>
+
+    <p><small>Advierta que el artículo utiliza erróneamente el término «hacker»
+para referirse a los <cite>«crackers»</cite>.</small></p>
   </li>
 
-  <li id="M202207200">
+  <li id="M202208070">
     
     <!--#set var="DATE" value='<small class="date-tag">
-2022-07</small>'
+2022-08</small>'
     -->
 <!--#echo encoding="none" var="DATE" -->
-<p>Shortcuts, una aplicación para crear <cite>scripts</cite> incorporada en los
-dispositivos de Apple, <a
-href="https://support.apple.com/guide/shortcuts/apdf01f8c054/5.0/ios/15.0">no
-da libertad completa para compartir los <cite>scripts</cite></a> (también
-llamados «<cite>shortcuts</cite>»). La exportación de un <cite>script</cite>
-como archivo <a
-href="https://libredd.it/r/StallmanWasRight/comments/vogb0c/all_methods_of_sharing_ios_shortcuts_require_an/">requiere
-un número de identificación de Apple</a>, y puede ser censurado por la
-compañía.</p>
-
-    <p>En esta situación (y muchas otras) pasar de una iCosa a un dispositivo
-respetuoso con la libertad le proporciona comodidad y libertad. La idea de
-que para tener libertad hay que sacrificar la comodidad es a menudo
-equivocada. Las prisiones son incómodas.</p>
+<p>Algunas impresoras Epson están programadas para <a
+href="https://hardware.slashdot.org/story/22/08/07/0350244/epson-programs-some-printers-to-stop-operating-claiming-danger-of-ink-spills">dejar
+de funcionar una vez han imprimido un número predeterminado de hojas</a>,
+con el pretexto de que las almohadillas de impresión quedan saturadas de
+tinta. Esto constituye una inaceptable vulneración de la libertad de los
+usuarios de utilizar sus impresoras como deseen, y de su <a
+href="https://fighttorepair.substack.com/p/citing-danger-of-ink-spills-epson">derecho
+a repararlas</a>.</p>
   </li>
 
-  <li id="M202207300">
+  <li id="M202204140">
     
     <!--#set var="DATE" value='<small class="date-tag">
-2022-07</small>'
+2022-04</small>'
     -->
 <!--#echo encoding="none" var="DATE" -->
-<p>El software privativo de los Tesla <a
-href="https://www.theguardian.com/business/2022/jul/30/will-connected-cars-persuade-drivers-to-pay-for-a-high-spec-ride">limita
-artificialmente la autonomía del vehículo</a> y exige un rescate para
-desbloquear la carga completa de la batería.</p>
-
-    <p>Esta es una razón más de por qué los coches no deben estar «conectados».</p>
+<p>Los televisores «inteligentes» actuales <a
+href="https://www.techdirt.com/2022/04/14/its-still-stupidly-ridiculously-difficult-to-buy-a-dumb-tv/">empujan
+a la gente a someterse al rastreo a través de internet</a>. Algunos no
+funcionan a menos que tengan la oportunidad de descargar software
+privativo. Además, están diseñados con obsolescencia programada.</p>
   </li>
 
-  <li id="M202207010">
+  <li id="M202208290">
     
     <!--#set var="DATE" value='<small class="date-tag">
-2022-07</small>'
+2022-08</small>'
     -->
 <!--#echo encoding="none" var="DATE" -->
-<p>En Rusia los cajeros automáticos y las máquinas expendedoras funcionan con
-software que no es libre, de manera que los propietarios de esas máquinas <a
-href="https://www.themoscowtimes.com/2022/07/01/russian-atms-reject-new-100-ruble-bill-kommersant-a78175">no
-pueden repararlas</a>.</p>
-  </li>
+<p>En EE.&nbsp;UU., estados que prohíben el aborto hablan de convertir en
+delito ir a otro estado para abortar. Podrían <a
+href="https://www.cnn.com/2022/08/29/tech/wireless-carriers-locations-fcc/index.html">utilizar
+varias formas de geolocalización, incluido el uso de la red, para perseguir
+a quienes traten de abortar</a>. El estado podría requerir los datos, de
+manera que la política de «privacidad» de la red quedaría sin efecto.</p>
 
-  <li id="M202009220">
-    
-    <!--#set var="DATE" value='<small class="date-tag">
-2020-09</small>'
-    -->
-<!--#echo encoding="none" var="DATE" -->
-<p><cite>The Markup</cite> ha investigado 80.000 populares sitios web y <a
-href="https://themarkup.org/blacklight/2020/09/22/blacklight-tracking-advertisers-digital-privacy-sensitive-websites">publica
-un informe acerca de cómo espían a los usuarios</a>. Casi 70.000 tenían
-rastreadores de terceros. 5.000 registraban las huellas del navegador para
-identificar a los usuarios. 12.000 registraban los clics y movimientos del
-ratón del usuario.</p>
+    <p>Ese artículo explica las razones por las que las redes inalámbricas recogen
+datos de localización, una inevitable y otra evitable (llamadas de
+emergencia). También relata algunas de las muchas forma en que se utilizan
+los datos de geolocalización.</p>
+
+    <p>Las redes nunca deberían utilizar el sistema de geolocalización en
+emergencias excepto cuando se produzca efectivamente una llamada de
+emergencia o cuando exista una orden judicial. Debe ser ilegal que una red
+haga una geolocalización precisa (del tipo necesario en las llamadas de
+emergencia) excepto para gestionar una llamada de emergencia. Y si una red
+lo hace ilegalmente, se le debe exigir que informe por escrito y en papel a
+la persona propietaria del teléfono, presentando sus disculpas.</p>
   </li>
 </ul>
 <p class="button right-align">
@@ -368,7 +491,7 @@ Commons Reconocimiento 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2022/08/29 10:00:06 $
+$Date: 2022/10/13 10:02:56 $
 
 <!-- timestamp end -->
 </p>

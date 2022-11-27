@@ -1,0 +1,82 @@
+## This is a blank form for entering data that will be used by av-create
+## to generate a new entry for https://www.gnu.org/audio-video/media.html.
+
+## 1. Save this form as 'entry'.
+## 2. Enter the data (before the '##'!), and change the license as needed.
+##    Fields marked with an asterisk are required.
+##    Commented-out fields will be completed by av-create.
+## 3. Run av-create without argument.
+
+## Hint:
+## Look for metadata in the file itself with mediainfo. You will find
+## technical data (width, height, audio and video formats, etc.), but also,
+## sometimes, title, date recorded, location, terms of use, etc.
+## Please note that the filesize returned by mediainfo is in MiB or GiB.
+## We are using MB or GB, so the mediainfo data should be converted.
+##          1 MiB = 1.04858 MB              1 GiB = 1.07374 GB
+
+## Public domain.
+## Last updated 2022-11-11.
+## Please suggest improvements on <audio-video@gnu.org>.
+
+
+*Id: xxx-000000000 ## (1)
+Introductory:      ## (2)
+Open:              ## (3)
+#Year:
+#Lang:
+*Type:             ## (4)
+#Length:
+#Media:
+*Title:
+MoreInfo:          ## (5)
+*By:               ## (6)
+Event:
+Hosts:
+Organizer:
+RecordedBy:
+ThanksTo:
+#Date:
+Location:
+*Language:         ## (7)
+*Duration:         ## (8)
+Copyright:
+*License: <a rel='license'
+  href='https://creativecommons.org/licenses/by-nd/4.0/'>Creative Commons
+  Attribution-NoDerivatives 4.0 International</a> (CC BY-ND 4.0)
+Note:              ## (9)
+*Files: <ul>       ## (10)
+  <li><a href='https://audio-video.gnu.org/video/...'>
+    <b>Video</b></a> WIDTHxHEIGHT CONTAINER VIDEO_FORMAT/AUDIO_FORMAT (FILE_SIZE&#8239;UNIT)</li>
+  <li><a href='https://audio-video.gnu.org/audio/...'>
+    <b>Audio</b></a> CONTAINER AUDIO_FORMAT (FILE_SIZE&#8239;UNIT)</li>
+  <li><a href='/philosophy/...'>
+    <b>Transcript</b></a></li>
+  <li><b>Subtitles</b> (SubRip|WebVTT format):&nbsp; ...</li>
+  <li>External link: ...</li>
+</ul>
+Description:       ## (11)
+
+## (1)  From username of speaker and date; the last digit differentiates talks
+##      that were given the same day.
+##      Examples: sepulved-202103140, rms-201102230, rms-201102231.
+## (2)  'yes' if this is an introductory video.
+## (3)  'yes' if <details> has the "open" attribute.
+## (4)  Only one of ( speech, interview, round-table, historical, movie, extra ).
+## (5)  Within parentheses: city where the speech was given in person (+ country
+##      or state if ambiguous), event for which a recording was made, etc.
+## (6)  Only if different from Richard Stallman.
+## (7)  No punctuation after the language if there is extra text.
+##      Example: Spanish with subtitles in several languages
+## (8)  Format: h:m(m):s(s)    Examples: 2:56:0, 0:8:30, 0:0:57
+## (9)  Technical info only, within <p>...</p>.
+## (10) Adjust to your needs. <b> tags are important!
+##      Examples:
+##      <li><a href='https://audio-video.gnu.org/video/example.ogv'>
+##        <b>Video</b></a> 640x480 Ogg Theora/Vorbis (654&#8239;MB)</li>
+##      <li><a href='https://audio-video.gnu.org/audio/example.ogg'>
+##        <b>Audio</b></a> Ogg Vorbis (654&#8239;MB)</li>
+##      <li><b>Subtitles</b> (SubRip format):&nbsp;
+##        <a href='//audio-video.gnu.org/video/2012-RMS-SFD-Iran-English.srt'>English</a>&nbsp;&nbsp;| &nbsp;
+##        <a href='//audio-video.gnu.org/video/2012-RMS-SFD-Iran-Persian.srt'>فارسی</a></li>
+## (11) HTML. This field will be styled as an emph-box.

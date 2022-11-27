@@ -11,22 +11,31 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- Parent-Version: 1.97 --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;title&gt;Explaining Why We Don't Endorse Other Systems - GNU Project - Free Software Foundation&lt;/title&gt;
+&lt;style type="text/css" media="screen"&gt;&lt;!--
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
+--&gt;&lt;/style&gt;
 &lt;link rel="alternate" title="Free GNU/Linux distributions"
       href="http://www.gnu.org/distros/distros.rss"
       type="application/rss+xml" /&gt;
 &lt;!--#include virtual="/distros/po/common-distros.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
+&lt;div class="article reduced-width"&gt;
 &lt;h2&gt;Explaining Why We Don't Endorse Other Systems&lt;/h2&gt;
+&lt;div class="thin"&gt;&lt;/div&gt;
 
 &lt;p&gt;We're often asked why we don't endorse a particular
 system&mdash;usually a popular GNU/Linux distribution.  The short
 answer to that question is that they don't follow
 the &lt;a href="/distros/free-system-distribution-guidelines.html"&gt;free
 system distribution guidelines&lt;/a&gt;.  But since it isn't always obvious
-how a particular <span class="removed"><del><strong>system</strong></del></span> <span class="inserted"><ins><em>distro</em></ins></span> fails to follow the guidelines, this list
+how a particular distro fails to follow the guidelines, this list
 gives more information about the problems of certain well-known
 nonfree system distros.&lt;/p&gt;
 
@@ -83,7 +92,7 @@ to distribute computers with GNU/Linux.  While the overall plan is
 admirable, Canaima is flawed by the inclusion of nonfree software.&lt;/p&gt;
 
 &lt;p&gt;Its main menu has an option, &ldquo;Install nonfree
-software&rdquo;, which installs all the nonfree drivers (even the
+software,&rdquo; which installs all the nonfree drivers (even the
 ones that are not necessary). The distro also ships blobs for the
 kernel, Linux, and invites installing nonfree applications including
 Flash Player.&lt;/p&gt;
@@ -171,7 +180,15 @@ includes nonfree binary blobs in drivers packaged with the kernel, and
 it includes nonfree programs in its repositories.  It even includes
 proprietary codecs.&lt;/p&gt;
 
-&lt;h3 id="openSUSE"&gt;openSUSE&lt;/h3&gt;
+&lt;h3 <span class="inserted"><ins><em>id="NixOS"&gt;NixOS&lt;/h3&gt;
+
+&lt;p&gt;NixOS doesn't have any policy that completely forbids nonfree
+software. Instead, it has an option that needs to be activated to
+install nonfree packages. But even with that option disabled, it still
+ships nonfree blobs in its main repository, either with Linux (the
+kernel), or through separate package(s) like sof-firmware.&lt;/p&gt;
+
+&lt;h3</em></ins></span> id="openSUSE"&gt;openSUSE&lt;/h3&gt;
 
 &lt;p&gt;openSUSE offers a repository of nonfree software.  This is an
 instance of
@@ -234,8 +251,8 @@ statement about &ldquo;Ubuntu patents,&rdquo; without giving enough
 details to show whether that constitutes aggression or not.&lt;/p&gt;
 
 &lt;p&gt;That page spreads confusion by using the misleading
-term &lt;a href="/philosophy/not-ipr.html"&gt;&ldquo;intellectual property
-rights&rdquo;&lt;/a&gt;, which falsely presumes that trademark law and patent law
+term &ldquo;&lt;a href="/philosophy/not-ipr.html"&gt;intellectual property
+rights&lt;/a&gt;,&rdquo; which falsely presumes that trademark law and patent law
 and several other laws belong in one single conceptual framework.  Use
 of that term is harmful, without exception, so after making a
 reference to someone else's use of the term, we should always reject
@@ -269,12 +286,12 @@ nonfree programs in their ports system.  In addition, their kernels
 include nonfree firmware blobs.&lt;/p&gt;
 
 &lt;p&gt;Nonfree firmware programs used with Linux, the kernel, are called
-&ldquo;blobs&rdquo;, and that's how we use the term.  In BSD parlance,
+&ldquo;blobs,&rdquo; and that's how we use the term.  In BSD parlance,
 the term &ldquo;blob&rdquo; means something else: a nonfree driver.
 OpenBSD and perhaps other BSD distributions (called &ldquo;projects&rdquo; by BSD
 developers) have the policy of not including those.  That is the right 
 policy, as regards drivers; but when the developers say these distributions 
-&ldquo;contain no blobs&rdquo;, it causes a misunderstanding.  They are not 
+&ldquo;contain no blobs,&rdquo; it causes a misunderstanding.  They are not 
 talking about firmware blobs.&lt;/p&gt;
 
 &lt;p&gt;None of those BSD distributions has policies against proprietary
@@ -322,6 +339,7 @@ nonfree applications that Google distributes with Android.&lt;/p&gt;
 &lt;p&gt;ReactOS is meant as a free binary compatible replacement for
 Windows.  Use with proprietary software and drivers meant for Windows
 is one of the stated goals of the project.&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
@@ -343,13 +361,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -370,7 +388,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2014-2021 Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2009-2019, 2021, 2022 Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -380,7 +398,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/11/01 03:59:22 $
+$Date: 2022/10/23 12:31:56 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

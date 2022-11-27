@@ -136,6 +136,20 @@
 <li id="tabHelp"><a href="/help/help.html">ПОМОЧЬ&nbsp;GNU</a></li>
 
 <!--#endif -->
+<!--#if expr="$REQUEST_URI = /^\/audio-video\//" -->
+<li id="tabAV" class="active">
+    
+    <!--#echo encoding="none" var="MARK_START" -->
+<a href="/audio-video/audio-video.html">ЗАПИСИ</a>
+    
+    
+  <!--#echo encoding="none" var="MARK_END" -->
+</li>
+
+  <!--#else -->
+<li id="tabAV"><a href="/audio-video/audio-video.html">ЗАПИСИ</a></li>
+
+<!--#endif -->
 <!--#if expr="$REQUEST_URI = /^\/graphics\//" -->
 <li id="tabArt" class="active">
     

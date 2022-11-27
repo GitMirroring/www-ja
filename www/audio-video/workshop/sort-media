@@ -1,0 +1,48 @@
+# Sort media.html in reverse chronological order, with introductory
+# videos on top.
+
+# Called from av_add and avgen.
+
+# Public domain.
+# Last updated 2022-11-10.
+# Please report bugs to thg@gnu.org or ineiev@gnu.org.
+
+
+function sort_media () {
+
+  echo "${0##*\/}: Sorting media.html."
+  if [ ! -s "$1" ]; then
+    echo "media.html is empty or doesn't exist."
+    exit 1
+  fi
+  p1=$(make_temp p1)
+  p2=$(make_temp p2)
+  p3=$(make_temp p3)
+
+  # Split the list in 2: introductory, and other.
+  awk -v p1="$p1" -v p2="$p2" -v p3="$p3" '
+    BEGIN { RS = ORS = "\n\n" }
+     /~~~~~~~~~~~~~~/ { print > p3 }
+     /class="introductory"/ { print > p1 }
+     !/class="introductory"/ && !/~~~~~~~~~~~~~~/ { print > p2 }
+    ' $1
+
+  # Sort the sublists separately in reverse chronological order,
+  # and concatenate.
+  for p in "$p1" "$p2"; do
+    awk -v p3="$p3" '
+    BEGIN { RS = ORS = "\n\n" }
+      {
+        n = NR
+        i[n] = gensub(/.*id="[a-z]+-([0-9]{9}).*/, "\\1", 1)
+        a[i[n]] = $0
+      }
+    END {
+      asort(i)
+      for (j = n; j > 0; j--) { print a[i[j]] >> p3 }
+    }' "$p"
+  done
+
+  # Remove extra blank lines, added by awk.
+  sed ':a /^$/ { N;N; s,\n\n$,,; ba }' "$p3" > $1
+}
