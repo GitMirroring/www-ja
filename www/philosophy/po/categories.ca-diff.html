@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.97 --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="TAGS" value="essays term" --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes"</em></ins></span> --&gt;
@@ -20,15 +20,15 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;style type="text/css" <span class="removed"><del><strong>media="screen"&gt;
 &lt;!--
 #content</strong></del></span> <span class="inserted"><ins><em>media="screen"&gt;&lt;!--</em></ins></span>
-#diagram { <span class="removed"><del><strong>overflow:</strong></del></span> <span class="inserted"><ins><em>width: 40em; margin-top: 2.5em; }
-#diagram object { width: 100%; height:</em></ins></span> auto; <span class="inserted"><ins><em>}
-#caption { text-align: justify; }
-#also-read { width: 40em; max-width: 100%;</em></ins></span> margin: <span class="removed"><del><strong>2em 0;</strong></del></span> <span class="inserted"><ins><em>auto;</em></ins></span> }
-<span class="inserted"><ins><em>@media (max-width: 38em) {</em></ins></span>
-  #diagram <span class="removed"><del><strong>img</strong></del></span> { <span class="removed"><del><strong>width: 31.7em;</strong></del></span> <span class="inserted"><ins><em>overflow: auto;</em></ins></span> }
+#diagram { <span class="removed"><del><strong>overflow: auto; margin: 2em 0;</strong></del></span> <span class="inserted"><ins><em>width: 40em; margin-top: 2.5em;</em></ins></span> }
+#diagram <span class="inserted"><ins><em>object, #diagram</em></ins></span> img { width: <span class="removed"><del><strong>31.7em;</strong></del></span> <span class="inserted"><ins><em>100%; height: auto;</em></ins></span> }
 <span class="removed"><del><strong>--&gt;
 &lt;/style&gt;</strong></del></span>
-  <span class="inserted"><ins><em>#diagram object { min-width: 35em; }
+<span class="inserted"><ins><em>#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
   #diagram p { text-align: initial; }
 }
 --&gt;&lt;/style&gt;</em></ins></span>
@@ -44,27 +44,29 @@ span.inserted { background-color: #2f2; color: #000; }
 &lt;p&gt;Also see &lt;a href="/philosophy/words-to-avoid.html"&gt;Confusing
 	Words which You Might Want to Avoid&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>Nonfree Software&lt;/h2&gt;</em></ins></span>
 
-&lt;!-- GNUN: localize URL <span class="removed"><del><strong>/philosophy/category.png</strong></del></span> <span class="inserted"><ins><em>/philosophy/category.svg</em></ins></span> --&gt;
+&lt;!-- GNUN: localize URL <span class="inserted"><ins><em>/philosophy/category.svg</em></ins></span> /philosophy/category.png --&gt;
 <span class="removed"><del><strong>&lt;p</strong></del></span>
-<span class="inserted"><ins><em>&lt;div</em></ins></span> id="diagram" <span class="removed"><del><strong>class="c"&gt;
-&lt;img src="/philosophy/category.png" alt="</strong></del></span> <span class="inserted"><ins><em>class="pict" role="figure" aria-labelledby="caption"&gt;
+<span class="inserted"><ins><em>&lt;div</em></ins></span> id="diagram" <span class="removed"><del><strong>class="c"&gt;</strong></del></span> <span class="inserted"><ins><em>class="pict" role="figure" aria-labelledby="caption"&gt;
 	&lt;object type="image/svg+xml" data="/philosophy/category.svg"
-	title="</em></ins></span> [Categories of software] " <span class="removed"><del><strong>/&gt;
+	title=" [Categories of software] " width="680" height="645"&gt;</em></ins></span>
+	&lt;img src="/philosophy/category.png" alt=" [Categories of software] " <span class="removed"><del><strong>/&gt;
 &lt;/p&gt;
 
       &lt;p&gt;This diagram, originally by Chao-Kuei and updated by several
-      others since,</strong></del></span> <span class="inserted"><ins><em>width="680px" height="auto"&gt;&lt;/object&gt;
-	&lt;p id="caption"&gt;This clickable diagram</em></ins></span> explains the different
+      others since,</strong></del></span>
+	<span class="inserted"><ins><em>width="680" height="645" /&gt;&lt;/object&gt;
+	&lt;p id="caption"&gt;This diagram</em></ins></span> explains the different
 	categories of software. <span class="removed"><del><strong>It's</strong></del></span> <span class="inserted"><ins><em>It is</em></ins></span> available as <span class="removed"><del><strong>a</strong></del></span> &lt;a <span class="removed"><del><strong>href="/philosophy/category.svg"&gt;Scalable Vector
       Graphic&lt;/a&gt;</strong></del></span>
 	<span class="inserted"><ins><em>href="/philosophy/category.svg"&gt;SVG&lt;/a&gt;</em></ins></span> and <span class="removed"><del><strong>as an</strong></del></span> &lt;a <span class="removed"><del><strong>href="/philosophy/category.fig"&gt;XFig
       document&lt;/a&gt;,</strong></del></span>
 	<span class="inserted"><ins><em>href="/philosophy/category.png"&gt;PNG&lt;/a&gt; images,</em></ins></span> under the terms
-	of <span class="removed"><del><strong>any of</strong></del></span> the <span class="removed"><del><strong>GNU GPL v2 or later,
-      the GNU FDL v1.2 or later, or the Creative</strong></del></span> <span class="inserted"><ins><em>&lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"
-	rel="license"&gt;Creative</em></ins></span> Commons
-      <span class="removed"><del><strong>Attribution-Share Alike v2.0 or later.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>Attribution-ShareAlike 4.0
-	International&lt;/a&gt; license.&lt;/p&gt;
+	of <span class="removed"><del><strong>any of</strong></del></span> the <span class="removed"><del><strong>GNU GPL v2 or later,</strong></del></span> <span class="inserted"><ins><em>&lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"
+	rel="license"&gt;Creative Commons Attribution-ShareAlike 4.0
+	International&lt;/a&gt; license.&lt;br /&gt;
+	Note:</em></ins></span> the <span class="removed"><del><strong>GNU FDL v1.2 or later, or</strong></del></span> <span class="inserted"><ins><em>diagram is clickable if your browser completely supports</em></ins></span>
+	the <span class="removed"><del><strong>Creative Commons
+      Attribution-Share Alike v2.0 or later.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>SVG format.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;div id="also-read" role="complementary"&gt;
@@ -515,7 +517,7 @@ information on coordinating and <span class="removed"><del><strong>submitting</s
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;</em></ins></span>
 
-&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>1996, 1997, 1998, 2001, 2006,</strong></del></span> <span class="inserted"><ins><em>1996-1998, 2001-2005,</em></ins></span> 2007, <span class="removed"><del><strong>2009, 2010, 2014,</strong></del></span> <span class="inserted"><ins><em>2009-2012,</em></ins></span> 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2019, 2022</em></ins></span> Free
+&lt;p&gt;Copyright &copy; <span class="removed"><del><strong>1996, 1997, 1998, 2001, 2006,</strong></del></span> <span class="inserted"><ins><em>1996-1998, 2001-2005,</em></ins></span> 2007, <span class="removed"><del><strong>2009, 2010, 2014,</strong></del></span> <span class="inserted"><ins><em>2009-2012,</em></ins></span> 2015, <span class="removed"><del><strong>2016</strong></del></span> <span class="inserted"><ins><em>2019, 2022, 2023</em></ins></span> Free
 Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
@@ -526,7 +528,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2022/11/23 20:09:52 $
+$Date: 2023/01/31 09:31:56 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

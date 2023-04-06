@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/categories.en.html" -->
 
 <!--#include virtual="/server/header.es.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.97 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays term" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -10,9 +10,15 @@
 <title>Categorías de software libre y software que no es libre - Proyecto GNU -
 Free Software Foundation </title>
 <style type="text/css" media="screen"><!--
-#diagram { width: 32em; max-width: 100%; margin: 2.5em auto 2em; }
-#diagram img { width: 29.9em; height: auto; overflow: auto; }
-#diagram p { font-size: .88em; text-align: justify; }
+#diagram { width: 40em; margin-top: 2.5em; }
+#diagram object, #diagram img { width: 100%; height: auto; }
+#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
+  #diagram p { text-align: initial; }
+}
 -->
 </style>
 
@@ -22,23 +28,26 @@ Free Software Foundation </title>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.es.html" -->
 <div class="article reduced-width">
-<h2>Categorías de software libre y software que no es libre</h2>
+<h2 class="c">Categorías de software libre y software que no es libre</h2>
 
-<!-- GNUN: localize URL /philosophy/category.es.png -->
-<div id="diagram" class="c" role="figure" aria-labelledby="caption">
-<img src="/philosophy/category.es.png" alt="[Categorías de software]" />
-      <p id="caption">
-      Este diagrama, diseñado originalmente por Chao-Kuei y actualizado desde
-entonces por varias personas, explica las diferentes categorías de
-software. Está disponible en archivos de formato <a
-href="/philosophy/category.es.svg">SVG (Scalable Vector Graphic)</a> y <a
-href="/philosophy/category.fig"> XFig</a>, bajo los términos de cualquiera
-de las siguientes licencias: GNU GPL v2 o posterior, GNU FDL v1.2 o
-posterior, o Creative Commons Attribution-Share Alike v2.0 o posterior.</p>
+<!-- GNUN: localize URL /philosophy/category.es.svg /philosophy/category.es.png -->
+<div id="diagram" class="pict" role="figure" aria-labelledby="caption">
+	<object type="image/svg+xml" data="/philosophy/category.es.svg" title="
+[Categorías de software] " width="680" height="645">
+	<img src="/philosophy/category.es.png" alt="[Categorías de software]"
+	width="680" height="645" /></object>
+	<p id="caption">En este diagrama se muestran las diferentes categorías de software. Está
+disponible en archivos de formato <a href="/philosophy/category.es.svg">SVG
+(Scalable Vector Graphic)</a> y <a href="/philosophy/category.fig">
+XFig</a>, bajo los términos de la licencia <a
+href="https://creativecommons.org/licenses/by-sa/4.0/"
+rel="license">Creative Commons Attribution-ShareAlike 4.0 International</a>.<br />
+	Nota: el diagrama es interactivo si su navegador es compatible con el
+formato SVG.</p>
 </div>
 
-<div class="announcement" role="complementary">
-<p>Véase también el artículo <a href="/philosophy/words-to-avoid.html">Palabras
+<div id="also-read" role="complementary">
+	<p class="announcement">Véase también el artículo <a href="/philosophy/words-to-avoid.html">Palabras
 y frases confusas que vale la pena evitar</a>.</p>
 </div>
 
@@ -94,8 +103,7 @@ fiable</a> que el software que no es libre.</p>
 
 <h3 id="OpenSource">Software de código abierto («<cite>Open Source</cite>»)</h3>
 
-	<p>
-	Algunas personas utilizan la expresión software de «código abierto» para
+	<p>Algunas personas utilizan la expresión software de «código abierto» para
 referirse más o menos a la misma categoría a la que pertenece el software
 libre. Sin embargo, no son exactamente el mismo tipo de software: ellos
 aceptan algunas licencias que nosotros consideramos demasiado restrictivas,
@@ -104,6 +112,7 @@ hay muy poca diferencia entre lo que abarca una y otra categoría: conocemos
 pocos casos de código fuente que sea abierto pero no libre. En principio,
 podría suceder que algún programa libre fuera rechazado como de código
 abierto, pero no sabemos si eso ha sucedido alguna vez.</p>
+
 	<p>Nosotros preferimos la expresión «<a
 href="/philosophy/open-source-misses-the-point.html">software libre</a>»
 porque se refiere a libertad, cosa que no sucede con la expresión «código
@@ -152,7 +161,7 @@ exigen que el código fuente esté disponible. Esto tutela el programa y sus
 versiones modificadas contra algunas de las formas más comunes de
 convertirlo en software privativo.</p>
 
-        <p>Algunas licencias copyleft, como la GPL versión&nbsp;3, impiden otras formas
+	<p>Algunas licencias copyleft, como la GPL versión&nbsp;3, impiden otras formas
 de convertir en privativo el software, tales como la <a
 href="/licenses/rms-why-gplv3.html"><em>«tivoización»</em></a>.</p> 
 
@@ -276,10 +285,10 @@ ese software, otra parte está bajo el copyright de sus autores.</p>
 
 <h3 id="FSF-CopyrightedGNUSoftware">Software GNU bajo copyright de la FSF</h3>
 
-        <p>Los desarrolladores de paquetes de GNU pueden transferir los derechos de
+	<p>Los desarrolladores de paquetes de GNU pueden transferir los derechos de
 autor a la FSF, o pueden quedárselos. La elección es suya.</p>
 
-        <p>Si se han transferido los derechos de autor a la FSF, el programa es
+	<p>Si se han transferido los derechos de autor a la FSF, el programa es
 software GNU con derechos de autor de la FSF, y la FSF puede así hacer
 cumplir la licencia del programa. Si han conservado los derechos de autor,
 hacer cumplir la licencia es su responsabilidad.</p>
@@ -460,8 +469,8 @@ el envío de traducciones de las páginas de este sitio web.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2021
-Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2022,
+2023 Free Software Foundation, Inc.</p>
 
 <p>Esta página está bajo licencia <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.es_ES">Creative
@@ -476,7 +485,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2022/11/24 15:29:54 $
+$Date: 2023/02/01 18:59:48 $
 
 <!-- timestamp end -->
 </p>

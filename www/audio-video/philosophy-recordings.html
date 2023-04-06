@@ -5,14 +5,14 @@
 - GNU Project - Free-Software Foundation</title>
 <link rel="stylesheet" type="text/css" href="/side-menu.css" media="screen" />
 <style type="text/css" media="screen"><!--
-.reduced-width legend { display: block; width: auto; margin: 0 auto; }
+.reduced-width legend { display: block; width: auto; margin: 0 auto; color:#066; }
 .reduced-width form div { display: inline-block; margin: .5em .3em 0; }
-.reduced-width input[type="submit"] { padding: .3em .6em; color: #055;
+.reduced-width input[type="submit"] { padding: .4em .6em; color: white;
   font-weight: bold; border: .1em solid #088; border-radius: .4em;
-  background: none; cursor: pointer; }
-.reduced-width input[type="submit"]:hover { background: #dff; }
-div.item { margin: 1em 0; }
-div.item:target summary { color: brown; }
+  background: #088; cursor: pointer; }
+.reduced-width input[type="submit"]:hover { background: #0bb; }
+div.entry { margin: 1em 0; }
+div.entry:target summary { color: brown; }
 details[open] summary {margin-left: -1em}
 details[open] {padding-left: 1em}
 details[open] summary ~ * { animation: .65s open forwards; }
@@ -20,14 +20,16 @@ details[open] summary ~ * { animation: .65s open forwards; }
   from { opacity: 0; margin-left: -1em; }
   to { opacity: 1; margin-left: 0; }
 }
-summary { line-height: 1.5em; margin-top: .8em; font-size: 1.06em; color: #505050;
- cursor: pointer; white-space: nowrap; }
+summary { display: block; line-height: 1.5em; margin-top: .8em; font-size: 1.06em;
+ color: #505050; cursor: pointer; white-space: nowrap; }
+summary::before { content: "\2BC8"; color: #049; }
+summary:hover::before { opacity: .7; }
+details[open] summary::before { content: "\2BC6"; }
 summary > span { white-space: normal; display: inline-block; vertical-align: middle;
- border-left: 2px solid #bbb; padding-left: .3em; }
-summary > span:hover { border-color: #ddd }
+ border-left: 2px solid #bbb; padding-left: .3em; padding-right: 4em; }
 summary .introductory { color: brown; font-weight: bold; font-size: larger; }
-summary a {margin-right: .4em; background: #f2f2f2; border: .1em solid #bbb;
- padding: .1em .4em; text-decoration: none; font-size: .88em;}
+summary a {display: inline-block; background: #f2f2f2; border: .1em solid #bbb;
+ padding: .2em .4em; text-decoration: none; font-size: .88em;}
 summary a:hover {background: white}
 summary a[href]:visited { color: #049; }
 details ul {clear: both}
@@ -164,6 +166,9 @@ Associated resources (transcripts, subtitles, etc., if any) are also listed.</p>
 <!--#if expr="$YEAR = 1999" --><option value="1999" selected="selected">1999</option>
 <!--#else                   --><option value="1999">1999</option>
 <!--#endif -->
+<!--#if expr="$YEAR = 1999" --><option value="1997" selected="selected">1997</option>
+<!--#else                   --><option value="1997">1997</option>
+<!--#endif -->
 <!--#if expr="$YEAR = 1984" --><option value="1984" selected="selected">1984</option>
 <!--#else                   --><option value="1984">1984</option>
 <!--#endif -->
@@ -247,10 +252,10 @@ Associated resources (transcripts, subtitles, etc., if any) are also listed.</p>
 <!--#endif -->
 </select>
 </div>
-<div><label for="search">by keyword <em>(case-sensitive)</em>:</label><br />
+<div><label for="search">by keyword:</label><br />
 <input type="text" name="search" id="search" title="Search" placeholder="Search term" />
 </div>
-<div><input type="submit" value="Submit" /></div>
+<div><input type="submit" value="GO!" /></div>
 </fieldset>
 </form>
 
@@ -292,7 +297,7 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2022 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2022, 2023 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="https://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -302,7 +307,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/11/11 21:55:21 $
+$Date: 2023/01/08 20:37:27 $
 <!-- timestamp end -->
 </p>
 </div>

@@ -1,6 +1,6 @@
 # Generate an entry for media.html from its source in rec format.
 
-# Called from avgen and av_add.
+# Called from avgen and add_entry.
 
 # Public domain.
 # Last updated 2022-11-10.
@@ -39,20 +39,6 @@ function convert_entry () {
          * ) Length="unknown";;
   esac
 
-  n=1
-  for m in video audio transcript subtitles; do
-    if [[ "$media" =~ "$m" ]]; then
-      button[n]="<a href=\"?media=$m\">$m</a>"
-    else
-      button[n]=''
-    fi
-    n=$(( n + 1 ))
-  done
-  video_b=${button[1]}
-  audio_b=${button[2]}
-  transcript_b=${button[3]}
-  subtitles_b=${button[4]}
-
   details='<details>'
   grep -q '^Open: [y|Y]' $1 &&
     details='<details open="open">'
@@ -76,6 +62,12 @@ function convert_entry () {
 
   echo "${0##*\/}: Converting $id to html..."
 
+  if play_link=$(grep "<a class='play'" $1); then
+     play_link="${play_link/*</<}Play</a>"
+  else
+     echo '*** No play link'
+  fi
+
   sed '/^Id:/,/^Media:/d
        s,^Title: ,     <!--#set var="TITLE" value=",
        s,^MoreInfo: ," --><!--#set var="MOREINFO" value=",
@@ -93,15 +85,11 @@ function convert_entry () {
   --><!--#if expr=\"!\$TYPE || \$TYPE = $type\"\n\
   --><!--#if expr=\"!\$LENGTH || \$LENGTH = $tlength\"\n\
   --><!--#if expr=\"!\$MEDIA || \$MEDIA = /($media)/\"\n\
-  --><!--#if expr=\"!\$SEARCH || \$TITLE = /\$SEARCH/ || \
-\$METADATA = /\$SEARCH/ || \$DESCRIPTION = /\$SEARCH/\" -->\n\
-<div class=\"item\" id=\"$id\">\n\
+  --><!--#if expr=\"!\$SEARCH || '\$TITLE \$MOREINFO \$METADATA \$DESCRIPTION' = /(?i)\$SEARCH/\" -->
+<div class=\"entry\" id=\"$id\">\n\
 ${details}\n\
-<summary><span>\n\
-  ${intro}<a href=\"?year=$year\">$year</a>  <a href=\"?lang=$lang\">$language</a>\n\
-  <a href=\"?type=$type\">$type</a> <a href=\"?length=$tlength\">$Length</a>\n\
-  ${video_b} ${audio_b} ${transcript_b} ${subtitles_b}<br />\n\
-  <b><!--#echo encoding=\"none\" var=\"TITLE\" -->  </b>${moreinfo_ssi}\
+<summary>\n  ${play_link}\n\
+  <span>${intro}<b><!--#echo encoding=\"none\" var=\"TITLE\" -->  </b>${moreinfo_ssi}\
 </span></summary>\n\
 <p class=\"metadata\"><!--#echo encoding=\"none\" var=\"METADATA\" --></p>\n\
 <p class=\"licensing\"><!--#echo encoding=\"none\" var=\"LICENSING\" --></p>\n\

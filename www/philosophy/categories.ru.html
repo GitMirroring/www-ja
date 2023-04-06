@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/categories.en.html" -->
 
 <!--#include virtual="/server/header.ru.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.97 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays term" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -10,9 +10,15 @@
 <title>Категории свободных и несвободных программ - Проект GNU - Фонд свободного
 программного обеспечения</title>
 <style type="text/css" media="screen"><!--
-#diagram { width: 32em; max-width: 100%; margin: 2.5em auto 2em; }
-#diagram img { width: 29.9em; height: auto; overflow: auto; }
-#diagram p { font-size: .88em; text-align: justify; }
+#diagram { width: 40em; margin-top: 2.5em; }
+#diagram object, #diagram img { width: 100%; height: auto; }
+#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
+  #diagram p { text-align: initial; }
+}
 -->
 </style>
 
@@ -22,22 +28,27 @@
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.ru.html" -->
 <div class="article reduced-width">
-<h2>Категории свободных и несвободных программ</h2>
+<h2 class="c">Категории свободных и несвободных программ</h2>
 
-<!-- GNUN: localize URL /philosophy/category.ru.png -->
-<div id="diagram" class="c" role="figure" aria-labelledby="caption">
-<img src="/philosophy/category.ru.png" alt="[Категории программ]" />
-      <p id="caption">
-      Эта диаграмма иллюстрирует отношение различных категорий программ друг к
-другу. Ее первоначальный автор&nbsp;&mdash; Чао-Куэй; впоследствии ее
-обновляло еще несколько человек. Диаграмму можно получить также в формате <a
-href="/philosophy/category.ru.svg">SVG</a> и на условиях (по вашему выбору)
-GNU GPL v2 или более поздней, GNU FDL v1.2 или более поздней, либо Creative
-Commons Attribution-Share Alike v2.0 или более поздней.</p>
+<!-- GNUN: localize URL /philosophy/category.ru.svg /philosophy/category.ru.png -->
+<div id="diagram" class="pict" role="figure" aria-labelledby="caption">
+	<object type="image/svg+xml" data="/philosophy/category.ru.svg" title="
+[категории программ] " width="680px" height="645">
+	<img src="/philosophy/category.ru.png" alt="[Категории программ]"
+	width="680" height="645" /></object>
+	<p id="caption">Эта диаграмма иллюстрирует отношение различных категорий программ друг к
+другу. Диаграмму можно получить также в формате <a
+href="/philosophy/category.ru.svg">SVG</a>  и<a
+href="/philosophy/category.ru.png">PNG</a> на условиях лицензии <a
+href="https://creativecommons.org/licenses/by-sa/4.0/"
+rel="license">Creative Commons Attribution-Share Alike 4.0
+International</a>.<br />
+	Замечание: на диаграмме есть ссылки, по которым ваш браузер может
+переходить, если он полностью поддерживает формат SVG.</p>
 </div>
 
-<div class="announcement" role="complementary">
-<p>См. также <a href="/philosophy/words-to-avoid.html">Сбивающие с толку слова,
+<div id="also-read" role="complementary">
+	<p class="announcement">См. также <a href="/philosophy/words-to-avoid.html">Сбивающие с толку слова,
 которых вам стоило бы избегать</a>.</p>
 </div>
 
@@ -92,8 +103,7 @@ href="/licenses/license-list.html">нашему списку лицензий</a
 
 <h3 id="OpenSource">Программы с открытым исходным текстом</h3>
 
-	<p>
-	Некоторые применяют термин &ldquo;программы с открытым исходным
+	<p>Некоторые применяют термин &ldquo;программы с открытым исходным
 текстом&rdquo; для обозначения примерно той же категории, что и свободные
 программы. Это не совсем тот же самый класс программ: они принимают
 некоторые лицензии, которые мы считаем слишком жесткими, и есть лицензии
@@ -102,6 +112,7 @@ href="/licenses/license-list.html">нашему списку лицензий</a
 являются открытым исходным текстом, но не свободны. В принципе, могло бы
 получиться, что какие-то свободные программы не считаются открытым исходным
 текстом, но мы не знаем, бывало ли такое на самом деле.</p>
+
 	<p>Мы предпочитаем термин &ldquo;<a
 href="/philosophy/open-source-misses-the-point.html">свободные
 программы</a>&rdquo;, потому что он подразумевает свободу&nbsp;&mdash; то,
@@ -152,7 +163,7 @@ href="/philosophy/open-source-misses-the-point.html">свободные
 доступен. Это предохраняет программу и ее модификации от некоторых обычных
 способов сделать программу несвободной.</p>
 
-        <p>Некоторые лицензии с авторским левом, такие как GPL версии&nbsp;3, блокируют
+	<p>Некоторые лицензии с авторским левом, такие как GPL версии&nbsp;3, блокируют
 и другие средства обращения программы в несвободную, такие как <a
 href="/licenses/rms-why-gplv3.html">тивоизация</a>.</p> 
 
@@ -276,10 +287,10 @@ href="/people/people.html">добровольцев</a>. (Работа неко�
 
 <h3 id="FSF-CopyrightedGNUSoftware">Программы GNU, авторские права на которые принадлежат ФСПО</h3>
 
-        <p>Разработчики пакетов GNU могут передавать авторские права ФСПО или оставлять
+	<p>Разработчики пакетов GNU могут передавать авторские права ФСПО или оставлять
 их за собой. Выбор&nbsp;&mdash; за ними.</p>
 
-        <p>Если они передали авторские права ФСПО, программа попадает в эту категорию и
+	<p>Если они передали авторские права ФСПО, программа попадает в эту категорию и
 ФСПО может контролировать соблюдение ее лицензии. Если они оставили права за
 собой, то ответственность за контролем соблюдения лежит на них.</p>
 	
@@ -455,8 +466,8 @@ href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2021
-Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2022,
+2023 Free Software Foundation, Inc.</p>
 
 <p>Это произведение доступно по <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.ru">лицензии
@@ -472,7 +483,7 @@ Creative Commons Attribution-NoDerivs (<em>Атрибуция&nbsp;&mdash; Бе�
 <p class="unprintable"><!-- timestamp start -->
 Обновлено:
 
-$Date: 2021/09/11 12:35:56 $
+$Date: 2023/01/31 10:02:38 $
 
 <!-- timestamp end -->
 </p>

@@ -4,54 +4,27 @@
 <a class="skip" href="#content"><b>Перейти к тексту</b></a>
 </div>
 
-<!--#set var="fr_link"
-value='<a href="https://www.fsf.org/appeal?mtm_campaign=fall22&amp;mtm_source=banner">
-'
- -->
-<!--#set var="j_link"
-value='<a href="">
-'
- -->
-<!--#set var='a_close' value='</a>' -->
-<!-- GNUN: localize URL /server/banners/banner.ru.png -->
-<div id='fundraiser'>
-   <p>
-  <!--#echo encoding='none' var='fr_link' -->
-<img id='banner-small' src="/server/banners/banner-small.png" alt="" />
-  <img id='banner-long' src="/server/banners/banner.ru.png" alt="" />
-  <!--#echo encoding='none' var='a_close' -->
-</p>
-  <div class="message">
-    <p class="headline"><!--#echo encoding='none' var='fr_link' -->
-Будущее обмена&nbsp;&mdash; за тобой! Присоединись к ФСПО до 31 дек., защити
-свою свободу.<!--#echo
-      encoding='none' var='a_close' -->
-</p>
-    <div style="clear: right"></div>
-    <p class="button"><!--#echo encoding='none'
-     var='fr_link' -->
-ДАЛЕЕ<!--#echo
-      encoding='none' var='a_close' -->
-</p>
-  </div>
-  <!-- .message -->
-<div class="progresswidget">
-    <div class="progress">
+<div id="fsf-frame" role="complementary">
+<form id="fssbox" action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
+      method="post">
+ <div>
+  <input name="postURL" type="hidden" value="" /> <input type="hidden"
+name="group[25]" value="1" /> <input name="cancelURL" type="hidden"
+value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" /> <input
+name="_qf_default" type="hidden" value="Edit:cancel" />
+  <label for="frmEmail">
+   &ldquo;<a href="//www.fsf.org/fss">Сторонник свободных программ</a>&rdquo;:
+  </label>
+  <input type="text" id="frmEmail" name="email-Primary" size="18"
+maxlength="80" value="адрес электронной почты" onfocus="this.value=''"/>
+<input type="submit" name="_qf_Edit_next" value="Подписка" />
+ </div>
+</form>
 
-      <!--#set var="d_val" value='<span class="percentage">$current_val</span>' -->
-<div class="progress-bar"><!--#echo encoding='none' var="d_val" -->
+<div id="join-fsf" class="button"><a
+href="https://www.fsf.org/associate/support_freedom?referrer=4052">Присоединяйтесь&nbsp;к&nbsp;ФСПО!</a>
 </div>
-      <!--#if expr="yes != $hide_goal"
-       -->
-<span class="goal">455</span>
-    <!--#endif -->
 </div>
-  </div>
-<!-- .progresswidget -->
-</div>
-
-<!-- #fundraiser -->
-<div style="clear: both"></div>
 
 <div id="header" role="banner">
 <p id="gnu-banner">
@@ -63,18 +36,24 @@ value='<a href="">
 </p>
 
 <div id="switches">
- <a id="search-button" class="switch"
-href="//www.gnu.org/cgi-bin/estseek.cgi">
-  <img id="search-icon" height="25" width="25"
+ <div  id="search-button" class="switch">
+  <a href="//www.gnu.org/cgi-bin/estseek.cgi">
+  <img id="search-icon" height="30" width="30"
        src="/graphics/icons/search.png"
-       alt="&nbsp;[Поиск по www.gnu.org]&nbsp;" /><!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
-</a> <a id="language-button" class="switch" href="#language-container">
-  <img id="language-icon" height="25" width="40"
-       src="/graphics/icons/translations.png"
-       alt="&nbsp;[Языки]&nbsp;" />
- <!--#endif -->
-</a>
+       title="Поиск по сайту"
+       alt="&nbsp;[Поиск по www.gnu.org]&nbsp;" /></a>
+ </div>
 
+ <!--#if expr="$TRANSLATION_LIST = /<span dir=\"ltr\">/" -->
+<div id="language-button" class="switch">
+  <a href="#language-container">
+  <img id="language-icon" height="30" width="37"
+       src="/graphics/icons/translations.png"
+       title="Языки"
+       alt="&nbsp;[Другие языки]&nbsp;" /></a>
+ </div>
+
+<!--#endif -->
 </div>
 </div>
 

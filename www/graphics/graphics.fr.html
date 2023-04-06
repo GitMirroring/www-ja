@@ -102,15 +102,15 @@ pour le design et l'illustration de ce site</a>.</p>
 <option value="">tout</option>
 <!--#if expr="$THEME = gnuhead"
 -->
-<option value="gnuhead" selected="selected">Tête de GNU</option><!--#else
+<option value="gnuhead" selected="selected">tête de GNU</option><!--#else
 -->
-<option value="gnuhead">Tête de GNU</option>
+<option value="gnuhead">tête de GNU</option>
 <!--#endif -->
 <!--#if expr="$THEME = gnu"
 -->
-<option value="gnu" selected="selected">Personnage Gnou</option><!--#else
+<option value="gnu" selected="selected">personnage Gnou</option><!--#else
 -->
-<option value="gnu">Personnage Gnou</option>
+<option value="gnu">personnage Gnou</option>
 <!--#endif -->
 <!--#if expr="$THEME = tux"
 -->
@@ -132,27 +132,21 @@ pour le design et l'illustration de ce site</a>.</p>
 <!--#endif -->
 <!--#if expr="$THEME = fs"
 -->
-<option value="fs" selected="selected">Autres logiciels libres / FSF</option><!--#else
+<option value="fs" selected="selected">autres logiciels libres / FSF</option><!--#else
 -->
-<option value="fs">Autres logiciels libres / FSF</option>
+<option value="fs">autres logiciels libres / FSF</option>
 <!--#endif -->
 <!--#if expr="$THEME = license"
 -->
-<option value="license" selected="selected">licence</option><!--#else
+<option value="license" selected="selected">licences</option><!--#else
 -->
-<option value="license">licence</option>
+<option value="license">licences</option>
 <!--#endif -->
-<!--#if expr="$THEME = drm"
+<!--#if expr="$THEME = malware"
 -->
-<option value="drm" selected="selected">DRM</option><!--#else
+<option value="malware" selected="selected">maliciels du privateur</option><!--#else
 -->
-<option value="drm">DRM</option>
-<!--#endif -->
-<!--#if expr="$THEME = surveillance"
--->
-<option value="surveillance" selected="selected">surveillance</option><!--#else
--->
-<option value="surveillance">surveillance</option><!--#endif -->
+<option value="malware">maliciels du privateur</option><!--#endif -->
 </select>
 </div>
 
@@ -173,9 +167,15 @@ pour le design et l'illustration de ce site</a>.</p>
 <!--#endif -->
 <!--#if expr="$TYPE = banner"
 -->
-<option value="banner" selected="selected">bannière / badge / t-shirt</option><!--#else
+<option value="banner" selected="selected">bannière</option><!--#else
 -->
-<option value="banner">bannière / badge / t-shirt</option>
+<option value="banner">bannière</option>
+<!--#endif -->
+<!--#if expr="$TYPE = banner"
+-->
+<option value="badge" selected="selected">badge / t-shirt</option><!--#else
+-->
+<option value="badge">badge / t-shirt</option>
 <!--#endif -->
 <!--#if expr="$TYPE = button"
 -->
@@ -237,6 +237,14 @@ pour le design et l'illustration de ce site</a>.</p>
 <tr style="display:none"><td></td></tr>
 <!-- Dummy entry for xhtml validation.
 -->
+<!--#if expr="$THEME,$TYPE = /^((license|malware|),(poster|svg|))$/" -->
+<tr><td><a href="/graphics/babiichuk-devil-eula.html">
+    <img src="/graphics/icons/babiichuk-devil-eula.80.png"
+         alt=" [Satire des CLUF et du logiciel privateur] " /></a></td>
+    <td>Février 2023: CLUF démoniaque<br />
+    <small>par Yevhen Babiichuk</small></td></tr>
+<!--#endif
+-->
 <!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(banner|))$/" -->
 <tr><td><a href="/graphics/chan-i-love-fs-banner.html">
     <img src="/graphics/icons/chan-i-love-fs-banner.80.png"
@@ -245,7 +253,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Carlos Chan</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|badge|poster|))$/" -->
 <tr><td><a href="/graphics/ai-art.html">
     <img src="/graphics/icons/ai-gnu-news.80.png"
          alt=" [Gnou avec un pelage en veines de bois] " /></a></td>
@@ -298,22 +306,6 @@ pour le design et l'illustration de ce site</a>.</p>
          alt=" [Silhoutte d'une tête de GNU de profil] " /></a></td>
     <td>Mars 2021 : Logos responsifs pour gnu.org<br />
     <small>par JC</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(wallpaper|))$/" -->
-<tr><td><a href="/graphics/wilgus-gnutiling.html">
-    <img src="/graphics/icons/wilgus-gnutiling-embossed.80.png"
-         alt=" [Mosaïque de têtes de GNU en léger relief] " /></a></td>
-    <td>Mai 2020 : Mosaïques de têtes de GNU<br />
-    <small>par Kacper Wilgus</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(svg|logo|))$/" -->
-<tr><td><a href="/graphics/gnu-smiling.html">
-    <img src="/graphics/icons/gnu-smiling.80.png"
-         alt=" [Tête de GNU souriante] " /></a></td>
-    <td>Mars 2020 : GNU souriant<br />
-    <small>par Las</small></td></tr>
 <!--#endif
 -->
 </table>
@@ -375,7 +367,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>de Teddy Hogeborn</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|banner|poster|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|badge|poster|))$/" -->
 <tr><td><a href="/graphics/ai-art.html">
     <img src="/graphics/icons/ai-gnu-news.80.png"
          alt=" [Gnou avec un pelage en veines de bois] " /></a></td>
@@ -414,7 +406,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Etienne Suvasa</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|),(svg|banner|logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|),(svg|badge|logo|))$/" -->
 <tr><td><a href="/graphics/atypinggnu.html">
     <img src="/graphics/icons/gnu-type.80.png"
          alt=" [Hacker GNU à son clavier] " /></a></td>
@@ -430,12 +422,20 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Peter McLachlan</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|poster|logo|))$/" -->
 <tr><td><a href="/graphics/arantxa.html">
     <img src="/graphics/icons/arantxa-glitch.80.png"
          alt=" [« Glitch » (Déformation)] " /></a></td>
     <td>Graphismes GNU ensoleillés<br />
     <small>par Arantxa Serantes</small></td></tr>
+<!--#endif
+-->
+<!--#if expr="$THEME,$TYPE = /^((license|malware|),(poster|svg|))$/" -->
+<tr><td><a href="/graphics/babiichuk-devil-eula.html">
+    <img src="/graphics/icons/babiichuk-devil-eula.80.png"
+         alt=" [Satire des CLUF et du logiciel privateur] " /></a></td>
+    <td>CLUF démoniaque<br />
+    <small>par Yevhen Babiichuk</small></td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnu|),(logo|))$/" -->
@@ -470,7 +470,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Bravo Edison</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|tux|),(banner|button|icon|logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|tux|),(badge|button|icon|logo|))$/" -->
 <tr><td><a href="/graphics/BVBN.html">
     <img src="/graphics/icons/bvbn-logo-small.80.png"
          alt=" [Tête de gnou] " /></a></td>
@@ -478,7 +478,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Vladimir Tsarkov</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(poster|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(poster|svg|))$/" -->
 <tr><td><a href="/graphics/bwcartoon.html">
     <img src="/graphics/icons/gnu-and-penguin-color.80.png"
          alt=" [Le Gnou et le Manchot en vol] " /></a></td>
@@ -502,7 +502,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Don Hopkins</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((drm|),(banner|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((malware|),(badge|svg|))$/" -->
 <tr><td><a href="/graphics/digital-restrictions-management.html">
     <img src="/graphics/icons/ichain.80.png"
          alt=" [Les chaînes de la gestion numérique des restrictions] " /></a></td>
@@ -510,7 +510,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Chris Hayes</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((fs|),(logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((fs|),(logo|svg|))$/" -->
 <tr><td><a href="/graphics/distros-dragora.html">
     <img src="/graphics/icons/distros-dragora.80.png"
          alt=" [Logo de Dragora] " /></a></td>
@@ -518,7 +518,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Claudio Santillan</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|),(wallpaper|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|),(wallpaper|poster|badge|svg|))$/" -->
 <tr><td><a href="/graphics/dittberner-gnu.html">
     <img src="/graphics/icons/dittberner_gnu.80.png"
          alt=" [Gnou caracolant] " /></a></td>
@@ -526,7 +526,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Dorothea et Jan Dittberner</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((surveillance|),(cartoon|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((malware|),(poster|cartoon|))$/" -->
 <tr><td><a href="/graphics/dog.html">
     <img src="/graphics/icons/dog.80.png"
          alt=" [Chien perplexe devant des pubs] " /></a></td>
@@ -550,7 +550,7 @@ pour le design et l'illustration de ce site</a>.</p>
     <small>par Ernesto Bazzano</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((tux|),(logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((tux|),(logo|svg|))$/" -->
 <tr><td><a href="/graphics/freedo.html">
     <img src="/graphics/icons/freedo_improved.80.png"
          alt=" [Un manchot qui sort de la douche] " /></a></td>
@@ -575,7 +575,7 @@ versions)</small></td></tr>
     <small>par Crista Moreno</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((tux|),(banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((tux|),(badge|svg|))$/" -->
 <tr><td><a href="/graphics/freedo_on_the_beach.html">
     <img src="/graphics/icons/freedo_on_the_beach.80.png"
          alt=" [Freedo prend des vacances à la plage] " /></a></td>
@@ -632,7 +632,7 @@ privateur] " /></a></td>
     <small>par Jonathan Richard</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(logo|icon|svg|))$/" -->
 <tr><td><a href="/graphics/gg3po.html">
     <img src="/graphics/icons/gg3po-newGnu.80.png"
          alt="&nbsp;[Nouveau GNU]&nbsp;" /></a></td>
@@ -640,7 +640,7 @@ privateur] " /></a></td>
     <small>par gg3po</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(badge|icon|))$/" -->
 <tr><td><a href="/graphics/gleesons.html">
     <img src="/graphics/icons/gleeson_head.80.png"
          alt=" [Tête de GNU arrondie en couleur] " /></a></td>
@@ -656,14 +656,14 @@ privateur] " /></a></td>
     <small>par Li Jiang</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|badge|svg|))$/" -->
 <tr><td><a href="/graphics/gnu-30.html">
     <img src="/graphics/icons/gnu-30-badge.80.png"
          alt=" [Badge célébrant les 30 ans de GNU] " /></a></td>
     <td>30ème anniversaire de GNU</td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(logo|svg|))$/" -->
 <tr><td><a href="/graphics/gnu-alternative.html">
     <img src="/graphics/icons/gnu-alternative.80.png"
          alt=" [Masque de gnou stylisé] " /></a></td>
@@ -719,7 +719,7 @@ privateur] " /></a></td>
     <small>par Luk</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|svg|))$/" -->
 <tr><td><a href="/graphics/gnu-head-shadow.html">
     <img src="/graphics/icons/gnu_headshadow.80.png"
          alt=" [Bannière GNU avec « Run free run GNU »] " /></a></td>
@@ -727,7 +727,7 @@ privateur] " /></a></td>
     <small>par Vladimir Zúñiga</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|badge|))$/" -->
 <tr><td><a href="/graphics/gnu-inside.html">
     <img src="/graphics/icons/gnu-inside.80.png"
          alt=" [Portion de la tête de GNU] " /></a></td>
@@ -735,7 +735,7 @@ privateur] " /></a></td>
     <small>par Mike Gerwitz</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|),)$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|),(poster|svg|))$/" -->
 <tr><td><a href="/graphics/gnu-jacket.html">
     <img src="/graphics/icons/gnu-jacket.80.png"
          alt=" [Un gnou portant une veste] " /></a></td>
@@ -751,7 +751,7 @@ privateur] " /></a></td>
     <small>par Burkhard Jäckel</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(wallpaper|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(wallpaper|svg|))$/" -->
 <tr><td><a href="/graphics/gnu-slash-linux.html">
     <img src="/graphics/icons/gnu-linux-on-black.80.png"
          alt=" [Gnu et Tux sur fond noir] " /></a></td>
@@ -767,7 +767,7 @@ privateur] " /></a></td>
     <small>par Las</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|badge|button|))$/" -->
 <tr><td><a href="/graphics/gnubanner.html">
     <img src="/graphics/icons/gnubanner-2.80.png"
          alt=" [Venez voir ce que GNU crée pour VOUS] " /></a></td>
@@ -799,7 +799,7 @@ privateur] " /></a></td>
     <small>sculptée par Lorena Cid-Montiel</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(badge|logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|fs|),(poster|badge|logo|svg|))$/" -->
 <tr><td><a href="/graphics/gnupascal.html">
     <img src="/graphics/icons/Gnu+Pascal.80.png"
          alt=" [Un gnou avec Blaise Pascal] " /></a></td>
@@ -839,7 +839,7 @@ privateur] " /></a></td>
     <small>par Imogen Mulley</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|poster|svg|))$/" -->
 <tr><td><a href="/graphics/happy_gnu_year_2019.html">
     <img src="/graphics/icons/happy_gnu_year_2019.80.png"
          alt=" [Freedo prend la place du 0 de 2019 et le gnou soutient le 9] " /></a></td>
@@ -863,7 +863,7 @@ privateur] " /></a></td>
     <small>par la Hitflip Team</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((tux|gnu|),(banner|badge|poster|svg|))$/" -->
 <tr><td><a href="/graphics/holiday_deliveries.html">
     <img src="/graphics/icons/holiday_deliveries.80.png"
          alt=" [Freedo, le gnou et le renne de Libreboot livrent des logiciels libres] " /></a></td>
@@ -887,7 +887,7 @@ privateur] " /></a></td>
     <small>par Stephen McCamant</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^(,(cartoon|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((malware|),(poster|cartoon|))$/" -->
 <tr><td><a href="/graphics/jesus-cartoon.html">
     <img src="/graphics/icons/jesus-cartoon.80.png"
          alt=" [Bill Gates et Jésus] " /></a></td>
@@ -927,7 +927,7 @@ privateur] " /></a></td>
     <small>par la Nevrax Design Team</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(banner|logo|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(badge|logo|icon|))$/" -->
 <tr><td><a href="/graphics/modern_art_gnu.html">
     <img src="/graphics/icons/modern_art_gnu.80.png"
          alt=" [Tête de GNU en style moderne] " /></a></td>
@@ -935,7 +935,7 @@ privateur] " /></a></td>
     <small>par Angelo A.</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|),(cartoon|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|malware|),(cartoon|svg|))$/" -->
 <tr><td><a href="/graphics/nandakumar-gnu.html">
     <img src="/graphics/icons/gnu-gives-freedom.80.png"
          alt=" [Gnou libérant un ordinateur] " /></a></td>
@@ -943,7 +943,7 @@ privateur] " /></a></td>
     <small>par Nandakumar</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|),(cartoon|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|malware|),(cartoon|svg|))$/" -->
 <tr><td><a href="/graphics/navaneeth-gnu.html">
     <img src="/graphics/icons/give-me-freedom.80.png"
          alt=" [Un ordinateur rêvant de GNU et de liberté] " /></a></td>
@@ -1055,7 +1055,7 @@ privateur] " /></a></td>
     <small>par Jonas Laugs et Steven DuBois</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(poster|wallpaper|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|tux|),(poster|wallpaper|svg|))$/" -->
 <tr><td><a href="/graphics/spiritoffreedom.html">
     <img src="/graphics/icons/o_espirito_da_liberdade.fondo.80.png"
          alt=" [L'esprit de la liberté] " /></a></td>
@@ -1127,7 +1127,7 @@ privateur] " /></a></td>
     <small>par Rub&eacute;n Rodr&iacute;guez P&eacute;rez</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|),(badge|banner|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|),(badge|))$/" -->
 <tr><td><a href="/graphics/usegnu.html">
     <img src="/graphics/icons/use-gnu.80.png"
          alt=" [Pseudo-Lisp (Use 'GNU)] " /></a></td>
@@ -1135,7 +1135,7 @@ privateur] " /></a></td>
     <small>par Etienne Suvasa et l'équipe de la FSF</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(badge|banner|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|),(badge|svg|))$/" -->
 <tr><td><a href="/graphics/whatsgnu.html">
     <img src="/graphics/icons/whats-gnu.80.png"
          alt=" [Tête de gnou avec devise sur des banderoles] " /></a></td>
@@ -1191,7 +1191,7 @@ privateur] " /></a></td>
     <small>par Etienne Suvasa</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|tux|emacs|fs|),(banner|button|cartoon|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|tux|emacs|fs|),(banner|badge|button|cartoon|svg|))$/" -->
 <tr><td><a href="/graphics/gnu-post/index.html">
     <img src="/graphics/icons/GNU-Post-2007.80.png"
          alt=" [Cachet postal GNU] " /></a></td>
@@ -1238,7 +1238,7 @@ Andrés">UMSA</abbr> <i>Núcleo GNU/Linux</i><br />
     <td>Concours de logos pour GNOME.Asia 2019</td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|emacs|fs|),(banner|button|plastic|poster|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|emacs|fs|),(badge|button|plastic|poster|))$/" -->
 <tr><td><a href="/graphics/historic-gnu-press.html">
     <img src="/graphics/icons/Happy-back.80.png"
          alt=" [Logo d'Emacs] " /></a></td>
@@ -1341,7 +1341,7 @@ href="http://web-old.archive.org/web/*/http://www.davidam.com/art/free-software/
     <small>par Apolonis</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnu|fs|),(banner|logo|poster|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnu|fs|),(banner|button|logo|poster|))$/" -->
 <tr><td><a
 href="https://web.archive.org/web/20210116144718/http://gnuart.onshore.com/">
     <img src="/graphics/icons/gsam-want-gnu.80.png"
@@ -1358,7 +1358,7 @@ href="https://web.archive.org/web/20210116144718/http://gnuart.onshore.com/">
     <small>par Arnuld Uttre</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|tux|fs|),(button|wallpaper|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|tux|fs|),(logo|poster|badge|button|wallpaper|))$/" -->
 <tr><td><a href="http://www.gerwinski.de/~anja/gnuart/">
     <img src="/graphics/icons/europa-and-gnu.80.png"
          alt=" [GNU et Europa] " /></a></td>
@@ -1375,7 +1375,7 @@ href="https://web.archive.org/web/20110513011151/http://graphics.rootmode.com/">
     par Edward Alfert</small></td></tr>
 <!--#endif
 -->
-<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|tux|),(button|cartoon|icon|banner|poster|svg|))$/" -->
+<!--#if expr="$THEME,$TYPE = /^((gnuhead|gnu|tux|),(button|cartoon|icon|banner|badge|poster|svg|))$/" -->
 <tr><td><a href="https://openclipart.org/search/?query=gnu">
     <img src="/graphics/icons/gnu-wizard.80.png"
          alt=" [GNU avec un chapeau de sorcier] " /></a></td>
@@ -1452,7 +1452,7 @@ les infos nécessaires.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2007, 2010, 2012-2022 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-2007, 2010, 2012-2023 Free Software Foundation, Inc.</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -1470,7 +1470,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2022/10/24 12:31:38 $
+$Date: 2023/02/28 10:31:29 $
 
 <!-- timestamp end -->
 </p>

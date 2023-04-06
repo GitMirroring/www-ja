@@ -45,7 +45,7 @@ l=$((l*10))
 # Check if the numbers to put in proprietary.html and
 # free-software-even-more-important.html changed, update the files
 # as needed.
-month=$(date +'%B, %Y')
+month=$(date +'%B %Y')
 if ! grep -q "list around $i\>" ../proprietary.html \
    || ! grep -q "more than $l references" ../proprietary.html; then
   sed -i "

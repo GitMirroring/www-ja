@@ -1,131 +1,200 @@
 <div class="breadcrumb" role="navigation">
 <!--#set var='LINK'
- value='<a href="/">' --><!--#echo
- encoding='none' var='LINK' --><img src="/graphics/icons/home.png" height="26" width="26"
-     alt="GNU Home" title="GNU Home" /><span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
+ value='<a href="/">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+<img src="/graphics/icons/home.png" height="26" width="26"
+     alt="GNU 主页" title="GNU 主页" /></a>&nbsp;/
 <!--#set var='LINK'
- value='<a href="/philosophy/philosophy.html#content">' --><!--#echo
- encoding='none' var='LINK' -->Philosophy<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /speeches/" --><!--#set var='LINK'
- value='<a href="/philosophy/speeches-and-interview#content">' --><!--#echo
- encoding='none' var='LINK' -->Speeches&nbsp;&amp;&nbsp;interviews<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /thirdparty/" --><!--#set var='LINK'
- value='<a href="/philosophy/third-party-ideas.html#content">' --><!--#echo
- encoding='none' var='LINK' -->Third&nbsp;party&nbsp;ideas<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#else --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#content">' --><!--#echo
- encoding='none' var='LINK' -->Essays&nbsp;&amp;&nbsp;articles<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /aboutfs/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#aboutfs">' --><!--#echo
- encoding='none' var='LINK' -->About&nbsp;free&nbsp;software<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /principles/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#principles">' --><!--#echo
- encoding='none' var='LINK' -->Principles<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /practice/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#practice">' --><!--#echo
- encoding='none' var='LINK' -->Practice<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /extension/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#extension">' --><!--#echo
- encoding='none' var='LINK' -->Other&nbsp;areas<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /free-open/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#free-open">' --><!--#echo
- encoding='none' var='LINK' -->Free&nbsp;software&nbsp;&amp;&nbsp;open&nbsp;source<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /free-nonfree/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#free-nonfree">' --><!--#echo
- encoding='none' var='LINK' -->Mixing&nbsp;free&nbsp;&amp;&nbsp;nonfree<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span><!--#endif -->
-<!--#elif expr="$TAGS = /upholding/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#upholding">' --><!--#echo
- encoding='none' var='LINK' -->Upholding&nbsp;free&nbsp;software<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /fsmovement/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#fsmovement">' --><!--#echo
- encoding='none' var='LINK' -->Free&nbsp;software&nbsp;movement<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /need/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#need">' --><!--#echo
- encoding='none' var='LINK' -->Need&nbsp;for&nbsp;free&nbsp;software<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /action/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#action">' --><!--#echo
- encoding='none' var='LINK' -->Guide&nbsp;for&nbsp;action<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span><!--#endif -->
-<!--#elif expr="$TAGS = /licensing/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#LicensingFreeSoftware">' --><!--#echo
- encoding='none' var='LINK' -->Licensing&nbsp;free&nbsp;software<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /copyleft/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#copyleft">' --><!--#echo
- encoding='none' var='LINK' -->Copyleft<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /non-cpleft/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#non-copyleft">' --><!--#echo
- encoding='none' var='LINK' -->Non-copyleft<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /traps/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#traps">' --><!--#echo
- encoding='none' var='LINK' -->Traps<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span><!--#endif -->
-<!--#elif expr="$TAGS = /laws/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#Laws">' --><!--#echo
- encoding='none' var='LINK' -->Legal&nbsp;issues<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /patents/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#patents">' --><!--#echo
- encoding='none' var='LINK' -->Patents<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /copyright/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#copyright">' --><!--#echo
- encoding='none' var='LINK' -->Copyright<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /noip/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#noip">' --><!--#echo
- encoding='none' var='LINK' -->&ldquo;Intellectual&nbsp;property&rdquo;<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /sco/" --><!--#set var='LINK'
- value='<a href="/philosophy/sco/sco.html">' --><!--#echo
- encoding='none' var='LINK' -->SCO's&nbsp;attacks<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span><!--#endif -->
-<!--#elif expr="$TAGS = /cultural/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#cultural">' --><!--#echo
- encoding='none' var='LINK' -->Cultural&nbsp;&amp;&nbsp;social&nbsp;issues<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#if expr="$TAGS = /society/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#society">' --><!--#echo
- encoding='none' var='LINK' -->Digital&nbsp;society<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /drm/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#drm">' --><!--#echo
- encoding='none' var='LINK' -->DRM<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /ns/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#ns">' --><!--#echo
- encoding='none' var='LINK' -->Network&nbsp;services<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /access/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#access">' --><!--#echo
- encoding='none' var='LINK' -->Accessing&nbsp;culture<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /funding/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#funding">' --><!--#echo
- encoding='none' var='LINK' -->Funding&nbsp;culture<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span>
-<!--#elif expr="$TAGS = /evils/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#evils">' --><!--#echo
- encoding='none' var='LINK' -->Surveillance&nbsp;etc.<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span><!--#endif -->
-<!--#elif expr="$TAGS = /term/" --><!--#set var='LINK'
- value='<a href="/philosophy/essays-and-articles.html#terminology">' --><!--#echo
- encoding='none' var='LINK' -->Terminology<span
- class="gnun-split"></span></a>&nbsp;/<span class="gnun-split"></span><!--#endif --><!--#endif -->
+ value='<a href="/philosophy/philosophy.html#content">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+哲学</a>&nbsp;/
+<!--#if expr="$TAGS = /speeches/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/speeches-and-interview#content">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+演讲&nbsp;&amp;&nbsp;采访</a>&nbsp;/
+<!--#elif expr="$TAGS = /thirdparty/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#content">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+第三方观点</a>&nbsp;/
+<!--#else -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#content">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+短文&nbsp;&amp;&nbsp;长篇</a>&nbsp;/
+<!--#if expr="$TAGS = /aboutfs/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#aboutfs">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+关于自由软件</a>&nbsp;/
+<!--#if expr="$TAGS = /principles/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#principles">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+原则</a>&nbsp;/
+<!--#elif expr="$TAGS = /practice/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#practice">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+实践</a>&nbsp;/
+<!--#elif expr="$TAGS = /extension/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#extension">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+其他领域</a>&nbsp;/
+<!--#elif expr="$TAGS = /free-open/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#free-open">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+自由软件&nbsp;&amp;&nbsp;开源</a>&nbsp;/
+<!--#elif expr="$TAGS = /free-nonfree/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#free-nonfree">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+混合自由&nbsp;&amp;&nbsp;非自由</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /upholding/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#upholding">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+支持自由软件</a>&nbsp;/
+<!--#if expr="$TAGS = /fsmovement/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#fsmovement">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+自由软件运动</a>&nbsp;/
+<!--#elif expr="$TAGS = /need/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#need">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+自由软件之需</a>&nbsp;/
+<!--#elif expr="$TAGS = /action/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#action">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+活动指南</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /licensing/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#LicensingFreeSoftware">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+自由软件许可证</a>&nbsp;/
+<!--#if expr="$TAGS = /copyleft/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#copyleft">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Copyleft</a>&nbsp;/
+<!--#elif expr="$TAGS = /non-cpleft/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#non-copyleft">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+非 copyleft</a>&nbsp;/
+<!--#elif expr="$TAGS = /traps/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#traps">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+陷阱</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /laws/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#Laws">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+法律问题</a>&nbsp;/
+<!--#if expr="$TAGS = /patents/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#patents">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+专利</a>&nbsp;/
+<!--#elif expr="$TAGS = /copyright/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#copyright">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+版权</a>&nbsp;/
+<!--#elif expr="$TAGS = /noip/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#noip">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+&ldquo;知识产权&rdquo;</a>&nbsp;/
+<!--#elif expr="$TAGS = /sco/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/sco/sco.html">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+SCO 的&nbsp;攻击</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /cultural/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#cultural">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+文化&nbsp;&amp;&nbsp;社会问题</a>&nbsp;/
+<!--#if expr="$TAGS = /society/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#society">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+数字社会</a>&nbsp;/
+<!--#elif expr="$TAGS = /drm/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#drm">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+DRM</a>&nbsp;/
+<!--#elif expr="$TAGS = /ns/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#ns">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+网络服务</a>&nbsp;/
+<!--#elif expr="$TAGS = /access/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#access">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+了解文化</a>&nbsp;/
+<!--#elif expr="$TAGS = /funding/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#funding">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+资助文化</a>&nbsp;/
+<!--#elif expr="$TAGS = /evils/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#evils">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+监控相关</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /term/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/essays-and-articles.html#terminology">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+术语</a>&nbsp;/
+<!--#endif -->
+<!--#endif -->
 </div>

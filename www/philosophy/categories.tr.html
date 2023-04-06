@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/categories.en.html" -->
 
 <!--#include virtual="/server/header.tr.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.97 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays term" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -10,9 +10,15 @@
 <title>Özgür ve Özgür Olmayan Yazılım Kategorileri - GNU Projesi - Özgür Yazılım
 Vakfı</title>
 <style type="text/css" media="screen"><!--
-#diagram { width: 32em; max-width: 100%; margin: 2.5em auto 2em; }
-#diagram img { width: 29.9em; height: auto; overflow: auto; }
-#diagram p { font-size: .88em; text-align: justify; }
+#diagram { width: 40em; margin-top: 2.5em; }
+#diagram object, #diagram img { width: 100%; height: auto; }
+#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
+  #diagram p { text-align: initial; }
+}
 -->
 </style>
 
@@ -22,22 +28,24 @@ Vakfı</title>
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.tr.html" -->
 <div class="article reduced-width">
-<h2>Özgür Olan ve Özgür Olmayan Yazılım Kategorileri</h2>
+<h2 class="c">Özgür Olan ve Özgür Olmayan Yazılım Kategorileri</h2>
 
-<!-- GNUN: localize URL /philosophy/category.tr.png -->
-<div id="diagram" class="c" role="figure" aria-labelledby="caption">
-<img src="/philosophy/category.tr.png" alt="[Yazılım Kategorileri]" />
-      <p id="caption">
-      Chao-Kuei'nin bu şeması, farklı yazılım kategorilerini açıklıyor. GNU GPL v2
-veya daha yenisi, GNU FDL v1.2 veya daha yenisi veya Creative Commons
-Attribution-Share Alike v2.0 lisanslarının herhangi birinin koşulları
-altında <a href="/philosophy/category.tr.svg">Ölçeklenebilir Vektörel Grafik
-(SVG)</a> ve <a href="/philosophy/category.fig">XFig dosyası</a>olarak
-mevcuttur.</p>
+<!-- GNUN: localize URL /philosophy/category.tr.svg /philosophy/category.tr.png -->
+<div id="diagram" class="pict" role="figure" aria-labelledby="caption">
+	<object type="image/svg+xml" data="/philosophy/category.tr.svg" title="
+[Yazılım Kategorileri] " width="680" height="645">
+	<img src="/philosophy/category.tr.png" alt="[Yazılım Kategorileri]"
+	width="680" height="645" /></object>
+	<p id="caption">Bu şema farklı yazılım kategorilerini açıklıyor. <a
+href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+rel="license">Creative Commons Atıf-AynıLisanslaPaylaş 4.0 Uluslararası</a>
+lisansı kapsamında <a href="/philosophy/category.tr.svg">SVG</a> ve <a
+href="/philosophy/category.tr.png">PNG</a> resimleri olarak erişilebilir.<br />
+	Not: şema tarayıcınız SVG biçimini tamamen desteklediğinde tıklanabilirdir.</p>
 </div>
 
-<div class="announcement" role="complementary">
-<p>Ayrıca <a href="/philosophy/words-to-avoid.html">Uzak Durmak
+<div id="also-read" role="complementary">
+	<p class="announcement">Ayrıca <a href="/philosophy/words-to-avoid.html">Uzak Durmak
 İsteyebileceğiniz Kafa Karıştıran Kelimeler</a> sayfasına bakın.</p>
 </div>
 
@@ -89,8 +97,7 @@ href="/software/reliability.html">daha güvenilirdir</a>.</p>
 
 <h3 id="OpenSource">Açık kaynak yazılım</h3>
 
-	<p>
-	Bazı kişiler tarafından &ldquo;açık kaynak&rdquo; yazılım kavramı, özgür
+	<p>Bazı kişiler tarafından &ldquo;açık kaynak&rdquo; yazılım kavramı, özgür
 yazılım ile az çok aynı anlama gelen kategoriyi ifade etmek için
 kullanır. Kesinlikle aynı tür yazılım değillerdir: bizim çok kısıtlayıcı
 olduğunu düşündüğümüz lisansları kabul ediyorlar ve onların kabul etmediği
@@ -99,6 +106,7 @@ farklılıklar küçük: neredeyse, tüm özgür yazılımlar, açık kaynak yaz
 ve neredeyse, tüm açık kaynak yazılımlar, özgür yazılımdır. İlkesel olarak
 bazı özgür programların açık kaynak olarak kabul edilmeyebilir, ancak bunun
 şimdiye kadar olup olmadığını bilmiyoruz.</p>
+
 	<p>Biz &ldquo;<a href="/philosophy/open-source-misses-the-point.html">özgür
 yazılım</a>&rdquo; terimini tercih ediyoruz; çünkü, o özgürlüğe işaret
 eder&mdash;&ldquo;açık kaynak&rdquo; teriminin yapmadığı bir şey.</p>
@@ -142,7 +150,7 @@ bulundurulmasını gerektirir anlamlarına gelir. Bu, programı ve değiştirilm
 sürümlerini özel mülk yazılım haline getirmenin bazı bilindik yollarından
 bir kalkan gibi korur.</p>
 
-        <p>GPL'in 3. sürümü gibi bazı lisanslar yazılımların özel mülke dönüşmelerini
+	<p>GPL'in 3. sürümü gibi bazı lisanslar yazılımların özel mülke dönüşmelerini
 sağlayan, <a href="/licenses/rms-why-gplv3.html">tivoization</a> gibi
 yöntemleri durdurur.</p> 
 
@@ -255,10 +263,10 @@ katkıda bulunan yazarlar tarafından telif hakkı ile korunmaktadır.</p>
 
 <h3 id="FSF-CopyrightedGNUSoftware">FSF telif hakkına sahip GNU yazılımı</h3>
 
-        <p>GNU paketi geliştiricileri telif haklarını FSF'ye devredebilir veya
+	<p>GNU paketi geliştiricileri telif haklarını FSF'ye devredebilir veya
 ellerinde tutabilirler. Tercih onların.</p>
 
-        <p>Eğer telif haklarını FSF'ye devrederlerse, program FSF telif haklı GNU
+	<p>Eğer telif haklarını FSF'ye devrederlerse, program FSF telif haklı GNU
 yazılımı haline gelir ve FSF lisanslarını yürütür. Telif haklarını ellerinde
 tutarlarsa, lisansların yürütülmesi kendi sorumluluklarıdır.</p>
 	
@@ -438,8 +446,8 @@ ziyaret edebilirsiniz.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2021
-Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2022,
+2023 Free Software Foundation, Inc.</p>
 
 <p>Bu sayfa <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.tr">Creative
@@ -470,7 +478,7 @@ Sönmez Kartal
 <p class="unprintable"><!-- timestamp start -->
 Son Güncelleme:
 
-$Date: 2022/11/24 15:29:55 $
+$Date: 2023/02/09 18:01:45 $
 
 <!-- timestamp end -->
 </p>

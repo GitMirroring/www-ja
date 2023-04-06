@@ -7,8 +7,8 @@
 --><!--#endif -->
 <title>The GNU Operating System and the Free Software Movement</title>
 
-<meta http-equiv="Keywords" content="GNU, FSF, Free Software Foundation, Linux, Emacs, GCC, Unix, Free Software, Libre Software, Operating System, GNU Kernel, GNU Hurd" />
-<meta http-equiv="Description" content="Since 1983, developing the free Unix style operating system GNU, so that computer users can have the freedom to share and improve the software they use." />
+<meta name="keywords" content="GNU, FSF, Free Software Foundation, Linux, Emacs, GCC, Unix, Free Software, Libre Software, Operating System, GNU Kernel, GNU Hurd" />
+<meta name="description" content="Since 1983, developing the free Unix style operating system GNU, so that computer users can have the freedom to share and improve the software they use." />
 <link rel="alternate" title="Planet GNU" href="https://planet.gnu.org/rss20.xml" type="application/rss+xml" />
 
 <style type="text/css" media="print,screen">
@@ -157,6 +157,7 @@ h3 img {
    margin: 0;
 }
 
+video { width: 90%; height: auto; }
 video track a[href] { color: white; }
 
 @media (min-width: 60em) {
@@ -202,10 +203,10 @@ is at stake?</p>
 <div id="home">
 <div class="first-column" role="article">
 
-<div style="max-width: 40em; margin: 2.3em auto 0">
+<div style="margin: 2.3em auto 0" class="c">
 <!--#comment text="Please change the URLs of embedded resources from
 https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
-<video width="100%" controls="controls" crossorigin="anonymous"
+<video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
 <source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
 <source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
@@ -365,7 +366,7 @@ copy, distribute, study, change and improve the software.</strong></p>
 
 <p>Free software is a matter of liberty, not price.  To understand the
 concept, you should think of &ldquo;free&rdquo; as in &ldquo;free
-speech&rdquo;, not as in &ldquo;free beer&rdquo;.</p>
+speech,&rdquo; not as in &ldquo;free beer.&rdquo;</p>
 
 <p>More precisely, free software means users of a program have
 the <a href="/philosophy/free-sw.html">four essential
@@ -410,7 +411,7 @@ is pronounced <em>g'noo</em></a>, as one syllable, like saying
 &ldquo;grew&rdquo; but replacing the <em>r</em> with <em>n</em>.</p>
 
 <p>The program in a Unix-like system that allocates machine resources
-and talks to the hardware is called the &ldquo;kernel&rdquo;.  GNU is
+and talks to the hardware is called the &ldquo;kernel.&rdquo;  GNU is
 typically used with a kernel called Linux.  This combination is
 the <a href="/gnu/linux-and-gnu.html"><strong>GNU/Linux operating
 system</strong></a>.  GNU/Linux is used by millions, though
@@ -427,6 +428,11 @@ project.</p>
 
 <div class="second-column" role="complementary">
 
+<p class="c" style="margin-top: 2.3em"><a href="https://snowflake.torproject.org/">
+<img style="width:16em; height:auto"
+     src="/graphics/snowflake-purple.png" 
+     alt="Help people bypass censorship. Run Snowflake!" /></a></p>
+
 <div id="franklin" class="emph-box color1">
 <blockquote>
 <p><i>As we enjoy great advantages from the inventions of others, we should be 
@@ -442,15 +448,7 @@ ways that are friendly, welcoming and kind. See the
 GNU Kind Communications Guidelines</a>.</p>
 </div>
 
-<div id="irc" class="emph-box color1">
-<p><strong>GNU and FSF move official IRC channels to Libera.Chat
-network.  Read the full
-<a href="https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00005.html">announcement</a></strong>
-and the follow-up
-<strong><a href="https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00007.html">update</a></strong>.</p>
-</div>
-
-<div id="Flashes" class="emph-box color2">
+<div id="Flashes" class="emph-box color1">
 <h3><a href="https://planet.gnu.org/">Planet GNU</a>
 <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS Feed" /></a></h3>
@@ -459,7 +457,7 @@ alt="RSS Feed" /></a></h3>
 </div>
 </div>
 
-<div id="Action" class="emph-box color1">
+<div id="Action" class="emph-box color2">
 <h3>Take Action</h3>
 
 <ul>
@@ -476,7 +474,7 @@ Copilot Watch Group</a>.</li>
 <p class="back"><a href="/server/takeaction.html">More action items</a></p>
 </div>
 
-<div id="priority" class="emph-box color2">
+<div id="priority" class="emph-box color1">
 <p><strong>Can you help GNU with any of these projects?</strong></p>
 <ul>
   <li><a 
@@ -491,13 +489,13 @@ page to be created which will initially contain a link to /help/music-subtractio
 </ul>
 </div>
 
-<div class="emph-box color1">
+<div class="emph-box color2">
 <p id="long-term"><strong>Can you contribute to any of
 the <a href="//www.fsf.org/campaigns/priority-projects/">long-term 
 high priority projects</a>?</strong></p>
 </div>
 
-<div id="unmaint" class="emph-box color2">
+<div id="unmaint" class="emph-box color1">
 <p><strong>Can you help <a
 href="/server/takeaction.html#unmaint">maintain a GNU package</a>? 
 These packages are looking for maintainers:</strong></p>
@@ -505,7 +503,6 @@ These packages are looking for maintainers:</strong></p>
 <li><span class="gnun-split"></span>
   <a href="/software/cfengine/">cfengine</a>,
   <a href="/software/halifax/">halifax</a>,
-  <a href="/software/mcron/">mcron</a>,
   <a href="/software/quickthreads/">quickthreads</a><span class="gnun-split"></span></li>
 </ul>
 
@@ -523,7 +520,7 @@ These packages are looking for maintainers:</strong></p>
 <p>See the package web pages for more information.</p>
 </div>
 
-<div id="blurb" class="emph-box color1">
+<div id="blurb" class="emph-box color2">
 <p><strong><a href="/software/recent-releases.html">Recent GNU
 releases</a></strong></p>
 
@@ -595,7 +592,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 1996-2022 <a
+<p>Copyright &copy; 1996-2023 <a
 href="http://www.fsf.org">Free Software Foundation</a>, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -606,7 +603,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/10/20 12:33:48 $
+$Date: 2023/03/28 09:00:19 $
 <!-- timestamp end -->
 </p>
 </div>

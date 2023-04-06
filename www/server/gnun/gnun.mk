@@ -1,5 +1,5 @@
 # Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015,
-#   2016, 2017, 2018, 2019, 2020, 2021, 2022 Free Software Foundation, Inc.
+#   2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 Free Software Foundation, Inc.
 
 # This file is input for GNUnited Nations.
 
@@ -186,6 +186,7 @@ education :=	bigtech-threats-to-education-and-society \
 		educational-malware-app-along \
 		governments-let-companies-snoop-on-students \
 		how-i-fought-to-graduate-without-using-non-free-software \
+		on-privacy-at-school \
 		remote-education-children-freedom-privacy-at-stake \
 		resisting-proprietary-software \
 		successful-resistance-against-nonfree-software \
@@ -642,6 +643,7 @@ philosophy := 	15-years-of-free-software \
 		the-law-of-success-2 \
 		the-root-of-this-problem \
 		third-party-ideas \
+		tivoization \
 		trivial-patent \
 		ubuntu-spyware \
 		ucita \
@@ -797,4 +799,6 @@ thankgnus :=	1997supporters \
 		2019supporters \
 		2020supporters \
 		2021supporters \
+		2022supporters \
+		2023supporters \
 		thankgnus
