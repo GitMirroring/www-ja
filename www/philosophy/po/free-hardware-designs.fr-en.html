@@ -109,7 +109,7 @@ structure it describes.  That requires fabrication equipment.</p>
 
 <p>What is the boundary, in digital devices, between hardware and
 software?  It follows from the definitions.  Software is the
-operational part of a device that can be copied and changed in a
+operational part of a device that can be copied, and modified with a
 computer; hardware is the operational part that can't be.  This is the
 right way to make the distinction because it relates to the practical
 consequences.</p>
@@ -124,14 +124,37 @@ fall in it.  Indeed, nowadays keyboards, cameras, disk drives and USB
 memories typically contain an embedded nonfree program that could be
 replaced by the manufacturer.</p>
 
-<p>We can treat that firmware as hardware with a small stretch, but we
-must not try to have it both ways.  If we treat certain firmware as
-impossible to change, since it is not realistically possible to avoid
-that firmware, we must also treat it as impossible to change when we
-might wish it could be changed.  That entails refusing all upgrades or
-patches to that firmware.  That is what I do, and this is the reason I
-do it.  Until we can get computers with entirely free firmware, there
-is no feasible way to do better than this.</p>
+<p>We can think of the difference between built-in firmware and
+equivalent hardware as a minor implementation detail, provided that we
+are sure in either case that it won't be changed.  A hardware circuit
+can't be changed; that's its nature.  If it's acceptable for a device
+to be implemented with internal circuitry that no one can alter, then
+an internal program that no one can alter is no worse.  It would not
+be sensible to reject an equivalent internal software implementation,
+when operationally they are indistinguishable.</p>
+
+<p>The equivalence falls apart, however, when the software implementation
+is not totally internal and some company can modify that code.  For
+example, when firmware needs to be copied into the device to make
+the device function, or included in the system distribution that you
+install, that is no <em>internal</em> software implementation; rather,
+it is a piece of installed nonfree software.  It is unjust because some
+manufacturer can change it but you can't.</p>
+
+<p>In order for a firmware program to be morally equivalent to hardware,
+it must be unmodifiable.  What about when the device can't possibly run
+without some firmware and it offers a way to modify that?  We can make
+that firmware unmodifiable in practice by taking care never to let that
+replacement happen.  This solution is not entirely clean, but no
+entirely clean solution has been proposed; this is the only way we know
+to preserve some meaning for the rejection of nonfree software while
+using that device.  This is much better than just giving up.</p>
+
+<p>But we can't have it both ways.  To make preinstalled firmware
+effectively unmodifiable by not letting anyone invoke the method to
+change it, we must carry that out without exception even when there are
+changes we would wish were installed.  That means rejecting all upgrades
+or patches to that firmware.</p>
 
 <p>Some have said that preinstalled firmware programs and
 Field-Programmable Gate Array chips (FPGAs) &ldquo;blur the boundary
@@ -515,7 +538,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2015, 2021, 2022 Richard Stallman</p>
+<p>Copyright &copy; 2015, 2021, 2022, 2023 Richard Stallman</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -525,7 +548,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/03/05 14:30:02 $
+$Date: 2023/04/10 14:01:44 $
 <!-- timestamp end -->
 </p>
 </div>

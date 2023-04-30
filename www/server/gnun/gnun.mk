@@ -19,12 +19,12 @@
 # TRANSLATORS: Add here your language code.  Please keep the
 # alphabetical order.
 TEMPLATE_LINGUAS := af ar bg ca cs da de el eo es fa fi fr he hr id it ja ko lt \
-                    ml ms nb nl pl pt-br ro ru sk sq sr sv ta te tr uk zh-cn zh-tw
+                    ml ms nb nl pl pt-br ro ru sk sq sr sv ta tr uk zh-cn zh-tw
 
 # TRANSLATORS: Add here your language code if you want PO files with wdiffs
 # to previous msgids.
 FUZZY_DIFF_LINGUAS := af ar bg ca cs da de el eo es fi fr he hr id it ko lt ml \
-                      ms nb nl pl ro ru sk sv ta te zh-tw
+                      ms nb nl pl ro ru sk sv ta zh-tw
 
 # List of articles for which GRACE do not apply; i.e. they are
 # regenerated even if there are fuzzy strings.
@@ -87,6 +87,7 @@ ALL_DIRS :=	accessibility \
 		fun/jokes \
 		gnu \
 		gnu/old-gnu-structure \
+		gnu40 \
 		graphics \
 		graphics/adrienne \
 		graphics/bahlon \
@@ -284,6 +285,8 @@ gnu :=		2020-announcement-1 \
 		yes-give-it-away
 
 gnu/old-gnu-structure := old-gnu-structure
+
+gnu40 :=	gnu40
 
 graphics :=	3dbabygnutux \
 		3dgnuhead \

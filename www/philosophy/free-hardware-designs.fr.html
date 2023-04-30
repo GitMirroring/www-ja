@@ -119,7 +119,7 @@ de fabrication.</p>
 <p>Où se situe la frontière, dans un appareil numérique, entre matériel et
 logiciel ? Nous pouvons la déterminer en appliquant les définitions
 suivantes : le logiciel est la partie opérante d'un appareil qui peut être
-copiée et modifiée dans un ordinateur ; le matériel est la partie opérante
+copiée et modifiée par un ordinateur ; le matériel est la partie opérante
 qui ne peut pas l'être. C'est le meilleur moyen de faire la distinction, car
 cela renvoie à des conséquences pratiques.</p>
 
@@ -134,15 +134,40 @@ claviers modernes, les caméras, les disques durs et les clés USB contiennent
 généralement un programme non libre qui pourrait être remplacé par le
 fabricant.</p>
 
-<p>On peut presque considérer ces micrologiciels comme du matériel, mais il ne
-faut pas essayer d'avoir le beurre et l'argent du beurre. Si l'on traite un
-micrologiciel comme impossible à modifier, car en pratique il est impossible
-de s'en passer, on doit aussi le traiter comme impossible à modifier quand
-on souhaiterait qu'il le soit. Cela implique de refuser toutes les mises à
-niveau ou correctifs qui le concernent. C'est ce que je fais et c'est la
-raison pour laquelle je le fais. Tant que nous ne pourrons pas nous procurer
-d'ordinateurs avec des micrologiciels entièrement libres, il n'y a pas moyen
-de faire mieux.</p>
+<p>Nous pouvons envisager la différence entre un micrologiciel embarqué et le
+matériel équivalent comme un détail mineur de mise en œuvre, à condition
+d'être certains qu'aucun des deux ne peut être modifié. Un circuit matériel
+ne peut être modifié ; c'est sa nature. S'il est acceptable qu'un appareil
+soit équipé d'un circuit interne que personne ne peut altérer, alors un
+programme interne que personne ne peut altérer n'est pas pire. Il ne serait
+pas raisonnable de rejeter une implémentation logicielle interne
+équivalente, alors que du point de vue opérationnel on ne peut pas faire la
+différence.</p>
+
+<p>Toutefois, l'équivalence tombe à l'eau quand l'implémentation logicielle
+n'est pas complètement interne et qu'une société peut modifier le code. Par
+exemple, lorsque le micrologiciel doit être copié dans l'appareil pour que
+ce dernier fonctionne, ou qu'il est inclus dans une distribution système que
+vous installez, ce n'est pas une implémentation logicielle
+<em>interne</em> ; en fait, c'est un logiciel non libre installé. Il est
+injuste, car son fabricant peut le modifier alors que vous ne le pouvez pas.</p>
+
+<p>Pour qu'un micrologiciel soit moralement équivalent à du matériel, il doit
+être non modifiable. Que se passe-t-il quand l'appareil ne peut absolument
+pas fonctionner sans un certain micrologiciel et qu'il offre un moyen de
+modifier celui-ci ? Nous pouvons rendre ce micrologiciel non modifiable en
+pratique en faisant en sorte de ne jamais laisser ce remplacement se
+produire. Cette solution n'est pas tout à fait propre, mais aucune solution
+tout à fait propre n'a été proposée ; c'est le seul moyen que nous
+connaissons de garder une signification au rejet du logiciel non libre en
+utilisant cet appareil. C'est bien mieux que de simplement renoncer.</p>
+
+<p>Mais on ne peut pas gagner sur les deux tableaux. Pour rendre le
+micrologiciel préinstallé effectivement non modifiable en ne laissant
+personne lancer la méthode pour le modifier, on ne doit pas faire
+d'exception, même lorsqu'il y a des changements qu'on souhaiterait voir
+installer. Cela implique le rejet de toutes les mises à jour ou correctifs
+pour ce micrologiciel.</p>
 
 <p>Certaines personnes ont prétendu que préinstaller des micrologiciels et des
 circuits logiques programmables de type « <abbr title="Field-Programmable
@@ -572,7 +597,7 @@ les infos nécessaires.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2015, 2021, 2022 Richard Stallman</p>
+<p>Copyright &copy; 2015, 2021, 2022, 2023 Richard Stallman</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -591,7 +616,7 @@ href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
 <p class="unprintable"><!-- timestamp start -->
 Dernière mise à jour :
 
-$Date: 2022/03/05 14:30:01 $
+$Date: 2023/04/10 14:01:44 $
 
 <!-- timestamp end -->
 </p>

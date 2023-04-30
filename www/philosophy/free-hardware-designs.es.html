@@ -115,7 +115,7 @@ fabricación.</p>
 
 <p>¿Dónde se sitúa el límite entre el hardware y el software en los
 dispositivos digitales? Se deduce de las definiciones. El software es la
-parte operante del dispositivo que se puede copiar y modificar en un
+parte operante del dispositivo que se puede copiar y modificar con un
 ordenador, mientras que el hardware es la parte operante que no se puede
 copiar ni modificar. Esta es la forma correcta de hacer la distinción,
 porque alude a las consecuencias prácticas.</p>
@@ -130,15 +130,38 @@ importante porque afecta a muchos productos. En efecto, hoy en día es
 habitual que teclados, cámaras, discos duros y memorias USB contengan un
 programa privativo que el fabricante podría reemplazar.</p>
 
-<p>Podemos considerar ese <cite>firmware</cite> casi como hardware, pero no
-debemos pretender que sea ambas cosas a la vez. Si consideramos determinado
-<cite>firmware</cite> como imposible de modificar, porque en la práctica no
-es posible evitar ese <cite>firmware</cite>, entonces debemos también
-considerarlo como imposible de modificar cuando desearíamos que eso fuera
-posible. Esto implica rechazar todas las actualizaciones o correcciones de
-ese <cite>firmware</cite>. Es lo que yo hago, y por eso lo hago. Mientras no
-dispongamos de ordenadores con <cite>firmware</cite> completamente libre, no
-hay manera de hacer nada mejor.</p>
+<p>Podemos considerar la diferencia entre el <cite>firmware</cite> integrado y
+el hardware equivalente como un detalle menor de implementación, siempre que
+estemos seguros de que no cambiarán en ninguno de los dos casos. Un circuito
+de hardware no se puede modificar, es su naturaleza. Si es aceptable que un
+dispositivo se implemente con circuitos internos que nadie puede modificar,
+no es menos aceptable un programa interno que nadie puede modificar. No
+sería sensato rechazar una implementación equivalente con software interno
+cuando ambas son operativamente indistinguibles.</p>
+
+<p>Sin embargo, dejan de ser equivalentes si la implementación del software no
+es totalmente interna y alguna compañía puede modificar ese código. Por
+ejemplo, cuando para que el dispositivo funcione hay que copiar en él el
+<cite>firmware</cite> o este debe ir incluido en la distribución del sistema
+que se instale, eso no es una implementación <em>interna</em> del software;
+es más bien un software no libre instalado. Es injusto porque un fabricante
+puede cambiarlo, pero el usuario no.</p>
+
+<p>Para que un <cite>firmware</cite> sea moralmente equivalente al hardware
+debe ser inmodificable. ¿Qué sucede cuando el dispositivo no puede funcionar
+sin cierto <cite>firmware</cite> y permite modificarlo de alguna manera?
+Podemos hacer que ese <cite>firmware</cite> sea inmodificable en la práctica
+no permitiendo que se produzca nunca ningún cambio. Esta solución no es
+totalmente limpia, pero aún no se ha propuesto ninguna solución que lo sea,
+y es la única manera que conocemos de que el rechazo del software no libre
+continúe teniendo algún sentido mientras utilizamos ese dispositivo. Es
+mucho mejor que darse por vencido.</p>
+
+<p>Pero no podemos tener ambas cosas. Para hacer que el <cite>firmware</cite>
+preinstalado sea efectivamente inmodificable no permitiendo que nadie
+recurra al método para modificarlo, debemos hacerlo así sin excepciones, aun
+cuando haya cambios que quisiéramos tener instalados. Eso implica rechazar
+toda actualización o parche para ese <cite>firmware</cite>.</p>
 
 <p>Algunos opinan que los programas de <cite>firmware</cite> preinstalados y
 los circuitos lógicos programables (<abbr title="Field-Programmable Gate
@@ -559,7 +582,7 @@ el envío de traducciones de las páginas de este sitio web.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2015, 2021, 2022 Richard Stallman</p>
+<p>Copyright &copy; 2015, 2021, 2022, 2023 Richard Stallman</p>
 
 <p>Esta página está bajo licencia <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.es_ES">Creative
@@ -575,7 +598,7 @@ traductores al español de GNU.</div>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2022/05/26 14:30:26 $
+$Date: 2023/04/13 11:59:47 $
 
 <!-- timestamp end -->
 </p>
