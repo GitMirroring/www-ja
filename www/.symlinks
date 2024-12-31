@@ -1,3 +1,5 @@
+## Local redirections
+
 home.html home.shtml
 home.de.html home.de.shtml
 home.es.html home.es.shtml
@@ -32,14 +34,28 @@ philosophy/surveillance-vs-democracy.html surveillance.html
 # Redirect screenshots/ to the home page (rms www-discuss 2022-07-08)
 home.html screenshots/index.html
 home.html screenshots/screenshots.html
+# RT #2015673
+philosophy/free-sw.html free.html
+philosophy/javascript-trap.html javascript.html
+philosophy/who-does-that-server-really-serve.html dis-services.html
+
+# RT #1991957 and www-discuss 2023-11-06
+/                                           savannah-checkouts/gnu/www
+
 
 ## Redirect software directories that have their own CVS repos.
 
-# RT #1747092
-https://gnu.io/fm                          savannah-checkouts/gnu/librefm(/)?
+# Redirect howto-volunteer.html (www-discuss 2023-11-20)
+/help/help.html                             savannah-checkouts/gnu/tasklist/howto-volunteer.html
+# Redirect social (maintainers@gnu.org 2023-06-10)
+https://www.gnusocial.rocks                 savannah-checkouts/gnu/social(/)?
+# Redirect psychosynth and bazaar --th_g 2023-06-10
+https://web.archive.org/web/20160719052554/http://www.psychosynth.com/index.php/Main_Page  savannah-checkouts/gnu/psychosynth(/)?
+# www-discuss 2024-02-03 - Linking to GitHub and JS in general (Previously RT #1747092 - updated 2023-06-10)
+https://gothub.projectsegfau.lt/foocorp/gnu-fm  savannah-checkouts/gnu/librefm(/)?
 # 2021-05-22 Redirect decommissioned packages
 https://savannah.gnu.org/projects/adhoc     savannah-checkouts/gnu/adhoc(/)?
-https://www.emacswiki.org                   savannah-checkouts/gnu/emacswiki(/)?
+https://savannah.nongnu.org/projects/emacs-wiki  savannah-checkouts/gnu/emacswiki(/)?
 https://rishi.fedorapeople.org/pgccfd-0.5.pdf savannah-checkouts/gnu/pgccfd()?
 # No useful information on the Leg home page --th_g 2020-09-20
 https://savannah.gnu.org/projects/leg       savannah-checkouts/gnu/leg(/)?
@@ -52,13 +68,12 @@ https://guix.gnu.org/index.html             savannah-checkouts/gnu/guix/guix.htm
 https://guix.gnu.org                        savannah-checkouts/gnu/guix
 # RT #1498418
 https://workflows.guix.info                 savannah-checkouts/gnu/gwl(/)?
-# RT #1441735 & 1445902
-https://savannah.gnu.org/projects/config    savannah-checkouts/gnu/config(/)?
-https://savannah.gnu.org/projects/dominion  savannah-checkouts/gnu/dominion(/)?
-https://gnu.io/fm                           savannah-checkouts/gnu/gnufm(/)?
+# www-discuss 2024-02-03 - Linking to GitHub and JS in general
+https://gothub.projectsegfau.lt/foocorp/gnu-fm  savannah-checkouts/gnu/gnufm(/)?
 # RT #1507681
 https://www.gnumed.de/documentation         savannah-checkouts/gnu/gnumed(/)?
-# RT #1441735 & 1445902
+# RT #1441735 & 1445902 (config symlink was removed on 2024-06-12 per RT #2067223)
+https://savannah.gnu.org/projects/dominion  savannah-checkouts/gnu/dominion(/)?
 http://www.gnustep.org                      savannah-checkouts/gnu/gnustep(/)?
 http://www.gprolog.org                      savannah-checkouts/gnu/gprolog(/)?
 http://software.schmorp.de/pkg/gvpe.html    savannah-checkouts/gnu/gvpe()?

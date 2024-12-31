@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/can-you-trust.en.html" -->
 
 <!--#include virtual="/server/header.fr.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays cultural drm" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -155,10 +155,10 @@ d'exploitation. Vous ne pourriez pas utiliser d'application libre sur un tel
 système. Si vous trouviez une façon de le faire et que vous le disiez à
 quelqu'un, cela pourrait être considéré comme une infraction.</p>
 <p>
-Il y a déjà des propositions de lois aux États-Unis pour exiger de tous les
-ordinateurs qu'ils utilisent l'informatique déloyale, et pour interdire de
-connecter de vieux ordinateurs à Internet. La CBDTPA (nous l'appelons le
-<i>Consume But Don't Try Programming Act</i> <a id="TransNote3-rev"
+Il y a déjà des propositions de lois aux États-Unis pour exiger que tous les
+ordinateurs utilisent l'informatique déloyale et pour interdire de connecter
+de vieux ordinateurs à Internet. La CBDTPA (nous l'appelons le <i>Consume
+But Don't Try Programming Act</i> <a id="TransNote3-rev"
 href="#TransNote3"><sup>c</sup></a>) est l'une d'entre elles. Mais même
 s'ils ne vous forcent pas à passer à « l'informatique de confiance » par des
 lois, les pressions pour l'accepter peuvent être énormes. Aujourd'hui les
@@ -236,31 +236,31 @@ d'assurer que les systèmes d'exploitation et les applications existants
 continuent à fonctionner ; donc les virus seront toujours capables de faire
 tout ce qu'ils font aujourd'hui.</p>
 <p>
-Quand les employés de Microsoft parlent de  <i>security</i> à propos de
+Quand les employés de Microsoft parlent de <i>security</i> à propos de
 Palladium, il ne s'agit pas de la définition habituelle de la sécurité :
 protéger votre machine contre les choses dont vous ne voulez pas. Dans leur
 esprit, il s'agit de protéger les données que vous avez copiées sur votre
 machine contre des manipulations faites par vous-même, mais dont d'autres
 que vous ne veulent pas. L'une des diapos de la présentation énumérait
 plusieurs types de données secrètes que Palladium pourrait servir à stocker,
-entre autres des « secrets de tiers » et des « secrets de l'utilisateur »
-– mais j'ai mis « secrets de l'utilisateur » entre guillemets, car c'est
+entre autres des « secrets de tiers » et des « secrets de l'utilisateur » –
+mais j'ai mis « secrets de l'utilisateur » entre guillemets, car c'est
 quelque peu absurde dans le contexte de Palladium.</p>
 <p>
 Dans la présentation, on trouve fréquemment d'autres termes que nous
 associons fréquemment à la notion de sécurité, tels que « attaque », « code
-malveillant », « spoofing », ainsi que « confiance »
-<em>[trusted]</em>. Aucun d'eux n'est pris dans son sens
-habituel. « Attaque » ne veut pas dire que quelqu'un essaye de vous faire du
-mal, mais que vous essayez de copier de la musique. « Code malveillant »
-signifie un code installé par vous pour faire ce que quelqu'un d'autre ne
-veut pas que votre machine fasse. « Spoofing » ne veut pas dire que
-quelqu'un vous trompe, mais que vous trompez Palladium. Et ainsi de suite.</p></li>
+malveillant », « spoofing », ainsi que « confiance » <i>[trusted]</i>. Aucun
+d'eux n'est pris dans son sens habituel. « Attaque » ne veut pas dire que
+quelqu'un essaie de vous faire du mal, mais que vous essayez de copier de la
+musique. « Code malveillant » signifie un code installé par vous pour faire
+ce que quelqu'un d'autre ne veut pas que votre machine fasse. « Spoofing »
+ne veut pas dire que quelqu'un vous trompe, mais que vous trompez
+Palladium. Et ainsi de suite.</p></li>
 
 <li><p>
 Une déclaration antérieure des développeurs de Palladium a énoncé le
-principe de base suivant : quiconque ayant développé ou rassemblé une
-information doit avoir un contrôle total sur la façon dont vous
+principe de base suivant : quiconque ayant développé ou rassemblé de
+l'information doit avoir un contrôle total sur la façon dont vous
 l'utilisez. Ceci représenterait un renversement révolutionnaire des concepts
 établis de l'éthique et du droit et créerait un système de contrôle sans
 précédent. Les problèmes spécifiques de ces systèmes ne sont aucunement des
@@ -270,21 +270,45 @@ nous devons rejeter.</p></li>
 
 <hr class="thin" />
 
-<p>À compter de 2015, l'informatique déloyale a été implémentée dans les
+<p>En 2015, la distribution de copies d'un document, quel qu'il soit, se fait
+surtout par Internet et plus particulièrement sur le web. De nos jours, les
+sociétés qui désirent imposer la gestion numérique des restrictions à
+l'univers veulent que les programmes interagissant avec les serveurs web
+pour obtenir ces copies la mettent en œuvre. Cela signifie qu'elles tiennent
+à prendre le contrôle de votre navigateur et de votre système
+d'exploitation. Elles le font au moyen de l'« authentification à distance »,
+un dispositif qui permet à votre ordinateur d'« authentifier » auprès du
+serveur web les logiciels qu'il exécute, sans possibilité de triche de votre
+part. Les logiciels devant être authentifiés sont le navigateur web (pour
+prouver qu'il gère les DRM et ne vous donne aucun moyen d'extraire les
+données déchiffrées), le noyau (pour prouver qu'il ne vous donne aucun moyen
+de modifier le navigateur en fonctionnement), le programme de démarrage
+(pour prouver qu'il ne vous donne aucun moyen de modifier le noyau en cours
+de démarrage), ainsi que tout autre logiciel pouvant mettre en échec la
+domination de ces sociétés sur vous.</p>
+
+<p>Quand vous vivez sous un régime malfaisant, la seule issue vous permettant
+de réduire son pouvoir effectif sur vous est de cacher ou déguiser ce que
+vous faites. En d'autres termes, vous devez avoir un moyen de mentir à la
+police secrète du régime. L'« authentification à distance » est une
+stratégie ayant pour but de forcer votre ordinateur à dire la vérité à une
+société quand son serveur web demande à l'ordinateur si vous l'avez libéré.</p>
+
+<p>À compter de 2015, l'informatique déloyale est implémentée dans les
 ordinateurs personnels sous la forme de « modules de plateforme de
 confiance » (<i>Trusted Platform Modules</i> ou TPM) ; cependant, pour des
 raisons pratiques, les TPM se sont révélés complètement inadéquats en tant
-que plateformes d'attestation à distance pour mettre en œuvre la gestion
-numérique des restrictions. Les sociétés ont alors implémenté les DRM par
-d'autres moyens. À l'heure actuelle, les « modules de plateforme de
+que plateformes d'authentification à distance pour mettre en œuvre la
+gestion numérique des restrictions. Les entreprises ont alors implémenté les
+DRM par d'autres moyens. À l'heure actuelle, les « modules de plateforme de
 confiance » ne sont plus du tout utilisés pour les DRM et il y a des raisons
 de penser qu'il n'est pas possible de le faire. De manière assez ironique,
 cela signifie que les seuls usages actuels de ces modules sont d'innocentes
 fonctions secondaires comme de vérifier que quelqu'un n'a pas subrepticement
 modifié le système d'un ordinateur.</p>
 
-<p>En conséquence, nous pouvons conclure que les TPM disponibles pour PC ne
-sont pas dangereux et qu'il n'y a aucune raison de les exclure d'un
+<p>En conséquence, nous pouvons conclure que les TPM disponibles pour PC en
+2015 ne sont pas dangereux et qu'il n'y a aucune raison de les exclure d'un
 ordinateur ou de ne pas les prendre en charge dans un système
 d'exploitation.</p>
 
@@ -295,19 +319,41 @@ ARM, ainsi que dans les processeurs des téléphones portables, voitures,
 télévisions et autres appareils, et ceux-ci sont aussi néfastes que l'on
 pouvait s'y attendre.</p>
 
-<p>Cela ne veut pas dire non plus que l'attestation à distance n'est pas une
-menace. Si jamais un appareil parvient à l'implémenter, cela constituera une
-grave menace pour la liberté des utilisateurs. La seule raison pour laquelle
-les TPM actuels sont inoffensifs est qu'ils n'ont pas réussi à rendre
-l'attestation à distance possible. Nous ne devons pas partir du principe que
-toutes les tentatives futures échoueront également.</p>
+<p>Cela ne veut pas dire non plus que l'authentification à distance n'est pas
+une menace. Si jamais un appareil parvient à l'implémenter, cela constituera
+une grave menace pour la liberté des utilisateurs. La seule raison pour
+laquelle les TPM actuels sont inoffensifs est qu'ils n'ont pas réussi à
+rendre effective l'authentification à distance. Nous ne devons pas partir du
+principe que toutes les tentatives futures échoueront également.</p>
 
 <hr class="thin" />
 
 <p>Depuis 2022, un nouveau « module de plateforme de confiance » appelé TPM2
-met effectivement en œuvre l'attestation à distance et la gestion numérique
-des restrictions. Le danger sur lequel je mettais en garde en 2002 est
-devenu terriblement réel.</p>
+met effectivement en œuvre l'authentification à distance et peut mettre en
+œuvre la gestion numérique des restrictions. Le danger sur lequel je mettais
+en garde en 2002 est devenu terriblement réel.</p>
+
+<p>L'authentification à distance est effectivement utilisée par l'API « <a
+href="https://developer.android.com/privacy-and-security/safetynet/attestation">SafetyNet</a> »
+(qui fait maintenant partie de « <a
+href="https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline">Play
+Integrity</a> »), utilisée par Google pour vérifier que le système
+d'exploitation Android en service dans un de ses téléphones espions est une
+version officielle.</p>
+
+<p>Cette fonctionnalité malveillante rend déjà <a
+href="https://grapheneos.org/articles/attestation-compatibility-guide">impossible
+l'utilisation de certaines applis bancaires sur GraphenOS</a>, une version
+modifiée d'Android dépourvue de certains logiciels non libres (pas tous)
+faisant normalement partie d'Android.</p>
+
+<p>Une version libre d'Android comme <a
+href="https://replicant.us">Replicant</a> rencontrerait sûrement le même
+obstacle. Si vous donnez assez de prix à votre liberté pour installer
+Replicant, vous ne tolérerez probablement aucune appli non libre (bancaire
+ou non) sur vos ordinateurs. Néanmoins, il est injuste que Google espionne
+ses utilisateurs pour savoir s'ils ont modifié leur système d'exploitation
+et, sur cette base,  leur dicte ce qu'ils peuvent faire avec.</p>
 
 <hr class="no-display" />
 <div class="edu-note c"><p id="fsfs">Cet essai est publié dans le livre <a
@@ -386,7 +432,7 @@ les infos nécessaires.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2002, 2007, 2015, 2021, 2023 Richard Stallman</p>
+<p>Copyright &copy; 2002, 2007, 2015, 2023 Richard Stallman</p>
   
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -399,12 +445,12 @@ Commons attribution, pas de modification, 4.0 internationale (CC BY-ND
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
 Traduction : Fabien Illide<br />Révision : <a
-href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
+href="mailto:trad-gnu@april.org">trad-gnu@april.org</a></div>
 
 <p class="unprintable"><!-- timestamp start -->
-Dernière mise à jour :
+Dernière mise à jour :
 
-$Date: 2023/04/01 11:59:37 $
+$Date: 2024/03/13 15:09:53 $
 
 <!-- timestamp end -->
 </p>

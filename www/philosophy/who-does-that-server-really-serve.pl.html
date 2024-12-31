@@ -1,12 +1,7 @@
-<!--#set var="PO_FILE"
- value='<a href="/philosophy/po/who-does-that-server-really-serve.pl.po">
- https://www.gnu.org/philosophy/po/who-does-that-server-really-serve.pl.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/philosophy/who-does-that-server-really-serve.html"
- --><!--#set var="DIFF_FILE" value="/philosophy/po/who-does-that-server-really-serve.pl-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2022-11-12" -->
+<!--#set var="ENGLISH_PAGE" value="/philosophy/who-does-that-server-really-serve.en.html" -->
 
 <!--#include virtual="/server/header.pl.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays cultural ns" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -19,7 +14,6 @@ Oprogramowania</title>
 <!--#include virtual="/server/banner.pl.html" -->
 <!--#include virtual="/philosophy/ph-breadcrumb.pl.html" -->
 <!--GNUN: OUT-OF-DATE NOTICE-->
-<!--#include virtual="/server/outdated.pl.html" -->
 <!--#include virtual="/server/top-addendum.pl.html" -->
 <div class="article reduced-width">
 <h2>Komu tak na&nbsp;prawdę służy ten serwer?</h2>
@@ -42,12 +36,14 @@ program.</p>
 
 
 <p>SaaSS znaczy, że&nbsp;używacie usługę udostępnianą przez kogoś innego
-w&nbsp;zamian za&nbsp;uruchamianie własnej kopii programu. Termin jest nasz;
-artykuły i&nbsp;reklamy nie używają go i&nbsp;nie powiedzą wam czy&nbsp;dany
-serwis jest SaaSS. Zamiast tego, będą używali niejasnego terminu
+zamiast uruchamiania własnej kopii programu. Termin jest nasz; artykuły
+i&nbsp;reklamy nie używają go i&nbsp;nie powiedzą Wam czy&nbsp;dany serwis
+jest SaaSS. Zamiast tego, będą używali niejasnego terminu
 &bdquo;chmura&rdquo;, który łączy SaaSS z&nbsp;innymi praktykami,
-nadużywającymi i&nbsp;nie. Za&nbsp;pomocą wyjaśnień i&nbsp;przykładów
-na&nbsp;tej stronie, sami rozróżnicie czy&nbsp;dany serwis jest SaaSS.</p>
+nadużywającymi i&nbsp;nie. Będą mówili o &bdquo;dostarczaniu programu jako
+usługi do&nbsp;uruchamiania tego programu&rdquo;. Za&nbsp;pomocą wyjaśnień
+i&nbsp;przykładów na&nbsp;tej stronie, sami rozróżnicie czy&nbsp;dany serwis
+jest SaaSS.</p>
 
 <h3>Podstawy: Jak oprogramowanie własnościowe zabiera nam wolność</h3>
 
@@ -64,12 +60,12 @@ w&nbsp;ich propagandzie jako &bdquo;Digital Rights Management&rdquo;).</p>
 
 <p>Naszym rozwiązaniem tego problemu jest rozwijanie <em>wolnego
 oprogramowania</em> i&nbsp;odrzucanie oprogramowania własnościowego. Wolne
-oprogramowanie oznacza, że&nbsp;my, jako użytkownicy, mamy cztery podstawowe
-prawa: (0)&nbsp;uruchamiać program w&nbsp;sposób, jaki sobie życzymy,
+oprogramowanie daje Wam, jako użytkownikom, cztery podstawowe prawa:
+(0)&nbsp;uruchamiać program w&nbsp;sposób, jaki sobie życzymy,
 (1)&nbsp;analizować i&nbsp;zmieniać kod źródłowy, tak, że&nbsp;program
-będzie robił to, czego oczekujemy, (2)&nbsp;rozpowszechniać wierne kopie,
-oraz&nbsp;(3)&nbsp;rozpowszechniać kopie naszych zmodyfikowanych wersji.
-(Zobacz <a href="/philosophy/free-sw.html">definicję wolnego
+będzie robił to, czego chcemy, (2)&nbsp;rozpowszechniać wierne kopie,
+oraz&nbsp;(3)&nbsp;rozpowszechniać kopie naszych zmodyfikowanych
+wersji. (Zobacz <a href="/philosophy/free-sw.html">definicję wolnego
 oprogramowania</a>.)</p>
 
 <p>Dzięki wolnemu oprogramowaniu, my&nbsp;- użytkownicy, odzyskujemy kontrolę
@@ -80,7 +76,7 @@ kontrolę nad&nbsp;naszym przetwarzaniem: usługa zastępująca oprogramowanie
 [ang. <em>Service as a&nbsp;Software Substitute (SaaSS)</em>]. Dla dobra
 naszej wolności, musimy to także odrzucić.</p>
 
-<h3>W&nbsp;jaki sposób usługa zastępująca oprogramowanie odbiera nam wolność</h3>
+<h3>W&nbsp;jaki sposób wygląda usługa zastępująca program?</h3>
 
 <p>Usługa zastępująca oprogramowanie [ang. <em>Service as a&nbsp;Software
 Substitute (SaaSS)</em>] oznacza używanie usługi zamiast uruchamiania
@@ -93,26 +89,49 @@ danych. Jako użytkownik serwera, wysyłalibyście swoje dane na&nbsp;serwer,
 który dokonuje obliczeń na&nbsp;dostarczonych danych, a&nbsp;następnie
 zwraca Wam wynik lub&nbsp;w&nbsp;Waszym imieniu wykonuje dalsze kroki.</p>
 
-<p>Co to znaczy, że&nbsp;dane obliczenie jest <em>całkiem Wasze</em>? To
-znaczy, że&nbsp;nikt inny nie jest zaangażowany. Aby&nbsp;wyjaśnić co to
-znaczy &bdquo;zaangażowany&rdquo;, przedstawiamy eksperyment
-myślowy. Przypuśćmy, że&nbsp;wolne oprogramowanie, które potrzebujecie
-do&nbsp;danego zadania jest Wam dostępne, jak i&nbsp;wszelkie potrzebne
-komputery z&nbsp;odpowiednią prędkością, funkcjonalnością
+<h3>Problem z&nbsp;SaaSS dotyczy jakich czynności?</h3>
+
+<p>Zagadnienie SaaSS czy&nbsp;nie-SaaSS jest istotne dla <em>Waszego
+własnego</em> przetwarzania. Co to znaczy? To znaczy tyle, że&nbsp;nikt inny
+nie jest bezpośrednio zaangażowany
+w&nbsp;przetwarzanie. Aby&nbsp;sprecyzować co to znaczy &bdquo;bezpośrednio
+zaangażowany&rdquo; przedstawmy eksperyment myślowy w&nbsp;którym skupimy
+się na&nbsp;jednym niesprecyzowanym rodzaju przetwarzania danych.</p>
+
+<p>Przypuśćmy, że&nbsp;wolne oprogramowanie, które potrzebujecie do&nbsp;danego
+zadania jest Wam dostępne, jak i&nbsp;wszelkie potrzebne komputery
+z&nbsp;odpowiednią prędkością, funkcjonalnością
 czy&nbsp;pojemnością. Czy&nbsp;moglibyście to obliczenie zrobić
 na&nbsp;wyłącznie tych komputerach, nie komunikując z&nbsp;obcymi
 komputerami?</p>
 
 <p>Jeśli tak, to obliczenie jest <em>całkiem Wasze</em>. Dla Waszej wolności
-powinniście utrzymać kontrolę nad&nbsp;nią. Jeśli to zrobicie uruchamiając
-wolne oprogramowanie, macie kontrole. Jednakże używając serwis kogoś innego
-oddajecie kontrolę nad&nbsp;tę czynnością. Nazywamy to SaaSS i&nbsp;mówimy,
-że&nbsp;to niesprawiedliwość.</p>
+powinniście utrzymać kontrolę nad&nbsp;nią. Pojęcie SaaSS dotyczy tego
+obliczenia czy&nbsp;przetwarzania, ale&nbsp;nie dotyczy innych zadań.</p>
+
+<p>Jeśli to przetwarzanie zrobicie uruchamiając wolne oprogramowanie, macie
+kontrole. To chroni Waszej wolności, na&nbsp;którą zasłużyliście. Jednakże
+używając serwis kogoś innego, oddajecie kontrolę nad&nbsp;częścią tej
+czynności. To zaprzecza kontroli na&nbsp;którą zasłużyliście i&nbsp;mówimy,
+że&nbsp;to niesprawiedliwość. Nazywamy to SaaSS.</p>
 
 <p>Przez kontrast, jeśli nie można z&nbsp;istotnych powodów zrobić takiego
-obliczenia na&nbsp;swoich komputerach to nie jest to całkiem Wasze,
-więc&nbsp;problem SaaSS nie dotyczy tego obliczenia. Zwykle to są obliczenia
-wymagające komunikacji z&nbsp;innymi.</p>
+przetwarzania w&nbsp;całości na&nbsp;Waszych komputerach, to przetwarzanie
+nie jest całkiem Wasze, więc&nbsp;problem SaaSS tego nie dotyczy. Zwykle
+jest to przetwarzanie danych wymagające komunikacji z&nbsp;innymi,
+więc&nbsp;inni muszą być w&nbsp;to włączenie. Kupowanie czegoś
+w&nbsp;sklepie jest prostym przykładem czegoś, co wymaga wciągnięcie drugiej
+osoby (sklepu).</p>
+
+<p>Jeśli pewne przetwarzanie jest Wasze to utrzymanie pełnej kontroli wymaga
+używania własnych kopii wolnych programów, uruchomionych na&nbsp;komputerach
+pod&nbsp;Waszą kontrolą. Robienie tego w&nbsp;jakikolwiek inny sposób to
+SaaSS ponieważ&nbsp;odmawia Wam kontroli na&nbsp;którą zasługujecie. To jest
+niezależne od&nbsp;powodów dla których robicie to inaczej. Jeśli wybieracie
+inny sposób dla wygody, jest to SaaSS. Jeśli dlatego, że&nbsp;nie możecie
+dostać wolnych programów lub&nbsp;wymaganego sprzętu, to też SaaSS.</p>
+
+<h3>Używanie SaaSS a&nbsp;uruchamianie niewolne oprogramowanie</h3>
 
 <p>Serwery SaaSS wyrywają użytkownikom kontrolę nawet bardziej nieubłaganie niż
 oprogramowanie własnościowe. Oprogramowanie własnościowe dostarcza
@@ -140,12 +159,12 @@ użytkownik ogląda i&nbsp;kiedy. Angry Birds zgłasza historię geolokacji
 użytkownika.</p>
 
 <p>W&nbsp;przeciwieństwie do&nbsp;oprogramowania własnościowego, SaaSS
-nie&nbsp;musi ukrywać kodu, który pozyskuje dane użytkownika. To użytkownik
-musi wysłać swoje dane na&nbsp;serwer aby&nbsp;mogły zostać
-przetworzone. Efekt tego jest taki sam jak spyware: operator serwera
-pozyskuje dane, bez&nbsp;specjalnego wysiłku dzięki naturze SaaSS. Amy Webb,
-która nie miała zamiaru umieszczać zdjęć swojej córki popełniła błąd
-używając SaaSS (Instagram) do&nbsp;edycji zdjęć. W&nbsp;końcu <a
+nie&nbsp;musi ukrywać kodu, który pozyskuje dane użytkownika. Struktura
+wymaga, aby&nbsp;użytkownik wysłał swoje dane na&nbsp;serwer aby&nbsp;użyć
+usługi. Efekt tego jest taki sam jak spyware: operator serwera pozyskuje
+dane, bez&nbsp;specjalnego wysiłku. Amy Webb, która nie miała zamiaru
+umieszczać zdjęć swojej córki popełniła błąd używając SaaSS (Instagram)
+do&nbsp;edycji zdjęć. W&nbsp;końcu <a
 href="https://slate.com/technology/2013/09/privacy-facebook-kids-dont-post-photos-of-your-kids-on-social-media.html">wyciekły
 stamtąd</a>.</p>
 
@@ -172,9 +191,22 @@ zastrzeżonej z&nbsp;uniwersalnymi tylnymi drzwiami: ktoś ma możliwość
 aby&nbsp;potajemnie zmienić sposób, w&nbsp;który się dokonują obliczenia
 użytkownika.</p>
 
-<p>Dlatego, SaaSS jest równoważne z&nbsp;uruchamianiem oprogramowania
-własnościowego ze&nbsp;spyware i&nbsp;uniwersalnymi backdoorami. Daje to
-operatorowi serwera niesłuszną władzę nad&nbsp;użytkownikiem, i&nbsp;tej
+<p>Jest powszechne, aby&nbsp;nie-sługi (<em>ang. dis-services, gra słów
+na&nbsp;pojęciu usługi, która nie służy</em>) SaaSS pobierały miesięczną
+opłatę za&nbsp;ich użytkowanie. Zwykle jedna witryna SaaSS nie zastępuje
+innej, więc&nbsp;jeśli użytkownicy staną się niezadowoleni z&nbsp;jednego
+dostawcy nie-sługi, to nie jest łatwo zmienić na&nbsp;inną. Gdy użytkownicy
+się uzależnią od&nbsp;jednej to <a
+href="https://www.theguardian.com/business/2023/nov/05/cloud-service-provider-consumer-prices-netflix-microsoft">może
+do&nbsp;woli wyciskać użytkowników małymi podwyżkami, które się
+dodają</a>. Postrzegamy brak wolności wynikający z&nbsp;SaaSS jako gorszy
+niż koszty pieniężne, ale&nbsp;gdy nie-sługa ma nam nóż na&nbsp;gardle,
+koszty mogą być dotkliwe. Więc&nbsp;nawet użytkownicy którzy patrzą tylko
+na&nbsp;wyniki finansowe powinni wystrzegać się SaaSS.</p>
+
+<p>SaaSS jest równoważne z&nbsp;uruchamianiem oprogramowania własnościowego
+ze&nbsp;spyware i&nbsp;uniwersalnymi backdoorami. Daje to operatorowi
+serwera niesłuszną władzę nad&nbsp;użytkownikiem, i&nbsp;tej niesłusznej
 władzy musimy stawiać opór.</p>
 
 <h3>SaaSS i&nbsp;SaaS</h3>
@@ -279,18 +311,19 @@ na&nbsp;serwerze na&nbsp;którym nie macie kontroli, zamiast na&nbsp;własnym
 komputerze, jest SaaSS.</p>
 
 <p>Odrzucanie SaaSS nie oznacza odmawiania korzystania z&nbsp;jakichkolwiek
-serwerów utrzymywanych przez osoby inne niż Wy. SaaS nie&nbsp;dotyczy
-większości serwerów, ponieważ&nbsp;praca jaką na&nbsp;nich wykonujemy jest
-jakimś rodzajem komunikacji, a&nbsp;nie&nbsp;jest naszym prywatnym
-przetwarzaniem.</p>
+serwerów utrzymywanych przez osoby inne niż Wy. SaasS nie&nbsp;dotyczy
+większości serwerów, ponieważ&nbsp;praca jaka wykonują to komunikacja
+z&nbsp;odwiedzającymi witrynę, a&nbsp;nie prywatne przetwarzanie dla
+odwiedzających.</p>
 
 <p>Pierwotnym pomysłem dla serwerów sieciowych nie&nbsp;było przetwarzanie
-danych, lecz&nbsp;publikowanie informacji. Do&nbsp;dzisiaj większość witryn
-internetowych właśnie to robi i&nbsp;nie&nbsp;dotyczy to problemu SaaSS,
-ponieważ&nbsp;dostęp do&nbsp;opublikowanych przez kogoś informacji
-nie&nbsp;jest przetwarzaniem naszych danych. Nie jest to też prowadzenie
-bloga lub&nbsp;korzystamy serwisu micro-blogowego jak Twitter
-czy&nbsp;StatusNet. (Te usługi mogą, lub&nbsp;nie, mieć inne problemy,
+danych dla was, odwiedzających, lecz&nbsp;publikowanie informacji dla
+odwiedzających. Do&nbsp;dzisiaj większość witryn internetowych właśnie to
+robi i&nbsp;nie&nbsp;dotyczy to problemu SaaSS, ponieważ&nbsp;dostęp
+do&nbsp;opublikowanych przez kogoś informacji nie&nbsp;jest przetwarzaniem
+naszych danych. Nie jest to też prowadzenie bloga lub&nbsp;korzystania
+z&nbsp;serwisu micro-blogowego jak Mastodon czy&nbsp;StatusNet,
+czy&nbsp;Ex-Twitter. (Te usługi mogą, lub&nbsp;nie, mieć inne problemy,
 w&nbsp;zależności od&nbsp;szczegółów.) Tak samo w&nbsp;przypadku
 komunikacji, która nie ma prywatności za&nbsp;cel, typu grupy czatowe.</p>
 
@@ -303,8 +336,7 @@ które byłyby SaaSS.</p>
 jeszcze inne zagadnienia etyczne, które dotyczą usług. Przykładowo Facebook
 wymaga używania niewolnego JavaScript; daje zwodzące poczucie prywatności
 gdy w&nbsp;rzeczywistości kusi ich, aby&nbsp;dzielili swoje życie
-z&nbsp;Facebookiem. Są to ważne kwestie, odmienne od&nbsp;zagadnienia SaaSS.
-</p>
+z&nbsp;Facebookiem. Są to ważne kwestie, odrębne od&nbsp;zagadnienia SaaSS.</p>
 
 <p>Usługi takie jak wyszukiwarki internetowe zbierają dane z&nbsp;sieci
 i&nbsp;pozwalają nam je zbadać. Oglądanie tych zbiorów danych nie&nbsp;jest
@@ -323,14 +355,6 @@ pieniądze i&nbsp;dane osobowe (począwszy od&nbsp;imienia).</p>
 nie są same w&nbsp;sobie SaaSS, ponieważ&nbsp;zadaniem repozytorium jest
 publikowanie dostarczonych danych.</p>
 
-<p>Używanie wspólnych serwerów przy grupowych projektach nie jest SaaSS, gdyż
-przetwarzanie nie&nbsp;jest Wasze własne. Przykładowo jeśli edytujemy strony
-na&nbsp;Wikipedii, nie&nbsp;przetwarzamy swoich danych; współpracujemy
-w&nbsp;przetwarzaniu danych Wikipedii. Wikipedia ma kontrolę
-nad&nbsp;własnymi serwerami, ale&nbsp;organizacje tak jak i&nbsp;osoby
-prywatne natykają się na&nbsp;problem SaaSS gdy przetwarzają swoje dane
-na&nbsp;czyichś serwerach.</p>
-
 <p>Niektóre strony oferują wielorakie usługi, i&nbsp;jeśli jedna nie&nbsp;jest
 SaaSS, druga może nim być. Dla przykładu głównym celem Facebooka jest
 stworzenie portalu społecznościowego i&nbsp;nie&nbsp;jest to SaaSS;
@@ -343,25 +367,30 @@ go do&nbsp;przetwarzania zdjęcia już jest SaaSS.</p>
 <p>Przykład Google Docs pokazuje jak skomplikowane może być oszacowanie jednej
 usługi. Umożliwia edycję dokumentu przez uruchamianie dużego <a
 href="/philosophy/javascript-trap.html">niewolnego programu JavaScript</a>,
-co jest oczywistym złem. Jednakże, udostępnia API do&nbsp;wysyłania
-i&nbsp;pobierania dokumentów w&nbsp;standardowych formatach. Edytor będący
-wolnym oprogramowaniem może to zrobić przez ten API. Używanie w&nbsp;ten
+co jest oczywistym złem, ale&nbsp;nie SaaSS. Jednakże, udostępnia API
+do&nbsp;wysyłania i&nbsp;pobierania dokumentów w&nbsp;standardowych
+formatach. Edytor będący wolnym oprogramowaniem może to zrobić przez ten
+API. (Nie wiemy czy&nbsp;jest możliwe utworzenie konta na&nbsp;Google Docs
+bez&nbsp;uruchamiania niewolnego kodu JavaScript.) Używanie w&nbsp;ten
 sposób nie jest SaaSS, ponieważ&nbsp;Google Docs jest spłaszczane
-do&nbsp;repozytorium. Udostępnianie firmie wszystkie swoje dane jest złe,
-ale&nbsp;to kwestia prywatności, nie SaaSS; poleganiu na&nbsp;usłudze
-aby&nbsp;mieć dostęp do&nbsp;swoich danych jest złe, ale&nbsp;to kwestia
-ryzyka, nie SaaSS. Z&nbsp;drugiej strony, używanie usługi do&nbsp;konwersji
-formatu <em>jest</em> SaaSS, ponieważ&nbsp;jest to coś co moglibyście sami
-zrobić uruchamiając stosowny program (miejmy nadzieję, że&nbsp;wolny)
-na&nbsp;swoim komputerze.</p>
+do&nbsp;prostego repozytorium. Udostępnianie firmie wszystkie swoje dane
+jest złe, ale&nbsp;to kwestia prywatności, nie SaaSS; poleganie
+na&nbsp;usłudze aby&nbsp;mieć dostęp do&nbsp;swoich danych jest złe,
+ale&nbsp;to kwestia ryzyka, nie SaaSS.</p>
+
+<p>Z&nbsp;drugiej strony, używanie usługi Google Docs do&nbsp;konwersji formatu
+<em>jest</em> SaaSS, ponieważ&nbsp;jest to coś co moglibyście sami zrobić
+uruchamiając stosowny program (miejmy nadzieję, że&nbsp;wolny) na&nbsp;swoim
+komputerze.</p>
 
 <p>Używanie Google Docs przez wolny edytor jest oczywiście rzadkie. Najczęściej
-ludzie używają go przez niewolny program JavaScript, które jest równie złe
-jak każdy inny niewolny program. To może też być SaaSS, ale&nbsp;to zależy
-od&nbsp;tego jaka część edycji się dokonuje w&nbsp;programie JavaScript,
-a&nbsp;jaka część na&nbsp;serwerze. Nie wiemy, ale&nbsp;ponieważ SaaSS
-i&nbsp;oprogramowanie własnościowe podobnie krzywdzą użytkowników, nie
-musimy wiedzieć.</p>
+ludzie edytują dokumenty zawarte w&nbsp;Google Docs za&nbsp;pomocą
+niewolnego programu JavaScript, co jest równie złe jak każdy inny niewolny
+program. To może też być SaaSS, ale&nbsp;to zależy od&nbsp;tego jaka część
+edycji się dokonuje w&nbsp;programie JavaScript, a&nbsp;jaka część
+na&nbsp;serwerze. Nie wiemy, ale&nbsp;ponieważ SaaSS i&nbsp;oprogramowanie
+własnościowe podobnie krzywdzą użytkowników, możemy dokonać oceny moralnej
+całej sytuacji bez&nbsp;wiedzy która cześć jest która.</p>
 
 <p>Publikowanie czegoś przez repozytorium utrzymywane przez kogoś innego nie
 jest problemem prywatności, ale&nbsp;publikowanie czegoś przez Google Docs
@@ -379,7 +408,7 @@ i&nbsp;wiele innych czynności sieciowych. W&nbsp;danym kontekście, autor
 piszący &bdquo;chmura&rdquo; (jeśli jest osobą techniczną) ma coś
 konkretnego na&nbsp;myśli, ale&nbsp;zwykle nie wyjaśnia, że&nbsp;w innych
 artykułach termin ma inne konkretne znaczenia. Termin powoduje,
-że&nbsp;ludzie uogólniają o praktykach, o których należy pomyśleć odrębnie.</p>
+że&nbsp;ludzie uogólniają o praktykach, o których należy ocenić odrębnie.</p>
 
 <p>Jeśli &bdquo;przetwarzanie w&nbsp;chmurze&rdquo; ma znaczenie, nie jest to
 sposób przetwarzania danych, a&nbsp;raczej podejścia do&nbsp;naszego
@@ -409,6 +438,52 @@ ale&nbsp;to zagadnienie odrębne od&nbsp;SaaSS.</p>
 <p>Ten rodzaj wynajmu serwera czasami nazywa się &bdquo;IaaS&rdquo;,
 ale&nbsp;tamten termin pasuje do&nbsp;struktury konceptów, która
 bagatelizuje zagadnienia, na&nbsp;których nam zależy.</p>
+
+<h3>Kiedy użytkownik jest wspólnotą lub&nbsp;organizacją</h3>
+
+<p>Dotychczas opisywaliśmy jak SaaSS dotyczy przetwarzania dla osoby
+indywidualnej. Dla tego przypadku dość dokładnie wyjaśniliśmy pojęcie
+SaaSS. Ale&nbsp;zagadnienie SaaSS też dotyczy przetwarzania grupowego, które
+może być nieformalne (tak jak to często bywa z&nbsp;rozwijaniem wolnego
+programu) lub&nbsp;formalne (jak instytucja charytatywna typu FSF
+czy&nbsp;firma). Pojęcie jest w&nbsp;zasadzie to samo, ale&nbsp;nie
+wyjaśniliśmy wszystkich warunków brzegowych.</p>
+
+<p>Oto niektóre granice, które wytyczyliśmy dotychczas.</p>
+
+<p>Przetwarzanie zbiorowe zapewne ma witryny internetowe, które będą
+na&nbsp;jakimś serwerze sieciowym. To jak serwer traktuje odwiedzających
+porusza typowe zagadnienia moralne: jeśli wysyła niewolny JavaScript to
+niesprawiedliwość, a&nbsp;jeśli oferuje robić przetwarzanie
+za&nbsp;odwiedzających to jest to SaaSS.</p>
+
+<p>Jednakże same działania serwera mogą też poruszyć zagadnienie SaaSS ze
+wspólnotą jako ofiarą. Serwery często oferują odwiedzającym sposób,
+aby&nbsp;przeszukać strony. Jak to jest wdrożone? Jeśli wspólnota uruchamia
+wolny program na&nbsp;własnym komputerze, aby&nbsp;znaleźć pasujące
+fragmenty tekstu, to wspólnota ma nad&nbsp;tym kontrolę, jak
+powinna. Ale&nbsp;jeśli zapyta Google (czy innej wyszukiwarki) gdzie jest
+pasujący tekst i&nbsp;wyświetla wyniki, to wspólnota uzależniła się
+od&nbsp;SaaSS i&nbsp;oddała swoją wolność.</p>
+
+<p>Używanie wspólnych serwerów przy pracy nad&nbsp;grupowymi projektami nie
+jest SaaSS, gdyż przetwarzanie nie&nbsp;jest Wasze własne&nbsp;&ndash; jest
+to przetwarzanie projektu. Przykładowo jeśli edytujemy strony
+na&nbsp;Wikipedii, nie&nbsp;przetwarzamy swoich danych; współpracujemy
+w&nbsp;przetwarzaniu danych Wikipedii. Wikipedia ma kontrolę
+nad&nbsp;własnymi serwerami, ale&nbsp;organizacje tak jak i&nbsp;osoby
+prywatne natykają się na&nbsp;problem SaaSS gdy przetwarzają swoje dane
+na&nbsp;czyichś serwerach.</p>
+
+<p>Używanie prostego repozytorium nie jest SaaSS ponieważ&nbsp;większość pracy
+(w przeciwieństwie do&nbsp;dystrybucji) jest na&nbsp;komputerach osób
+wnoszących wkład. Jednakże jeśli repozytorium zaczyna robić inne
+przetwarzanie, jak uruchamianie testów, to zaczyna przekraczać granicę. Gdy
+użytkownicy dodają swój wkład do&nbsp;projektu, to przetwarzanie jest dla
+projektu, a&nbsp;nie osoby wnoszącej wkład. Może to być SaaSS dla
+projektu. Jednakże, jeśli testowanie znaczy uruchamianie programów, które
+projekt rozwija, nie jest to już SaaSS ponieważ&nbsp;projekt ma kontrolę
+nad&nbsp;krytycznym oprogramowaniem, które jest uruchamiane.</p>
 
 <h3>Radzenie sobie z&nbsp;problemem SaaSS</h3>
 
@@ -468,8 +543,8 @@ nie może zrozumieć</a>.</p>
 
 <div class="infobox extra" role="complementary">
 <hr />
-<p>Pierwsza wersja opublikowana w&nbsp;<cite><a
-href="https://bostonreview.net/articles/richard-stallman-free-software-drm/">Boston
+<p>Pierwsza wersja tego artykułu została opublikowana w&nbsp;<cite><a
+href="https://www.bostonreview.net/articles/what-does-that-server-really-serve/">Boston
 Review</a></cite>.</p>
 </div>
 </div>
@@ -534,8 +609,8 @@ href="/server/standards/README.translations.html">stronie tłumaczeń</a>.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2010, 2013, 2015, 2016, 2018, 2020, 2021, 2022 Richard
-Stallman</p>
+<p>Copyright &copy; 2010, 2013, 2015, 2016, 2018, 2020, 2021, 2023, 2024
+Richard Stallman</p>
 
 <p>Ta strona jest dostępna na&nbsp;<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.pl">licencji
@@ -546,13 +621,14 @@ Creative Commons Uznanie autorstwa&nbsp;&ndash; Bez&nbsp;utworów zależnych
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
-Tłumaczenie: Joanna Matuszczyk 2010, Jan Owoc 2013, 2014, 2015, Michał
-Walenciak 2010; poprawki: Jan Owoc 2010, 2011, 2021, Jan Wieremjewicz 2010.</div>
+Tłumaczenie: Joanna Matuszczyk 2010, Jan Owoc 2013, 2014, 2015, 2023, Michał
+Walenciak 2010; poprawki: Jan Owoc 2010, 2011, 2021, 2024, Jan Wieremjewicz
+2010.</div>
 
 <p class="unprintable"><!-- timestamp start -->
 Aktualizowane:
 
-$Date: 2023/02/26 13:38:06 $
+$Date: 2024/05/05 15:34:39 $
 
 <!-- timestamp end -->
 </p>

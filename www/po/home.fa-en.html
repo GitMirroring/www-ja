@@ -1,6 +1,7 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
    <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
 --><!--#set var="DISTRO" value="$1"
 --><!--#else --><!--#set var="DISTRO" value="trisquel"
@@ -200,6 +201,8 @@ video track a[href] { color: white; }
 specifically to give its users freedom.  What is GNU, and what freedom
 is at stake?</p>
 
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
 <div id="home">
 <div class="first-column" role="article">
 
@@ -428,6 +431,11 @@ project.</p>
 
 <div class="second-column" role="complementary">
 
+<p class="c" style="margin-top: 2.3em"><a href="https://snowflake.torproject.org/">
+<img style="width:12em; height:auto"
+     src="/graphics/snowflake-purple.png" 
+     alt="Help people bypass censorship. Run Snowflake!" /></a></p>
+
 <div id="franklin" class="emph-box color1">
 <blockquote>
 <p><i>As we enjoy great advantages from the inventions of others, we should be 
@@ -438,7 +446,7 @@ should do freely and generously.</i><br /> &mdash;Benjamin Franklin</p>
 
 <div id="giving-guide" class="emph-box color2">
 <p>This year, choose Freedom as a gift. <strong><a 
-href="https://www.fsf.org/givingguide/v13/">
+href="https://www.fsf.org/givingguide/v14/">
 Ethical Tech Giving Guide</a></strong></p>
 </div>
 
@@ -449,15 +457,7 @@ ways that are friendly, welcoming and kind. See the
 GNU Kind Communications Guidelines</a>.</p>
 </div>
 
-<div id="irc" class="emph-box color1">
-<p><strong>GNU and FSF move official IRC channels to Libera.Chat
-network.  Read the full
-<a href="https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00005.html">announcement</a></strong>
-and the follow-up
-<strong><a href="https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00007.html">update</a></strong>.</p>
-</div>
-
-<div id="Flashes" class="emph-box color2">
+<div id="Flashes" class="emph-box color1">
 <h3><a href="https://planet.gnu.org/">Planet GNU</a>
 <a href="https://planet.gnu.org/rss20.xml"><img src="/feed-icon-10x10.png"
 alt="RSS Feed" /></a></h3>
@@ -466,7 +466,7 @@ alt="RSS Feed" /></a></h3>
 </div>
 </div>
 
-<div id="Action" class="emph-box color1">
+<div id="Action" class="emph-box color2">
 <h3>Take Action</h3>
 
 <ul>
@@ -483,7 +483,7 @@ Copilot Watch Group</a>.</li>
 <p class="back"><a href="/server/takeaction.html">More action items</a></p>
 </div>
 
-<div id="priority" class="emph-box color2">
+<div id="priority" class="emph-box color1">
 <p><strong>Can you help GNU with any of these projects?</strong></p>
 <ul>
   <li><a 
@@ -498,13 +498,13 @@ page to be created which will initially contain a link to /help/music-subtractio
 </ul>
 </div>
 
-<div class="emph-box color1">
+<div class="emph-box color2">
 <p id="long-term"><strong>Can you contribute to any of
 the <a href="//www.fsf.org/campaigns/priority-projects/">long-term 
 high priority projects</a>?</strong></p>
 </div>
 
-<div id="unmaint" class="emph-box color2">
+<div id="unmaint" class="emph-box color1">
 <p><strong>Can you help <a
 href="/server/takeaction.html#unmaint">maintain a GNU package</a>? 
 These packages are looking for maintainers:</strong></p>
@@ -512,8 +512,9 @@ These packages are looking for maintainers:</strong></p>
 <li><span class="gnun-split"></span>
   <a href="/software/cfengine/">cfengine</a>,
   <a href="/software/halifax/">halifax</a>,
-  <a href="/software/mcron/">mcron</a>,
-  <a href="/software/quickthreads/">quickthreads</a><span class="gnun-split"></span></li>
+  <a href="/software/quickthreads/">quickthreads</a>,
+  <a href="/software/guile-sdl/">guile-sdl</a>,
+  <a href="/software/superopt/">superopt</a><span class="gnun-split"></span></li>
 </ul>
 
 <p>Also, these packages are looking for co-maintainers:</p>
@@ -530,7 +531,7 @@ These packages are looking for maintainers:</strong></p>
 <p>See the package web pages for more information.</p>
 </div>
 
-<div id="blurb" class="emph-box color1">
+<div id="blurb" class="emph-box color2">
 <p><strong><a href="/software/recent-releases.html">Recent GNU
 releases</a></strong></p>
 
@@ -613,7 +614,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2023/01/22 13:00:18 $
+$Date: 2023/12/14 06:30:49 $
 <!-- timestamp end -->
 </p>
 </div>

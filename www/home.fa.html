@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/header.fa.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.99 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
@@ -9,7 +9,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="trisquel"
+<!--#set var="DISTRO" value="dragora"
 -->
 <!--#endif -->
 
@@ -217,15 +217,6 @@ video track a[href] { color: white; }
 <p class="no-display">گنو تنها سیستم‌عاملی است که مشخصا با هدف اهدای آزادی به کاربرانش توسعه داده
 شده است.  گنو چیست، و پای چه آزادی‌ای در میان است؟</p>
 
-<p>
-  <a href="/gnu40/">
-  <img style="display: block;
-              max-width: 95%; max-height: 6.5em;
-              margin-left: auto; margin-right: auto;"
-       src="/gnu40/GNU40_HM_banner.png"
-       alt="40th GNU Anniversary Hacker Meeting"/></a>
-</p>
-
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.fa.html" -->
 <div id="home">
@@ -233,17 +224,32 @@ video track a[href] { color: white; }
 
 <div style="margin: 2.3em auto 0" class="c">
 
-<!--#comment text="Please change the URLs of embedded resources from
-https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
+<!-- Please change the URLs of embedded resources from
+https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684) -->
 <video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"  type="video/mp4" />
-<track kind="subtitles" label="انگلیسی" srclang="en" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt" default="default" />
-<track kind="subtitles" label="اسپانیایی" srclang="es" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt" />
-<track kind="subtitles" label="فرانسوی" srclang="fr" src="/server/banners/escape-to-freedom_fr.vtt" />
-<track kind="subtitles" label="چینی" srclang="zh" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm"
+  type="video/webm" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"
+  type="video/ogg" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"
+  type="video/mp4" />
+<track kind="subtitles" label="انگلیسی" srclang="en"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt"
+  default="default" />
+<track kind="subtitles" label="Czech" srclang="cs"
+  src="/server/banners/escape-to-freedom_cs.vtt" />
+<track kind="subtitles" label="اسپانیایی" srclang="es"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt"
+/>
+<track kind="subtitles" label="فرانسوی" srclang="fr"
+  src="/server/banners/escape-to-freedom_fr.vtt" />
+<track kind="subtitles" label="چینی" srclang="zh"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt"
+/>
 </video>
 </div>
 
@@ -273,12 +279,12 @@ href="https://www.fsf.org/blogs/community/help-others-find-free-software-watch-a
 <div class="screenshot">
 
  <!--#if expr="$DISTRO = dragora" -->
-<a href="/distros/screenshots/dragora-ice.png"><img
+<a href="/distros/screenshots/dragora-tde.jpg"><img
    width="512" height="288"
-   src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[عکس صفحه دراگورا&nbsp;۳.۰-بتا۱ با مدیر پنجره IceWM]&nbsp;" /></a>
-<p><small><a href="https://dragora.org/en/index.html"> دراگورا‌۳.۰-بتا۱</a> با
-مدیر پنجره شخصی‌سازی شده <a href="https://ice-wm.org/"> IceWM</a></small></p>
+   src="/distros/screenshots/dragora-tde-medium.jpg"
+   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta2 with TDE desktop]&nbsp;" /></a>
+<p><small><a href="https://dragora.org/index.html"> Dragora&nbsp;3.0-beta2</a>
+with <a href="https://www.trinitydesktop.org/">TDE</a> desktop</small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
@@ -336,9 +342,9 @@ href="https://www.libreoffice.org/">لیبره‌آفیس</a>.</small></p>
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
    width="128" height="72"
-   src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[عکس صفحه دراگورا&nbsp;۳.۰-بتا۱ با مدیر پنجره IceWM]&nbsp;" /></a>
-  <p><small>دراگورا / IceWM</small></p>
+   src="/distros/screenshots/dragora-tde-thumb.jpg"
+   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta2 with TDE desktop]&nbsp;" /></a>
+  <p><small>Dragora / TDE</small></p>
  </div>
 
  <div>
@@ -465,14 +471,14 @@ href="/gnu/gnu-linux-faq.html">آن را به اشتباه، &laquo;لینوکس
 <p class="c" style="margin-top: 2.3em"><a href="https://snowflake.torproject.org/">
 <img style="width:12em; height:auto"
      src="/graphics/snowflake-purple.png" 
-     alt="Help people bypass censorship. Run Snowflake!" /></a></p>
+     alt="با اجرای برنامهٔ Snowflake به مردم کمک کنید سانسور را دور بزنند." /></a></p>
 
-<div id="franklin" class="emph-box color1">
-<blockquote>
-<p><i>همانطور که از مزایای بی‌پایان اختراعات دیگران بهره‌مند می‌شویم، باید
-خرسندانه از هر فرصتی برای خدمت به دیگران با اختراعات خود نیز استفاده کنیم، و
-این کار را آزادانه و سخاوتمندانه انجام دهیم.</i><br /> &mdash;بنجامین فرانکلین</p> 
-</blockquote> 
+<div id="giving-guide" class="emph-box color1">
+<p>This year, <a
+href="https://www.fsf.org/blogs/community/2024-ethical-tech-giving-guide">
+choose Freedom as a gift</a>. <strong><a
+href="https://www.fsf.org/givingguide/v14/"> Ethical Tech Giving
+Guide</a></strong></p>
 </div>
 
 <div id="kind-comm" class="emph-box color2">
@@ -535,7 +541,9 @@ href="//www.fsf.org/campaigns/priority-projects/">پروژه‌های بلندم
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
 href="/software/halifax/">halifax</a>, <a
-href="/software/quickthreads/">quickthreads</a></li>
+href="/software/quickthreads/">quickthreads</a>, <a
+href="/software/guile-sdl/">guile-sdl</a>, <a
+href="/software/superopt/">superopt</a></li>
 </ul>
 
 <p>همچنین، این بسته‌ها نیاز به سرپرستان مشترک (co-maintainers) دارند:</p>
@@ -636,7 +644,7 @@ href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p><span dir="ltr">Copyright &copy; 1996-2023 <a href="http://www.fsf.org">Free
+<p><span dir="ltr">Copyright &copy; 1996-2024 <a href="http://www.fsf.org">Free
 Software Foundation</a>, Inc.</span></p>
 
 <p>این صفحه تحت <a rel="license"
@@ -652,7 +660,7 @@ href="http://creativecommons.org/licenses/by-nd/4.0/deed.fa">پروانهٔ کر
 <p class="unprintable"><!-- timestamp start -->
 آخرین به‌روزرسانی:
 
-$Date: 2023/04/16 00:30:31 $
+$Date: 2024/11/30 12:30:36 $
 
 <!-- timestamp end -->
 </p>

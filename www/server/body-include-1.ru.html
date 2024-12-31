@@ -1,30 +1,55 @@
 
 <!-- start of server/body-include-1.html -->
 <div id="top">
-<a class="skip" href="#content"><b>Перейти к тексту</b></a>
+<p><a class="skip" href="#content"><b>Перейти к тексту</b></a></p>
+</div>
+<!--#set var='fr_url'
+ value='https://my.fsf.org/donate?mtm_campaign=fall24&amp;mtm_source=banner'
+ -->
+<!--#set var="fr_link" value='<a href="$fr_url">' -->
+<!--#set
+   var='a_close' value='</a>' -->
+<!--#set
+   var='span_close' value='</span>' -->
+<!--#set
+   var="d_val" value='<span class="percentage">$d_value</span>' -->
+<!--#set 
+   var='span_goal' value='<span class="goal">' -->
+<div id='fundraiser'>
+  <div class="message">
+    <p class="headline"><b>Строй лучший мир с нами!</b></p>
+    <p><!--#echo encoding='none' var='fr_link' -->
+Не проходите мимо. Мы строим лучший мир свободными программами с 1985
+года. Сегодня мы просим вас о поддержке. Только с вашей помощью ФСПО сможет
+оставаться краеугольным камнем самого честного цифрового общества! Помогите
+нам собрать 400&nbsp;000$ к 31 декабря.<!--#echo encoding='none'
+      var='a_close' -->
+</p>
+    <p class="button"><!--#echo encoding='none'
+      var='fr_link' -->
+Пожертвовать
+    <!--#echo
+      encoding='none' var='a_close' -->
+</p>
+    <div style="clear: both"></div>
+  </div>
+  <!-- .message -->
+<div class="progress">
+    <div class="progress-bar"><!--#echo encoding='none' var="d_val" -->
+</div>
+    
+    <!--#if expr="yes != $hide_goal" -->
+<!--#echo encoding='none' var='span_goal' -->
+400&nbsp;000$
+
+<!--#echo encoding='none' var='span_close' -->
+<!--#endif -->
+</div>
+<!-- .progress -->
 </div>
 
-<div id="fsf-frame" role="complementary">
-<form id="fssbox" action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
-      method="post">
- <div>
-  <input name="postURL" type="hidden" value="" /> <input type="hidden"
-name="group[25]" value="1" /> <input name="cancelURL" type="hidden"
-value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" /> <input
-name="_qf_default" type="hidden" value="Edit:cancel" />
-  <label for="frmEmail">
-   &ldquo;<a href="//www.fsf.org/fss">Сторонник свободных программ</a>&rdquo;:
-  </label>
-  <input type="text" id="frmEmail" name="email-Primary" size="18"
-maxlength="80" value="адрес электронной почты" onfocus="this.value=''"/>
-<input type="submit" name="_qf_Edit_next" value="Подписка" />
- </div>
-</form>
-
-<div id="join-fsf" class="button"><a
-href="https://www.fsf.org/associate/support_freedom?referrer=4052">Присоединяйтесь&nbsp;к&nbsp;ФСПО!</a>
-</div>
-</div>
+<!-- #fundraiser -->
+<div style="clear: both"></div>
 
 <div id="header" role="banner">
 <p id="gnu-banner">
@@ -40,7 +65,6 @@ href="https://www.fsf.org/associate/support_freedom?referrer=4052">Присое�
   <a href="//www.gnu.org/cgi-bin/estseek.cgi">
   <img id="search-icon" height="30" width="30"
        src="/graphics/icons/search.png"
-       title="Поиск по сайту"
        alt="&nbsp;[Поиск по www.gnu.org]&nbsp;" /></a>
  </div>
 
@@ -49,12 +73,13 @@ href="https://www.fsf.org/associate/support_freedom?referrer=4052">Присое�
   <a href="#language-container">
   <img id="language-icon" height="30" width="37"
        src="/graphics/icons/translations.png"
-       title="Языки"
        alt="&nbsp;[Другие языки]&nbsp;" /></a>
  </div>
 
 <!--#endif -->
 </div>
+<!-- #switches -->
 </div>
 
+<!-- #header -->
 <!-- end of server/body-include-1.html -->

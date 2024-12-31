@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <title>Frequently Asked Questions about the GNU GPL v2.0
 - GNU Project - Free Software Foundation</title>
@@ -397,12 +397,6 @@ encoding='none' var='CLOSE' --></li>
     <li><a href="#SwitchToLGPL" id="TOCSwitchToLGPL">If so, is there any
     chance I could get a license of your program under the Lesser GPL?</a></li>
   
-    <li><a href="#WillYouMakeAnException"
-    id="TOCWillYouMakeAnException">Using a certain GNU program under the
-    GPL does not fit our project to make proprietary software.  Will you
-    make an exception for us?  It would mean more users of that
-    program.</a></li>
-  
     <li><a href="#IfInterpreterIsGPL" id="TOCIfInterpreterIsGPL">If a
     programming language interpreter is released under the GPL, does that
     mean programs written to be interpreted by it must be under
@@ -434,7 +428,13 @@ encoding='none' var='CLOSE' --></li>
     <li><a href="#GPLInProprietarySystem"
     id="TOCGPLInProprietarySystem">I'd like to incorporate GPL-covered
     software in my proprietary system.  Can I do this?</a></li>
-  
+
+    <li><a href="#WillYouMakeAnException"
+    id="TOCWillYouMakeAnException">Using a certain GNU program under the
+    GPL does not fit our project to make proprietary software.  Will you
+    make an exception for us?  It would mean more users of that
+    program.</a></li>
+
     <li><a href="#GPLWrapper" id="TOCGPLWrapper">I'd like to
     incorporate GPL-covered software in my proprietary system.  Can I
     do this by putting a &ldquo;wrapper&rdquo; module, under a
@@ -990,8 +990,8 @@ with the program FOO:</p>
     GNU General Public License for more details.
 </p><p>
     You should have received a copy of the GNU General Public License
-    along with this program; if not, write to the Free Software
-    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+    along with this program; if not, see
+    &lt;<a href="https://www.gnu.org/licenses/">https://www.gnu.org/licenses/</a>&gt;.
 </p>
  
 <p>Linking ABC statically or dynamically with other modules is making
@@ -1712,6 +1712,31 @@ program plus another program, side by side, their rights will be
 clear.
 </p></dd>
 
+<dt><b><a href="#TOCWillYouMakeAnException"
+  id="WillYouMakeAnException">Using a certain GNU program under the
+  GPL does not fit our project to make proprietary software.  Will you
+  make an exception for us?  It would mean more users of that
+  program.</a></b></dt>
+
+<dd>
+Sorry, we don't make such exceptions.  It would not be right.
+<p>
+Maximizing the number of users is not our aim.  Rather, we are trying
+to give the crucial freedoms to as many users as possible.  In
+general, proprietary software projects hinder rather than help the
+cause of freedom.</p>
+<p>
+We do occasionally make license exceptions to assist a project which
+is producing free software under a license other than the GPL.
+However, we have to see a good reason why this will advance the cause
+of free software.</p>
+<p>
+We also do sometimes change the distribution terms of a package, when
+that seems clearly the right way to serve the cause of free software;
+but we are very cautious about this, so you will have to show us very
+convincing reasons.
+</p></dd>
+
 <dt><b><a href="#TOCGPLWrapper" id="GPLWrapper"> I'd like to
 incorporate GPL-covered software in my proprietary system.  Can I do
 this by putting a &ldquo;wrapper&rdquo; module, under a GPL-compatible
@@ -2068,31 +2093,6 @@ basis.  There is a <a href="/licenses/why-not-lgpl.html">
 long explanation</a> of how we judge the question.
 </p></dd>
 
-<dt><b><a href="#TOCWillYouMakeAnException"
-  id="WillYouMakeAnException">Using a certain GNU program under the
-  GPL does not fit our project to make proprietary software.  Will you
-  make an exception for us?  It would mean more users of that
-  program.</a></b></dt>
-
-<dd>
-Sorry, we don't make such exceptions.  It would not be right.
-<p>
-Maximizing the number of users is not our aim.  Rather, we are trying
-to give the crucial freedoms to as many users as possible.  In
-general, proprietary software projects hinder rather than help the
-cause of freedom.</p>
-<p>
-We do occasionally make license exceptions to assist a project which
-is producing free software under a license other than the GPL.
-However, we have to see a good reason why this will advance the cause
-of free software.</p>
-<p>
-We also do sometimes change the distribution terms of a package, when
-that seems clearly the right way to serve the cause of free software;
-but we are very cautious about this, so you will have to show us very
-convincing reasons.
-</p></dd>
-
 <dt><b><a href="#TOCVersionTwoOrLater" id="VersionTwoOrLater">Why
 should programs say &ldquo;Version 2 of the GPL or any later
 version&rdquo;?</a></b></dt>
@@ -2374,13 +2374,21 @@ library.  Which implies that:</p>
 <dt><b><a href="#TOCWhoHasThePower" id="WhoHasThePower">Who has the
 power to enforce the GPL?</a></b></dt>
 
-<dd>
-Since the GPL is a copyright license, the copyright holders of the
-software are the ones who have the power to enforce the GPL.  If you
-see a violation of the GPL, you should inform the developers of the
-GPL-covered software involved.  They either are the copyright holders,
-or are connected with the copyright holders.  <a
-href="#ReportingViolation">Learn more about reporting GPL violations.</a>
+<dd><p>
+Since the GPL is a copyright license, it can be enforced by the
+copyright holders of the software. If you see a violation of the GPL,
+you should inform the developers of the GPL-covered software involved.
+They either are the copyright holders, or are connected with the
+copyright holders.
+</p>
+
+<p>
+In addition, we encourage the use of any legal mechanism available to
+users for obtaining complete and corresponding source code, as is
+their right, and enforcing full compliance with the GNU GPL. After
+all, we developed the GNU GPL to make software free for all its
+users.
+</p>
 </dd>
 
 
@@ -2522,11 +2530,11 @@ result, the terms of the GPL do not apply to the installation software.</p>
 <div id="footer" role="contentinfo">
 <div class="unprintable">
 
-<p>Please send general FSF &amp; GNU inquiries to <a
-href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.  There are also <a
-href="/contact/">other ways to contact</a> the FSF.  Broken links and other
-corrections or suggestions can be sent to <a
-href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
 <p><!-- TRANSLATORS: Ignore the original text in this paragraph,
         replace it with the translation of these two:
@@ -2546,7 +2554,24 @@ href="/server/standards/README.translations.html">Translations README</a> for
 information on coordinating and contributing translations of this article.</p>
 </div>
 
-<p>Copyright &copy; 2001-2007, 2009, 2011, 2014, 2015, 2017, 2019, 2021 Free
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2001-2007, 2009, 2011, 2014, 2015, 2017, 2019, 2021, 2023, 2024 Free
 Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
@@ -2557,7 +2582,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/12/29 15:55:36 $
+$Date: 2024/09/18 15:09:49 $
 <!-- timestamp end -->
 </p>
 </div>

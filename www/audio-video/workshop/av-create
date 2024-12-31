@@ -7,7 +7,7 @@
 # run it without argument.
 
 # Public domain.
-# Last updated 2022-11-12.
+# Last updated 2024-01-27.
 # Please report bugs to thg@gnu.org or ineiev@gnu.org.
 
 
@@ -56,6 +56,7 @@ if grep -q '<b>Video</b>' $entry; then media="$media video"; fi
 if grep -q '<b>Audio</b>' $entry; then media="$media audio"; fi
 if grep -q '<b>Transcript</b>' $entry; then media="$media transcript"; fi
 if grep -q '<b>Subtitles</b>' $entry; then media="$media subtitles"; fi
+if grep -q '<b>Slides</b>' $entry; then media="$media slides"; fi
 if  [ -n "$media" ]; then
   media="${media# }"
 else

@@ -1,5 +1,6 @@
 <!--#include virtual="/server/header.html" -->
-
+<!-- Parent-Version: 1.99 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!-- AUTOMATICALLY GENERATED, DO NOT EDIT! -->
 
 <!-- To regenerate ftp.html, cd prep in your www project checkout,
@@ -8,27 +9,71 @@
      wrappers-and-scripts/ftp-{header,eof}.html included verbatim at the
      beginning and end.  -->
 
-<title>GNU Mirror List</title>
-
+<title>GNU Mirror List
+- GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+.summary { margin-top: 1.7em; }
+#content h3 { margin-top: 1.5em; border-bottom: 2px solid #bbb; }
+.warn-js { color: #ce5c00; }
+.warn-cn { color: red; }
+--></style>
+<!--#include virtual="/prep/po/ftp.translist" -->
 <!--#include virtual="/server/banner.html" -->
-
+<div class="reduced-width">
 <h2>GNU Mirror List</h2>
+<div class="thin"></div>
 
-<a id="no_warranty"></a>
+<p id="mirror-setup"><i>If there's no GNU mirror near you, you're welcome to contribute
+   one: it's easy to <a href="/server/mirror.html">mirror the GNU</a>!
+   You can also
+   <a href="http://download.savannah.gnu.org/mirmon/allgnu/">watch the current 
+   state</a> of mirrors.</i></p>
 
-<h3>No warranty</h3>
+<hr class="no-display" />
+<div class="summary">
+<h3 class="no-display">Table of Contents</h3>
+<ul>
+ <li><a href="#about_mirrors">About mirrors</a>
+  <ul>
+   <li><a href="#no_warranty">No warranty</a></li>
+   <li><a href="#general_download_information">General download information</a></li>
+   <li><a href="#downloading_gnu_software">Downloading GNU software</a></li>
+   <li><a href="#unethical_mirror_sites">Unethical mirror sites</a></li>
+   <li><a href="#mirror_status">Mirror status</a></li>
+  </ul></li>
+ <li><a href="#gnu_mirror_list">GNU mirror list</a>
+  <ul>
+   <li><a href="#north_america">North America</a></li>
+   <li><a href="#south_america">South America</a></li>
+   <li><a href="#africa">Africa</a></li>
+   <li><a href="#asia">Asia</a></li>
+   <li><a href="#europe">Europe</a></li>
+   <li><a href="#oceania">Oceania</a></li>
+  </ul></li>
+ <li><a href="#special_mirrors">Special mirrors</a>
+  <ul>
+   <li><a href="#onion_url">Onion URL</a></li>
+   <li><a href="#centralized_networks">Centralized networks</a></li>
+  </ul></li>
+ <li><a href="#add_your_mirror">Add your mirror</a></li>
+</ul>
+</div>
+<hr class="no-display" />
+
+<h3 id="about_mirrors">About mirrors</h3>
+
+<h4 id="no_warranty">No warranty</h4>
 
 <p>
 We distribute software in the hope that it will be useful, but without
 any warranty.  No author or distributor of this software accepts
 responsibility to anyone for the consequences of using it or for whether
-it serves any particular purpose or works at all, unless he says so in
+it serves any particular purpose or works at all, unless they say so in
 writing. This is exactly the same warranty that proprietary software
 companies offer: none.
 </p>
 
-<a id="general_download_information"></a>
-<h3>General download information</h3>
+<h4 id="general_download_information">General download information</h4>
 
 <p>
 Use your web browser or another program on your system (ask locally if
@@ -41,571 +86,710 @@ Text mode does not work for tar files or compressed files.
 If asked, login in as user anonymous, with any password, and set binary mode.
 </p>
 
-<a id="downloading_gnu_software"></a>
-<h3>Downloading GNU software</h3>
+<h4 id="downloading_gnu_software">Downloading GNU software</h4>
 
 <p>
-GNU software is available on <a href="ftp://ftp.gnu.org">ftp.gnu.org</a> under the directory /gnu.
-Please try to use one of the many mirrors of our site listed below: the
-mirrors will give you faster response.  Some mirrors also provide a copy
-of the rest of <a href="ftp://ftp.gnu.org">ftp.gnu.org</a>; try the parent directory if you're
-interested.  You can use the generic url <a href="http://ftpmirror.gnu.org">http://ftpmirror.gnu.org</a> to
-automatically choose a nearby and up-to-date mirror.
+Releases of GNU programs are available from our main server via the
+following URLs:
+</p>
+<ul>
+  <li><a rel="nofollow" href="https://ftp.gnu.org/gnu/">https://ftp.gnu.org/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.gnu.org/gnu/">http://ftp.gnu.org/gnu/</a></li>
+  <li>ftp://ftp.gnu.org/gnu/</li>
+  <li>rsync://ftp.gnu.org/gnu</li>
+</ul>
+
+<p>
+However, please try to use one of the many mirrors of our site listed below:
+the mirrors will give you faster response.  Some mirrors also provide a copy
+of the rest of <code>ftp.gnu.org</code>; try the parent directory if you're
+interested.  You can use the generic URLs <b><a
+rel="nofollow" href="https://ftpmirror.gnu.org">https://ftpmirror.gnu.org</a></b>
+and <a rel="nofollow" href="http://ftpmirror.gnu.org">http://ftpmirror.gnu.org</a>
+to automatically choose a nearby and up-to-date mirror.
 </p>
 
 <p>
-Various compression formats are used on the server: .gz is gzip
-(<a href="http://gnu.org/software/gzip">http://gnu.org/software/gzip</a>); .bz2 is bzip2 (<a href="http://bzip.org">http://bzip.org</a>); .xz is
-xz (<a href="http://tukaani.org/xz">http://tukaani.org/xz</a>); .lz is lzip
-(<a href="http://lzip.nongnu.org/lzip.html">http://lzip.nongnu.org/lzip.html</a>).
+Alpha versions of some GNU programs can be downloaded from
+<a rel="nofollow" href="https://alpha.gnu.org/gnu/">https://alpha.gnu.org/gnu/</a>
+and corresponding http, ftp and rsync URLs, as well as from some mirrors.
+Please use a mirror if possible.
 </p>
 
 <p>
-Each file available for download has an accompanying .sig file; this is
-a digital signature created with GnuPG.  You can verify a signature
-with the procedure outlined at
-<a href="http://www.gnupg.org/faq/GnuPG-FAQ.html#how-do-i-verify-signed-packages">http://www.gnupg.org/faq/GnuPG-FAQ.html#how-do-i-verify-signed-packages</a>.
+Various compression formats are used on the server: <code>.gz</code> is <a
+href="/software/gzip">gzip</a>; <code>.bz2</code> is <a
+href="//bzip.org">bzip2</a>; <code>.xz</code> is <a
+href="//tukaani.org/xz">xz</a>; <code>.lz</code> is <a
+href="//lzip.nongnu.org/lzip.html">lzip</a>.
 </p>
 
 <p>
-Summary descriptions of all GNU software are available in the Free
-Software Directory: <a href="http://www.gnu.org/directory">http://www.gnu.org/directory</a>.
+Each file available for download has an accompanying <code>.sig</code> file;
+this is a digital signature created with GnuPG.  You can <a
+href="//www.gnupg.org/faq/gnupg-faq.html#how_do_i_verify_signed_packages">
+verify the signature</a> as explained on the GnuPG website.
 </p>
 
-<a id="gnu_mirror_list"></a>
-<h3>GNU mirror list</h3>
-<!-- start of ftp -->
+<p>
+<a href="//tug.org/texlive">TeX</a> is a document formatter that is
+used by the FSF for its documentation.  You will need it if you want to
+make printed manuals. TeX is freely redistributable.
+</p>
 
-<h4>North America</h4>
+<p>
+You may want to check the <a
+href="/manual/blurbs.html">summary descriptions of all GNU software</a>,
+or the <a href="//directory.fsf.org/wiki/GNU">information on GNU packages
+at the Free Software Directory</a>.
+</p>
 
-<h5>Canada</h5>
+<h4 id="unethical_mirror_sites">Unethical mirror sites</h4>
+
+<p>
+The websites of some mirrors try to send <a
+href="/philosophy/javascript-trap.html">nonfree JavaScript</a> and/or
+cookies along with the requested data, most likely to track or profile
+users. We nevertheless list them (without linking) because they can be
+safely accessed <strong>with JavaScript and cookies disabled</strong>.
+Please note that the generic URLs <code>http(s)://ftpmirror.gnu.org</code>
+will not connect you to any of them.
+</p>
+
+<p>
+A few of the problematic sites are served from centralized (global) 
+networks, which can track users all over the world if accessed with 
+JavaScript and cookies enabled. People who live in an area where none of 
+the other sites is reachable may try them as a last resort, <strong>with 
+JavaScript and cookies disabled</strong>.
+</p>
+
+<p>
+The problematic URLs are marked as follows:
+</p>
+<ul>
+  <li><span id="js" class="warn-js">[JS]</span> &mdash; the site tries to
+      send nonfree JavaScript to the user;</li>
+  <li><span id="cn" class="warn-cn">[CN]</span> &mdash; the site is served
+      from a centralized network.</li>
+</ul>
+
+<h4 id="mirror_status">Mirror status</h4>
+
+<p><a href="http://download.savannah.gnu.org/mirmon/allgnu/">We monitor the
+status of http(s), ftp and rsync URLs</a>, except for the <a
+href="#special_mirrors">onion and global mirrors</a>. If you download from
+any of these, please make sure it is up to date by checking
+<code>mirror-updated-timestamp.txt</code>.</p>
+
+
+<h3 id="gnu_mirror_list">GNU mirror list</h3>
+
+
+<h4 id="north_america">North America</h4>
 
 <ul>
-  <li><a rel="nofollow" href="ftp://gnu.mirror.iweb.com/gnu/">ftp://gnu.mirror.iweb.com/gnu/</a></li>
-  <li><a rel="nofollow" href="http://gnu.mirror.iweb.com/gnu/">http://gnu.mirror.iweb.com/gnu/</a></li>
-  <li>rsync://gnu.mirror.iweb.com/gnu/</li>
-  <li><a rel="nofollow" href="ftp://mirror.csclub.uwaterloo.ca/gnu/">ftp://mirror.csclub.uwaterloo.ca/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirror.csclub.uwaterloo.ca/gnu/">http://mirror.csclub.uwaterloo.ca/gnu/</a></li>
-  <li>rsync://mirror.csclub.uwaterloo.ca/gnu/</li>
-</ul><!-- end of country Canada -->
-
-<h5>United States of America</h5>
-
-<p>California</p>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://mirrors.kernel.org/gnu/">ftp://mirrors.kernel.org/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirrors.kernel.org/gnu/">http://mirrors.kernel.org/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirrors.ecvps.com/gnu/">http://mirrors.ecvps.com/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirrors.ecvps.com/gnu/">ftp://mirrors.ecvps.com/gnu/</a></li>
-  <li><a rel="nofollow" href="http://open-source-box.org/">http://open-source-box.org/</a></li>
-  <li><a rel="nofollow" href="ftp://open-source-box.org/gnu/">ftp://open-source-box.org/gnu/</a></li>
-  <li>rsync://open-source-box.org/gnu/</li>
-</ul><!-- end of California -->
-
-<p>Colorado</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://gnu.mirrorcatalogs.com/">http://gnu.mirrorcatalogs.com/</a></li>
-  <li><a rel="nofollow" href="ftp://gnu.mirrorcatalogs.com/gnu/">ftp://gnu.mirrorcatalogs.com/gnu/</a></li>
-  <li>rsync://gnu.mirrorcatalogs.com/gnu/</li>
-</ul><!-- end of Colorado -->
-
-<p>Florida</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirrors.igsobe.com/gnu/">http://mirrors.igsobe.com/gnu/</a></li>
-</ul><!-- end of Florida -->
-
-<p>Illinois</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror.team-cymru.org/gnu/">http://mirror.team-cymru.org/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirror.team-cymru.org/gnu/">ftp://mirror.team-cymru.org/gnu/</a></li>
-  <li>rsync://mirror.team-cymru.org/gnu/</li>
-  <li><a rel="nofollow" href="ftp://mirror.anl.gov/pub/gnu/">ftp://mirror.anl.gov/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirror.anl.gov/pub/gnu/">http://mirror.anl.gov/pub/gnu/</a></li>
-</ul><!-- end of Illinois -->
-
-<p>Massachusetts</p>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://aeneas.mit.edu/pub/gnu/">ftp://aeneas.mit.edu/pub/gnu/</a></li>
-</ul><!-- end of Massachusetts -->
-
-<p>Michigan</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://ftp.wayne.edu/pub/gnu/">http://ftp.wayne.edu/pub/gnu/</a></li>
-</ul><!-- end of Michigan -->
-
-<p>New York</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://gnu.spinellicreations.com/gnu/">http://gnu.spinellicreations.com/gnu/</a></li>
-  <li>(alpha)
-      <a rel="nofollow" href="http://gnualpha.spinellicreations.com/gnu/">http://gnualpha.spinellicreations.com/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirror.clarkson.edu/gnu/">http://mirror.clarkson.edu/gnu/</a></li>
-  <li>rsync://mirror.clarkson.edu/gnu/</li>
-  <li><a rel="nofollow" href="http://mirror.rit.edu/gnu/">http://mirror.rit.edu/gnu/</a></li>
-</ul><!-- end of New York -->
-
-<p>North Carolina</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirrors.ibiblio.org/pub/mirrors/gnu/ftp/gnu/">http://mirrors.ibiblio.org/pub/mirrors/gnu/ftp/gnu/</a></li>
-  <li>rsync://mirrors.ibiblio.org/gnuftp/</li>
-</ul><!-- end of North Carolina -->
-
-<p>Ohio</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirrors.zerg.biz/gnu/">http://mirrors.zerg.biz/gnu/</a></li>
-</ul><!-- end of Ohio -->
-
-<p>Pennsylvania</p>
-
-<ul>
-  <li><a rel="nofollow" href="http://gnu.mirrors.pair.com/gnu/">http://gnu.mirrors.pair.com/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://gnu.mirrors.pair.com/gnu/gnu/">ftp://gnu.mirrors.pair.com/gnu/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.club.cc.cmu.edu/gnu/">ftp://ftp.club.cc.cmu.edu/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.club.cc.cmu.edu/pub/gnu/">http://ftp.club.cc.cmu.edu/pub/gnu/</a></li>
-</ul><!-- end of Pennsylvania -->
- 
-<!-- end of country United States -->
-<!-- end of continent North America -->
- 
-<h4>South America</h4>
-
-<h5>Brazil</h5>
-
+ <li>Canada
  <ul>
-  <li><a rel="nofollow" href="ftp://ftp.unicamp.br/pub/gnu/">ftp://ftp.unicamp.br/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="https://mirror.csclub.uwaterloo.ca/gnu/">https://mirror.csclub.uwaterloo.ca/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.csclub.uwaterloo.ca/gnu/">http://mirror.csclub.uwaterloo.ca/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://mirror.csclub.uwaterloo.ca/gnu/">ftp://mirror.csclub.uwaterloo.ca/gnu/</a></li>
+  <li>rsync://mirror.csclub.uwaterloo.ca/gnu/</li>
+  <li><a rel="nofollow" href="https://mirror.its.dal.ca/gnu">https://mirror.its.dal.ca/gnu</a></li>
+  <li><a rel="nofollow" href="http://mirror.its.dal.ca/gnu">http://mirror.its.dal.ca/gnu</a></li>
+  <li>rsync://mirror.its.dal.ca/gnu</li>
+  <li><a rel="nofollow" href="https://mirror2.evolution-host.com/gnu">https://mirror2.evolution-host.com/gnu</a></li>
+  <li><a rel="nofollow" href="http://mirror2.evolution-host.com/gnu">http://mirror2.evolution-host.com/gnu</a></li>
+  <li>rsync://mirror2.evolution-host.com/gnu</li>
+ </ul></li><!-- end of Canada -->
+ <li>US-Arizona
+ <ul>
+  <li><a href='#js'><span class='warn-js'>[JS]</span></a> https://mirrors.sarata.com/gnu/</li>
+  <li>rsync://mirrors.sarata.com/gnu/</li>
+  <li>(alpha)
+      <a href='#js'><span class='warn-js'>[JS]</span></a> https://mirrors.sarata.com/gnu-alpha/</li>
+  <li>(alpha)
+      rsync://mirrors.sarata.com/gnu-alpha/</li>
+ </ul></li><!-- end of US-Arizona -->
+ <li>US-California
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.fcix.net/gnu/">https://mirror.fcix.net/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.fcix.net/gnu/">http://mirror.fcix.net/gnu/</a></li>
+  <li><a rel="nofollow" href="https://gnu.mirrors.hoobly.com/">https://gnu.mirrors.hoobly.com/</a></li>
+  <li><a rel="nofollow" href="http://gnu.mirrors.hoobly.com">http://gnu.mirrors.hoobly.com</a></li>
+  <li><a rel="nofollow" href="https://mirrors.kernel.org/gnu/">https://mirrors.kernel.org/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.kernel.org/gnu/">http://mirrors.kernel.org/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.keystealth.org/gnu/">http://mirror.keystealth.org/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://mirror.keystealth.org/gnu/">ftp://mirror.keystealth.org/gnu/</a></li>
+  <li>rsync://mirror.keystealth.org/gnu/</li>
+  <li><a rel="nofollow" href="https://mirrors.ocf.berkeley.edu/gnu/">https://mirrors.ocf.berkeley.edu/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.ocf.berkeley.edu/gnu/">http://mirrors.ocf.berkeley.edu/gnu/</a></li>
+  <li>rsync://mirrors.ocf.berkeley.edu/gnu/</li>
+ </ul></li><!-- end of US-California -->
+ <li>US-Idaho
+ <ul>
+  <li><a rel="nofollow" href="http://mirrors.syringanetworks.net/gnu/">http://mirrors.syringanetworks.net/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://mirrors.syringanetworks.net/gnu/">ftp://mirrors.syringanetworks.net/gnu/</a></li>
+  <li>rsync://mirrors.syringanetworks.net/gnu/</li>
+ </ul></li><!-- end of US-Idaho -->
+ <li>US-Illinois
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.team-cymru.com/gnu/">https://mirror.team-cymru.com/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.team-cymru.com/gnu/">http://mirror.team-cymru.com/gnu/</a></li>
+  <li>rsync://mirror.team-cymru.com/gnu/</li>
+ </ul></li><!-- end of US-Illinois -->
+ <li>US-Indiana
+ <ul>
+  <li><a href='#js'><span class='warn-js'>[JS]</span></a> https://gnu.askapache.com/</li>
+  <li><a href='#js'><span class='warn-js'>[JS]</span></a> http://gnu.askapache.com/</li>
+ </ul></li><!-- end of US-Indiana -->
+ <li>US-Massachusetts
+ <ul>
+  <li><a rel="nofollow" href="https://mirrors.tripadvisor.com/gnu/">https://mirrors.tripadvisor.com/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.tripadvisor.com/gnu/">http://mirrors.tripadvisor.com/gnu/</a></li>
+  <li>rsync://mirrors.tripadvisor.com/gnu/</li>
+ </ul></li><!-- end of US-Massachusetts -->
+ <li>US-Michigan
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.wayne.edu/gnu/">https://ftp.wayne.edu/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.wayne.edu/gnu/">http://ftp.wayne.edu/gnu/</a></li>
+  <li><a rel="nofollow" href="https://mirror.us-midwest-1.nexcess.net/gnu/">https://mirror.us-midwest-1.nexcess.net/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.us-midwest-1.nexcess.net/gnu/">http://mirror.us-midwest-1.nexcess.net/gnu/</a></li>
+ </ul></li><!-- end of US-Michigan -->
+ <li>US-New Jersey
+ <ul>
+  <li><a rel="nofollow" href="https://gnu.mirror.constant.com/">https://gnu.mirror.constant.com/</a></li>
+  <li><a rel="nofollow" href="http://gnu.mirror.constant.com/">http://gnu.mirror.constant.com/</a></li>
+ </ul></li><!-- end of US-New Jersey -->
+ <li>US-New York
+ <ul>
+  <li><a rel="nofollow" href="http://mirror.rit.edu/gnu/">http://mirror.rit.edu/gnu/</a></li>
+ </ul></li><!-- end of US-New York -->
+ <li>US-North Carolina
+ <ul>
+  <li><a rel="nofollow" href="https://mirrors.ibiblio.org/gnu/">https://mirrors.ibiblio.org/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.ibiblio.org/gnu/">http://mirrors.ibiblio.org/gnu/</a></li>
+ </ul></li><!-- end of US-North Carolina -->
+</ul>
+
+<h4 id="south_america">South America</h4>
+
+<ul>
+ <li>Brazil
+ <ul>
+  <li><a rel="nofollow" href="https://gnu.c3sl.ufpr.br/ftp/">https://gnu.c3sl.ufpr.br/ftp/</a></li>
   <li><a rel="nofollow" href="http://gnu.c3sl.ufpr.br/ftp/">http://gnu.c3sl.ufpr.br/ftp/</a></li>
   <li>rsync://gnu.c3sl.ufpr.br/gnu/ftp/</li>
   <li>(alpha)
+      <a rel="nofollow" href="https://gnu.c3sl.ufpr.br/alpha/">https://gnu.c3sl.ufpr.br/alpha/</a></li>
+  <li>(alpha)
       <a rel="nofollow" href="http://gnu.c3sl.ufpr.br/alpha/">http://gnu.c3sl.ufpr.br/alpha/</a></li>
-</ul><!-- end of country Brazil -->
+  <li>(alpha)
+      rsync://gnu.c3sl.ufpr.br/gnu/alpha/</li>
+ </ul></li><!-- end of Brazil -->
+ <li>Ecuador
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.cedia.org.ec/gnu/">https://mirror.cedia.org.ec/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.cedia.org.ec/gnu/">http://mirror.cedia.org.ec/gnu/</a></li>
+  <li>rsync://mirror.cedia.org.ec/gnu</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.cedia.org.ec/gnualpha/">https://mirror.cedia.org.ec/gnualpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.cedia.org.ec/gnualpha/">http://mirror.cedia.org.ec/gnualpha/</a></li>
+  <li>(alpha)
+      rsync://mirror.cedia.org.ec/gnualpha</li>
+ </ul></li><!-- end of Ecuador -->
+</ul>
 
-<!-- end of continent South America -->
-
-<h4>Africa</h4>
-
-<h5>Namibia</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://download.polytechnic.edu.na/pub/ftp.gnu.org/gnu/">ftp://download.polytechnic.edu.na/pub/ftp.gnu.org/gnu/</a></li>
-  <li><a rel="nofollow" href="http://download.polytechnic.edu.na/pub/ftp.gnu.org/gnu/">http://download.polytechnic.edu.na/pub/ftp.gnu.org/gnu/</a></li>
-</ul><!-- end of country Namibia -->
-
-<h5>South Africa</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.is.co.za/mirror/ftp.gnu.org/gnu/">ftp://ftp.is.co.za/mirror/ftp.gnu.org/gnu/</a></li>
-</ul><!-- end of country South Africa -->
-
-<!-- end of continent Africa-->
-
-<h4>Asia</h4>
-
-<h5>Bangladesh</h5>
+<h4 id="africa">Africa</h4>
 
 <ul>
-  <li><a rel="nofollow" href="http://mirrors.ispros.com.bd/gnu">http://mirrors.ispros.com.bd/gnu</a></li>
-  <li>rsync://mirrors.ispros.com.bd/gnu</li>
-</ul><!-- end of country Bangladesh -->
+ <li>Botswana
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.retentionrange.co.bw/gnu">https://mirror.retentionrange.co.bw/gnu</a></li>
+ </ul></li><!-- end of Botswana -->
+ <li>Morocco
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.marwan.ma/gnu/">https://mirror.marwan.ma/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.marwan.ma/gnu/">http://mirror.marwan.ma/gnu/</a></li>
+  <li>rsync://mirror.marwan.ma/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.marwan.ma/gnualpha/">https://mirror.marwan.ma/gnualpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.marwan.ma/gnualpha/">http://mirror.marwan.ma/gnualpha/</a></li>
+  <li>(alpha)
+      rsync://mirror.marwan.ma/gnualpha/</li>
+ </ul></li><!-- end of Morocco -->
+ <li>South Africa
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.ufs.ac.za/gnu/">https://mirror.ufs.ac.za/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.ufs.ac.za/gnu/">http://mirror.ufs.ac.za/gnu/</a></li>
+  <li>rsync://mirror.ufs.ac.za/gnu/</li>
+ </ul></li><!-- end of South Africa -->
+</ul>
 
-<h5>China</h5>
+<h4 id="asia">Asia</h4>
 
 <ul>
-  <li><a rel="nofollow" href="http://mirror.bjtu.edu.cn/gnu/">http://mirror.bjtu.edu.cn/gnu/</a></li>
+ <li>Azerbaijan
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.hostart.az/gnu/">https://mirror.hostart.az/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.hostart.az/gnu/">http://mirror.hostart.az/gnu/</a></li>
+ </ul></li><!-- end of Azerbaijan -->
+ <li>China
+ <ul>
+  <li><a rel="nofollow" href="https://mirrors.nju.edu.cn/gnu/">https://mirrors.nju.edu.cn/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.nju.edu.cn/gnu/">http://mirrors.nju.edu.cn/gnu/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirrors.nju.edu.cn/gnu-alpha/">https://mirrors.nju.edu.cn/gnu-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirrors.nju.edu.cn/gnu-alpha/">http://mirrors.nju.edu.cn/gnu-alpha/</a></li>
+  <li><a rel="nofollow" href="https://mirrors.ustc.edu.cn/gnu/">https://mirrors.ustc.edu.cn/gnu/</a></li>
   <li><a rel="nofollow" href="http://mirrors.ustc.edu.cn/gnu/">http://mirrors.ustc.edu.cn/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirrors.ustc.edu.cn/gnu/">ftp://mirrors.ustc.edu.cn/gnu/</a></li>
-  <li>rsync://mirrors.ustc.edu.cn/gnu/</li>
-</ul><!-- end of country China -->
-
-<h5>India</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://glug.nith.ac.in/gnu/">ftp://glug.nith.ac.in/gnu/</a></li>
-</ul><!-- end of country India -->
-
-<h5>Israel</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.cs.huji.ac.il/mirror/GNU">ftp://ftp.cs.huji.ac.il/mirror/GNU</a></li>
-</ul><!-- end of country Israel -->
-
-<h5>Japan</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.ring.gr.jp/pub/GNU/">ftp://ftp.ring.gr.jp/pub/GNU/</a></li>
-  <li><a rel="nofollow" href="http://core.ring.gr.jp/pub/GNU/">http://core.ring.gr.jp/pub/GNU/</a></li>
+  <li>rsync://rsync.mirrors.ustc.edu.cn/gnu/</li>
+  <li><a rel="nofollow" href="https://mirrors.tuna.tsinghua.edu.cn/gnu/">https://mirrors.tuna.tsinghua.edu.cn/gnu/</a></li>
+  <li>rsync://mirrors.tuna.tsinghua.edu.cn/gnu/</li>
+  <li><a rel="nofollow" href="https://mirrors.sjtug.sjtu.edu.cn/gnu/">https://mirrors.sjtug.sjtu.edu.cn/gnu/</a></li>
+ </ul></li><!-- end of China -->
+ <li>Hong Kong
+ <ul>
+  <li><a rel="nofollow" href="https://mirror-hk.koddos.net/gnu/">https://mirror-hk.koddos.net/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror-hk.koddos.net/gnu/">http://mirror-hk.koddos.net/gnu/</a></li>
+  <li>rsync://mirror-hk.koddos.net/gnu</li>
+ </ul></li><!-- end of Hong Kong -->
+ <li>India
+ <ul>
+  <li><a rel="nofollow" href="https://mirrors.hopbox.net/gnu/">https://mirrors.hopbox.net/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.hopbox.net/gnu/">http://mirrors.hopbox.net/gnu/</a></li>
+  <li><a rel="nofollow" href="https://gnu.mirror.net.in/gnu/">https://gnu.mirror.net.in/gnu/</a></li>
+  <li><a rel="nofollow" href="http://gnu.mirror.net.in/gnu/">http://gnu.mirror.net.in/gnu/</a></li>
+  <li>rsync://gnu.mirror.net.in/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://gnu.mirror.net.in/gnu-alpha/">https://gnu.mirror.net.in/gnu-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://gnu.mirror.net.in/gnu-alpha/">http://gnu.mirror.net.in/gnu-alpha/</a></li>
+  <li>(alpha)
+      rsync://gnu.mirror.net.in/gnu-alpha/</li>
+ </ul></li><!-- end of India -->
+ <li>Japan
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.jaist.ac.jp/pub/GNU/">https://ftp.jaist.ac.jp/pub/GNU/</a></li>
   <li><a rel="nofollow" href="http://ftp.jaist.ac.jp/pub/GNU/">http://ftp.jaist.ac.jp/pub/GNU/</a></li>
   <li>rsync://ftp.jaist.ac.jp/pub/GNU/</li>
-</ul><!-- end of country Japan -->
-
-<h5>Korea</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror.yongbok.net/gnu/">http://mirror.yongbok.net/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirror.yongbok.net/gnu/">ftp://mirror.yongbok.net/gnu/</a></li>
-  <li>rsync://mirror.yongbok.net/gnu/</li>
-  <li><a rel="nofollow" href="http://ftp.kaist.ac.kr/gnu/gnu/">http://ftp.kaist.ac.kr/gnu/gnu/</a></li>
-</ul><!-- end of country Korea -->
-
-<h5>Malaysia</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://ossm.utm.my/gnu/">http://ossm.utm.my/gnu/</a></li>
-  <li>rsync://ossm.utm.my/gnu</li>
-</ul><!-- end of country Malaysia -->
-
-<h5>Oman</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror.squ.edu.om/gnu/">http://mirror.squ.edu.om/gnu/</a></li>
-</ul><!-- end of country Oman -->
-
-<h5>Pakistan</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror-cybernet.lums.edu.pk/pub/gnu/">http://mirror-cybernet.lums.edu.pk/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirror-cybernet.lums.edu.pk/pub/gnu/">ftp://mirror-cybernet.lums.edu.pk/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://stingray.cyber.net.pk/pub/gnu/">http://stingray.cyber.net.pk/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://stingray.cyber.net.pk/gnu/">ftp://stingray.cyber.net.pk/gnu/</a></li>
-  <li>rsync://stingray.cyber.net.pk/gnu/</li>
-</ul><!-- end of country Pakistan -->
-
-<h5>Taiwan</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.ntu.edu.tw/gnu/">ftp://ftp.ntu.edu.tw/gnu/</a></li>
+  <li><a rel="nofollow" href="https://repo.jing.rocks/gnu/">https://repo.jing.rocks/gnu/</a></li>
+  <li><a rel="nofollow" href="http://repo.jing.rocks/gnu/">http://repo.jing.rocks/gnu/</a></li>
+  <li>rsync://repo.jing.rocks/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://repo.jing.rocks/gnu-alpha/">https://repo.jing.rocks/gnu-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://repo.jing.rocks/gnu-alpha/">http://repo.jing.rocks/gnu-alpha/</a></li>
+  <li>(alpha)
+      rsync://repo.jing.rocks/gnu-alpha/</li>
+ </ul></li><!-- end of Japan -->
+ <li>Russia
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.truenetwork.ru/gnu">https://mirror.truenetwork.ru/gnu</a></li>
+  <li><a rel="nofollow" href="http://mirror.truenetwork.ru/gnu">http://mirror.truenetwork.ru/gnu</a></li>
+  <li>rsync://mirror.truenetwork.ru/gnu</li>
+ </ul></li><!-- end of Russia -->
+ <li>Singapore
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.freedif.org/GNU/">https://mirror.freedif.org/GNU/</a></li>
+  <li><a rel="nofollow" href="http://mirror.freedif.org/GNU/">http://mirror.freedif.org/GNU/</a></li>
+  <li>rsync://mirror.freedif.org/GNU/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.freedif.org/GNU-alpha/">https://mirror.freedif.org/GNU-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.freedif.org/GNU-alpha/">http://mirror.freedif.org/GNU-alpha/</a></li>
+  <li>(alpha)
+      rsync://mirror.freedif.org/GNU-alpha/</li>
+ </ul></li><!-- end of Singapore -->
+ <li>South Korea
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.kaist.ac.kr/gnu/">https://ftp.kaist.ac.kr/gnu/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://ftp.kaist.ac.kr/gnu-alpha/">https://ftp.kaist.ac.kr/gnu-alpha/</a></li>
+ </ul></li><!-- end of South Korea -->
+ <li>Taiwan
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.ossplanet.net/gnu/">https://mirror.ossplanet.net/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.ossplanet.net/gnu/">http://mirror.ossplanet.net/gnu/</a></li>
+  <li>rsync://mirror.ossplanet.net/gnu</li>
   <li><a rel="nofollow" href="http://ftp.twaren.net/Unix/GNU/gnu/">http://ftp.twaren.net/Unix/GNU/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.twaren.net/Unix/GNU/gnu/">ftp://ftp.twaren.net/Unix/GNU/gnu/</a></li>
-</ul><!-- end of country Taiwan -->
- 
-<!-- end of continent Asia-->
+ </ul></li><!-- end of Taiwan -->
+</ul>
 
-<h4>Australia</h4>
+<h4 id="europe">Europe</h4>
 
 <ul>
-  <li><a rel="nofollow" href="http://mirror.aarnet.edu.au/pub/gnu/">http://mirror.aarnet.edu.au/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirror.aarnet.edu.au/pub/gnu/">ftp://mirror.aarnet.edu.au/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirror.optusnet.com.au/gnu/">http://mirror.optusnet.com.au/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirror.optusnet.com.au/gnu/">ftp://mirror.optusnet.com.au/gnu/</a></li>
-</ul><!-- end of Australian continent -->
-
-<h4>Europe</h4>
-
-<h5>Austria</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://gd.tuwien.ac.at/gnu/gnusrc/">ftp://gd.tuwien.ac.at/gnu/gnusrc/</a></li>
-  <li><a rel="nofollow" href="http://gd.tuwien.ac.at/gnu/gnusrc/">http://gd.tuwien.ac.at/gnu/gnusrc/</a></li>
-  <li><a rel="nofollow" href="http://tweedo.com/mirror/gnu/">http://tweedo.com/mirror/gnu/</a></li>
-</ul><!-- end of country Austria -->
-
-<h5>Belgium</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.easynet.be/gnu/">ftp://ftp.easynet.be/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.easynet.be/ftp/gnu/">http://ftp.easynet.be/ftp/gnu/</a></li>
-</ul><!-- end of country Belgium -->
-
-<h5>Czech Republic</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.sh.cvut.cz/MIRRORS/gnu/pub/gnu/">ftp://ftp.sh.cvut.cz/MIRRORS/gnu/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.sh.cvut.cz/MIRRORS/gnu/pub/gnu/">http://ftp.sh.cvut.cz/MIRRORS/gnu/pub/gnu/</a></li>
-  <li>rsync://ftp.sh.cvut.cz/MIRRORS/gnu/pub/gnu/</li>
-
-</ul><!-- end of country Czech Republic -->
-
-<h5>Denmark</h5>
- 
-<ul>
-  <li><a rel="nofollow" href="http://ftp.download-by.net/gnu/gnu/">http://ftp.download-by.net/gnu/gnu/</a></li>
+ <li>Austria
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.easyname.at/gnu/">https://mirror.easyname.at/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.easyname.at/gnu/">http://mirror.easyname.at/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://mirror.easyname.at/gnu/">ftp://mirror.easyname.at/gnu/</a></li>
+  <li>rsync://mirror.easyname.at/gnu/</li>
+  <li><a rel="nofollow" href="https://mirror.kumi.systems/gnu/">https://mirror.kumi.systems/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.kumi.systems/gnu/">http://mirror.kumi.systems/gnu/</a></li>
+  <li>rsync://mirror.kumi.systems/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.kumi.systems/gnualpha/">https://mirror.kumi.systems/gnualpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.kumi.systems/gnualpha/">http://mirror.kumi.systems/gnualpha/</a></li>
+  <li>(alpha)
+      rsync://mirror.kumi.systems/gnualpha/</li>
+ </ul></li><!-- end of Austria -->
+ <li>Bulgaria
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.sotirov-bg.net/pub/mirrors/gnu/">https://ftp.sotirov-bg.net/pub/mirrors/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://sotirov-bg.net/pub/mirrors/gnu/">ftp://sotirov-bg.net/pub/mirrors/gnu/</a></li>
+ </ul></li><!-- end of Bulgaria -->
+ <li>Denmark
+ <ul>
+  <li><a rel="nofollow" href="http://ftp.klid.dk/ftp/gnu/">http://ftp.klid.dk/ftp/gnu/</a></li>
+  <li><a rel="nofollow" href="https://mirrors.dotsrc.org/gnu/">https://mirrors.dotsrc.org/gnu/</a></li>
   <li><a rel="nofollow" href="http://mirrors.dotsrc.org/gnu/">http://mirrors.dotsrc.org/gnu/</a></li>
   <li><a rel="nofollow" href="ftp://mirrors.dotsrc.org/gnu/">ftp://mirrors.dotsrc.org/gnu/</a></li>
-</ul><!-- end of country Denmark -->
-
-<h5>Estonia</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://servingzone.com/mirrors/gnu/">http://servingzone.com/mirrors/gnu/</a></li>
-</ul><!-- end of country Estonia -->
-
-<h5>Finland</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.funet.fi/pub/gnu/prep/">ftp://ftp.funet.fi/pub/gnu/prep/</a></li>
+ </ul></li><!-- end of Denmark -->
+ <li>Finland
+ <ul>
+  <li><a rel="nofollow" href="https://www.nic.funet.fi/pub/gnu/ftp.gnu.org/pub/gnu/">https://www.nic.funet.fi/pub/gnu/ftp.gnu.org/pub/gnu/</a></li>
   <li><a rel="nofollow" href="http://www.nic.funet.fi/pub/gnu/ftp.gnu.org/pub/gnu/">http://www.nic.funet.fi/pub/gnu/ftp.gnu.org/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://ftp.funet.fi/pub/gnu/prep/">ftp://ftp.funet.fi/pub/gnu/prep/</a></li>
   <li>rsync://ftp.funet.fi/ftp/pub/gnu/prep/</li>
   <li>(alpha)
+      <a rel="nofollow" href="https://www.nic.funet.fi/pub/gnu/alpha/gnu/">https://www.nic.funet.fi/pub/gnu/alpha/gnu/</a></li>
+  <li>(alpha)
       <a rel="nofollow" href="http://www.nic.funet.fi/pub/gnu/alpha/gnu/">http://www.nic.funet.fi/pub/gnu/alpha/gnu/</a></li>
-</ul><!-- end of country Finland -->
-
-<h5>France</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://mirror.cict.fr/gnu/">ftp://mirror.cict.fr/gnu/</a></li>
+ </ul></li><!-- end of Finland -->
+ <li>France
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.ibcp.fr/pub/gnu/">https://mirror.ibcp.fr/pub/gnu/</a></li>
   <li><a rel="nofollow" href="http://mirror.ibcp.fr/pub/gnu/">http://mirror.ibcp.fr/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.igh.cnrs.fr/pub/gnu/">ftp://ftp.igh.cnrs.fr/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.igh.cnrs.fr/pub/gnu/">http://ftp.igh.cnrs.fr/pub/gnu/</a></li>
-</ul><!-- end of country France -->
-
-<h5>Germany</h5>
-
-<ul>
+  <li><a rel="nofollow" href="https://mirror.cyberbits.eu/gnu/">https://mirror.cyberbits.eu/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.cyberbits.eu/gnu/">http://mirror.cyberbits.eu/gnu/</a></li>
+  <li>rsync://rsync.cyberbits.eu/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.cyberbits.eu/gnu/alpha/">https://mirror.cyberbits.eu/gnu/alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.cyberbits.eu/gnu/alpha/">http://mirror.cyberbits.eu/gnu/alpha/</a></li>
+  <li>(alpha)
+      rsync://rsync.cyberbits.eu/gnu/alpha/</li>
+ </ul></li><!-- end of France -->
+ <li>Germany
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.dogado.de/gnu/">https://mirror.dogado.de/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.dogado.de/gnu/">http://mirror.dogado.de/gnu/</a></li>
+  <li><a rel="nofollow" href="https://mirror.clientvps.com/gnu/">https://mirror.clientvps.com/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.clientvps.com/gnu/">http://mirror.clientvps.com/gnu/</a></li>
+  <li><a rel="nofollow" href="https://de.freedif.org/gnu/">https://de.freedif.org/gnu/</a></li>
+  <li>rsync://de.freedif.org/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://de.freedif.org/alpha/">https://de.freedif.org/alpha/</a></li>
+  <li>(alpha)
+      rsync://de.freedif.org/alpha/</li>
+  <li><a rel="nofollow" href="https://ftp.fau.de/gnu">https://ftp.fau.de/gnu</a></li>
+  <li><a rel="nofollow" href="http://ftp.fau.de/gnu">http://ftp.fau.de/gnu</a></li>
+  <li>rsync://ftp.fau.de/gnu</li>
+  <li><a rel="nofollow" href="https://www.artfiles.org/gnu.org/">https://www.artfiles.org/gnu.org/</a></li>
   <li><a rel="nofollow" href="http://www.artfiles.org/gnu.org/">http://www.artfiles.org/gnu.org/</a></li>
-  <li><a rel="nofollow" href="ftp://www.artfiles.org/gnu.org/">ftp://www.artfiles.org/gnu.org/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp-stud.fht-esslingen.de/pub/Mirrors/ftp.gnu.org/">ftp://ftp-stud.fht-esslingen.de/pub/Mirrors/ftp.gnu.org/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.cs.tu-berlin.de/pub/gnu/">ftp://ftp.cs.tu-berlin.de/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.halifax.rwth-aachen.de/gnu/">http://ftp.halifax.rwth-aachen.de/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.halifax.rwth-aachen.de/gnu/">ftp://ftp.halifax.rwth-aachen.de/gnu/</a></li>
-  <li>rsync://ftp.halifax.rwth-aachen.de/gnu/</li>
-  <li><a rel="nofollow" href="http://ftp.u-tx.net/gnu/">http://ftp.u-tx.net/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.u-tx.net/gnu/">ftp://ftp.u-tx.net/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.informatik.rwth-aachen.de/pub/gnu/">ftp://ftp.informatik.rwth-aachen.de/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.hosteurope.de/mirror/ftp.gnu.org/gnu/">http://ftp.hosteurope.de/mirror/ftp.gnu.org/gnu/</a></li>
+  <li><a rel="nofollow" href="https://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.gnu.org/">https://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.gnu.org/</a></li>
+  <li><a rel="nofollow" href="http://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.gnu.org/">http://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.gnu.org/</a></li>
+  <li><a rel="nofollow" href="https://mirror.checkdomain.de/gnu">https://mirror.checkdomain.de/gnu</a></li>
   <li><a rel="nofollow" href="http://mirror.checkdomain.de/gnu">http://mirror.checkdomain.de/gnu</a></li>
   <li><a rel="nofollow" href="ftp://mirror.checkdomain.de/gnu">ftp://mirror.checkdomain.de/gnu</a></li>
-  <li><a rel="nofollow" href="http://www.de-mirrors.de/gnuftp/">http://www.de-mirrors.de/gnuftp/</a></li>
-  <li><a rel="nofollow" href="http://mirror.softaculous.com/gnu/">http://mirror.softaculous.com/gnu/</a></li>
-</ul><!-- end of country Germany -->
-
-<h5>Greece</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.cc.uoc.gr/mirrors/gnu/">ftp://ftp.cc.uoc.gr/mirrors/gnu/</a></li>
+  <li><a rel="nofollow" href="https://mirror.netcologne.de/gnu">https://mirror.netcologne.de/gnu</a></li>
+  <li><a rel="nofollow" href="http://mirror.netcologne.de/gnu">http://mirror.netcologne.de/gnu</a></li>
+  <li><a rel="nofollow" href="ftp://mirror.netcologne.de/gnu">ftp://mirror.netcologne.de/gnu</a></li>
+  <li>rsync://mirror.netcologne.de/gnu</li>
+  <li><a rel="nofollow" href="https://www.gutscheinrausch.de/mirror/gnu/">https://www.gutscheinrausch.de/mirror/gnu/</a></li>
+  <li><a rel="nofollow" href="http://www.gutscheinrausch.de/mirror/gnu/">http://www.gutscheinrausch.de/mirror/gnu/</a></li>
+  <li><a rel="nofollow" href="https://ftp.wrz.de/pub/gnu/">https://ftp.wrz.de/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.wrz.de/pub/gnu/">http://ftp.wrz.de/pub/gnu/</a></li>
+  <li>rsync://ftp.wrz.de/pub/gnu/</li>
+  <li><a rel="nofollow" href="https://ftp.halifax.rwth-aachen.de/gnu/">https://ftp.halifax.rwth-aachen.de/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.halifax.rwth-aachen.de/gnu/">http://ftp.halifax.rwth-aachen.de/gnu/</a></li>
+  <li>rsync://ftp.halifax.rwth-aachen.de/gnu/</li>
+  <li><a rel="nofollow" href="http://mirror.junda.nl/gnu/">http://mirror.junda.nl/gnu/</a></li>
+ </ul></li><!-- end of Germany -->
+ <li>Greece
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.cc.uoc.gr/mirrors/gnu/">https://ftp.cc.uoc.gr/mirrors/gnu/</a></li>
   <li><a rel="nofollow" href="http://ftp.cc.uoc.gr/mirrors/gnu/">http://ftp.cc.uoc.gr/mirrors/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.ntua.gr/pub/gnu/">ftp://ftp.ntua.gr/pub/gnu/</a></li>
-</ul><!-- end of country Greece -->
-
-<h5>Ireland</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.esat.net/pub/gnu/">ftp://ftp.esat.net/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.heanet.ie/pub/gnu/">ftp://ftp.heanet.ie/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.heanet.ie/mirrors/gnu/">http://ftp.heanet.ie/mirrors/gnu/</a></li>
-</ul><!-- end of country Ireland -->
-
-<h5>Italy</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror2.mirror.garr.it/mirrors/gnuftp/gnu/">http://mirror2.mirror.garr.it/mirrors/gnuftp/gnu/</a></li>
-</ul><!-- end of country Italy -->
-
-<h5>Netherlands</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.mirror.nl/pub/mirror/gnu/">ftp://ftp.mirror.nl/pub/mirror/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://ftp.cc.uoc.gr/mirrors/gnu/">ftp://ftp.cc.uoc.gr/mirrors/gnu/</a></li>
+  <li><a rel="nofollow" href="https://fosszone.csd.auth.gr/gnu/">https://fosszone.csd.auth.gr/gnu/</a></li>
+  <li><a rel="nofollow" href="http://fosszone.csd.auth.gr/gnu/">http://fosszone.csd.auth.gr/gnu/</a></li>
+ </ul></li><!-- end of Greece -->
+ <li>Hungary
+ <ul>
+  <li><a rel="nofollow" href="https://quantum-mirror.hu/mirrors/pub/gnu/">https://quantum-mirror.hu/mirrors/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="http://quantum-mirror.hu/mirrors/pub/gnu/">http://quantum-mirror.hu/mirrors/pub/gnu/</a></li>
+  <li>rsync://quantum-mirror.hu/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://quantum-mirror.hu/mirrors/pub/gnualpha/">https://quantum-mirror.hu/mirrors/pub/gnualpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://quantum-mirror.hu/mirrors/pub/gnualpha/">http://quantum-mirror.hu/mirrors/pub/gnualpha/</a></li>
+  <li>(alpha)
+      rsync://quantum-mirror.hu/gnualpha/</li>
+ </ul></li><!-- end of Hungary -->
+ <li>Republic of Moldova
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.ihost.md/gnu/">https://mirror.ihost.md/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.ihost.md/gnu/">http://mirror.ihost.md/gnu/</a></li>
+  <li>rsync://mirror.ihost.md/gnu</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.ihost.md/gnu-alpha/">https://mirror.ihost.md/gnu-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.ihost.md/gnu-alpha/">http://mirror.ihost.md/gnu-alpha/</a></li>
+  <li>(alpha)
+      rsync://mirror.ihost.md/gnu-alpha</li>
+ </ul></li><!-- end of Republic of Moldova -->
+ <li>Netherlands
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.lyrahosting.com/gnu">https://mirror.lyrahosting.com/gnu</a></li>
+  <li><a rel="nofollow" href="http://mirror.lyrahosting.com/gnu">http://mirror.lyrahosting.com/gnu</a></li>
+  <li>rsync://mirror.lyrahosting.com/gnu</li>
+  <li><a rel="nofollow" href="https://ftp.nluug.nl/pub/gnu/">https://ftp.nluug.nl/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.nluug.nl/pub/gnu/">http://ftp.nluug.nl/pub/gnu/</a></li>
   <li><a rel="nofollow" href="ftp://ftp.nluug.nl/pub/gnu/">ftp://ftp.nluug.nl/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://gnu.xl-mirror.nl/">http://gnu.xl-mirror.nl/</a></li>
-</ul><!-- end of country Netherlands -->
-
-<h5>Norway</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.uninett.no/pub/gnu/">ftp://ftp.uninett.no/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="https://ftp.snt.utwente.nl/pub/software/gnu/">https://ftp.snt.utwente.nl/pub/software/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.snt.utwente.nl/pub/software/gnu/">http://ftp.snt.utwente.nl/pub/software/gnu/</a></li>
+  <li>rsync://ftp.snt.utwente.nl/gnu/</li>
+  <li><a rel="nofollow" href="https://mirror.koddos.net/gnu/">https://mirror.koddos.net/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.koddos.net/gnu/">http://mirror.koddos.net/gnu/</a></li>
+  <li>rsync://mirror.koddos.net/gnu</li>
+ </ul></li><!-- end of Netherlands -->
+ <li>Norway
+ <ul>
+  <li><a rel="nofollow" href="https://gnuftp.uib.no/">https://gnuftp.uib.no/</a></li>
   <li><a rel="nofollow" href="http://gnuftp.uib.no/">http://gnuftp.uib.no/</a></li>
-  <li><a rel="nofollow" href="ftp://gnuftp.uib.no/pub/gnuftp/">ftp://gnuftp.uib.no/pub/gnuftp/</a></li>
-  <li>rsync://gnuftp.uib.no/gnuftp/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://gnualpha.uib.no/">https://gnualpha.uib.no/</a></li>
   <li>(alpha)
       <a rel="nofollow" href="http://gnualpha.uib.no/">http://gnualpha.uib.no/</a></li>
-  <li>(alpha)
-      <a rel="nofollow" href="ftp://gnualpha.uib.no/pub/gnualpha/">ftp://gnualpha.uib.no/pub/gnualpha/</a></li>
-  <li>rsync://gnualpha.uib.no/gnualpha</li>
-</ul><!-- end of country Norway -->
-
-<h5>Poland</h5>
-
-<ul>
+ </ul></li><!-- end of Norway -->
+ <li>Poland
+ <ul>
+  <li><a rel="nofollow" href="https://sunsite.icm.edu.pl/pub/gnu/">https://sunsite.icm.edu.pl/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="http://sunsite.icm.edu.pl/pub/gnu/">http://sunsite.icm.edu.pl/pub/gnu/</a></li>
+  <li>rsync://sunsite.icm.edu.pl/pub/gnu/</li>
+  <li><a rel="nofollow" href="https://ftp.man.poznan.pl/gnu/">https://ftp.man.poznan.pl/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.man.poznan.pl/gnu/">http://ftp.man.poznan.pl/gnu/</a></li>
+  <li><a rel="nofollow" href="https://ftp.task.gda.pl/pub/gnu/">https://ftp.task.gda.pl/pub/gnu/</a></li>
   <li><a rel="nofollow" href="http://ftp.task.gda.pl/pub/gnu/">http://ftp.task.gda.pl/pub/gnu/</a></li>
   <li><a rel="nofollow" href="ftp://ftp.task.gda.pl/pub/gnu/">ftp://ftp.task.gda.pl/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://sunsite.icm.edu.pl/pub/gnu/">ftp://sunsite.icm.edu.pl/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.tpnet.pl/pub/linux/gnu/">ftp://ftp.tpnet.pl/pub/linux/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.tpnet.pl/d12/gnu/">ftp://ftp.tpnet.pl/d12/gnu/</a></li>
-  <li>rsync://ftp.tpnet.pl/gnu/</li>
-  <li><a rel="nofollow" href="ftp://ftp.piotrkosoft.net/pub/mirrors/ftp.gnu.org/gnu/">ftp://ftp.piotrkosoft.net/pub/mirrors/ftp.gnu.org/gnu/</a></li>
-  <li>rsync://ftp.piotrkosoft.net/mirrors/ftp.gnu.org/</li>
-  <li><a rel="nofollow" href="ftp://ftp.man.poznan.pl/pub/gnu/">ftp://ftp.man.poznan.pl/pub/gnu/</a></li>
-</ul><!-- end of country Poland -->
-
-<h5>Portugal</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://mirrors.nfsi.pt/pub/gnu/">ftp://mirrors.nfsi.pt/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirrors.nfsi.pt/gnu/">http://mirrors.nfsi.pt/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirrors.fe.up.pt/pub/gnu/">ftp://mirrors.fe.up.pt/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://mirrors.fe.up.pt/pub/gnu/">http://mirrors.fe.up.pt/pub/gnu/</a></li>
+ </ul></li><!-- end of Poland -->
+ <li>Portugal
+ <ul>
+  <li><a rel="nofollow" href="https://mirrors.up.pt/pub/gnu/">https://mirrors.up.pt/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirrors.up.pt/pub/gnu/">http://mirrors.up.pt/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="ftp://mirrors.up.pt/pub/gnu/">ftp://mirrors.up.pt/pub/gnu/</a></li>
+  <li>rsync://mirrors.up.pt/pub/gnu/</li>
   <li>(alpha)
-      <a rel="nofollow" href="http://mirrors.fe.up.pt/pub/gnu-alpha/">http://mirrors.fe.up.pt/pub/gnu-alpha/</a></li>
+      <a rel="nofollow" href="https://mirrors.up.pt/pub/gnu-alpha/">https://mirrors.up.pt/pub/gnu-alpha/</a></li>
   <li>(alpha)
-      <a rel="nofollow" href="ftp://mirrors.fe.up.pt/pub/gnu-alpha/">ftp://mirrors.fe.up.pt/pub/gnu-alpha/</a></li>
-</ul><!-- end of country Portugal -->
-
-<h5>Slovenia</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror.lihnidos.org/GNU/ftp/gnu/">http://mirror.lihnidos.org/GNU/ftp/gnu/</a></li>
+      <a rel="nofollow" href="http://mirrors.up.pt/pub/gnu-alpha/">http://mirrors.up.pt/pub/gnu-alpha/</a></li>
   <li>(alpha)
-      <a rel="nofollow" href="http://mirror.lihnidos.org/GNU/alpha/gnu/">http://mirror.lihnidos.org/GNU/alpha/gnu/</a></li>
-</ul><!-- end of country Slovenia -->
-
-<h5>Spain</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://ftp.gul.es/gnu/ftp.gnu.org/gnu/">http://ftp.gul.es/gnu/ftp.gnu.org/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.gul.es/gnu/ftp.gnu.org/gnu/">ftp://ftp.gul.es/gnu/ftp.gnu.org/gnu/</a></li>
-</ul><!-- end of country Spain -->
-
-<h5>Sweden</h5>
-
-<ul>
-  <li><a rel="nofollow" href="ftp://ftp.df.lth.se/pub/ftp.gnu.org/pub/gnu/">ftp://ftp.df.lth.se/pub/ftp.gnu.org/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="http://ftp.df.lth.se/pub/ftp.gnu.org/pub/gnu/">http://ftp.df.lth.se/pub/ftp.gnu.org/pub/gnu/</a></li>
-  <li>rsync://ftp.df.lth.se/pub/ftp.gnu.org/pub/gnu/</li>
-  <li><a rel="nofollow" href="ftp://ftp.isy.liu.se/pub/gnu/">ftp://ftp.isy.liu.se/pub/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.sunet.se/pub/gnu/">ftp://ftp.sunet.se/pub/gnu/</a></li>
-</ul><!-- end of country Sweden -->
-
-<h5>Switzerland</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror.switch.ch/ftp/mirror/gnu/">http://mirror.switch.ch/ftp/mirror/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://mirror.switch.ch/mirror/gnu/">ftp://mirror.switch.ch/mirror/gnu/</a></li>
-</ul><!-- end of country Switzerland -->
-
-<h5>Turkey</h5>
-
-<ul>
-  <li><a rel="nofollow" href="http://mirror.veriportal.com/gnu/">http://mirror.veriportal.com/gnu/</a></li>
-</ul><!-- end of country Turkey -->
-
-<h5>United Kingdom</h5>
-
-<ul>
+      <a rel="nofollow" href="ftp://mirrors.up.pt/pub/gnu-alpha/">ftp://mirrors.up.pt/pub/gnu-alpha/</a></li>
+  <li>(alpha)
+      rsync://mirrors.up.pt/pub/gnu-alpha/</li>
+  <li><a rel="nofollow" href="https://ftp.eq.uc.pt/software/unix/gnu/">https://ftp.eq.uc.pt/software/unix/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.eq.uc.pt/software/unix/gnu/">http://ftp.eq.uc.pt/software/unix/gnu/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://ftp.eq.uc.pt/software/unix/gnu-alpha/">https://ftp.eq.uc.pt/software/unix/gnu-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://ftp.eq.uc.pt/software/unix/gnu-alpha/">http://ftp.eq.uc.pt/software/unix/gnu-alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="ftp://ftp.eq.uc.pt/pub/software/unix/gnu-alpha/">ftp://ftp.eq.uc.pt/pub/software/unix/gnu-alpha/</a></li>
+ </ul></li><!-- end of Portugal -->
+ <li>Romania
+ <ul>
+  <li><a rel="nofollow" href="https://mirrors.nav.ro/gnu">https://mirrors.nav.ro/gnu</a></li>
+  <li><a rel="nofollow" href="http://mirrors.nav.ro/gnu">http://mirrors.nav.ro/gnu</a></li>
+  <li>rsync://mirrors.nav.ro/gnu</li>
+ </ul></li><!-- end of Romania -->
+ <li>Russia
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.tochlab.net/pub/gnu/">https://mirror.tochlab.net/pub/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.tochlab.net/pub/gnu/">http://mirror.tochlab.net/pub/gnu/</a></li>
+ </ul></li><!-- end of Russia -->
+ <li>Spain
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.rediris.es/mirror/GNU/">https://ftp.rediris.es/mirror/GNU/</a></li>
+  <li><a rel="nofollow" href="http://ftp.rediris.es/mirror/GNU/">http://ftp.rediris.es/mirror/GNU/</a></li>
+ </ul></li><!-- end of Spain -->
+ <li>Sweden
+ <ul>
+  <li><a rel="nofollow" href="https://ftp.acc.umu.se/mirror/gnu.org/gnu/">https://ftp.acc.umu.se/mirror/gnu.org/gnu/</a></li>
+  <li><a rel="nofollow" href="http://ftp.acc.umu.se/mirror/gnu.org/gnu/">http://ftp.acc.umu.se/mirror/gnu.org/gnu/</a></li>
+  <li>rsync://ftp.acc.umu.se/mirror/gnu.org/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://ftp.acc.umu.se/mirror/gnu.org/alpha/">https://ftp.acc.umu.se/mirror/gnu.org/alpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://ftp.acc.umu.se/mirror/gnu.org/alpha/">http://ftp.acc.umu.se/mirror/gnu.org/alpha/</a></li>
+  <li>(alpha)
+      rsync://ftp.acc.umu.se/mirror/gnu.org/alpha/</li>
+ </ul></li><!-- end of Sweden -->
+ <li>Turkey
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.rabisu.com/gnu/">https://mirror.rabisu.com/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.rabisu.com/gnu/">http://mirror.rabisu.com/gnu/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.rabisu.com/gnualpha/">https://mirror.rabisu.com/gnualpha/</a></li>
+  <li>(alpha)
+      <a rel="nofollow" href="http://mirror.rabisu.com/gnualpha/">http://mirror.rabisu.com/gnualpha/</a></li>
+ </ul></li><!-- end of Turkey -->
+ <li>UK
+ <ul>
+  <li><a href='#js'><span class='warn-js'>[JS]</span></a> https://www.mirrorservice.org/sites/ftp.gnu.org/gnu/</li>
+  <li><a href='#js'><span class='warn-js'>[JS]</span></a> http://www.mirrorservice.org/sites/ftp.gnu.org/gnu/</li>
   <li><a rel="nofollow" href="ftp://www.mirrorservice.org/sites/ftp.gnu.org/gnu/">ftp://www.mirrorservice.org/sites/ftp.gnu.org/gnu/</a></li>
-  <li><a rel="nofollow" href="http://www.mirrorservice.org/sites/ftp.gnu.org/gnu/">http://www.mirrorservice.org/sites/ftp.gnu.org/gnu/</a></li>
-</ul><!-- end of country United Kingdom -->
+  <li>rsync://rsync.mirrorservice.org/ftp.gnu.org/gnu/</li>
+  <li>(alpha)
+      <a href='#js'><span class='warn-js'>[JS]</span></a> https://www.mirrorservice.org/sites/alpha.gnu.org/gnu/</li>
+  <li>(alpha)
+      <a href='#js'><span class='warn-js'>[JS]</span></a> http://www.mirrorservice.org/sites/alpha.gnu.org/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="ftp://ftp.mirrorservice.org/sites/alpha.gnu.org/gnu/">ftp://ftp.mirrorservice.org/sites/alpha.gnu.org/gnu/</a></li>
+  <li>(alpha)
+      rsync://rsync.mirrorservice.org/alpha.gnu.org/gnu/</li>
+ </ul></li><!-- end of UK -->
+</ul>
 
-<h5>Ukraine</h5>
+<h4 id="oceania">Oceania</h4>
 
 <ul>
-  <li><a rel="nofollow" href="http://ftp.gnu.org.ua/gnu/">http://ftp.gnu.org.ua/gnu/</a></li>
-  <li><a rel="nofollow" href="ftp://ftp.gnu.org.ua/gnu/">ftp://ftp.gnu.org.ua/gnu/</a></li>
-</ul><!-- end of country Ukraine -->
+ <li>Australia
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.endianness.com/gnu/">https://mirror.endianness.com/gnu/</a></li>
+  <li>rsync://mirror.endianness.com/gnu/</li>
+  <li>(alpha)
+      <a rel="nofollow" href="https://mirror.endianness.com/gnu-alpha/">https://mirror.endianness.com/gnu-alpha/</a></li>
+  <li>(alpha)
+      rsync://mirror.endianness.com/gnu-alpha/</li>
+ </ul></li><!-- end of Australia -->
+ <li>New Caledonia
+ <ul>
+  <li><a rel="nofollow" href="https://mirror.lagoon.nc/gnu/">https://mirror.lagoon.nc/gnu/</a></li>
+  <li><a rel="nofollow" href="http://mirror.lagoon.nc/gnu/">http://mirror.lagoon.nc/gnu/</a></li>
+  <li>rsync://mirror.lagoon.nc/gnu/</li>
+ </ul></li><!-- end of New Caledonia -->
+</ul>
 
-<!-- end of continent Europe -->
 
-<a id="add_your_mirror_to_this_list"></a>
-<h3>Add your mirror to this list</h3>
+<h3 id="special_mirrors">Special mirrors</h3>
+
+<p>
+<em>We don't monitor these mirrors. Please make sure
+the one you are downloading from is up to date by checking
+<code>mirror-updated-timestamp.txt</code>.</em>
+</p>
+
+<h4 id="onion_url">Onion URL</h4>
+
+<ul>
+ <li>Brazil
+ <ul>
+  <li><a rel="nofollow" href="http://caseiraocqq4xljst7gj5uxakklcbigsrxc6bixgbyf62nat4m2vfxad.onion/gnu">http://caseiraocqq4xljst7gj5uxakklcbigsrxc6bixgbyf62nat4m2vfxad.onion/gnu</a></li>
+ </ul></li><!-- end of Brazil -->
+</ul>
+
+<h4 id="centralized_networks">Centralized networks</h4>
+
+<p class='highlight'>
+<b>Warning</b>: These mirrors are likely to track or profile users. Use
+them as a last resort, <em>with JavaScript and cookies disabled</em>.
+</p>
+<ul>
+ <li>Global
+ <ul>
+  <li><a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> https://mirrors.cicku.me/gnu/</li>
+  <li><a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> http://mirrors.cicku.me/gnu/</li>
+  <li>(alpha)
+      <a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> https://mirrors.cicku.me/gnu-alpha/</li>
+  <li>(alpha)
+      <a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> http://mirrors.cicku.me/gnu-alpha/</li>
+  <li><a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> https://mirror.downloadvn.com/gnu/</li>
+  <li><a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> http://mirror.downloadvn.com/gnu/</li>
+  <li>(alpha)
+      <a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> https://mirror.downloadvn.com/gnu-alpha/</li>
+  <li>(alpha)
+      <a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> http://mirror.downloadvn.com/gnu-alpha/</li>
+  <li><a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> https://mirrors.aliyun.com/gnu/</li>
+  <li><a href='#cn'><span class='warn-cn'>[CN]</span></a> <a href='#js'><span class='warn-js'>[JS]</span></a> http://mirrors.aliyun.com/gnu/</li>
+ </ul></li><!-- end of Global -->
+</ul>
+
+
+<h3 id="add_your_mirror">Add your mirror</h3>
 
 <p>
 We welcome and appreciate more mirrors.  If you are able to provide one,
-please see <a href="http://www.gnu.org/server/mirror.html">http://www.gnu.org/server/mirror.html</a> for information and
-instructions.
-</p>
-
-
-<a id="tex_and_how_to_obtain_it"></a>
-<h3>TeX and how to obtain it</h3>
-
-<p>
-TeX is a document formatter that is used by the FSF for its
-documentation.  You will need it if you want to make printed manuals.
-</p>
-
-<p>
-TeX is freely redistributable.  You can get it over the Internet or on
-physical media.  See <a href="http://tug.org/texlive">http://tug.org/texlive</a>.
-</p>
-
-
-<a id="supporting_the_free_software_movement"></a>
-<h3>Supporting the free software movement</h3>
-
-<p>
-If you agree with the free software ideals we espouse, or just like GNU
-software, please consider supporting the Free Software Foundation, by
-joining as an associate member (<a href="http://fsf.org/join">http://fsf.org/join</a>), making a donation
-(<a href="http://www.fsf.org/associate/support_freedom/donate">http://www.fsf.org/associate/support_freedom/donate</a>), or buying books
-or promotional items (<a href="http://shop.fsf.org">http://shop.fsf.org</a>).  For still other ways to
-contribute to GNU, both technical and non-technical, see
-<a href="http://www.gnu.org/help">http://www.gnu.org/help</a>.
-</p>
-
-<p>
-Your support will help ensure the future of free software.
+please see &ldquo;<a href="/server/mirror.html">Using and running
+mirrors</a>&rdquo; for information and instructions.
 </p>
 </div>
 
+</div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
+<div id="footer" role="contentinfo">
+<div class="unprintable">
 
-<div id="footer">
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
-<p>
-Please send FSF &amp; GNU inquiries to
-<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>. 
-There are
-also <a href="/contact/">other ways to contact</a> the FSF.
-<br />
-Please send broken links and other corrections or suggestions to
-<a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.
-</p>
+<p><!-- TRANSLATORS: Ignore the original text in this paragraph,
+        replace it with the translation of these two:
 
-<p>
-Please see the
-<a href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting
-translations of this article.
-</p>
+        We work hard and do our best to provide accurate, good quality
+        translations.  However, we are not exempt from imperfection.
+        Please send your comments and general suggestions in this regard
+        to <a href="mailto:web-translators@gnu.org">
+        &lt;web-translators@gnu.org&gt;</a>.</p>
 
-<p>Copyright &copy; 2014 Free Software Foundation, Inc.</p>
+        <p>For information on coordinating and contributing translations of
+        our web pages, see <a
+        href="/server/standards/README.translations.html">Translations
+        README</a>. -->
+Please see the <a
+href="/server/standards/README.translations.html">Translations
+README</a> for information on coordinating and contributing translations
+of this article.</p>
+</div>
+
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2004, 2005, 2007, 2011, 2013, 2015, 2022-2024 Free
+Software Foundation, Inc.</p>
+
 <p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.
-</p>
-
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 <!--#include virtual="/server/bottom-notes.html" -->
 
-<p>Updated:
+<p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2014/04/04 23:31:13 $
+$Date: 2024/02/12 17:29:25 $
 <!-- timestamp end -->
 </p>
 </div>
-
-<div id="translations">
-<h4>Translations of this page</h4>
-
-<!-- Please keep this list alphabetical by language code.
-     Comment what the language is for each type, i.e. de is German.
-     Write the language name in its own language (Deutsch) in the text.
-     If you add a new language here, please
-     advise web-translators@gnu.org and add it to
-      - /home/www/html/server/standards/README.translations.html
-      - one of the lists under the section "Translations Underway"
-      - if there is a translation team, you also have to add an alias
-      to mail.gnu.org:/com/mailer/aliases
-     Please also check you have the language code right; see:
-     http://www.loc.gov/standards/iso639-2/php/code_list.php
-     If the 2-letter ISO 639-1 code is not available,
-     use the 3-letter ISO 639-2.
-     Please use W3C normative character entities.
-
-     See also '(web-trans)Capitalization':
-     http://gnu.org/software/trans-coord/manual/web-trans/html_node/Capitalization.html
-     -->
-
-<ul class="translations-list">
-<!-- English -->
-<li><a href="/prep/ftp.html">English</a>&nbsp;[en]</li>
-</ul>
-</div>
-
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

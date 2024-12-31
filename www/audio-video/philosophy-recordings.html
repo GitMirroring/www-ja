@@ -96,6 +96,12 @@ Associated resources (transcripts, subtitles, etc., if any) are also listed.</p>
 <label for="year">by year:</label><br />
 <select name="year" id="year" title="Year">
 <option value="">all</option>
+<!--#if expr="$YEAR = 2024" --><option value="2024" selected="selected">2024</option>
+<!--#else                   --><option value="2024">2024</option>
+<!--#endif -->
+<!--#if expr="$YEAR = 2023" --><option value="2023" selected="selected">2023</option>
+<!--#else                   --><option value="2023">2023</option>
+<!--#endif -->
 <!--#if expr="$YEAR = 2022" --><option value="2022" selected="selected">2022</option>
 <!--#else                   --><option value="2022">2022</option>
 <!--#endif -->
@@ -199,7 +205,6 @@ Associated resources (transcripts, subtitles, etc., if any) are also listed.</p>
 <div><label for="type">by type:</label><br />
 <select name="type" id="type" title="Type">
 <option value="">all</option>
-<!--#endif -->
 <!--#if expr="$TYPE == speech" --><option value="speech" selected="selected">speech</option>
 <!--#else                     --><option value="speech">speech</option>
 <!--#endif -->
@@ -252,10 +257,14 @@ Associated resources (transcripts, subtitles, etc., if any) are also listed.</p>
 <!--#if expr="$MEDIA == subtitles" --><option value="subtitles" selected="selected">subtitles</option>
 <!--#else                          --><option value="subtitles">subtitles</option>
 <!--#endif -->
+<!--#if expr="$MEDIA == slides" --><option value="slides" selected="selected">slides</option>
+<!--#else                          --><option value="slides">slides</option>
+<!--#endif -->
 </select>
 </div>
 <div><label for="search">by keyword:</label><br />
-<input type="text" name="search" id="search" title="Search" placeholder="Search term" />
+<input type="text" name="search" id="search" title="Search" value="Search term"
+  onfocus="this.value=''" />
 </div>
 <div><input type="submit" value="GO!" /></div>
 </fieldset>
@@ -299,7 +308,7 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2022, 2023 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2022, 2023, 2024 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="https://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -309,7 +318,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2023/04/16 08:43:51 $
+$Date: 2024/05/14 08:55:52 $
 <!-- timestamp end -->
 </p>
 </div>

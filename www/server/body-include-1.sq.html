@@ -1,30 +1,56 @@
 
 <!-- start of server/body-include-1.html -->
 <div id="top">
-<a class="skip" href="#content"><b>Kaloni te teksti bazë</b></a>
+<p><a class="skip" href="#content"><b>Kaloni te teksti bazë</b></a></p>
+</div>
+<!--#set var='fr_url'
+ value='https://my.fsf.org/donate?mtm_campaign=fall24&amp;mtm_source=banner'
+ -->
+<!--#set var="fr_link" value='<a href="$fr_url">' -->
+<!--#set
+   var='a_close' value='</a>' -->
+<!--#set
+   var='span_close' value='</span>' -->
+<!--#set
+   var="d_val" value='<span class="percentage">$d_value</span>' -->
+<!--#set 
+   var='span_goal' value='<span class="goal">' -->
+<div id='fundraiser'>
+  <div class="message">
+    <p class="headline"><b>Ejani me ne të ngremë një botë më të mirë!</b></p>
+    <p><!--#echo encoding='none' var='fr_link' -->
+Ju lutemi, mos rrëshqitni tej kësaj. Që prej 1985-s, ndërtojmë një botë më
+të mirë me software-in e lirë.  Sot kërkojmë përkrahjen tuaj. Vetëm me
+ndihmën tuaj mundet FSF-ja të jetë piketë për një shoqëri dixhitale më të
+drejtë! Dhuroni që të na ndihmoni të kapim synimin prej 400 mijë dollarëve
+deri më 31 dhjetor.<!--#echo encoding='none'
+      var='a_close' -->
+</p>
+    <p class="button"><!--#echo encoding='none'
+      var='fr_link' -->
+Dhuroni
+    <!--#echo
+      encoding='none' var='a_close' -->
+</p>
+    <div style="clear: both"></div>
+  </div>
+  <!-- .message -->
+<div class="progress">
+    <div class="progress-bar"><!--#echo encoding='none' var="d_val" -->
+</div>
+    
+    <!--#if expr="yes != $hide_goal" -->
+<!--#echo encoding='none' var='span_goal' -->
+$400 mijë
+
+<!--#echo encoding='none' var='span_close' -->
+<!--#endif -->
+</div>
+<!-- .progress -->
 </div>
 
-<div id="fsf-frame" role="complementary">
-<form id="fssbox" action="https://my.fsf.org/civicrm/profile/create?reset=1&amp;gid=31"
-      method="post">
- <div>
-  <input name="postURL" type="hidden" value="" /> <input type="hidden"
-name="group[25]" value="1" /> <input name="cancelURL" type="hidden"
-value="https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31" /> <input
-name="_qf_default" type="hidden" value="Edit:cancel" />
-  <label for="frmEmail">
-   <a href="//www.fsf.org/fss">Përkrahës të Software-it të Lirë</a>:
-  </label>
-  <input type="text" id="frmEmail" name="email-Primary" size="18"
-maxlength="80" value="email address" onfocus="this.value=''"/> <input
-type="submit" name="_qf_Edit_next" value="Pajtohuni" />
- </div>
-</form>
-
-<div id="join-fsf" class="button"><a
-href="https://www.fsf.org/associate/support_freedom?referrer=4052">BËHUNI&nbsp;PJESË&nbsp;E&nbsp;FSF-SË!</a>
-</div>
-</div>
+<!-- #fundraiser -->
+<div style="clear: both"></div>
 
 <div id="header" role="banner">
 <p id="gnu-banner">
@@ -40,7 +66,6 @@ Software Foundation</a></small>
   <a href="//www.gnu.org/cgi-bin/estseek.cgi">
   <img id="search-icon" height="30" width="30"
        src="/graphics/icons/search.png"
-       title="Kërkim në sajt"
        alt="&nbsp;[Kërko te www.gnu.org]&nbsp;" /></a>
  </div>
 
@@ -49,12 +74,13 @@ Software Foundation</a></small>
   <a href="#language-container">
   <img id="language-icon" height="30" width="37"
        src="/graphics/icons/translations.png"
-       title="Gjuhë"
        alt="&nbsp;[Gjuhë të tjera]&nbsp;" /></a>
  </div>
 
 <!--#endif -->
 </div>
+<!-- #switches -->
 </div>
 
+<!-- #header -->
 <!-- end of server/body-include-1.html -->

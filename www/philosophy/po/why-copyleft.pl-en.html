@@ -1,24 +1,31 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.77 -->
+<!-- Parent-Version: 1.96 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="TAGS" value="essays licensing copyleft" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <title>Why Copyleft?
 - GNU Project - Free Software Foundation</title>
 <!--#include virtual="/philosophy/po/why-copyleft.translist" -->
 <!--#include virtual="/server/banner.html" -->
+<!--#include virtual="/philosophy/ph-breadcrumb.html" -->
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="article reduced-width">
 <h2>Why Copyleft?</h2>
 
-<p>
-<cite>&ldquo;When it comes to defending the freedom of others, to lie
-down and do nothing is an act of weakness, not humility.&rdquo;</cite>
-</p>
+<div  class="important">
+<p><em>When it comes to defending everyone's freedom, to lie
+down and do nothing is an act of weakness, not humility.</em></p>
+</div>
 
 <p>
 In the GNU Project we usually recommend people
-use <a href="/copyleft/copyleft.html">copyleft</a> licenses like GNU
+use <a href="/licenses/copyleft.html">copyleft</a> licenses like GNU
 GPL, rather than permissive non-copyleft free software licenses.  We
 don't argue harshly against the non-copyleft licenses&mdash;in fact,
 we occasionally recommend them in special circumstances&mdash;but the
 advocates of those licenses show a pattern of arguing harshly against
-the <acronym title="General Public License">GPL</acronym>.
+the <abbr title="General Public License">GPL</abbr>.
 </p>
 
 <p>
@@ -26,31 +33,52 @@ In one such argument, a person stated that his use of one of the BSD
 licenses was an &ldquo;act of humility&rdquo;: &ldquo;I ask nothing of
 those who use my code, except to credit me.&rdquo; It is rather a
 stretch to describe a legal demand for credit as
-&ldquo;humility&rdquo;, but there is a deeper point to be considered
+&ldquo;humility,&rdquo; but there is a deeper point to be considered
 here.
 </p>
 
 <p>
-Humility is abnegating your own self interest, but you and the one who
-uses your code are not the only ones affected by your choice of which
-free software license to use for your code.  Someone who uses your
-code in a nonfree program is trying to deny freedom to others, and if
-you let him do it, you're failing to defend their freedom.  When it
-comes to defending the freedom of others, to lie down and do nothing
-is an act of weakness, not humility.
+Humility is disregarding your own self-interest, but the interest you
+abandon when you don't copyleft your code is much bigger than your
+own.  Someone who uses your code in a nonfree program is denying
+freedom to others, so if you allow that, you're failing to defend
+those people's freedom.  When it comes to defending everyone's
+freedom, to lie down and do nothing is an act of weakness, not
+humility.
 </p>
 
 <p>
-Releasing your code under one of the BSD licenses, or some other
-permissive non-copyleft license, is not doing wrong; the program is
-still free software, and still a contribution to our community.  But
-it is weak, and in most cases it is not the best way to promote users'
-freedom to share and change software.
+Releasing your code under <a href="/licenses/bsd.html"> one of the BSD
+licenses</a>, or some other lax, permissive license, is not doing
+wrong; the program is still free software, and still a contribution to
+our community.  But it is weak, and in most cases it is not the best
+way to promote users' freedom to share and change software.
 </p>
+
+<p>
+Here are specific examples of nonfree versions of free programs
+that have done major harm to the free world.</p>
+
+<ul>
+<li>Those who released LLVM under a non-copyleft
+license <a href="https://www.anandtech.com/show/5238/nvidia-releases-cuda-41-cuda-goes-llvm-and-open-source-kind-of">enabled
+nVidia to release a high-quality nonfree compiler</a> for its GPUs,
+while keeping its instruction set secret.  Thus, we can't write a free
+compiler for that platform without a big reverse engineering job.  The
+nonfree adaptation of LLVM is the only compiler for those machines,
+and is likely to remain so.</li>
+
+<li>Intel uses
+<a href="https://www.tomshardware.com/news/google-removing-minix-management-engine-intel,35876.html">a
+proprietary version of the MINIX system</a>, which is free but not
+copylefted, in the Management Engine back door in its modern
+processors.</li>
+</ul>
+</div>
 
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
 <p>Please send general FSF &amp; GNU inquiries to
@@ -68,19 +96,19 @@ to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations
-README</a> for information on coordinating and submitting translations
+README</a> for information on coordinating and contributing translations
 of this article.</p>
 </div>
 
 <!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND 3.0 US.  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -95,20 +123,20 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2003, 2007, 2008, 2013 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2003, 2017, 2021 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
-href="http://creativecommons.org/licenses/by-nd/3.0/us/">Creative
-Commons Attribution-NoDerivs 3.0 United States License</a>.</p>
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <!--#include virtual="/server/bottom-notes.html" -->
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2014/04/12 14:00:03 $
+$Date: 2024/08/23 15:33:26 $
 <!-- timestamp end -->
 </p>
 </div>
-</div>
+</div><!-- for class="inner", starts in the banner include -->
 </body>
 </html>

@@ -4,15 +4,21 @@
 <!--#echo
  encoding='none' var='LINK' -->
 <img src="/graphics/icons/home.png" height="26" width="26"
-     alt="Accueil GNU" title="Accueil GNU" /></a>&nbsp;/
+   alt="Accueil GNU" title="Accueil GNU" /></a>&nbsp;/
 <!--#set var='LINK'
  value='<a href="/philosophy/philosophy.html#content">' -->
 <!--#echo
  encoding='none' var='LINK' -->
 Philosophie</a>&nbsp;/
-<!--#if expr="$TAGS = /speeches/" -->
+<!--#if expr="$TAGS = /humor/" -->
 <!--#set var='LINK'
- value='<a href="/philosophy/speeches-and-interview#content">' -->
+ value='<a href="/philosophy/third-party-ideas.html#humor">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Humour</a>&nbsp;/
+<!--#elif expr="$TAGS = /speeches/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/speeches-and-interviews.html#content">' -->
 <!--#echo
  encoding='none' var='LINK' -->
 Discours et entretiens</a>&nbsp;/
@@ -22,6 +28,99 @@ Discours et entretiens</a>&nbsp;/
 <!--#echo
  encoding='none' var='LINK' -->
 Idées d'autres personnes</a>&nbsp;/
+<!--#if expr="$TAGS = /extension/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#extension">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Au-delà du logiciel</a>&nbsp;/
+<!--#elif expr="$TAGS = /upholding/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#upholding">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Défense du logiciel libre</a>&nbsp;/
+<!--#elif expr="$TAGS = /licensing/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#licensing">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Licenses de logiciel libre</a>&nbsp;/
+<!--#elif expr="$TAGS = /laws/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#laws">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Questions juridiques</a>&nbsp;/
+ <!--#if expr="$TAGS = /patents/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#patents">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Brevets</a>&nbsp;/
+ <!--#elif expr="$TAGS = /copyright/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#copyright">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Copyright</a>&nbsp;/
+ <!--#elif expr="$TAGS = /noip/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#noip">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+« Propriété intellectuelle »</a>&nbsp;/
+ <!--#elif expr="$TAGS = /sco/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#sco">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Attaques de SCO</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /cultural/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#cultural">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Enjeux culturels et sociétaux</a>&nbsp;/
+<!--#if expr="$TAGS = /general/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#general">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Sujets généraux</a>&nbsp;/
+<!--#elif expr="$TAGS = /society/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#society">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Société numérique</a>&nbsp;/
+<!--#elif expr="$TAGS = /drm/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#drm">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+DRM</a>&nbsp;/
+<!--#elif expr="$TAGS = /access/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#access">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Accès à la culture</a>&nbsp;/
+<!--#elif expr="$TAGS = /funding/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#funding">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Financement de la culture</a>&nbsp;/
+<!--#elif expr="$TAGS = /evils/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#evils">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+Surveillance etc.</a>&nbsp;/
+<!--#endif -->
+<!--#endif -->
 <!--#else -->
 <!--#set var='LINK'
  value='<a href="/philosophy/essays-and-articles.html#content">' -->
@@ -51,7 +150,7 @@ Pratique</a>&nbsp;/
  value='<a href="/philosophy/essays-and-articles.html#extension">' -->
 <!--#echo
  encoding='none' var='LINK' -->
-Autres domaines</a>&nbsp;/
+Au-delà du logiciel</a>&nbsp;/
 <!--#elif expr="$TAGS = /free-open/" -->
 <!--#set var='LINK'
  value='<a href="/philosophy/essays-and-articles.html#free-open">' -->

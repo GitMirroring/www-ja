@@ -1,4 +1,9 @@
-<!--#set var="ENGLISH_PAGE" value="/graphics/graphics.en.html" -->
+<!--#set var="PO_FILE"
+ value='<a href="/graphics/po/graphics.ja.po">
+ https://www.gnu.org/graphics/po/graphics.ja.po</a>'
+ --><!--#set var="ORIGINAL_FILE" value="/graphics/graphics.html"
+ --><!--#set var="DIFF_FILE" value="/graphics/po/graphics.ja-diff.html"
+ --><!--#set var="OUTDATED_SINCE" value="2023-08-19" -->
 
 <!--#include virtual="/server/html5-header.ja.html" -->
 <!-- Parent-Version: 1.96 -->
@@ -70,6 +75,7 @@ form#select div {
 
 <!--#include virtual="/graphics/po/graphics.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
+<!--#include virtual="/server/outdated.ja.html" -->
 <h2>GNUアートギャラリー</h2>
 <div class="thin"></div>
 
@@ -147,12 +153,6 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 <option value="">すべて</option>
 <!--#if expr="$TYPE = ascii"
 -->
-<option value="ai" selected="selected">AIアート</option><!--#else
--->
-<option value="ai">AIアート</option>
-<!--#endif -->
-<!--#if expr="$TYPE = ascii"
--->
 <option value="ascii" selected="selected">ASCII / TTY アート</option><!--#else
 -->
 <option value="ascii">ASCII / TTY アート</option>
@@ -163,7 +163,7 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
 -->
 <option value="banner">バナー</option>
 <!--#endif -->
-<!--#if expr="$TYPE = banner"
+<!--#if expr="$TYPE = badge"
 -->
 <option value="badge" selected="selected">バッジ / Tシャツ</option><!--#else
 -->
@@ -243,13 +243,6 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
          alt="&nbsp;[自由ソフトウェアを促進するバナー]&nbsp;" /></a></td>
     <td>2022年10月: 大好き自由ソフトウェア<br />
     <small>カルロス・チャン作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|badge|poster|))$/" -->
-<tr><td><a href="/graphics/ai-art.html">
-    <img src="/graphics/icons/ai-gnu-news.80.png"
-         alt="&nbsp;[Gnuと木のような髪の構造]&nbsp;" /></a></td>
-    <td>2022年9月: GNUのテーマの人工知能アート</td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnu|tux|fs|),(poster|wallpaper|))$/" -->
@@ -357,13 +350,6 @@ href="http://libreplanet.org/wiki/Group:Free_Software_Foundation/Ideas#Store_sug
          alt="&nbsp;[球状のHurdのロゴ]&nbsp;" /></a></td>
     <td>球状のHurdのロゴ<br />
     <small>テディ・ホゲボルン作</small></td></tr>
-<!--#endif
--->
-<!--#if expr="$THEME,$TYPE = /^((gnu|gnuhead|),(ai|badge|poster|))$/" -->
-<tr><td><a href="/graphics/ai-art.html">
-    <img src="/graphics/icons/ai-gnu-news.80.png"
-         alt="&nbsp;[Gnuと木のような髪の構造]&nbsp;" /></a></td>
-    <td>GNUのテーマの人工知能アート</td></tr>
 <!--#endif
 -->
 <!--#if expr="$THEME,$TYPE = /^((gnuhead|),(ascii|))$/" -->
@@ -1449,7 +1435,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>の条件で許�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2023/04/30 06:33:23 $
+$Date: 2023/11/11 14:29:58 $
 
 <!-- timestamp end -->
 </p>

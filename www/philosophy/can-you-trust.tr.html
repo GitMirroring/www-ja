@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/can-you-trust.en.html" -->
 
 <!--#include virtual="/server/header.tr.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays cultural drm" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -244,6 +244,27 @@ kaynaklanmaktadır. Bu hedef reddetmemiz gereken bir hedeftir.</p></li>
 
 <hr class="thin" />
 
+<p>2015 itibariyle, bir şeyin kopyalarını dağıtmanın ana yolu İnternettir,
+özellikle de webtir. Bugünlerde şirketler dünya çapında DRM'yi dayatmak, web
+sunucularıyla kopyaları edinmek için konuşan programlar tarafından bunu
+zorunlu kılmak istiyorlar. Bunun anlamı tarayıcınızla birlikte işletim
+sisteminiz üzerinde bir denetim kurmaya kararlılar. Bunun bir yolu
+&ldquo;uzaktan doğrulama&rdquo; aracılığıyla yapmaktır, bu bilgisayarınızın
+tüm çalıştırdığı yazılımı, gizleme imkanı olmadan, web sunucusuna
+&ldquo;doğruladığı&rdquo; bir servistir. Doğruladığı yazılımlar web
+tarayıcıyı (DRM içerdiği ve şifreli veriyi almanın başka bir yoluna sahip
+olmadığını kanıtlamak için), çekirdeği (çalışan tarayıcıyı yamalama imkanı
+sunmadığını kanıtlamak için), başlatma yazılımını (başlatırken çekirdeği
+yamalama imkanı sunmadığını kanıtlamak için), ve DRM şirketlerinin
+üzerinizdeki idaresinin güvenliğiyle ilgili diğer her şeyi içeriyor.</p>
+
+<p>Kötü bir imparatorluğun etkin iktidarını zayıflatabileceğiniz tek açık, ne
+yaptığınızı saklama ve gizlemeye ilişkin bir yönteme sahip olmanızdır. Başka
+bir ifadeyle, imparatorluğun gizli polisine yalan söyleyebilmeniz
+gerekiyor. &ldquo;Uzaktan doğrulama&rdquo;, bilgisayarınızı özgürleştirip
+özgürleştirmediğinizden bağımsız olarak, sunucusu sorduğunda bir şirkete
+bilgisayarınızı doğruyu söylemeye zorlama planıdır.</p>
+
 <p>2015 itibariyle, güvenilmez işletim bilgisayarlarda &ldquo;Güvenli Platform
 Modülü&rdquo; biçiminde gerçekleştirildi; ancak, pratik nedenlerden dolayı,
 TPM, Dijital Kısıtlamalar Yönetimini onaylamak için bir uzaktan doğrulama
@@ -256,9 +277,9 @@ kullanımları sadece, örneğin hiç bir kimsenin bilgisayardaki sistemi gizlic
 değiştirmediğini doğrulamak gibi, masum ikincil kullanımlardır.</p>
 
 <p>Dolayısıyla, PC'ler için mevcut olan &ldquo;Güvenli Platform
-Modüllerinin&rdquo; tehlikeli olmadığı sonucuna varıyoruz ve bu modülleri
-bilgisayarda barındırmak veya sistem yazılımlarında desteklemek için hiç bir
-neden yok.</p>
+Modüllerinin&rdquo; 2015'den itibaren tehlikeli olmadığı sonucuna varıyoruz
+ve bu modülleri bilgisayarda barındırmak veya sistem yazılımlarında
+desteklemek için <em>bariz</em> bir neden yok.</p>
 
 <p>Ebette durumun umut verici olduğu düşünülmemeli. Bazı ARM PC'lerde veya
 taşınabilir telefon, araba, TV ve diğer aygıtlardaki işlemcilerde bilgisayar
@@ -275,8 +296,32 @@ varsayımında bulunmamalıyız.</p>
 <hr class="thin" />
 
 <p>2022 itibariyle, TPM2, yeni bir &ldquo;Güvenli Platform Modülü&rdquo;,
-gerçekten de DRM'yi uzaktan doğrulamayı destekliyor. 2002 yılında uyardığım
-tehdit, korkunç bir hakikate dönüştü.</p>
+gerçekten de uzaktan doğrulamayı ve DRM'yi destekliyor. 2002 yılında
+uyardığım tehdit, korkunç bir hakikate dönüştü.</p>
+
+<p>Uzaktan doğrulama &ldquo;<a
+href="https://developer.android.com/privacy-and-security/safetynet/attestation">Google
+SafetyNet</a>&rdquo; (şimdi &ldquo;<a
+href="https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline">Play
+Integrity API</a>&rdquo;'nin bir parçası) tarafından, gözetleyen
+telefonlarda çalışan Android işletim sisteminin resmi bir Google sürümü
+olduğunu doğrulamak amacıyla, fiilen kullanılıyor.</p>
+
+<p>Bu kötücül işlev halihazırda <a
+href="https://grapheneos.org/articles/attestation-compatibility-guide">GrapheneOS
+üzerinden kimi bankacılık uygulamalarını çalıştırmayı imkansız</a> kılıyor,
+halbuki bu işletim sistemi Android'in, Android'te normalde mevcut özgür
+olmayan yazılımların tümü olmasa da bazılarını ortadan kaldıracak şekilde
+değiştirilmiş bir sürümüdür.</p>
+
+<p>Android'in özgür bir sürümü, mesela <a
+href="https://replicant.us">Replicant</a>, muhakkak aynı engelle
+karşılaşacaktır. Eğer özgürlüğünüze Replicant kuracak kadar değer
+veriyorsanız, bilgisayarlarınızdaki herhangi bir özgür olmayan uygulamaya da
+(bankacılık için olsun olmasın) müsamaha göstermeyi reddedebilirsiniz. Her
+şeye rağmen, Google'nin kullanıcıların işletim sisteminlerini değiştirip
+değiştirmediklerini gözetlemesi ve onunla ne yapabileceklerini emretmesi
+adaletsizdir.</p>
 
 <hr class="no-display" />
 <div class="edu-note c"><p id="fsfs">Bu yazı <a
@@ -346,7 +391,7 @@ ziyaret edebilirsiniz.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2002, 2007, 2015, 2021, 2023 Richard Stallman</p>
+<p>Copyright &copy; 2002, 2007, 2015, 2023, 2024 Richard Stallman</p>
   
 <p>Bu sayfa <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.tr">Creative
@@ -372,7 +417,7 @@ href="mailto:theflossinformation@gmail.com">&lt;theflossinformation@gmail.com&gt
 <p class="unprintable"><!-- timestamp start -->
 Son Güncelleme:
 
-$Date: 2023/04/15 05:32:18 $
+$Date: 2024/01/13 07:03:16 $
 
 <!-- timestamp end -->
 </p>

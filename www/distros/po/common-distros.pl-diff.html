@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.97 --&gt;
+&lt;!-- Parent-Version: 1.98 --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;title&gt;Explaining Why We Don't Endorse Other Systems - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;style type="text/css" media="screen"&gt;&lt;!--
@@ -85,7 +85,7 @@ href="/distros/free-distros.html#for-pc"&gt;Parabola&lt;/a&gt; or &lt;a
 href="https://www.hyperbola.info/?gnu-free-stros-page"&gt;Hyperbola&lt;/a&gt;,
 free distros which are made from it.&lt;/p&gt;
 --&gt;
-&lt;h3 id="Canaima"&gt;Canaima&lt;/h3&gt;
+&lt;h3 <span class="removed"><del><strong>id="Canaima"&gt;Canaima&lt;/h3&gt;</strong></del></span> <span class="inserted"><ins><em>id="Canaima"&gt;Canaima GNU/Linux&lt;/h3&gt;</em></ins></span>
 
 &lt;p&gt;Canaima GNU/Linux is a distribution made by Venezuela's government
 to distribute computers with GNU/Linux.  While the overall plan is
@@ -107,25 +107,48 @@ included that we missed.&lt;/p&gt;
 
 &lt;h3 id="Debian"&gt;Debian GNU/Linux&lt;/h3&gt;
 
+&lt;p&gt;Until 2022, Debian GNU/Linux came fairly close to qualifying as a
+free distro: it was simple to specify that you wanted to install Debian
+without any nonfree software.&lt;/p&gt;
+
 &lt;p&gt;Debian's Social Contract states the goal of making Debian entirely
 free software, and Debian conscientiously keeps nonfree software out
 of the official Debian system.  However, Debian also maintains a
-repository of nonfree software.  According to the project, this
-software is &ldquo;not part of the Debian system,&rdquo; but the
-repository is hosted on many of the project's main servers, and people
-can readily find these nonfree packages by browsing Debian's
-online package database and its wiki.&lt;/p&gt;
+repository of nonfree software.  It asserts that this software is
+&ldquo;not part of the Debian system,&rdquo; but the repository is
+hosted on many of the project's main servers, so people are likely to
+learn from Debian itself about those nonfree packages by browsing
+Debian's package database and wiki, and then might install them.&lt;/p&gt;
 
-&lt;p&gt;There is also a &ldquo;contrib&rdquo; repository; its packages are
-free, but some of them exist to load separately distributed
+&lt;p&gt;Until 2022, Debian GNU/Linux did not offer nonfree packages for
+installation unless the user explicitly enabled use of that
+repository.  Thus, it was easy to make a free installation if you
+wanted to.&lt;/p&gt;
+
+&lt;p&gt;That is no longer true, because Debian
+has &lt;a href="https://lists.debian.org/debian-devel-announce/2022/10/msg00001.html"&gt;
+changed its policy&lt;/a&gt;.  In Debian 12, initially, the installer
+offered to install nonfree firmware whenever some hardware devices
+&ldquo;needed&rdquo; that.&lt;/p&gt;
+
+&lt;p&gt;Since then, there has been another change for the worse.  Debian
+now recommends preferentially a new installer program which, on most
+computers, installs all the nonfree firmware without even asking.&lt;/p&gt;
+
+&lt;p&gt;It is no longer easy to install only the free packages of Debian.
+<span class="inserted"><ins><em>There are ways to request this, but they require specific knowledge.
+See &lt;a href="/distros/optionally-free-not-enough.html"&gt; Optionally
+Free Is Not Enough&lt;/a&gt;.</em></ins></span>  In effect, Debian has become more like the
+other nonfree <span class="removed"><del><strong>distros.  While Debian
+does provide options at boot time to avoid nonfree firmware, that does not
+change our conclusion. See
+&lt;a href="/distros/optionally-free-not-enough.html"&gt;
+Optionally Free Is Not Enough&lt;/a&gt;.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>distros.&lt;/p&gt;</em></ins></span>
+
+&lt;p&gt;Debian also has a &ldquo;contrib&rdquo; repository; its packages
+are free, but some of them exist to load separately distributed
 proprietary programs.  This too is not thoroughly separated from the
 main Debian distribution.&lt;/p&gt;
-
-&lt;p&gt;Debian is the only common non-endorsed distribution to keep nonfree
-blobs out of its main distribution. However, the problem partly remains.
-The nonfree firmware files live in Debian's nonfree repository, which
-is referenced in the documentation on debian.org, and the installer in
-some cases recommends them for the peripherals on the machine.&lt;/p&gt;
 
 &lt;p&gt;In addition, some of the free programs that are officially part of
 Debian invite the user to install some nonfree programs.
@@ -134,6 +157,7 @@ nonfree plug-ins to install into them.&lt;/p&gt;
 
 &lt;p&gt;Debian's wiki also includes pages about installing nonfree
 firmware.&lt;/p&gt;
+
 &lt;!-- https://wiki.debian.org/ATIProprietary --&gt;
 &lt;!--
 &lt;p&gt;Instead of this nonfree distribution, use one of the free distros
@@ -180,7 +204,7 @@ includes nonfree binary blobs in drivers packaged with the kernel, and
 it includes nonfree programs in its repositories.  It even includes
 proprietary codecs.&lt;/p&gt;
 
-&lt;h3 <span class="inserted"><ins><em>id="NixOS"&gt;NixOS&lt;/h3&gt;
+&lt;h3 id="NixOS"&gt;NixOS&lt;/h3&gt;
 
 &lt;p&gt;NixOS doesn't have any policy that completely forbids nonfree
 software. Instead, it has an option that needs to be activated to
@@ -189,7 +213,7 @@ ships nonfree blobs in its main repository, either with Linux (the
 kernel), or through separate package(s)
 like &lt;a href="/philosophy/tivoization.html"&gt;sof-firmware&lt;/a&gt;.&lt;/p&gt;
 
-&lt;h3</em></ins></span> id="openSUSE"&gt;openSUSE&lt;/h3&gt;
+&lt;h3 id="openSUSE"&gt;openSUSE&lt;/h3&gt;
 
 &lt;p&gt;openSUSE offers a repository of nonfree software.  This is an
 instance of
@@ -259,13 +283,15 @@ of that term is harmful, without exception, so after making a
 reference to someone else's use of the term, we should always reject
 it.  However, that is not a substantive issue about Ubuntu as a
 GNU/Linux distribution.&lt;/p&gt;
-&lt;!--
-&lt;p&gt;Instead of this nonfree distribution, use one of the free distros
-which are made from it: &lt;a
-href="/distros/free-distros.html#for-pc"&gt;Dyne:bolic&lt;/a&gt;, &lt;a
-href="/distros/free-distros.html#for-pc"&gt;Trisquel&lt;/a&gt;, and &lt;a
-href="/distros/free-distros.html#for-pc"&gt;Ututo S&lt;/a&gt;.&lt;/p&gt;
---&gt;
+
+&lt;p&gt;In addition, Ubuntu is moving more and more packages to a new
+package manager called Snap, which is not good for users'
+freedom and autonomy. Snap uses a special kind of repository
+implemented on Canonical's unreleased software. In practice
+this makes it very inconvenient to package modified versions of
+the free programs in Ubuntu such that users of Ubuntu can easily
+install them.&lt;/p&gt;
+
 &lt;h2&gt;Some Other Distros&lt;/h2&gt;
 
 &lt;p&gt;Here we discuss some well-known or significant non-GNU/Linux system
@@ -323,6 +349,20 @@ storage and limits the system's features.&lt;/p&gt;
 
 &lt;p&gt;/e/ (formerly eelo) is a modified version of Android,
 which contains nonfree libraries.&lt;/p&gt;
+
+<span class="inserted"><ins><em>&lt;div id="GrapheneOS"&gt;&lt;/div&gt; &lt;!-- Correct spelling - - th_g 2023-12-15 --&gt;</em></ins></span>
+&lt;h3 <span class="removed"><del><strong>id="GraheneOS"&gt;Graphene OS&lt;/h3&gt;
+
+&lt;p&gt;Graphene OS</strong></del></span> <span class="inserted"><ins><em>id="GraheneOS"&gt;GrapheneOS&lt;/h3&gt;
+
+&lt;p&gt;GrapheneOS</em></ins></span> is a version of Android which is described as
+&ldquo;open source,&rdquo; but it seems to include software that
+&lt;a href="/philosophy/open-source-misses-the-point.html"&gt; isn't
+free software or even &ldquo;open source&rdquo;&lt;/a&gt;.  For instance, it
+comes with firmware programs for installation and it appears that at
+least some of them are binaries without source code.  It is said to be
+&ldquo;de-Googled,&rdquo; but includes a way to download and install
+the nonfree Google Play program.&lt;/p&gt;
 
 &lt;h3 id="Haiku"&gt;Haiku&lt;/h3&gt;
 
@@ -389,7 +429,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2009-2019, 2021, <span class="removed"><del><strong>2022</strong></del></span> <span class="inserted"><ins><em>2022, 2023</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2009-2019, 2021, 2022, <span class="removed"><del><strong>2023</strong></del></span> <span class="inserted"><ins><em>2023, 2024</em></ins></span> Free Software Foundation, Inc.&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -399,7 +439,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2023/03/23 13:01:14 $
+$Date: 2024/02/13 11:59:38 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

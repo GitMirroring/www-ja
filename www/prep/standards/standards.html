@@ -1,6 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated July 1, 2021.
+<!-- The GNU coding standards, last updated May 26, 2024.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -173,7 +173,7 @@ Next: <a href="#Preface" accesskey="n" rel="next">Preface</a>, Up: <a href="/man
 <a name="GNU-Coding-Standards"></a>
 <h1 class="top">GNU Coding Standards</h1>
 
-<p>The GNU coding standards, last updated July 1, 2021.
+<p>The GNU coding standards, last updated May 26, 2024.
 </p>
 <p>Copyright &copy; 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -279,7 +279,7 @@ coding standards for a trivial program.
 <a href="https://www.gnu.org/software/hello/hello.html">https://www.gnu.org/software/hello/hello.html</a>.
 </p>
 <p>This release of the GNU Coding Standards was last updated
-July 1, 2021.
+May 26, 2024.
 </p>
 
 <hr>
@@ -1335,7 +1335,7 @@ copyright notice.  If more than one copyright notice is called for, put
 each on a separate line.
 </p>
 <p>Next should follow a line stating the license, preferably using one of
-abbreviations below, and a brief statement that the program is free
+the abbreviations below, and a brief statement that the program is free
 software, and that users are free to copy and change it.  Also mention
 that there is no warranty, to the extent permitted by law.  See
 recommended wording below.
@@ -2710,7 +2710,7 @@ and <code>rm</code>.
 </p>
 </dd>
 <dt>&lsquo;<samp>sequence</samp>&rsquo;</dt>
-<dd><p>Used by <code>recode</code> to chose files or pipes for sequencing passes.
+<dd><p>Used by <code>recode</code> to choose files or pipes for sequencing passes.
 </p>
 </dd>
 <dt>&lsquo;<samp>shell</samp>&rsquo;</dt>
@@ -3670,18 +3670,33 @@ Next: <a href="#CPU-Portability" accesskey="n" rel="next">CPU Portability</a>, P
 versions.  For a GNU program, this kind of portability is desirable, but
 not paramount.
 </p>
-<p>The primary purpose of GNU software is to run on top of the GNU kernel,
-compiled with the GNU C compiler, on various types of CPU.  So the
-kinds of portability that are absolutely necessary are quite limited.
-But it is important to support Linux-based GNU systems, since they
-are the form of GNU that is popular.
+<p>The primary purpose of GNU software is to run as part of the GNU
+operating system, compiled with GNU compilers, on various types of
+hardware.  So the kinds of portability that are absolutely necessary
+are quite limited.  It is important to support Linux-based GNU
+systems, since they are the form of GNU that people mainly use.
 </p>
-<p>Beyond that, it is good to support the other free operating systems
-(*BSD), and it is nice to support other Unix-like systems if you want
-to.  Supporting a variety of Unix-like systems is desirable, although
-not paramount.  It is usually not too hard, so you may as well do it.
-But you don&rsquo;t have to consider it an obligation, if it does turn out to
-be hard.
+<p>Making a GNU program operate on operating systems other than the GNU
+system is not part of the core goal of developing a GNU package.  You
+don&rsquo;t ever have to do that.  However, users will ask you to do that,
+and cooperating with those requests is useful&mdash;as long as you don&rsquo;t
+let it dominate the project or impede the primary goal.
+</p>
+<p>It is good to support the other free or nearly free operating systems
+(for instance, *BSD).  Supporting a variety of Unix-like systems is
+desirable, although not paramount.  It is usually not too hard, so you
+may as well do it.  But you don&rsquo;t have to consider it an obligation,
+if it does turn out to be hard.
+</p>
+<p>For the most part it is good to port the program to more platforms,
+but you should not let take up so much of your time that it hinders
+you from improving the program in more central ways.  If it starts to
+do that, please tell users that you don&rsquo;t want to spend any more
+time on this&mdash;someone else must write that code, debug it, document
+it, etc., and then you can install it.
+</p>
+<p>You can reject porting patches for technical reasons too, as with any
+other patch that users submit.  It is up to you.
 </p>
 <a name="index-autoconf"></a>
 <p>The easiest way to achieve portability to most Unix-like systems is to
@@ -5403,7 +5418,7 @@ installation should not use any utilities directly except these:
 </p>
 
 <div class="example">
-<pre class="example">awk cat cmp cp diff echo egrep expr false grep install-info ln ls
+<pre class="example">awk cat cmp cp diff echo expr false grep install-info ln ls
 mkdir mv printf pwd rm rmdir sed sleep sort tar test touch tr true
 </pre></div>
 
@@ -5760,11 +5775,12 @@ files.  This directory should normally be <samp>/usr/local/etc</samp>, but
 write it as <samp>$(prefix)/etc</samp>.
 (If you are using Autoconf, write it as &lsquo;<samp>@sysconfdir@</samp>&rsquo;.)
 </p>
-<p>Do not install executables here in this directory (they probably belong
-in <samp>$(libexecdir)</samp> or <samp>$(sbindir)</samp>).  Also do not install
-files that are modified in the normal course of their use (programs
-whose purpose is to change the configuration of the system excluded).
-Those probably belong in <samp>$(localstatedir)</samp>.
+<p>This directory is not the right place to install executables built by
+running &lsquo;<samp>make</samp>&rsquo;&mdash;they probably belong in <samp>$(libexecdir)</samp> or
+<samp>$(sbindir)</samp>.  Also do not install here files that will be
+modified in the normal course of their use (programs whose purpose is
+to change the configuration of the system excluded).  Those probably
+belong in <samp>$(localstatedir)</samp>.
 </p>
 </dd>
 <dt>&lsquo;<samp>sharedstatedir</samp>&rsquo;</dt>
@@ -6429,7 +6445,7 @@ programs except for these:
 </p>
 <div class="example">
 <pre class="example">[ basename bash cat chgrp chmod chown cmp cp dd diff echo
-egrep expand expr false fgrep find getopt grep gunzip gzip
+expand expr false find getopt grep gunzip gzip
 hostname install install-info kill ldconfig ln ls md5sum
 mkdir mkfifo mknod mv printenv pwd rm rmdir sed sort tee
 test touch true uname xargs yes
@@ -6687,22 +6703,22 @@ you should not link to <var>p</var>.
 </p>
 <p>A web page recommends a program in an implicit but particularly strong
 way if it requires users to run that program in order to use the page.
-Many pages contain Javascript code which they recommend in this way.
-This Javascript code may be free or nonfree, but nonfree is the usual
+Many pages contain JavaScript code which they recommend in this way.
+This JavaScript code may be free or non-free, but non-free is the usual
 case.
 </p>
 <p>If the purpose for which you would refer to the page cannot be carried
-out without running nonfree Javascript code, then you should not refer
+out without running non-free JavaScript code, then you should not refer
 to it.  Thus, if the purpose of referring to the page is for people to
 view a video, or subscribing to a mailing list, and the viewing or
-subscribing fail to work if the user&rsquo;s browser blocks the nonfree
-Javascript code, then don&rsquo;t refer to that page.
+subscribing fail to work if the user&rsquo;s browser blocks the non-free
+JavaScript code, then don&rsquo;t refer to that page.
 </p>
-<p>The extreme case is that of web sites which depend on nonfree
-Javascript code even to <em>see</em> the contents of the pages.  Any
+<p>The extreme case is that of web sites which depend on non-free
+JavaScript code even to <em>see</em> the contents of the pages.  Any
 site hosted on &lsquo;<code>wix.com</code>&rsquo; has this problem, and so do some
 other sites.  Referring people to such pages to read their contents
-is, in effect, urging them to run those nonfree programs&mdash;so please
+is, in effect, urging them to run those non-free programs&mdash;so please
 don&rsquo;t refer to those pages.  (Such pages also break the Web, so they
 deserve condemnation for two reasons.)
 </p>

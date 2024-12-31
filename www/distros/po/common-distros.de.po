@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: common-distros.html\n"
 "Report-Msgid-Bugs-To: Webmasters <webmasters@gnu.org>\n"
-"POT-Creation-Date: 2023-03-23 12:55+0000\n"
+"POT-Creation-Date: 2024-01-06 03:25+0000\n"
 "PO-Revision-Date: 2019-11-15 22:00+0100\n"
 "Last-Translator: Jоегg Kоhпе <joeko (AT) online [PUNKT] de>\n"
 "Language-Team: Deutsch <German <www-de-translators@gnu.org>>\n"
@@ -152,8 +152,11 @@ msgstr ""
 "ausgeliefert."
 
 #. type: Content of: <div><h3>
-msgid "Canaima"
-msgstr "Canaima"
+# | [-Mandriva-]{+Canaima+} GNU/Linux
+#, fuzzy
+#| msgid "Mandriva GNU/Linux"
+msgid "Canaima GNU/Linux"
+msgstr "Mandriva GNU/Linux"
 
 #. type: Content of: <div><p>
 msgid ""
@@ -210,13 +213,39 @@ msgstr "Debian GNU/Linux"
 
 #. type: Content of: <div><p>
 msgid ""
+"Until 2022, Debian GNU/Linux came fairly close to qualifying as a free "
+"distro: it was simple to specify that you wanted to install Debian without "
+"any nonfree software."
+msgstr ""
+
+#. type: Content of: <div><p>
+# | Debian's Social Contract states the goal of making Debian entirely free
+# | software, and Debian conscientiously keeps nonfree software out of the
+# | official Debian system.  However, Debian also maintains a repository of
+# | nonfree software.  [-According to the project,-]  {+It asserts that+} this
+# | software is &ldquo;not part of the Debian system,&rdquo; but the
+# | repository is hosted on many of the project's main servers, [-and-] {+so+}
+# | people [-can readily find these-] {+are likely to learn from Debian itself
+# | about those+} nonfree packages by browsing Debian's [-online-] package
+# | database and [-its wiki.-] {+wiki, and then might install them.+}
+#, fuzzy
+#| msgid ""
+#| "Debian's Social Contract states the goal of making Debian entirely free "
+#| "software, and Debian conscientiously keeps nonfree software out of the "
+#| "official Debian system.  However, Debian also maintains a repository of "
+#| "nonfree software.  According to the project, this software is &ldquo;not "
+#| "part of the Debian system,&rdquo; but the repository is hosted on many of "
+#| "the project's main servers, and people can readily find these nonfree "
+#| "packages by browsing Debian's online package database and its wiki."
+msgid ""
 "Debian's Social Contract states the goal of making Debian entirely free "
 "software, and Debian conscientiously keeps nonfree software out of the "
 "official Debian system.  However, Debian also maintains a repository of "
-"nonfree software.  According to the project, this software is &ldquo;not "
-"part of the Debian system,&rdquo; but the repository is hosted on many of "
-"the project's main servers, and people can readily find these nonfree "
-"packages by browsing Debian's online package database and its wiki."
+"nonfree software.  It asserts that this software is &ldquo;not part of the "
+"Debian system,&rdquo; but the repository is hosted on many of the project's "
+"main servers, so people are likely to learn from Debian itself about those "
+"nonfree packages by browsing Debian's package database and wiki, and then "
+"might install them."
 msgstr ""
 "Der Gesellschaftsvertrag von <b>Debian</b> gibt das Ziel vor, Debian zu "
 "100&#160;% aus freier Software anzubieten und hält unfreie Software "
@@ -230,28 +259,53 @@ msgstr ""
 
 #. type: Content of: <div><p>
 msgid ""
-"There is also a &ldquo;contrib&rdquo; repository; its packages are free, but "
-"some of them exist to load separately distributed proprietary programs.  "
+"Until 2022, Debian GNU/Linux did not offer nonfree packages for installation "
+"unless the user explicitly enabled use of that repository.  Thus, it was "
+"easy to make a free installation if you wanted to."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid ""
+"That is no longer true, because Debian has <a href=\"https://lists.debian."
+"org/debian-devel-announce/2022/10/msg00001.html\"> changed its policy</a>.  "
+"In Debian 12, initially, the installer offered to install nonfree firmware "
+"whenever some hardware devices &ldquo;needed&rdquo; that."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid ""
+"Since then, there has been another change for the worse.  Debian now "
+"recommends preferentially a new installer program which, on most computers, "
+"installs all the nonfree firmware without even asking."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid ""
+"It is no longer easy to install only the free packages of Debian.  There are "
+"ways to request this, but they require specific knowledge.  See <a href=\"/"
+"distros/optionally-free-not-enough.html\"> Optionally Free Is Not Enough</"
+"a>.  In effect, Debian has become more like the other nonfree distros."
+msgstr ""
+
+#. type: Content of: <div><p>
+# | [-There is-]{+Debian+} also {+has+} a &ldquo;contrib&rdquo; repository;
+# | its packages are free, but some of them exist to load separately
+# | distributed proprietary programs.  This too is not thoroughly separated
+# | from the main Debian distribution.
+#, fuzzy
+#| msgid ""
+#| "There is also a &ldquo;contrib&rdquo; repository; its packages are free, "
+#| "but some of them exist to load separately distributed proprietary "
+#| "programs.  This too is not thoroughly separated from the main Debian "
+#| "distribution."
+msgid ""
+"Debian also has a &ldquo;contrib&rdquo; repository; its packages are free, "
+"but some of them exist to load separately distributed proprietary programs.  "
 "This too is not thoroughly separated from the main Debian distribution."
 msgstr ""
 "Außerdem gibt es ein <em>contrib</em>-Projektarchiv: die enthaltenen Pakete "
 "sind frei, einige laden aber separat verteilte proprietäre Programme nach. "
 "Auch das ist nicht sorgfältig genug von Debians Hauptverteilung getrennt."
-
-#. type: Content of: <div><p>
-msgid ""
-"Debian is the only common non-endorsed distribution to keep nonfree blobs "
-"out of its main distribution. However, the problem partly remains.  The "
-"nonfree firmware files live in Debian's nonfree repository, which is "
-"referenced in the documentation on debian.org, and the installer in some "
-"cases recommends them for the peripherals on the machine."
-msgstr ""
-"Debian ist die bisher einzige nicht unterstützte Verteilung, die unfreie "
-"Blobs aus der Hauptverteilung fernhält. Das Problem besteht jedoch zum Teil "
-"weiterhin. Die unfreien Firmware-Dateien befinden sich in Debians unfreien "
-"Projektarchiv, auf das in der Dokumentation unter debian.org verwiesen wird, "
-"und das Installationsprogramm empfiehlt sie in einigen Fällen für die "
-"Peripherie des Rechners."
 
 #. type: Content of: <div><p>
 msgid ""
@@ -563,6 +617,16 @@ msgstr ""
 "diesen Begriff verwendet, sollte man dies gänzlich zurückweisen. Jedoch ist "
 "das keine inhaltliche Frage zum Thema Ubuntu als GNU/Linux-Verteilung."
 
+#. type: Content of: <div><p>
+msgid ""
+"In addition, Ubuntu is moving more and more packages to a new package "
+"manager called Snap, which is not good for users' freedom and autonomy. Snap "
+"uses a special kind of repository implemented on Canonical's unreleased "
+"software. In practice this makes it very inconvenient to package modified "
+"versions of the free programs in Ubuntu such that users of Ubuntu can easily "
+"install them."
+msgstr ""
+
 #. type: Content of: <div><h2>
 msgid "Some Other Distros"
 msgstr "Einige andere Verteilungen"
@@ -709,6 +773,21 @@ msgstr ""
 "proprietäre Google-Apps oder -Dienste, jedoch unfreier Bibliotheken."
 
 #. type: Content of: <div><h3>
+msgid "GrapheneOS"
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid ""
+"GrapheneOS is a version of Android which is described as &ldquo;open source,"
+"&rdquo; but it seems to include software that <a href=\"/philosophy/open-"
+"source-misses-the-point.html\"> isn't free software or even &ldquo;open "
+"source&rdquo;</a>.  For instance, it comes with firmware programs for "
+"installation and it appears that at least some of them are binaries without "
+"source code.  It is said to be &ldquo;de-Googled,&rdquo; but includes a way "
+"to download and install the nonfree Google Play program."
+msgstr ""
+
+#. type: Content of: <div><h3>
 msgid "Haiku"
 msgstr "Haiku"
 
@@ -829,12 +908,13 @@ msgstr ""
 "standards/README.translations\">LIESMICH für Übersetzungen</a>."
 
 #. type: Content of: <div><p>
-# | Copyright &copy; [-2014, 2015, 2016-] {+2009-2019, 2021, 2022, 2023+} Free
-# | Software Foundation, Inc.
+# | Copyright &copy; [-2014, 2015, 2016-] {+2009-2019, 2021, 2022, 2023,
+# | 2024+} Free Software Foundation, Inc.
 #, fuzzy
 #| msgid "Copyright &copy; 2014, 2015, 2016 Free Software Foundation, Inc."
 msgid ""
-"Copyright &copy; 2009-2019, 2021, 2022, 2023 Free Software Foundation, Inc."
+"Copyright &copy; 2009-2019, 2021, 2022, 2023, 2024 Free Software Foundation, "
+"Inc."
 msgstr "Copyright &copy; <ins>2009-</ins>2016 Free Software Foundation, Inc."
 
 #. type: Content of: <div><p>
@@ -858,6 +938,29 @@ msgstr ""
 #. type: Content of: <div><p>
 msgid "Updated:"
 msgstr "Letzte Änderung:"
+
+#~ msgid "Canaima"
+#~ msgstr "Canaima"
+
+#, fuzzy
+#~| msgid ""
+#~| "Debian is the only common non-endorsed distribution to keep nonfree "
+#~| "blobs out of its main distribution. However, the problem partly "
+#~| "remains.  The nonfree firmware files live in Debian's nonfree "
+#~| "repository, which is referenced in the documentation on debian.org, and "
+#~| "the installer in some cases recommends them for the peripherals on the "
+#~| "machine."
+#~ msgid ""
+#~ "The nonfree firmware files live in Debian's nonfree repository, which is "
+#~ "referenced in the documentation on debian.org, and the installer in some "
+#~ "cases recommends them for the peripherals on the machine."
+#~ msgstr ""
+#~ "Debian ist die bisher einzige nicht unterstützte Verteilung, die unfreie "
+#~ "Blobs aus der Hauptverteilung fernhält. Das Problem besteht jedoch zum "
+#~ "Teil weiterhin. Die unfreien Firmware-Dateien befinden sich in Debians "
+#~ "unfreien Projektarchiv, auf das in der Dokumentation unter debian.org "
+#~ "verwiesen wird, und das Installationsprogramm empfiehlt sie in einigen "
+#~ "Fällen für die Peripherie des Rechners."
 
 #, fuzzy
 #~| msgid "Copyright &copy; 2014, 2015 Free Software Foundation, Inc."

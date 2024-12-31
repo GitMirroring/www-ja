@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.79</strong></del></span> <span class="inserted"><ins><em>1.98 --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="TAGS" value="essays cultural drm" --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes"</em></ins></span> --&gt;
@@ -255,7 +255,30 @@ goal we must reject.&lt;/p&gt;&lt;/li&gt;
 
 &lt;hr class="thin" /&gt;
 
-&lt;p&gt;As of 2015, treacherous computing has been implemented for PCs in
+&lt;p&gt;As of 2015, <span class="inserted"><ins><em>the main method of distributing copies of anything is
+over the internet, and specifically over the web.  Nowadays, the
+companies that want to impose DRM on the world want it to be enforced
+by programs that talk to web servers to get copies.  This means that
+they are determined to control your browser as well as your operating
+system.  The way they do this is through &ldquo;remote
+attestation&rdquo;&mdash;a facility with which your computer can
+&ldquo;attest&rdquo; to the web server precisely what software it is
+running, such that there is no way you can disguise it.  The software
+it would attest to would include the web browser (to prove it
+implements DRM and gives you no way to extract the unencrypted data),
+the kernel (to prove it gives no way to patch the running browser),
+the boot software (to prove it gives no way to patch the kernel when
+starting it), and anything else relating to the security of the DRM
+companies' dominion over you.&lt;/p&gt;
+
+&lt;p&gt;Under an evil empire, the only crack by which you can reduce its
+effective power over you is to have a way to hide or disguise what you
+are doing.  In other words, you need a way to lie to the empire's
+secret police.  &ldquo;Remote attestation&rdquo; is a plan to force
+your computer to tell the truth to a company when its web server asks
+the computer whether you have liberated it.&lt;/p&gt;
+
+&lt;p&gt;As of 2015,</em></ins></span> treacherous computing has been implemented for PCs in
 the form of the &ldquo;Trusted Platform Module&rdquo;; however, for
 practical reasons, the TPM has proved a total failure for the goal of
 providing a platform for remote attestation to verify Digital
@@ -268,9 +291,9 @@ the innocent secondary uses&mdash;for instance, to verify that no one
 has surreptitiously changed the system in a computer.&lt;/p&gt;
 
 &lt;p&gt;Therefore, we conclude that the &ldquo;Trusted Platform
-Modules&rdquo; available for PCs are not dangerous, and there is no
-reason not to include one in a computer or support it in system
-software.&lt;/p&gt;
+Modules&rdquo; available for PCs <span class="inserted"><ins><em>as of 2015</em></ins></span> are not dangerous, and
+there is no <span class="inserted"><ins><em>&lt;em&gt;immediate&lt;/em&gt;</em></ins></span> reason not to include one in a
+computer or support it in system software.&lt;/p&gt;
 
 &lt;p&gt;This does not mean that everything is rosy.  Other hardware systems
 for blocking the owner of a computer from changing the software in it
@@ -290,8 +313,29 @@ will fail too.&lt;/p&gt;
 <span class="removed"><del><strong>&lt;blockquote id="fsfs"&gt;&lt;p&gt;This</strong></del></span>
 
 <span class="inserted"><ins><em>&lt;p&gt;As of 2022, the TPM2, a new &ldquo;Trusted Platform Module&rdquo;,
-really does support remote attestation and DRM.  The threat I warned
-about in 2002 has become terrifyingly real.&lt;/p&gt;
+really does support remote attestation and can support DRM.  The
+threat I warned about in 2002 has become terrifyingly real.&lt;/p&gt;
+
+&lt;p&gt;Remote attestation is actually in use by &ldquo;&lt;a
+href="https://developer.android.com/privacy-and-security/safetynet/attestation"&gt;Google
+SafetyNet&lt;/a&gt;&rdquo; (now part of the &ldquo;&lt;a
+href="https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline"&gt;Play
+Integrity API&lt;/a&gt;&rdquo;), which verifies that the Android operating system
+running in a snoop-phone is an official Google version.&lt;/p&gt;
+
+&lt;p&gt;This malicious functionality already makes
+it &lt;a href="https://grapheneos.org/articles/attestation-compatibility-guide"&gt;impossible
+to run some bank apps on GrapheneOS&lt;/a&gt;, which is a modified version
+of Android that eliminates some, though not all, of the nonfree
+software that Android normally contains.&lt;/p&gt;
+
+&lt;p&gt;A free version of Android, such
+as &lt;a href="https://replicant.us"&gt;Replicant&lt;/a&gt;, would surely
+encounter the same obstacle.  If you value your freedom enough to
+install Replicant, you might also refuse to tolerate any nonfree app
+(banking or not) on your computers.  It is nonetheless unjust for
+Google to snoop on whether users have modified their operating system
+and dictate based on that what users can do with it.&lt;/p&gt;
 
 &lt;hr class="no-display" /&gt;
 &lt;div class="edu-note c"&gt;&lt;p id="fsfs"&gt;This</em></ins></span> essay is published in
@@ -346,7 +390,7 @@ information on coordinating and <span class="removed"><del><strong>submitting</s
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;</em></ins></span>
 
-&lt;p&gt;Copyright &copy; 2002, 2007, <span class="removed"><del><strong>2014,</strong></del></span> 2015, <span class="removed"><del><strong>2016, 2020</strong></del></span> <span class="inserted"><ins><em>2021, 2023</em></ins></span> Richard Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2002, 2007, <span class="removed"><del><strong>2014,</strong></del></span> 2015, <span class="removed"><del><strong>2016, 2020</strong></del></span> <span class="inserted"><ins><em>2023, 2024</em></ins></span> Richard Stallman&lt;/p&gt;
   
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -356,7 +400,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2023/04/01 03:29:45 $
+$Date: 2024/01/01 05:42:33 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

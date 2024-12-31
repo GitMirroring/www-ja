@@ -11,19 +11,23 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.77</strong></del></span> <span class="inserted"><ins><em>1.90</em></ins></span> --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.96</strong></del></span> <span class="inserted"><ins><em>1.98</em></ins></span> --&gt;
+&lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
+&lt;!--#set var="TAGS" value="essays upholding action" --&gt;
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
 &lt;title&gt;We Can Put an End to Word Attachments
 - GNU Project - Free Software Foundation&lt;/title&gt;
-&lt;meta http-equiv="keywords" content="GNU, FSF, Free Software Foundation, Linux, general, public, license, gpl, general public license, freedom, software, power, rights, word, attachment, word attachment, microsoft" /&gt;
-&lt;meta http-equiv="description" content="This essay explains why Microsoft Word attachments to email are bad, and describes what you can do to help stop this practice." /&gt;
-
+&lt;meta <span class="removed"><del><strong>http-equiv="keywords"</strong></del></span> <span class="inserted"><ins><em>name="keywords"</em></ins></span> content="GNU, FSF, Free Software Foundation, Linux, general, public, license, gpl, general public license, freedom, software, power, rights, word, attachment, word attachment, microsoft" /&gt;
+&lt;meta <span class="removed"><del><strong>http-equiv="description"</strong></del></span> <span class="inserted"><ins><em>name="description"</em></ins></span> content="This essay explains why Microsoft Word attachments to email are bad, and describes what you can do to help stop this practice." /&gt;
 &lt;!--#include virtual="/philosophy/po/no-word-attachments.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-
+&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
+&lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
+&lt;!--#include virtual="/server/top-addendum.html" --&gt;
+&lt;div class="article reduced-width"&gt;
 &lt;h2&gt;We Can Put an End to Word Attachments&lt;/h2&gt;
 
-&lt;p&gt;by &lt;strong&gt;Richard M. Stallman&lt;/strong&gt;
-&lt;/p&gt;
+&lt;address class="byline"&gt;by Richard Stallman&lt;/address&gt;
 
 &lt;p&gt;
 Don't you just hate receiving Word documents in email messages?  Word
@@ -143,7 +147,7 @@ replies to cover those as well, if you wish.&lt;/p&gt;
 &lt;p&gt;
 With our numbers, simply by asking, we can make a difference.&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr class="column-limit" /&gt;
 
 &lt;p&gt;
 &lt;em&gt;You sent the attachment in Microsoft Word format, a secret
@@ -158,13 +162,11 @@ problem is a major obstacle to the broader adoption of GNU/Linux.
 Would you please reconsider the use of Word format for communication
 with other people?&lt;/em&gt;&lt;/p&gt;
 
-&lt;hr /&gt;
-
 &lt;p&gt;
 (Explanatory note: I can handle ODF too, but it isn't very convenient
 for me, so I don't include it in my list of suggestions.)&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr class="column-limit" /&gt;
 
 &lt;p&gt;
 &lt;em&gt;You sent the attachment in Microsoft Word format, a secret
@@ -178,7 +180,7 @@ with a different version of Word; they may not work at all.&lt;/em&gt;&lt;/p&gt;
 
 &lt;p&gt;
 &lt;em&gt;Receiving Word documents is bad for you because they can carry
-viruses (see http://en.wikipedia.org/wiki/Macro_virus_(computing)).
+viruses (see https://en.wikipedia.org/wiki/Macro_virus).
 Sending Word documents is bad for you because a Word document normally
 includes hidden information about the author, enabling those in the
 know to pry into the author's activities (maybe yours).  Text that you
@@ -200,26 +202,27 @@ people, instead of Word format?&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;em&gt;Microsoft is already starting to make Word users switch to a new
 version of Word format, based on OOXML.  Its specs are 6000 pages
-<span class="removed"><del><strong>long--so</strong></del></span>
-<span class="inserted"><ins><em>long&mdash;so</em></ins></span> complex that probably no one else can ever <span class="inserted"><ins><em>fully</em></ins></span> implement <span class="removed"><del><strong>it--and</strong></del></span> <span class="inserted"><ins><em>it&mdash;and</em></ins></span>
+long&mdash;so complex that probably no one else can ever fully implement it&mdash;and
 Microsoft can sue you for patent infringement if you try.  If you
 don't wish to join in this attack against interoperability, the way to
 avoid it is by deciding not to use Word format for interchange.&lt;/em&gt;&lt;/p&gt;
 
 &lt;p&gt;
-<span class="inserted"><ins><em>&lt;em&gt;Both versions of Word format allow &lt;a href="https://outflank.nl/blog/2019/05/05/evil-clippy-ms-office-maldoc-assistant/"&gt;incorporation of malware&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;Both versions of Word format allow &lt;a href="https://outflank.nl/blog/2019/05/05/evil-clippy-ms-office-maldoc-assistant/"&gt;incorporation of malware&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 
-&lt;p&gt;</em></ins></span>
-&lt;em&gt;To convert the file to HTML using Word is simple.  Open the
-document, click on File, then Save As, and in the Save As Type strip
-box at the bottom of the box, choose HTML Document or Web Page.  Then
-choose Save.  You can then attach the new HTML document instead of
-your Word document.  Note that Word changes in inconsistent
+&lt;p&gt;
+<span class="removed"><del><strong>&lt;em&gt;To convert</strong></del></span>
+<span class="inserted"><ins><em>&lt;em&gt;Converting</em></ins></span> the file to <span class="inserted"><ins><em>plain text,</em></ins></span> HTML <span class="inserted"><ins><em>or PDF</em></ins></span> using Word is simple.
+Open the document, click on <span class="removed"><del><strong>File,</strong></del></span> <span class="inserted"><ins><em>&lt;i&gt;File&lt;/i&gt;,</em></ins></span> then <span class="removed"><del><strong>Save As, and</strong></del></span> <span class="inserted"><ins><em>&lt;i&gt;Export&lt;/i&gt; (or &lt;i&gt;Save
+As&lt;/i&gt;</em></ins></span> in <span class="removed"><del><strong>the Save As Type strip
+box at the bottom</strong></del></span> <span class="inserted"><ins><em>older versions</em></ins></span> of <span class="removed"><del><strong>the box, choose HTML Document or Web Page.  Then</strong></del></span> <span class="inserted"><ins><em>Word), and</em></ins></span> choose <span class="removed"><del><strong>Save.</strong></del></span> <span class="inserted"><ins><em>the appropriate export
+format, then &lt;i&gt;Save&lt;/i&gt;.</em></ins></span>  You can then attach the new <span class="removed"><del><strong>HTML</strong></del></span> document instead
+of your Word document.  Note that Word changes in inconsistent
 ways&mdash;if you see slightly different menu item names, please try
 them.&lt;/em&gt;&lt;/p&gt;
 
 &lt;p&gt;
-&lt;em&gt;To convert to plain text is almost the same&mdash;instead of HTML
+<span class="removed"><del><strong>&lt;em&gt;To convert to plain text is almost the same&mdash;instead of HTML
 Document, choose Text Only or Text Document as the Save As
 Type.&lt;/em&gt;&lt;/p&gt;
 
@@ -229,18 +232,16 @@ Select File, then Print.  Scroll through available printers and select
 the PDF converter.  Click on the Print button and enter a name for the
 PDF file when requested.&lt;/em&gt;&lt;/p&gt;
 
-&lt;p&gt;
-&lt;em&gt;See http://www.gnu.org/philosophy/no-word-attachments.html for more
+&lt;p&gt;</strong></del></span>
+&lt;em&gt;See https://www.gnu.org/philosophy/no-word-attachments.html for more
 about this issue.&lt;/em&gt;&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr class="column-limit" /&gt;
 
 &lt;p&gt;
 Here's another approach, suggested by Bob Chassell.  It requires that
 you edit it for the specific example, and it presumes you have a way
 to extract the contents and see how long they are.&lt;/p&gt;
-
-&lt;hr /&gt;
 
 &lt;p&gt;
 &lt;em&gt;I am puzzled.  Why did you choose to send me 876,377 bytes in your
@@ -254,31 +255,29 @@ more efficient format of plain text.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;
 &lt;em&gt;Microsoft can (and did recently in Kenya and Brazil) have local
 police enforce laws that prohibit students from studying the code,
-prohibit <span class="removed"><del><strong>entrepeneurs</strong></del></span> <span class="inserted"><ins><em>entrepreneurs</em></ins></span> starting new companies, and prohibit
+prohibit entrepreneurs starting new companies, and prohibit
 professionals offering their services.  Please don't give them your
 support.&lt;/em&gt;&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr class="column-limit" /&gt;
 
 &lt;p&gt;
 John D. Ramsdell suggests people discourage the use of proprietary
-attachments by making a small statement in their &lt;kbd&gt;.signature&lt;/kbd&gt;
+attachments by making a small statement in their &lt;code&gt;.signature&lt;/code&gt;
 file:&lt;/p&gt;
-
-&lt;hr /&gt;
 
 &lt;p&gt;
 &lt;em&gt;Please avoid sending me Word or PowerPoint attachments.&lt;br /&gt;
-See http://www.gnu.org/philosophy/no-word-attachments.html&lt;/em&gt;&lt;/p&gt;
+See https://www.gnu.org/philosophy/no-word-attachments.html&lt;/em&gt;&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr class="column-limit" /&gt;
 
 &lt;p&gt;
 &lt;a href="/philosophy/anonymous-response.html"&gt;Here is a response
 letter&lt;/a&gt; to an email message with a Word
 attachment.&lt;/p&gt;
 
-&lt;hr /&gt;
+&lt;hr class="column-limit" /&gt;
 
 &lt;p&gt;
 Kevin Cole of the Gallaudet University in Washington,
@@ -287,10 +286,11 @@ automatic reply message&lt;/a&gt; whenever he receives a word
 attachment.  (I think it is
 better to send the responses by hand, and make it clear that you have
 done so, because people will receive them better.)&lt;/p&gt;
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div id="footer"&gt;
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -308,19 +308,19 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and submitting translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and submitting translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
 &lt;!-- Regarding copyright, in general, standalone pages (as opposed to
      files generated as part of manuals) on the GNU web server should
-     be under CC BY-ND <span class="removed"><del><strong>3.0 US.</strong></del></span> <span class="inserted"><ins><em>4.0.</em></ins></span>  Please do NOT change or remove this
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
      without talking with the webmasters or licensing team first.
      Please make sure the copyright date is consistent with the
      document.  For web pages, it is ok to list just the latest year the
@@ -335,22 +335,21 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2002, <span class="removed"><del><strong>2007</strong></del></span> <span class="inserted"><ins><em>2007, 2019, 2020</em></ins></span> Richard M. Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2002, 2003, 2008, 2020, <span class="removed"><del><strong>2021</strong></del></span> <span class="inserted"><ins><em>2021, 2023, 2024</em></ins></span> Richard Stallman&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
-<span class="removed"><del><strong>href="http://creativecommons.org/licenses/by-nd/3.0/us/"&gt;Creative</strong></del></span>
-<span class="inserted"><ins><em>href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative</em></ins></span>
-Commons <span class="removed"><del><strong>Attribution-NoDerivs 3.0 United States</strong></del></span> <span class="inserted"><ins><em>Attribution-NoDerivatives 4.0 International</em></ins></span> License&lt;/a&gt;.&lt;/p&gt;
+href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
+Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;!--#include virtual="/server/bottom-notes.html" --&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2020/01/07 17:31:26 $
+$Date: 2024/01/01 05:42:43 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;/div&gt;
+&lt;/div&gt;&lt;!-- for class="inner", starts in the banner include --&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 </pre></body></html>

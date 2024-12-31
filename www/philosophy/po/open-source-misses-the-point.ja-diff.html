@@ -11,7 +11,7 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: 1.96 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.96</strong></del></span> <span class="inserted"><ins><em>1.98</em></ins></span> --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="TAGS" value="essays aboutfs free-open" --&gt;
 &lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
@@ -131,57 +131,56 @@ source.&rdquo;  To make this clear, we avoid using those terms.
 &lt;p&gt;In practice, open source stands for criteria a little looser than
 those of free software.  As far as we know, all existing released free
 software source code would qualify as open source.  Nearly all open
-source software is free software, but there are <span class="removed"><del><strong>exceptions.  First,</strong></del></span> <span class="inserted"><ins><em>exceptions.&lt;/p&gt;
+source software is free software, but there are exceptions.&lt;/p&gt;
 
-&lt;p&gt;First,</em></ins></span> some open source licenses are too restrictive, so they do
-not qualify as free licenses.  For example, <span class="removed"><del><strong>&ldquo;Open Watcom&rdquo;</strong></del></span> <span class="inserted"><ins><em>Open Watcom</em></ins></span> is nonfree
+&lt;p&gt;First, some open source licenses are too restrictive, so they do
+not qualify as free licenses.  For example, Open Watcom is nonfree
 because its license does not allow making a modified version and using
 it privately.  Fortunately, few programs use such licenses.&lt;/p&gt;
 
-&lt;p&gt;Second, <span class="inserted"><ins><em>the criteria for open source are concerned solely with the
-licensing of the source code.  However, people often describe an
-executable as &ldquo;open source,&rdquo; because its source code is
-available that way.  That causes confusion in paradoxical situations
-where the source code is open source (and free) but the executable
-itself is nonfree.&lt;/p&gt;
+&lt;p&gt;Second, <span class="inserted"><ins><em>trademark requirements added on top of the code's copyright
+license can make a program nonfree.  For instance, the Rust compiler
+may be nonfree, because the trademark conditions forbid selling copies
+or distributing modified versions, unless you fully remove
+all &lt;em&gt;uses of the trademark&lt;/em&gt;.  Just what that requires in
+practice is not clear.&lt;/p&gt;
 
-&lt;p&gt;The trivial case of this paradox is</em></ins></span> when a program's source code
-carries a weak <span class="inserted"><ins><em>free</em></ins></span> license, one without copyleft, <span class="inserted"><ins><em>but</em></ins></span> its executables <span class="removed"><del><strong>can</strong></del></span>
-carry additional nonfree conditions.  <span class="removed"><del><strong>&lt;a href="https://code.visualstudio.com/License/"&gt;Microsoft
-does this with Visual Studio Code&lt;/a&gt;, for example.&lt;/p&gt;
+&lt;p&gt;Third,</em></ins></span> the criteria for open source are concerned solely with the
+<span class="removed"><del><strong>licensing</strong></del></span>
+<span class="inserted"><ins><em>use</em></ins></span> of the source code.  <span class="inserted"><ins><em>Indeed, almost all the items in
+the &lt;a href="https://opensource.org/osd"&gt;Open Source Definition&lt;/a&gt;
+are formulated as conditions on the software's &lt;em&gt;source license&lt;/em&gt;
+rather than on what users are &lt;em&gt;free to do&lt;/em&gt;.</em></ins></span>  However, people
+often describe an executable as &ldquo;open source,&rdquo; because its
+source code is available that way.  That causes confusion in
+paradoxical situations where the source code is open source (and free)
+but the executable itself is nonfree.&lt;/p&gt;
 
-&lt;p&gt;If these</strong></del></span>  <span class="inserted"><ins><em>Supposing the</em></ins></span> executables <span class="removed"><del><strong>fully</strong></del></span>
-correspond <span class="inserted"><ins><em>exactly</em></ins></span> to the released <span class="removed"><del><strong>sources, they
-qualify as open source but</strong></del></span> <span class="inserted"><ins><em>sources&mdash;which may or may</em></ins></span> not <span class="removed"><del><strong>as free software.  However, in that
-case users</strong></del></span>
-<span class="inserted"><ins><em>be so&mdash;users</em></ins></span> can compile the source code to make and distribute
-free
-<span class="removed"><del><strong>executables.&lt;/p&gt;
-
-&lt;p&gt;Finally,</strong></del></span> <span class="inserted"><ins><em>executables.  That's why this case is trivial; it is no grave
+&lt;p&gt;The trivial case of this paradox is when a program's source code
+carries a weak free license, one without copyleft, but its executables
+carry additional nonfree conditions.  Supposing the executables
+correspond exactly to the released sources&mdash;which may or may not
+be so&mdash;users can compile the source code to make and distribute
+free executables.  That's why this case is trivial; it is no grave
 problem.&lt;/p&gt;
 
-&lt;p&gt;The nontrivial case is harmful</em></ins></span> and <span class="removed"><del><strong>most important in practice, many</strong></del></span> <span class="inserted"><ins><em>important.  Many</em></ins></span> products
+&lt;p&gt;The nontrivial case is harmful and important.  Many products
 containing computers check signatures on their executable programs to
-block users from <span class="removed"><del><strong>installing</strong></del></span> <span class="inserted"><ins><em>effectively using</em></ins></span> different executables; only one
-privileged company can make executables that can run in the device <span class="removed"><del><strong>or can access</strong></del></span> <span class="inserted"><ins><em>and
-use</em></ins></span> its full capabilities.  We call these devices
+block users from effectively using different executables; only one
+privileged company can make executables that can run in the device and
+use its full capabilities.  We call these devices
 &ldquo;tyrants,&rdquo; and the practice is called
 &ldquo;tivoization&rdquo; after the product (Tivo) where we first saw
 it.  Even if the executable is made from free source code, and
-nominally carries a free license, the users cannot <span class="inserted"><ins><em>usefully</em></ins></span> run
+nominally carries a free license, the users cannot usefully run
 modified versions of it, so the executable is de-facto nonfree.&lt;/p&gt;
 
 &lt;p&gt;Many Android products contain nonfree tivoized executables of
-Linux, even though its source code is under GNU GPL version 2.  <span class="removed"><del><strong>We</strong></del></span>  <span class="inserted"><ins><em>(We</em></ins></span>
-designed GNU GPL version 3 to prohibit this <span class="removed"><del><strong>practice.&lt;/p&gt;
-
-&lt;p&gt;The criteria for open source are concerned solely with the
-licensing of the source code.  Thus, these nonfree</strong></del></span> <span class="inserted"><ins><em>practice; too bad Linux
-did not adopt it.)  These</em></ins></span> executables, <span class="removed"><del><strong>when</strong></del></span> made from source code <span class="removed"><del><strong>such as Linux</strong></del></span> that is
-open source and free, are
-<span class="removed"><del><strong>open source</strong></del></span> <span class="inserted"><ins><em>generally spoken of as &ldquo;open
-source,&rdquo;</em></ins></span> but <span class="removed"><del><strong>not free.&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>they are &lt;em&gt;not&lt;/em&gt; free software.&lt;/p&gt;</em></ins></span>
+Linux, even though its source code is under GNU GPL version 2.  (We
+designed GNU GPL version 3 to prohibit this practice; too bad Linux
+did not adopt it.)  These executables, made from source code that is
+open source and free, are generally spoken of as &ldquo;open
+source,&rdquo; but they are &lt;em&gt;not&lt;/em&gt; free software.&lt;/p&gt;
 
 &lt;h3&gt;Common Misunderstandings of &ldquo;Free Software&rdquo; and
 &ldquo;Open Source&rdquo;&lt;/h3&gt;
@@ -206,28 +205,25 @@ do not recognize it at all.)  Every proposed replacement for
 this includes &ldquo;open source software.&rdquo;&lt;/p&gt;
 
 &lt;p&gt;The &lt;a href="https://opensource.org/osd"&gt;official definition of
-<span class="removed"><del><strong>&ldquo;open</strong></del></span>
-<span class="inserted"><ins><em>open</em></ins></span> source <span class="removed"><del><strong>software&rdquo;&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>software&lt;/a&gt;</em></ins></span> (which is published by the Open
+open source software&lt;/a&gt; (which is published by the Open
 Source Initiative and is too long to include here) was derived
 indirectly from our criteria for free software.  It is not the same;
 it is a little looser in some respects.  Nonetheless, their definition
 agrees with our definition in most cases.&lt;/p&gt;
 
 &lt;p&gt;However, the obvious meaning for the expression &ldquo;open source
-<span class="removed"><del><strong>software&rdquo;&mdash;and the one most people seem to think it
-means&mdash;is</strong></del></span>
-<span class="inserted"><ins><em>software&rdquo; is</em></ins></span> &ldquo;You can look at the source code.&rdquo;
-<span class="inserted"><ins><em>Indeed, most people seem to misunderstand &ldquo;open source
+software&rdquo; is &ldquo;You can look at the source code.&rdquo;
+Indeed, most people seem to misunderstand &ldquo;open source
 software&rdquo; that way.  (The clear term for that meaning is
-&ldquo;source available.&rdquo;)</em></ins></span> That criterion is much weaker than
+&ldquo;source available.&rdquo;) That criterion is much weaker than
 the free software definition, much weaker also than the official
 definition of open source.  It includes many programs that are neither
 free nor open source.&lt;/p&gt;
 
-<span class="inserted"><ins><em>&lt;p&gt;Why do people misunderstand it that way?  Because that is the
+&lt;p&gt;Why do people misunderstand it that way?  Because that is the
 natural meaning of the words &ldquo;open source.&rdquo; But the
 concept for which the open source advocates sought another name was
-a variant of that of free software.&lt;/p&gt;</em></ins></span>
+a variant of that of free software.&lt;/p&gt;
 
 &lt;p&gt;Since the obvious meaning for &ldquo;open source&rdquo; is not the
 meaning that its advocates intend, the result is that most people
@@ -373,8 +369,7 @@ worse.&lt;/p&gt;
 
 &lt;p&gt;The main initial motivation of those who split off the open source
 camp from the free software movement was that the ethical ideas of
-<span class="removed"><del><strong>&ldquo;free software&rdquo;</strong></del></span>
-<span class="inserted"><ins><em>free software</em></ins></span> made some people uneasy.  That's true: raising 
+free software made some people uneasy.  That's true: raising 
 ethical issues such as freedom, talking about responsibilities as well as
 convenience, is asking people to think about things they might prefer
 to ignore, such as whether their conduct is ethical.  This can trigger
@@ -444,8 +439,7 @@ your support for freedom.&lt;/p&gt;
 &lt;h3&gt;Rivals for Mindshare&lt;/h3&gt;
 
 &lt;p&gt;&ldquo;Free&rdquo; and &ldquo;open&rdquo; are rivals for mindshare.
-<span class="removed"><del><strong>&ldquo;Free software&rdquo;</strong></del></span>
-<span class="inserted"><ins><em>Free software</em></ins></span> and <span class="removed"><del><strong>&ldquo;open source&rdquo;</strong></del></span> <span class="inserted"><ins><em>open source</em></ins></span> are
+Free software and open source are
 different ideas but, in most people's way of looking at software, they
 compete for the same conceptual slot.  When people become habituated
 to saying and thinking &ldquo;open source,&rdquo; that is an obstacle
@@ -476,22 +470,28 @@ than ever.  Every time you say &ldquo;free software&rdquo; rather than
 &ldquo;open source,&rdquo; you help our cause.&lt;/p&gt;
 &lt;div class="column-limit"&gt;&lt;/div&gt;
 
-&lt;h3 class="footnote"&gt;Note&lt;/h3&gt;
+&lt;h3 <span class="removed"><del><strong>class="footnote"&gt;Note&lt;/h3&gt;
 
 &lt;!-- The article is incomplete (#793776) as of 21st January 2013.
-&lt;p&gt;
-Joe Barr's article, 
-&lt;a href="http://www.itworld.com/LWD010523vcontrol4"&gt;&ldquo;Live and
-let license,&rdquo;&lt;/a&gt; gives his perspective on this issue.&lt;/p&gt;
+&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>class="footnote"&gt;Notes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;</em></ins></span>
+Joe <span class="removed"><del><strong>Barr's article,</strong></del></span> <span class="inserted"><ins><em>Barr wrote an article called</em></ins></span>
+&lt;a <span class="removed"><del><strong>href="http://www.itworld.com/LWD010523vcontrol4"&gt;&ldquo;Live</strong></del></span> <span class="inserted"><ins><em>href="https://web.archive.org/web/20010618050431/itworld.com/AppDev/350/LWD010523vcontrol4/pfindex.html"&gt;
+Live</em></ins></span> and let <span class="removed"><del><strong>license,&rdquo;&lt;/a&gt;</strong></del></span> <span class="inserted"><ins><em>license&lt;/a&gt; that</em></ins></span> gives his perspective on this <span class="removed"><del><strong>issue.&lt;/p&gt;
 --&gt; 
-&lt;p&gt;
+&lt;p&gt;</strong></del></span> <span class="inserted"><ins><em>issue.&lt;/li&gt;
+
+&lt;li&gt;</em></ins></span>
 Lakhani and Wolf's &lt;a 
 href="https://ocw.mit.edu/courses/sloan-school-of-management/15-352-managing-innovation-emerging-trends-spring-2005/readings/lakhaniwolf.pdf"&gt;
 paper on the motivation of free software developers&lt;/a&gt; says that a 
 considerable fraction are motivated by the view that software should be 
 free. This is despite the fact that they surveyed the developers on 
 SourceForge, a site that does not support the view that this is an ethical 
-issue.&lt;/p&gt;
+<span class="removed"><del><strong>issue.&lt;/p&gt;</strong></del></span> 
+<span class="inserted"><ins><em>issue.&lt;/li&gt;
+&lt;/ul&gt;</em></ins></span>
 &lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
@@ -500,10 +500,10 @@ issue.&lt;/p&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to &lt;a
-href="mailto:gnu@gnu.org"&gt;&lt;gnu@gnu.org&gt;&lt;/a&gt;.  There are also &lt;a
-href="/contact/"&gt;other ways to contact&lt;/a&gt; the FSF.  Broken links and other
-corrections or suggestions can be sent to &lt;a
-href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
+href="mailto:gnu@gnu.org"&gt;&lt;gnu@gnu.org&gt;&lt;/a&gt;.
+There are also &lt;a href="/contact/"&gt;other ways to contact&lt;/a&gt;
+the FSF.  Broken links and other corrections or suggestions can be sent
+to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p&gt;&lt;!-- TRANSLATORS: Ignore the original text in this paragraph,
         replace it with the translation of these two:
@@ -518,7 +518,6 @@ href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt;.&lt;/p&
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
-
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
 README&lt;/a&gt; for information on coordinating and contributing translations
@@ -542,7 +541,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2007, 2010, 2012-2016, <span class="removed"><del><strong>2019-2021</strong></del></span> <span class="inserted"><ins><em>2019-2022</em></ins></span> Richard Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2007, 2010, 2012-2016, <span class="removed"><del><strong>2019-2022</strong></del></span> <span class="inserted"><ins><em>2019-2024</em></ins></span> Richard Stallman&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -552,7 +551,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2022/02/21 00:30:36 $
+$Date: 2024/01/01 05:42:43 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

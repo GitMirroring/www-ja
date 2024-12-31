@@ -11,23 +11,32 @@ span.inserted { background-color: #2f2; color: #000; }
 </style></head>
 <body><pre>
 &lt;!--#include virtual="/server/header.html" --&gt;
-&lt;!-- Parent-Version: <span class="removed"><del><strong>1.90</strong></del></span> <span class="inserted"><ins><em>1.96 --&gt;
+&lt;!-- Parent-Version: <span class="removed"><del><strong>1.96</strong></del></span> <span class="inserted"><ins><em>1.98</em></ins></span> --&gt;
 &lt;!-- This page is derived from /server/standards/boilerplate.html --&gt;
 &lt;!--#set var="TAGS" value="essays licensing traps" --&gt;
-&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes"</em></ins></span> --&gt;
-&lt;title&gt;The JavaScript <span class="removed"><del><strong>Trap&lt;/title&gt;</strong></del></span> <span class="inserted"><ins><em>Trap - GNU Project - Free Software Foundation&lt;/title&gt;</em></ins></span>
+&lt;!--#set var="DISABLE_TOP_ADDENDUM" value="yes" --&gt;
+&lt;title&gt;The JavaScript Trap - GNU Project - Free Software Foundation&lt;/title&gt;
 &lt;!--#include virtual="/philosophy/po/javascript-trap.translist" --&gt;
 &lt;!--#include virtual="/server/banner.html" --&gt;
-<span class="inserted"><ins><em>&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
+&lt;!--#include virtual="/philosophy/ph-breadcrumb.html" --&gt;
 &lt;!--GNUN: OUT-OF-DATE NOTICE--&gt;
 &lt;!--#include virtual="/server/top-addendum.html" --&gt;
-&lt;div class="article reduced-width"&gt;</em></ins></span>
+&lt;div class="article reduced-width"&gt;
 &lt;h2&gt;The JavaScript Trap&lt;/h2&gt;
 
-<span class="removed"><del><strong>&lt;p&gt;by</strong></del></span>
+&lt;address class="byline"&gt;by &lt;a href="https://www.stallman.org/"&gt;Richard
+Stallman&lt;/a&gt;&lt;/address&gt;
 
-<span class="inserted"><ins><em>&lt;address class="byline"&gt;by</em></ins></span> &lt;a <span class="removed"><del><strong>href="http://www.stallman.org/"&gt;Richard Stallman&lt;/a&gt;&lt;/p&gt;</strong></del></span> <span class="inserted"><ins><em>href="https://www.stallman.org/"&gt;Richard
-Stallman&lt;/a&gt;&lt;/address&gt;</em></ins></span>
+<span class="inserted"><ins><em>&lt;div class="introduction"&gt;
+&lt;p&gt;There are two kinds of moral wrongs a web page can do.  This page
+describes the wrong of sending nonfree programs to run in your
+computer.  There is also the wrong we call SaaSS, &ldquo;Service as a
+Software Substitute&rdquo; where the page invites you
+to &lt;a href="/philosophy/who-does-that-server-really-serve.html"&gt;send
+your data&lt;/a&gt; so it can do computing on it in the server&mdash;computing
+which is unjust because you have no control over what computing is
+done.&lt;/p&gt;
+&lt;/div&gt;</em></ins></span>
 
 &lt;p&gt;&lt;strong&gt;You may be running nonfree programs on your computer every
 day without realizing it&mdash;through your web browser.&lt;/strong&gt;&lt;/p&gt;
@@ -35,16 +44,13 @@ day without realizing it&mdash;through your web browser.&lt;/strong&gt;&lt;/p&gt
 &lt;!-- any links that used to point to the appendices should point to
      free-your-javascript.html instead.  --&gt;
 
-<span class="removed"><del><strong>&lt;blockquote&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;div class="announcement"&gt;
-&lt;hr class="no-display" /&gt;</em></ins></span>
+&lt;div <span class="removed"><del><strong>class="announcement"&gt;</strong></del></span> <span class="inserted"><ins><em>class="announcement comment" role="complementary"&gt;</em></ins></span>
+&lt;hr class="no-display" /&gt;
 &lt;p&gt;Webmasters: there are
 &lt;a href="/software/librejs/free-your-javascript.html"&gt;several ways&lt;/a&gt;
 to indicate the license of JavaScript programs in a web site.&lt;/p&gt;
-<span class="removed"><del><strong>&lt;/blockquote&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;hr class="no-display" /&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;hr class="no-display" /&gt;
+&lt;/div&gt;
 
 &lt;p&gt;In the free software community, the idea that
 &lt;a href="/philosophy/free-software-even-more-important.html"&gt;
@@ -87,7 +93,7 @@ the programs are nonfree.&lt;/p&gt;
 
 &lt;p&gt;In addition to being nonfree, many of these programs
 are &lt;em&gt;malware&lt;/em&gt; because
-they &lt;a <span class="removed"><del><strong>href="http://github.com/w3c/fingerprinting-guidance/issues/8"&gt;snoop</strong></del></span> <span class="inserted"><ins><em>href="https://github.com/w3c/fingerprinting-guidance/issues/8"&gt;snoop</em></ins></span>
+they &lt;a href="https://github.com/w3c/fingerprinting-guidance/issues/8"&gt;snoop
 on the user&lt;/a&gt;.  Even nastier, some sites use services which record
 &lt;a href="https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/"&gt;all
 the user's actions while looking at the page&lt;/a&gt;.  The services
@@ -149,7 +155,7 @@ free, but CSS is not a serious problem for users' freedom as of
 
 &lt;p&gt;A strong movement has developed that calls for web sites to
 communicate only through formats and protocols that are free (some say
-&quot;open&quot;); that is to say, whose documentation is published and which
+&ldquo;open&rdquo;); that is to say, whose documentation is published and which
 anyone is free to implement.  However, the presence of JavaScript programs
 in web pages makes that criterion insufficient.  The JavaScript language
 itself, as a format, is free, and use of JavaScript in a web site is
@@ -162,8 +168,8 @@ programs to the user&rdquo; must become part of the criterion
 for an ethical web site.&lt;/p&gt;
 
 &lt;p&gt;Silently loading and running nonfree programs is one among several
-issues raised by &quot;web applications&quot;.  The term &quot;web
-application&quot; was designed to disregard the fundamental
+issues raised by &ldquo;web applications.&rdquo;  The term &ldquo;web
+application&rdquo; was designed to disregard the fundamental
 distinction between software delivered to users and software running
 on a server.  It can refer to a specialized client program running
 in a browser; it can refer to specialized server software; it can
@@ -178,7 +184,7 @@ server issue separately.&lt;/p&gt;
 JavaScript programs in web sites?  The first step is to avoid running
 it.&lt;/p&gt;
 
-&lt;p&gt;What do we mean by &quot;nontrivial&quot;?  It is a matter of
+&lt;p&gt;What do we mean by &ldquo;nontrivial&rdquo;?  It is a matter of
 degree, so this is a matter of designing a simple criterion that gives
 good results, rather than finding the one correct answer.&lt;/p&gt;
 &lt;p&gt;
@@ -259,26 +265,23 @@ that&mdash;but remember to disable it again afterwards.&lt;/p&gt;
 &lt;!-- any links that used to point to the appendices should point to
      free-your-javascript.html instead.  --&gt;
 
-<span class="removed"><del><strong>&lt;blockquote&gt;</strong></del></span>
-
-<span class="inserted"><ins><em>&lt;div class="announcement"&gt;
-&lt;hr class="no-display" /&gt;</em></ins></span>
+&lt;div <span class="removed"><del><strong>class="announcement"&gt;</strong></del></span> <span class="inserted"><ins><em>class="announcement comment" role="complementary"&gt;</em></ins></span>
+&lt;hr class="no-display" /&gt;
 &lt;p&gt;Webmasters: there are
 &lt;a href="/software/librejs/free-your-javascript.html"&gt;several ways&lt;/a&gt;
 to indicate the license of JavaScript programs in a web site.&lt;/p&gt;
-<span class="removed"><del><strong>&lt;/blockquote&gt;</strong></del></span>
-<span class="inserted"><ins><em>&lt;hr class="no-display" /&gt;
-&lt;/div&gt;</em></ins></span>
+&lt;hr class="no-display" /&gt;
+&lt;/div&gt;
 
 &lt;p&gt;&lt;strong&gt;Acknowledgements:&lt;/strong&gt; I thank &lt;a href="/people/people.html#mattlee"&gt;Matt Lee&lt;/a&gt;
-and &lt;a <span class="removed"><del><strong>href="http://ejohn.org"&gt;John</strong></del></span> <span class="inserted"><ins><em>href="https://johnresig.com/"&gt;John</em></ins></span> Resig&lt;/a&gt; for their help in
+and &lt;a href="https://johnresig.com/"&gt;John Resig&lt;/a&gt; for their help in
 defining our proposed criterion, and David Parunakian for
 bringing the problem to my attention.&lt;/p&gt;
-<span class="inserted"><ins><em>&lt;/div&gt;</em></ins></span>
+&lt;/div&gt;
 
 &lt;/div&gt;&lt;!-- for id="content", starts in the include above --&gt;
 &lt;!--#include virtual="/server/footer.html" --&gt;
-&lt;div <span class="removed"><del><strong>id="footer"&gt;</strong></del></span> <span class="inserted"><ins><em>id="footer" role="contentinfo"&gt;</em></ins></span>
+&lt;div id="footer" role="contentinfo"&gt;
 &lt;div class="unprintable"&gt;
 
 &lt;p&gt;Please send general FSF &amp; GNU inquiries to
@@ -296,13 +299,13 @@ to &lt;a href="mailto:webmasters@gnu.org"&gt;&lt;webmasters@gnu.org&gt;&lt;/a&gt
         to &lt;a href="mailto:web-translators@gnu.org"&gt;
         &lt;web-translators@gnu.org&gt;&lt;/a&gt;.&lt;/p&gt;
 
-        &lt;p&gt;For information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations of
+        &lt;p&gt;For information on coordinating and contributing translations of
         our web pages, see &lt;a
         href="/server/standards/README.translations.html"&gt;Translations
         README&lt;/a&gt;. --&gt;
 Please see the &lt;a
 href="/server/standards/README.translations.html"&gt;Translations
-README&lt;/a&gt; for information on coordinating and <span class="removed"><del><strong>submitting</strong></del></span> <span class="inserted"><ins><em>contributing</em></ins></span> translations
+README&lt;/a&gt; for information on coordinating and contributing translations
 of this article.&lt;/p&gt;
 &lt;/div&gt;
 
@@ -323,7 +326,7 @@ of this article.&lt;/p&gt;
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. --&gt;
 
-&lt;p&gt;Copyright &copy; 2009-2013, <span class="removed"><del><strong>2016, 2017, 2018, 2019,</strong></del></span> <span class="inserted"><ins><em>2016-2019,</em></ins></span> 2021 Richard Stallman&lt;/p&gt;
+&lt;p&gt;Copyright &copy; 2009-2013, 2016-2019, <span class="removed"><del><strong>2021</strong></del></span> <span class="inserted"><ins><em>2021, 2023, 2024</em></ins></span> Richard Stallman&lt;/p&gt;
 
 &lt;p&gt;This page is licensed under a &lt;a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/"&gt;Creative
@@ -333,7 +336,7 @@ Commons Attribution-NoDerivatives 4.0 International License&lt;/a&gt;.&lt;/p&gt;
 
 &lt;p class="unprintable"&gt;Updated:
 &lt;!-- timestamp start --&gt;
-$Date: 2021/09/27 15:02:56 $
+$Date: 2024/01/01 05:42:41 $
 &lt;!-- timestamp end --&gt;
 &lt;/p&gt;
 &lt;/div&gt;

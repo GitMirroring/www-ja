@@ -1,15 +1,14 @@
-GNU GENERAL PUBLIC LICENSE
---------------------------
+# GNU GENERAL PUBLIC LICENSE
 
 Version 1, February 1989
 
     Copyright (C) 1989 Free Software Foundation, Inc.  
-    51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA
+    <https://fsf.org/>
 
     Everyone is permitted to copy and distribute verbatim copies
     of this license document, but changing it is not allowed.
 
-### Preamble
+## Preamble
 
 The license agreements of most software companies try to keep users at
 the mercy of those companies. By contrast, our General Public License
@@ -50,9 +49,7 @@ on the original authors' reputations.
 The precise terms and conditions for copying, distribution and
 modification follow.
 
-### GNU GENERAL PUBLIC LICENSE
-
-### TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+## GNU GENERAL PUBLIC LICENSE TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
 
 **0.** This License Agreement applies to any program or other work
 which contains a notice placed by the copyright holder saying it may
@@ -200,9 +197,9 @@ FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF
 SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
 DAMAGES.
 
-### END OF TERMS AND CONDITIONS
+END OF TERMS AND CONDITIONS
 
-### Appendix: How to Apply These Terms to Your New Programs
+## Appendix: How to Apply These Terms to Your New Programs
 
 If you develop a new program, and you want it to be of the greatest
 possible use to humanity, the best way to achieve this is to make it
@@ -228,8 +225,7 @@ the "copyright" line and a pointer to where the full notice is found.
         GNU General Public License for more details.
 
         You should have received a copy of the GNU General Public License
-        along with this program; if not, write to the Free Software
-        Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
+        along with this program; if not, see <https://www.gnu.org/licenses/>.
 
 Also add information on how to contact you by electronic and paper
 mail.
@@ -256,7 +252,7 @@ if necessary. Here a sample; alter the names:
     `Gnomovision' (a program to direct compilers to make passes at
     assemblers) written by James Hacker.
 
-    <signature of Ty Coon>, 1 April 1989
-    Ty Coon, President of Vice
+    <signature of Moe Ghoul>, 1 April 1989
+    Moe Ghoul, President of Vice
 
 That's all there is to it!

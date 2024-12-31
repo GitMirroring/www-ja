@@ -1,0 +1,153 @@
+<!--#include virtual="/server/header.html" -->
+<!-- Parent-Version: 1.98 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
+<!--#set var="TAGS" value="essays aboutfs practice" -->
+<!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
+<title>Tivoization
+- GNU Project - Free Software Foundation</title>
+ <!--#include virtual="/philosophy/po/tivoization.translist" -->
+<!--#include virtual="/server/banner.html" -->
+<!--#include virtual="/philosophy/ph-breadcrumb.html" -->
+<!--GNUN: OUT-OF-DATE NOTICE-->
+<!--#include virtual="/server/top-addendum.html" -->
+<div class="article reduced-width">
+  <h2>Tivoization</h2>
+  <div class="thin"></div>
+
+  <p>There is a paradoxical class of firmware, for which the source code
+    is <a href="/philosophy/free-sw.html">free software</a>,
+    because it carries
+    a <a href="/licenses/license-list.html">free
+    software license</a>, but specific hardware, for which these programs
+    are designed, renders any binaries produced from that source code
+    nonfree in practice. That is because that hardware requires the binary
+    to be signed by the hardware manufacturer, either in order to run at
+    all, or in order to make use of crucial hardware facilities,
+    effectively forbidding users to run modified versions. We call these
+    programs <em>tivoized blobs</em>.</p>
+
+  <p>While it is still physically possible to replace the released
+    binary on the hardware that enforces signatures, it is useless to do
+    so, since the hardware would refuse to run the modified version, or
+    to do some special job such as decoding the DRM. Therefore, the freedom
+    #1 (one of <a href="/philosophy/free-sw.html">the four
+    essential freedoms</a>) is missing, and that binary is not free, even
+    though the source code may carry a free software license. Indirectly,
+    tivoization affects the other freedoms (to use and to distribute
+    modified versions), because any modification of the firmware by
+    yourself will result in broken hardware. The binary may qualify as
+    <a href="/philosophy/free-open-overlap.html">open source</a>,
+    because the term &ldquo;open source&rdquo;
+    <a href="/philosophy/open-source-misses-the-point.html">is defined
+    in terms of how the source is treated</a>.</p>
+
+  <p>The publisher or the manufacturer may advertize this forced
+    signature check as a &ldquo;feature.&rdquo; Here is
+    their argument: your computer won't boot (or will lack important
+    features) if the hardware detects corrupted firmware, so tivoization
+    protects you and your data. But we should wonder: whom does it
+    protect, and from whom? Who is the owner of this lock? Who decides
+    what is good or bad software for our own computing? If it is not us,
+    then <a href="/philosophy/loyal-computers.html">this computer is not
+    loyal</a>.</p>
+
+  <p>The tivoization is a not a security feature, it is a trap for our
+    freedoms. It prevents users from upgrading their own hardware or
+    firmware, and it suggests a false sense of security by giving the
+    control of their computer only to some &ldquo;trusted&rdquo; firmware
+    provider, compelling users to take the provider's word for their
+    safety.</p>
+
+  <p>The firmware that drives the hardware at the lowest level also has
+    the most control over it. It often contains
+    <a href="https://libreboot.at/faq.html#intelme">back doors</a> and
+    <a href="/proprietary/proprietary-insecurity.html#uefi-rootkit">vulnerabilities</a>
+    which only the &ldquo;trusted&rdquo; provider (trusted by the hardware)
+    is allowed to fix.</p>
+
+  <p>Preventing unsigned or self-signed versions of the firmware to be
+    run is a way for the manufacturer and publisher to keep the control
+    over your computing, even more than if the source code itself were
+    proprietary!  It only serves the purpose of the publisher or
+    manufacturer, and has no benefit to the software user or the hardware
+    owner. On the other hand, supposing some models of hardware will run
+    modified versions, there is no advantage for you in using the
+    manufacturer's signed version instead of a self-signed variant.</p>
+
+  <p>Among the most important additions in the GNU General Public License
+    version 3, in 2007, was to prohibit taking a GPLv3-covered program and
+    <a href="/licenses/quick-guide-gplv3.html">distributing
+    it under tivoization</a>, because it denies users the freedom, in
+    practice, to modify the program and then use the modified version.</p>
+
+  <p>As stated by the
+    <a href="/distros/free-system-distribution-guidelines.html">GNU Free
+    System Distribution Guidelines</a>, operating systems which
+    provide such firmware are not free, whether the upstream source code
+    is free or not.</p>
+
+</div> <!-- class="article reduced-width" -->
+</div><!-- for id="content", starts in the include above -->
+<!--#include virtual="/server/footer.html" -->
+<div id="footer" role="contentinfo">
+<div class="unprintable">
+
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+
+<p><!-- TRANSLATORS: Ignore the original text in this paragraph,
+        replace it with the translation of these two:
+
+        We work hard and do our best to provide accurate, good quality
+        translations.  However, we are not exempt from imperfection.
+        Please send your comments and general suggestions in this regard
+        to <a href="mailto:web-translators@gnu.org">
+        &lt;web-translators@gnu.org&gt;</a>.</p>
+
+        <p>For information on coordinating and contributing translations of
+        our web pages, see <a
+        href="/server/standards/README.translations.html">Translations
+        README</a>. -->
+Please see the <a
+href="/server/standards/README.translations.html">Translations
+README</a> for information on coordinating and contributing translations
+of this article.</p>
+</div>
+
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2023 Free Software Foundation, Inc.</p>
+
+<p>This page is licensed under a <a rel="license"
+href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
+Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
+
+<!--#include virtual="/server/bottom-notes.html" -->
+
+<p class="unprintable">Updated:
+<!-- timestamp start -->
+$Date: 2023/06/22 14:30:37 $
+<!-- timestamp end -->
+</p>
+</div>
+</div><!-- for class="inner", starts in the banner include -->
+</body>
+</html>

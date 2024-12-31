@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/can-you-trust.en.html" -->
 
 <!--#include virtual="/server/header.zh-cn.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays cultural drm" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -93,9 +93,20 @@ Research在2002年10月所作的演示曾经描述了守护神的一项规格是
 
 <hr class="thin" />
 
+<p>在 2015 年，发布拷贝的主要方法还是通过互联网，尤其是通过网络。现在，向世界强加 DRM 的公司想要通过向服务器请求拷贝的程序实施
+DRM。这意味着他们要控制你的浏览器乃至你的操作系统。他们的方法是
+&ldquo;远程认证&rdquo;&mdash;&mdash;这是一种你的电脑向服务器 &ldquo;认证&rdquo;
+自己在运行何种软件的应用，而且你无法伪装。需要认证的程序包括浏览器（证明它带有 DRM
+并且你无法导出非加密数据）、内核（证明它没有给当前浏览器打补丁）、启动软件（证明它没有给当前内核打补丁）以及其他保证这些公司安全使用 DRM
+对你进行统治的软件。</p>
+
+<p>在这种邪恶帝国中，你唯一可以减少其有效权力的方法就是隐藏或伪装自己行动。换句话说，你需要对这些帝国秘密警察说谎。&ldquo;远程认证&rdquo;
+就是一个企图，它让你的电脑向这些公司的服务器坦白：我是自由的。</p>
+
 <p>到2015年，背叛计算在个人电脑上以&ldquo;可信平台模块&rdquo;的形式被实现；然而，由于实际操作的原因，TPM作为提供远程验证数字限制管理的平台被证明全面失败。因此，许多公司使用其他方法实现DRM。目前，&ldquo;可信平台模块&rdquo;完全没有用于DRM，而且有理由认为它不可能用于DRM。具有讽刺意义的是，这意味着&ldquo;可信平台模块&rdquo;目前的唯一用处是它无害的次要功能&mdash;例如，用它来验证有没有人暗中修改了电脑的系统。</p>
 
-<p>所以，我们得出的结论是电脑的&ldquo;可信平台模块&rdquo;并不危险，而且没有理由不安装或者不在系统软件中支持它。</p>
+<p>所以，我们得出的结论是在 2015 年电脑的 &ldquo;可信平台模块&rdquo;
+并不危险，而且没有<em>直接的</em>理由不安装或者不在系统软件中支持它。</p>
 
 <p>这并不意味着一切太平。还有其他阻止电脑所有者更改电脑软件的硬件系统，它们用在ARM电脑以及移动电话、汽车、TV等设备的处理器中，而且这些系统正如我们所想的那样起着完全的坏作用。</p>
 
@@ -106,6 +117,23 @@ Research在2002年10月所作的演示曾经描述了守护神的一项规格是
 
 <p>在 2022 年，TPM2，一个新的 &ldquo;可信平台模块 Module&rdquo;，真的支持远程验证和 DRM。我在 2002
 提出的警告现在已经变成可怕的现实。</p>
+
+<p>远程验证实际已经被&ldquo;<a
+href="https://developer.android.com/privacy-and-security/safetynet/attestation">Google
+SafetyNet</a>&rdquo;（目前是&ldquo;<a
+href="https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline">Play
+Integrity API</a>&rdquo;的一个组成部分）使用，它用来验证在一个”监听“手机中运行的 Android 操作系统是否为 Google
+官方版本。</p>
+
+<p>这一恶意功能已经使 <a
+href="https://grapheneos.org/articles/attestation-compatibility-guide">GrapheneOS
+无法运行某些银行应用</a>。GrapheneOS 是一款修改过的 Android 版本，它去除了某些，不是全部，官方 Android
+通常会带有的非自由软件。</p>
+
+<p>而自由版的 Android，比如 <a
+href="https://replicant.us">Replicant</a>，显然也会遇到同样的困难。如果你看重自由而安装了
+Replicant，那么你可能也会拒绝在电脑中运行任何非自由应用（银行或其他）。Google
+嗅探用户是否安装修改版操作系统和独断用户如何使用手机的行为，毋庸置疑也是不公正的。</p>
 
 <hr class="no-display" />
 <div class="edu-note c"><p id="fsfs">本文发表于<a
@@ -172,7 +200,7 @@ href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>。</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2002, 2007, 2015, 2021, 2023 Richard Stallman</p>
+<p>Copyright &copy; 2002, 2007, 2015, 2023, 2024 Richard Stallman</p>
   
 <p>本页面使用<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons
@@ -191,7 +219,7 @@ href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2018-2021�
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2023/04/15 01:59:47 $
+$Date: 2024/01/01 05:42:24 $
 
 <!-- timestamp end -->
 </p>

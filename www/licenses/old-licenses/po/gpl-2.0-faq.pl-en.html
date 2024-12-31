@@ -1,12 +1,26 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.86 -->
+<!-- Parent-Version: 1.98 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <title>Frequently Asked Questions about the GNU GPL v2.0
 - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="screen"><!--
+ul .emph-box { padding-top: .7em; }
+#template-diagram {
+   width: 37.5em; max-width: 100%;
+   margin: auto;
+}
+#template-diagram img { width: 100%; }
+.note#fsf-licensing {
+   float: none;
+   width: 47em; max-width: 93%;
+   margin: 1.5em auto 3em;
+}
+--></style>
 <!--#include virtual="/licenses/old-licenses/po/gpl-2.0-faq.translist" -->
 <!--#include virtual="/server/banner.html" -->
-<h2>Frequently Asked Questions about version 2 of the GNU GPL</h2>
-<!--#include virtual="/licenses/fsf-licensing.html" -->
+<h2 class="c">Frequently Asked Questions about version 2 of the GNU GPL</h2>
 
+<div class="comment">
 <p>
 This page contains answers to commonly asked questions about the GNU General
 Public License (GPL), version 2. The FAQ for the current version of the GPL is
@@ -18,12 +32,43 @@ href="/licenses/licenses.html">our licenses page</a>.</p>
 After you read this FAQ, <a href="/cgi-bin/license-quiz.cgi">you can
 test your knowledge of Free Software licensing with our quiz</a>.
 </p>
+</div>
 
 <!-- Replace this list with the page's contents. -->
-<h3 style="clear: both; padding: .3em 0; border-bottom: 1px solid #999">
-Table of Contents</h3>
+<div class="toc">
+<h3 class="no-display">Table of Contents</h3><!--#set var='CLOSE' value='</b></a>' -->
+<ul>
+  <li><!--#set var='ANCHOR' value='<a href="#basics"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>Basic questions about the GPL,
+the GNU Project, and the Free Software Foundation<span class="gnun-split"></span><!--#echo
+encoding='none' var='CLOSE' --></li>
+  <li><!--#set var='ANCHOR' value='<a href="#understanding"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>General understanding of the
+GPL<span class="gnun-split"></span><!--#echo
+encoding='none' var='CLOSE' --></li>
+  <li><!--#set var='ANCHOR' value='<a href="#licensing"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>Using the GPL for your
+programs<span class="gnun-split"></span><!--#echo encoding='none' var='CLOSE' --></li>
+  <li><!--#set var='ANCHOR' value='<a href="#distributing"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>Distribution of programs released
+under the GPL<span class="gnun-split"></span><!--#echo
+encoding='none' var='CLOSE' --></li>
+  <li><!--#set var='ANCHOR' value='<a href="#using-programs"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>Using programs released under
+the GPL when writing other programs<span class="gnun-split"></span><!--#echo
+encoding='none' var='CLOSE' --></li>
+  <li><!--#set var='ANCHOR' value='<a href="#combining"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>Combining work with code
+released under the GPL<span class="gnun-split"></span><!--#echo
+encoding='none' var='CLOSE' --></li>
+  <li><!--#set var='ANCHOR' value='<a href="#violations"><b>' --><!--#echo
+encoding='none' var='ANCHOR' --><span class="gnun-split"></span>Questions about violations of the
+GPL<span class="gnun-split"></span><!--#echo
+encoding='none' var='CLOSE' --></li>
+</ul>
+<hr class="thin" />
 
-  <h4>Basic questions about the GPL, the GNU Project, and the Free
+  <h4 id="basics">Basic questions about the GPL, the GNU Project, and the Free
   Software Foundation</h4>
 
   <ul>
@@ -65,7 +110,7 @@ Table of Contents</h3>
 
   </ul>
 
-  <h4>General understanding of the GPL</h4>
+  <h4 id="understanding">General understanding of the GPL</h4>
   
   <ul>
     <li><a href="#WhyDoesTheGPLPermitUsersToPublishTheirModifiedVersions"
@@ -158,7 +203,7 @@ Table of Contents</h3>
   
   </ul>
 
-  <h4>Using the GPL for your programs</h4>
+  <h4 id="licensing">Using the GPL for your programs</h4>
 
   <ul>
 
@@ -213,7 +258,7 @@ Table of Contents</h3>
     a program under the GPL which I developed using nonfree tools?</a></li>
   </ul>
 
-  <h4>Distribution of programs released under the GPL</h4>
+  <h4 id="distributing">Distribution of programs released under the GPL</h4>
 
   <ul>
 
@@ -298,7 +343,7 @@ Table of Contents</h3>
 
   </ul>
 
-  <h4>Using programs released under the GPL when writing other
+  <h4 id="using-programs">Using programs released under the GPL when writing other
   programs</h4>
 
   <ul>
@@ -325,7 +370,7 @@ Table of Contents</h3>
   
   </ul>
 
-  <h4>Combining work with code released under the GPL</h4>
+  <h4 id="combining">Combining work with code released under the GPL</h4>
 
   <ul>
 
@@ -351,12 +396,6 @@ Table of Contents</h3>
   
     <li><a href="#SwitchToLGPL" id="TOCSwitchToLGPL">If so, is there any
     chance I could get a license of your program under the Lesser GPL?</a></li>
-  
-    <li><a href="#WillYouMakeAnException"
-    id="TOCWillYouMakeAnException">Using a certain GNU program under the
-    GPL does not fit our project to make proprietary software.  Will you
-    make an exception for us?  It would mean more users of that
-    program.</a></li>
   
     <li><a href="#IfInterpreterIsGPL" id="TOCIfInterpreterIsGPL">If a
     programming language interpreter is released under the GPL, does that
@@ -389,7 +428,13 @@ Table of Contents</h3>
     <li><a href="#GPLInProprietarySystem"
     id="TOCGPLInProprietarySystem">I'd like to incorporate GPL-covered
     software in my proprietary system.  Can I do this?</a></li>
-  
+
+    <li><a href="#WillYouMakeAnException"
+    id="TOCWillYouMakeAnException">Using a certain GNU program under the
+    GPL does not fit our project to make proprietary software.  Will you
+    make an exception for us?  It would mean more users of that
+    program.</a></li>
+
     <li><a href="#GPLWrapper" id="TOCGPLWrapper">I'd like to
     incorporate GPL-covered software in my proprietary system.  Can I
     do this by putting a &ldquo;wrapper&rdquo; module, under a
@@ -445,7 +490,7 @@ Table of Contents</h3>
   
   </ul>
 
-  <h4>Questions about violations of the GPL</h4>
+  <h4 id="violations">Questions about violations of the GPL</h4>
 
   <ul>
 
@@ -470,9 +515,11 @@ Table of Contents</h3>
 
   </ul>
 
-<hr />
+<hr class="no-display" />
+</div>
+<!--#include virtual="/licenses/fsf-licensing.html" -->
 
-<dl>
+<dl class="article reduced-width">
 
 <dt><b><a href="#TOCWhatDoesGPLStandFor"
 id="WhatDoesGPLStandFor">What does &ldquo;GPL&rdquo; stand
@@ -909,7 +956,7 @@ software?</a></b></dt>
 <dd>
 If the libraries that you link with fall within the following exception
 in the GPL:
-<blockquote><p>
+<blockquote class="emph-box"><p>
      However, as a special exception, the source code distributed need not
      include anything that is normally distributed (in either source or
      binary form) with the major components (compiler, kernel, and so on) of
@@ -929,7 +976,7 @@ exception, you need to add your own exception, wholly outside of the
 GPL. This copyright notice and license notice give permission to link
 with the program FOO:</p>
 
-<blockquote><p>      
+<blockquote class="emph-box"><p>      
    Copyright (C) yyyy  &lt;name of copyright holder&gt;
 </p><p>
     This program is free software; you can redistribute it and/or modify
@@ -943,8 +990,8 @@ with the program FOO:</p>
     GNU General Public License for more details.
 </p><p>
     You should have received a copy of the GNU General Public License
-    along with this program; if not, write to the Free Software
-    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+    along with this program; if not, see
+    &lt;<a href="https://www.gnu.org/licenses/">https://www.gnu.org/licenses/</a>&gt;.
 </p>
  
 <p>Linking ABC statically or dynamically with other modules is making
@@ -1298,7 +1345,7 @@ license incompatible with the GPL?</a></b></dt>
 Because it imposes a specific requirement that is not in the GPL;
 namely, the requirement on advertisements of the program.  The GPL
 states:
-<blockquote><p>
+<blockquote class="emph-box"><p>
     You may not impose any further restrictions on the recipients' exercise
     of the rights granted herein.
 </p></blockquote>
@@ -1422,7 +1469,7 @@ You always have the legal alternative of not using our code.
 Add this text to the license notice of each file in the package, at
 the end of the text that says the file is distributed under the GNU
 GPL:
-<blockquote>
+<blockquote class="emph-box">
 <p>
 Linking ABC statically or dynamically with other modules is making
 a combined work based on ABC.  Thus, the terms and conditions of
@@ -1663,6 +1710,31 @@ users might be uncertain of their rights regarding the GPL-covered
 software.  But if they know that what they have received is a free
 program plus another program, side by side, their rights will be
 clear.
+</p></dd>
+
+<dt><b><a href="#TOCWillYouMakeAnException"
+  id="WillYouMakeAnException">Using a certain GNU program under the
+  GPL does not fit our project to make proprietary software.  Will you
+  make an exception for us?  It would mean more users of that
+  program.</a></b></dt>
+
+<dd>
+Sorry, we don't make such exceptions.  It would not be right.
+<p>
+Maximizing the number of users is not our aim.  Rather, we are trying
+to give the crucial freedoms to as many users as possible.  In
+general, proprietary software projects hinder rather than help the
+cause of freedom.</p>
+<p>
+We do occasionally make license exceptions to assist a project which
+is producing free software under a license other than the GPL.
+However, we have to see a good reason why this will advance the cause
+of free software.</p>
+<p>
+We also do sometimes change the distribution terms of a package, when
+that seems clearly the right way to serve the cause of free software;
+but we are very cautious about this, so you will have to show us very
+convincing reasons.
 </p></dd>
 
 <dt><b><a href="#TOCGPLWrapper" id="GPLWrapper"> I'd like to
@@ -2021,31 +2093,6 @@ basis.  There is a <a href="/licenses/why-not-lgpl.html">
 long explanation</a> of how we judge the question.
 </p></dd>
 
-<dt><b><a href="#TOCWillYouMakeAnException"
-  id="WillYouMakeAnException">Using a certain GNU program under the
-  GPL does not fit our project to make proprietary software.  Will you
-  make an exception for us?  It would mean more users of that
-  program.</a></b></dt>
-
-<dd>
-Sorry, we don't make such exceptions.  It would not be right.
-<p>
-Maximizing the number of users is not our aim.  Rather, we are trying
-to give the crucial freedoms to as many users as possible.  In
-general, proprietary software projects hinder rather than help the
-cause of freedom.</p>
-<p>
-We do occasionally make license exceptions to assist a project which
-is producing free software under a license other than the GPL.
-However, we have to see a good reason why this will advance the cause
-of free software.</p>
-<p>
-We also do sometimes change the distribution terms of a package, when
-that seems clearly the right way to serve the cause of free software;
-but we are very cautious about this, so you will have to show us very
-convincing reasons.
-</p></dd>
-
 <dt><b><a href="#TOCVersionTwoOrLater" id="VersionTwoOrLater">Why
 should programs say &ldquo;Version 2 of the GPL or any later
 version&rdquo;?</a></b></dt>
@@ -2140,7 +2187,7 @@ To use this exception, add this text to the license notice of each
 file in the package (to the extent possible), at the end of the text
 that says the file is distributed under the GNU GPL:</p>
 
-<blockquote><p>
+<blockquote class="emph-box"><p>
 As a special exception, if you create a document which uses
 this font, and embed this font or unaltered portions of this font into
 the document, this font does not by itself cause the resulting
@@ -2178,11 +2225,14 @@ copyright law.  A line needs to be drawn between the Javascript
 (usually under incompatible terms). </p>
 
 <!-- GNUN: localize URL /licenses/template-diagram.png -->
-<p><a href="/licenses/template-diagram.png"><img src="/licenses/template-diagram.png" alt="A diagram of the above content" /></a></p>
+<p id="template-diagram"><a href="/licenses/template-diagram.png">
+<img src="/licenses/template-diagram.png"
+     alt="A diagram of the above content"/></a></p>
 
 <p>Here's an exception for Javascript code that does this:</p>
 
-<blockquote><p>As a special exception to GPL, any HTML file which merely makes
+<blockquote class="emph-box"><p>
+As a special exception to GPL, any HTML file which merely makes
 function calls to this code, and for that purpose includes it by
 reference shall be deemed a separate work for copyright law purposes.
 In addition, the copyright holders of this code give you permission to
@@ -2256,7 +2306,7 @@ we don't approve them as legally valid and binding.
 <p>
 An unapproved translation has no legal force, and it should say so
 explicitly.  It should be marked as follows:</p>
-<blockquote><p>
+<blockquote class="emph-box"><p>
     This translation of the GPL is informal, and not officially approved
     by the Free Software Foundation as valid.  To be completely sure of
     what is permitted, refer to the original GPL (in English).
@@ -2324,13 +2374,21 @@ library.  Which implies that:</p>
 <dt><b><a href="#TOCWhoHasThePower" id="WhoHasThePower">Who has the
 power to enforce the GPL?</a></b></dt>
 
-<dd>
-Since the GPL is a copyright license, the copyright holders of the
-software are the ones who have the power to enforce the GPL.  If you
-see a violation of the GPL, you should inform the developers of the
-GPL-covered software involved.  They either are the copyright holders,
-or are connected with the copyright holders.  <a
-href="#ReportingViolation">Learn more about reporting GPL violations.</a>
+<dd><p>
+Since the GPL is a copyright license, it can be enforced by the
+copyright holders of the software. If you see a violation of the GPL,
+you should inform the developers of the GPL-covered software involved.
+They either are the copyright holders, or are connected with the
+copyright holders.
+</p>
+
+<p>
+In addition, we encourage the use of any legal mechanism available to
+users for obtaining complete and corresponding source code, as is
+their right, and enforcing full compliance with the GNU GPL. After
+all, we developed the GNU GPL to make software free for all its
+users.
+</p>
 </dd>
 
 
@@ -2469,14 +2527,14 @@ result, the terms of the GPL do not apply to the installation software.</p>
 </dl>
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
-<div id="footer">
+<div id="footer" role="contentinfo">
 <div class="unprintable">
 
-<p>Please send general FSF &amp; GNU inquiries to <a
-href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.  There are also <a
-href="/contact/">other ways to contact</a> the FSF.  Broken links and other
-corrections or suggestions can be sent to <a
-href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
+<p>Please send general FSF &amp; GNU inquiries to
+<a href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>.
+There are also <a href="/contact/">other ways to contact</a>
+the FSF.  Broken links and other corrections or suggestions can be sent
+to <a href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
 
 <p><!-- TRANSLATORS: Ignore the original text in this paragraph,
         replace it with the translation of these two:
@@ -2487,16 +2545,34 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         to <a href="mailto:web-translators@gnu.org">
         &lt;web-translators@gnu.org&gt;</a>.</p>
 
-        <p>For information on coordinating and submitting translations of
+        <p>For information on coordinating and contributing translations of
         our web pages, see <a
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Please see the <a
 href="/server/standards/README.translations.html">Translations README</a> for
-information on coordinating and submitting translations of this article.</p>
+information on coordinating and contributing translations of this article.</p>
 </div>
 
-<p>Copyright &copy; 2001, 2006, 2007, 2008, 2014, 2015, 2017, 2018, 2019, 2020 Free Software Foundation, Inc.</p>
+<!-- Regarding copyright, in general, standalone pages (as opposed to
+     files generated as part of manuals) on the GNU web server should
+     be under CC BY-ND 4.0.  Please do NOT change or remove this
+     without talking with the webmasters or licensing team first.
+     Please make sure the copyright date is consistent with the
+     document.  For web pages, it is ok to list just the latest year the
+     document was modified, or published.
+     
+     If you wish to list earlier years, that is ok too.
+     Either "2001, 2002, 2003" or "2001-2003" are ok for specifying
+     years, as long as each year in the range is in fact a copyrightable
+     year, i.e., a year in which the document was published (including
+     being publicly visible on the web or in a revision control system).
+     
+     There is more detail about copyright years in the GNU Maintainers
+     Information document, www.gnu.org/prep/maintain. -->
+
+<p>Copyright &copy; 2001-2007, 2009, 2011, 2014, 2015, 2017, 2019, 2021, 2023, 2024 Free
+Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -2506,7 +2582,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2021/10/03 03:32:48 $
+$Date: 2024/11/02 20:59:46 $
 <!-- timestamp end -->
 </p>
 </div>

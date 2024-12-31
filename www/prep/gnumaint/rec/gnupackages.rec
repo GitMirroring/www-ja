@@ -1,4 +1,4 @@
-# $Id: gnupackages.rec,v 1.188 2023/04/02 22:58:52 bandali Exp $
+# $Id: gnupackages.rec,v 1.208 2024/12/07 10:56:02 th_g Exp $
 # Public domain.
 #
 # This file is maintained in web page CVS repository of GNU www,
@@ -152,10 +152,10 @@ doc_url: /software/alive/manual/
 blurb_id: alive_blurb
 download_url: http://download.savannah.gnu.org/releases/alive/
 gplv3_status: not-done-in-1.4.0-nomaint
-last_release: 2.0.2
-last_release_date: 20120908
-activity_status: stale
-last_activity: 20120908
+last_release: 2.0.5
+last_release_date: 20220102
+activity_status: newmaint
+last_activity: 20230910
 
 package: anastasis
 copyright_holder: notfsf-anastasis-sarl
@@ -374,9 +374,9 @@ logo: https://commons.wikimedia.org/wiki/File:Bazaar_logo_(software).svg
 language: c,xpython
 doc_category: Version
 doc_summary: Version control system supporting both distributed and centralized workflows
-doc_url: http://doc.bazaar.canonical.com/en/
+doc_url: https://web.archive.org/web/20230326115016/http://doc.bazaar.canonical.com/en/
 blurb_id: bazaar_blurb
-download_url: http://bazaar-vcs.org/Download
+download_url: https://web.archive.org/web/20210218023522/http://wiki.bazaar.canonical.com/Download
 gplv3_status: not-done-in-2.02/14dec09-asked-rms, doc-license-is-gpl-too https://bugs.edge.launchpad.net/bzr/+bug/433734
 last_release: 2.7.0
 last_release_date: 20160131
@@ -397,14 +397,14 @@ last_contact: 7may12 ken replied, 6may12 phil replied, 22may08 pizzini replied
 activity_status: ok
 last_activity: 20170402
 
-package: behistun
-copyright_holder: notfsf
-doc_category: Science
-doc_summary: Planetary Science tools
-doc_url: none
-gplv3_status: unknown
-activity_status: newpkg
-last_activity: 20170129
+#package: behistun
+#copyright_holder: notfsf
+#doc_category: Science
+#doc_summary: Planetary Science tools
+#doc_url: none
+#gplv3_status: unknown
+#activity_status: newpkg
+#last_activity: 20170129
 
 package: bfd
 mundane_name: BFD
@@ -420,7 +420,7 @@ activity_status: container
 package: binutils
 copyright_holder: fsf-ok-#787031
 doc_category: Software
-doc_summary: Binary utilities: bfd gas gprof ld
+doc_summary: Binary utilities: bfd gas gprof gprofng ld
 doc_url: /software/binutils/manual/
 blurb_id: binutils_blurb
 doc_url: htmlxref
@@ -483,6 +483,17 @@ last_release: 2.0.1
 last_release_date: 20190119
 activity_status: ok
 last_activity: 20190119
+
+package: c-intro-and-ref
+mundane_name: GNU C Introduction and Reference
+copyright_holder: notfsf-rms-and-fsf
+doc_category: Software
+doc_summary: Introduction for learning the GNU C language, and reference for it
+doc_url: /software/c-intro-and-ref/manual/
+blurb_id: c_intro_and_ref_blurb
+gplv3_status: doc
+activity_status: ok
+last_activity: 20231015
 
 package: ccaudio
 mundane_name: ccAudio
@@ -956,7 +967,7 @@ mundane_name: Dr. Geo
 logo: /graphics/dr-geo.svg
 doc_category: Education
 doc_summary: Interactive geometry software
-doc_url: https://www.gnu.org/software/dr-geo/doc/
+doc_url: /software/dr-geo/doc/
 blurb_id: dr_geo_blurb
 download_url: http://sourceforge.net/project/showfiles.php?group_id=13320&package_id=91900
 gplv3_status: not-done-since-nomaint
@@ -1022,7 +1033,7 @@ copyright_holder: fsf-maybe-ok-with-external-#786663
 logo: https://commons.wikimedia.org/wiki/File:EmacsIcon.svg
 doc_category: Editors
 doc_summary: The extensible, customizable, self-documenting text editor
-doc_url: /software/emacs/#Manuals
+doc_url: /software/emacs/documentation.html
 blurb_id: emacs_blurb
 doc_url: htmlxref
 doc_shop: Emacs Reference Cards
@@ -1703,6 +1714,7 @@ last_activity: 20130404
 
 package: gnuastro
 mundane_name: Gnuastro
+logo: /software/gnuastro/gnuastro.svg
 doc_category: Science
 doc_summary: Astronomy utilities
 doc_url: none
@@ -1761,6 +1773,16 @@ last_release: 2.4.2
 last_release_date: 20150506
 activity_status: ok
 last_activity: 20150506
+
+package: gnuboot
+mundane_name: GNU Boot
+doc_category: Sysadmin
+doc_summary: A free BIOS/UEFI replacement
+doc_url: none
+activity_status: ok
+last_release: 0.1-rc1
+last_release_date: 20230908
+last_activity: 20230921
 
 package: gnucap
 doc_category: Science
@@ -1829,16 +1851,16 @@ last_activity: 20141218
 
 package: gnufm
 copyright_holder: fsf-ok-with-dependencies-#786606
-logo: https://gnu.io/images/librefm.png
+logo: https://raw.githubusercontent.com/foocorp/gnu-fm/main/clients/meego/librefm/src/librefm-logo.png
 doc_category: Audio
 doc_summary: Social music explorations
-doc_url: https://gnu.io/fm/
+doc_url: https://fedi.network/fm
 blurb_id: gnufm_blurb
 gplv3_status: not-done-since-no-release
 note: no-release
 note: the source code is at https://github.com/foocorp/gnu-fm
 activity_status: ok
-last_activity: 20190823
+last_activity: 20221129
 
 package: gnugo
 copyright_holder: fsf-maybe-ok-two-files-#786733
@@ -2088,9 +2110,8 @@ package: gnushogi
 copyright_holder: fsf-ok-#786568
 doc_category: Games
 doc_summary: The game of Shogi (Japanese chess)
-doc_url: http://www.cs.caltech.edu/~mvanier/hacking/gnushogi/gnushogi_toc.html
+doc_url: /software/gnushogi/manual/
 blurb_id: gnushogi_blurb
-download_url: http://www.cs.caltech.edu/~mvanier/hacking/gnushogi/
 gplv3_status: not-done-in-1.3.2-nomaint
 last_release: 1.4.2
 last_release_date: 20140217
@@ -2186,10 +2207,10 @@ doc_summary: Nutrition analysis
 doc_url: /software/gnutrition/manual/
 blurb_id: gnutrition_blurb
 gplv3_status: done-in-0.31
-last_release: 0.31.2
+last_release: 0.32
 last_release_date: 20120901
-activity_status: stale
-last_activity: 20120901
+activity_status: newmaint
+last_activity: 20240220
 
 package: gnuzilla
 copyright_holder: notfsf
@@ -2215,11 +2236,11 @@ activity_status: stale
 last_activity: 20120107
 
 package: gorm
-logo: //gnustep.org/experience/images/Gorm.png
+logo: https://www.gnustep.org/experience/images/Gorm.png
 download_url: ftp://ftp.gnustep.org/pub/gnustep/dev-apps/
 doc_category: Software
 doc_summary: GNUstep interface designer
-doc_url: https://web.archive.org/web/20210812135012/http://wiki.gnustep.org/index.php/Gorm_Manual
+doc_url: https://mediawiki.gnustep.org/index.php/Gorm_Manual
 blurb_id: gorm_blurb
 gplv3_status: not-applicable-since-gnustep
 last_release: 1.2.23
@@ -2250,6 +2271,18 @@ last_release: 3.1
 last_release_date: 20170113
 activity_status: ok
 last_activity: 20170113
+
+package: gprofng-gui
+copyright_holder: fsf-ok
+doc_category: Software
+doc_summary: Full-fledged graphical interface to operate gprofng
+doc_url: https://git.savannah.gnu.org/cgit/gprofng-gui.git/tree/doc/
+blurb_id: gprofng_gui_blurb
+gplv3_status: ok
+last_release: 1.0
+last_release_date: 20231031
+activity_status: ok
+last_activity: 20231031
 
 package: gprolog
 logo: http://www.gprolog.org/gprolog.png
@@ -2322,6 +2355,7 @@ copyright_holder: fsf-ok-with-external-and-hyphenations-#786537
 doc_category: Text
 doc_summary: Typesetting from plain text mixed with formatting commands
 doc_url: htmlxref
+doc_url: /software/groff/manual/groff.html.node/
 blurb_id: groff_blurb
 #logo: /graphics/groff-head.png (old design)
 logo: /software/groff/gnu-head-groff.png
@@ -2544,8 +2578,8 @@ blurb_id: guile_sdl_blurb
 gplv3_status: done-originally
 last_release: 0.5.2
 last_release_date: 20150308
-activity_status: ok
-last_activity: 20150308
+activity_status: nomaint
+last_activity: 20230810
 
 package: guix
 search_alias: Guix & GuixSD
@@ -3875,7 +3909,7 @@ activity_status: stale
 last_activity: 19990611
 
 package: pcb
-logo: http://pcb.geda-project.org/images/logo-small.png
+logo: https://web.archive.org/web/20240804051318/http://pcb.geda-project.org/images/logo-small.png
 doc_category: Science
 doc_summary: Design printed circuit board layouts
 doc_url: none
@@ -4008,16 +4042,17 @@ activity_status: ok
 last_activity: 20160723
 
 package: psychosynth
-logo: https://www.psychosynth.com/images/psycho-small.png
+logo: https://git.savannah.gnu.org/cgit/psychosynth.git/plain/data/desktop/psychosynth.png
 doc_category: Music
 doc_summary: Interactive software synthesizer
-doc_url: https://www.psychosynth.com/index.php?title=Documentation
+doc_url: https://web.archive.org/web/20220422092436/https://www.psychosynth.com/index.php?title=Documentation
 blurb_id: psychosynth_blurb
 gplv3_status: done-as-of-0.1.5
 last_release: 0.3.0
 last_release_date: 20120402
+note: the source code is at https://git.savannah.gnu.org/cgit/psychosynth.git
 activity_status: stale
-last_activity: 20120402
+last_activity: 20160420
 
 package: pth
 logo: /software/pth/pth.jpg
@@ -4102,10 +4137,10 @@ doc_summary: Per-file local revision control system
 doc_url: /software/rcs/manual/
 blurb_id: rcs_blurb
 gplv3_status: not-done-since-stale
-last_release: 5.9.4
-last_release_date: 20150122
+last_release: 5.10.1
+last_release_date: 20220202
 activity_status: ok
-last_activity: 20150122
+last_activity: 20230331
 
 package: readline
 copyright_holder: fsf-ok-with-examples-#790941
@@ -4498,8 +4533,8 @@ gplv3_status: not-done-since-stale
 last_release: 2.5
 last_release_date: 19950614
 note: maintainers@ received patch from ttn, 04 Jan 2014 13:33:11.
-activity_status: newmaint
-last_activity: 20150624
+activity_status: nomaint
+last_activity: 20230810
 
 package: swbis
 doc_category: Software

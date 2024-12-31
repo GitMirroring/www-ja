@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/header.ja.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.99 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
@@ -9,7 +9,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="trisquel"
+<!--#set var="DISTRO" value="dragora"
 -->
 <!--#endif -->
 
@@ -214,15 +214,6 @@ video track a[href] { color: white; }
 <!--#include virtual="/server/banner.ja.html" -->
 <p class="no-display">GNUはユーザに自由を与えるように、特に、開発された唯一のオペレーティング・システムです。GNUとは何で、どんな自由が問題となっているのでしょうか?</p>
 
-<p>
-  <a href="/gnu40/">
-  <img style="display: block;
-              max-width: 95%; max-height: 6.5em;
-              margin-left: auto; margin-right: auto;"
-       src="/gnu40/GNU40_HM_banner.png"
-       alt="40th GNU Anniversary Hacker Meeting"/></a>
-</p>
-
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.ja.html" -->
 <div id="home">
@@ -230,17 +221,32 @@ video track a[href] { color: white; }
 
 <div style="margin: 2.3em auto 0" class="c">
 
-<!--#comment text="Please change the URLs of embedded resources from
-https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
+<!-- Please change the URLs of embedded resources from
+https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684) -->
 <video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"  type="video/mp4" />
-<track kind="subtitles" label="英語" srclang="en" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt" default="default" />
-<track kind="subtitles" label="スペイン語" srclang="es" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt" />
-<track kind="subtitles" label="フランス語" srclang="fr" src="/server/banners/escape-to-freedom_fr.vtt" />
-<track kind="subtitles" label="中国語" srclang="zh" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm"
+  type="video/webm" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"
+  type="video/ogg" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"
+  type="video/mp4" />
+<track kind="subtitles" label="英語" srclang="en"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt"
+  default="default" />
+<track kind="subtitles" label="Czech" srclang="cs"
+  src="/server/banners/escape-to-freedom_cs.vtt" />
+<track kind="subtitles" label="スペイン語" srclang="es"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt"
+/>
+<track kind="subtitles" label="フランス語" srclang="fr"
+  src="/server/banners/escape-to-freedom_fr.vtt" />
+<track kind="subtitles" label="中国語" srclang="zh"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt"
+/>
 </video>
 </div>
 
@@ -266,13 +272,12 @@ href="#More-GNU">以下、もっとGNUについて</a>。</p>
 <div class="screenshot">
 
  <!--#if expr="$DISTRO = dragora" -->
-<a href="/distros/screenshots/dragora-ice.png"><img
+<a href="/distros/screenshots/dragora-tde.jpg"><img
    width="512" height="288"
-   src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[Dragora&nbsp;3.0-beta1とIceWMウィンドウ・マネージャのスクリーンショット]&nbsp;" /></a>
-<p><small><a href="https://dragora.org/en/index.html">
-Dragora&nbsp;3.0-beta1</a>とカスタマイズされた<a
-href="https://ice-wm.org/">IceWM</a>ウィンドウ・マネージャmanager</small></p>
+   src="/distros/screenshots/dragora-tde-medium.jpg"
+   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta2 with TDE desktop]&nbsp;" /></a>
+<p><small><a href="https://dragora.org/index.html"> Dragora&nbsp;3.0-beta2</a>
+with <a href="https://www.trinitydesktop.org/">TDE</a> desktop</small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
@@ -332,9 +337,9 @@ href="https://www.libreoffice.org/">LibreOffice</a>スィート。</small></p>
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
    width="128" height="72"
-   src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[Dragora&nbsp;3.0-beta1とIceWMウィンドウ・マネージャのスクリーンショット]&nbsp;" /></a>
-  <p><small>Dragora / IceWM</small></p>
+   src="/distros/screenshots/dragora-tde-thumb.jpg"
+   alt="&nbsp;[Screenshot of Dragora&nbsp;3.0-beta2 with TDE desktop]&nbsp;" /></a>
+  <p><small>Dragora / TDE</small></p>
  </div>
 
  <div>
@@ -442,10 +447,12 @@ Hurd</a>は1990年に(Linuxが開始される前に)開始されました。興�
      src="/graphics/snowflake-purple.png" 
      alt="検閲を迂回する人々を支援しよう。Snowflakeを使おう!" /></a></p>
 
-<div id="franklin" class="emph-box color1">
-<blockquote>
-<p><i>ひとびとの発明からの大きな利点を享受しているのだから、わたしたちのどんな発明でもひとびとに供することができる機会を喜びとすべきであり、わたしたちはこれを自由にそして寛大にすべきである。</i><br /> &mdash;ベンジャミン・フランクリン</p> 
-</blockquote> 
+<div id="giving-guide" class="emph-box color1">
+<p>This year, <a
+href="https://www.fsf.org/blogs/community/2024-ethical-tech-giving-guide">
+choose Freedom as a gift</a>. <strong><a
+href="https://www.fsf.org/givingguide/v14/"> Ethical Tech Giving
+Guide</a></strong></p>
 </div>
 
 <div id="kind-comm" class="emph-box color2">
@@ -504,7 +511,9 @@ href="//www.fsf.org/campaigns/priority-projects/">長期の優先度の高いプ
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
 href="/software/halifax/">halifax</a>, <a
-href="/software/quickthreads/">quickthreads</a></li>
+href="/software/quickthreads/">quickthreads</a>, <a
+href="/software/guile-sdl/">guile-sdl</a>, <a
+href="/software/superopt/">superopt</a></li>
 </ul>
 
 <p>また、以下のパッケージは共同メンテナを探しています:</p>
@@ -598,7 +607,7 @@ href="/server/standards/README.translations.html">翻訳 README</a>をご覧く�
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2023 <a href="http://www.fsf.org">Free Software
+<p>Copyright &copy; 1996-2024 <a href="http://www.fsf.org">Free Software
 Foundation</a>, Inc.</p>
 
 <p>このページは<a rel="license"
@@ -614,7 +623,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>の条件で許�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2023/04/16 00:30:31 $
+$Date: 2024/11/30 12:30:36 $
 
 <!-- timestamp end -->
 </p>

@@ -1,9 +1,9 @@
-### GNU LESSER GENERAL PUBLIC LICENSE
+# GNU LESSER GENERAL PUBLIC LICENSE
 
 Version 2.1, February 1999
 
     Copyright (C) 1991, 1999 Free Software Foundation, Inc.
-    51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+    <https://fsf.org/>
     
     Everyone is permitted to copy and distribute verbatim copies
     of this license document, but changing it is not allowed.
@@ -12,7 +12,7 @@ Version 2.1, February 1999
      as the successor of the GNU Library Public License, version 2, hence
      the version number 2.1.]
 
-### Preamble
+## Preamble
 
 The licenses for most software are designed to take away your freedom
 to share and change it. By contrast, the GNU General Public Licenses
@@ -115,7 +115,7 @@ modification follow. Pay close attention to the difference between a
 former contains code derived from the library, whereas the latter must
 be combined with the library in order to run.
 
-### TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+## TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
 
 **0.** This License Agreement applies to any software library or other
 program which contains a notice placed by the copyright holder or
@@ -453,9 +453,9 @@ FAILURE OF THE LIBRARY TO OPERATE WITH ANY OTHER SOFTWARE), EVEN IF
 SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
 DAMAGES.
 
-### END OF TERMS AND CONDITIONS
+END OF TERMS AND CONDITIONS
 
-### How to Apply These Terms to Your New Libraries
+## How to Apply These Terms to Your New Libraries
 
 If you develop a new library, and you want it to be of the greatest
 possible use to the public, we recommend making it free software that
@@ -483,8 +483,7 @@ notice is found.
     Lesser General Public License for more details.
 
     You should have received a copy of the GNU Lesser General Public
-    License along with this library; if not, write to the Free Software
-    Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+    License along with this library; if not, see <https://www.gnu.org/licenses/>.
 
 Also add information on how to contact you by electronic and paper
 mail.
@@ -497,7 +496,7 @@ if necessary. Here is a sample; alter the names:
     the library `Frob' (a library for tweaking knobs) written
     by James Random Hacker.
 
-    signature of Ty Coon, 1 April 1990
-    Ty Coon, President of Vice
+    signature of Moe Ghoul, 1 April 1990
+    Moe Ghoul, President of Vice
 
 That's all there is to it!

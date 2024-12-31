@@ -1,6 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated July 1, 2021.
+<!-- The GNU coding standards, last updated May 26, 2024.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -76,18 +76,33 @@ Next: <a href="CPU-Portability.html#CPU-Portability" accesskey="n" rel="next">CP
 versions.  For a GNU program, this kind of portability is desirable, but
 not paramount.
 </p>
-<p>The primary purpose of GNU software is to run on top of the GNU kernel,
-compiled with the GNU C compiler, on various types of CPU.  So the
-kinds of portability that are absolutely necessary are quite limited.
-But it is important to support Linux-based GNU systems, since they
-are the form of GNU that is popular.
+<p>The primary purpose of GNU software is to run as part of the GNU
+operating system, compiled with GNU compilers, on various types of
+hardware.  So the kinds of portability that are absolutely necessary
+are quite limited.  It is important to support Linux-based GNU
+systems, since they are the form of GNU that people mainly use.
 </p>
-<p>Beyond that, it is good to support the other free operating systems
-(*BSD), and it is nice to support other Unix-like systems if you want
-to.  Supporting a variety of Unix-like systems is desirable, although
-not paramount.  It is usually not too hard, so you may as well do it.
-But you don&rsquo;t have to consider it an obligation, if it does turn out to
-be hard.
+<p>Making a GNU program operate on operating systems other than the GNU
+system is not part of the core goal of developing a GNU package.  You
+don&rsquo;t ever have to do that.  However, users will ask you to do that,
+and cooperating with those requests is useful&mdash;as long as you don&rsquo;t
+let it dominate the project or impede the primary goal.
+</p>
+<p>It is good to support the other free or nearly free operating systems
+(for instance, *BSD).  Supporting a variety of Unix-like systems is
+desirable, although not paramount.  It is usually not too hard, so you
+may as well do it.  But you don&rsquo;t have to consider it an obligation,
+if it does turn out to be hard.
+</p>
+<p>For the most part it is good to port the program to more platforms,
+but you should not let take up so much of your time that it hinders
+you from improving the program in more central ways.  If it starts to
+do that, please tell users that you don&rsquo;t want to spend any more
+time on this&mdash;someone else must write that code, debug it, document
+it, etc., and then you can install it.
+</p>
+<p>You can reject porting patches for technical reasons too, as with any
+other patch that users submit.  It is up to you.
 </p>
 <a name="index-autoconf"></a>
 <p>The easiest way to achieve portability to most Unix-like systems is to

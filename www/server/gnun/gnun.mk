@@ -1,5 +1,6 @@
 # Copyright (C) 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015,
-#   2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 Free Software Foundation, Inc.
+#   2016, 2017, 2018, 2019, 2020, 2021, 2022,
+#   2023, 2024 Free Software Foundation, Inc.
 
 # This file is input for GNUnited Nations.
 
@@ -109,6 +110,7 @@ ALL_DIRS :=	accessibility \
 		prep \
 		press \
 		proprietary \
+		proprietary/articles \
 		server \
 		server/source \
 		server/standards \
@@ -170,6 +172,8 @@ education :=	bigtech-threats-to-education-and-society \
 		edu-cases-india-ambedkar \
 		edu-cases-india-irimpanam \
 		edu-cases-india \
+		edu-cases-italy-south-tyrol \
+		edu-cases-italy \
 		edu-cases \
 		edu-faq \
 		edu-free-learning-resources \
@@ -279,6 +283,7 @@ gnu :=		2020-announcement-1 \
 		manifesto \
 		pronunciation \
 		rms-lisp \
+		road-to-gnu \
 		thegnuproject \
 		why-gnu-linux \
 		why-programs-should-be-shared \
@@ -295,6 +300,7 @@ graphics :=	3dbabygnutux \
 		agnuheadterm \
 		ahurdlogo \
 		alternative-ascii \
+		amihud-4-freedoms \
 		anfsflogo \
 		anlpflogo \
 		anothertypinggnu \
@@ -309,6 +315,7 @@ graphics :=	3dbabygnutux \
 		bwcartoon \
 		copyleft-sticker \
 		digital-restrictions-management \
+		digital-safety-guide \
 		dog \
 		emacs-ref \
 		freedo  \
@@ -644,6 +651,7 @@ philosophy := 	15-years-of-free-software \
 		technological-neutrality \
 		the-danger-of-ebooks \
 		the-law-of-success-2 \
+		the-moral-and-the-legal \
 		the-root-of-this-problem \
 		third-party-ideas \
 		tivoization \
@@ -738,6 +746,8 @@ proprietary :=	all \
 		proprietary-tethers \
 		proprietary-tyrants
 
+proprietary/articles :=	uhd-bluray-denies-your-freedom
+
 server :=	08whatsnew \
 		irc-rules \
 		mirror \
@@ -804,4 +814,5 @@ thankgnus :=	1997supporters \
 		2021supporters \
 		2022supporters \
 		2023supporters \
+		2024supporters \
 		thankgnus

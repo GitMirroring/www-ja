@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays cultural drm" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -240,6 +240,29 @@ goal we must reject.</p></li>
 
 <hr class="thin" />
 
+<p>As of 2015, the main method of distributing copies of anything is
+over the internet, and specifically over the web.  Nowadays, the
+companies that want to impose DRM on the world want it to be enforced
+by programs that talk to web servers to get copies.  This means that
+they are determined to control your browser as well as your operating
+system.  The way they do this is through &ldquo;remote
+attestation&rdquo;&mdash;a facility with which your computer can
+&ldquo;attest&rdquo; to the web server precisely what software it is
+running, such that there is no way you can disguise it.  The software
+it would attest to would include the web browser (to prove it
+implements DRM and gives you no way to extract the unencrypted data),
+the kernel (to prove it gives no way to patch the running browser),
+the boot software (to prove it gives no way to patch the kernel when
+starting it), and anything else relating to the security of the DRM
+companies' dominion over you.</p>
+
+<p>Under an evil empire, the only crack by which you can reduce its
+effective power over you is to have a way to hide or disguise what you
+are doing.  In other words, you need a way to lie to the empire's
+secret police.  &ldquo;Remote attestation&rdquo; is a plan to force
+your computer to tell the truth to a company when its web server asks
+the computer whether you have liberated it.</p>
+
 <p>As of 2015, treacherous computing has been implemented for PCs in
 the form of the &ldquo;Trusted Platform Module&rdquo;; however, for
 practical reasons, the TPM has proved a total failure for the goal of
@@ -253,9 +276,9 @@ the innocent secondary uses&mdash;for instance, to verify that no one
 has surreptitiously changed the system in a computer.</p>
 
 <p>Therefore, we conclude that the &ldquo;Trusted Platform
-Modules&rdquo; available for PCs are not dangerous, and there is no
-reason not to include one in a computer or support it in system
-software.</p>
+Modules&rdquo; available for PCs as of 2015 are not dangerous, and
+there is no <em>immediate</em> reason not to include one in a
+computer or support it in system software.</p>
 
 <p>This does not mean that everything is rosy.  Other hardware systems
 for blocking the owner of a computer from changing the software in it
@@ -273,8 +296,29 @@ will fail too.</p>
 <hr class="thin" />
 
 <p>As of 2022, the TPM2, a new &ldquo;Trusted Platform Module&rdquo;,
-really does support remote attestation and DRM.  The threat I warned
-about in 2002 has become terrifyingly real.</p>
+really does support remote attestation and can support DRM.  The
+threat I warned about in 2002 has become terrifyingly real.</p>
+
+<p>Remote attestation is actually in use by &ldquo;<a
+href="https://developer.android.com/privacy-and-security/safetynet/attestation">Google
+SafetyNet</a>&rdquo; (now part of the &ldquo;<a
+href="https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline">Play
+Integrity API</a>&rdquo;), which verifies that the Android operating system
+running in a snoop-phone is an official Google version.</p>
+
+<p>This malicious functionality already makes
+it <a href="https://grapheneos.org/articles/attestation-compatibility-guide">impossible
+to run some bank apps on GrapheneOS</a>, which is a modified version
+of Android that eliminates some, though not all, of the nonfree
+software that Android normally contains.</p>
+
+<p>A free version of Android, such
+as <a href="https://replicant.us">Replicant</a>, would surely
+encounter the same obstacle.  If you value your freedom enough to
+install Replicant, you might also refuse to tolerate any nonfree app
+(banking or not) on your computers.  It is nonetheless unjust for
+Google to snoop on whether users have modified their operating system
+and dictate based on that what users can do with it.</p>
 
 <hr class="no-display" />
 <div class="edu-note c"><p id="fsfs">This essay is published in
@@ -329,7 +373,7 @@ information on coordinating and contributing translations of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2002, 2007, 2015, 2021, 2023 Richard Stallman</p>
+<p>Copyright &copy; 2002, 2007, 2015, 2023, 2024 Richard Stallman</p>
   
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -339,7 +383,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2023/04/01 11:29:46 $
+$Date: 2024/01/01 05:42:32 $
 <!-- timestamp end -->
 </p>
 </div>

@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <title>Explaining Why We Don't Endorse Other Systems - GNU Project - Free Software Foundation</title>
 <style type="text/css" media="screen"><!--
@@ -73,7 +73,7 @@ href="/distros/free-distros.html#for-pc">Parabola</a> or <a
 href="https://www.hyperbola.info/?gnu-free-stros-page">Hyperbola</a>,
 free distros which are made from it.</p>
 -->
-<h3 id="Canaima">Canaima</h3>
+<h3 id="Canaima">Canaima GNU/Linux</h3>
 
 <p>Canaima GNU/Linux is a distribution made by Venezuela's government
 to distribute computers with GNU/Linux.  While the overall plan is
@@ -95,25 +95,44 @@ included that we missed.</p>
 
 <h3 id="Debian">Debian GNU/Linux</h3>
 
+<p>Until 2022, Debian GNU/Linux came fairly close to qualifying as a
+free distro: it was simple to specify that you wanted to install Debian
+without any nonfree software.</p>
+
 <p>Debian's Social Contract states the goal of making Debian entirely
 free software, and Debian conscientiously keeps nonfree software out
 of the official Debian system.  However, Debian also maintains a
-repository of nonfree software.  According to the project, this
-software is &ldquo;not part of the Debian system,&rdquo; but the
-repository is hosted on many of the project's main servers, and people
-can readily find these nonfree packages by browsing Debian's
-online package database and its wiki.</p>
+repository of nonfree software.  It asserts that this software is
+&ldquo;not part of the Debian system,&rdquo; but the repository is
+hosted on many of the project's main servers, so people are likely to
+learn from Debian itself about those nonfree packages by browsing
+Debian's package database and wiki, and then might install them.</p>
 
-<p>There is also a &ldquo;contrib&rdquo; repository; its packages are
-free, but some of them exist to load separately distributed
+<p>Until 2022, Debian GNU/Linux did not offer nonfree packages for
+installation unless the user explicitly enabled use of that
+repository.  Thus, it was easy to make a free installation if you
+wanted to.</p>
+
+<p>That is no longer true, because Debian
+has <a href="https://lists.debian.org/debian-devel-announce/2022/10/msg00001.html">
+changed its policy</a>.  In Debian 12, initially, the installer
+offered to install nonfree firmware whenever some hardware devices
+&ldquo;needed&rdquo; that.</p>
+
+<p>Since then, there has been another change for the worse.  Debian
+now recommends preferentially a new installer program which, on most
+computers, installs all the nonfree firmware without even asking.</p>
+
+<p>It is no longer easy to install only the free packages of Debian.
+There are ways to request this, but they require specific knowledge.
+See <a href="/distros/optionally-free-not-enough.html"> Optionally
+Free Is Not Enough</a>.  In effect, Debian has become more like the
+other nonfree distros.</p>
+
+<p>Debian also has a &ldquo;contrib&rdquo; repository; its packages
+are free, but some of them exist to load separately distributed
 proprietary programs.  This too is not thoroughly separated from the
 main Debian distribution.</p>
-
-<p>Debian is the only common non-endorsed distribution to keep nonfree
-blobs out of its main distribution. However, the problem partly remains.
-The nonfree firmware files live in Debian's nonfree repository, which
-is referenced in the documentation on debian.org, and the installer in
-some cases recommends them for the peripherals on the machine.</p>
 
 <p>In addition, some of the free programs that are officially part of
 Debian invite the user to install some nonfree programs.
@@ -122,6 +141,7 @@ nonfree plug-ins to install into them.</p>
 
 <p>Debian's wiki also includes pages about installing nonfree
 firmware.</p>
+
 <!-- https://wiki.debian.org/ATIProprietary -->
 <!--
 <p>Instead of this nonfree distribution, use one of the free distros
@@ -247,13 +267,15 @@ of that term is harmful, without exception, so after making a
 reference to someone else's use of the term, we should always reject
 it.  However, that is not a substantive issue about Ubuntu as a
 GNU/Linux distribution.</p>
-<!--
-<p>Instead of this nonfree distribution, use one of the free distros
-which are made from it: <a
-href="/distros/free-distros.html#for-pc">Dyne:bolic</a>, <a
-href="/distros/free-distros.html#for-pc">Trisquel</a>, and <a
-href="/distros/free-distros.html#for-pc">Ututo S</a>.</p>
--->
+
+<p>In addition, Ubuntu is moving more and more packages to a new
+package manager called Snap, which is not good for users'
+freedom and autonomy. Snap uses a special kind of repository
+implemented on Canonical's unreleased software. In practice
+this makes it very inconvenient to package modified versions of
+the free programs in Ubuntu such that users of Ubuntu can easily
+install them.</p>
+
 <h2>Some Other Distros</h2>
 
 <p>Here we discuss some well-known or significant non-GNU/Linux system
@@ -311,6 +333,18 @@ storage and limits the system's features.</p>
 
 <p>/e/ (formerly eelo) is a modified version of Android,
 which contains nonfree libraries.</p>
+
+<div id="GrapheneOS"></div> <!-- Correct spelling - - th_g 2023-12-15 -->
+<h3 id="GraheneOS">GrapheneOS</h3>
+
+<p>GrapheneOS is a version of Android which is described as
+&ldquo;open source,&rdquo; but it seems to include software that
+<a href="/philosophy/open-source-misses-the-point.html"> isn't
+free software or even &ldquo;open source&rdquo;</a>.  For instance, it
+comes with firmware programs for installation and it appears that at
+least some of them are binaries without source code.  It is said to be
+&ldquo;de-Googled,&rdquo; but includes a way to download and install
+the nonfree Google Play program.</p>
 
 <h3 id="Haiku">Haiku</h3>
 
@@ -377,7 +411,7 @@ of this article.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2009-2019, 2021, 2022, 2023 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2009-2019, 2021, 2022, 2023, 2024 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -387,7 +421,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2023/03/23 14:29:36 $
+$Date: 2024/01/06 10:59:52 $
 <!-- timestamp end -->
 </p>
 </div>

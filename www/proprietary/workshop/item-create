@@ -67,7 +67,7 @@ if [ "$id" = 'Id: 200000000' ]; then
   echo 1>&2 "!!! This item still has the default Id."
   exit 1
 fi
-if echo "$id" | egrep -qv '^Id: 20[0-9]{7}(\..)?$'; then
+if echo "$id" | grep -Eqv '^Id: 20[0-9]{7}(\..)?$'; then
   echo 1>&2 "!!! This item has a malformed Id, '$id'."
   exit 1
 fi

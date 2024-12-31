@@ -1,6 +1,6 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.96 -->
-
+<!-- Parent-Version: 1.99 -->
+<!-- This page is derived from /server/standards/boilerplate.html -->
 <!-- AUTOMATICALLY GENERATED, DO NOT EDIT! -->
 
 <!-- To regenerate ftp.html, cd prep in your www project checkout,
@@ -11,22 +11,58 @@
 
 <title>GNU Mirror List
 - GNU Project - Free Software Foundation</title>
+<style type="text/css" media="print,screen"><!--
+.summary { margin-top: 1.7em; }
+#content h3 { margin-top: 1.5em; border-bottom: 2px solid #bbb; }
+.warn-js { color: #ce5c00; }
+.warn-cn { color: red; }
+--></style>
 <!--#include virtual="/prep/po/ftp.translist" -->
 <!--#include virtual="/server/banner.html" -->
 <div class="reduced-width">
 <h2>GNU Mirror List</h2>
 <div class="thin"></div>
 
-<h3 id="mirror-setup">Mirror Setup</h3>
-
-<p>If there's no GNU mirror near you, you're welcome to contribute
+<p id="mirror-setup"><i>If there's no GNU mirror near you, you're welcome to contribute
    one: it's easy to <a href="/server/mirror.html">mirror the GNU</a>!
    You can also
    <a href="http://download.savannah.gnu.org/mirmon/allgnu/">watch the current 
-   state</a> of mirrors.</p>
+   state</a> of mirrors.</i></p>
 
+<hr class="no-display" />
+<div class="summary">
+<h3 class="no-display">Table of Contents</h3>
+<ul>
+ <li><a href="#about_mirrors">About mirrors</a>
+  <ul>
+   <li><a href="#no_warranty">No warranty</a></li>
+   <li><a href="#general_download_information">General download information</a></li>
+   <li><a href="#downloading_gnu_software">Downloading GNU software</a></li>
+   <li><a href="#problematic_mirror_sites">Problematic mirror sites</a></li>
+   <li><a href="#mirror_status">Mirror status</a></li>
+  </ul></li>
+ <li><a href="#gnu_mirror_list">GNU mirror list</a>
+  <ul>
+   <li><a href="#north_america">North America</a></li>
+   <li><a href="#south_america">South America</a></li>
+   <li><a href="#africa">Africa</a></li>
+   <li><a href="#asia">Asia</a></li>
+   <li><a href="#europe">Europe</a></li>
+   <li><a href="#oceania">Oceania</a></li>
+  </ul></li>
+ <li><a href="#special_mirrors">Special mirrors</a>
+  <ul>
+   <li><a href="#onion_url">Onion URL</a></li>
+   <li><a href="#centralized_networks">Centralized networks</a></li>
+  </ul></li>
+ <li><a href="#add_your_mirror">Add your mirror</a></li>
+</ul>
+</div>
+<hr class="no-display" />
 
-<h3 id="no_warranty">No warranty</h3>
+<h3 id="about_mirrors">About mirrors</h3>
+
+<h4 id="no_warranty">No warranty</h4>
 
 <p>
 We distribute software in the hope that it will be useful, but without
@@ -37,8 +73,7 @@ writing. This is exactly the same warranty that proprietary software
 companies offer: none.
 </p>
 
-
-<h3 id="general_download_information">General download information</h3>
+<h4 id="general_download_information">General download information</h4>
 
 <p>
 Use your web browser or another program on your system (ask locally if
@@ -51,8 +86,7 @@ Text mode does not work for tar files or compressed files.
 If asked, login in as user anonymous, with any password, and set binary mode.
 </p>
 
-
-<h3 id="downloading_gnu_software">Downloading GNU software</h3>
+<h4 id="downloading_gnu_software">Downloading GNU software</h4>
 
 <p>
 Releases of GNU programs are available from our main server via the
@@ -109,3 +143,41 @@ href="/manual/blurbs.html">summary descriptions of all GNU software</a>,
 or the <a href="//directory.fsf.org/wiki/GNU">information on GNU packages
 at the Free Software Directory</a>.
 </p>
+
+<h4 id="problematic_mirror_sites">Problematic mirror sites</h4>
+
+<p>
+The websites of some mirrors try to send <a
+href="/philosophy/javascript-trap.html">nonfree JavaScript</a> and/or
+cookies along with the requested data, most likely to track or profile
+users. We nevertheless list them (without linking) because they can be
+safely accessed <strong>with JavaScript and cookies disabled</strong>.
+Please note that the generic URLs <code>http(s)://ftpmirror.gnu.org</code>
+will not connect you to any of them.
+</p>
+
+<p>
+A few of the problematic sites are served from centralized (global) 
+networks, which can track users all over the world if accessed with 
+JavaScript and cookies enabled. People who live in an area where none of 
+the other sites is reachable may try them as a last resort, <strong>with 
+JavaScript and cookies disabled</strong>.
+</p>
+
+<p>
+The problematic URLs are marked as follows:
+</p>
+<ul>
+  <li><span id="js" class="warn-js">[JS]</span> &mdash; the site tries to
+      send nonfree JavaScript to the user;</li>
+  <li><span id="cn" class="warn-cn">[CN]</span> &mdash; the site is served
+      from a centralized network.</li>
+</ul>
+
+<h4 id="mirror_status">Mirror status</h4>
+
+<p><a href="http://download.savannah.gnu.org/mirmon/allgnu/">We monitor the
+status of http(s), ftp and rsync URLs</a>, except for the <a
+href="#special_mirrors">onion and global mirrors</a>. If you download from
+any of these, please make sure it is up to date by checking
+<code>mirror-updated-timestamp.txt</code>.</p>

@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/header.tr.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.99 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
@@ -9,7 +9,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="trisquel"
+<!--#set var="DISTRO" value="dragora"
 -->
 <!--#endif -->
 
@@ -217,15 +217,6 @@ video track a[href] { color: white; }
 <p class="no-display">GNU, özellikle kullanıcılarına özgürlük sağlamak için geliştirilen tek
 işletim sistemidir. GNU nedir ve hangi özgürlük tehlikede?</p>
 
-<p>
-  <a href="/gnu40/">
-  <img style="display: block;
-              max-width: 95%; max-height: 6.5em;
-              margin-left: auto; margin-right: auto;"
-       src="/gnu40/GNU40_HM_banner.png"
-       alt="40. GNU Yıl Dönümü Hacker Buluşması"/></a>
-</p>
-
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.tr.html" -->
 <div id="home">
@@ -233,17 +224,32 @@ işletim sistemidir. GNU nedir ve hangi özgürlük tehlikede?</p>
 
 <div style="margin: 2.3em auto 0" class="c">
 
-<!--#comment text="Please change the URLs of embedded resources from
-https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
+<!-- Please change the URLs of embedded resources from
+https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684) -->
 <video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"  type="video/mp4" />
-<track kind="subtitles" label="İngilizce" srclang="en" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt" default="default" />
-<track kind="subtitles" label="İspanyolca" srclang="es" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt" />
-<track kind="subtitles" label="Fransızca" srclang="fr" src="/server/banners/escape-to-freedom_fr.vtt" />
-<track kind="subtitles" label="Çince" srclang="zh" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm"
+  type="video/webm" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"
+  type="video/ogg" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"
+  type="video/mp4" />
+<track kind="subtitles" label="İngilizce" srclang="en"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt"
+  default="default" />
+<track kind="subtitles" label="Çekçe" srclang="cs"
+  src="/server/banners/escape-to-freedom_cs.vtt" />
+<track kind="subtitles" label="İspanyolca" srclang="es"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt"
+/>
+<track kind="subtitles" label="Fransızca" srclang="fr"
+  src="/server/banners/escape-to-freedom_fr.vtt" />
+<track kind="subtitles" label="Çince" srclang="zh"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt"
+/>
 </video>
 </div>
 
@@ -274,14 +280,12 @@ ulaşabilirsiniz</a>.</p>
 <div class="screenshot">
 
  <!--#if expr="$DISTRO = dragora" -->
-<a href="/distros/screenshots/dragora-ice.png"><img
+<a href="/distros/screenshots/dragora-tde.jpg"><img
    width="512" height="288"
-   src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[IceWM pencere yöneticisi ile Dragora&nbsp;3.0-beta1'in ekran
-görüntüsü]&nbsp;" /></a>
-<p><small>Kişiselleştirilmiş <a href="https://ice-wm.org/">IceWM</a> pencere
-yöneticisi ile <a
-href="https://dragora.org/en/index.html">Dragora&nbsp;3.0-beta1</a></small></p>
+   src="/distros/screenshots/dragora-tde-medium.jpg"
+   alt="&nbsp;[TDE masaüstü ile Dragora&nbsp;3.0-beta'nın ekran görüntüsü]&nbsp;" /></a>
+<p><small><a href="https://www.trinitydesktop.org/">TDE</a> masaüstü ile <a
+href="https://dragora.org/index.html"> Dragora&nbsp;3.0-beta2</a></small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
@@ -341,10 +345,9 @@ kısmı.</small></p>
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
    width="128" height="72"
-   src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[IceWM pencere yöneticisi ile Dragora&nbsp;3.0-beta1'in ekran
-görüntüsü]&nbsp;" /></a>
-  <p><small>Dragora / IceWM</small></p>
+   src="/distros/screenshots/dragora-tde-thumb.jpg"
+   alt="&nbsp;[TDE masaüstü ile Dragora&nbsp;3.0-beta'nın ekran görüntüsü]&nbsp;" /></a>
+  <p><small>Dragora / TDE</small></p>
  </div>
 
  <div>
@@ -479,13 +482,12 @@ teknik proje olduğu için geliştirmeye devam ediyor.</p>
      src="/graphics/snowflake-purple.png" 
      alt="İnsanların sansürü aşmasına yardım et. Snowflake çalıştır!" /></a></p>
 
-<div id="franklin" class="emph-box color1">
-<blockquote>
-<p><i>Başkalarının buluşlarının sağladığı önemli yararların tadını
-çıkarıyorsak, biz de herhangi bir buluşumuzun başkalarına hizmet etme
-olanağından memnuniyet duymalıyız ve bunu özgürce ve cömertçe
-yapmalıyız.</i><br /> &mdash;Benjamin Franklin</p> 
-</blockquote> 
+<div id="giving-guide" class="emph-box color1">
+<p>Bu yıl, <a
+href="https://www.fsf.org/blogs/community/2024-ethical-tech-giving-guide">hediye
+olarak özgürlüğü seçin</a>. <strong><a
+href="https://www.fsf.org/givingguide/v14/">Etik Teknoloji Hediye
+Rehberi</a></strong></p>
 </div>
 
 <div id="kind-comm" class="emph-box color2">
@@ -550,7 +552,9 @@ arıyor:</strong></p>
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
 href="/software/halifax/">halifax</a>, <a
-href="/software/quickthreads/">quickthreads</a></li>
+href="/software/quickthreads/">quickthreads</a>, <a
+href="/software/guile-sdl/">guile-sdl</a>, <a
+href="/software/superopt/">superopt</a></li>
 </ul>
 
 <p>Ayrıca bu paketler yardımcı sorumlular arıyor:</p>
@@ -655,7 +659,7 @@ ziyaret edebilirsiniz.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2023 <a href="http://www.fsf.org">Free Software
+<p>Copyright &copy; 1996-2024 <a href="http://www.fsf.org">Free Software
 Foundation</a>, Inc.</p>
 
 <p>Bu sayfa <a rel="license"
@@ -672,12 +676,13 @@ lisanslanmıştır.</p>
 <li>The FLOSS Information <a
 href="mailto:theflossinformation@gmail.com">&lt;theflossinformation@gmail.com&gt;</a>,
 2019, 2020.</li>
+<li>T. E. Kalayci, 2020-2024.</li>
 </ul></div>
 
 <p class="unprintable"><!-- timestamp start -->
 Son Güncelleme:
 
-$Date: 2023/04/16 17:00:47 $
+$Date: 2024/12/02 19:31:25 $
 
 <!-- timestamp end -->
 </p>

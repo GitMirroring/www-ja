@@ -25,18 +25,18 @@
 <p>Depuis la parution de cet article, Sun (qui fait maintenant partie d'Oracle)
 a <a href="https://www.fsf.org/news/fsf-welcomes-gpl-java.html">fait passer
 l'essentiel de l'implémentation de référence de sa plateforme Java sous la
-licence publique générale GNU</a> ; il y a donc maintenant un environnement
+licence publique générale GNU</a> ; il y a donc maintenant un environnement
 de développement libre pour Java. Ainsi le langage Java n'est plus un piège.</p>
 
 <p>Vous devez faire attention, cependant, parce que toutes les plateformes Java
 ne sont pas libres. Sun continue à distribuer une plateforme Java exécutable
 qui n'est pas libre et d'autres sociétés font de même.</p>
 
-<p>L'environnement libre pour Java s'appelle IcedTea ; le code source libéré
+<p>L'environnement libre pour Java s'appelle IcedTea ; le code source libéré
 par Sun y est inclus. C'est donc cet environnement que vous devez
 utiliser. Beaucoup de distributions GNU/Linux sont fournies avec IcedTea,
 mais certaines contiennent des plateformes Java non libres. (Note ajoutée en
-octobre 2015 : l'implémentation libre de Java s'appelle OpenJDK dans
+octobre 2015 : l'implémentation libre de Java s'appelle OpenJDK dans
 beaucoup de distributions GNU/Linux.)</p>
 
 <p>Pour vous assurer de manière fiable que votre programme Java s'exécutera
@@ -44,12 +44,12 @@ correctement dans un environnement libre, vous devez le développer avec
 IcedTea. Théoriquement les plateformes Java devraient être compatibles, mais
 elles ne le sont pas à 100%.</p>
 
-<p>De plus, il y a des programmes non libres dont le nom contient « Java »,
+<p>De plus, il y a des programmes non libres dont le nom contient « Java »,
 comme JavaFX, et il y a des paquets Java non libres qui pourraient vous
 tenter mais que vous devez rejeter. Donc vérifiez les licences de tout
 paquet que vous envisagez d'utiliser. Si vous utilisez Swing, faites en
 sorte d'utiliser la version libre, qui est fournie avec IcedTea. (Note
-ajoutée en octobre 2015 : un programme libre remplaçant JavaFX a été publié
+ajoutée en octobre 2015 : un programme libre remplaçant JavaFX a été publié
 sous le nom d'OpenJFX.)</p>
 
 <p>Mis à part ces problèmes spécifiques à Java, le problème général décrit ici
@@ -57,7 +57,7 @@ demeure important, car toute bibliothèque ou plateforme de programmation non
 libre peut causer un problème similaire. Nous devons retenir la leçon de
 l'histoire de Java de manière à éviter d'autres pièges à l'avenir.</p>
 
-<p>Veuillez aussi consulter : <a href="/philosophy/javascript-trap.html">Le
+<p>Veuillez aussi consulter : <a href="/philosophy/javascript-trap.html">Le
 piège JavaScript</a>.</p>
 </div>
 <hr class="no-display" />
@@ -69,12 +69,12 @@ piège JavaScript</a>.</p>
 y a un piège dont il faut se méfier. Bien qu'intrinsèque, la liberté de
 votre programme peut être restreinte à cause de logiciels non libres dont il
 dépend. Comme c'est avec les programmes Java que ce problème est aujourd'hui
-le plus évident, nous l'avons nommé le « piège Java ».
+le plus évident, nous l'avons nommé le « piège Java ».
 </p>
 
 <p>
   Un programme est un logiciel libre si ses utilisateurs possèdent certaines
-libertés fondamentales. En gros, il s'agit de : la liberté d'exécuter le
+libertés fondamentales. En gros, il s'agit de : la liberté d'exécuter le
 programme, la liberté d'en étudier et modifier le code source, la liberté
 d'en redistribuer les fichiers source et binaires, et la liberté d'en
 publier des versions améliorées (voir la <a
@@ -126,7 +126,7 @@ tombent dans le piège Java.
 
 <p>
   L'implémentation Java de Sun est non libre. Les bibliothèques Java standard
-sont aussi non libres ; c'est une adaptation du code privateur
+sont aussi non libres ; c'est une adaptation du code privateur
 (propriétaire) de Sun. Les bibliothèques de base de Java sont non libres
 aussi. Bien sûr, nous disposons d'implémentations libres de Java, comme le
 <a
@@ -141,8 +141,8 @@ en train de rattraper le retard.
 êtes voué à utiliser des fonctionnalités Sun exclusives sans même vous en
 rendre compte. Vous pourriez les avoir utilisées pendant des mois avant de
 le découvrir et reprendre la tâche pourrait prendre plus de mois
-encore. Vous pourriez vous dire : « Recommencer demande trop de travail. »
-Alors votre programme sera tombé dans le piège Java ; il sera inutilisable
+encore. Vous pourriez vous dire : « Recommencer demande trop de travail. »
+Alors votre programme sera tombé dans le piège Java ; il sera inutilisable
 dans le monde du Libre.
 </p>
 
@@ -155,8 +155,8 @@ ce code tout de suite.
 </p>
 
 <p>
-  Sun continue de créer des bibliothèques « de base » supplémentaires, presque
-toutes non libres ; dans bien des cas, même les spécifications de la
+  Sun continue de créer des bibliothèques « de base » supplémentaires, presque
+toutes non libres ; dans bien des cas, même les spécifications de la
 bibliothèque sont des secrets de fabrication. De plus, la dernière licence
 de Sun concernant ces spécifications interdit la publication d'une mise en
 œuvre partielle de ces dernières (voir par exemple <a
@@ -168,7 +168,7 @@ Personal Basis Profile Specification</i></a>).
 
 <p>
   Heureusement, la licence de ces spécifications permet d'en publier une mise
-en œuvre libre ; ceux qui recevraient une telle bibliothèque peuvent être
+en œuvre libre ; ceux qui recevraient une telle bibliothèque peuvent être
 autorisés à la modifier et ne sont pas tenus d'en suivre les
 spécifications. Mais cette clause a pour effet d'interdire l'utilisation
 d'un modèle de développement collaboratif pour produire cette mise en œuvre
@@ -189,8 +189,8 @@ interpréteur non libre. Il était inévitable que nos premiers programmes
 soient initialement sous le joug de ces dépendances, mais ceci était
 acceptable car leur sauvetage ultérieur faisait partie de notre plan. Notre
 objectif global, un système d'exploitation autonome, comprenait des
-remplacements libres à toutes ces dépendances ; si nous atteignions ce but,
-tous nos programmes seraient sauvés. Et c'est ce qui se produisit : avec le
+remplacements libres à toutes ces dépendances ; si nous atteignions ce but,
+tous nos programmes seraient sauvés. Et c'est ce qui se produisit : avec le
 système GNU/Linux, nous pouvons à présent exécuter ces programmes sur des
 plateformes libres.
 </p>
@@ -199,7 +199,7 @@ plateformes libres.
   La situation est différente aujourd'hui. Nous disposons à présent de
 systèmes d'exploitation puissants et de nombreux outils de programmation
 libres. Quelle que soit la tâche que vous ayez à exécuter, vous pouvez le
-faire sur une plateforme libre ; il n'est plus nécessaire, même
+faire sur une plateforme libre ; il n'est plus nécessaire, même
 temporairement, d'accepter des dépendances non libres. À ce jour, la raison
 principale pour laquelle les gens tombent dans le piège est que cela ne leur
 vient pas à l'esprit. La plus simple des solutions concernant le piège Java
@@ -223,14 +223,14 @@ href="/licenses/license-list.html">liste des licences de logiciel libre</a>.
 si vous aimez le langage Java, nous vous invitons à nous aider à développer
 GNU Classpath. Vous pouvez aussi aider en essayant vos programmes avec le
 compilateur GCJ et GNU Classpath. Toutefois, cela prendra du temps pour
-terminer GNU Classpath ; si d'autres bibliothèques non libres continuent à y
+terminer GNU Classpath ; si d'autres bibliothèques non libres continuent à y
 être ajoutées, il se peut que nous n'ayons jamais les plus récentes. Alors
 s'il vous plaît, ne placez pas d'entraves sur vos logiciels libres. Faites
 en sorte que l'application que vous écrivez en ce moment soit conçue pour
 fonctionner dans un environnement libre dès le départ.
 </p>
 
-<h3 class="footnote">Voir également :</h3>
+<h3 class="footnote">Voir également :</h3>
 <p><a href="/philosophy/sun-in-night-time.html">Le curieux non-événement de Sun
 dans la pénombre</a></p>
 </div>
@@ -292,7 +292,7 @@ les infos nécessaires.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2004, 2010, 2015, 2021 Richard Stallman</p>
+<p>Copyright &copy; 2004, 2010, 2015 Richard Stallman</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -304,13 +304,13 @@ Commons attribution, pas de modification, 4.0 internationale (CC BY-ND
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
-Traduction : Francis Pied.<br /> Révision : <a
-href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
+Traduction : Francis Pied<br /> Révision : <a
+href="mailto:trad-gnu@april.org">trad-gnu@april.org</a></div>
 
 <p class="unprintable"><!-- timestamp start -->
-Dernière mise à jour :
+Dernière mise à jour :
 
-$Date: 2021/10/01 17:39:49 $
+$Date: 2024/03/03 15:44:21 $
 
 <!-- timestamp end -->
 </p>

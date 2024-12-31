@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/header.fr.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.99 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
@@ -9,7 +9,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="trisquel"
+<!--#set var="DISTRO" value="dragora"
 -->
 <!--#endif -->
 
@@ -219,15 +219,6 @@ video track a[href] { color: white; }
 pour donner à ses utilisateurs la liberté. Qu'est-ce que GNU et de quelle
 liberté parle-t-on ?</p>
 
-<p>
-  <a href="/gnu40/">
-  <img style="display: block;
-              max-width: 95%; max-height: 6.5em;
-              margin-left: auto; margin-right: auto;"
-       src="/gnu40/GNU40_HM_banner.png"
-       alt="GNU Hacker Meeting du 40e anniversaire"/></a>
-</p>
-
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.fr.html" -->
 <div id="home">
@@ -235,17 +226,32 @@ liberté parle-t-on ?</p>
 
 <div style="margin: 2.3em auto 0" class="c">
 
-<!--#comment text="Please change the URLs of embedded resources from
-https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
+<!-- Please change the URLs of embedded resources from
+https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684) -->
 <video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"  type="video/mp4" />
-<track kind="subtitles" label="Anglais" srclang="en" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt" default="default" />
-<track kind="subtitles" label="Espagnol" srclang="es" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt" />
-<track kind="subtitles" label="Français" srclang="fr" src="/server/banners/escape-to-freedom_fr.vtt" />
-<track kind="subtitles" label="Chinois" srclang="zh" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm"
+  type="video/webm" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"
+  type="video/ogg" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"
+  type="video/mp4" />
+<track kind="subtitles" label="Anglais" srclang="en"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt"
+  default="default" />
+<track kind="subtitles" label="Tchèque" srclang="cs"
+  src="/server/banners/escape-to-freedom_cs.vtt" />
+<track kind="subtitles" label="Espagnol" srclang="es"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt"
+/>
+<track kind="subtitles" label="Français" srclang="fr"
+  src="/server/banners/escape-to-freedom_fr.vtt" />
+<track kind="subtitles" label="Chinois" srclang="zh"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt"
+/>
 </video>
 </div>
 
@@ -277,15 +283,12 @@ plus sur GNU, voir ci-dessous</a>.</p>
 <div class="screenshot">
 
  <!--#if expr="$DISTRO = dragora" -->
-<a href="/distros/screenshots/dragora-ice.png"><img
+<a href="/distros/screenshots/dragora-tde.jpg"><img
    width="512" height="288"
-   src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[Capture d'écran de Dragora&nbsp;3.0-beta1 avec le gestionnaire de
-fenêtres IceWM]&nbsp;" /></a>
-<p><small><a
-href="https://dragora.org/en/index.html">Dragora&nbsp;3.0-beta1</a> avec un
-gestionnaire de fenêtres <a href="https://ice-wm.org/">IceWM</a>
-personnalisé</small></p>
+   src="/distros/screenshots/dragora-tde-medium.jpg"
+   alt="&nbsp;[Capture d'écran de Dragora 3.0-beta2 avec le bureau TDE]&nbsp;" /></a>
+<p><small><a href="https://dragora.org/index.html">Dragora&nbsp;3.0-beta2</a>
+avec le <a href="https://www.trinitydesktop.org/">bureau TDE</a></small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
@@ -345,10 +348,9 @@ href="https://www.libreoffice.org/">LibreOffice</a></small></p>
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
    width="128" height="72"
-   src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[Capture d'écran de Dragora&nbsp;3.0-beta1 avec le gestionnaire de
-fenêtres IceWM]&nbsp;" /></a>
-  <p><small>Dragora / IceWM</small></p>
+   src="/distros/screenshots/dragora-tde-thumb.jpg"
+   alt="&nbsp;[Capture d'écran de Dragora 3.0-beta2 avec le bureau TDE]&nbsp;" /></a>
+  <p><small>Dragora / TDE</small></p>
  </div>
 
  <div>
@@ -483,13 +485,11 @@ développer parce que c'est un projet technique intéressant.</p>
      src="/graphics/snowflake-purple.png" 
      alt="Aidez les gens à contourner la censure. Opérez un proxy Snowflake." /></a></p>
 
-<div id="franklin" class="emph-box color1">
-<blockquote>
-<p><i>Puisque nous apprécions les grands avantages que nous procurent les
-inventions des autres, nous devrions nous réjouir de l'opportunité de servir
-les autres par chacune de nos inventions, et ceci nous devrions le faire
-librement et généreusement.</i><br /> &mdash; Benjamin Franklin</p> 
-</blockquote> 
+<div id="giving-guide" class="emph-box color1">
+<p>Cette année, <a
+href="https://www.fsf.org/blogs/community/2024-ethical-tech-giving-guide">offrez
+la liberté</a>. <strong><a href="https://www.fsf.org/givingguide/v14/">Guide
+des cadeaux technologiques éthiques</a></strong></p>
 </div>
 
 <div id="kind-comm" class="emph-box color2">
@@ -554,7 +554,9 @@ Ceux-ci sont tous à la recherche d'un repreneur :</strong></p>
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
 href="/software/halifax/">halifax</a>, <a
-href="/software/quickthreads/">quickthreads</a></li>
+href="/software/quickthreads/">quickthreads</a>, <a
+href="/software/guile-sdl/">guile-sdl</a>, <a
+href="/software/superopt/">superopt</a></li>
 </ul>
 
 <p>Et ceux-ci sont à la recherche d'un comainteneur :</p>
@@ -655,7 +657,7 @@ les infos nécessaires.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2023 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-2024 Free Software Foundation, Inc.</p>
 
 <p>Cette page peut être utilisée suivant les conditions de la licence <a
 rel="license"
@@ -668,12 +670,12 @@ Commons attribution, pas de modification, 4.0 internationale (CC BY-ND
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
 Traduction : Cédric Corazza<br />Révision : <a
-href="mailto:trad-gnu&#64;april.org">trad-gnu&#64;april.org</a></div>
+href="mailto:trad-gnu@april.org">trad-gnu@april.org</a></div>
 
 <p class="unprintable"><!-- timestamp start -->
-Dernière mise à jour :
+Dernière mise à jour :
 
-$Date: 2023/04/18 16:29:46 $
+$Date: 2024/11/30 14:02:05 $
 
 <!-- timestamp end -->
 </p>

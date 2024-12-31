@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/header.zh-cn.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.99 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
@@ -9,7 +9,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="trisquel"
+<!--#set var="DISTRO" value="dragora"
 -->
 <!--#endif -->
 
@@ -213,15 +213,6 @@ video track a[href] { color: white; }
 <!--#include virtual="/server/banner.zh-cn.html" -->
 <p class="no-display">GNU 是唯一一个专门为用户的自由而设计的操作系统。GNU 是什么，何种自由受到威胁？</p>
 
-<p>
-  <a href="/gnu40/">
-  <img style="display: block;
-              max-width: 95%; max-height: 6.5em;
-              margin-left: auto; margin-right: auto;"
-       src="/gnu40/GNU40_HM_banner.png"
-       alt="GNU 40 周年庆黑客大会"/></a>
-</p>
-
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.zh-cn.html" -->
 <div id="home">
@@ -229,17 +220,32 @@ video track a[href] { color: white; }
 
 <div style="margin: 2.3em auto 0" class="c">
 
-<!--#comment text="Please change the URLs of embedded resources from
-https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
+<!-- Please change the URLs of embedded resources from
+https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684) -->
 <video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"  type="video/mp4" />
-<track kind="subtitles" label="English" srclang="en" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt" default="default" />
-<track kind="subtitles" label="Spanish" srclang="es" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt" />
-<track kind="subtitles" label="French" srclang="fr" src="/server/banners/escape-to-freedom_fr.vtt" />
-<track kind="subtitles" label="中文" srclang="zh" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm"
+  type="video/webm" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"
+  type="video/ogg" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"
+  type="video/mp4" />
+<track kind="subtitles" label="English" srclang="en"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt"
+  default="default" />
+<track kind="subtitles" label="Czech" srclang="cs"
+  src="/server/banners/escape-to-freedom_cs.vtt" />
+<track kind="subtitles" label="Spanish" srclang="es"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt"
+/>
+<track kind="subtitles" label="French" srclang="fr"
+  src="/server/banners/escape-to-freedom_fr.vtt" />
+<track kind="subtitles" label="中文" srclang="zh"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt"
+/>
 </video>
 </div>
 
@@ -267,10 +273,10 @@ FSF 的视频</a></p>
  <!--#if expr="$DISTRO = dragora" -->
 <a href="/distros/screenshots/dragora-ice.png"><img
    width="512" height="288"
-   src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[带有 IceWM 窗口管理器的 Dragora&nbsp;3.0-beta1 截图]&nbsp;" /></a>
-<p><small>带有自定义 <a href="https://ice-wm.org/">IceWM</a> 窗口管理器的 <a
-href="https://dragora.org/en/index.html"> Dragora&nbsp;3.0-beta1</a></small></p>
+   src="/distros/screenshots/dragora-tde-medium.jpg"
+   alt="&nbsp;[带有 TDE 桌面的 Dragora&nbsp;3.0-beta2 发行版截图]&nbsp;" /></a>
+<p><small><a href="https://dragora.org/index.html">Dragora&nbsp;3.0-beta2</a>
+发行版，带有 <a href="https://www.trinitydesktop.org/">TDE</a> 桌面</small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
@@ -326,9 +332,9 @@ href="https://www.libreoffice.org/">LibreOffice</a> 套件的一部分。</small
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
    width="128" height="72"
-   src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[带有 IceWM 窗口管理器的 Dragora&nbsp;3.0-beta1 截图]&nbsp;" /></a>
-  <p><small>Dragora / IceWM</small></p>
+   src="/distros/screenshots/dragora-tde-thumb.jpg"
+   alt="&nbsp;[带有 TDE 桌面的 Dragora&nbsp;3.0-beta2 发行版截图]&nbsp;" /></a>
+  <p><small>Dragora / TDE</small></p>
  </div>
 
  <div>
@@ -432,10 +438,10 @@ Linux）。志愿者们仍在继续开发 Hurd，因为它是一个有趣的技�
      src="/graphics/snowflake-purple.png" 
      alt="请安装 Snowflake！让大家绕过审查。" /></a></p>
 
-<div id="franklin" class="emph-box color1">
-<blockquote>
-<p><i>正如我们享受他人的发明带来的巨大便利一样，我们也应该乐于有机会让自己的发明为他人服务，而且我们应该免费并慷慨地这么做。</i><br /> &mdash;&mdash;本杰明・富兰克林</p> 
-</blockquote> 
+<div id="giving-guide" class="emph-box color1">
+<p>今年，<a
+href="https://www.fsf.org/blogs/community/2024-ethical-tech-giving-guide">请选择自由作为礼物</a>。<strong><a
+href="https://www.fsf.org/givingguide/v14/">有道德的科技礼物馈赠指南</a></strong></p>
 </div>
 
 <div id="kind-comm" class="emph-box color2">
@@ -493,7 +499,9 @@ href="//www.fsf.org/campaigns/priority-projects/">长期高优先级项目</a>
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
 href="/software/halifax/">halifax</a>, <a
-href="/software/quickthreads/">quickthreads</a></li>
+href="/software/quickthreads/">quickthreads</a>, <a
+href="/software/guile-sdl/">guile-sdl</a>, <a
+href="/software/superopt/">superopt</a></li>
 </ul>
 
 <p>还有，以下软件包在寻找协同维护人员：</p>
@@ -553,7 +561,7 @@ href="https://www.fsfla.org/">拉美</a> 和 <a href="https://fsf.org.in/">印�
 
 <p id="ContactInfo">请将对FSF&amp;GNU的一般询问发送到<a
 href="mailto:gnu@gnu.org">&lt;gnu@gnu.org&gt;</a>。还有一些其他联系FSF的<a
-href="/contact/">方式</a>。关于链接错误和”其他更正或建议“请发信到<a
+href="/contact/">方式</a>。关于链接错误和&ldquo;其他更正或建议&rdquo;请发信到<a
 href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>。</p>
 
 <p>
@@ -592,7 +600,7 @@ href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>。</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-2023 <a href="http://www.fsf.org">Free Software
+<p>Copyright &copy; 1996-2024 <a href="http://www.fsf.org">Free Software
 Foundation</a>, Inc.</p>
 
 <p>本页面使用<a rel="license"
@@ -605,12 +613,12 @@ Attribution-NoDerivatives 4.0 International License</a>授权。</p>
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
 <b>翻译</b>：李凡希，2010。<br></br>
 <b>翻译团队</b>：<a rel="team"
-href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017-2023。</div>
+href="https://savannah.gnu.org/projects/www-zh-cn/">&lt;CTT&gt;</a>，2017-2024。</div>
 
 <p class="unprintable"><!-- timestamp start -->
 最后更新：
 
-$Date: 2023/04/18 00:29:37 $
+$Date: 2024/12/02 06:30:30 $
 
 <!-- timestamp end -->
 </p>

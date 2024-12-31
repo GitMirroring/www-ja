@@ -1,5 +1,5 @@
 <!--#include virtual="/server/header.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <title>Webmastering Guidelines - GNU Project - Free Software Foundation</title>
 <style type="text/css"><!--
@@ -9,6 +9,8 @@
   .toc > ul > li { list-style-type: none; font-weight: bold; }
   .emph-box { margin: .7em 0; }
   .emph-box code, .emph-box kbd, .emph-box samp { padding: 0; }
+  .good { color: #005f5f; }
+  .bad { color: #960400; }
 @media (min-width: 55em) {
   .columns { column-count: 2; width: 100%; }
   .toc > ul > li { display: inline-block; width: 95%; }
@@ -79,6 +81,7 @@ href="/server/standards/webmaster-quiz.html">GNU webmaster quiz</a>.</em></p>
       <li><a href="#allgnupkgs">Updating info in GNU package lists</a></li>
       <li><a href="#planet">Planet GNU</a></li>
     </ul></li>
+  <li><a href="#log-msg">Log Messages</a></li>  
   <li><a href="/server/standards/gnu-website-guidelines.html#pollinking">
   Linking Criteria</a></li>
   <li><a href="/server/standards/gnu-website-guidelines.html#repo">
@@ -128,21 +131,33 @@ However, if you noticed that something has been pending for more than a
 few days, it is good to ask the www-discuss list: &ldquo;Can someone teach
 me how to handle messages like this?&rdquo;</p>
 
-<p>As a general rule, things like this are always okay to do:</p>
+<p>Requests that are OK to do:</p>
 
 <ul>
   <li>Fix typos, misspellings, <a href="#deadlink">broken links</a>, and
-       the like in the www repository (English pages only).</li>
-  <li>Requests from Richard Stallman (RMS) &lt;rms@gnu.org&gt;,
-       John Sullivan &lt;johns@gnu.org&gt;,
-       or anyone else at the FSF Distribution Office.</li>
-  <li>Requests from one of the maintainers of a software package to change
-       something on web pages about that software package, if it does not
-       seem to conflict with any other webmastering policies.</li>
+      the like in the www repository (<em>English pages only</em>).</li>
   <li>Take on one of the <a href="/server/tasks.html">tasks</a> we need
-       done for this <a href="/server/server.html">web server</a>.
-       Cleaning up that task list would also be appreciated.
-       Please inform the www-discuss list if you take a task.</li>
+      done for this <a href="/server/server.html">web server</a>.
+      Cleaning up that task list would also be appreciated.
+      Please inform the www-discuss@gnu.org mailing list
+      if you take on a task.</li>
+  <li>Requests from one of the maintainers of a software package to
+      change something on web pages about that software package, if
+      it does not seem to conflict with any other webmastering
+      policies.</li>
+  <li>Requests from the Chief GNUisance (Richard Stallman,
+      &lt;rms@gnu.org&gt;) should be followed, though webmasters who
+      see  a possible problem in one can raise that issue.</li>
+  <li>Some FSF staff routinely send certain kinds of requests to the GNU
+      webmasters.  These should in general be followed, though
+      webmasters who see a possible problem in one can raise that
+      issue.</li>
+  <li>Unusual, sensitive or problematical requests, and requests that
+      raise policy issues, call for a discussion among the senior
+      webmasters. They should escalate policy issues to the Chief
+      GNUisance when necessary.  For requests from FSF staff, the senior
+      webmasters can resolve practical issues with them or escalate if
+      necessary.</li>
 </ul>
 
 <p>Sometimes people send mails asking us to make links to different
@@ -164,6 +179,11 @@ nonfree programs.</p>
 CSS formatting, layout, tagging, or other such wide-ranging things.
 Before doing anything like this, please consult the www-discuss list.</p>
 
+<p>Do not commit changes to files related to translations
+(<code>/licenses/translation.html</code>,
+<code>/server/standards/README.translations.html</code>, among others)
+without previous approval by the GNU Translation Managers <a
+href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.</p> 
 
 <h4 id="organization">Webmaster organization</h4>
 
@@ -224,7 +244,7 @@ this, just mail www-discuss.</p>
 
 <p>To see open tickets, visit <a href="//rt.gnu.org/">rt.gnu.org</a>
 and log in with your assigned RT username/password.  (If you don't
-have one, email www-discuss.)  There will be a link to the <i>webmasters</i>
+have one, email chief-webmaster.)  There will be a link to the <i>webmasters</i>
 queue (among lots of other things) on your RT home page.  Once you see
 the list, clicking on the subject link will open the ticket.</p>
 
@@ -277,10 +297,13 @@ other recipients, and one of the other recipients sends a reply that
 includes us&mdash;each such reply will (unfortunately) start a new
 ticket.</li>
 
-<li>If the message needs to be dealt with by another group, such as
-<i>web-translators</i>, <i>sysadmin</i>, <i>licensing</i> or
-<i>audio-video</i>, move it to the
-corresponding queue or otherwise forward it (check the <a
+<li id="rtmoving">If the message needs to be dealt with by another group, 
+such as <i>web-translators</i>, <i>sysadmin</i>, <i>licensing</i> or
+<i>audio-video</i>, <strong>write a comment</strong> in the ticket to 
+say you are moving it and to provide any other information relevant to 
+the receiving queue; then move it to the corresponding queue. The 
+ticket's queue can be changed under the &ldquo;Basics&rdquo; menu item. 
+Otherwise forward it (check the <a 
 href="#rtmisdirected">specific directions for redirecting tickets</a>).</li>
 
 <li>If the message is an application to become a GNU webmaster, and if you are 
@@ -435,13 +458,12 @@ ticket open, and email the www-discuss list.</p>
 
 <h4 id="rtmisdirected">RT - misdirected tickets</h4>
 
-<p>Sometimes people send mail to webmasters which is best handled
-elsewhere.  When this happens, you can do one of two things: redirect
-the ticket within RT, or forward it in regular email.</p>
+<p>Sometimes people send mail to &lt;webmasters@gnu.org&gt; which is 
+best handled elsewhere.  When this happens, you can do one of two 
+things:</p>
 
-<p>If there's an RT queue which is appropriate for the ticket, move it
-there.  The ticket's queue can be changed under the &ldquo;Basics&rdquo;
-menu item.</p>
+<p>1. If there's an RT queue which is appropriate for the ticket, 
+<a href="#rtmoving">move</a> it there.</p>
 
 <ul class="para">
 <li>Move tickets about a new or existing translation of a gnu.org web page
@@ -480,7 +502,8 @@ menu item.</p>
     href="//savannah.gnu.org/maintenance/NotSavannahAdmins/">
     Savannah documentation</a>.</li>
 
-<li>Move tickets about licensing to the <i>licensing</i> queue.</li>
+<li>Move tickets about licenses or copyright issues to the 
+    <i>licensing</i> queue.</li>
 
 <li>Move tickets about accounts to the <i>accounts</i> queue.</li>
 
@@ -504,13 +527,17 @@ menu item.</p>
     moved to the <i>info</i> queue.</li>
 </ul>
 
-<p>It's nice to notify a queue's watchers when a misdirected ticket is
-moved; RT doesn't provide automatic notification.  You can do this by
-sending mail to &lt;<var>queuename</var>-comment@gnu.org&gt; with the original subject
-line.  Just a terse message &ldquo;Moved ticket <var>1234</var> to your queue&rdquo;
-suffices.</p>
+<p>When a misdirected ticket is moved, it's good practice to notify the 
+watchers of both queues: the queue <em>from</em> which the ticket is 
+being moved, and the one <em>to</em> which it is being moved (RT doesn't 
+provide automatic notification). You can notify both queues 
+simultaneously by writing a comment in the ticket using the RT web 
+interface, or by sending mail to 
+&lt;<var>queuename</var>-comment@gnu.org&gt; with the original subject
+line.  Just a terse message &ldquo;Moved ticket <var>1234</var> to your 
+queue&rdquo; suffices.</p>
 
-<p>If there isn't an appropriate RT queue, forward the mail to the
+<p>2. If there isn't an appropriate RT queue, forward the mail to the
 appropriate party, and make a comment indicating that you did so
 (perhaps resolving it, if appropriate).  It is usually best not to do
 this via the RT cc mechanism.  Instead, forward the message in normal
@@ -664,6 +691,11 @@ web repository by registering their project with Savannah.  (In
 the past, they provided webmasters with pages to install
 on the site, but that is no longer the best procedure.)</p>
 
+<p>The official home page for GNU packages should be on 
+<code>www.gnu.org</code>, specifically in <code>/software/PROGRAMNAME</code>.
+Sometimes those pages do not exist or they are obsolete. Webmasters are 
+expected to help build or update the pages if the maintainer asks.</p>
+
 <p>You do have the technical permission to check out any GNU (or non-GNU) 
 web repository from Savannah and commit changes.  However, package
 maintainers are responsible for their own pages, and thus you should not
@@ -731,6 +763,11 @@ you're told that adding the link is acceptable, do so.  If the link
 fails to meet the linking criteria, thank the original requestor for
 their suggestion and explain that we don't feel the link is most
 appropriate for our site.</li>
+
+<li>If we can link to an older version of XYZ and we can't link to newer 
+versions, we consider the versions separately. We link to the best version 
+we CAN link to if it is better than no version. That is what we do for 
+programs too&mdash;and have done for decades.</li>
 </ul>
 
 
@@ -793,10 +830,15 @@ action.</p>
   <li>Edit the file <code>/prep/FTP</code> (in CVS); it's plain text, not HTML.
   (Don't list ftp URLs: this protocol is being phased out.)</li>
   <li>Run <kbd>make</kbd> in the <code>/prep</code> subdirectory.</li>
+  <li>If the answer to the question of whether the site can also be a source 
+  for other mirrors is affirmative, then add the rsync URL to those listed in 
+  <a href="/server/mirror.html">mirror.html</a> under 
+  &ldquo;Mirroring the GNU FTP server&rdquo; and/or 
+  &ldquo;Mirroring the GNU Alpha release server,&rdquo; as applicable.</li>
   <li><kbd>cvs commit</kbd> both files <code>FTP</code> and
-  <code>ftp.html</code>. In the commit log message,
-  include the name of the mirror and its location, and the RT number if
-  there is one.</li>
+  <code>ftp.html</code>, as well as <code>mirror.html</code> if applicable. 
+  In the commit log message, include the name of the mirror and its location, 
+  and the RT number if there is one.</li>
   <li>Update the file <code>/gd/gnuorg/web/FTP.contacts</code> on Fencepost,
   keeping the pattern as explained at the beginning of the file.</li>
   <li>See next entry about the status of mirrors.</li>
@@ -900,6 +942,10 @@ errors, or problems in HTML formatting&mdash;are not documented here.</p>
     are automatically generated.</li>
 
   <li>Do not post a ThankGNU for Google Matching Gifts.</li>
+
+  <li>Do not post a ThankGNU for donations which have "Anonymous"
+  listed as a name.  Donations listing "Anonymous, in memory of X" or
+  "Anonymous on behalf of X," etc., are fine to include.</li>
 
   <li>If you need to make a change to an existing entry on the site,
   be sure to let the FSF campaigns staff know about it by writing to
@@ -1093,6 +1139,29 @@ run, which starts at minute 25 of every hour.</p>
 <p>More information can be found on Savannah's
 <a href="//savannah.gnu.org/maintenance/UsingGit/">Using Git page</a>.</p>
 
+<h4 id="log-msg">Log Messages</h4>
+
+<p>It's important to write good commit log messages to help project 
+members and future generations <em>find</em> specific changes in a given 
+file and <em>understand</em> why your changes were made.</p>
+
+<div class="important">
+<ul>
+<li>Without being excessively verbose, log messages should describe as
+clearly as possible the nature of the commit.<br />
+<span class="good">Good: <code>Update link to <var>XYZ</var>.</code></span><br />
+<span class="bad">Bad: <code><del>Update a link.</del></code></span></li>
+
+<li>Always include a reference to any related RT tickets and/or mailing 
+lists discussions. If no such reference exists, mention the name of the 
+person(s) who authorized the change.</li>
+
+<li>For dates, we use either the American-style notation 
+(Sept.&nbsp;27,&nbsp;2023) or the ISO 8601 international standard 
+format (2023-09-27).</li>
+</ul>
+</div>
+
 </div><!-- for id="content", starts in the include above -->
 <!--#include virtual="/server/footer.html" -->
 <div id="footer" role="contentinfo">
@@ -1128,7 +1197,7 @@ of other www.gnu.org pages.</p>
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
 
-<p>Copyright &copy; 2015, 2017, 2018, 2019, 2020, 2021, 2022 Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 Free Software Foundation, Inc.</p>
 
 <p>This page is licensed under a <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/">Creative
@@ -1138,7 +1207,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>.</p>
 
 <p class="unprintable">Updated:
 <!-- timestamp start -->
-$Date: 2022/11/22 15:56:40 $
+$Date: 2024/04/18 09:04:32 $
 <!-- timestamp end -->
 </p>
 </div>

@@ -1,5 +1,5 @@
 #!/bin/bash
-# $Id: mkspotlight,v 1.7 2018/12/27 02:27:24 mikegerwitz Exp $
+# $Id: mkspotlight,v 1.8 2024/01/30 02:44:20 bandali Exp $
 # Spotlight generation script
 #
 #  Copyright (C) 2018 Mike Gerwitz
@@ -120,14 +120,16 @@ make-markdown()
   make -f "$makefile" markdown
 
   # locate the markdown file
-  local -r md=spotlight/spotlight-"$( date +%Y-%m-%d )".md
+  local -r md=spotlight/gnu-spotlight-"$( date +%Y-%m-%d )".md
 
   test -f "$md" || fail 'error: missing spotlight/*.md output'
 
   # some common replacements, to be added to over time (maybe extract into
   # its own file for maintenance)
   sed -i 's#software/tack#software/ncurses#;
-          s#software/gnuhealth-client#software/health#' \
+          s#software/glibc#software/libc#;
+          s#software/gnuhealth-client#software/health#;
+          s#software/mygnuhealth#software/health#' \
       "$md"
 
   # manually edit final file

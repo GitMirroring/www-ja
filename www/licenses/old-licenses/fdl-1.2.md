@@ -1,14 +1,14 @@
-### GNU Free Documentation License
+# GNU Free Documentation License
 
 Version 1.2, November 2002
 
       Copyright (C) 2000,2001,2002  Free Software Foundation, Inc.
-      51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+      <https://fsf.org/>
       
       Everyone is permitted to copy and distribute verbatim copies
       of this license document, but changing it is not allowed.
 
-**0. PREAMBLE**
+## 0. PREAMBLE
 
 The purpose of this License is to make a manual, textbook, or other
 functional and useful document "free" in the sense of freedom: to
@@ -31,7 +31,7 @@ can be used for any textual work, regardless of subject matter or
 whether it is published as a printed book. We recommend this License
 principally for works whose purpose is instruction or reference.
 
-**1. APPLICABILITY AND DEFINITIONS**
+## 1. APPLICABILITY AND DEFINITIONS
 
 This License applies to any manual or other work, in any medium, that
 contains a notice placed by the copyright holder saying it can be
@@ -117,7 +117,7 @@ License, but only as regards disclaiming warranties: any other
 implication that these Warranty Disclaimers may have is void and has
 no effect on the meaning of this License.
 
-**2. VERBATIM COPYING**
+## 2. VERBATIM COPYING
 
 You may copy and distribute the Document in any medium, either
 commercially or noncommercially, provided that this License, the
@@ -132,7 +132,7 @@ number of copies you must also follow the conditions in section 3.
 You may also lend copies, under the same conditions stated above, and
 you may publicly display copies.
 
-**3. COPYING IN QUANTITY**
+## 3. COPYING IN QUANTITY
 
 If you publish printed copies (or copies in media that commonly have
 printed covers) of the Document, numbering more than 100, and the
@@ -170,7 +170,7 @@ Document well before redistributing any large number of copies, to
 give them a chance to provide you with an updated version of the
 Document.
 
-**4. MODIFICATIONS**
+## 4. MODIFICATIONS
 
 You may copy and distribute a Modified Version of the Document under
 the conditions of sections 2 and 3 above, provided that you release
@@ -259,7 +259,7 @@ The author(s) and publisher(s) of the Document do not by this License
 give permission to use their names for publicity for or to assert or
 imply endorsement of any Modified Version.
 
-**5. COMBINING DOCUMENTS**
+## 5. COMBINING DOCUMENTS
 
 You may combine the Document with other documents released under this
 License, under the terms defined in section 4 above for modified
@@ -283,7 +283,7 @@ in the various original documents, forming one section Entitled
 and any sections Entitled "Dedications". You must delete all sections
 Entitled "Endorsements."
 
-**6. COLLECTIONS OF DOCUMENTS**
+## 6. COLLECTIONS OF DOCUMENTS
 
 You may make a collection consisting of the Document and other
 documents released under this License, and replace the individual
@@ -298,7 +298,7 @@ copy of this License into the extracted document, and follow this
 License in all other respects regarding verbatim copying of that
 document.
 
-**7. AGGREGATION WITH INDEPENDENT WORKS**
+## 7. AGGREGATION WITH INDEPENDENT WORKS
 
 A compilation of the Document or its derivatives with other separate
 and independent documents or works, in or on a volume of a storage or
@@ -317,7 +317,7 @@ electronic equivalent of covers if the Document is in electronic form.
 Otherwise they must appear on printed covers that bracket the whole
 aggregate.
 
-**8. TRANSLATION**
+## 8. TRANSLATION
 
 Translation is considered a kind of modification, so you may
 distribute translations of the Document under the terms of section 4.
@@ -337,7 +337,7 @@ If a section in the Document is Entitled "Acknowledgements",
 its Title (section 1) will typically require changing the actual
 title.
 
-**9. TERMINATION**
+## 9. TERMINATION
 
 You may not copy, modify, sublicense, or distribute the Document
 except as expressly provided for under this License. Any other attempt
@@ -347,7 +347,7 @@ parties who have received copies, or rights, from you under this
 License will not have their licenses terminated so long as such
 parties remain in full compliance.
 
-**10. FUTURE REVISIONS OF THIS LICENSE**
+## 10. FUTURE REVISIONS OF THIS LICENSE
 
 The Free Software Foundation may publish new, revised versions of the
 GNU Free Documentation License from time to time. Such new versions
@@ -364,7 +364,7 @@ Free Software Foundation. If the Document does not specify a version
 number of this License, you may choose any version ever published (not
 as a draft) by the Free Software Foundation.
 
-### [How to use this License for your documents]()
+## How to use this License for your documents
 
 To use this License in a document you have written, include a copy of
 the License in the document and put the following copyright and

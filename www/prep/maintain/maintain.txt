@@ -23,56 +23,60 @@ Version
   6.8 Crediting Authors
 7 Cleaning Up Changes
 8 Platforms to Support
-9 Dealing With Mail
-  9.1 Standard Mailing Lists
-  9.2 Creating Mailing Lists
-  9.3 Replying to Mail
-10 Recording Old Versions
-11 Distributions
-  11.1 Distribution tar Files
-  11.2 Distribution Patches
-  11.3 Binary Distribution for Nonfree Platforms
-  11.4 Distribution on ‘ftp.gnu.org’
-  11.5 Test Releases
-  11.6 Automated FTP Uploads
-    11.6.1 Automated Upload Registration
-    11.6.2 Automated Upload Procedure
-    11.6.3 FTP Upload Release File Triplet
-    11.6.4 FTP Upload Directive File
-    11.6.5 FTP Upload Directory Trees
-    11.6.6 FTP Upload File Replacement
-    11.6.7 FTP Upload Standalone Directives
-    11.6.8 FTP Upload Directive File - v1.1
-    11.6.9 FTP Upload Directive File - v1.0
-  11.7 Announcing Releases
-12 Web Pages
-  12.1 Hosting for Web Pages
-  12.2 Freedom for Web Pages
-  12.3 Manuals on Web Pages
-    12.3.1 Invoking ‘gendocs.sh’
-  12.4 CVS Keywords in Web Pages
-13 Ethical and Philosophical Consideration
-14 Humor and GNU
-15 Other Politics
-16 Terminology Issues
-  16.1 Free Software and Open Source
-  16.2 GNU and Linux
-17 Interviews and Speeches
-18 Hosting
-19 Donations
-20 Free Software Directory
-21 Using the Proofreaders List
-Appendix A GNU Free Documentation License
+9 Patches Not to Accept
+  9.1 Don’t Install a Feature Till It Works on GNU
+  9.2 Interoperation with Nonfree Applications
+  9.3 Uninstalled Code in Repo
+10 Dealing With Mail
+  10.1 Standard Mailing Lists
+  10.2 Creating Mailing Lists
+  10.3 Replying to Mail
+11 Recording Old Versions
+12 Distributions
+  12.1 Distribution tar Files
+  12.2 Distribution Patches
+  12.3 Binary Distribution for Nonfree Platforms
+  12.4 Distribution on ‘ftp.gnu.org’
+  12.5 Test Releases
+  12.6 Automated FTP Uploads
+    12.6.1 Automated Upload Registration
+    12.6.2 Automated Upload Procedure
+    12.6.3 FTP Upload Release File Triplet
+    12.6.4 FTP Upload Directive File
+    12.6.5 FTP Upload Directory Trees
+    12.6.6 FTP Upload File Replacement
+    12.6.7 FTP Upload Standalone Directives
+    12.6.8 FTP Upload Directive File - v1.1
+    12.6.9 FTP Upload Directive File - v1.0
+  12.7 Announcing Releases
+13 Web Pages
+  13.1 Hosting for Web Pages
+  13.2 Freedom for Web Pages
+  13.3 Manuals on Web Pages
+    13.3.1 Invoking ‘gendocs.sh’
+  13.4 CVS Keywords in Web Pages
+14 Ethical and Philosophical Consideration
+15 Humor and GNU
+16 Other Politics
+17 Terminology Issues
+  17.1 Free Software and Open Source
+  17.2 GNU and Linux
+18 Interviews and Speeches
+19 Hosting
+20 Donations
+21 Free Software Directory
+22 Using the Proofreaders List
+Appendix A Suggested Responses
+Appendix B GNU Free Documentation License
 Index
 Version
 *******
 
-Information for maintainers of GNU software, last updated April 24,
-2020.
+Information for maintainers of GNU software, last updated June 8, 2023.
 
    Copyright © 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000,
 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012,
-2013, 2014, 2015, 2016, 2017, 2019 Free Software Foundation, Inc.
+2013, 2014, 2015, 2016, 2017, 2019, 2022 Free Software Foundation, Inc.
 
    Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -121,8 +125,8 @@ gender.  For example, “Person placed per new program under the GNU GPL,
 to maintain freedom for all users of per work, and this way perse knows
 perse has done the right thing.”
 
-   This release of the GNU Maintainer Information was last updated April
-24, 2020.
+   This release of the GNU Maintainer Information was last updated June
+8, 2023.
 
 2 Getting Help
 **************
@@ -701,7 +705,7 @@ optional.
 
 Every nontrivial file needs a license notice as well as the copyright
 notice.  (Without a license notice giving permission to copy and change
-the file, the file is non-free.)
+the file, the file is nonfree.)
 
    The package itself should contain a full copy of GPL in plain text
 (conventionally in a file named ‘COPYING’) and the GNU Free
@@ -1026,29 +1030,35 @@ and Conventions: (elisp)Tips.).
 **********************
 
 Most GNU packages run on a wide range of platforms.  These platforms are
-not equally important.
+not equally important.  The most important platforms for a GNU package
+to support are the free variants of the GNU operating system, regardless
+of which kernel it uses.
 
-   The most important platforms for a GNU package to support are GNU and
-GNU/Linux.  Developing the GNU operating system is the whole point of
-the GNU Project; a GNU package exists to make the whole GNU system more
-powerful.  So please keep that goal in mind and let it shape your work.
-For instance, every new feature you add should work on GNU, and
-GNU/Linux if possible too.  If a new feature only runs on GNU and
-GNU/Linux, it could still be acceptable.  However, a feature that runs
-only on other systems and not on GNU or GNU/Linux makes no sense in a
-GNU package.
+   The GNU Project’s practical work is developing the GNU operating
+system; a GNU package should make the whole GNU system more powerful and
+encourage people to switch to that system.
+
+   Please keep those goals in mind in your work.  For instance, every
+new feature you add should work on GNU. If a new feature runs only on
+GNU (for instance, on GNU/Linux), it is acceptable.  However, a feature
+that runs only on other systems, and not on GNU, would undermine the
+goal.
+
+   Therefore, please say no when asked to implement such a feature,
+citing these reasons, and ask the contributors to implement the feature
+for the GNU system as well.  *Note Patches Not to Accept::.
 
    You will naturally want to keep the program running on all the
 platforms it supports.  But you personally will not have access to most
-of these platforms—so how should you do it?
+of these platforms—so how should you handle them?
 
    Don’t worry about trying to get access to all of these platforms.
-Even if you did have access to all the platforms, it would be
-inefficient for you to test the program on each platform yourself.
-Instead, you should test the program on a few platforms, including GNU
-or GNU/Linux, and let the users test it on the other platforms.  You can
-do this through a pretest phase before the real release; when there is
-no reason to expect problems, in a package that is mostly portable, you
+Even if you did have access to all of them, it would be inefficient for
+you to test the program on each platform yourself.  Instead, you should
+test the program on a few platforms, including some free variants of
+GNU, and let the users test it on the other platforms.  You can do this
+through a pretest phase before the real release; when there is no reason
+to expect problems, especially in a package that is mostly portable, you
 can just make a release and let the users tell you if anything
 unportable was introduced.
 
@@ -1066,18 +1076,228 @@ to support an additional platform, you will probably want to install
 them, but you don’t have to.  If you feel the changes are complex and
 ugly, if you think that they will increase the burden of future
 maintenance, you can and should reject them.  This includes both free or
-mainly-free platforms such as OpenBSD, FreeBSD, and NetBSD, and non-free
+mainly-free platforms such as OpenBSD, FreeBSD, and NetBSD, and nonfree
 platforms such as Windows.
 
-9 Dealing With Mail
-*******************
+9 Patches Not to Accept
+***********************
+
+Maintaining a program includes receiving suggested patches from users
+and deciding which of them to install.  For the most part that is a
+matter of technical benefits and drawbacks, which you as maintainer will
+weigh and judge.
+
+   However, there are certain patches which have fundamental moral
+problems, so you should not accept them unless/until those problems are
+fixed.
+
+9.1 Don’t Install a Feature Till It Works on GNU
+================================================
+
+Please _don’t_ write or install code for features that would have worse
+or less functionality (or none) on the GNU system than on some non-GNU
+systems.
+
+   The primary purpose of any GNU program is to enhance the capability
+of the GNU system to give users freedom, so every feature of a GNU
+package should be usable and useful on free distributions of the GNU
+operating system (<https://www.gnu.org/distros/>).  For this purpose, a
+“feature” is an operation which does something substantially useful for
+the user and not the technical details of an implementation.  We explain
+this point further below.
+
+   A feature that functions only on, or functions better on, some
+non-GNU operating system would undermine that primary purpose; worse, it
+would promote that non-GNU system at the expense of GNU. Such a
+situation would work directly against the goal of liberating users from
+those systems, even though installing features that create such a
+situation would be seen as desirable in terms of the “open source”
+philosophy.
+
+   Since freedom in use of computing is the overall purpose, we need to
+aim clearly for that freedom.  We need to show with our practical
+decisions—and with our explanations of them—that we’re working for
+something deeper and more important than “better software” and “more
+convenience.” That will give users a chance to reflect about our reasons
+for taking a path different from what most programmers would do.  See
+<https://www.gnu.org/philosophy/open-source-misses-the-point.html>.
+
+   Therefore, when you as a GNU maintainer receive contributions of
+features that do not work on the GNU system, please explain this rule
+and why it is necessary.  Explain that we need all features in GNU
+packages to work properly on the GNU system, so that they potentiate
+each other and make the GNU system better.  Thus, the change should not
+be installed in its present form.
+
+   That doesn’t mean the change can’t be installed _ever_.  It could be
+installed later, if and when equally good support on the GNU system for
+the same feature can be installed at the same time.  Explaining this is
+a good opportunity to ask people to help write the code to support the
+feature on GNU. Also inform the contributor about resources to learn
+about how to support this feature on GNU, so perse could consider doing
+that job—or recruiting others to help.
+
+   If parts of the code are system-independent, and will do part of the
+job of supporting the feature on the GNU system, you can install them
+right away.  Or you can put them in the package repo without actually
+installing them, in a ‘wip-NAME’ branch.  Having them in the repository
+may help and encourage people to finish implementing the feature on GNU.
+
+   If you think it is very important, you can implement the support for
+that feature on the GNU system yourself.  If you think it is highly
+desirable to have that feature on GNU someday, you can make special
+arrangements to put the non-GNU system-specific code in the package repo
+but not install it—see *note Uninstalled Code in Repo::.
+
+   It is ok to implement or support a feature for non-GNU systems if the
+feature works at least as well on GNU, even if it is implemented
+differently on different systems, uses different system facilities in
+its implementation, or looks different to the user in some details.  It
+is ok to implement those little details, on each system, in the way that
+is convenient or conventional for making the features work.  The point
+is that the program and the feature should “run best on GNU.”
+
+   If system facilities on some other system provide, without any
+special application code, a feature not available on GNU, there is no
+need to do work to prevent it from functioning.  In that case, we should
+work to implement that feature in GNU.
+
+   We don’t consider the little details of interfaces to control or
+configure specific operations, or details of implementing operations, as
+“features.” Likewise, a system facility (including libraries that come
+with the system) is a means for implementing features but use of the
+facility is not in itself a feature.
+
+   For instance, a programming platform often offers an interface to
+control the computer or the operating system at a low level.  It is OK
+to support the feature of low-level control on a non-GNU system provided
+the package supports the same capabilities on the GNU system also, even
+if the details of how to invoke the feature vary from system to system.
+But do undertake to make the invocation of this feature consistent
+across systems, for the specific actions that are supported on multiple
+systems.
+
+   Features mainly for communicating with other users’ computers, or
+between computers not set up for tightly-coupled use as a group, are a
+different matter entirely.  A communication feature is truly “the same
+feature” as on GNU only if it interoperates with a free distribution of
+the GNU system—as, for instance, TCP/IP does.  Unportable,
+system-specific communication facilities for non-GNU systems are abuse
+of the community, so don’t install support for them.  This point also
+applies to file formats used for communication between programs, if
+there is ever an occasion to move those files between unrelated
+computers.  (Exception: it is admirable to write code to extract the
+user’s data from such a file, if you can do it.)
+
+   Finally, please be careful not to let installing or supporting
+system-specific code for non-GNU systems consume much of your own time.
+*Note GNU Coding Standards: (standards)System Portability.
+
+   Suppose people ask for support for feature F on some non-GNU system,
+and feature F does work on GNU. You can say yes if you wish, but you
+have no obligation to write or maintain that code.  You can tell them
+that it’s their responsibility to write it and maintain it.  If they
+write good clean code for it, you can approve its installation, but that
+doesn’t mean you or anyone else is obliged to support it.  If someday
+the code suffers from bitrot, you can delete it if users don’t fix it.
+
+   *Note Suggested Responses::, for some text you can use or adapt, if
+you like, to say no to these patches.  It aims to invite them to support
+the GNU system equally well in the new feature.  If there is no hope of
+that, just “No thanks” is enough.
+
+9.2 Interoperation with Nonfree Applications
+============================================
+
+It is quite usual to implement features in GNU programs to make them
+work conveniently with widely used nonfree tools and applications.  But
+there are situations where you should not implement cooperation with a
+nonfree program, which we can refer to here as ShackleMe.
+
+   • If ShackleMe is not well-known, reject the idea.  GNU packages
+     should not even _mention_ an obscure nonfree program (*note
+     (standards)References::).
+
+   • If ShackleMe imposes something particularly nasty or dangerous,
+     such as effective DRM or monopolistic file formats, you should
+     refuse to give it any specific support.  But don’t cripple general
+     features so that they refuse to work with ShackleMe; that would be
+     excessive.  It is ok to write code to extract the user’s data from
+     such files, if that is possible.
+
+   • If ShackleMe does not run on the GNU operating system, and there is
+     no comparable free program that people could use on the GNU system
+     to do the same job, special support for ShackleMe would be a
+     feature that works on non-GNU systems only.  Thus, you should
+     refuse to support it.  *Note Non-GNU-only Features::.
+
+   • If ShackleMe runs on GNU systems also, you can include support for
+     it if you wish, but you don’t have an obligation to include that,
+     let alone ever to _run_ it.  If you do include support for it, make
+     sure the support for communicating with it works as well on the GNU
+     system as it does on non-GNU systems.
+
+   • If there are free programs that can replace ShackleMe, or try to,
+     make sure your program works with them as well as it is reported to
+     work with ShackleMe, or better.
+
+   • You never have an obligation to write, install or maintain any sort
+     of support for a nonfree program.  If it is unmaintained and
+     breaks, and nobody else wants to maintain it you can delete it.
+     Don’t feel trapped into working on it!
+
+   *Note Suggested Responses::, for text you can use, if you wish, to
+state your refusal to support ShackleMe without equally good support for
+ShackleMe’s free competitors.  Its purpose is to invite the contributors
+to support those.  You can modify it as needed to fit the situation.
+
+9.3 Uninstalled Code in Repo
+============================
+
+When you want to put system-dependent code for a non-GNU feature into
+the package repository, without actually installing it, you need to make
+special arrangements with the GNU Project.
+
+   To do that, you write to <maintainers@gnu.org> and explain the
+feature, its dependance on some other system, and the obstacle that has
+prevented supporting it on GNU. They will make sure you understand the
+situation and the arrangements, and get your commitment to make the
+branch fade away later, in the proper way, if the feature goes
+unfinished.
+
+   Practically speaking, these special arrangements mean you put the
+code in the package repository in a “discouraged branch” to show it is
+_not_ installed, that you have no commitment to finish it, and that it
+might fade away.  Name the branch ‘ungnu-temp/NAME’.  (If that name
+doesn’t fit with the version control system you use, we will work out a
+solution.)
+
+   Put in the branch a ‘README’ file saying this:
+
+     This code partially implements the WHAT IS IT feature.  We can't
+     install it now because it needs to be finished, so that it runs on the
+     GNU system.
+
+     We invite you to write the missing code to implement this feature on
+     GNU, so we can install the feature.  Until then, this branch must not
+     be merged into any branch that might ever be released.
+
+     See the section "Don't Install a Feature Until It Works on GNU", in the
+     GNU Maintainer's Guide, for explanation of the reasons for this.
+
+   The discouraged branch “fades away” because you don’t merge in
+changes from the program’s trunk of development.  If the branch gets too
+obsolete to work at all, you simply delete it.
+
+10 Dealing With Mail
+********************
 
 This chapter describes setting up mailing lists for your package, and
 gives advice on how to handle bug reports and random requests once you
 have them.
 
-9.1 Standard Mailing Lists
-==========================
+10.1 Standard Mailing Lists
+===========================
 
 Once a program is in use, you will get bug reports for it.  Most GNU
 programs have their own special lists for sending bug reports.  The
@@ -1094,7 +1314,7 @@ move away from using <bug-gnu-utils>.
    *Note Replying to Mail::, for more about handling and tracking bug
 reports.
 
-   Some GNU programs with many users have another mailing list,
+   Some GNU programs with many users have a help list,
 ‘help-PACKAGE@gnu.org’, for people to ask other users for help.  If your
 program has many users, you should create such a list for it.  For a
 fairly new program, which doesn’t have a large user base yet, it is
@@ -1110,8 +1330,8 @@ reporting bugs appropriately.  The top-level ‘README’ file and/or
 ‘AUTHORS’ file are good places.  Mailing list information should also be
 included in the manual and the package web pages (*note Web Pages::).
 
-9.2 Creating Mailing Lists
-==========================
+10.2 Creating Mailing Lists
+===========================
 
 Using the web interface on ‘savannah.gnu.org’ is by far the easiest way
 to create normal mailing lists, managed through Mailman on the GNU mail
@@ -1128,7 +1348,7 @@ account there, please read
 and Resources::).
 
    But if you don’t want to learn how to do those things, you can ask
-<savannah-hackers@gnu.org> to help you.
+<new-mailing-list@gnu.org> to help you.
 
    You should moderate postings from non-subscribed addresses on your
 mailing lists, to prevent propagation of unwanted messages (“spam”) to
@@ -1144,8 +1364,8 @@ delay).  The Savannah mailing list page describes all the details.  You
 should still review the held messages in order to approve any that are
 real.
 
-9.3 Replying to Mail
-====================
+10.3 Replying to Mail
+=====================
 
 When you receive bug reports, keep in mind that bug reports are crucial
 for your work.  If you don’t know about problems, you cannot fix them.
@@ -1190,7 +1410,7 @@ Versions::), but please don’t fail to accept bugs by regular email as
 well—we don’t want to put up unnecessary barriers against users
 submitting reports.
 
-10 Recording Old Versions
+11 Recording Old Versions
 *************************
 
 It is very important to keep backup files of all source files of GNU.
@@ -1224,13 +1444,13 @@ place.
 very low-volume list to keep Savannah users informed of system upgrades,
 problems, and the like.
 
-11 Distributions
+12 Distributions
 ****************
 
 Please follow the GNU conventions when making GNU software
 distributions.
 
-11.1 Distribution tar Files
+12.1 Distribution tar Files
 ===========================
 
 All packages should provide tar files for the distribution of their
@@ -1262,7 +1482,7 @@ fails.
    Using Automake is a good way to take care of writing the ‘dist’
 target.
 
-11.2 Distribution Patches
+12.2 Distribution Patches
 =========================
 
 If the program is large, it is useful to make a set of diffs for each
@@ -1305,7 +1525,7 @@ For example, say this:
    It’s wise to test your patch by applying it to a copy of the old
 version, and checking that the result exactly matches the new version.
 
-11.3 Binary Distribution for Nonfree Platforms
+12.3 Binary Distribution for Nonfree Platforms
 ==============================================
 
 Some package maintainers release pre-compiled binaries for proprietary
@@ -1315,14 +1535,14 @@ Please do not let anyone make you feel you have an obligation to do
 this.
 
    If you distribute them, please inform their users prominently that
-those non-free platforms trample their freedom.  It is useful to refer
+those nonfree platforms trample their freedom.  It is useful to refer
 them to
 <https://www.gnu.org/philosophy/free-software-even-more-important.html>.
 You can say, “This program respects your freedom, but Windows does not.
 To have freedom, you need to stop using Windows and other software that
 denies your freedom.”
 
-11.4 Distribution on ‘ftp.gnu.org’
+12.4 Distribution on ‘ftp.gnu.org’
 ==================================
 
 We strongly recommend using ‘ftp.gnu.org’ to distribute official
@@ -1333,7 +1553,7 @@ is acceptable, provided it allows connections from anyone anywhere.
    *Note Automated FTP Uploads::, for the procedural details of putting
 new versions on ‘ftp.gnu.org’.
 
-11.5 Test Releases
+12.5 Test Releases
 ==================
 
 When you release a greatly changed new major version of a program, you
@@ -1383,7 +1603,7 @@ a tar file is the latest version.  People might look at the test release
 in this way and mistake it for the real release.  Therefore, always
 change the number when you release changed code.
 
-11.6 Automated FTP Uploads
+12.6 Automated FTP Uploads
 ==========================
 
 In order to upload new releases to ‘ftp.gnu.org’ or ‘alpha.gnu.org’, you
@@ -1394,31 +1614,18 @@ administrators.
    The general idea is that releases should be cryptographically signed
 before they are made publicly available.
 
-11.6.1 Automated Upload Registration
+12.6.1 Automated Upload Registration
 ------------------------------------
 
 Here is how to register your information so you can perform uploads for
 your GNU package:
 
-  1. Create an account for yourself at <https://savannah.gnu.org>, if
-     you don’t already have one.  By the way, this is also needed to
-     maintain the web pages at <https://www.gnu.org> for your project
-     (*note Web Pages::).
+  1. Create an account for yourself at <https://savannah.gnu.org>, and
+     register your package there, if you haven’t already done that.  By
+     the way, this is also needed to maintain the web pages at
+     <https://www.gnu.org> for your project (*note Web Pages::).
 
-  2. In the ‘My Account Conf’ page on ‘savannah’, upload the GPG key (in
-     ASCII-armored format) that you will use to sign your packages.  If
-     you haven’t created one before, you can do so with the command ‘gpg
-     --gen-key’ (you can accept and/or confirm the default answers to
-     its questions).  Then, to get the ASCII-armored version, run ‘gpg
-     --export --armor YOUR_KEY_ID’.
-
-     Optional but recommended: Send your key to a GPG public key server:
-     ‘gpg --keyserver keys.gnupg.net --send-keys KEYID’, where KEYID is
-     the eight hex digits reported by ‘gpg --list-public-keys’ on the
-     ‘pub’ line before the date.  For full information about GPG, see
-     <https://www.gnu.org/software/gpg>.
-
-  3. Compose a message with the following items in some MSGFILE.  Then
+  2. Compose a message with the following items in some MSGFILE.  Then
      GPG-sign it by running ‘gpg --clearsign MSGFILE’, and finally email
      the resulting ‘MSGFILE.asc’ as an attachment to
      <ftp-upload@gnu.org>.
@@ -1436,6 +1643,17 @@ your GNU package:
        4. ASCII armored copies of GPG keys for any individuals listed in
           (3).
 
+  3. Publish the concatenated ASCII armored copies of your GPG key with
+     the GPG keys listed in the previous step in the ‘GPG Keys Used for
+     Releases’ area of the ‘Public info’ of the Savannah group of your
+     package.
+
+     Optional but recommended: Send your keys to a GPG public key
+     server: ‘gpg --keyserver keys.gnupg.net --send-keys KEYID...’,
+     where KEYID is the eight hex digits reported by ‘gpg
+     --list-public-keys’ on the ‘pub’ line before the date.  For full
+     information about GPG, see <https://www.gnu.org/software/gpg>.
+
    The administrators will acknowledge your message when they have added
 the proper GPG keys as authorized to upload files for the corresponding
 packages.
@@ -1447,7 +1665,7 @@ when an upload is made, either successfully or unsuccessfully.
 re-submit it to both Savannah and <ftp-upload@gnu.org>, as these systems
 are not connected.
 
-11.6.2 Automated Upload Procedure
+12.6.2 Automated Upload Procedure
 ---------------------------------
 
 Once you have registered your information as described in the previous
@@ -1494,7 +1712,7 @@ serve as a replacement.  It uses the plain command line ‘ftp’ program.
 You can check the archive of uploads processed at
 <https://lists.gnu.org/archive/html/ftp-upload-report>.
 
-11.6.3 FTP Upload Release File Triplet
+12.6.3 FTP Upload Release File Triplet
 --------------------------------------
 
 Ordinarily, the goal is to upload a new release of your package, let’s
@@ -1517,7 +1735,7 @@ extension.  The directive file must have the same name as the file to be
 distributed, with an additional ‘.directive.asc’ extension.  If you do
 not follow this naming convention, the upload _will not be processed_.
 
-11.6.4 FTP Upload Directive File
+12.6.4 FTP Upload Directive File
 --------------------------------
 
 To repeat, a (signed) “directive file” must be part of every upload.
@@ -1588,7 +1806,7 @@ makes this happen automatically.  You must email the system
 administrators as described above (*note Automated Upload
 Registration::).
 
-11.6.5 FTP Upload Directory Trees
+12.6.5 FTP Upload Directory Trees
 ---------------------------------
 
 You can make any directory hierarchy you like under your package
@@ -1609,7 +1827,7 @@ would put the tar file in the ‘foo-1.0/’ subdirectory of the package
 subdirectories, unless perhaps each release of your package consists of
 many separate files.
 
-11.6.6 FTP Upload File Replacement
+12.6.6 FTP Upload File Replacement
 ----------------------------------
 
 You can replace existing files that have already been uploaded by
@@ -1641,7 +1859,7 @@ be explicitly archived, as described in the next section.
 name, such as ‘foo-latest.tar.gz’, that is better done with symlinks,
 also as described in the next section.
 
-11.6.7 FTP Upload Standalone Directives
+12.6.7 FTP Upload Standalone Directives
 ---------------------------------------
 
 The previous sections describe how to upload a file to be publicly
@@ -1716,14 +1934,14 @@ move old items to the ‘https://ftp.gnu.org/old-gnu/’ directory; then
 they will still be available.  In general, however, we recommend leaving
 all official releases in the main release directory.
 
-11.6.8 FTP Upload Directive File - v1.1
+12.6.8 FTP Upload Directive File - v1.1
 ---------------------------------------
 
 The v1.1 protocol for uploads lacked the ‘replace’ directive; instead,
 file replacements were done automatically and silently (clearly
 undesirable).  This is the only difference between v1.2 and v1.1.
 
-11.6.9 FTP Upload Directive File - v1.0
+12.6.9 FTP Upload Directive File - v1.0
 ---------------------------------------
 
 Support for v1.0 uploads was discontinued in May 2012; please upgrade
@@ -1745,11 +1963,11 @@ authenticate the signatures, then the files ‘foo-1.0.tar.gz’ and
 ‘foo-1.0.tar.gz.sig’ will be placed in the directory ‘gnu/bar/v1’ of the
 ‘ftp.gnu.org’ site.
 
-   The directive file can be used to create currently non-existent
+   The directive file can be used to create currently nonexistent
 directory trees, as long as they are under the package directory for
 your package (in the example above, that is ‘bar’).
 
-11.7 Announcing Releases
+12.7 Announcing Releases
 ========================
 
 When you have a new release, please make an announcement.  For official
@@ -1794,11 +2012,11 @@ handling mail for your package.)
 announcements, which is available from the ‘build-aux/’ directory of the
 ‘gnulib’ project at <https://savannah.gnu.org/projects/gnulib>.
 
-12 Web Pages
+13 Web Pages
 ************
 
-As soon as a new package is dubbed GNU, its home page
-(‘https://www.gnu.org/software/PACKAGE/’) is listed on
+When we dub a program a GNU package, we list its GNU home page, named
+PACKAGE in ‘https://www.gnu.org/software/’, on
 <https://www.gnu.org/software/software.html> and
 <https://www.gnu.org/manual/manual.html>.  To avoid broken links, the
 webmasters create a temporary home page as follows:
@@ -1838,7 +2056,7 @@ you can make the change or they can.
    Please follow the best practices of accessibility in your web pages
 (see <https://www.gnu.org/accessibility/accessibility.html>).
 
-12.1 Hosting for Web Pages
+13.1 Hosting for Web Pages
 ==========================
 
 The best way to maintain the web pages for your project is to register
@@ -1863,15 +2081,15 @@ order to create symbolic links, which are not supported in CVS. For
 details, see
 <https://www.gnu.org/server/standards/README.webmastering.html#symlinks>.
 
-12.2 Freedom for Web Pages
+13.2 Freedom for Web Pages
 ==========================
 
 If you use a site other than ‘www.gnu.org’, please make sure that the
 site runs on free software alone.  (It is ok if the site uses unreleased
 custom software, since that is free in a trivial sense: there’s only one
 user and it has the four freedoms.)  If the web site for a GNU package
-runs on non-free software, the public will see this, and it will have
-the effect of granting legitimacy to the non-free program.
+runs on nonfree software, the public will see this, and it will have the
+effect of granting legitimacy to the nonfree program.
 
    If you use multiple sites, they should all follow that criterion.
 Please don’t link to a site that is about your package, which the public
@@ -1889,14 +2107,14 @@ Consideration::).  Although the GIF patents expired in 2006, using GIF
 images is still not recommended, as the PNG and JPEG formats are
 generally superior.  See <https://www.gnu.org/philosophy/gif.html>.
 
-   Please make sure that any Javascript code in your web pages is
+   Please make sure that any JavaScript code in your web pages is
 covered by a free license, and has its license indicated in a way
 LibreJS can recognize.  See
-<https://gnu.org/philosophy/javascript-trap.html>.  If the Javascript in
+<https://gnu.org/philosophy/javascript-trap.html>.  If the JavaScript in
 the page is minified, or for any other reason is not the source code, it
 must point to its source code as described there.
 
-12.3 Manuals on Web Pages
+13.3 Manuals on Web Pages
 =========================
 
 The web pages for the package should include its manuals, in HTML, DVI,
@@ -1922,7 +2140,7 @@ creating all these different formats and index pages easier.
 to ‘webmasters@gnu.org’, asking them to add yours, and they will do so
 based on the contents of your ‘manual’ directory.
 
-12.3.1 Invoking ‘gendocs.sh’
+13.3.1 Invoking ‘gendocs.sh’
 ----------------------------
 
 The script ‘gendocs.sh’ eases the task of generating the Texinfo
@@ -1998,18 +2216,13 @@ options, environment variables, and more information.
    Please email bug reports, enhancement requests, or other
 correspondence about ‘gendocs’ to <bug-texinfo@gnu.org>.
 
-12.4 CVS Keywords in Web Pages
+13.4 CVS Keywords in Web Pages
 ==============================
 
 Since ‘www.gnu.org’ works through CVS, CVS keywords in your manual, such
 as ‘$Log: maintain.txt,v $
-as ‘Revision 1.119  2022/11/25 11:08:54  iank
-as ‘Remove new-mailing-list@gnu.org in favor of savannah-hackers@gnu.org.
-as ‘new-mailing-list was used about 3 times in many years, it is better if
-as ‘it doesn't exist.
-as ‘
-as ‘Revision 1.118  2020/06/21 11:48:10  th_g
-as ‘Regenerate the GNU Maintainer's guide from Texinfo sources (RT #1553937).
+as ‘Revision 1.121  2024/06/10 11:06:53  ams
+as ‘maintain: Update.
 as ‘’, need special treatment (even if you don’t happen to maintain
 your manual in CVS).
 
@@ -2036,7 +2249,7 @@ from <https://cvs.nongnu.org>.
 Also, ‘makeinfo’ notices the ‘@w’ and generates output avoiding the
 literal keyword string.
 
-13 Ethical and Philosophical Consideration
+14 Ethical and Philosophical Consideration
 ******************************************
 
 The GNU project takes a strong stand for software freedom.  Many times,
@@ -2072,24 +2285,24 @@ safe from patents, so we use the Ogg Theora and WebM formats for which
 no licensing consortium has been set up.  GNU programs and their web
 sites should not distribute video in MPEG-2 or MPEG 4 formats.
 
-   A GNU package should not recommend use of any non-free program, nor
-should it require a non-free program (such as a non-free compiler or
-IDE) to build.  Thus, a GNU package cannot be written in a programming
+   A GNU package should not recommend use of any nonfree program, nor
+should it require a nonfree program (such as a nonfree compiler or IDE)
+to build.  Thus, a GNU package cannot be written in a programming
 language that does not have a free software implementation.  Now that
 GNU/Linux systems are widely available, all GNU packages should provide
 full functionality on a 100% free GNU/Linux system, and should not
-require any non-free software to build or function.  The GNU Coding
+require any nonfree software to build or function.  The GNU Coding
 Standards say a lot more about this issue.
 
-   Similarly, a GNU package should not require the use of non-free
+   Similarly, a GNU package should not require the use of nonfree
 software, including JavaScript, for the coordination of its development.
 For example, please don’t use Transifex for translation of your software
-because it requires your translators to use non-free, JavaScript-based
+because it requires your translators to use nonfree, JavaScript-based
 editing tools.  Instead, a service without any ethical concerns should
 be used, such as The Translation Project
 (<https://translationproject.org>).
 
-   A GNU package should not refer the user to any non-free documentation
+   A GNU package should not refer the user to any nonfree documentation
 for free software.  The need for free documentation to come with free
 software is now a major focus of the GNU project; to show that we are
 serious about the need for free documentation, we must not contradict
@@ -2113,7 +2326,7 @@ frequently.  We ask that GNU maintainers, at least on matters that
 pertain specifically to their package, stand with the rest of the GNU
 project when such issues come up.
 
-14 Humor and GNU
+15 Humor and GNU
 ****************
 
 In GNU, we appreciate humor in our work.
@@ -2141,7 +2354,7 @@ controversial, including jokes.  It would be a terrible shame for that
 attitude to prevail, so our policy is that the occasional risqué joke is
 ok.  GNU is a 21st century project, not a 19th.
 
-15 Other Politics
+16 Other Politics
 *****************
 
 The GNU Project supports the cause of software freedom, that the users
@@ -2156,16 +2369,19 @@ internet; opposing censorship, for instance.
 
    A GNU package should not seriously advocate any other political
 causes.  Not that the GNU Project opposes those other causes.  Rather,
-it is neutral on them, and GNU packages should be neutral too.
+it is neutral on them, and GNU packages should be neutral too.  For
+example, if you are (say) a pacifist, you must not advocate pacifism in
+the GNU package you develop.  Contrariwise, if you want to launch a war,
+the GNU package you develop shouldn’t advocate that either.
 
-16 Terminology Issues
+17 Terminology Issues
 *********************
 
 This chapter explains a couple of issues of terminology which are
 important for correcting two widespread and important misunderstandings
 about GNU.
 
-16.1 Free Software and Open Source
+17.1 Free Software and Open Source
 ==================================
 
 The terms “free software” and “open source”, while describing almost the
@@ -2190,7 +2406,7 @@ and announcements and articles that you publish in your role as the
 maintainer of a GNU package.  A reference to the URL given above, to
 explain the difference, is a useful thing to include as well.
 
-16.2 GNU and Linux
+17.2 GNU and Linux
 ==================
 
 The GNU Project was formed to develop a free Unix-like operating system,
@@ -2238,7 +2454,7 @@ that this uses a space, not a slash.
    For more about this point, see
 <https://www.gnu.org/gnu/gnu-linux-faq.html>.
 
-17 Interviews and Speeches
+18 Interviews and Speeches
 **************************
 
 Interviews and speeches about your package are an important channel for
@@ -2299,7 +2515,7 @@ please tell us about them.  Then we can publicize them.
 in Doc or Docx format, not with Flash, not with QuickTime, not with MP3,
 MPEG2 or MPEG4.  Plain text, HTML and PDF are good.
 
-18 Hosting
+19 Hosting
 **********
 
 We recommend using ‘savannah.gnu.org’ for the source code repository for
@@ -2332,7 +2548,7 @@ company:
      of the package (which should be listed in the package itself), or look
      on www.gnu.org for more information on how to contribute.
 
-19 Donations
+20 Donations
 ************
 
 As a maintainer, you might want to accept donations for your work,
@@ -2384,7 +2600,7 @@ these funds.
 (<https://www.fsf.org>) or make a general donation, either instead of or
 as well as package-specific donations.
 
-20 Free Software Directory
+21 Free Software Directory
 **************************
 
 The Free Software Directory aims to be a complete list of free software
@@ -2395,7 +2611,7 @@ on how to write an entry for your package.  Contact
 <bug-directory@gnu.org> with any questions or suggestions for the Free
 Software Directory.
 
-21 Using the Proofreaders List
+22 Using the Proofreaders List
 ******************************
 
 If you want help finding errors in documentation, or help improving the
@@ -2440,7 +2656,57 @@ list!
      you get enough volunteers, send another message to the list saying
      “I have enough volunteers, no more please.”
 
-Appendix A GNU Free Documentation License
+Appendix A Suggested Responses
+******************************
+
+Here are some responses you can use when appropriate, if you want to.
+
+   Here’s a way to say no to installing code to make your package work
+on a proprietary operating system, ShackleOS.
+
+     You’ve asked us to install support for doing XYZ on ShackleOS. We
+     can’t do that until we have support for XYZ on the GNU system.  GNU
+     Project policy is not to add special support for a nonfree
+     operating system until we have equivalent support for the GNU
+     system.
+
+     A nonfree system subjugates users.  You may not notice this if you
+     have become accustomed to such subjugation, but we do.  The Free
+     Software Movement aims to liberate those users by replacing nonfree
+     systems with free software such as the GNU system.
+
+     This program does not aim to replace ShackleOS, but the GNU system
+     does.  We must support the effort to supplant ShackleOS, not weaken
+     it.  If we were to implement more or better support for ShackleOS
+     than for GNU, we would score an own goal.
+
+     So please make this feature work on GNU, and then we can install
+     it.
+
+   Here’s a way to say no to installing code to make your package work
+with a proprietary program, ShackleMe.
+
+     You’ve asked us to install a feature specifically to work with
+     ShackleMe, but that program is nonfree.  GNU Project policy is not
+     to add special support for interoperation with a nonfree program
+     until we support interoperation with comparable free programs
+     equally well or better.
+
+     A nonfree program subjugates users.  You may not notice this if you
+     have become accustomed to such subjugation, but we do.  The mission
+     of the GNU Project is to liberate those users by replacing the
+     nonfree programs with free programs.
+
+     This program does not aim to replace ShackleMe, but other free
+     programs do or should.  We must support their effort to supplant
+     ShackleMe.  If we were to implement interoperability with ShackleMe
+     more than with them, this program would become an additional
+     obstacle to their success.  We would score an own goal.
+
+     So please make this feature work well with those free replacements
+     first.  Once we support them, we can support ShackleMe too.
+
+Appendix B GNU Free Documentation License
 *****************************************
 
                      Version 1.3, 3 November 2008
@@ -2843,7 +3109,7 @@ Appendix A GNU Free Documentation License
      the GNU Free Documentation License from time to time.  Such new
      versions will be similar in spirit to the present version, but may
      differ in detail to address new problems or concerns.  See
-     <https://www.gnu.org/copyleft/>.
+     <https://www.gnu.org/licenses/>.
 
      Each version of the License is given a distinguishing version
      number.  If the Document specifies that a particular numbered
@@ -2925,184 +3191,184 @@ Index
 * Menu:
 
 * $ keywords in web pages:               CVS Keywords in Web Pages.
-                                                             (line 2004)
-* /gd/gnuorg directory:                  Copyright Papers.   (line  286)
-* advisory committee:                    Getting Help.       (line  135)
-* alpha.gnu.org, test release site:      Test Releases.      (line 1338)
+                                                             (line 2222)
+* /gd/gnuorg directory:                  Copyright Papers.   (line  290)
+* advisory committee:                    Getting Help.       (line  139)
+* alpha.gnu.org, test release site:      Test Releases.      (line 1558)
 * announcement mailing list, project-specific: Announcements.
-                                                             (line 1771)
-* announcements:                         Announcements.      (line 1755)
+                                                             (line 1989)
+* announcements:                         Announcements.      (line 1973)
 * announcements, mailing list for:       Standard Mailing Lists.
-                                                             (line 1102)
-* assignments, copyright:                Copyright Papers.   (line  252)
+                                                             (line 1322)
+* assignments, copyright:                Copyright Papers.   (line  256)
 * AUTHORS file:                          Recording Contributors.
-                                                             (line  525)
+                                                             (line  529)
 * automake:                              Distribution tar Files.
-                                                             (line 1261)
-* beta releases:                         Test Releases.      (line 1338)
-* bug reports, email tracker for:        Replying to Mail.   (line 1184)
-* bug reports, handling:                 Replying to Mail.   (line 1149)
-* bug reports, web tracker for:          Replying to Mail.   (line 1184)
+                                                             (line 1481)
+* beta releases:                         Test Releases.      (line 1558)
+* bug reports, email tracker for:        Replying to Mail.   (line 1404)
+* bug reports, handling:                 Replying to Mail.   (line 1369)
+* bug reports, web tracker for:          Replying to Mail.   (line 1404)
 * <bug-gnu-utils@gnu.org>:               Standard Mailing Lists.
-                                                             (line 1088)
-* bug-standards@gnu.org email address:   Preface.            (line  100)
-* contents of announcements:             Announcements.      (line 1777)
-* contributions, accepting:              Clean Ups.          (line  995)
-* copyright notices in program files:    Copyright Notices.  (line  601)
-* copyright papers:                      Copyright Papers.   (line  252)
+                                                             (line 1308)
+* bug-standards@gnu.org email address:   Preface.            (line  104)
+* contents of announcements:             Announcements.      (line 1995)
+* contributions, accepting:              Clean Ups.          (line  999)
+* copyright notices in program files:    Copyright Notices.  (line  605)
+* copyright papers:                      Copyright Papers.   (line  256)
 * creating mailing lists:                Creating Mailing Lists.
-                                                             (line 1115)
-* crediting authors:                     Crediting Authors.  (line  983)
+                                                             (line 1335)
+* crediting authors:                     Crediting Authors.  (line  987)
 * CVS keywords in web pages:             CVS Keywords in Web Pages.
-                                                             (line 2004)
-* CVS repository:                        Hosting.            (line 2297)
-* data base of GNU copyright assignments: Copyright Papers.  (line  280)
+                                                             (line 2222)
+* CVS repository:                        Hosting.            (line 2518)
+* data base of GNU copyright assignments: Copyright Papers.  (line  284)
 * development method, open source:       Free Software and Open Source.
-                                                             (line 2163)
+                                                             (line 2384)
 * development resources:                 GNU Accounts and Resources.
-                                                             (line  156)
+                                                             (line  160)
 * diff:                                  Distribution Patches.
-                                                             (line 1285)
+                                                             (line 1505)
 * directive file, for FTP uploads:       FTP Upload Directive File.
-                                                             (line 1522)
+                                                             (line 1740)
 * directives for ftp uploads, standalone: FTP Upload Standalone Directives.
-                                                             (line 1646)
+                                                             (line 1864)
 * directory trees, in ftp uploads:       FTP Upload Directory Trees.
-                                                             (line 1593)
+                                                             (line 1811)
 * Directory, Free Software:              Free Software Directory.
-                                                             (line 2382)
-* disclaimers:                           Copyright Papers.   (line  252)
+                                                             (line 2603)
+* disclaimers:                           Copyright Papers.   (line  256)
 * distribution, tar files:               Distribution tar Files.
-                                                             (line 1235)
+                                                             (line 1455)
 * documentation output, generating:      Invoking gendocs.sh.
-                                                             (line 1928)
-* Donations, for packages:               Donations.          (line 2330)
-* down, when GNU machines are:           Getting Help.       (line  142)
-* email:                                 Mail.               (line 1074)
+                                                             (line 2146)
+* Donations, for packages:               Donations.          (line 2551)
+* down, when GNU machines are:           Getting Help.       (line  146)
+* email:                                 Mail.               (line 1294)
 * ethics:                                Ethical and Philosophical Consideration.
-                                                             (line 2034)
+                                                             (line 2252)
 * FDL, GNU Free Documentation License:   GNU Free Documentation License.
-                                                             (line 2438)
+                                                             (line 2709)
 * fencepost.gnu.org GNU login host:      GNU Accounts and Resources.
-                                                             (line  156)
+                                                             (line  160)
 * formats for documentation, desired:    Manuals on Web Pages.
-                                                             (line 1902)
+                                                             (line 2120)
 * Free Software Directory:               Free Software Directory.
-                                                             (line 2382)
+                                                             (line 2603)
 * free software movement:                Free Software and Open Source.
-                                                             (line 2163)
-* FSF system administrators:             Getting Help.       (line  148)
-* FTP site:                              Hosting.            (line 2297)
+                                                             (line 2384)
+* FSF system administrators:             Getting Help.       (line  152)
+* FTP site:                              Hosting.            (line 2518)
 * ftp uploads, automated:                Automated FTP Uploads.
-                                                             (line 1388)
+                                                             (line 1608)
 * FTP uploads, of release files:         FTP Upload Release File Triplet.
-                                                             (line 1499)
+                                                             (line 1717)
 * ftp.gnu.org, the GNU release site:     Distribution on ftp.gnu.org.
-                                                             (line 1327)
+                                                             (line 1547)
 * gendocs.sh:                            Invoking gendocs.sh.
-                                                             (line 1928)
+                                                             (line 2146)
 * generating documentation output:       Invoking gendocs.sh.
-                                                             (line 1928)
+                                                             (line 2146)
 * GNU ftp site:                          Distribution on ftp.gnu.org.
-                                                             (line 1327)
-* GNU system administrators:             Getting Help.       (line  148)
-* GNU/Linux:                             GNU and Linux.      (line 2188)
-* gnustandards project repository:       Preface.            (line  100)
-* gnustandards-commit@gnu.org mailing list: Preface.         (line  108)
+                                                             (line 1547)
+* GNU system administrators:             Getting Help.       (line  152)
+* GNU/Linux:                             GNU and Linux.      (line 2409)
+* gnustandards project repository:       Preface.            (line  104)
+* gnustandards-commit@gnu.org mailing list: Preface.         (line  112)
 * help for users, mailing list for:      Standard Mailing Lists.
-                                                             (line 1096)
-* help requests, handling:               Replying to Mail.   (line 1149)
-* help, getting:                         Getting Help.       (line  129)
+                                                             (line 1316)
+* help requests, handling:               Replying to Mail.   (line 1369)
+* help, getting:                         Getting Help.       (line  133)
 * hierarchy, under ftp upload directory: FTP Upload Directory Trees.
-                                                             (line 1593)
-* hosting:                               Hosting.            (line 2297)
-* <https://bugs.gnu.org>:                Replying to Mail.   (line 1184)
-* <https://hostux.social/@fsfstatus>:    Getting Help.       (line  142)
-* <https://planet.gnu.org>:              Announcements.      (line 1763)
+                                                             (line 1811)
+* hosting:                               Hosting.            (line 2518)
+* <https://bugs.gnu.org>:                Replying to Mail.   (line 1404)
+* <https://hostux.social/@fsfstatus>:    Getting Help.       (line  146)
+* <https://planet.gnu.org>:              Announcements.      (line 1981)
 * Hydra:                                 GNU Accounts and Resources.
-                                                             (line  182)
-* info-gnu mailing list:                 Announcements.      (line 1755)
-* legal matters:                         Legal Matters.      (line  246)
-* legal papers for changes in manuals:   Copyright Papers.   (line  373)
-* license notices in program files:      License Notices.    (line  701)
-* Linux:                                 GNU and Linux.      (line 2188)
+                                                             (line  186)
+* info-gnu mailing list:                 Announcements.      (line 1973)
+* legal matters:                         Legal Matters.      (line  250)
+* legal papers for changes in manuals:   Copyright Papers.   (line  377)
+* license notices in program files:      License Notices.    (line  705)
+* Linux:                                 GNU and Linux.      (line 2409)
 * mailing list for bug reports:          Standard Mailing Lists.
-                                                             (line 1081)
+                                                             (line 1301)
 * mailing lists, creating:               Creating Mailing Lists.
-                                                             (line 1115)
+                                                             (line 1335)
 * mailing lists, standard names of:      Standard Mailing Lists.
-                                                             (line 1081)
-* <maintainers@gnu.org>:                 Stepping Down.      (line  197)
-* mentors@gnu.org mailing list:          Getting Help.       (line  129)
-* Money, donated to packages:            Donations.          (line 2330)
+                                                             (line 1301)
+* <maintainers@gnu.org>:                 Stepping Down.      (line  201)
+* mentors@gnu.org mailing list:          Getting Help.       (line  133)
+* Money, donated to packages:            Donations.          (line 2551)
 * movement, free software:               Free Software and Open Source.
-                                                             (line 2163)
+                                                             (line 2384)
 * open source:                           Free Software and Open Source.
-                                                             (line 2163)
-* outage, of GNU machines:               Getting Help.       (line  142)
+                                                             (line 2384)
+* outage, of GNU machines:               Getting Help.       (line  146)
 * patch:                                 Distribution Patches.
-                                                             (line 1285)
+                                                             (line 1505)
 * patches, against previous releases:    Distribution Patches.
-                                                             (line 1267)
+                                                             (line 1487)
 * philosophy:                            Ethical and Philosophical Consideration.
-                                                             (line 2034)
-* Piercy, Marge:                         Preface.            (line  114)
+                                                             (line 2252)
+* Piercy, Marge:                         Preface.            (line  118)
 * platform-testers mailing list:         GNU Accounts and Resources.
-                                                             (line  182)
-* pretest releases:                      Test Releases.      (line 1338)
+                                                             (line  186)
+* pretest releases:                      Test Releases.      (line 1558)
 * proofreading:                          Using the Proofreaders List.
-                                                             (line 2393)
-* quality of changes suggested by others: Clean Ups.         (line  995)
+                                                             (line 2614)
+* quality of changes suggested by others: Clean Ups.         (line  999)
 * RCS keywords in web pages:             CVS Keywords in Web Pages.
-                                                             (line 2004)
+                                                             (line 2222)
 * recording contributors:                Recording Contributors.
-                                                             (line  494)
+                                                             (line  498)
 * registration for uploads:              Automated Upload Registration.
-                                                             (line 1399)
-* release site:                          Hosting.            (line 2297)
+                                                             (line 1619)
+* release site:                          Hosting.            (line 2518)
 * replacing uploaded files:              FTP Upload File Replacement.
-                                                             (line 1614)
-* repository:                            Hosting.            (line 2297)
-* resigning as maintainer:               Stepping Down.      (line  188)
+                                                             (line 1832)
+* repository:                            Hosting.            (line 2518)
+* resigning as maintainer:               Stepping Down.      (line  192)
 * resources for GNU developers:          GNU Accounts and Resources.
-                                                             (line  156)
-* responding to bug reports:             Replying to Mail.   (line 1149)
-* Savannah repository for gnustandards:  Preface.            (line  100)
-* Savannah, news area:                   Announcements.      (line 1763)
-* savannah-announce@gnu.org mailing list: Old Versions.      (line 1220)
-* savannah-hackers@gnu.org:              Old Versions.       (line 1207)
+                                                             (line  160)
+* responding to bug reports:             Replying to Mail.   (line 1369)
+* Savannah repository for gnustandards:  Preface.            (line  104)
+* Savannah, news area:                   Announcements.      (line 1981)
+* savannah-announce@gnu.org mailing list: Old Versions.      (line 1440)
+* savannah-hackers@gnu.org:              Old Versions.       (line 1427)
 * shell account, on fencepost:           GNU Accounts and Resources.
-                                                             (line  156)
-* source repository:                     Hosting.            (line 2297)
+                                                             (line  160)
+* source repository:                     Hosting.            (line 2518)
 * spam prevention:                       Creating Mailing Lists.
-                                                             (line 1132)
+                                                             (line 1352)
 * standalone directives, for ftp uploads: FTP Upload Standalone Directives.
-                                                             (line 1646)
+                                                             (line 1864)
 * standard mailing lists:                Standard Mailing Lists.
-                                                             (line 1081)
-* stepping down as maintainer:           Stepping Down.      (line  188)
-* sysadmin, FSF:                         Getting Help.       (line  148)
-* terminology:                           Terminology.        (line 2156)
-* test releases:                         Test Releases.      (line 1338)
+                                                             (line 1301)
+* stepping down as maintainer:           Stepping Down.      (line  192)
+* sysadmin, FSF:                         Getting Help.       (line  152)
+* terminology:                           Terminology.        (line 2377)
+* test releases:                         Test Releases.      (line 1558)
 * time stamp in diffs:                   Distribution Patches.
-                                                             (line 1285)
+                                                             (line 1505)
 * uploads:                               Automated Upload Procedure.
-                                                             (line 1452)
+                                                             (line 1670)
 * uploads, directory trees in:           FTP Upload Directory Trees.
-                                                             (line 1593)
+                                                             (line 1811)
 * uploads, registration for:             Automated Upload Registration.
-                                                             (line 1399)
+                                                             (line 1619)
 * uploads, replacing:                    FTP Upload File Replacement.
-                                                             (line 1614)
-* version control:                       Old Versions.       (line 1195)
-* version control system:                Hosting.            (line 2297)
-* web pages:                             Web Pages.          (line 1800)
+                                                             (line 1832)
+* version control:                       Old Versions.       (line 1415)
+* version control system:                Hosting.            (line 2518)
+* web pages:                             Web Pages.          (line 2018)
 * web pages, and CVS keywords:           CVS Keywords in Web Pages.
-                                                             (line 2004)
+                                                             (line 2222)
 * web pages, freedom for:                Freedom for Web Pages.
-                                                             (line 1869)
+                                                             (line 2087)
 * web pages, hosting for:                Hosting for Web Pages.
-                                                             (line 1844)
+                                                             (line 2062)
 * web pages, including manuals on:       Manuals on Web Pages.
-                                                             (line 1902)
+                                                             (line 2120)
 

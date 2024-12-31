@@ -1,6 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- The GNU coding standards, last updated July 1, 2021.
+<!-- The GNU coding standards, last updated May 26, 2024.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
@@ -218,11 +218,12 @@ files.  This directory should normally be <samp>/usr/local/etc</samp>, but
 write it as <samp>$(prefix)/etc</samp>.
 (If you are using Autoconf, write it as &lsquo;<samp>@sysconfdir@</samp>&rsquo;.)
 </p>
-<p>Do not install executables here in this directory (they probably belong
-in <samp>$(libexecdir)</samp> or <samp>$(sbindir)</samp>).  Also do not install
-files that are modified in the normal course of their use (programs
-whose purpose is to change the configuration of the system excluded).
-Those probably belong in <samp>$(localstatedir)</samp>.
+<p>This directory is not the right place to install executables built by
+running &lsquo;<samp>make</samp>&rsquo;&mdash;they probably belong in <samp>$(libexecdir)</samp> or
+<samp>$(sbindir)</samp>.  Also do not install here files that will be
+modified in the normal course of their use (programs whose purpose is
+to change the configuration of the system excluded).  Those probably
+belong in <samp>$(localstatedir)</samp>.
 </p>
 </dd>
 <dt>&lsquo;<samp>sharedstatedir</samp>&rsquo;</dt>

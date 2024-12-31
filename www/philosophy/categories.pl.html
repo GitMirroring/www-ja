@@ -1,12 +1,7 @@
-<!--#set var="PO_FILE"
- value='<a href="/philosophy/po/categories.pl.po">
- https://www.gnu.org/philosophy/po/categories.pl.po</a>'
- --><!--#set var="ORIGINAL_FILE" value="/philosophy/categories.html"
- --><!--#set var="DIFF_FILE" value="/philosophy/po/categories.pl-diff.html"
- --><!--#set var="OUTDATED_SINCE" value="2022-11-23" -->
+<!--#set var="ENGLISH_PAGE" value="/philosophy/categories.en.html" -->
 
 <!--#include virtual="/server/header.pl.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays term" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -15,9 +10,15 @@
 <title>Kategorie Wolnego i&nbsp;Niewolnego Oprogramowania - Projekt GNU - Free
 Software Foundation</title>
 <style type="text/css" media="screen"><!--
-#diagram { width: 32em; max-width: 100%; margin: 2.5em auto 2em; }
-#diagram img { width: 29.9em; height: auto; overflow: auto; }
-#diagram p { font-size: .88em; text-align: justify; }
+#diagram { width: 40em; margin-top: 2.5em; }
+#diagram object, #diagram img { width: 100%; height: auto; }
+#caption { text-align: justify; }
+#also-read { width: 40em; max-width: 100%; margin: auto; }
+@media (max-width: 38em) {
+  #diagram { overflow: auto; }
+  #diagram object { min-width: 35em; }
+  #diagram p { text-align: initial; }
+}
 -->
 </style>
 
@@ -25,27 +26,29 @@ Software Foundation</title>
 <!--#include virtual="/server/banner.pl.html" -->
 <!--#include virtual="/philosophy/ph-breadcrumb.pl.html" -->
 <!--GNUN: OUT-OF-DATE NOTICE-->
-<!--#include virtual="/server/outdated.pl.html" -->
 <!--#include virtual="/server/top-addendum.pl.html" -->
 <div class="article reduced-width">
-<h2>Kategorie wolnego i&nbsp;niewolnego oprogramowania</h2>
+<h2 class="c">Kategorie wolnego i&nbsp;niewolnego oprogramowania</h2>
 
-<!-- GNUN: localize URL /philosophy/category.png -->
-<div id="diagram" class="c" role="figure" aria-labelledby="caption">
-<img src="/philosophy/category.png" alt="[Kategorie oprogramowania]" />
-      <p id="caption">
-      Ten diagram, autorstwa Chao-Kuei a&nbsp;niedawno zaktualizowany przez kilka
+<!-- GNUN: localize URL /philosophy/category.svg /philosophy/category.png -->
+<div id="diagram" class="pict" role="figure" aria-labelledby="caption">
+	<object type="image/svg+xml" data="/philosophy/category.svg" title="
+[Categories of software] " width="680" height="645">
+	<img src="/philosophy/category.png" alt="[Kategorie oprogramowania]"
+	width="680" height="645" /></object>
+	<p id="caption">Ten diagram, autorstwa Chao-Kuei a&nbsp;niedawno zaktualizowany przez kilka
 innych osób, wyjaśnia zależności między różnymi kategoriami
 oprogramowania. Jest dostępny jako <a
 href="/philosophy/category.svg">skalowana grafika wektorowa</a>
 oraz&nbsp;jako <a href="/philosophy/category.fig">dokument XFig</a>,
-na&nbsp;warunkach umowy jakiejkolwiek z&nbsp;licencji GNU GPL v2
-oraz&nbsp;późniejszych, GNU FDL v1.2 oraz&nbsp;późniejszych oraz&nbsp;na
-zasadzie Creative Commons Attribute-Share Alike v2.0 i&nbsp;późniejszych.</p>
+na&nbsp;licencji Creative Commons Attribute-Share Alike v4.0
+Międzynarodowej.<br />
+	Notatka: diagram jest klikalny w&nbsp;waszej przeglądarce
+jeżeli&nbsp;wspiera ona format SVG.</p>
 </div>
 
-<div class="announcement" role="complementary">
-<p>Zwróćcie też uwagę na&nbsp;<a href="/philosophy/words-to-avoid.html">Mylące
+<div id="also-read" role="complementary">
+	<p class="announcement">Zwróćcie też uwagę na&nbsp;<a href="/philosophy/words-to-avoid.html">Mylące
 słowa, których prawdopodobnie wolelibyście unikać</a>.</p>
 </div>
 
@@ -103,10 +106,9 @@ oprogramowanie&rdquo;</a> na&nbsp;inne języki.</p>
 	<p>Wolne programy są często <a href="/software/reliability.html">bardziej
 niezawodne</a> niż te, które wolne nie są.</p>
 
-<h3 id="OpenSource">Oprogramowanie &bdquo;Open Source&rdquo;</h3>
+<h3 id="OpenSource">Oprogramowanie Open Source</h3>
 
-	<p>
-	Niektórzy ludzie używają terminu &bdquo;oprogramowanie open source&rdquo;
+	<p>Niektórzy ludzie używają terminu &bdquo;oprogramowanie open source&rdquo;
 [dosłownie: &bdquo;otwarte źródło&rdquo;], mając na&nbsp;myśli mniej więcej
 to samo, co wolne oprogramowanie. Jednak&nbsp;nie jest to dokładnie ten sam
 rodzaj oprogramowania: zaakceptowali oni pewne ograniczenia licencyjne,
@@ -116,6 +118,7 @@ w&nbsp;praktyce są dość małe: znamy tylko kilka przykładów kodu, który je
 open source, a&nbsp;nie jest wolnym oprogramowaniem. Teoretycznie mogłoby
 być wolne oprogramowanie, które jest odrzucone jako open source,
 ale&nbsp;nie wiemy czy&nbsp;taki przekład istnieje.</p>
+
 	<p>Wolimy termin &bdquo;<a
 href="/philosophy/open-source-misses-the-point.html">wolne
 oprogramowanie</a>&rdquo;, ponieważ&nbsp;odwołuje się on do&nbsp;wolności,
@@ -165,7 +168,7 @@ lub&nbsp;modyfikacji programu (kilka szczególnie łagodnych ograniczeń jest
 dozwolonych). To chroni program i&nbsp;jego zmodyfikowane wersje przed
 niektórymi sposobami zmieniania programu w&nbsp;program własnościowy.</p>
 
-        <p>Niektóre licencje copyleft, takie jak GPL w&nbsp;wersji 3, uniemożliwiają
+	<p>Niektóre licencje copyleft, takie jak GPL w&nbsp;wersji 3, uniemożliwiają
 inne metody przekształcania programów w&nbsp;oprogramowanie własnościowe,
 takie jak <a href="/licenses/rms-why-gplv3.html">tivoization</a>.</p> 
 
@@ -272,7 +275,7 @@ osiągnąć techniczne założenia.</p>
 	<p>Termin &bdquo;Programy GNU&rdquo; to synonim <a
 href="#GNUsoftware">oprogramowania GNU</a>. Program Foo jest programem GNU
 jeśli jest oprogramowaniem GNU. Czasem mówimy też, że&nbsp;jest
-&bdquo;pakietem GNU&rdquo;.</p>
+&bdquo;pakietem GNU.&rdquo;</p>
 
 <h3 id="GNUsoftware">Oprogramowanie GNU</h3>
 
@@ -301,10 +304,10 @@ autorzy.</p>
 
 <h3 id="FSF-CopyrightedGNUSoftware">Oprogramowanie GNU, do&nbsp;którego FSF posiada prawa autorskie</h3>
 
-        <p>Deweloperzy paczek GNU mogą przekazać prawa autorskie FSF lub&nbsp;też
+	<p>Deweloperzy paczek GNU mogą przekazać prawa autorskie FSF lub&nbsp;też
 zatrzymać dka siebie. To jest ich wybór.</p>
 
-        <p>Jeżeli&nbsp;zmienią copyright na&nbsp;GNU, program jest oprogramowaniem GNU,
+	<p>Jeżeli&nbsp;zmienią copyright na&nbsp;GNU, program jest oprogramowaniem GNU,
 do&nbsp;którego FSF posiada prawa autorskie. FSF może egzekwować warunki
 licencji. Jeżeli&nbsp;zachowali prawa autorskie dla siebie, egzekwowanie
 warunków licencji jest ich zadaniem.</p>
@@ -425,7 +428,7 @@ technicznej. Gdy ich przedstawiciele handlowi spotykają się
 z&nbsp;potencjalnymi klientami, czasami klienci mówią &bdquo;Czulibyśmy się
 bezpieczniej z&nbsp;komercyjnym kompilatorem&rdquo;. Na&nbsp;co sprzedawcy
 odpowiadają: &bdquo;GNU Ada <em>jest</em> kompilatorem komercyjnym, który
-równocześnie jest wolnym oprogramowaniem&rdquo;.</p>
+równocześnie jest wolnym oprogramowaniem.&rdquo;</p>
 	<p>Dla projektu GNU priorytety są w&nbsp;innym porządku: najważniejszą rzeczą
 jest to, że&nbsp;GNU Ada jest wolnym oprogramowaniem. To, czy&nbsp;jest ono
 komercyjne czy&nbsp;nie, to szczegół. Jednak&nbsp;dodatkowy rozwój GNU Ady
@@ -433,7 +436,7 @@ wynikający z&nbsp;jej komercyjnego charakteru jest niewątpliwie korzystny.</p>
 	<p>Prosimy o&nbsp;rozpowszechnienie informacji o&nbsp;tym, że&nbsp;możliwe jest
 komercyjne wolne oprogramowanie. Możecie nam w&nbsp;tym pomóc starając się
 nie mówić &bdquo;komercyjne&rdquo;, gdy macie na&nbsp;myśli &bdquo;prawnie
-zastrzeżone&rdquo;.</p>
+zastrzeżone.&rdquo;</p>
 </div>
 
 <div class="translators-notes">
@@ -496,8 +499,8 @@ href="/server/standards/README.translations.html">stronie tłumaczeń</a>.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2021
-Free Software Foundation, Inc.</p>
+<p>Copyright &copy; 1996-1998, 2001-2005, 2007, 2009-2012, 2015, 2019, 2022,
+2023, 2024 Free Software Foundation, Inc.</p>
 
 <p>Ta strona jest dostępna na&nbsp;<a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.pl">licencji
@@ -508,14 +511,15 @@ Creative Commons Uznanie autorstwa&nbsp;&ndash; Bez&nbsp;utworów zależnych
 <div class="translators-credits">
 
 <!--TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.-->
-Tłumaczenie: Wojciech Kotwica 2001; poprawki: Wojciech Kotwica 2001, 2002,
-2003, 2004, 2005, Radosław Moszczyński 2004, Marcin Wolak 2010, 2011, 2012,
-Jan Owoc 2010, 2011, 2012, 2015, 2016, 2021.</div>
+Tłumaczenie: Wojciech Kotwica 2001, Marcin "mlu" Luna 2024; poprawki:
+Wojciech Kotwica 2001, 2002, 2003, 2004, 2005, Radosław Moszczyński 2004,
+Marcin Wolak 2010, 2011, 2012, Jan Owoc 2010, 2011, 2012, 2015, 2016, 2021,
+Marcin "mlu" Luna 2024</div>
 
 <p class="unprintable"><!-- timestamp start -->
 Aktualizowane:
 
-$Date: 2023/01/27 11:34:54 $
+$Date: 2024/10/25 03:59:34 $
 
 <!-- timestamp end -->
 </p>

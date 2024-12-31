@@ -1,11 +1,11 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
-<!-- Information for maintainers of GNU software, last updated April 24, 2020.
+<!-- Information for maintainers of GNU software, last updated June 8, 2023.
 
 Copyright (C) 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009,
-2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019 Free Software Foundation,
-Inc.
+2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022
+Free Software Foundation, Inc.
 
 Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -103,58 +103,65 @@ ul.no-bullet {list-style: none}
   </ul></li>
   <li><a name="toc-Cleaning-Up-Changes" href="#Clean-Ups">7 Cleaning Up Changes</a></li>
   <li><a name="toc-Platforms-to-Support" href="#Platforms">8 Platforms to Support</a></li>
-  <li><a name="toc-Dealing-With-Mail" href="#Mail">9 Dealing With Mail</a>
+  <li><a name="toc-Patches-Not-to-Accept-1" href="#Patches-Not-to-Accept">9 Patches Not to Accept</a>
   <ul class="no-bullet">
-    <li><a name="toc-Standard-Mailing-Lists-1" href="#Standard-Mailing-Lists">9.1 Standard Mailing Lists</a></li>
-    <li><a name="toc-Creating-Mailing-Lists-1" href="#Creating-Mailing-Lists">9.2 Creating Mailing Lists</a></li>
-    <li><a name="toc-Replying-to-Mail-1" href="#Replying-to-Mail">9.3 Replying to Mail</a></li>
+    <li><a name="toc-Don_0027t-Install-a-Feature-Till-It-Works-on-GNU" href="#Non_002dGNU_002donly-Features">9.1 Don&rsquo;t Install a Feature Till It Works on GNU</a></li>
+    <li><a name="toc-Interoperation-with-Nonfree-Applications" href="#Interoperation-with-Nonfree">9.2 Interoperation with Nonfree Applications</a></li>
+    <li><a name="toc-Uninstalled-Code-in-Repo-1" href="#Uninstalled-Code-in-Repo">9.3 Uninstalled Code in Repo</a></li>
   </ul></li>
-  <li><a name="toc-Recording-Old-Versions" href="#Old-Versions">10 Recording Old Versions</a></li>
-  <li><a name="toc-Distributions-1" href="#Distributions">11 Distributions</a>
+  <li><a name="toc-Dealing-With-Mail" href="#Mail">10 Dealing With Mail</a>
   <ul class="no-bullet">
-    <li><a name="toc-Distribution-tar-Files-1" href="#Distribution-tar-Files">11.1 Distribution tar Files</a></li>
-    <li><a name="toc-Distribution-Patches-1" href="#Distribution-Patches">11.2 Distribution Patches</a></li>
-    <li><a name="toc-Binary-Distribution-for-Nonfree-Platforms" href="#Binary-Distribution">11.3 Binary Distribution for Nonfree Platforms</a></li>
-    <li><a name="toc-Distribution-on-ftp_002egnu_002eorg-1" href="#Distribution-on-ftp_002egnu_002eorg">11.4 Distribution on <code>ftp.gnu.org</code></a></li>
-    <li><a name="toc-Test-Releases-1" href="#Test-Releases">11.5 Test Releases</a></li>
-    <li><a name="toc-Automated-FTP-Uploads-1" href="#Automated-FTP-Uploads">11.6 Automated FTP Uploads</a>
+    <li><a name="toc-Standard-Mailing-Lists-1" href="#Standard-Mailing-Lists">10.1 Standard Mailing Lists</a></li>
+    <li><a name="toc-Creating-Mailing-Lists-1" href="#Creating-Mailing-Lists">10.2 Creating Mailing Lists</a></li>
+    <li><a name="toc-Replying-to-Mail-1" href="#Replying-to-Mail">10.3 Replying to Mail</a></li>
+  </ul></li>
+  <li><a name="toc-Recording-Old-Versions" href="#Old-Versions">11 Recording Old Versions</a></li>
+  <li><a name="toc-Distributions-1" href="#Distributions">12 Distributions</a>
+  <ul class="no-bullet">
+    <li><a name="toc-Distribution-tar-Files-1" href="#Distribution-tar-Files">12.1 Distribution tar Files</a></li>
+    <li><a name="toc-Distribution-Patches-1" href="#Distribution-Patches">12.2 Distribution Patches</a></li>
+    <li><a name="toc-Binary-Distribution-for-Nonfree-Platforms" href="#Binary-Distribution">12.3 Binary Distribution for Nonfree Platforms</a></li>
+    <li><a name="toc-Distribution-on-ftp_002egnu_002eorg-1" href="#Distribution-on-ftp_002egnu_002eorg">12.4 Distribution on <code>ftp.gnu.org</code></a></li>
+    <li><a name="toc-Test-Releases-1" href="#Test-Releases">12.5 Test Releases</a></li>
+    <li><a name="toc-Automated-FTP-Uploads-1" href="#Automated-FTP-Uploads">12.6 Automated FTP Uploads</a>
     <ul class="no-bullet">
-      <li><a name="toc-Automated-Upload-Registration-1" href="#Automated-Upload-Registration">11.6.1 Automated Upload Registration</a></li>
-      <li><a name="toc-Automated-Upload-Procedure-1" href="#Automated-Upload-Procedure">11.6.2 Automated Upload Procedure</a></li>
-      <li><a name="toc-FTP-Upload-Release-File-Triplet-1" href="#FTP-Upload-Release-File-Triplet">11.6.3 FTP Upload Release File Triplet</a></li>
-      <li><a name="toc-FTP-Upload-Directive-File-1" href="#FTP-Upload-Directive-File">11.6.4 FTP Upload Directive File</a></li>
-      <li><a name="toc-FTP-Upload-Directory-Trees-1" href="#FTP-Upload-Directory-Trees">11.6.5 FTP Upload Directory Trees</a></li>
-      <li><a name="toc-FTP-Upload-File-Replacement-1" href="#FTP-Upload-File-Replacement">11.6.6 FTP Upload File Replacement</a></li>
-      <li><a name="toc-FTP-Upload-Standalone-Directives-1" href="#FTP-Upload-Standalone-Directives">11.6.7 FTP Upload Standalone Directives</a></li>
-      <li><a name="toc-FTP-Upload-Directive-File-_002d-v1_002e1-1" href="#FTP-Upload-Directive-File-_002d-v1_002e1">11.6.8 FTP Upload Directive File - v1.1</a></li>
-      <li><a name="toc-FTP-Upload-Directive-File-_002d-v1_002e0-1" href="#FTP-Upload-Directive-File-_002d-v1_002e0">11.6.9 FTP Upload Directive File - v1.0</a></li>
+      <li><a name="toc-Automated-Upload-Registration-1" href="#Automated-Upload-Registration">12.6.1 Automated Upload Registration</a></li>
+      <li><a name="toc-Automated-Upload-Procedure-1" href="#Automated-Upload-Procedure">12.6.2 Automated Upload Procedure</a></li>
+      <li><a name="toc-FTP-Upload-Release-File-Triplet-1" href="#FTP-Upload-Release-File-Triplet">12.6.3 FTP Upload Release File Triplet</a></li>
+      <li><a name="toc-FTP-Upload-Directive-File-1" href="#FTP-Upload-Directive-File">12.6.4 FTP Upload Directive File</a></li>
+      <li><a name="toc-FTP-Upload-Directory-Trees-1" href="#FTP-Upload-Directory-Trees">12.6.5 FTP Upload Directory Trees</a></li>
+      <li><a name="toc-FTP-Upload-File-Replacement-1" href="#FTP-Upload-File-Replacement">12.6.6 FTP Upload File Replacement</a></li>
+      <li><a name="toc-FTP-Upload-Standalone-Directives-1" href="#FTP-Upload-Standalone-Directives">12.6.7 FTP Upload Standalone Directives</a></li>
+      <li><a name="toc-FTP-Upload-Directive-File-_002d-v1_002e1-1" href="#FTP-Upload-Directive-File-_002d-v1_002e1">12.6.8 FTP Upload Directive File - v1.1</a></li>
+      <li><a name="toc-FTP-Upload-Directive-File-_002d-v1_002e0-1" href="#FTP-Upload-Directive-File-_002d-v1_002e0">12.6.9 FTP Upload Directive File - v1.0</a></li>
     </ul></li>
-    <li><a name="toc-Announcing-Releases" href="#Announcements">11.7 Announcing Releases</a></li>
+    <li><a name="toc-Announcing-Releases" href="#Announcements">12.7 Announcing Releases</a></li>
   </ul></li>
-  <li><a name="toc-Web-Pages-1" href="#Web-Pages">12 Web Pages</a>
+  <li><a name="toc-Web-Pages-1" href="#Web-Pages">13 Web Pages</a>
   <ul class="no-bullet">
-    <li><a name="toc-Hosting-for-Web-Pages-1" href="#Hosting-for-Web-Pages">12.1 Hosting for Web Pages</a></li>
-    <li><a name="toc-Freedom-for-Web-Pages-1" href="#Freedom-for-Web-Pages">12.2 Freedom for Web Pages</a></li>
-    <li><a name="toc-Manuals-on-Web-Pages-1" href="#Manuals-on-Web-Pages">12.3 Manuals on Web Pages</a>
+    <li><a name="toc-Hosting-for-Web-Pages-1" href="#Hosting-for-Web-Pages">13.1 Hosting for Web Pages</a></li>
+    <li><a name="toc-Freedom-for-Web-Pages-1" href="#Freedom-for-Web-Pages">13.2 Freedom for Web Pages</a></li>
+    <li><a name="toc-Manuals-on-Web-Pages-1" href="#Manuals-on-Web-Pages">13.3 Manuals on Web Pages</a>
     <ul class="no-bullet">
-      <li><a name="toc-Invoking-gendocs_002esh-1" href="#Invoking-gendocs_002esh">12.3.1 Invoking <code>gendocs.sh</code></a></li>
+      <li><a name="toc-Invoking-gendocs_002esh-1" href="#Invoking-gendocs_002esh">13.3.1 Invoking <code>gendocs.sh</code></a></li>
     </ul></li>
-    <li><a name="toc-CVS-Keywords-in-Web-Pages-1" href="#CVS-Keywords-in-Web-Pages">12.4 CVS Keywords in Web Pages</a></li>
+    <li><a name="toc-CVS-Keywords-in-Web-Pages-1" href="#CVS-Keywords-in-Web-Pages">13.4 CVS Keywords in Web Pages</a></li>
   </ul></li>
-  <li><a name="toc-Ethical-and-Philosophical-Consideration-1" href="#Ethical-and-Philosophical-Consideration">13 Ethical and Philosophical Consideration</a></li>
-  <li><a name="toc-Humor-and-GNU" href="#Humor">14 Humor and GNU</a></li>
-  <li><a name="toc-Other-Politics-1" href="#Other-Politics">15 Other Politics</a></li>
-  <li><a name="toc-Terminology-Issues" href="#Terminology">16 Terminology Issues</a>
+  <li><a name="toc-Ethical-and-Philosophical-Consideration-1" href="#Ethical-and-Philosophical-Consideration">14 Ethical and Philosophical Consideration</a></li>
+  <li><a name="toc-Humor-and-GNU" href="#Humor">15 Humor and GNU</a></li>
+  <li><a name="toc-Other-Politics-1" href="#Other-Politics">16 Other Politics</a></li>
+  <li><a name="toc-Terminology-Issues" href="#Terminology">17 Terminology Issues</a>
   <ul class="no-bullet">
-    <li><a name="toc-Free-Software-and-Open-Source-1" href="#Free-Software-and-Open-Source">16.1 Free Software and Open Source</a></li>
-    <li><a name="toc-GNU-and-Linux-1" href="#GNU-and-Linux">16.2 GNU and Linux</a></li>
+    <li><a name="toc-Free-Software-and-Open-Source-1" href="#Free-Software-and-Open-Source">17.1 Free Software and Open Source</a></li>
+    <li><a name="toc-GNU-and-Linux-1" href="#GNU-and-Linux">17.2 GNU and Linux</a></li>
   </ul></li>
-  <li><a name="toc-Interviews-and-Speeches-1" href="#Interviews-and-Speeches">17 Interviews and Speeches</a></li>
-  <li><a name="toc-Hosting-1" href="#Hosting">18 Hosting</a></li>
-  <li><a name="toc-Donations-1" href="#Donations">19 Donations</a></li>
-  <li><a name="toc-Free-Software-Directory-1" href="#Free-Software-Directory">20 Free Software Directory</a></li>
-  <li><a name="toc-Using-the-Proofreaders-List-1" href="#Using-the-Proofreaders-List">21 Using the Proofreaders List</a></li>
-  <li><a name="toc-GNU-Free-Documentation-License-1" href="#GNU-Free-Documentation-License">Appendix A GNU Free Documentation License</a></li>
+  <li><a name="toc-Interviews-and-Speeches-1" href="#Interviews-and-Speeches">18 Interviews and Speeches</a></li>
+  <li><a name="toc-Hosting-1" href="#Hosting">19 Hosting</a></li>
+  <li><a name="toc-Donations-1" href="#Donations">20 Donations</a></li>
+  <li><a name="toc-Free-Software-Directory-1" href="#Free-Software-Directory">21 Free Software Directory</a></li>
+  <li><a name="toc-Using-the-Proofreaders-List-1" href="#Using-the-Proofreaders-List">22 Using the Proofreaders List</a></li>
+  <li><a name="toc-Suggested-Responses-1" href="#Suggested-Responses">Appendix A Suggested Responses</a></li>
+  <li><a name="toc-GNU-Free-Documentation-License-1" href="#GNU-Free-Documentation-License">Appendix B GNU Free Documentation License</a></li>
   <li><a name="toc-Index-1" href="#Index">Index</a></li>
 </ul>
 </div>
@@ -168,12 +175,12 @@ Next: <a href="#Preface" accesskey="n" rel="next">Preface</a>, Up: <a href="/man
 <a name="Version"></a>
 <h1 class="top">Version</h1>
 
-<p>Information for maintainers of GNU software, last updated April 24, 2020.
+<p>Information for maintainers of GNU software, last updated June 8, 2023.
 </p>
 <p>Copyright &copy; 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009,
-2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019 Free Software Foundation,
-Inc.
+2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022
+Free Software Foundation, Inc.
 </p>
 <p>Permission is granted to copy, distribute and/or modify this document
 under the terms of the GNU Free Documentation License, Version 1.3 or
@@ -200,7 +207,9 @@ Texts.  A copy of the license is included in the section entitled
 </td></tr>
 <tr><td align="left" valign="top">&bull; <a href="#Platforms" accesskey="8">Platforms</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
 </td></tr>
-<tr><td align="left" valign="top">&bull; <a href="#Mail" accesskey="9">Mail</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
+<tr><td align="left" valign="top">&bull; <a href="#Patches-Not-to-Accept" accesskey="9">Patches Not to Accept</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
+</td></tr>
+<tr><td align="left" valign="top">&bull; <a href="#Mail">Mail</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
 </td></tr>
 <tr><td align="left" valign="top">&bull; <a href="#Old-Versions">Old Versions</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
 </td></tr>
@@ -225,6 +234,8 @@ Texts.  A copy of the license is included in the section entitled
 <tr><td align="left" valign="top">&bull; <a href="#Free-Software-Directory">Free Software Directory</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
 </td></tr>
 <tr><td align="left" valign="top">&bull; <a href="#Using-the-Proofreaders-List">Using the Proofreaders List</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
+</td></tr>
+<tr><td align="left" valign="top">&bull; <a href="#Suggested-Responses">Suggested Responses</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
 </td></tr>
 <tr><td align="left" valign="top">&bull; <a href="#GNU-Free-Documentation-License">GNU Free Documentation License</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">
 </td></tr>
@@ -286,7 +297,7 @@ users of per work, and this way perse knows perse has done the right
 thing.&rdquo;
 </p>
 <p>This release of the GNU Maintainer Information was last updated
-April 24, 2020.
+June 8, 2023.
 </p>
 <hr>
 <a name="Getting-Help"></a>
@@ -1027,7 +1038,7 @@ Next: <a href="#External-Libraries" accesskey="n" rel="next">External Libraries<
 
 <p>Every nontrivial file needs a license notice as well as the copyright
 notice.  (Without a license notice giving permission to copy and
-change the file, the file is non-free.)
+change the file, the file is nonfree.)
 </p>
 <p>The package itself should contain a full copy of GPL in plain text
 (conventionally in a file named <samp>COPYING</samp>) and the GNU Free
@@ -1444,37 +1455,43 @@ Reference Manual</cite>).
 <a name="Platforms"></a>
 <div class="header">
 <p>
-Next: <a href="#Mail" accesskey="n" rel="next">Mail</a>, Previous: <a href="#Clean-Ups" accesskey="p" rel="prev">Clean Ups</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+Next: <a href="#Patches-Not-to-Accept" accesskey="n" rel="next">Patches Not to Accept</a>, Previous: <a href="#Clean-Ups" accesskey="p" rel="prev">Clean Ups</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Platforms-to-Support"></a>
 <h2 class="chapter">8 Platforms to Support</h2>
 
-<p>Most GNU packages run on a wide range of platforms.  These platforms are
-not equally important.
+<p>Most GNU packages run on a wide range of platforms.  These platforms
+are not equally important.  The most important platforms for a GNU
+package to support are the free variants of the GNU operating system,
+regardless of which kernel it uses.
 </p>
-<p>The most important platforms for a GNU package to support are GNU and
-GNU/Linux.  Developing the GNU operating system is the whole point of
-the GNU Project; a GNU package exists to make the whole GNU system more
-powerful.  So please keep that goal in mind and let it shape your work.
-For instance, every new feature you add should work on GNU, and
-GNU/Linux if possible too.  If a new feature only runs on GNU and
-GNU/Linux, it could still be acceptable.  However, a feature that runs
-only on other systems and not on GNU or GNU/Linux makes no sense in a
-GNU package.
+<p>The GNU Project&rsquo;s practical work is developing the GNU operating
+system; a GNU package should make the whole GNU system more powerful
+and encourage people to switch to that system.
+</p>
+<p>Please keep those goals in mind in your work.  For instance, every new
+feature you add should work on GNU.  If a new feature runs only on GNU
+(for instance, on GNU/Linux), it is acceptable.  However, a feature
+that runs only on other systems, and not on GNU, would undermine the
+goal.
+</p>
+<p>Therefore, please say no when asked to implement such a feature,
+citing these reasons, and ask the contributors to implement the
+feature for the GNU system as well.  See <a href="#Patches-Not-to-Accept">Patches Not to Accept</a>.
 </p>
 <p>You will naturally want to keep the program running on all the platforms
 it supports.  But you personally will not have access to most of these
-platforms&mdash;so how should you do it?
+platforms&mdash;so how should you handle them?
 </p>
-<p>Don&rsquo;t worry about trying to get access to all of these platforms.  Even
-if you did have access to all the platforms, it would be inefficient for
-you to test the program on each platform yourself.  Instead, you should
-test the program on a few platforms, including GNU or GNU/Linux, and let
-the users test it on the other platforms.  You can do this through a
-pretest phase before the real release; when there is no reason to expect
-problems, in a package that is mostly portable, you can just make a
-release and let the users tell you if anything unportable was
-introduced.
+<p>Don&rsquo;t worry about trying to get access to all of these platforms.
+Even if you did have access to all of them, it would be inefficient
+for you to test the program on each platform yourself.  Instead, you
+should test the program on a few platforms, including some free
+variants of GNU, and let the users test it on the other platforms.
+You can do this through a pretest phase before the real release; when
+there is no reason to expect problems, especially in a package that is
+mostly portable, you can just make a release and let the users tell
+you if anything unportable was introduced.
 </p>
 <p>It is important to test the program personally on GNU or GNU/Linux,
 because these are the most important platforms for a GNU package.  If
@@ -1491,17 +1508,268 @@ install them, but you don&rsquo;t have to.  If you feel the changes are
 complex and ugly, if you think that they will increase the burden of
 future maintenance, you can and should reject them.  This includes
 both free or mainly-free platforms such as OpenBSD, FreeBSD, and
-NetBSD, and non-free platforms such as Windows.
+NetBSD, and nonfree platforms such as Windows.
 </p>
+<hr>
+<a name="Patches-Not-to-Accept"></a>
+<div class="header">
+<p>
+Next: <a href="#Mail" accesskey="n" rel="next">Mail</a>, Previous: <a href="#Platforms" accesskey="p" rel="prev">Platforms</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+</div>
+<a name="Patches-Not-to-Accept-1"></a>
+<h2 class="chapter">9 Patches Not to Accept</h2>
 
+<p>Maintaining a program includes receiving suggested patches from users
+and deciding which of them to install.  For the most part that is a
+matter of technical benefits and drawbacks, which you as maintainer
+will weigh and judge.
+</p>
+<p>However, there are certain patches which have fundamental moral
+problems, so you should not accept them unless/until those problems
+are fixed.
+</p>
+<table class="menu" border="0" cellspacing="0">
+<tr><td align="left" valign="top">&bull; <a href="#Non_002dGNU_002donly-Features" accesskey="1">Non-GNU-only Features</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Every feature in a GNU package should work on GNU.
+</td></tr>
+<tr><td align="left" valign="top">&bull; <a href="#Interoperation-with-Nonfree" accesskey="2">Interoperation with Nonfree</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Don&rsquo;t interoperate better with nonfree
+                                    than with free software.
+</td></tr>
+<tr><td align="left" valign="top">&bull; <a href="#Uninstalled-Code-in-Repo" accesskey="3">Uninstalled Code in Repo</a>:</td><td>&nbsp;&nbsp;</td><td align="left" valign="top">Putting code in the package repo without
+                               installing it.
+</td></tr>
+</table>
+
+<hr>
+<a name="Non_002dGNU_002donly-Features"></a>
+<div class="header">
+<p>
+Next: <a href="#Interoperation-with-Nonfree" accesskey="n" rel="next">Interoperation with Nonfree</a>, Up: <a href="#Patches-Not-to-Accept" accesskey="u" rel="up">Patches Not to Accept</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+</div>
+<a name="Don_0027t-Install-a-Feature-Till-It-Works-on-GNU"></a>
+<h3 class="section">9.1 Don&rsquo;t Install a Feature Till It Works on GNU</h3>
+
+<p>Please <em>don&rsquo;t</em> write or install code for features that would have
+worse or less functionality (or none) on the GNU system than on some
+non-GNU systems.
+</p>
+<p>The primary purpose of any GNU program is to enhance the capability of
+the GNU system to give users freedom, so every feature of a GNU
+package should be usable and useful on free distributions of the GNU
+operating system (<a href="https://www.gnu.org/distros/">https://www.gnu.org/distros/</a>).  For this
+purpose, a &ldquo;feature&rdquo; is an operation which does something
+substantially useful for the user and not the technical details of an
+implementation.  We explain this point further below.
+</p>
+<p>A feature that functions only on, or functions better on, some non-GNU
+operating system would undermine that primary purpose; worse, it would
+promote that non-GNU system at the expense of GNU.  Such a situation
+would work directly against the goal of liberating users from those
+systems, even though installing features that create such a situation
+would be seen as desirable in terms of the &ldquo;open source&rdquo; philosophy.
+</p>
+<p>Since freedom in use of computing is the overall purpose, we need to
+aim clearly for that freedom.  We need to show with our practical
+decisions&mdash;and with our explanations of them&mdash;that we&rsquo;re working for
+something deeper and more important than &ldquo;better software&rdquo; and
+&ldquo;more convenience.&rdquo;  That will give users a chance to reflect about
+our reasons for taking a path different from what most programmers
+would do.  See
+<a href="https://www.gnu.org/philosophy/open-source-misses-the-point.html">https://www.gnu.org/philosophy/open-source-misses-the-point.html</a>.
+</p>
+<p>Therefore, when you as a GNU maintainer receive contributions of
+features that do not work on the GNU system, please explain this rule
+and why it is necessary.  Explain that we need all features in GNU
+packages to work properly on the GNU system, so that they potentiate
+each other and make the GNU system better.  Thus, the change should
+not be installed in its present form.
+</p>
+<p>That doesn&rsquo;t mean the change can&rsquo;t be installed <em>ever</em>.  It could
+be installed later, if and when equally good support on the GNU system
+for the same feature can be installed at the same time.  Explaining
+this is a good opportunity to ask people to help write the code to
+support the feature on GNU.  Also inform the contributor about
+resources to learn about how to support this feature on GNU, so perse
+could consider doing that job&mdash;or recruiting others to help.
+</p>
+<p>If parts of the code are system-independent, and will do part of the
+job of supporting the feature on the GNU system, you can install them
+right away.  Or you can put them in the package repo without actually
+installing them, in a &lsquo;<samp>wip-<var>name</var></samp>&rsquo; branch.  Having them in
+the repository may help and encourage people to finish implementing
+the feature on GNU.
+</p>
+<p>If you think it is very important, you can implement the support for
+that feature on the GNU system yourself.  If you think it is highly
+desirable to have that feature on GNU someday, you can make special
+arrangements to put the non-GNU system-specific code in the package
+repo but not install it&mdash;see <a href="#Uninstalled-Code-in-Repo">Uninstalled Code in Repo</a>.
+</p>
+<p>It is ok to implement or support a feature for non-GNU systems if the
+feature works at least as well on GNU, even if it is implemented
+differently on different systems, uses different system facilities in
+its implementation, or looks different to the user in some details.
+It is ok to implement those little details, on each system, in the way
+that is convenient or conventional for making the features work.  The
+point is that the program and the feature should &ldquo;run best on GNU.&rdquo;
+</p>
+<p>If system facilities on some other system provide, without any special
+application code, a feature not available on GNU, there is no need
+to do work to prevent it from functioning.  In that case, we should
+work to implement that feature in GNU.
+</p>
+<p>We don&rsquo;t consider the little details of interfaces to control or
+configure specific operations, or details of implementing operations,
+as &ldquo;features.&rdquo;  Likewise, a system facility (including libraries
+that come with the system) is a means for implementing features but
+use of the facility is not in itself a feature.
+</p>
+<p>For instance, a programming platform often offers an interface to
+control the computer or the operating system at a low level.  It is OK
+to support the feature of low-level control on a non-GNU system
+provided the package supports the same capabilities on the GNU system
+also, even if the details of how to invoke the feature vary from
+system to system.  But do undertake to make the invocation of this
+feature consistent across systems, for the specific actions that are
+supported on multiple systems.
+</p>
+<p>Features mainly for communicating with other users&rsquo; computers, or
+between computers not set up for tightly-coupled use as a group, are a
+different matter entirely.  A communication feature is truly &ldquo;the
+same feature&rdquo; as on GNU only if it interoperates with a free distribution
+of the GNU system&mdash;as, for instance, TCP/IP does.  Unportable,
+system-specific communication facilities for non-GNU systems are abuse
+of the community, so don&rsquo;t install support for them.  This point also
+applies to file formats used for communication between programs, if
+there is ever an occasion to move those files between unrelated
+computers.  (Exception: it is admirable to write code to extract the user&rsquo;s
+data from such a file, if you can do it.)
+</p>
+<p>Finally, please be careful not to let installing or supporting
+system-specific code for non-GNU systems consume much of your own
+time.  See <a href="http://www.gnu.org/prep/standards/standards.html#System-Portability">GNU Coding Standards</a> in <cite>GNU Coding Standards</cite>.
+</p>
+<p>Suppose people ask for support for feature F on some non-GNU system,
+and feature F does work on GNU.  You can say yes if you wish, but you
+have no obligation to write or maintain that code.  You can tell them
+that it&rsquo;s their responsibility to write it and maintain it.  If they
+write good clean code for it, you can approve its installation, but
+that doesn&rsquo;t mean you or anyone else is obliged to support it.  If
+someday the code suffers from bitrot, you can delete it if users don&rsquo;t
+fix it.
+</p>
+<p>See <a href="#Suggested-Responses">Suggested Responses</a>, for some text you can use or adapt, if you
+like, to say no to these patches.  It aims to invite them to support
+the GNU system equally well in the new feature.  If there is no hope
+of that, just &ldquo;No thanks&rdquo; is enough.
+</p>
+<hr>
+<a name="Interoperation-with-Nonfree"></a>
+<div class="header">
+<p>
+Next: <a href="#Uninstalled-Code-in-Repo" accesskey="n" rel="next">Uninstalled Code in Repo</a>, Previous: <a href="#Non_002dGNU_002donly-Features" accesskey="p" rel="prev">Non-GNU-only Features</a>, Up: <a href="#Patches-Not-to-Accept" accesskey="u" rel="up">Patches Not to Accept</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+</div>
+<a name="Interoperation-with-Nonfree-Applications"></a>
+<h3 class="section">9.2 Interoperation with Nonfree Applications</h3>
+
+<p>It is quite usual to implement features in GNU programs to make them
+work conveniently with widely used nonfree tools and applications.
+But there are situations where you should not implement cooperation
+with a nonfree program, which we can refer to here as ShackleMe.
+</p>
+<ul>
+<li> If ShackleMe is not well-known, reject the idea.  GNU packages should
+not even <em>mention</em> an obscure nonfree program
+(see <a href="http://www.gnu.org/prep/standards/standards.html#References">References</a> in <cite>GNU Coding Standards</cite>).
+
+</li><li> If ShackleMe imposes something particularly nasty or dangerous, such
+as effective DRM or monopolistic file formats, you should refuse to
+give it any specific support.  But don&rsquo;t cripple general features so
+that they refuse to work with ShackleMe; that would be excessive.  It
+is ok to write code to extract the user&rsquo;s data from such files, if
+that is possible.
+
+</li><li> If ShackleMe does not run on the GNU operating system, and there is no
+comparable free program that people could use on the GNU system to do
+the same job, special support for ShackleMe would be a feature that
+works on non-GNU systems only.  Thus, you should refuse to support it.
+See <a href="#Non_002dGNU_002donly-Features">Non-GNU-only Features</a>.
+
+</li><li> If ShackleMe runs on GNU systems also, you can include support for it
+if you wish, but you don&rsquo;t have an obligation to include that, let
+alone ever to <em>run</em> it.  If you do include support for it, make
+sure the support for communicating with it works as well on the GNU
+system as it does on non-GNU systems.
+
+</li><li> If there are free programs that can replace ShackleMe, or try to, make
+sure your program works with them as well as it is reported to work
+with ShackleMe, or better.
+
+</li><li> You never have an obligation to write, install or maintain any sort of
+support for a nonfree program.  If it is unmaintained and breaks, and
+nobody else wants to maintain it you can delete it.  Don&rsquo;t feel
+trapped into working on it!
+</li></ul>
+
+<p>See <a href="#Suggested-Responses">Suggested Responses</a>, for text you can use, if you wish, to
+state your refusal to support ShackleMe without equally good support
+for ShackleMe&rsquo;s free competitors.  Its purpose is to invite the
+contributors to support those.  You can modify it as needed to fit the
+situation.
+</p>
+<hr>
+<a name="Uninstalled-Code-in-Repo"></a>
+<div class="header">
+<p>
+Previous: <a href="#Interoperation-with-Nonfree" accesskey="p" rel="prev">Interoperation with Nonfree</a>, Up: <a href="#Patches-Not-to-Accept" accesskey="u" rel="up">Patches Not to Accept</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+</div>
+<a name="Uninstalled-Code-in-Repo-1"></a>
+<h3 class="section">9.3 Uninstalled Code in Repo</h3>
+
+<p>When you want to put system-dependent code for a non-GNU feature into
+the package repository, without actually installing it, you need to make
+special arrangements with the GNU Project.
+</p>
+<p>To do that, you write to <a href="mailto:maintainers@gnu.org">maintainers@gnu.org</a> and explain the
+feature, its dependance on some other system, and the obstacle that
+has prevented supporting it on GNU.  They will make sure you
+understand the situation and the arrangements, and get your commitment
+to make the branch fade away later, in the proper way, if the feature
+goes unfinished.
+</p>
+<p>Practically speaking, these special arrangements mean you put the code
+in the package repository in a <em>discouraged branch</em> to show it is
+<em>not</em> installed, that you have no commitment to finish it, and
+that it might fade away.  Name the branch
+&lsquo;<samp>ungnu-temp/<var>name</var></samp>&rsquo;.  (If that name doesn&rsquo;t fit with the
+version control system you use, we will work out a solution.)
+</p>
+<p>Put in the branch a <samp>README</samp> file saying this:
+</p>
+<div class="smallexample">
+<pre class="smallexample">This code partially implements the <var>what is it</var> feature.  We can't
+install it now because it needs to be finished, so that it runs on the
+GNU system.
+
+We invite you to write the missing code to implement this feature on
+GNU, so we can install the feature.  Until then, this branch must not
+be merged into any branch that might ever be released.
+
+See the section &quot;Don't Install a Feature Until It Works on GNU&quot;, in the
+GNU Maintainer's Guide, for explanation of the reasons for this.
+</pre></div>
+
+<p>The discouraged branch &ldquo;fades away&rdquo; because you don&rsquo;t merge in
+changes from the program&rsquo;s trunk of development.  If the branch gets
+too obsolete to work at all, you simply delete it.
+</p>
 <hr>
 <a name="Mail"></a>
 <div class="header">
 <p>
-Next: <a href="#Old-Versions" accesskey="n" rel="next">Old Versions</a>, Previous: <a href="#Platforms" accesskey="p" rel="prev">Platforms</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+Next: <a href="#Old-Versions" accesskey="n" rel="next">Old Versions</a>, Previous: <a href="#Patches-Not-to-Accept" accesskey="p" rel="prev">Patches Not to Accept</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Dealing-With-Mail"></a>
-<h2 class="chapter">9 Dealing With Mail</h2>
+<h2 class="chapter">10 Dealing With Mail</h2>
 <a name="index-email"></a>
 
 <p>This chapter describes setting up mailing lists for your package, and
@@ -1525,7 +1793,7 @@ have them.
 Next: <a href="#Creating-Mailing-Lists" accesskey="n" rel="next">Creating Mailing Lists</a>, Up: <a href="#Mail" accesskey="u" rel="up">Mail</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Standard-Mailing-Lists-1"></a>
-<h3 class="section">9.1 Standard Mailing Lists</h3>
+<h3 class="section">10.1 Standard Mailing Lists</h3>
 
 <a name="index-standard-mailing-lists"></a>
 <a name="index-mailing-lists_002c-standard-names-of"></a>
@@ -1548,7 +1816,7 @@ move away from using <a href="mailto:bug-gnu-utils">bug-gnu-utils</a>.
 reports.
 </p>
 <a name="index-help-for-users_002c-mailing-list-for"></a>
-<p>Some GNU programs with many users have another mailing list,
+<p>Some GNU programs with many users have a help list,
 &lsquo;<samp>help-<var>package</var>@gnu.org</samp>&rsquo;, for people to ask other users for
 help.  If your program has many users, you should create such a list
 for it.  For a fairly new program, which doesn&rsquo;t have a large user
@@ -1575,7 +1843,7 @@ also be included in the manual and the package web pages (see <a href="#Web-Page
 Next: <a href="#Replying-to-Mail" accesskey="n" rel="next">Replying to Mail</a>, Previous: <a href="#Standard-Mailing-Lists" accesskey="p" rel="prev">Standard Mailing Lists</a>, Up: <a href="#Mail" accesskey="u" rel="up">Mail</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Creating-Mailing-Lists-1"></a>
-<h3 class="section">9.2 Creating Mailing Lists</h3>
+<h3 class="section">10.2 Creating Mailing Lists</h3>
 
 <a name="index-creating-mailing-lists"></a>
 <a name="index-mailing-lists_002c-creating"></a>
@@ -1594,7 +1862,7 @@ have an account there, please read
 <a href="https://www.gnu.org/software/README.accounts.html">https://www.gnu.org/software/README.accounts.html</a> (see <a href="#GNU-Accounts-and-Resources">GNU Accounts and Resources</a>).
 </p>
 <p>But if you don&rsquo;t want to learn how to do those things, you can ask
-<a href="mailto:savannah-hackers@gnu.org">savannah-hackers@gnu.org</a> to help you.
+<a href="mailto:new-mailing-list@gnu.org">new-mailing-list@gnu.org</a> to help you.
 </p>
 <a name="index-spam-prevention"></a>
 <p>You should moderate postings from non-subscribed addresses on your
@@ -1619,7 +1887,7 @@ are real.
 Previous: <a href="#Creating-Mailing-Lists" accesskey="p" rel="prev">Creating Mailing Lists</a>, Up: <a href="#Mail" accesskey="u" rel="up">Mail</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Replying-to-Mail-1"></a>
-<h3 class="section">9.3 Replying to Mail</h3>
+<h3 class="section">10.3 Replying to Mail</h3>
 
 <a name="index-responding-to-bug-reports"></a>
 <a name="index-bug-reports_002c-handling"></a>
@@ -1678,7 +1946,7 @@ submitting reports.
 Next: <a href="#Distributions" accesskey="n" rel="next">Distributions</a>, Previous: <a href="#Mail" accesskey="p" rel="prev">Mail</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Recording-Old-Versions"></a>
-<h2 class="chapter">10 Recording Old Versions</h2>
+<h2 class="chapter">11 Recording Old Versions</h2>
 <a name="index-version-control"></a>
 
 <p>It is very important to keep backup files of all source files of GNU.
@@ -1722,7 +1990,7 @@ upgrades, problems, and the like.
 Next: <a href="#Web-Pages" accesskey="n" rel="next">Web Pages</a>, Previous: <a href="#Old-Versions" accesskey="p" rel="prev">Old Versions</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Distributions-1"></a>
-<h2 class="chapter">11 Distributions</h2>
+<h2 class="chapter">12 Distributions</h2>
 
 <p>Please follow the GNU conventions when making GNU software
 distributions.
@@ -1751,7 +2019,7 @@ distributions.
 Next: <a href="#Distribution-Patches" accesskey="n" rel="next">Distribution Patches</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Distribution-tar-Files-1"></a>
-<h3 class="section">11.1 Distribution tar Files</h3>
+<h3 class="section">12.1 Distribution tar Files</h3>
 <a name="index-distribution_002c-tar-files"></a>
 
 <p>All packages should provide tar files for the distribution of their
@@ -1794,7 +2062,7 @@ target.
 Next: <a href="#Binary-Distribution" accesskey="n" rel="next">Binary Distribution</a>, Previous: <a href="#Distribution-tar-Files" accesskey="p" rel="prev">Distribution tar Files</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Distribution-Patches-1"></a>
-<h3 class="section">11.2 Distribution Patches</h3>
+<h3 class="section">12.2 Distribution Patches</h3>
 <a name="index-patches_002c-against-previous-releases"></a>
 
 <p>If the program is large, it is useful to make a set of diffs for each
@@ -1852,7 +2120,7 @@ version, and checking that the result exactly matches the new version.
 Next: <a href="#Distribution-on-ftp_002egnu_002eorg" accesskey="n" rel="next">Distribution on ftp.gnu.org</a>, Previous: <a href="#Distribution-Patches" accesskey="p" rel="prev">Distribution Patches</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Binary-Distribution-for-Nonfree-Platforms"></a>
-<h3 class="section">11.3 Binary Distribution for Nonfree Platforms</h3>
+<h3 class="section">12.3 Binary Distribution for Nonfree Platforms</h3>
 
 <p>Some package maintainers release pre-compiled binaries for proprietary
 systems such as Microsoft Windows or MacOS.  It&rsquo;s entirely up to you
@@ -1861,7 +2129,7 @@ Please do not let anyone make you feel you have an obligation to do
 this.
 </p>
 <p>If you distribute them, please inform their users prominently that
-those non-free platforms trample their freedom.  It is useful to refer
+those nonfree platforms trample their freedom.  It is useful to refer
 them to
 <a href="https://www.gnu.org/philosophy/free-software-even-more-important.html">https://www.gnu.org/philosophy/free-software-even-more-important.html</a>.
 You can say, &ldquo;This program respects your freedom, but Windows does
@@ -1875,7 +2143,7 @@ software that denies your freedom.&rdquo;
 Next: <a href="#Test-Releases" accesskey="n" rel="next">Test Releases</a>, Previous: <a href="#Binary-Distribution" accesskey="p" rel="prev">Binary Distribution</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Distribution-on-ftp_002egnu_002eorg-1"></a>
-<h3 class="section">11.4 Distribution on <code>ftp.gnu.org</code></h3>
+<h3 class="section">12.4 Distribution on <code>ftp.gnu.org</code></h3>
 <a name="index-GNU-ftp-site"></a>
 <a name="index-ftp_002egnu_002eorg_002c-the-GNU-release-site"></a>
 
@@ -1896,7 +2164,7 @@ new versions on <code>ftp.gnu.org</code>.
 Next: <a href="#Automated-FTP-Uploads" accesskey="n" rel="next">Automated FTP Uploads</a>, Previous: <a href="#Distribution-on-ftp_002egnu_002eorg" accesskey="p" rel="prev">Distribution on ftp.gnu.org</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Test-Releases-1"></a>
-<h3 class="section">11.5 Test Releases</h3>
+<h3 class="section">12.5 Test Releases</h3>
 <a name="index-test-releases"></a>
 <a name="index-beta-releases"></a>
 <a name="index-pretest-releases"></a>
@@ -1958,7 +2226,7 @@ change the number when you release changed code.
 Next: <a href="#Announcements" accesskey="n" rel="next">Announcements</a>, Previous: <a href="#Test-Releases" accesskey="p" rel="prev">Test Releases</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Automated-FTP-Uploads-1"></a>
-<h3 class="section">11.6 Automated FTP Uploads</h3>
+<h3 class="section">12.6 Automated FTP Uploads</h3>
 
 <a name="index-ftp-uploads_002c-automated"></a>
 <p>In order to upload new releases to <code>ftp.gnu.org</code> or
@@ -1998,7 +2266,7 @@ before they are made publicly available.
 Next: <a href="#Automated-Upload-Procedure" accesskey="n" rel="next">Automated Upload Procedure</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Automated-Upload-Registration-1"></a>
-<h4 class="subsection">11.6.1 Automated Upload Registration</h4>
+<h4 class="subsection">12.6.1 Automated Upload Registration</h4>
 
 <a name="index-registration-for-uploads"></a>
 <a name="index-uploads_002c-registration-for"></a>
@@ -2007,24 +2275,11 @@ Next: <a href="#Automated-Upload-Procedure" accesskey="n" rel="next">Automated U
 for your GNU package:
 </p>
 <ol>
-<li> Create an account for yourself at <a href="https://savannah.gnu.org">https://savannah.gnu.org</a>, if
-you don&rsquo;t already have one.  By the way, this is also needed to
-maintain the web pages at <a href="https://www.gnu.org">https://www.gnu.org</a> for your project
-(see <a href="#Web-Pages">Web Pages</a>).
+<li> Create an account for yourself at <a href="https://savannah.gnu.org">https://savannah.gnu.org</a>,
+and register your package there, if you haven&rsquo;t already done that.
+By the way, this is also needed to maintain the web pages at
+<a href="https://www.gnu.org">https://www.gnu.org</a> for your project (see <a href="#Web-Pages">Web Pages</a>).
 
-</li><li> In the &lsquo;<samp>My Account Conf</samp>&rsquo; page on <code>savannah</code>, upload the GPG
-key (in ASCII-armored format) that you will use to sign your packages.
-If you haven&rsquo;t created one before, you can do so with the command
-<code>gpg --gen-key</code> (you can accept and/or confirm the default
-answers to its questions).  Then, to get the ASCII-armored version,
-run &lsquo;<samp>gpg --export --armor <var>your_key_id</var></samp>&rsquo;.
-
-<p>Optional but recommended: Send your key to a GPG public key server:
-<code>gpg --keyserver keys.gnupg.net --send-keys <var>keyid</var></code>, where
-<var>keyid</var> is the eight hex digits reported by <code>gpg
---list-public-keys</code> on the <code>pub</code> line before the date.  For full
-information about GPG, see <a href="https://www.gnu.org/software/gpg">https://www.gnu.org/software/gpg</a>.
-</p>
 </li><li> Compose a message with the following items in some <var>msgfile</var>.
 Then GPG-sign it by running <code>gpg --clearsign <var>msgfile</var></code>, and
 finally email the resulting <samp><var>msgfile</var>.asc</samp> as an attachment to
@@ -2042,7 +2297,18 @@ don&rsquo;t make all releases yourself).
 
 </li><li> ASCII armored copies of GPG keys for any individuals listed in (3).
 </li></ol>
-</li></ol>
+
+</li><li> Publish the concatenated ASCII armored copies of your GPG key
+with the GPG keys listed in the previous step in the &lsquo;<samp>GPG Keys Used
+for Releases</samp>&rsquo; area of the &lsquo;<samp>Public info</samp>&rsquo; of the Savannah group
+of your package.
+
+<p>Optional but recommended: Send your keys to a GPG public key server:
+<code>gpg --keyserver keys.gnupg.net --send-keys <var>keyid</var>...</code>, where
+<var>keyid</var> is the eight hex digits reported by <code>gpg
+--list-public-keys</code> on the <code>pub</code> line before the date.  For full
+information about GPG, see <a href="https://www.gnu.org/software/gpg">https://www.gnu.org/software/gpg</a>.
+</p></li></ol>
 
 <p>The administrators will acknowledge your message when they have added
 the proper GPG keys as authorized to upload files for the
@@ -2063,7 +2329,7 @@ are not connected.
 Next: <a href="#FTP-Upload-Release-File-Triplet" accesskey="n" rel="next">FTP Upload Release File Triplet</a>, Previous: <a href="#Automated-Upload-Registration" accesskey="p" rel="prev">Automated Upload Registration</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Automated-Upload-Procedure-1"></a>
-<h4 class="subsection">11.6.2 Automated Upload Procedure</h4>
+<h4 class="subsection">12.6.2 Automated Upload Procedure</h4>
 
 <a name="index-uploads"></a>
 
@@ -2123,7 +2389,7 @@ processed at
 Next: <a href="#FTP-Upload-Directive-File" accesskey="n" rel="next">FTP Upload Directive File</a>, Previous: <a href="#Automated-Upload-Procedure" accesskey="p" rel="prev">Automated Upload Procedure</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-Release-File-Triplet-1"></a>
-<h4 class="subsection">11.6.3 FTP Upload Release File Triplet</h4>
+<h4 class="subsection">12.6.3 FTP Upload Release File Triplet</h4>
 
 <a name="index-FTP-uploads_002c-of-release-files"></a>
 
@@ -2158,7 +2424,7 @@ extension.  If you do not follow this naming convention, the upload
 Next: <a href="#FTP-Upload-Directory-Trees" accesskey="n" rel="next">FTP Upload Directory Trees</a>, Previous: <a href="#FTP-Upload-Release-File-Triplet" accesskey="p" rel="prev">FTP Upload Release File Triplet</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-Directive-File-1"></a>
-<h4 class="subsection">11.6.4 FTP Upload Directive File</h4>
+<h4 class="subsection">12.6.4 FTP Upload Directive File</h4>
 
 <a name="index-directive-file_002c-for-FTP-uploads"></a>
 
@@ -2251,7 +2517,7 @@ administrators as described above (see <a href="#Automated-Upload-Registration">
 Next: <a href="#FTP-Upload-File-Replacement" accesskey="n" rel="next">FTP Upload File Replacement</a>, Previous: <a href="#FTP-Upload-Directive-File" accesskey="p" rel="prev">FTP Upload Directive File</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-Directory-Trees-1"></a>
-<h4 class="subsection">11.6.5 FTP Upload Directory Trees</h4>
+<h4 class="subsection">12.6.5 FTP Upload Directory Trees</h4>
 
 <a name="index-directory-trees_002c-in-ftp-uploads"></a>
 <a name="index-hierarchy_002c-under-ftp-upload-directory"></a>
@@ -2286,7 +2552,7 @@ of many separate files.
 Next: <a href="#FTP-Upload-Standalone-Directives" accesskey="n" rel="next">FTP Upload Standalone Directives</a>, Previous: <a href="#FTP-Upload-Directory-Trees" accesskey="p" rel="prev">FTP Upload Directory Trees</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-File-Replacement-1"></a>
-<h4 class="subsection">11.6.6 FTP Upload File Replacement</h4>
+<h4 class="subsection">12.6.6 FTP Upload File Replacement</h4>
 
 <a name="index-replacing-uploaded-files"></a>
 <a name="index-uploads_002c-replacing"></a>
@@ -2333,7 +2599,7 @@ symlinks, also as described in the next section.
 Next: <a href="#FTP-Upload-Directive-File-_002d-v1_002e1" accesskey="n" rel="next">FTP Upload Directive File - v1.1</a>, Previous: <a href="#FTP-Upload-File-Replacement" accesskey="p" rel="prev">FTP Upload File Replacement</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-Standalone-Directives-1"></a>
-<h4 class="subsection">11.6.7 FTP Upload Standalone Directives</h4>
+<h4 class="subsection">12.6.7 FTP Upload Standalone Directives</h4>
 
 <a name="index-standalone-directives_002c-for-ftp-uploads"></a>
 <a name="index-directives-for-ftp-uploads_002c-standalone"></a>
@@ -2431,7 +2697,7 @@ recommend leaving all official releases in the main release directory.
 Next: <a href="#FTP-Upload-Directive-File-_002d-v1_002e0" accesskey="n" rel="next">FTP Upload Directive File - v1.0</a>, Previous: <a href="#FTP-Upload-Standalone-Directives" accesskey="p" rel="prev">FTP Upload Standalone Directives</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-Directive-File-_002d-v1_002e1-1"></a>
-<h4 class="subsection">11.6.8 FTP Upload Directive File - v1.1</h4>
+<h4 class="subsection">12.6.8 FTP Upload Directive File - v1.1</h4>
 
 <p>The v1.1 protocol for uploads lacked the <code>replace</code> directive;
 instead, file replacements were done automatically and silently
@@ -2446,7 +2712,7 @@ v1.1.
 Previous: <a href="#FTP-Upload-Directive-File-_002d-v1_002e1" accesskey="p" rel="prev">FTP Upload Directive File - v1.1</a>, Up: <a href="#Automated-FTP-Uploads" accesskey="u" rel="up">Automated FTP Uploads</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="FTP-Upload-Directive-File-_002d-v1_002e0-1"></a>
-<h4 class="subsection">11.6.9 FTP Upload Directive File - v1.0</h4>
+<h4 class="subsection">12.6.9 FTP Upload Directive File - v1.0</h4>
 
 <p>Support for v1.0 uploads was discontinued in May 2012; please upgrade
 to&nbsp;v1.2.
@@ -2469,7 +2735,7 @@ positively authenticate the signatures, then the files
 <samp>foo-1.0.tar.gz</samp> and <samp>foo-1.0.tar.gz.sig</samp> will be placed in the
 directory <samp>gnu/bar/v1</samp> of the <code>ftp.gnu.org</code> site.
 </p>
-<p>The directive file can be used to create currently non-existent
+<p>The directive file can be used to create currently nonexistent
 directory trees, as long as they are under the package directory for
 your package (in the example above, that is <code>bar</code>).
 </p>
@@ -2481,7 +2747,7 @@ your package (in the example above, that is <code>bar</code>).
 Previous: <a href="#Automated-FTP-Uploads" accesskey="p" rel="prev">Automated FTP Uploads</a>, Up: <a href="#Distributions" accesskey="u" rel="up">Distributions</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Announcing-Releases"></a>
-<h3 class="section">11.7 Announcing Releases</h3>
+<h3 class="section">12.7 Announcing Releases</h3>
 <a name="index-announcements"></a>
 
 <a name="index-info_002dgnu-mailing-list"></a>
@@ -2545,12 +2811,11 @@ of the <code>gnulib</code> project at
 Next: <a href="#Ethical-and-Philosophical-Consideration" accesskey="n" rel="next">Ethical and Philosophical Consideration</a>, Previous: <a href="#Distributions" accesskey="p" rel="prev">Distributions</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Web-Pages-1"></a>
-<h2 class="chapter">12 Web Pages</h2>
+<h2 class="chapter">13 Web Pages</h2>
 <a name="index-web-pages"></a>
 
-<p>As soon as a new package is dubbed GNU, its home page
-(&lsquo;<code>https://www.gnu.org/software/<var>package</var>/</code>&rsquo;)
-is listed on
+<p>When we dub a program a GNU package, we list its GNU home page, named
+<var>package</var> in &lsquo;<code>https://www.gnu.org/software/</code>&rsquo;, on
 <a href="https://www.gnu.org/software/software.html">https://www.gnu.org/software/software.html</a> and
 <a href="https://www.gnu.org/manual/manual.html">https://www.gnu.org/manual/manual.html</a>.  To avoid broken links,
 the webmasters create a temporary home page as follows:
@@ -2608,7 +2873,7 @@ then you can make the change or they can.
 Next: <a href="#Freedom-for-Web-Pages" accesskey="n" rel="next">Freedom for Web Pages</a>, Up: <a href="#Web-Pages" accesskey="u" rel="up">Web Pages</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Hosting-for-Web-Pages-1"></a>
-<h3 class="section">12.1 Hosting for Web Pages</h3>
+<h3 class="section">13.1 Hosting for Web Pages</h3>
 <a name="index-web-pages_002c-hosting-for"></a>
 
 <p>The best way to maintain the web pages for your project is to register
@@ -2643,15 +2908,15 @@ For details, see
 Next: <a href="#Manuals-on-Web-Pages" accesskey="n" rel="next">Manuals on Web Pages</a>, Previous: <a href="#Hosting-for-Web-Pages" accesskey="p" rel="prev">Hosting for Web Pages</a>, Up: <a href="#Web-Pages" accesskey="u" rel="up">Web Pages</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Freedom-for-Web-Pages-1"></a>
-<h3 class="section">12.2 Freedom for Web Pages</h3>
+<h3 class="section">13.2 Freedom for Web Pages</h3>
 <a name="index-web-pages_002c-freedom-for"></a>
 
 <p>If you use a site other than <code>www.gnu.org</code>, please make sure that
 the site runs on free software alone.  (It is ok if the site uses
 unreleased custom software, since that is free in a trivial sense:
 there&rsquo;s only one user and it has the four freedoms.)  If the web site
-for a GNU package runs on non-free software, the public will see this,
-and it will have the effect of granting legitimacy to the non-free
+for a GNU package runs on nonfree software, the public will see this,
+and it will have the effect of granting legitimacy to the nonfree
 program.
 </p>
 <p>If you use multiple sites, they should all follow that criterion.
@@ -2669,10 +2934,10 @@ because of patent problems (see <a href="#Ethical-and-Philosophical-Consideratio
 images is still not recommended, as the PNG and JPEG formats are
 generally superior.  See <a href="https://www.gnu.org/philosophy/gif.html">https://www.gnu.org/philosophy/gif.html</a>.
 </p>
-<p>Please make sure that any Javascript code in your web pages is covered
+<p>Please make sure that any JavaScript code in your web pages is covered
 by a free license, and has its license indicated in a way LibreJS can
 recognize.  See <a href="https://gnu.org/philosophy/javascript-trap.html">https://gnu.org/philosophy/javascript-trap.html</a>.
-If the Javascript in the page is minified, or for any other reason is
+If the JavaScript in the page is minified, or for any other reason is
 not the source code, it must point to its source code as described
 there.
 </p>
@@ -2683,7 +2948,7 @@ there.
 Next: <a href="#CVS-Keywords-in-Web-Pages" accesskey="n" rel="next">CVS Keywords in Web Pages</a>, Previous: <a href="#Freedom-for-Web-Pages" accesskey="p" rel="prev">Freedom for Web Pages</a>, Up: <a href="#Web-Pages" accesskey="u" rel="up">Web Pages</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Manuals-on-Web-Pages-1"></a>
-<h3 class="section">12.3 Manuals on Web Pages</h3>
+<h3 class="section">13.3 Manuals on Web Pages</h3>
 <a name="index-web-pages_002c-including-manuals-on"></a>
 <a name="index-formats-for-documentation_002c-desired"></a>
 
@@ -2723,7 +2988,7 @@ will do so based on the contents of your <samp>manual</samp> directory.
 Up: <a href="#Manuals-on-Web-Pages" accesskey="u" rel="up">Manuals on Web Pages</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Invoking-gendocs_002esh-1"></a>
-<h4 class="subsection">12.3.1 Invoking <code>gendocs.sh</code></h4>
+<h4 class="subsection">13.3.1 Invoking <code>gendocs.sh</code></h4>
 <a name="index-gendocs_002esh"></a>
 <a name="index-generating-documentation-output"></a>
 <a name="index-documentation-output_002c-generating"></a>
@@ -2824,7 +3089,7 @@ correspondence about <code>gendocs</code> to <a href="mailto:bug-texinfo@gnu.org
 Previous: <a href="#Manuals-on-Web-Pages" accesskey="p" rel="prev">Manuals on Web Pages</a>, Up: <a href="#Web-Pages" accesskey="u" rel="up">Web Pages</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="CVS-Keywords-in-Web-Pages-1"></a>
-<h3 class="section">12.4 CVS Keywords in Web Pages</h3>
+<h3 class="section">13.4 CVS Keywords in Web Pages</h3>
 <a name="index-CVS-keywords-in-web-pages"></a>
 <a name="index-RCS-keywords-in-web-pages"></a>
 <a name="index-_0024-keywords-in-web-pages"></a>
@@ -2870,7 +3135,7 @@ output avoiding the literal keyword string.
 Next: <a href="#Humor" accesskey="n" rel="next">Humor</a>, Previous: <a href="#Web-Pages" accesskey="p" rel="prev">Web Pages</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Ethical-and-Philosophical-Consideration-1"></a>
-<h2 class="chapter">13 Ethical and Philosophical Consideration</h2>
+<h2 class="chapter">14 Ethical and Philosophical Consideration</h2>
 <a name="index-ethics"></a>
 <a name="index-philosophy"></a>
 
@@ -2907,24 +3172,24 @@ safe from patents, so we use the Ogg Theora and WebM formats for which
 no licensing consortium has been set up.  GNU programs and their web
 sites should not distribute video in MPEG-2 or MPEG 4 formats.
 </p>
-<p>A GNU package should not recommend use of any non-free program, nor
-should it require a non-free program (such as a non-free compiler or
+<p>A GNU package should not recommend use of any nonfree program, nor
+should it require a nonfree program (such as a nonfree compiler or
 IDE) to build.  Thus, a GNU package cannot be written in a programming
 language that does not have a free software implementation.  Now that
 GNU/Linux systems are widely available, all GNU packages should
 provide full functionality on a 100% free GNU/Linux system, and should
-not require any non-free software to build or function.
+not require any nonfree software to build or function.
 The GNU Coding Standards say a lot more about this issue.
 </p>
-<p>Similarly, a GNU package should not require the use of non-free
+<p>Similarly, a GNU package should not require the use of nonfree
 software, including JavaScript, for the coordination of its
 development.  For example, please don&rsquo;t use Transifex for translation
-of your software because it requires your translators to use non-free,
+of your software because it requires your translators to use nonfree,
 JavaScript-based editing tools.  Instead, a service without any
 ethical concerns should be used, such as The Translation Project
 (<a href="https://translationproject.org">https://translationproject.org</a>).
 </p>
-<p>A GNU package should not refer the user to any non-free documentation
+<p>A GNU package should not refer the user to any nonfree documentation
 for free software.  The need for free documentation to come with free
 software is now a major focus of the GNU project; to show that we are
 serious about the need for free documentation, we must not contradict
@@ -2955,7 +3220,7 @@ project when such issues come up.
 Next: <a href="#Other-Politics" accesskey="n" rel="next">Other Politics</a>, Previous: <a href="#Ethical-and-Philosophical-Consideration" accesskey="p" rel="prev">Ethical and Philosophical Consideration</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Humor-and-GNU"></a>
-<h2 class="chapter">14 Humor and GNU</h2>
+<h2 class="chapter">15 Humor and GNU</h2>
 
 <p>In GNU, we appreciate humor in our work.
 </p>
@@ -2993,7 +3258,7 @@ is ok.  GNU is a 21st century project, not a 19th.
 Next: <a href="#Terminology" accesskey="n" rel="next">Terminology</a>, Previous: <a href="#Humor" accesskey="p" rel="prev">Humor</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Other-Politics-1"></a>
-<h2 class="chapter">15 Other Politics</h2>
+<h2 class="chapter">16 Other Politics</h2>
 
 <p>The GNU Project supports the cause of software freedom, that the users
 of computing should have control of their computing activities.  This
@@ -3007,7 +3272,10 @@ internet; opposing censorship, for instance.
 </p>
 <p>A GNU package should not seriously advocate any other political
 causes.  Not that the GNU Project opposes those other causes.  Rather,
-it is neutral on them, and GNU packages should be neutral too.
+it is neutral on them, and GNU packages should be neutral too.  For
+example, if you are (say) a pacifist, you must not advocate pacifism
+in the GNU package you develop.  Contrariwise, if you want to launch a
+war, the GNU package you develop shouldn&rsquo;t advocate that either.
 </p>
 <hr>
 <a name="Terminology"></a>
@@ -3016,7 +3284,7 @@ it is neutral on them, and GNU packages should be neutral too.
 Next: <a href="#Interviews-and-Speeches" accesskey="n" rel="next">Interviews and Speeches</a>, Previous: <a href="#Other-Politics" accesskey="p" rel="prev">Other Politics</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Terminology-Issues"></a>
-<h2 class="chapter">16 Terminology Issues</h2>
+<h2 class="chapter">17 Terminology Issues</h2>
 <a name="index-terminology"></a>
 
 <p>This chapter explains a couple of issues of terminology which are
@@ -3037,7 +3305,7 @@ about GNU.
 Next: <a href="#GNU-and-Linux" accesskey="n" rel="next">GNU and Linux</a>, Up: <a href="#Terminology" accesskey="u" rel="up">Terminology</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Free-Software-and-Open-Source-1"></a>
-<h3 class="section">16.1 Free Software and Open Source</h3>
+<h3 class="section">17.1 Free Software and Open Source</h3>
 <a name="index-free-software-movement"></a>
 <a name="index-open-source"></a>
 <a name="index-movement_002c-free-software"></a>
@@ -3075,7 +3343,7 @@ well.
 Previous: <a href="#Free-Software-and-Open-Source" accesskey="p" rel="prev">Free Software and Open Source</a>, Up: <a href="#Terminology" accesskey="u" rel="up">Terminology</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="GNU-and-Linux-1"></a>
-<h3 class="section">16.2 GNU and Linux</h3>
+<h3 class="section">17.2 GNU and Linux</h3>
 <a name="index-Linux"></a>
 <a name="index-GNU_002fLinux"></a>
 
@@ -3132,7 +3400,7 @@ Note that this uses a space, not a slash.
 Next: <a href="#Hosting" accesskey="n" rel="next">Hosting</a>, Previous: <a href="#Terminology" accesskey="p" rel="prev">Terminology</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Interviews-and-Speeches-1"></a>
-<h2 class="chapter">17 Interviews and Speeches</h2>
+<h2 class="chapter">18 Interviews and Speeches</h2>
 
 <p>Interviews and speeches about your package are an important channel
 for informing the public about the GNU system and the ideas of the
@@ -3201,7 +3469,7 @@ MPEG2 or MPEG4.  Plain text, HTML and PDF are good.
 Next: <a href="#Donations" accesskey="n" rel="next">Donations</a>, Previous: <a href="#Interviews-and-Speeches" accesskey="p" rel="prev">Interviews and Speeches</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Hosting-1"></a>
-<h2 class="chapter">18 Hosting</h2>
+<h2 class="chapter">19 Hosting</h2>
 <a name="index-CVS-repository"></a>
 <a name="index-repository"></a>
 <a name="index-source-repository"></a>
@@ -3250,7 +3518,7 @@ on www.gnu.org for more information on how to contribute.
 Next: <a href="#Free-Software-Directory" accesskey="n" rel="next">Free Software Directory</a>, Previous: <a href="#Hosting" accesskey="p" rel="prev">Hosting</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Donations-1"></a>
-<h2 class="chapter">19 Donations</h2>
+<h2 class="chapter">20 Donations</h2>
 <a name="index-Donations_002c-for-packages"></a>
 <a name="index-Money_002c-donated-to-packages"></a>
 
@@ -3313,7 +3581,7 @@ of or as well as package-specific donations.
 Next: <a href="#Using-the-Proofreaders-List" accesskey="n" rel="next">Using the Proofreaders List</a>, Previous: <a href="#Donations" accesskey="p" rel="prev">Donations</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Free-Software-Directory-1"></a>
-<h2 class="chapter">20 Free Software Directory</h2>
+<h2 class="chapter">21 Free Software Directory</h2>
 <a name="index-Free-Software-Directory"></a>
 <a name="index-Directory_002c-Free-Software"></a>
 
@@ -3330,10 +3598,10 @@ the Free Software Directory.
 <a name="Using-the-Proofreaders-List"></a>
 <div class="header">
 <p>
-Next: <a href="#GNU-Free-Documentation-License" accesskey="n" rel="next">GNU Free Documentation License</a>, Previous: <a href="#Free-Software-Directory" accesskey="p" rel="prev">Free Software Directory</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+Next: <a href="#Suggested-Responses" accesskey="n" rel="next">Suggested Responses</a>, Previous: <a href="#Free-Software-Directory" accesskey="p" rel="prev">Free Software Directory</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="Using-the-Proofreaders-List-1"></a>
-<h2 class="chapter">21 Using the Proofreaders List</h2>
+<h2 class="chapter">22 Using the Proofreaders List</h2>
 <a name="index-proofreading"></a>
 
 <p>If you want help finding errors in documentation,
@@ -3388,13 +3656,71 @@ When you get enough volunteers, send another message to the list saying
 
 
 <hr>
+<a name="Suggested-Responses"></a>
+<div class="header">
+<p>
+Next: <a href="#GNU-Free-Documentation-License" accesskey="n" rel="next">GNU Free Documentation License</a>, Previous: <a href="#Using-the-Proofreaders-List" accesskey="p" rel="prev">Using the Proofreaders List</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+</div>
+<a name="Suggested-Responses-1"></a>
+<h2 class="appendix">Appendix A Suggested Responses</h2>
+
+<p>Here are some responses you can use when appropriate, if you want to.
+</p>
+<p>Here&rsquo;s a way to say no to installing code to make your package
+work on a proprietary operating system, ShackleOS.
+</p>
+<blockquote>
+<p>You&rsquo;ve asked us to install support for doing XYZ on ShackleOS.  We can&rsquo;t
+do that until we have support for XYZ on the GNU system.  GNU Project
+policy is not to add special support for a nonfree operating system
+until we have equivalent support for the GNU system.
+</p>
+<p>A nonfree system subjugates users.  You may not notice this if you
+have become accustomed to such subjugation, but we do.  The Free Software
+Movement aims to liberate those users by replacing nonfree systems
+with free software such as the GNU system.
+</p>
+<p>This program does not aim to replace ShackleOS, but the GNU system does.
+We must support the effort to supplant ShackleOS, not weaken it.  If
+we were to implement more or better support for ShackleOS than for GNU, we
+would score an own goal.
+</p>
+<p>So please make this feature work on GNU, and then we can install it.
+</p></blockquote>
+
+<p>Here&rsquo;s a way to say no to installing code to make your package
+work with a proprietary program, ShackleMe.
+</p>
+<blockquote>
+<p>You&rsquo;ve asked us to install a feature specifically to work with
+ShackleMe, but that program is nonfree.  GNU Project policy is not to
+add special support for interoperation with a nonfree program until we
+support interoperation with comparable free programs equally well or
+better.
+</p>
+<p>A nonfree program subjugates users.  You may not notice this if you
+have become accustomed to such subjugation, but we do.  The mission of
+the GNU Project is to liberate those users by replacing the nonfree
+programs with free programs.
+</p>
+<p>This program does not aim to replace ShackleMe, but other free
+programs do or should.  We must support their effort to supplant
+ShackleMe.  If we were to implement interoperability with ShackleMe
+more than with them, this program would become an additional obstacle
+to their success.  We would score an own goal.
+</p>
+<p>So please make this feature work well with those free replacements
+first.  Once we support them, we can support ShackleMe too.
+</p></blockquote>
+
+<hr>
 <a name="GNU-Free-Documentation-License"></a>
 <div class="header">
 <p>
-Next: <a href="#Index" accesskey="n" rel="next">Index</a>, Previous: <a href="#Using-the-Proofreaders-List" accesskey="p" rel="prev">Using the Proofreaders List</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
+Next: <a href="#Index" accesskey="n" rel="next">Index</a>, Previous: <a href="#Suggested-Responses" accesskey="p" rel="prev">Suggested Responses</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; [<a href="#SEC_Contents" title="Table of contents" rel="contents">Contents</a>][<a href="#Index" title="Index" rel="index">Index</a>]</p>
 </div>
 <a name="GNU-Free-Documentation-License-1"></a>
-<h2 class="appendix">Appendix A GNU Free Documentation License</h2>
+<h2 class="appendix">Appendix B GNU Free Documentation License</h2>
 
 <a name="index-FDL_002c-GNU-Free-Documentation-License"></a>
 <div align="center">Version 1.3, 3 November 2008
@@ -3784,7 +4110,7 @@ not give you any rights to use it.
 of the GNU Free Documentation License from time to time.  Such new
 versions will be similar in spirit to the present version, but may
 differ in detail to address new problems or concerns.  See
-<a href="https://www.gnu.org/copyleft/">https://www.gnu.org/copyleft/</a>.
+<a href="https://www.gnu.org/licenses/">https://www.gnu.org/licenses/</a>.
 </p>
 <p>Each version of the License is given a distinguishing version number.
 If the Document specifies that a particular numbered version of this

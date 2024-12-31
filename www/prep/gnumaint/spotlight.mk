@@ -12,7 +12,7 @@ REL_BY_TIME = $(SL_TMP)/releases-by-time.gnu
 REL_THIS_MONTH = $(SL_TMP)/releases-this-month.gnu
 REL_READY = $(SL_TMP)/releases-ready.gnu
 REL_MD = $(SL_TMP)/releases.md
-SL_MD = $(SL_DIR)/spotlight-$(shell date +%Y-%m-%d).md
+SL_MD = $(SL_DIR)/gnu-spotlight-$(shell date +%Y-%m-%d).md
 ACTIVITY_REPORT = $(SL_TMP)/activity-report.txt
 
 define HELP

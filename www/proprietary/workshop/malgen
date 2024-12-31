@@ -7,7 +7,7 @@
 
 # The script processes all pages when no argument is given.
 
-# Copyright (C) 2018, 2019, 2020, 2021 Free Software Foundation, Inc.
+# Copyright (C) 2018, 2019, 2020, 2021, 2023 Free Software Foundation, Inc.
 
 # Copying and distribution of this file, with or without modification,
 # are permitted in any medium without royalty provided the copyright
@@ -63,13 +63,16 @@ EOF
           /%type: Targets/r'"$temp1" targets.rec
 }
 
-function rec2html () {
 # Convert the blurbs to entries in malware-*.html or proprietary-*.html.
+function rec2html () {
   sed    '$ { /^$/d }' $temp1 > $temp2
   sed    '/^[-0-9][-0-9]*$/d' $temp2 |
   sed    '/^Id:/p;/^Blurb:/p;/^+/p;/^$/p;d' |
   sed    's,^Id:[ \t]*\([0-9]\{9\}\(\..\)\?\).*$,  <li id="M\1">,' |
-  sed    's,<li id="M\(20[012][0-9]\)\([0-9]\{2\}\).*$,&\n    <!--#set var="DATE" value='"'"'<small class="date-tag">\1-\2</small>'"'"'\
+  sed    's,[[:space:]]*<li id="M\(20[012][0-9]\)\([0-9]\{2\}\).*$,'\
+'<!-- Copied from workshop/mal.rec. Do not edit in '"$1"'. -->\
+&\
+    <!--#set var="DATE" value='"'"'<small class="date-tag">\1-\2</small>'"'"'\
     --><!--#echo encoding="none" var="DATE" -->,
           s,date-tag">\([0-9]\{4\}\)-00,date-tag">[\1],
           s,^$,  </li>\n,
@@ -79,11 +82,23 @@ function rec2html () {
           $s,$,\n  </li>\n</ul>,' > $temp1
 }
 
-function rec2all () {
 # Convert the blurbs to entries in all.html.
+function rec2all () {
+  split="<span class=\"gnun-split\"></span>"
+  yr="20[012][0-9]"
+  md="[0-9]\\{2\\}"
   sed    '$ { /^$/d }' $temp1 > $temp2
   sed    '/^Added:/p;/^Id:/p;/^Blurb:/p;/^+/p;/^$/p;d' $temp2 |
-  sed    "/Added:/ {N; s,Added:[ \t]*\\(20[012][0-9]-[0-9]\\{2\\}-[0-9]\\{2\\}\\)\\nId:[ \t]*\\(20[012][0-9]\\)\\([0-9]\\{2\\}\\)\\([0-9]\\{2\\}\\).*$,<!--#set var='ADD' value='\\1' --><!--#set var='PUB' value='\\2-\\3-\\4' --><li><small class='date-tag'>Added: <span class=\"gnun-split\"></span><!--#echo encoding='none' var='ADD' --><span class=\"gnun-split\"></span> \\&mdash; Latest reference: <span class=\"gnun-split\"></span><!--#echo encoding='none' var='PUB' --></small>, }" |
+  sed    -e "/^Added:/! { p; d }" -e "N" \
+         -e "s,Added:[ \t]*\\($yr-$md-$md\\),\
+<!--#set var='ADD' value='\\1' -->,"\
+         -e "s,Id:[ \t]*\\($yr\\)\\($md\\)\\($md\\).*$,\
+<!--#set var='PUB' value='\\1-\\2-\\3' -->," \
+         -e "i<!-- Copied from workshop/mal.rec; don't edit in $1. -->" \
+         -e "a<li><small class='date-tag'>Added: $split" \
+         -e "a<!--#echo encoding='none' var='ADD' -->$split" \
+         -e "a\\&mdash; Latest reference: $split<!--#echo" \
+         -e "aencoding='none' var='PUB' --></small>" |
   sed    's,^$,  </li>\n,
           s,^Blurb:[ \t]*,    ,
           s,^+, ,
@@ -173,7 +188,7 @@ $wrong_targets
           $sorted  > $temp1
 
       if [ -s $temp1 ]; then
-        rec2html
+        rec2html "$f"
         insert_list
       else
         echo 1>&2 "!!! No item was found for $f#$t."
@@ -198,7 +213,7 @@ $wrong_targets
       done | awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n"; i = 1 }
                   { if (i++ > 5) { exit 0; } print }
                  ' > $temp1
-      rec2html
+      rec2html "$f"
       insert_list
      else
       for i in $all; do
@@ -208,7 +223,7 @@ $wrong_targets
       done | awk 'BEGIN { RS=""; FS="\n"; ORS="\n\n"; i = 1 }
                   { print }
                  ' > $temp1
-      rec2all
+      rec2all "$f"
       insert_list
      fi
     fi

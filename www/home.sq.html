@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/home.en.html" -->
 
 <!--#include virtual="/server/header.sq.html" -->
-<!-- Parent-Version: 1.97 -->
+<!-- Parent-Version: 1.99 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
 <!--#if expr="$QUERY_STRING = /distro=([^&#]+)/"
@@ -9,7 +9,7 @@
 <!--#set var="DISTRO" value="$1"
 -->
 <!--#else -->
-<!--#set var="DISTRO" value="trisquel"
+<!--#set var="DISTRO" value="dragora"
 -->
 <!--#endif -->
 
@@ -215,16 +215,7 @@ video track a[href] { color: white; }
 <!--#include virtual="/po/home.translist" -->
 <!--#include virtual="/server/banner.sq.html" -->
 <p class="no-display">GNU është i vetmi sistem operativ i zhvilluar për t’u dhënë liri përdoruesve
-të tij.  Ç’është GNU-ja, dhe ç’liri është në lojë?</p>
-
-<p>
-  <a href="/gnu40/">
-  <img style="display: block;
-              max-width: 95%; max-height: 6.5em;
-              margin-left: auto; margin-right: auto;"
-       src="/gnu40/GNU40_HM_banner.png"
-       alt="40th GNU Anniversary Hacker Meeting"/></a>
-</p>
+të tij.  Ç’është GNU-ja dhe ç’liri është në lojë?</p>
 
 <!--GNUN: OUT-OF-DATE NOTICE-->
 <!--#include virtual="/server/top-addendum.sq.html" -->
@@ -233,17 +224,32 @@ të tij.  Ç’është GNU-ja, dhe ç’liri është në lojë?</p>
 
 <div style="margin: 2.3em auto 0" class="c">
 
-<!--#comment text="Please change the URLs of embedded resources from
-https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684)" -->
+<!-- Please change the URLs of embedded resources from
+https://static.fsf.org/* to https://static.gnu.org/* (RT #1868684) -->
 <video width="512" height="288" controls="controls" crossorigin="anonymous"
 poster="https://static.gnu.org/nosvn/videos/escape-to-freedom/thumbnails/festival.jpeg">
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm" type="video/webm" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"  type="video/ogg" />
-<source src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"  type="video/mp4" />
-<track kind="subtitles" label="Anglisht" srclang="en" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt" default="default" />
-<track kind="subtitles" label="Spanjisht" srclang="es" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt" />
-<track kind="subtitles" label="Frëngjisht" srclang="fr" src="/server/banners/escape-to-freedom_fr.vtt" />
-<track kind="subtitles" label="Kinezçe" srclang="zh" src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.webm"
+  type="video/webm" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.ogv"
+  type="video/ogg" />
+<source
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/videos/escape-to-freedom-720p.mp4"
+  type="video/mp4" />
+<track kind="subtitles" label="Anglisht" srclang="en"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_en.vtt"
+  default="default" />
+<track kind="subtitles" label="Çekisht" srclang="cs"
+  src="/server/banners/escape-to-freedom_cs.vtt" />
+<track kind="subtitles" label="Spanjisht" srclang="es"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_es.vtt"
+/>
+<track kind="subtitles" label="Frëngjisht" srclang="fr"
+  src="/server/banners/escape-to-freedom_fr.vtt" />
+<track kind="subtitles" label="Kinezçe" srclang="zh"
+  src="https://static.gnu.org/nosvn/videos/escape-to-freedom/captions/escape-to-freedom_zh.vtt"
+/>
 </video>
 </div>
 
@@ -273,14 +279,12 @@ lirë.  <a href="#More-GNU">Më tepër mbi GNU-në gjeni më poshtë</a>.</p>
 <div class="screenshot">
 
  <!--#if expr="$DISTRO = dragora" -->
-<a href="/distros/screenshots/dragora-ice.png"><img
+<a href="/distros/screenshots/dragora-tde.jpg"><img
    width="512" height="288"
-   src="/distros/screenshots/dragora-ice.png"
-   alt="&nbsp;[Pamje ekrani nga Dragora&nbsp;3.0-beta1 me përgjegjësin e dritareve
-IceWM]&nbsp;" /></a>
-<p><small><a href="https://dragora.org/en/index.html">
-Dragora&nbsp;3.0-beta1</a> me përgjegjës dritaresh <a
-href="https://ice-wm.org/"> IceWM</a> të përshtatur</small></p>
+   src="/distros/screenshots/dragora-tde-medium.jpg"
+   alt="&nbsp;[Pamje ekrani nga&nbsp;3.0-beta2 me dekstopin TDE]&nbsp;" /></a>
+<p><small><a href="https://dragora.org/index.html"> Dragora&nbsp;3.0-beta2</a>
+me desktopin <a href="https://www.trinitydesktop.org/">TDE</a></small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = guix" -->
@@ -290,7 +294,7 @@ href="https://ice-wm.org/"> IceWM</a> të përshtatur</small></p>
    alt="&nbsp;[Pamje ekrani e Guix&nbsp;0.15 me desktopin GNOME&nbsp;3]&nbsp;" /></a>
 <p><small><a href="/software/guix/">Guix&nbsp;0.15</a> me desktopin <a
 href="https://www.gnome.org/">GNOME&nbsp;3</a>, shfletuesin Epiphany,
-lojtësin e videove Totem, dhe emuluesin GNOME të terminalit</small></p>
+lojtësin e videove Totem dhe emuluesin GNOME të terminalit</small></p>
 
  <!--#endif -->
 <!--#if expr="$DISTRO = hyperbola" -->
@@ -300,7 +304,7 @@ lojtësin e videove Totem, dhe emuluesin GNOME të terminalit</small></p>
    alt="&nbsp;[Pamje ekrani nga Hyperbola me përgjegjësin e dritareve i3]&nbsp;" /></a>
 <p><small><a href="https://www.hyperbola.info/"> Hyperbola&nbsp;0.3</a> me <a
 href="https://i3wm.org/">përgjegjësin i3 të dritareve</a>, cool-retro-term
-(emulues terminali), Gimp (përpunues figurash), dhe Iceweasel-UXP
+(emulues terminali), Gimp (përpunues figurash) dhe Iceweasel-UXP
 (shfletues)</small></p>
 
  <!--#endif -->
@@ -319,7 +323,7 @@ href="http://lxde.sourceforge.net/about.html">desktopin LXDE</a></small></p>
    src="/distros/screenshots/gnome3-medium.jpg"
    alt="&nbsp;[Pamje ekrani e PureOS&nbsp;8 me desktopin GNOME&nbsp;3&nbsp;" /></a>
 <p><small><a href="https://www.pureos.net/">PureOS&nbsp;8</a> me desktopin <a
-href="https://www.gnome.org/">GNOME&nbsp;3</a>, PureBrowser (shfletues), dhe
+href="https://www.gnome.org/">GNOME&nbsp;3</a>, PureBrowser (shfletues) dhe
 Gimp (përpunues figurash)</small></p>
 
  <!--#endif -->
@@ -339,10 +343,9 @@ href="https://www.libreoffice.org/">LibreOffice</a>.</small></p>
  <div>
   <a href="/home.html?distro=dragora#gnu-linux"><img
    width="128" height="72"
-   src="/distros/screenshots/dragora-ice-thumb.jpg"
-   alt="&nbsp;[Pamje ekrani nga Dragora&nbsp;3.0-beta1 me përgjegjësin e dritareve
-IceWM]&nbsp;" /></a>
-  <p><small>Dragora / IceWM</small></p>
+   src="/distros/screenshots/dragora-tde-thumb.jpg"
+   alt="&nbsp;[Pamje ekrani nga&nbsp;3.0-beta2 me dekstopin TDE]&nbsp;" /></a>
+  <p><small>Dragora / TDE</small></p>
  </div>
 
  <div>
@@ -417,7 +420,7 @@ do të duhej të sillnit në mend “i lirë”, si te “fjala e lirë”, jo s
 
 <ul>
 <li>Liria për ta xhiruar programin si të doni, për çfarëdo qëllimi (liria 0)</li>
-<li>Liria për të studiuar se si punon programi, dhe për ta ndryshuar që të bëjë
+<li>Liria për të studiuar se si punon programi dhe për ta ndryshuar që të bëjë
 llogaritjet tuaja ashtu si doni ju (liria 1).   Hyrja në kodin burim është
 parakusht për këtë.</li>
 <li>Liria për të rishpërndarë kopje, që kështu të mund t’u vini në ndihmë të
@@ -473,12 +476,12 @@ zhvillojnë Hurd-in, ngaqë është projekt teknik interesant.</p>
      src="/graphics/snowflake-purple.png" 
      alt="Ndihmoni njerëzit të anashkalojnë censurimin. Xhironi Snowflake!" /></a></p>
 
-<div id="franklin" class="emph-box color1">
-<blockquote>
-<p><i>Teksa shijojmë përparimet e mëdha nga shpikjet e të tjerëve, duhet të na
-gëzojë mundësia për t’u shërbyer të tjerëve përmes çfarëdo shpikjeje tonës
-dhe këtë duhet ta bëjmë lirisht dhe pa kursim.</i><br /> &mdash;Benjamin Franklin</p> 
-</blockquote> 
+<div id="giving-guide" class="emph-box color1">
+<p>Këtë vit, <a
+href="https://www.fsf.org/blogs/community/2024-ethical-tech-giving-guide">
+si dhuratë zgjidhni Lirinë</a>. <strong><a
+href="https://www.fsf.org/givingguide/v14/"> Udhërrëfyes Dhurimi Teknologjie
+Etike</a></strong></p>
 </div>
 
 <div id="kind-comm" class="emph-box color2">
@@ -542,7 +545,9 @@ mirëmbajtjen e një paketeje GNU</a>? Këto paketa duan mirëmbajtës:</strong>
 <li>
   <a href="/software/cfengine/">cfengine</a>, <a
 href="/software/halifax/">halifax</a>, <a
-href="/software/quickthreads/">quickthreads</a></li>
+href="/software/quickthreads/">quickthreads</a>, <a
+href="/software/guile-sdl/">guile-sdl</a>, <a
+href="/software/superopt/">superopt</a></li>
 </ul>
 
 <p>Veç kësaj, këto paketa presin për bashkë-mirëmbajtës:</p>
@@ -619,9 +624,9 @@ href="mailto:webmasters@gnu.org">&lt;webmasters@gnu.org&gt;</a>.</p>
         href="/server/standards/README.translations.html">Translations
         README</a>. -->
 Përpiqemi fort dhe bëjmë sa mundemi për të ofruar përkthime me cilësi të
-mirë dhe të përpikta.  Megjithatë, nuk jemi të përjashtuar nga
-papërsosuritë. Ju lutemi, komentet dhe këshillat e përgjithshme lidhur me
-këtë, dërgojini te <a
+mirë dhe të përpikta.  Megjithatë, s’jemi të përjashtuar nga papërsosuri. Ju
+lutemi, komentet dhe këshillat e përgjithshme lidhur me këtë, dërgojini te
+<a
 href="mailto:web-translators@gnu.org">&lt;web-translators@gnu.org&gt;</a>.</p><p>Për
 të dhëna mbi bashkërendimin dhe parashtrimin e përkthimeve të faqeve tona
 web, shihni <a href="/server/standards/README.translations.html">README për
@@ -644,7 +649,7 @@ përkthimet</a>.</p>
 
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Të drejta kopjimi &copy; 1996-2023 <a href="http://www.fsf.org">Free
+<p>Të drejta kopjimi &copy; 1996-2024 <a href="http://www.fsf.org">Free
 Software Foundation</a>, Inc.</p>
 
 <p>Kjo faqe mund të përdoret sipas një licence <a rel="license"
@@ -660,7 +665,7 @@ Attribution-NoDerivatives 4.0 International License</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 U përditësua më:
 
-$Date: 2023/04/16 00:30:32 $
+$Date: 2024/12/03 20:32:16 $
 
 <!-- timestamp end -->
 </p>

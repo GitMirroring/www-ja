@@ -4,15 +4,21 @@
 <!--#echo
  encoding='none' var='LINK' -->
 <img src="/graphics/icons/home.png" height="26" width="26"
-     alt="GNU 主页" title="GNU 主页" /></a>&nbsp;/
+   alt="GNU 主页" title="GNU 主页" /></a>&nbsp;/
 <!--#set var='LINK'
  value='<a href="/philosophy/philosophy.html#content">' -->
 <!--#echo
  encoding='none' var='LINK' -->
 哲学</a>&nbsp;/
-<!--#if expr="$TAGS = /speeches/" -->
+<!--#if expr="$TAGS = /humor/" -->
 <!--#set var='LINK'
- value='<a href="/philosophy/speeches-and-interview#content">' -->
+ value='<a href="/philosophy/third-party-ideas.html#humor">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+幽默</a>&nbsp;/
+<!--#elif expr="$TAGS = /speeches/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/speeches-and-interviews.html#content">' -->
 <!--#echo
  encoding='none' var='LINK' -->
 演讲&nbsp;&amp;&nbsp;采访</a>&nbsp;/
@@ -22,6 +28,99 @@
 <!--#echo
  encoding='none' var='LINK' -->
 第三方观点</a>&nbsp;/
+<!--#if expr="$TAGS = /extension/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#extension">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+自由软件之外</a>&nbsp;/
+<!--#elif expr="$TAGS = /upholding/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#upholding">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+支持自由软件</a>&nbsp;/
+<!--#elif expr="$TAGS = /licensing/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#licensing">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+自由软件许可证</a>&nbsp;/
+<!--#elif expr="$TAGS = /laws/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#laws">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+法律问题</a>&nbsp;/
+ <!--#if expr="$TAGS = /patents/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#patents">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+专利</a>&nbsp;/
+ <!--#elif expr="$TAGS = /copyright/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#copyright">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+版权</a>&nbsp;/
+ <!--#elif expr="$TAGS = /noip/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#noip">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+&ldquo;知识产权&rdquo;</a>&nbsp;/
+ <!--#elif expr="$TAGS = /sco/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#sco">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+SCO 的&nbsp;攻击</a>&nbsp;/
+<!--#endif -->
+<!--#elif expr="$TAGS = /cultural/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#cultural">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+文化&nbsp;&amp;&nbsp;社会问题</a>&nbsp;/
+<!--#if expr="$TAGS = /general/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#general">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+漫谈</a>&nbsp;/
+<!--#elif expr="$TAGS = /society/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#society">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+数字社会</a>&nbsp;/
+<!--#elif expr="$TAGS = /drm/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#drm">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+DRM</a>&nbsp;/
+<!--#elif expr="$TAGS = /access/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#access">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+了解文化</a>&nbsp;/
+<!--#elif expr="$TAGS = /funding/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#funding">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+资助文化</a>&nbsp;/
+<!--#elif expr="$TAGS = /evils/" -->
+<!--#set var='LINK'
+ value='<a href="/philosophy/third-party-ideas.html#evils">' -->
+<!--#echo
+ encoding='none' var='LINK' -->
+监控相关</a>&nbsp;/
+<!--#endif -->
+<!--#endif -->
 <!--#else -->
 <!--#set var='LINK'
  value='<a href="/philosophy/essays-and-articles.html#content">' -->
@@ -51,7 +150,7 @@
  value='<a href="/philosophy/essays-and-articles.html#extension">' -->
 <!--#echo
  encoding='none' var='LINK' -->
-其他领域</a>&nbsp;/
+自由软件之外</a>&nbsp;/
 <!--#elif expr="$TAGS = /free-open/" -->
 <!--#set var='LINK'
  value='<a href="/philosophy/essays-and-articles.html#free-open">' -->

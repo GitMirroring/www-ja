@@ -1,7 +1,7 @@
 <!--#set var="ENGLISH_PAGE" value="/philosophy/can-you-trust.en.html" -->
 
 <!--#include virtual="/server/header.es.html" -->
-<!-- Parent-Version: 1.96 -->
+<!-- Parent-Version: 1.98 -->
 <!-- This page is derived from /server/standards/boilerplate.html -->
 <!--#set var="TAGS" value="essays cultural drm" -->
 <!--#set var="DISABLE_TOP_ADDENDUM" value="yes" -->
@@ -253,6 +253,30 @@ objetivo fundamental. Es el objetivo lo que debemos rechazar.</p></li>
 
 <hr class="thin" />
 
+<p>En 2015 el principal medio utilizado para la distribución de todo tipo de
+copias es Internet, concretamente a través de la web. Hoy en día, las
+compañías que buscan imponer el DRM en todo el mundo quieren aplicarlo
+mediante programas que interactúan con los servidores web para obtener
+copias. Esto significa que se proponen controlar los navegadores y sistemas
+operativos de los usuarios. Para ello recurren a la «autentificación a
+distancia», un mecanismo que permite al ordenador «autenticar» ante el
+servidor el software específico que se está ejecutando en él, sin
+posibilidad de engaño por parte del usuario. El mecanismo autenticaría
+programas tales como el navegador (para demostrar que implementa el DRM y no
+permite extraer datos no cifrados), el kernel (para demostrar que no hay
+manera de parchear el navegador que se está ejecutando), el software de
+arranque (para demostrar que no se puede parchear el kernel al iniciarlo),
+así como cualquier otro software que sea pertinente para asegurar a las
+empresas del DRM su dominio sobre el usuario.</p>
+
+<p>Bajo un régimen perverso, la única manera de reducir la efectividad de su
+poder sobre el usuario es disponer de una manera de ocultar o camuflar lo
+que se está haciendo. En otra palabras, se necesita una manera de engañar a
+la policía secreta del régimen. La «autentificación a distancia» es un plan
+para forzar a los ordenadores a que revelen la verdad a los servidores de
+una compañía cuando estos preguntan a un ordenador si el usuario lo ha
+liberado o no.</p>
+
 <p>A partir de 2015, la computación traicionera se ha implementado en los
 ordenadores bajo la forma de «Módulo de Plataforma Confiable» (<cite>Trusted
 Platform Module</cite>, TPM). Sin embargo, por razones prácticas, el TPM ha
@@ -266,9 +290,9 @@ ejemplo, para verificar que nadie haya modificado subrepticiamente el
 sistema de un ordenador.</p>
 
 <p>Por lo tanto, la conclusión es que los «Módulos de Plataforma Confiable»
-disponibles para ordenadores no son peligrosos, y que no existen razones
-para excluirlos de los ordenadores o para no hacerse cargo de ellos en el
-software del sistema.</p>
+disponibles para ordenadores en 2015 no son peligrosos, y que no hay motivo
+<em>inmediato</em> para excluirlos de los ordenadores o para no admitirlos
+en el software del sistema.</p>
 
 <p>Esto no significa que todo sea de color de rosa. Ya se utilizan otros
 sistemas de hardware que impiden al dueño de un ordenador modificar el
@@ -285,9 +309,31 @@ futuras tentativas también fracasarán.</p>
 
 <hr class="thin" />
 
-<p>Desde 2022, un nuevo «Módulo de Plataforma Confiable» permite la
-autentificación a distancia y la verificación del DRM. La amenaza de la que
-advertí en 2002 se ha hecho terriblemente real.</p>
+<p>Desde 2022, el <abbr title="Trusted Platform Module 2">TPM2</abbr>, un nuevo
+«Módulo de Plataforma Confiable», permite la autentificación a distancia y
+puede aplicar el DRM. La amenaza de la que advertí en 2002 se ha hecho
+terriblemente real.</p>
+
+<p>La autentificación a distancia la utiliza en realidad «<a
+href="https://developer.android.com/privacy-and-security/safetynet/attestation">Google
+SafetyNet</a>» (que ahora forma parte de la API «<a
+href="https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline">Play
+Integrity</a>»), la cual verifica que el sistema operativo Android instalado
+en cada uno de sus teléfonos espía sea una versión oficial.</p>
+
+<p>Esta funcionalidad maliciosa ya hace que resulte <a
+href="https://grapheneos.org/articles/attestation-compatibility-guide">imposible
+utilizar aplicaciones bancarias en GraphenOS</a>, una versión modificada de
+Android donde se ha eliminado parte, no todo, del software no libre que
+normalmente contiene Android.</p>
+
+<p>Una versión libre de Android, como  <a
+href="https://replicant.us">Replicant</a>, seguramente tropezaría con el
+mismo obstáculo. Quienes valoran su libertad lo suficiente como para
+instalar Replicant probablemente tampoco tolerarán aplicaciones que no sean
+libre (bancarias o de otro tipo) en sus computadoras. Es de todos modos
+injusto que Google espíe a los usuarios para saber si han modificado el
+sistema operativo, y en base a ello dictaminar qué pueden hacer con él.</p>
 
 <hr class="no-display" />
 <div class="edu-note c"><p id="fsfs">Este ensayo está publicado en el libro <a
@@ -355,7 +401,7 @@ el envío de traducciones de las páginas de este sitio web.</p>
      
      There is more detail about copyright years in the GNU Maintainers
      Information document, www.gnu.org/prep/maintain. -->
-<p>Copyright &copy; 2002, 2007, 2015, 2021, 2023 Richard Stallman</p>
+<p>Copyright &copy; 2002, 2007, 2015, 2023, 2024 Richard Stallman</p>
   
 <p>Esta página está bajo licencia <a rel="license"
 href="http://creativecommons.org/licenses/by-nd/4.0/deed.es_ES">Creative
@@ -370,7 +416,7 @@ Commons Reconocimiento-SinObraDerivada 4.0 Internacional</a>.</p>
 <p class="unprintable"><!-- timestamp start -->
 Última actualización:
 
-$Date: 2023/04/02 11:29:46 $
+$Date: 2024/01/01 05:42:24 $
 
 <!-- timestamp end -->
 </p>

@@ -1,4 +1,9 @@
-<!--#set var="ENGLISH_PAGE" value="/server/mirror.en.html" -->
+<!--#set var="PO_FILE"
+ value='<a href="/server/po/mirror.ja.po">
+ https://www.gnu.org/server/po/mirror.ja.po</a>'
+ --><!--#set var="ORIGINAL_FILE" value="/server/mirror.html"
+ --><!--#set var="DIFF_FILE" value="/server/po/mirror.ja-diff.html"
+ --><!--#set var="OUTDATED_SINCE" value="2023-06-30" -->
 
 <!--#include virtual="/server/header.ja.html" -->
 <!-- Parent-Version: 1.96 -->
@@ -9,6 +14,7 @@
 
 <!--#include virtual="/server/po/mirror.translist" -->
 <!--#include virtual="/server/banner.ja.html" -->
+<!--#include virtual="/server/outdated.ja.html" -->
 <div class="reduced-width" style="width:55em">
 <h2>ミラーサイトの利用と運営</h2>
 <div class="thin"></div>
@@ -143,6 +149,7 @@ rsync -rltpHS --delete-excluded rsync://ftp.gnu.org/gnu/ /your/dir/
 <!--#echo
   encoding='none' var='mirror' -->
 (香港)</p>
+  
 <p> <!--#set var='mirror'
   value='<code>rsync://ftp.jaist.ac.jp/pub/GNU/</code>' -->
 <!--#echo
@@ -538,7 +545,7 @@ Commons Attribution-NoDerivatives 4.0 International License</a>の条件で許�
 <p class="unprintable"><!-- timestamp start -->
 最終更新:
 
-$Date: 2023/04/06 08:00:59 $
+$Date: 2023/09/16 17:30:27 $
 
 <!-- timestamp end -->
 </p>
